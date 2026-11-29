@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 28
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '28'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 28
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 28. Offences relating to applications for postal and proxy votes
+## 28. Offences relating to applications for postal and proxy votes[^c-9a9c73f5623684d3a6207cc7930eaeca]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person commits an offence if he–
 
@@ -33,3 +37,7 @@ summary: ''
 (4) In paragraph (2) a reference to a postal vote or a postal ballot paper includes a reference to a proxy postal vote or proxy postal ballot paper (as the case may be).
 
 (5) A person who commits an offence under paragraph (1) or who aids, abets, counsels or procures the commission of such an offence is guilty of a corrupt practice.
+
+## Annotations
+
+[^c-9a9c73f5623684d3a6207cc7930eaeca]: Commencement: Art. 28 comes into force in accordance with art. 1

@@ -3,16 +3,16 @@ title: The Concessionary Bus Travel (Permits)(England) Regulations 2008
 id: uksi/2008/417
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-20'
-text_date: '2008-02-20'
+text_date: '2008-09-01'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2008/417
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/417/pdfs/uksiem_20080417_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/417/pdfs/uksi_20080417_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/417/data.pdf
-pending_changes: 11
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Concessionary Bus Travel (Permits)(England) Regulations 2008
 
-> **Warning: changes not yet applied to this text (11).** Text as at 2008-02-20. See https://www.legislation.gov.uk/changes/affected/uksi/2008/417
+> Text as at 2008-09-01.
 >
 > Extent: England, Wales, Scotland.
 
 *Extent: E+W+S*
-
-**Not yet in force.**
 
 2008 No. 417
 
@@ -122,7 +120,7 @@ The Secretary of State makes the following Regulations in exercise of the powers
 - (a) a statement indicating that there are terms and conditions that apply to the use of the permit; and
 - (b) a telephone number that may be used to report the loss or theft of the permit.
 
-(11) The permit shall contain an electronic chip in the form of the electronic media device specified in ITSO version 2.1.2 (ISBN 0-9548042-2-8) published by ITSO Limited[^f00003] on 28th June 2007 or any earlier version of such device which is compatible with that specified in ITSO version 2.1.2.
+(11) The permit shall contain an electronic chip in the form of the electronic media device specified in ITSO version 2.1.3 ([^c-888d8ddc98c79e004ef86e608c01b505]ISBN 978-0-9548042-3-7) published by ITSO Limited on 21st April 2008 or any earlier version of such device which is compatible with that specified in ITSO version 2.1.3.
 
 ## 3. Transitional provision: authorities in Greater London[^c-8e942ac193919d01cacf0f7e7e8f5404]
 
@@ -185,6 +183,8 @@ Department for Transport
 
 Regulation 2
 
+[^c-2e5856bcaa0b1af8f5a886932cb4a6e0]
+
 In this Schedule–
 
 - (a) the letter “A” indicates the rose symbol;
@@ -206,6 +206,8 @@ Regulation 2(7)
 ## SCHEDULE 3 — The fonts and font sizes[^c-6799b5094ad9e4ca6e81b5cde42c5225]
 
 Regulation 2(8)
+
+[^c-6799b5094ad9e4ca6e81b5cde42c5225]
 
 In the diagram shown below the fonts and font sizes for each lettered item shall be as shown in the table following that diagram.
 
@@ -270,26 +272,26 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00002]: Footnote: [2000 c.38](https://www.legislation.gov.uk/ukpga/2000/38). Section 145A was inserted by section 1 of the Concessionary Bus Travel Act 2007.
 
-[^c-d0f6f5d22562f447e13af981a4969a49]: Commencement: Reg. 1 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-d0f6f5d22562f447e13af981a4969a49]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2008/417/regulation/1) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-b5c0455c3b22582b817e2237793bab8f]: Commencement: Reg. 2 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-b5c0455c3b22582b817e2237793bab8f]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2008/417/regulation/2) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^f00003]: Footnote: A company limited by guarantee, registered number 04115311
+[^c-888d8ddc98c79e004ef86e608c01b505]: Textual amendment: Words in [reg. 2(11)](https://www.legislation.gov.uk/uksi/2008/417/regulation/2/11) substituted (1.9.2008) by [The Concessionary Bus Travel (Permits)(England) (Amendment) Regulations 2008 (S.I. 2008/2091)](https://www.legislation.gov.uk/uksi/2008/2091), [regs. 1](https://www.legislation.gov.uk/uksi/2008/2091/regulation/1), [2](https://www.legislation.gov.uk/uksi/2008/2091/regulation/2)
 
-[^c-8e942ac193919d01cacf0f7e7e8f5404]: Commencement: Reg. 3 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-8e942ac193919d01cacf0f7e7e8f5404]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2008/417/regulation/3) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-d113e940ebd022a82a84551ae43cfda3]: Commencement: Reg. 4 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-d113e940ebd022a82a84551ae43cfda3]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2008/417/regulation/4) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
 [^f00004]: Footnote: Section 145A is substituted for section 145 by section 1 of the Concessionary Bus Travel Act [2007 (c. 13)](https://www.legislation.gov.uk/ukpga/2007/13).
 
-[^c-f5954f372573b6c12fea7634e01cbb72]: Commencement: Reg. 5 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-f5954f372573b6c12fea7634e01cbb72]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2008/417/regulation/5) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-2e5856bcaa0b1af8f5a886932cb4a6e0]: Commencement: Sch. 1 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-2e5856bcaa0b1af8f5a886932cb4a6e0]: Commencement: [Sch. 1](https://www.legislation.gov.uk/uksi/2008/417/schedule/1) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-7ec9a823c05e5667d4d8a66f1b980060]: Commencement: Sch. 2 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-7ec9a823c05e5667d4d8a66f1b980060]: Commencement: [Sch. 2](https://www.legislation.gov.uk/uksi/2008/417/schedule/2) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-6799b5094ad9e4ca6e81b5cde42c5225]: Commencement: Sch. 3 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-6799b5094ad9e4ca6e81b5cde42c5225]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/417/schedule/3) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-bc5d0fd6136ef8fba09f3586144ba1fa]: Commencement: Sch. 4 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-bc5d0fd6136ef8fba09f3586144ba1fa]: Commencement: [Sch. 4](https://www.legislation.gov.uk/uksi/2008/417/schedule/4) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
 
-[^c-8da91015d5487aa2638957f25a6b2210]: Commencement: Sch. 5 in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)
+[^c-8da91015d5487aa2638957f25a6b2210]: Commencement: [Sch. 5](https://www.legislation.gov.uk/uksi/2008/417/schedule/5) in force at 21.3.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/417/regulation/1/1)

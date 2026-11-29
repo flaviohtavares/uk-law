@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 6
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: schedule-6
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/schedule/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 6
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 6 — LEGAL PROCEEDINGS
 
+*Extent: E+W+S+N.I.*
+
 Article 83
 
-### PART I — ELECTION OR RETURN OF CONSTITUENCY MEMBER
+### PART I — ELECTION OR RETURN OF CONSTITUENCY MEMBER[^c-5f156bad1f76b406d045038c8021af4e]
 
 | Provision applied | Modification |
 | --- | --- |
@@ -77,7 +81,7 @@ Article 83
 | Section 185 (interpretation of Part III) |  |
 | Section 186 (computation of time for purposes of Part III) | The reference to “section 119 above” shall be construed as a reference to article 82 and the reference to “Part II of this Act” shall be construed as a reference to Part III of this Order. |
 
-### PART II — ELECTION OR RETURN OF REGIONAL MEMBER
+### PART II — ELECTION OR RETURN OF REGIONAL MEMBER[^c-f9019d58bb91e3403b216f5a0f5c7d01]
 
 | Provision applied | Modification |
 | --- | --- |
@@ -127,4 +131,8 @@ Article 83
 
 ## Annotations
 
+[^c-5f156bad1f76b406d045038c8021af4e]: Commencement: Sch. 6 Pt. I comes into force in accordance with art. 1
+
 [^f00070]: Footnote: These subsections were inserted by the 2006 Act, section 70.
+
+[^c-f9019d58bb91e3403b216f5a0f5c7d01]: Commencement: Sch. 6 Pt. II comes into force in accordance with art. 1

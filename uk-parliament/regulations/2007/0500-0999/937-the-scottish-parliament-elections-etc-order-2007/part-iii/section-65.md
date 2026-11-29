@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 65
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '65'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/65
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 65
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 65. Schools and rooms for Scottish parliamentary election meetings: candidates for return as constituency members
+## 65. Schools and rooms for Scottish parliamentary election meetings: candidates for return as constituency members[^c-ac762f793ade2eddaa86685b4593a33a]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to the provisions of this article, a candidate for return as a constituency member at a Scottish parliamentary election is entitled for the purpose of holding public meetings in furtherance of his candidature to the use free of charge at reasonable times between the last day on which notice of the election may be published in accordance with the Scottish Parliamentary Election Rules and the day preceding the date of the poll of–
 
@@ -38,5 +42,7 @@ summary: ''
 - (b) the expression “room” includes a hall, gallery or gymnasium.
 
 ## Annotations
+
+[^c-ac762f793ade2eddaa86685b4593a33a]: Commencement: Art. 65 comes into force in accordance with art. 1
 
 [^f00033]: Footnote: [1980 c. 44](https://www.legislation.gov.uk/ukpga/1980/44).

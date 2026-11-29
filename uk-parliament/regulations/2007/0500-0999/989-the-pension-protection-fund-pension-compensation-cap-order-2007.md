@@ -3,15 +3,15 @@ title: The Pension Protection Fund (Pension Compensation Cap) Order 2007
 id: uksi/2007/989
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-23'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/989
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/989/pdfs/uksiem_20070989_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/989/pdfs/uksi_20070989_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/989/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/989/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Pension Protection Fund (Pension Compensation Cap) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/989
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2007 No. 989
 
@@ -44,15 +48,15 @@ A draft of this instrument has been laid before Parliament in accordance with se
 
 Accordingly the Secretary of State for Work and Pensions makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-5def49e0137b253ddca3eb7397205e1c]
 
 This Order may be cited as the Pension Protection Fund (Pension Compensation Cap) Order 2007 and shall come into force on 1st April 2007.
 
-## 2. The compensation cap
+## 2. The compensation cap[^c-e3cfaa08453a7635ff155124638dcfcf]
 
 The amount specified for the purposes of paragraph (a) of the definition of “the compensation cap” in paragraph 26(7) of Schedule 7 to the Pensions Act 2004 (pension compensation provisions – compensation cap) shall be £29,928.56.
 
-## 3. Revocation
+## 3. Revocation[^c-0533ed97220d078d4cf6f90d03f43642]
 
 The Pension Protection Fund (Pension Compensation Cap) Order 2006[^f00003] is revoked.
 
@@ -85,5 +89,11 @@ A full regulatory impact assessment has not been produced for this instrument as
 [^f00001]: Footnote: [2004 c.35](https://www.legislation.gov.uk/ukpga/2004/35).
 
 [^f00002]: Footnote: [1992 c.5](https://www.legislation.gov.uk/ukpga/1992/5). Section 148(2) was amended by section 37 of the Child Support, Pensions and Social Security Act [2000 (c.19)](https://www.legislation.gov.uk/ukpga/2000/19).
+
+[^c-5def49e0137b253ddca3eb7397205e1c]: Commencement: Art. 1 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/989/article/1)
+
+[^c-e3cfaa08453a7635ff155124638dcfcf]: Commencement: Art. 2 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/989/article/1)
+
+[^c-0533ed97220d078d4cf6f90d03f43642]: Commencement: Art. 3 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/989/article/1)
 
 [^f00003]: Footnote: [S.I. 2006/347](https://www.legislation.gov.uk/uksi/2006/347).

@@ -366,7 +366,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007](../uk-parliament/regulations/2007/2500-2999/2915-the-scotland-act-1998-transfer-of-functions-to-the-scottish-ministers-etc-order.md) *(as originally made)*
 - [The Scottish Parliament (Disqualification) Order 2007](../uk-parliament/regulations/2007/0000-0499/285-the-scottish-parliament-disqualification-order-2007.md) *(changes pending)*
 - [The Scottish Parliament (Elections etc.) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2262-the-scottish-parliament-elections-etc-amendment-order-2007.md) *(as originally made)*
-- [The Scottish Parliament (Elections etc.) Order 2007](../uk-parliament/regulations/2007/0500-0999/937-the-scottish-parliament-elections-etc-order-2007/README.md) *(as originally made)*
+- [The Scottish Parliament (Elections etc.) Order 2007](../uk-parliament/regulations/2007/0500-0999/937-the-scottish-parliament-elections-etc-order-2007/README.md) *(changes pending)*
 - [The Scottish Parliamentary Elections (Returning Officers' Charges) Order 2007](../uk-parliament/regulations/2007/1000-1499/1354-the-scottish-parliamentary-elections-returning-officers-charges-order-2007.md) *(changes pending)*
 - [The Tourist Boards (Scotland) Act 2006 (Consequential Modifications) Order 2007](../uk-parliament/regulations/2007/1000-1499/1103-the-tourist-boards-scotland-act-2006-consequential-modifications-order-2007.md) *(as originally made)*
 - [The Tweed Regulation Order 2007](../scotland/regulations/2007/0000-0499/19-the-tweed-regulation-order-2007.md)

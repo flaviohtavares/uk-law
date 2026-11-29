@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 8
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 8. Manner of voting at Scottish parliamentary elections
+## 8. Manner of voting at Scottish parliamentary elections[^c-0006d251b23d71ccf92a40c51ddc103d]
+
+*Extent: E+W+S+N.I.*
 
 (1) This article applies to determine the manner of voting of a person entitled to vote as an elector at a Scottish parliamentary election.
 
@@ -38,6 +42,8 @@ summary: ''
 (8) For the purposes of the provisions of this Order a person entitled to vote as an elector at a Scottish parliamentary election is entitled as an elector to vote by post or entitled to vote by proxy at the election if he is shown in the absent voter list for the election as so entitled; and references in those provisions to entitlement as an elector to an absent vote at an election are references to an entitlement as an elector to vote by post or entitlement to vote by proxy at the election.
 
 ## Annotations
+
+[^c-0006d251b23d71ccf92a40c51ddc103d]: Commencement: Art. 8 comes into force in accordance with art. 1
 
 [^f00016]: Footnote: Section 7 was substituted by the 2000 Act, section 4.
 

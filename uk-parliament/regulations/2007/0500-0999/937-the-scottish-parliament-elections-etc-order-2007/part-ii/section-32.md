@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 32
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '32'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 32
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 32. Requirement of secrecy
+## 32. Requirement of secrecy[^c-da69060a262d0036437bab9e91ba7837]
+
+*Extent: E+W+S+N.I.*
 
 (1) The following persons attending at a polling station, namely–
 
@@ -60,5 +64,7 @@ shall maintain and aid in maintaining the secrecy of voting and shall not, excep
 (8) In this article a voter with disabilities is a voter who has made a declaration under the Scottish Parliamentary Election Rules that he is so incapacitated by his blindness or other disability or by his inability to read, as to be unable to vote without assistance.
 
 ## Annotations
+
+[^c-da69060a262d0036437bab9e91ba7837]: Commencement: Art. 32 comes into force in accordance with art. 1
 
 [^f00023]: Footnote: Sections 6A to 6D of the 2000 Political Parties Act were inserted by section 29 of the 2006 Act.

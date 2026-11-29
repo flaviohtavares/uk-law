@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 4
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: schedule-4
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 4
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 4 — ISSUE AND RECEIPT OF POSTAL BALLOT PAPERS
+
+*Extent: E+W+S+N.I.*
 
 Article 13(3)
 
@@ -132,7 +136,7 @@ Abandoned poll
 
 Forwarding of documents
 
-### 1. Interpretation
+### 1. Interpretation[^c-cc69ec5bed81ea9eff20bf7a992e4529]
 
 For the purposes of this Schedule, unless the context otherwise requires–
 
@@ -148,11 +152,11 @@ For the purposes of this Schedule, unless the context otherwise requires–
 
 ### Issue of postal ballot papers
 
-#### 2. Combination of polls
+#### 2. Combination of polls[^c-fe8bdcc46e49a97acc3ad0b97a79ea3e]
 
 Where the polls at elections are taken together under article 14(1) or (2) the proceedings on the issue and receipt of postal ballot papers in respect of each election may, if the returning officers concerned agree, be taken together.
 
-#### 3. Form of postal voting statement
+#### 3. Form of postal voting statement[^c-f735c8cc9a515848f420b93452f8c72b]
 
 The postal voting statement sent with the postal ballot paper to a postal voter shall be–
 
@@ -160,13 +164,13 @@ The postal voting statement sent with the postal ballot paper to a postal voter 
 - (b) in the form U set out in the Appendix to a Scottish parliamentary election where the proceedings on the issue and receipt of ballot papers are taken together with those proceedings at another election under paragraph 2; and
 - (c) in the form V set out in the Appendix at a Scottish parliamentary election the poll at which is taken together with a poll at another election under article 14(1) or (2) in any part of the constituency but where the proceedings on the issue and receipt of postal ballot papers are not taken together under paragraph 2, for use in that part of the constituency in which polls at more than one election are taken together.
 
-#### 4. Persons entitled to be present at proceedings on issue of postal ballot papers
+#### 4. Persons entitled to be present at proceedings on issue of postal ballot papers[^c-77fcff3bcefb51f28d702d58ae780b8a]
 
 (1) Without prejudice to the provisions of section 6A, 6B, 6C, or 6D of the 2000 Political Parties Act[^f00065], no person may be present at the proceedings on the issue of postal ballot papers other than the constituency returning officer and members of his staff.
 
 (2) The constituency returning officer shall be the relevant officer for the purposes of section 6E of that Act.
 
-#### 5. Persons entitled to be present at receipt of postal ballot papers
+#### 5. Persons entitled to be present at receipt of postal ballot papers[^c-df2c28cc531fd132049b34f27142014b]
 
 (1) Without prejudice to the provisions of section 6A, 6B, 6C, or 6D of the 2000 Political Parties Act, no person may be present at the proceedings on the receipt of postal ballot papers other than–
 
@@ -207,11 +211,11 @@ may himself do any act or thing which any agent of his, if appointed, would have
 
 (10) Where in this Schedule any act or thing is required or authorised to be done in the presence of the candidates or their agents, the non-attendance of any such person at the time and place appointed for the purpose shall not, if the act or thing is otherwise duly done, invalidate the act or thing done.
 
-#### 6. Notification of requirement of secrecy
+#### 6. Notification of requirement of secrecy[^c-eabfa88a093cd80df29c9b42270e5999]
 
 The constituency returning officer shall make arrangements to ensure that every person attending the proceedings in connection with the issue or receipt of postal ballot papers has been given a copy in writing of the provisions of article 32(5) and (7).
 
-#### 7. Time when postal ballot papers are to be issued
+#### 7. Time when postal ballot papers are to be issued[^c-e537db119bc5378740a0308232871e76]
 
 (1) In the case of a person shown in the record kept under–
 
@@ -222,7 +226,7 @@ no postal ballot paper (and no postal voting statement) shall be issued until af
 
 (2) In the case of any other person, the postal ballot paper (and postal voting statement) shall be issued by the constituency returning officer as soon as practicable after the registration officer has granted the application to vote by post.
 
-#### 8. Procedures on the issue of postal ballot papers
+#### 8. Procedures on the issue of postal ballot papers[^c-7ca9ef3227dc1ef35633a5fb4d251be1]
 
 (1) Each postal ballot paper issued shall bear the official mark and the name and number of the elector as stated in the register shall be called out, and such number shall be marked on the corresponding number list, next to the number and unique identifying mark of the ballot paper issued to that elector, and a mark shall be placed in the special lists kept under article 10(5) or the proxy postal voters list against the number of the elector to denote that a ballot paper has been issued to the elector or his proxy but without showing the particular ballot paper issued.
 
@@ -245,11 +249,11 @@ no postal ballot paper (and no postal voting statement) shall be issued until af
 - (a) as shown in the record kept under article 9(4); or
 - (b) as given in pursuance of an application made under article 10(1) or (2).
 
-#### 9. Refusal to issue postal ballot paper
+#### 9. Refusal to issue postal ballot paper[^c-ccd7c993e063f50698f844cf7a795e0a]
 
 Where a constituency returning officer is satisfied that two or more entries in either the special lists kept under article 10(5), or the proxy postal voters list, or in each of those lists relate to the same elector he shall not issue more than one constituency ballot paper or, as the case may be, more than one regional ballot paper in respect of the same elector in respect of the same election.
 
-#### 10. Envelopes
+#### 10. Envelopes[^c-cd9951e37f8a157be29cbf870da792a3]
 
 (1) The envelope which the constituency returning officer is required by rule 34 of the Scottish Parliamentary Election Rules to send to a postal voter for the return of postal ballot papers (or, as the case may be, a postal ballot paper) and the postal voting statement (referred to as a “covering envelope”) shall be marked with the letter “B”.
 
@@ -264,7 +268,7 @@ Where a constituency returning officer is satisfied that two or more entries in 
 - (a) the envelope referred to in sub-paragraph (1) shall also be marked “Covering envelope for the \[insert colour of ballot paper(s)\] coloured ballot paper(s)”; and
 - (b) on the envelope referred to in sub-paragraph (2), after the words “Ballot paper envelope” there shall be added the words “for the \[insert colour of ballot paper(s)\] coloured ballot paper(s)”.
 
-#### 11. Delivery of postal ballot papers
+#### 11. Delivery of postal ballot papers[^c-984fef4f9c0d2319718592cfd38fd895]
 
 (1) For the purpose of delivering postal ballot papers, the constituency returning officer may use–
 
@@ -280,13 +284,13 @@ Where a constituency returning officer is satisfied that two or more entries in 
 
 (5) In this paragraph, “universal postal service provider” has the meaning given in the Postal Services Act 2000 to a “universal service provider”.
 
-#### 12. Security of marked lists
+#### 12. Security of marked lists[^c-6c068b71f68f5f25168384912ad0eeac]
 
 (1) As soon as practicable after the issue of each batch of postal ballot papers, the constituency returning officer shall make up into a packet the corresponding number list of those ballot papers which have been issued and shall seal such a packet.
 
 (2) Until the time referred to in paragraph 19(8), the constituency returning officer shall take proper precautions for the security of the marked copy of the postal voters list and the postal proxy voters list.
 
-#### 13. Spoilt postal ballot paper
+#### 13. Spoilt postal ballot paper[^c-100208ff464eba9c32e34f34ec843a5c]
 
 (1) If a postal voter has inadvertently dealt with his postal ballot paper or postal voting statement in such a manner that it cannot be conveniently used as a ballot paper (referred to as “a spoilt ballot paper”) or, as the case may be, a postal voting statement (referred to as “a spoilt postal voting statement”) he may return (either by hand or by post) to the constituency returning officer the spoilt ballot paper or as the case may be, the spoilt postal voting statement.
 
@@ -319,7 +323,7 @@ instead of delivering it in accordance with paragraph 11.
 - (b) the number of the postal ballot paper (or papers) issued under this paragraph, and
 - (c) where the postal voter whose ballot paper is spoilt is a proxy, his name and address.
 
-#### 14. Lost postal ballot paper
+#### 14. Lost postal ballot paper[^c-857bf9cee73f3d8bc3e366c086de9247]
 
 (1) Where a postal voter claims either to have lost or not to have received–
 
@@ -370,7 +374,7 @@ instead of delivering it in accordance with paragraph 11.
 
 ### Receipt of postal ballot papers
 
-#### 15. Notice of opening of postal ballot paper envelopes
+#### 15. Notice of opening of postal ballot paper envelopes[^c-2346369f5bdc44fe1afa1674ee35c8af]
 
 (1) The constituency returning officer shall give not less than 48 hours' notice in writing of each occasion on which a postal voters' ballot box and the envelopes contained in it is to be opened, to–
 
@@ -382,7 +386,7 @@ instead of delivering it in accordance with paragraph 11.
 - (a) the time and place at which such an opening is to take place, and
 - (b) the number of agents a candidate may appoint under paragraph 5(3) to attend each opening.
 
-#### 16. Postal ballot boxes and receptacles
+#### 16. Postal ballot boxes and receptacles[^c-1ea90bb7267c5f19b3318138713add62]
 
 (1) The constituency returning officer shall provide a separate ballot box for the reception of–
 
@@ -404,7 +408,7 @@ instead of delivering it in accordance with paragraph 11.
 
 (6) The constituency returning officer shall take proper precautions for the safe custody of every ballot box and receptacle referred to in this paragraph.
 
-#### 17. Receipt of covering envelope and collection of postal votes
+#### 17. Receipt of covering envelope and collection of postal votes[^c-fc0de6f89cc6e70ca6c59addd7b1b83b]
 
 (1) The constituency returning officer shall, immediately on receipt (whether by hand or by post) of a covering envelope (or an envelope which is stated to include a postal vote) before the close of the poll, place it unopened in a postal voters' ballot box.
 
@@ -419,7 +423,7 @@ the first–mentioned envelope, together with its contents, shall be placed in a
 
 (4) Where the constituency returning officer collects, or causes to be collected, any postal ballot paper or postal voting statement in accordance with sub-paragraph (3) the presiding officer shall first make it (or them) up into a packet (or packets) sealed with his own seal and the seals of such polling agents as are present and desire to affix their seals.
 
-#### 18. Opening of postal voters' ballot box
+#### 18. Opening of postal voters' ballot box[^c-155bf8ae8b5f45f09ab6c5632abc7de5]
 
 (1) So long as the constituency returning officer ensures that there is at least one sealed postal voters' ballot box for the reception of covering envelopes up to the time of the close of the poll, the other postal voters' ballot boxes may be opened by him prior to that time.
 
@@ -427,7 +431,7 @@ the first–mentioned envelope, together with its contents, shall be placed in a
 
 (3) The last postal voters' ballot box and the postal ballot box shall be opened at the counting of the votes under rule 55 of the Scottish Parliamentary Election Rules.
 
-#### 19. Opening of covering envelopes
+#### 19. Opening of covering envelopes[^c-04f6cfd99515456c8a47a3e4f5d6920e]
 
 (1) When a postal voters' ballot box is opened, the constituency returning officer shall count and record the number of covering envelopes, and shall then open each covering envelope (including any envelope to which paragraph 17(2) applies) separately.
 
@@ -453,7 +457,7 @@ the constituency returning officer shall mark the covering envelope “provision
 
 (8) As soon as practicable after the last covering envelope has been opened, the constituency returning officer shall make up into a packet the copy of the postal voters list and proxy postal voters list that have been marked in accordance with sub-paragraph (6) and shall seal such a packet.
 
-#### 20. Procedure in relation to postal voting statements
+#### 20. Procedure in relation to postal voting statements[^c-245c6d1484da2c4eece66d56cab1f3df]
 
 (1) The constituency returning officer shall satisfy himself that the postal voting statement has been duly signed by the voter (referred to as a “valid postal voting statement”).
 
@@ -482,7 +486,7 @@ the constituency returning officer shall mark the covering envelope “provision
   and shall indicate the missing ballot paper, where that is the case; and
 - (d) place in the receptacle for postal voting statements, any such statement not disposed of under paragraph (b) or (c).
 
-#### 21. Opening of ballot paper envelopes
+#### 21. Opening of ballot paper envelopes[^c-9d19efc83bf064c21d1de56d38b9ab55]
 
 (1) The constituency returning officer shall open separately each ballot paper envelope placed in the receptacle for ballot paper envelopes.
 
@@ -492,7 +496,7 @@ the constituency returning officer shall mark the covering envelope “provision
 - (b) in the receptacle for rejected votes, any other ballot paper which shall be marked “provisionally rejected” and to which shall be attached the ballot paper envelope; and
 - (c) in the receptacle for rejected ballot paper envelopes, any ballot paper envelope which shall be marked “provisionally rejected” because it does not contain either a ballot paper or, where more than one number appears on the ballot paper envelope, a sufficient number of ballot papers (and indicating, in such a case, the missing ballot paper or papers).
 
-#### 22. Cancellation of postal ballot papers
+#### 22. Cancellation of postal ballot papers[^c-38036d6facbed36e4fb793874ebec8b3]
 
 (1) Where it appears to the returning officer that a cancelled postal ballot paper has been placed–
 
@@ -516,7 +520,7 @@ he shall proceed as follows.
 - (a) shall keep the ballot papers face downwards and shall take all proper precautions for preventing any person seeing the votes made on the ballot papers, and
 - (b) shall not be permitted to view the corresponding number list used at the issue of postal ballot papers.
 
-#### 23. Lists of rejected postal ballot papers
+#### 23. Lists of rejected postal ballot papers[^c-65c6672732f6824d21dd51a1d6558dc2]
 
 (1) In respect of any election, the constituency returning officer shall keep two separate lists of rejected postal ballot papers.
 
@@ -524,7 +528,7 @@ he shall proceed as follows.
 
 (3) In the second list, he shall record the ballot paper number of any postal ballot paper which is entered on a valid postal voting statement where that ballot paper is not received with the postal voting statement.
 
-#### 24. Checking of lists kept under paragraph 23
+#### 24. Checking of lists kept under paragraph 23[^c-a9b1bbe7f837f70b85d123fe6b20c595]
 
 (1) Where the constituency returning officer receives a valid postal voting statement without the postal ballot paper (or papers or, as the case may be, all of the papers) to which it relates, he shall from time to time prior to the close of the poll, check the list kept under paragraph 23(2) to see whether the number (or numbers) of a postal ballot paper to which the statement relates is (or are) entered in that list.
 
@@ -536,7 +540,7 @@ he shall proceed as follows.
 
 (5) The constituency returning officer shall then take the appropriate steps under this Schedule as though any document earlier marked “provisionally rejected” had not been so marked and shall amend the document accordingly.
 
-#### 25. Confirming receipt of postal votes and postal voting statements
+#### 25. Confirming receipt of postal votes and postal voting statements[^c-5d8cb016bbf34f1cca83c3b740ea0d5e]
 
 (1) An elector or a proxy voter who is shown in the postal voters list or proxy postal voters list may request, at any time before the close of the poll, that the constituency returning officer confirm–
 
@@ -545,7 +549,7 @@ he shall proceed as follows.
 
 (2) The constituency returning officer shall satisfy himself that any such request has been made by the elector or their proxy, and if so satisfied shall provide confirmation of the matters specified in sub-paragraph (1).
 
-#### 26. Sealing of receptacles
+#### 26. Sealing of receptacles[^c-face80b0696e5d38dff646ed74a7e782]
 
 (1) As soon practicable after the completion of the procedure under paragraph 24(3) and (4), the constituency returning officer shall make up into separate packets the contents of–
 
@@ -558,7 +562,7 @@ and shall seal up such packets.
 
 (2) Any document in those packets marked “provisionally rejected” shall be deemed to be marked “rejected”.
 
-#### 27. Abandoned poll
+#### 27. Abandoned poll[^c-60ead7d599168f9766ecb5ea91a0efdd]
 
 (1) Where a poll is abandoned or countermanded after postal ballot papers have been issued, by reason of the death of a candidate, the constituency returning officer–
 
@@ -567,7 +571,7 @@ and shall seal up such packets.
 
 (2) Sub-paragraph (1) shall not apply where postal ballot papers for more than one election have been issued together under paragraph 2.
 
-#### 28. Forwarding of documents
+#### 28. Forwarding of documents[^c-9e8a0e8f9b9d1645c330c1611fa16dd5]
 
 (1) The constituency returning officer shall forward to the sheriff clerk at the same time as he forwards the documents mentioned in rule 69 of the Scottish Parliamentary Election Rules–
 
@@ -588,4 +592,60 @@ the constituency returning officer shall put them unopened in a separate packet,
 
 ## Annotations
 
+[^c-cc69ec5bed81ea9eff20bf7a992e4529]: Commencement: Sch. 4 para. 1 comes into force in accordance with art. 1
+
+[^c-fe8bdcc46e49a97acc3ad0b97a79ea3e]: Commencement: Sch. 4 para. 2 comes into force in accordance with art. 1
+
+[^c-f735c8cc9a515848f420b93452f8c72b]: Commencement: Sch. 4 para. 3 comes into force in accordance with art. 1
+
+[^c-77fcff3bcefb51f28d702d58ae780b8a]: Commencement: Sch. 4 para. 4 comes into force in accordance with art. 1
+
 [^f00065]: Footnote: These sections, and section 6E, were inserted by the 2006 Act, section 29.
+
+[^c-df2c28cc531fd132049b34f27142014b]: Commencement: Sch. 4 para. 5 comes into force in accordance with art. 1
+
+[^c-eabfa88a093cd80df29c9b42270e5999]: Commencement: Sch. 4 para. 6 comes into force in accordance with art. 1
+
+[^c-e537db119bc5378740a0308232871e76]: Commencement: Sch. 4 para. 7 comes into force in accordance with art. 1
+
+[^c-7ca9ef3227dc1ef35633a5fb4d251be1]: Commencement: Sch. 4 para. 8 comes into force in accordance with art. 1
+
+[^c-ccd7c993e063f50698f844cf7a795e0a]: Commencement: Sch. 4 para. 9 comes into force in accordance with art. 1
+
+[^c-cd9951e37f8a157be29cbf870da792a3]: Commencement: Sch. 4 para. 10 comes into force in accordance with art. 1
+
+[^c-984fef4f9c0d2319718592cfd38fd895]: Commencement: Sch. 4 para. 11 comes into force in accordance with art. 1
+
+[^c-6c068b71f68f5f25168384912ad0eeac]: Commencement: Sch. 4 para. 12 comes into force in accordance with art. 1
+
+[^c-100208ff464eba9c32e34f34ec843a5c]: Commencement: Sch. 4 para. 13 comes into force in accordance with art. 1
+
+[^c-857bf9cee73f3d8bc3e366c086de9247]: Commencement: Sch. 4 para. 14 comes into force in accordance with art. 1
+
+[^c-2346369f5bdc44fe1afa1674ee35c8af]: Commencement: Sch. 4 para. 15 comes into force in accordance with art. 1
+
+[^c-1ea90bb7267c5f19b3318138713add62]: Commencement: Sch. 4 para. 16 comes into force in accordance with art. 1
+
+[^c-fc0de6f89cc6e70ca6c59addd7b1b83b]: Commencement: Sch. 4 para. 17 comes into force in accordance with art. 1
+
+[^c-155bf8ae8b5f45f09ab6c5632abc7de5]: Commencement: Sch. 4 para. 18 comes into force in accordance with art. 1
+
+[^c-04f6cfd99515456c8a47a3e4f5d6920e]: Commencement: Sch. 4 para. 19 comes into force in accordance with art. 1
+
+[^c-245c6d1484da2c4eece66d56cab1f3df]: Commencement: Sch. 4 para. 20 comes into force in accordance with art. 1
+
+[^c-9d19efc83bf064c21d1de56d38b9ab55]: Commencement: Sch. 4 para. 21 comes into force in accordance with art. 1
+
+[^c-38036d6facbed36e4fb793874ebec8b3]: Commencement: Sch. 4 para. 22 comes into force in accordance with art. 1
+
+[^c-65c6672732f6824d21dd51a1d6558dc2]: Commencement: Sch. 4 para. 23 comes into force in accordance with art. 1
+
+[^c-a9b1bbe7f837f70b85d123fe6b20c595]: Commencement: Sch. 4 para. 24 comes into force in accordance with art. 1
+
+[^c-5d8cb016bbf34f1cca83c3b740ea0d5e]: Commencement: Sch. 4 para. 25 comes into force in accordance with art. 1
+
+[^c-face80b0696e5d38dff646ed74a7e782]: Commencement: Sch. 4 para. 26 comes into force in accordance with art. 1
+
+[^c-60ead7d599168f9766ecb5ea91a0efdd]: Commencement: Sch. 4 para. 27 comes into force in accordance with art. 1
+
+[^c-9e8a0e8f9b9d1645c330c1611fa16dd5]: Commencement: Sch. 4 para. 28 comes into force in accordance with art. 1

@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 43
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '43'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/43
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 43
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 43. Time for sending in and paying claims
+## 43. Time for sending in and paying claims[^c-ac9bee57ae80f8ffb2ba23362c9b4ebf]
+
+*Extent: E+W+S+N.I.*
 
 (1) Every claim against–
 
@@ -45,3 +49,7 @@ may apply to the Court of Session or to the sheriff for leave to pay a claim for
 (7) The jurisdiction vested by paragraph (5) in the sheriff may be exercised otherwise than in open court.
 
 (8) An appeal lies to the Court of Session from any order of the sheriff made by virtue of paragraph (5).
+
+## Annotations
+
+[^c-ac9bee57ae80f8ffb2ba23362c9b4ebf]: Commencement: Art. 43 comes into force in accordance with art. 1

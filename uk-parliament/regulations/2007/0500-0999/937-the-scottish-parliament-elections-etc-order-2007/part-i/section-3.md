@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 3
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 3. Interpretation
+## 3. Interpretation[^c-b80ad79b64de22c467d7f364ab873b32]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this Order, except where the context otherwise requires–
 
@@ -52,6 +56,8 @@ summary: ''
 (2) For the purposes of this Order a person shall be deemed not to have attained a given age until commencement of the relevant anniversary of the day of his or her birth.
 
 ## Annotations
+
+[^c-b80ad79b64de22c467d7f364ab873b32]: Commencement: Art. 3 comes into force in accordance with art. 1
 
 [^f00006]: Footnote: [1983 c. 2](https://www.legislation.gov.uk/ukpga/1983/2).
 

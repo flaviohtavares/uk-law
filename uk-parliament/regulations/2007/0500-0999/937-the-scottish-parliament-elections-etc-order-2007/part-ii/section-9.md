@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 9
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '9'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 9. Absent vote at Scottish parliamentary elections for an indefinite or a particular period
+## 9. Absent vote at Scottish parliamentary elections for an indefinite or a particular period[^c-16eb0dd25fb17b5fcfaf075eefbf2466]
+
+*Extent: E+W+S+N.I.*
 
 (1) Where a person applies to the registration officer to vote by post at Scottish parliamentary elections or at local government and Scottish parliamentary elections (in either case, whether for an indefinite period or for a particular period specified in the application) the registration officer shall grant the application if–
 
@@ -56,3 +60,7 @@ summary: ''
 - (e) in the case of a person who applied to vote by post or proxy for a particular period, once that period has expired.
 
 (6) A person shown in the record kept under paragraph (4) as voting by post or, as the case may be, voting by proxy (in either case, whether for an indefinite period or for a particular period specified in his application) may subsequently alter his choice on an application to the registration officer that meets the requirements set out in Schedule 3 and the registration officer shall amend the record accordingly.
+
+## Annotations
+
+[^c-16eb0dd25fb17b5fcfaf075eefbf2466]: Commencement: Art. 9 comes into force in accordance with art. 1

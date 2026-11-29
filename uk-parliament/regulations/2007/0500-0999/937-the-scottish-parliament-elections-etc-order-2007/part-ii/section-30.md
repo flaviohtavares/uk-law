@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 30
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '30'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/30
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 30
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 30. Tampering with nomination papers, ballot papers etc
+## 30. Tampering with nomination papers, ballot papers etc[^c-10b64556bc16713ecc11ec05dd827d61]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person shall be guilty of an offence if, at a Scottish parliamentary election, he–
 
@@ -40,3 +44,7 @@ summary: ''
 (4) If any other person is guilty of an offence under this article he shall be liable on summary conviction to a fine not exceeding the amount specified as level 5 on the standard scale, or to imprisonment for a term not exceeding three months, or to both.
 
 (5) In this article “nomination paper” includes a regional list of a registered party.
+
+## Annotations
+
+[^c-10b64556bc16713ecc11ec05dd827d61]: Commencement: Art. 30 comes into force in accordance with art. 1

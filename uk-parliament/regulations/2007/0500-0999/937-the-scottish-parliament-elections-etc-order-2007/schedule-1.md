@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 1
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 1 — ELECTORS REGISTERS: MISCELLANEOUS AND RELATED PROVISIONS
+
+*Extent: E+W+S+N.I.*
 
 Article 4(2)
 
@@ -36,7 +40,7 @@ Supply of full register etc to elected representatives for electoral purposes an
 
 Supply of full register etc to certain candidates and restrictions on use
 
-### 1. Supply of free copy of full register for electoral purposes
+### 1. Supply of free copy of full register for electoral purposes[^c-bb31bacbaa2f48d4f449e1c4e0c2def9]
 
 (1) As soon as practicable after the relevant date, a registration officer shall supply free of charge to the returning officer for the council, or as the case may be, each council, constituted under section 2 of the Local Government etc (Scotland) Act 1994 for his registration area as many printed copies of–
 
@@ -62,7 +66,7 @@ as the returning officer may reasonably require for the purposes of a Scottish P
 
 except for the purposes of an election.
 
-### 2. Supply of full register etc under paragraphs 3 and 4: general provisions
+### 2. Supply of full register etc under paragraphs 3 and 4: general provisions[^c-10a646320d8dde48ef94009a6832c874]
 
 (1) The persons or organisations falling within paragraph 3 or 4 may request the registration officer to supply free of charge the relevant part (within the meaning of those paragraphs) of any of the following:–
 
@@ -83,7 +87,7 @@ except for the purposes of an election.
 
 (6) A person who obtains a copy of any document under sub-paragraph (4) may use it for any purpose for which that person would be entitled to obtain that document under this Schedule and any restrictions which apply under whichever of paragraph 3 or 4 entitles that person to obtain that document for that purpose shall apply to such use.
 
-### 3. Supply of full register etc to elected representatives for electoral purposes and restrictions on use
+### 3. Supply of full register etc to elected representatives for electoral purposes and restrictions on use[^c-f0bedf0a25c4c2fd0b20c6c473403b2a]
 
 (1) This paragraph applies to–
 
@@ -105,7 +109,7 @@ except for purposes in connection with the office by virtue of which he is entit
 
 (4) In this paragraph and paragraph 4 a reference to the edited register is a reference to the version of the register published under regulation 93 of the Representation of the People (Scotland) Regulations 2001[^f00042].
 
-### 4. Supply of full register etc to certain candidates and restrictions on use
+### 4. Supply of full register etc to certain candidates and restrictions on use[^c-4835372cee0d815b94640b58c6496d3d]
 
 (1) This paragraph applies to a candidate at a Scottish Parliamentary election where any part of the area in respect of which the candidate stands for election includes the whole or part of the registration area.
 
@@ -125,6 +129,14 @@ except for electoral purposes.
 
 ## Annotations
 
+[^c-bb31bacbaa2f48d4f449e1c4e0c2def9]: Commencement: Sch. 1 para. 1 comes into force in accordance with art. 1
+
 [^f00041]: Footnote: Sections 13A and 13B were added by the 2000 Act, Schedule 1, paragraph 6. Section 13B was amended by section 11(2) of the 2006 Act.
 
+[^c-10a646320d8dde48ef94009a6832c874]: Commencement: Sch. 1 para. 2 comes into force in accordance with art. 1
+
+[^c-f0bedf0a25c4c2fd0b20c6c473403b2a]: Commencement: Sch. 1 para. 3 comes into force in accordance with art. 1
+
 [^f00042]: Footnote: S.I. [2001/497](https://www.legislation.gov.uk/uksi/2001/497); regulation 93 was inserted by S.I. [2002/1872](https://www.legislation.gov.uk/uksi/2002/1872), article 14.
+
+[^c-4835372cee0d815b94640b58c6496d3d]: Commencement: Sch. 1 para. 4 comes into force in accordance with art. 1

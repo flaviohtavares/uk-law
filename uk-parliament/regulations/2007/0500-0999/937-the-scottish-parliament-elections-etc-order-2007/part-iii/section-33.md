@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 33
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '33'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/33
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 33
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 33. Appointment of election agent
+## 33. Appointment of election agent[^c-e302a7e2528f8086f4b470389b7b3b54]
+
+*Extent: E+W+S+N.I.*
 
 (1) Not later than the latest time for delivery of nomination papers for candidature for a Scottish parliamentary election, a person shall be named by, or on behalf of–
 
@@ -48,3 +52,7 @@ but the appointment, whether the election agent appointed be a candidate himself
 shall be of no effect under this article unless it is made and signed by that person or is accompanied by a written declaration of acceptance signed by him.
 
 (8) Upon the name and address of an election agent being declared to the appropriate returning officer the appropriate returning officer shall forthwith give public notice of that name and address.
+
+## Annotations
+
+[^c-e302a7e2528f8086f4b470389b7b3b54]: Commencement: Art. 33 comes into force in accordance with art. 1

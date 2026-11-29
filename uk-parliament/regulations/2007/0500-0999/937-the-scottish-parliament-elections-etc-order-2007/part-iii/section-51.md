@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 51
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '51'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/51
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 51
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 51. Penalty for sitting or voting where no return and declaration is transmitted
+## 51. Penalty for sitting or voting where no return and declaration is transmitted[^c-1d5fa42306fe613e1a5dc503dafc64ed]
+
+*Extent: E+W+S+N.I.*
 
 (1) If–
 
@@ -28,3 +32,7 @@ are not delivered before the expiry of the time limited for the purpose the cand
 - (iii) the date of the allowance of an authorised excuse for the failure to deliver the return and declaration,
 
 and if he sits or votes in contravention of this article he shall forfeit £100 for every day on which he so sits or votes.
+
+## Annotations
+
+[^c-1d5fa42306fe613e1a5dc503dafc64ed]: Commencement: Art. 51 comes into force in accordance with art. 1

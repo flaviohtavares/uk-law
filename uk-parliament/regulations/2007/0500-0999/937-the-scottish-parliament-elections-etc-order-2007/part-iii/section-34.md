@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 34
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '34'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/34
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 34
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 34. Nomination of sub agent
+## 34. Nomination of sub agent[^c-2abc582e9bfe84d62746ab84c7285f6d]
+
+*Extent: E+W+S+N.I.*
 
 (1) An election agent of a candidate for return as a constituency member may appoint to act in any part of the constituency one, but not more than one, deputy election agent.
 
@@ -38,3 +42,7 @@ summary: ''
 and in the event of the revocation of the appointment or of the death of a sub agent another sub agent may be appointed, and his name and address shall be forthwith declared in writing by the election agent to the appropriate returning officer, who shall forthwith give public notice of the name and address so declared.
 
 (7) The declaration to be made to the appropriate returning officer, and such notice to be given by him, under paragraph (5) or (6) shall specify the part of the constituency or, as the case may be, region within which any sub agent is appointed to act.
+
+## Annotations
+
+[^c-2abc582e9bfe84d62746ab84c7285f6d]: Commencement: Art. 34 comes into force in accordance with art. 1

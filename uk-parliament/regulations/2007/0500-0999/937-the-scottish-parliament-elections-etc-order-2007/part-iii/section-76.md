@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 76
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '76'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/76
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 76
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 76. Bribery
+## 76. Bribery[^c-c9e2c319e7f9a67d2ac54285e1593329]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person shall be guilty of a corrupt practice if he is guilty of bribery.
 
@@ -40,3 +44,7 @@ or if upon or in consequence of any such gift or procurement as mentioned above 
 (7) A person shall be guilty of bribery if after a Scottish parliamentary election he directly or indirectly by himself or by any other person on his behalf receives any money or valuable consideration on account of any person having voted or refrained from voting or having induced any other person to vote or refrain from voting.
 
 (8) In this article the expression “voter” includes any person who has or claims to have a right to vote.
+
+## Annotations
+
+[^c-c9e2c319e7f9a67d2ac54285e1593329]: Commencement: Art. 76 comes into force in accordance with art. 1

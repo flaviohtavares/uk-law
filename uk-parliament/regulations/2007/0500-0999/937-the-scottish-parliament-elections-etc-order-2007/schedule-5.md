@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 5
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: schedule-5
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 5 — COMBINATION OF POLLS
+
+*Extent: E+W+S+N.I.*
 
 Article 14(5)
 
@@ -194,7 +198,7 @@ Local elections rules: declaration by the companion of a voter with disabilities
 
 ### PART I — GENERAL
 
-#### 1. Returning officers and polling stations
+#### 1. Returning officers and polling stations[^c-c6cdbcf4c14a4f2c5a9934fda9945229]
 
 (1) Where the polls at a Scottish parliamentary general election and an ordinary local government election are taken together under article 14(1)–
 
@@ -206,7 +210,7 @@ Local elections rules: declaration by the companion of a voter with disabilities
 - (a) the returning officers for those elections shall decide which returning officer shall discharge in the area in which the polls are combined (“the combined area”) those functions of the other which are specified in paragraph 2; and
 - (b) the only polling stations which shall be used in the combined area at such elections are the polling stations used at the election for which the returning officer who discharges the functions referred to above acts as returning officer.
 
-#### 2. Functions at combined polls
+#### 2. Functions at combined polls[^c-9b879f011051b33c8986df94db08cb5c]
 
 (1) The functions referred to in paragraph 1 are the functions conferred or imposed–
 
@@ -227,7 +231,7 @@ and, where the proceedings on the issue and receipt of postal ballot papers at t
 - (h) rule 42(2)(b) (authorisation to order removal from polling station); and
 - (i) in rule 55 paragraph (1) (the count) (as substituted by paragraph 18 of this Schedule) and paragraph (5).
 
-#### 3. Modification of provisions about expenses in this Order and the 1983 Act
+#### 3. Modification of provisions about expenses in this Order and the 1983 Act[^c-3f4210ce4dd566bfa96d38d5a7344d12]
 
 (1) Where those functions of a returning officer at an election which are specified in paragraph 2 are discharged by the returning officer at another election under paragraph 1, references to the returning officer or his charges or expenditure–
 
@@ -243,11 +247,11 @@ shall, to the extent that such functions are so discharged, be construed as refe
 
 ### PART II — MODIFICATIONS OF THE SCOTTISH PARLIAMENTARY ELECTION RULES TO APPLY WHERE THE POLL AT A SCOTTISH PARLIAMENTARY ELECTION IS TAKEN TOGETHER WITH A POLL AT A LOCAL GOVERNMENT ELECTION UNDER ARTICLE 14(1) OR (2)
 
-#### 4. Modifications of the Scottish Parliamentary Election Rules: general provision
+#### 4. Modifications of the Scottish Parliamentary Election Rules: general provision[^c-478e6077fde57eb910c27263f98c83a8]
 
 Where the poll at a Scottish parliamentary election is taken with the poll at a local government election under article 14(1) or (2), the Scottish Parliamentary Election Rules shall have effect subject to the modifications set out in the remaining paragraphs of this Part.
 
-#### 5. Rule 28 (The ballot paper: regional candidates)
+#### 5. Rule 28 (The ballot paper: regional candidates)[^c-b4a9192f3b35385c60488c7269cfe258]
 
 After paragraph (6) of rule 28 there shall be added–
 
@@ -255,7 +259,7 @@ After paragraph (6) of rule 28 there shall be added–
 
 .
 
-#### 6. Rule 33 (notice of poll)
+#### 6. Rule 33 (notice of poll)[^c-080b2e9d7cd68c44ffcac2e2ada28684]
 
 At the end of rule 33 there shall be added–
 
@@ -267,7 +271,7 @@ At the end of rule 33 there shall be added–
 
 .
 
-#### 7. Rule 37 (issue of official poll cards)
+#### 7. Rule 37 (issue of official poll cards)[^c-67664ff2fb682685f097865eb48882db]
 
 At the end of rule 37 there shall be added–
 
@@ -275,7 +279,7 @@ At the end of rule 37 there shall be added–
 
 .
 
-#### 8. Rule 38 (equipment of polling stations)
+#### 8. Rule 38 (equipment of polling stations)[^c-cfbd2c01b3d13e255be4a95c80ed04dc]
 
 After paragraph (1) of rule 38 there shall be added–
 
@@ -283,7 +287,7 @@ After paragraph (1) of rule 38 there shall be added–
 
 .
 
-#### 9. Rule 39 (appointment of polling and counting agents)
+#### 9. Rule 39 (appointment of polling and counting agents)[^c-b91daad71c9d943a1eb02266117a28b9]
 
 At the end of paragraph (4) of rule 39 there shall be added–
 
@@ -291,13 +295,13 @@ At the end of paragraph (4) of rule 39 there shall be added–
 
 .
 
-#### 10. Rule 44 (questions to be put to voters)
+#### 10. Rule 44 (questions to be put to voters)[^c-d73d048c753e74bae6607c4cfdda757d]
 
 (1) In paragraph (1) of rule 44, in questions 1(b), 2(b) and 4 before “election” there shall be inserted “Scottish parliamentary”.
 
 (2) In paragraph (1) of rule 44, in question 3(b) after “elsewhere” there shall be inserted “at this Scottish parliamentary election”.
 
-#### 11. Rule 46 (voting procedure)
+#### 11. Rule 46 (voting procedure)[^c-492783d1accc927d8654bcdb24e5faff]
 
 At the end of rule 46 there shall be added–
 
@@ -305,7 +309,7 @@ At the end of rule 46 there shall be added–
 
 .
 
-#### 12. Rule 47 (votes marked by presiding officer)
+#### 12. Rule 47 (votes marked by presiding officer)[^c-730b288c6e5771de97b6966e9f609bb4]
 
 At the end of rule 47 there shall be added–
 
@@ -313,7 +317,7 @@ At the end of rule 47 there shall be added–
 
 .
 
-#### 13. Rule 48 (voting by persons with disabilities)
+#### 13. Rule 48 (voting by persons with disabilities)[^c-ffa32fea653287431901b6c235e56d7a]
 
 At the end of rule 48 there shall be added–
 
@@ -321,7 +325,7 @@ At the end of rule 48 there shall be added–
 
 .
 
-#### 14. Rule 49 (tendered ballot papers)
+#### 14. Rule 49 (tendered ballot papers)[^c-fab60652a680658888b24a57bac2afdd]
 
 At the end of rule 49 there shall be added–
 
@@ -329,7 +333,7 @@ At the end of rule 49 there shall be added–
 
 .
 
-#### 15. Rule 52 (adjournment of poll in case of riot)
+#### 15. Rule 52 (adjournment of poll in case of riot)[^c-24685850d38b84583034e25c06c5aca4]
 
 In rule 52(1) for the words “constituency returning officer” there shall be substituted–
 
@@ -337,7 +341,7 @@ In rule 52(1) for the words “constituency returning officer” there shall be 
 
 .
 
-#### 16. Rule 53 (procedure on close of poll)
+#### 16. Rule 53 (procedure on close of poll)[^c-a69d1567180460d26de647fb41bbf858]
 
 After rule 53(1) there shall be added–
 
@@ -347,7 +351,7 @@ After rule 53(1) there shall be added–
 
 .
 
-#### 17. Rule 54 (attendance at counting of votes)
+#### 17. Rule 54 (attendance at counting of votes)[^c-65a7333b82592e5e19cbda49382e2827]
 
 (1) For paragraph (1) of rule 54 there shall be substituted the following paragraphs:–
 
@@ -375,7 +379,7 @@ After rule 53(1) there shall be added–
 
 .
 
-#### 18. Rule 55 (the count)
+#### 18. Rule 55 (the count)[^c-c3359b75d0240cce29cfad57efe864fe]
 
 For rule 55(1) there shall be substituted–
 
@@ -403,7 +407,7 @@ For rule 55(1) there shall be substituted–
 
 .
 
-#### 19. Rule 69 (delivery of documents to the sheriff clerk)
+#### 19. Rule 69 (delivery of documents to the sheriff clerk)[^c-343c63846a7002a65a9c0300ece26296]
 
 At the end of rule 69(1) there shall be added–
 
@@ -411,7 +415,7 @@ At the end of rule 69(1) there shall be added–
 
 .
 
-#### 20. Rule 72 (countermand or abandonment of poll etc. on death of candidate)
+#### 20. Rule 72 (countermand or abandonment of poll etc. on death of candidate)[^c-ea89fac5162a3f316ad3e37bc9f9180c]
 
 (1) At the end of paragraph (1) of rule 72 there shall be added–
 
@@ -428,7 +432,7 @@ At the end of rule 69(1) there shall be added–
 
 .
 
-#### 21. Form of directions for the guidance of the voters in voting in Schedule 5
+#### 21. Form of directions for the guidance of the voters in voting in Schedule 5[^c-eac8b245e8d660927b871a4421399aa7]
 
 (1) In rule 38, for the notice provided by paragraph (13) there shall be substituted the notice at form O3 in the Appendix of Forms, and paragraphs (14) and (15) shall be omitted.
 
@@ -436,13 +440,13 @@ At the end of rule 69(1) there shall be added–
 
 ### PART III — MODIFICATIONS OF THE SCOTTISH LOCAL GOVERNMENT ELECTIONS RULES 2007 TO APPLY WHERE THE POLL AT A LOCAL GOVERNMENT ELECTION IS TAKEN TOGETHER WITH A POLL AT A SCOTTISH PARLIAMENTARY ELECTION UNDER ARTICLE 14(1) OR (2)
 
-#### 22. Modifications of the local elections rules: general provision
+#### 22. Modifications of the local elections rules: general provision[^c-668cbd240241e732e175b62f9a5f3e68]
 
 (1) Where the poll at a local government election is taken together with the poll at a Scottish parliamentary election under article 14(1) or (2), Schedule 1 to the Scottish Local Government Elections Order 2007[^f00069] shall have effect subject to the modifications set out in the remaining paragraphs of this Part.
 
 (2) In this Part the rules referred to in sub-paragraph (1) are referred to as “the local elections rules”.
 
-#### 23. Rule 14 of the local elections rules (the ballot papers)
+#### 23. Rule 14 of the local elections rules (the ballot papers)[^c-24ad405d1058910cc080dc861397b361]
 
 (1) At the end of rule 14(2) of the local elections rules there shall be added–
 
@@ -456,7 +460,7 @@ At the end of rule 69(1) there shall be added–
 
 .
 
-#### 24. Rule 19 of the local elections rules (notice of poll)
+#### 24. Rule 19 of the local elections rules (notice of poll)[^c-279925452991986f3b300c9f97a76355]
 
 At the end of rule 19 of the local elections rules there shall be added–
 
@@ -468,7 +472,7 @@ At the end of rule 19 of the local elections rules there shall be added–
 
 .
 
-#### 25. Rule 23 of the local elections rules (issue of official poll cards and notifications)
+#### 25. Rule 23 of the local elections rules (issue of official poll cards and notifications)[^c-fcf1a2e2904cd8142ea3a82413f8cebf]
 
 At the end of rule 23 of the local elections rules there shall be added–
 
@@ -476,7 +480,7 @@ At the end of rule 23 of the local elections rules there shall be added–
 
 .
 
-#### 26. Rule 24 of the local elections rules (equipment of polling stations)
+#### 26. Rule 24 of the local elections rules (equipment of polling stations)[^c-a1752371b1f89eb4f7906b129ee76773]
 
 (1) After paragraph (1) of rule 24 of the local elections rules there shall be added–
 
@@ -494,7 +498,7 @@ At the end of rule 23 of the local elections rules there shall be added–
 
 .
 
-#### 27. Rule 25 of the local elections rules (appointment of polling and counting agents)
+#### 27. Rule 25 of the local elections rules (appointment of polling and counting agents)[^c-7dd3590d906c5df63202850c43394f67]
 
 At the end of rule 25(3) of the local elections rules there shall be added–
 
@@ -502,13 +506,13 @@ At the end of rule 25(3) of the local elections rules there shall be added–
 
 .
 
-#### 28. Rule 30 of the local elections rules (questions to be put to voters)
+#### 28. Rule 30 of the local elections rules (questions to be put to voters)[^c-aa6739aee7966a1933451b38b7d4edff]
 
 (1) In paragraph (3) of rule 30 of the local elections rules, in questions 1(b), 2(b) and 4 after the words “this election” there shall be added “for this local government area”.
 
 (2) In paragraph (3) of rule 30 of the local elections rules, in question 3(b) after “elsewhere” there shall be inserted “at the election for this local government area”.
 
-#### 29. Rule 32 of the local elections rules (voting procedure)
+#### 29. Rule 32 of the local elections rules (voting procedure)[^c-c30f4f50900c8bf70c3e9211eebea22f]
 
 At the end of rule 32 of the local elections rules there shall be added–
 
@@ -516,7 +520,7 @@ At the end of rule 32 of the local elections rules there shall be added–
 
 .
 
-#### 30. Rule 33 of the local elections rules (votes marked by presiding officer)
+#### 30. Rule 33 of the local elections rules (votes marked by presiding officer)[^c-6318b5ce70be4bfb41a29e0db08ea03f]
 
 At the end of rule 33(2) of the local elections rules there shall be added–
 
@@ -524,7 +528,7 @@ At the end of rule 33(2) of the local elections rules there shall be added–
 
 .
 
-#### 31. Rule 34 of the local elections rules (voting by persons with disabilities)
+#### 31. Rule 34 of the local elections rules (voting by persons with disabilities)[^c-efb910d5a599bb1c3592acf32f731188]
 
 At the end of rule 34(4) of the local elections rules there shall be added–
 
@@ -532,7 +536,7 @@ At the end of rule 34(4) of the local elections rules there shall be added–
 
 .
 
-#### 32. Rule 35 of the local elections rules (tendered ballot papers)
+#### 32. Rule 35 of the local elections rules (tendered ballot papers)[^c-4dc6ca3ded76cbb5819dcb90bef8062b]
 
 At the end of rule 35(8) of the local election rules there shall be added–
 
@@ -540,11 +544,11 @@ At the end of rule 35(8) of the local election rules there shall be added–
 
 .
 
-#### 33. Rule 38 of the local elections rules (adjournment of poll in case of riot)
+#### 33. Rule 38 of the local elections rules (adjournment of poll in case of riot)[^c-0fc012d165045fdc58eabb0d0a7f1842]
 
 At the end of paragraph (1) of rule 38 of the local elections rules there shall be inserted the words “who discharges the functions specified in paragraph 2 of Schedule 5 to the Scottish Parliament (Elections etc.) Order 2007.”.
 
-#### 34. Rule 39 of the local elections rules (procedure on close of poll)
+#### 34. Rule 39 of the local elections rules (procedure on close of poll)[^c-0e64179321cd9470eccced812849b792]
 
 After rule 39(1) of the local elections rules there shall be added–
 
@@ -554,7 +558,7 @@ After rule 39(1) of the local elections rules there shall be added–
 
 .
 
-#### 35. Rule 40 of the local elections rules (attendance at counting of votes)
+#### 35. Rule 40 of the local elections rules (attendance at counting of votes)[^c-ccda8d19f6b426f2291d0981e53b4885]
 
 (1) For rule 40(1) of the local elections rules there shall be substituted–
 
@@ -568,7 +572,7 @@ After rule 39(1) of the local elections rules there shall be added–
 
 (3) In paragraph (3) of rule 40 before the words “counting of the votes” in the first place where they occur, there shall be inserted the words “proceedings under rule 42(1) (as so substituted) or the,” and before the words “the efficient” there shall be inserted the words “the efficient separating of the ballot papers or, as the case may be,”.
 
-#### 36. Rule 42 of the local elections rules (the count)
+#### 36. Rule 42 of the local elections rules (the count)[^c-fbf94f75845cb1d2f15dc35077303d8d]
 
 (1) For paragraph (1) of rule 42 of the local elections rules there shall be substituted the following paragraphs–
 
@@ -597,7 +601,7 @@ After rule 39(1) of the local elections rules there shall be added–
 
 .
 
-#### 37. Rule 57 of the local elections rules (delivery of documents)
+#### 37. Rule 57 of the local elections rules (delivery of documents)[^c-dba7c58b03638fffdab3ed6de895a94a]
 
 At the end of rule 57 of the local elections rules there shall be added–
 
@@ -605,7 +609,7 @@ At the end of rule 57 of the local elections rules there shall be added–
 
 .
 
-#### 38. Rule 60 of local elections rules (countermand or abandonment of poll on death of candidate)
+#### 38. Rule 60 of local elections rules (countermand or abandonment of poll on death of candidate)[^c-331baf76ef429781def45625c176f89f]
 
 (1) At the end of rule 60(1) of the local elections rules there shall be added–
 
@@ -622,20 +626,100 @@ At the end of rule 57 of the local elections rules there shall be added–
 
 .
 
-#### 39. Local elections rules: postal voting statement
+#### 39. Local elections rules: postal voting statement[^c-0a7a8fc703d50f14b6830b4a42e8ff3e]
 
 In Part VI of Schedule 1 to the local elections rules (forms for use at Scottish local government elections), for Form 8 (form of postal voting statement) there shall be substituted form U or, as the case may be, form Y set out in the Appendix (which may be used with such variations as the circumstances may require).
 
-#### 40. Local elections rules: declaration by the companion of a voter with disabilities
+#### 40. Local elections rules: declaration by the companion of a voter with disabilities[^c-83ae3b3383804486c54c89d192246fa8]
 
 In Part VI of Schedule 1 to the local elections rules (forms for use at Scottish local government elections), in Form 15 (form of declaration by the companion of a voter with disabilities), after “this election” wherever occurring add “and the election now being held in this Scottish parliamentary constituency”.
 
 ## Annotations
 
+[^c-c6cdbcf4c14a4f2c5a9934fda9945229]: Commencement: Sch. 5 para. 1 comes into force in accordance with art. 1
+
+[^c-9b879f011051b33c8986df94db08cb5c]: Commencement: Sch. 5 para. 2 comes into force in accordance with art. 1
+
 [^f00066]: Footnote: [2004 asp 9](https://www.legislation.gov.uk/asp/2004/9). Section 3 was amended by section 34(6) of the [Local Electoral Administration and Registration Services (Scotland) Act 2006, asp 14](https://www.legislation.gov.uk/asp/2006/14). The current rules are the Scottish Local Government Elections Rules 2007, comprising Schedule 1 of the Scottish Local Government Elections Order 2007 ([S.S.I. 2007/42](https://www.legislation.gov.uk/ssi/2007/42)).
 
 [^f00067]: Footnote: S.I. [2001/497](https://www.legislation.gov.uk/uksi/2001/497) as amended by S.I. [2002/1872](https://www.legislation.gov.uk/uksi/2002/1872), regulations 11 to 13 and S.I. [2006/834](https://www.legislation.gov.uk/uksi/2006/834), regulations 8 to 11.
 
+[^c-3f4210ce4dd566bfa96d38d5a7344d12]: Commencement: Sch. 5 para. 3 comes into force in accordance with art. 1
+
 [^f00068]: Footnote: Section 29 was amended by the Representation of the People Act 1991 (C.11), section 1, and the 2006 Act, section 68. It is also amended by the 2000 Political Parties Act, Schedule 21, paragraph 6(3) and the 2006 Act, Schedule 1, paragraph 107(2); these amendments are not yet in force.
 
+[^c-478e6077fde57eb910c27263f98c83a8]: Commencement: Sch. 5 para. 4 comes into force in accordance with art. 1
+
+[^c-b4a9192f3b35385c60488c7269cfe258]: Commencement: Sch. 5 para. 5 comes into force in accordance with art. 1
+
+[^c-080b2e9d7cd68c44ffcac2e2ada28684]: Commencement: Sch. 5 para. 6 comes into force in accordance with art. 1
+
+[^c-67664ff2fb682685f097865eb48882db]: Commencement: Sch. 5 para. 7 comes into force in accordance with art. 1
+
+[^c-cfbd2c01b3d13e255be4a95c80ed04dc]: Commencement: Sch. 5 para. 8 comes into force in accordance with art. 1
+
+[^c-b91daad71c9d943a1eb02266117a28b9]: Commencement: Sch. 5 para. 9 comes into force in accordance with art. 1
+
+[^c-d73d048c753e74bae6607c4cfdda757d]: Commencement: Sch. 5 para. 10 comes into force in accordance with art. 1
+
+[^c-492783d1accc927d8654bcdb24e5faff]: Commencement: Sch. 5 para. 11 comes into force in accordance with art. 1
+
+[^c-730b288c6e5771de97b6966e9f609bb4]: Commencement: Sch. 5 para. 12 comes into force in accordance with art. 1
+
+[^c-ffa32fea653287431901b6c235e56d7a]: Commencement: Sch. 5 para. 13 comes into force in accordance with art. 1
+
+[^c-fab60652a680658888b24a57bac2afdd]: Commencement: Sch. 5 para. 14 comes into force in accordance with art. 1
+
+[^c-24685850d38b84583034e25c06c5aca4]: Commencement: Sch. 5 para. 15 comes into force in accordance with art. 1
+
+[^c-a69d1567180460d26de647fb41bbf858]: Commencement: Sch. 5 para. 16 comes into force in accordance with art. 1
+
+[^c-65a7333b82592e5e19cbda49382e2827]: Commencement: Sch. 5 para. 17 comes into force in accordance with art. 1
+
+[^c-c3359b75d0240cce29cfad57efe864fe]: Commencement: Sch. 5 para. 18 comes into force in accordance with art. 1
+
+[^c-343c63846a7002a65a9c0300ece26296]: Commencement: Sch. 5 para. 19 comes into force in accordance with art. 1
+
+[^c-ea89fac5162a3f316ad3e37bc9f9180c]: Commencement: Sch. 5 para. 20 comes into force in accordance with art. 1
+
+[^c-eac8b245e8d660927b871a4421399aa7]: Commencement: Sch. 5 para. 21 comes into force in accordance with art. 1
+
+[^c-668cbd240241e732e175b62f9a5f3e68]: Commencement: Sch. 5 para. 22 comes into force in accordance with art. 1
+
 [^f00069]: Footnote: [S.S.I. 2007/42](https://www.legislation.gov.uk/ssi/2007/42).
+
+[^c-24ad405d1058910cc080dc861397b361]: Commencement: Sch. 5 para. 23 comes into force in accordance with art. 1
+
+[^c-279925452991986f3b300c9f97a76355]: Commencement: Sch. 5 para. 24 comes into force in accordance with art. 1
+
+[^c-fcf1a2e2904cd8142ea3a82413f8cebf]: Commencement: Sch. 5 para. 25 comes into force in accordance with art. 1
+
+[^c-a1752371b1f89eb4f7906b129ee76773]: Commencement: Sch. 5 para. 26 comes into force in accordance with art. 1
+
+[^c-7dd3590d906c5df63202850c43394f67]: Commencement: Sch. 5 para. 27 comes into force in accordance with art. 1
+
+[^c-aa6739aee7966a1933451b38b7d4edff]: Commencement: Sch. 5 para. 28 comes into force in accordance with art. 1
+
+[^c-c30f4f50900c8bf70c3e9211eebea22f]: Commencement: Sch. 5 para. 29 comes into force in accordance with art. 1
+
+[^c-6318b5ce70be4bfb41a29e0db08ea03f]: Commencement: Sch. 5 para. 30 comes into force in accordance with art. 1
+
+[^c-efb910d5a599bb1c3592acf32f731188]: Commencement: Sch. 5 para. 31 comes into force in accordance with art. 1
+
+[^c-4dc6ca3ded76cbb5819dcb90bef8062b]: Commencement: Sch. 5 para. 32 comes into force in accordance with art. 1
+
+[^c-0fc012d165045fdc58eabb0d0a7f1842]: Commencement: Sch. 5 para. 33 comes into force in accordance with art. 1
+
+[^c-0e64179321cd9470eccced812849b792]: Commencement: Sch. 5 para. 34 comes into force in accordance with art. 1
+
+[^c-ccda8d19f6b426f2291d0981e53b4885]: Commencement: Sch. 5 para. 35 comes into force in accordance with art. 1
+
+[^c-fbf94f75845cb1d2f15dc35077303d8d]: Commencement: Sch. 5 para. 36 comes into force in accordance with art. 1
+
+[^c-dba7c58b03638fffdab3ed6de895a94a]: Commencement: Sch. 5 para. 37 comes into force in accordance with art. 1
+
+[^c-331baf76ef429781def45625c176f89f]: Commencement: Sch. 5 para. 38 comes into force in accordance with art. 1
+
+[^c-0a7a8fc703d50f14b6830b4a42e8ff3e]: Commencement: Sch. 5 para. 39 comes into force in accordance with art. 1
+
+[^c-83ae3b3383804486c54c89d192246fa8]: Commencement: Sch. 5 para. 40 comes into force in accordance with art. 1

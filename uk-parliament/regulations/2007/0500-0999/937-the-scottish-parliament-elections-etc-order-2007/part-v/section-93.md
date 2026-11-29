@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 93
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '93'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/93
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 93
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 93. Correction of procedural errors
+## 93. Correction of procedural errors[^c-5375ecd8cea5b1c7fbd155fab62c64af]
+
+*Extent: E+W+S+N.I.*
 
 (1) A constituency or regional returning officer may take such steps as he thinks appropriate to remedy any act or omission on his part, or on the part of a relevant person, which–
 
@@ -34,3 +38,7 @@ summary: ''
 - (d) a deputy of any person mentioned in sub paragraphs (a) to (c) or a person appointed to assist, or in the course of his employment assisting, such a person in connection with any function he has in relation to the Scottish parliamentary election.
 
 (4) Where a constituency or regional returning officer is guilty of an act or omission in breach of his official duty, but remedies that act or omission in full by taking steps under paragraph (1), he shall not be guilty of any offence under paragraph (1) of Article 29, but this paragraph shall not affect any conviction which takes place, or any penalty which is imposed, before the date on which the act or omission is remedied in full.
+
+## Annotations
+
+[^c-5375ecd8cea5b1c7fbd155fab62c64af]: Commencement: Art. 93 comes into force in accordance with art. 1

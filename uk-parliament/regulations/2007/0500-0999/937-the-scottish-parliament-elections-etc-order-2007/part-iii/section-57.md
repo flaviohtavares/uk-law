@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 57
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '57'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 57
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 57. Meaning of Election Expenses
+## 57. Meaning of Election Expenses[^c-210db9cbf3fc510a804ece85c7b8310b]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this part of this Order “election expenses” in relation to a candidate at an election means (subject to paragraph (2) and article 59) any expenses incurred at any time in respect of any matter specified in paragraph (1) of article 58 which is used for the purposes of the candidate’s election after the date when he becomes a candidate at the election.
 
@@ -33,3 +37,7 @@ summary: ''
 - (ii) which by virtue of that paragraph fall to be regarded as election expenses.
 
 (6) In this Order any reference (in whatever terms) to promoting or procuring a candidate’s election at an election includes doing so by prejudicing the electoral prospects of another candidate at the election.
+
+## Annotations
+
+[^c-210db9cbf3fc510a804ece85c7b8310b]: Commencement: Art. 57 comes into force in accordance with art. 1

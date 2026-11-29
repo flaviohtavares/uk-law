@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 42
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '42'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/42
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 42
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 42. Limitation of election expenses: candidates
+## 42. Limitation of election expenses: candidates[^c-c79a7799614d8a228995d5c579607800]
+
+*Extent: E+W+S+N.I.*
 
 (1) The election expenses incurred by or on behalf of–
 
@@ -54,5 +58,7 @@ shall be guilty of an illegal practice.
 (9) In paragraphs (2) and (3) a parliamentary constituency means a parliamentary constituency (except the constituency of Orkney and Shetland) provided for by Article 2 of and the Schedule to the Parliamentary Constituencies (Scotland) Order 1995[^f00026].
 
 ## Annotations
+
+[^c-c79a7799614d8a228995d5c579607800]: Commencement: Art. 42 comes into force in accordance with art. 1
 
 [^f00026]: Footnote: S.I. [1995/1037](https://www.legislation.gov.uk/uksi/1995/1037).

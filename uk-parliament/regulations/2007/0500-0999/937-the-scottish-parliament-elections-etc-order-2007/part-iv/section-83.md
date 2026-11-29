@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 83
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '83'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/83
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 83
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 83. Application of certain provisions for Scottish parliamentary elections
+## 83. Application of certain provisions for Scottish parliamentary elections[^c-873d23bb02cdf8e6fc974825388f841f]
+
+*Extent: E+W+S+N.I.*
 
 (1) The provisions of the 1983 Act which are specified in the left hand column of Part I of Schedule 6 shall apply–
 
@@ -53,3 +57,7 @@ for the purposes of a Scottish parliamentary election but only in relation to th
 - (k) any reference to a return in the context of a return to the writ of election (and the return to Parliament) shall be construed as a reference to the declaration of the result by the returning officer under rule 62 or, as the case may be, rule 66 of the Scottish Parliamentary Election Rules;
 - (l) any reference to an enactment or instrument made under an enactment shall be construed as a reference to that enactment or instrument as applied by this Part of this Order; and
 - (m) any references to an offence under the 1983 Act or to a practice, payment, employment or hiring made corrupt or illegal by any provision of that Act shall be construed, subject to any necessary modifications, as a reference to the offence under, or practice, payment, employment or hiring made illegal by, the corresponding provision of this Order.
+
+## Annotations
+
+[^c-873d23bb02cdf8e6fc974825388f841f]: Commencement: Art. 83 comes into force in accordance with art. 1

@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 7
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '7'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 7. Rules for Scottish parliamentary elections
+## 7. Rules for Scottish parliamentary elections[^c-710dee7c6d0977d02e3b60734b0853c1]
+
+*Extent: E+W+S+N.I.*
 
 (1) The proceedings at Scottish parliamentary elections (including the return of members) shall be conducted in accordance with the Scottish Parliamentary Election Rules.
 
@@ -26,3 +30,7 @@ summary: ''
 - (b) the act or omission did not affect the result.
 
 (4) Schedule 2 (Scottish Parliamentary Election Rules) has effect.
+
+## Annotations
+
+[^c-710dee7c6d0977d02e3b60734b0853c1]: Commencement: Art. 7 comes into force in accordance with art. 1

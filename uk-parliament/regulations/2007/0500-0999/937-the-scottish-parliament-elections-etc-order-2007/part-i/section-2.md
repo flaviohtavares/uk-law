@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 2
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '2'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 2. Revocations
+## 2. Revocations[^c-b937c0936f4f8a58a8e37e6d77aacd45]
+
+*Extent: E+W+S+N.I.*
 
 The following Orders and Regulations are hereby revoked:–
 
@@ -25,6 +29,8 @@ The following Orders and Regulations are hereby revoked:–
 as from the coming into force of this Order.
 
 ## Annotations
+
+[^c-b937c0936f4f8a58a8e37e6d77aacd45]: Commencement: Art. 2 comes into force in accordance with art. 1
 
 [^f00003]: Footnote: S.I. [2002/2779](https://www.legislation.gov.uk/uksi/2002/2779).
 

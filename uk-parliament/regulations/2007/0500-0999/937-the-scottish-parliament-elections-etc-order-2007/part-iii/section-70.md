@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 70
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '70'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/70
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 70
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 70. False statements as to candidates
+## 70. False statements as to candidates[^c-b1a690fd83572b43eacf97d98ccb4552]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person who, or any director of any body or association corporate which–
 
@@ -38,3 +42,7 @@ makes or publishes any false statement of fact in relation to the personal chara
 (5) Any person who, before or during a Scottish parliamentary election, knowingly publishes a false statement of a withdrawal of candidature at the election for the purpose of promoting or procuring a particular result at that election shall be guilty of an illegal practice.
 
 (6) A candidate shall not be liable, nor shall his election be avoided, for any illegal practice under paragraph (5) committed by his agent (or in the case of a candidate included in a party’s regional list, the agent of that party) other than the election agent for that candidate, or as the case may be, party.
+
+## Annotations
+
+[^c-b1a690fd83572b43eacf97d98ccb4552]: Commencement: Art. 70 comes into force in accordance with art. 1

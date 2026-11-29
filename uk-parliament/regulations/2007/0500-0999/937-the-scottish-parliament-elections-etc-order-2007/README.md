@@ -3,15 +3,15 @@ title: The Scottish Parliament (Elections etc.) Order 2007
 id: uksi/2007/937
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-14'
-text_date: null
-extent: null
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/937/pdfs/uksiem_20070937_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/937/pdfs/uksi_20070937_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/937/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/937/data.pdf
 pending_changes: 151
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 937 (S. 3)
 
@@ -48,11 +52,15 @@ Accordingly the Secretary of State for Scotland makes the following Order:
 
 ### PART I — GENERAL
 
+*Extent: E+W+S+N.I.*
+
 - [Section 1 — Citation and commencement](part-i/section-1.md)
 - [Section 2 — Revocations](part-i/section-2.md)
 - [Section 3 — Interpretation](part-i/section-3.md)
 
 ### PART II — THE FRANCHISE AND ITS EXERCISE
+
+*Extent: E+W+S+N.I.*
 
 - [Section 4 — Registers of electors etc](part-ii/section-4.md)
 - [Section 5 — Registration appeals](part-ii/section-5.md)
@@ -85,6 +93,8 @@ Accordingly the Secretary of State for Scotland makes the following Order:
 - [Section 32 — Requirement of secrecy](part-ii/section-32.md)
 
 ### PART III — THE ELECTION CAMPAIGN
+
+*Extent: E+W+S+N.I.*
 
 - [Section 33 — Appointment of election agent](part-iii/section-33.md)
 - [Section 34 — Nomination of sub agent](part-iii/section-34.md)
@@ -139,9 +149,13 @@ Accordingly the Secretary of State for Scotland makes the following Order:
 
 ### PART IV — LEGAL PROCEEDINGS
 
+*Extent: E+W+S+N.I.*
+
 - [Section 83 — Application of certain provisions for Scottish parliamentary elections](part-iv/section-83.md)
 
 ### PART V — MISCELLANEOUS AND SUPPLEMENTAL
+
+*Extent: E+W+S+N.I.*
 
 - [Section 84 — Vacancies: constituency seats](part-v/section-84.md)
 - [Section 85 — Vacancies: regional member seats](part-v/section-85.md)
@@ -164,6 +178,8 @@ Accordingly the Secretary of State for Scotland makes the following Order:
 - [SCHEDULE 6](schedule-6.md)
 - [SCHEDULE 7](schedule-7.md)
 
+*Extent: E+W+S+N.I.*
+
 DOUGLAS ALEXANDER
 
 One of Her Majesty’s Principal Secretaries of State Scotland Office
@@ -173,6 +189,8 @@ Dover House,
 London
 
 14th March 2007
+
+*Extent: E+W+S+N.I.*
 
 APPENDIX OF FORMS
 
@@ -320,6 +338,8 @@ ARRANGEMENT OF FORMS
 ## FORM Z
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/937/images/uksi_20070937_en_047) [image: see source](https://www.legislation.gov.uk/uksi/2007/937/images/uksi_20070937_en_048)
+
+*Extent: E+W+S+N.I.*
 
 (This note is not part of the Order)
 

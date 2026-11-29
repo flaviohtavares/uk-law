@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 66
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '66'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/66
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 66
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 66. Schools and rooms for Scottish parliamentary election meetings: candidates for return as regional members
+## 66. Schools and rooms for Scottish parliamentary election meetings: candidates for return as regional members[^c-882f697bd0b204963b437a782fa6e63e]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to the provisions of this article–
 
@@ -40,3 +44,7 @@ to the use of the rooms described in paragraphs (2) and (3), free of charge, at 
 
 - (a) the expression “meeting room” means any room which it is the practice to let for public meetings; and
 - (b) the expression “room” includes a hall, gallery or gymnasium.
+
+## Annotations
+
+[^c-882f697bd0b204963b437a782fa6e63e]: Commencement: Art. 66 comes into force in accordance with art. 1

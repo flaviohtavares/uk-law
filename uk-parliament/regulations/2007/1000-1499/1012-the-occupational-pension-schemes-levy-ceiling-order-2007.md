@@ -3,15 +3,15 @@ title: The Occupational Pension Schemes (Levy Ceiling) Order 2007
 id: uksi/2007/1012
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-23'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1012
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1012/pdfs/uksiem_20071012_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1012/pdfs/uksi_20071012_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1012/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1012/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Occupational Pension Schemes (Levy Ceiling) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1012
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2007 No. 1012
 
@@ -42,7 +46,7 @@ A draft of this instrument has been laid before Parliament in accordance with se
 
 Accordingly the Secretary of State for Work and Pensions makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-0378bf948f5f0c0cdb2bce73904915f5]
 
 (1) This Order may be cited as the Occupational Pension Schemes (Levy Ceiling) Order 2007.
 
@@ -51,11 +55,11 @@ Accordingly the Secretary of State for Work and Pensions makes the following Ord
 - (a) for the purposes of this article and article 2, on 31st March 2007; and
 - (b) for the purposes of article 3 on, 1st April 2007.
 
-## 2. The levy ceiling
+## 2. The levy ceiling[^c-b7d668f8ebdc17d5b20efc4861bc1ff9]
 
 For the purposes of section 177 of the Pensions Act 2004 (amounts to be raised by the pension protection levies), the levy ceiling for the financial year beginning on 1st April 2007 is £804,450,000.
 
-## 3. Revocation of the Occupational Pension Schemes (Levy Ceiling) Order 2006
+## 3. Revocation of the Occupational Pension Schemes (Levy Ceiling) Order 2006[^c-759a28577265dc5b571ebafed748eee0]
 
 The Occupational Pension Schemes (Levy Ceiling) Order 2006[^f00004] is revoked.
 
@@ -94,5 +98,11 @@ A Regulatory Impact Assessment of the impact on business, charities or the volun
 [^f00002]: Footnote: *See* regulation 3 of [S.I. 2006/2692](https://www.legislation.gov.uk/uksi/2006/2692) which provides that the review period is the period of 12 months ending with 31st July 2006.
 
 [^f00003]: Footnote: *See* [S.I. 2006/3105](https://www.legislation.gov.uk/uksi/2006/3105).
+
+[^c-0378bf948f5f0c0cdb2bce73904915f5]: Commencement: Art. 1 in force at 31.3.2007, see [art. 1(2)(a)](https://www.legislation.gov.uk/uksi/2007/1012/article/1/2/a)
+
+[^c-b7d668f8ebdc17d5b20efc4861bc1ff9]: Commencement: Art. 2 in force at 31.3.2007, see [art. 1(2)(a)](https://www.legislation.gov.uk/uksi/2007/1012/article/1/2/a)
+
+[^c-759a28577265dc5b571ebafed748eee0]: Commencement: Art. 3 in force at 1.4.2007, see [art. 1(2)(b)](https://www.legislation.gov.uk/uksi/2007/1012/article/1/2/b)
 
 [^f00004]: Footnote: [S.I. 2006/742](https://www.legislation.gov.uk/uksi/2006/742).

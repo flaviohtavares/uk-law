@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 36
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '36'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/36
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 36
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 36. Effect of default in election agent’s appointment
+## 36. Effect of default in election agent’s appointment[^c-c94d80c019d7276dd7dcbbe78f8ab117]
+
+*Extent: E+W+S+N.I.*
 
 (1) If no person’s name and address is given as required by article 33 as the election agent of–
 
@@ -50,3 +54,7 @@ at the latest time for delivery of notices of withdrawal of candidature–
 (7) Where an individual candidate for return as a regional member or a candidate on a registered party’s regional list is by virtue of this article to be treated as an election agent he shall be deemed to have his office at the address given in the statement of persons and parties standing nominated.
 
 (8) The appropriate returning officer, on being satisfied that a person is by virtue of this article to be treated as an election agent, shall forthwith proceed to give such like notice as if the name and address of the person and the address of his office had been duly given to him under article 33.
+
+## Annotations
+
+[^c-c94d80c019d7276dd7dcbbe78f8ab117]: Commencement: Art. 36 comes into force in accordance with art. 1

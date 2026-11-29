@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 52
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '52'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/52
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 52
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 52. Authorised excuses for failure as to return and declarations
+## 52. Authorised excuses for failure as to return and declarations[^c-433ac6b66b837afdad025dd97ee5a057]
+
+*Extent: E+W+S+N.I.*
 
 (1) A candidate, a party’s nominating officer or an election agent may apply for relief under this article to–
 
@@ -73,3 +77,7 @@ the court shall relieve the candidate from the consequences of the act or omissi
 (10) The jurisdiction vested by this article in the sheriff may be exercised other than in open court.
 
 (11) An appeal lies to the Court of Session from any order of the sheriff made by virtue of this article.
+
+## Annotations
+
+[^c-433ac6b66b837afdad025dd97ee5a057]: Commencement: Art. 52 comes into force in accordance with art. 1

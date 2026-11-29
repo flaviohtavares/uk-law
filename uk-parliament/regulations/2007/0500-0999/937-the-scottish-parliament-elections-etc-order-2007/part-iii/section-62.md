@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 62
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '62'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/62
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 62
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 62. Broadcasting from outside United Kingdom
+## 62. Broadcasting from outside United Kingdom[^c-1ce218b51ed9f43b9d2997dcb61486b6]
+
+*Extent: E+W+S+N.I.*
 
 (1) No person shall, with intent to influence persons to give or refrain from giving their votes at a Scottish parliamentary election, include, or aid, abet, counsel or procure the inclusion of, any matter relating to the election in any programme service (within the meaning of the Broadcasting Act 1990[^f00029]) provided from a place outside the United Kingdom otherwise than in pursuance of arrangements made with–
 
@@ -32,6 +36,8 @@ for the reception and re transmission of that matter by that body or the holder 
 - (b) that he exercised all such diligence to prevent the commission of the illegal practice as he ought to have exercised having regard to the nature of his functions in that capacity and to all the circumstances.
 
 ## Annotations
+
+[^c-1ce218b51ed9f43b9d2997dcb61486b6]: Commencement: Art. 62 comes into force in accordance with art. 1
 
 [^f00029]: Footnote: [1990 c. 42](https://www.legislation.gov.uk/ukpga/1990/42).
 

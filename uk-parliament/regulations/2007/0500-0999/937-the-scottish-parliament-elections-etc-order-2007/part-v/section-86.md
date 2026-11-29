@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 86
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '86'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/86
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 86
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 86. Modification of section 10 of the 1998 Act
+## 86. Modification of section 10 of the 1998 Act[^c-3ea8b6c71d3b24d58ee06d44c365dead]
+
+*Extent: E+W+S+N.I.*
 
 Section 10 of the 1998 Act[^f00036] shall be modified by substituting, for subsections (4) to (5A) of that section, the following:–
 
@@ -46,5 +50,7 @@ Section 10 of the 1998 Act[^f00036] shall be modified by substituting, for subse
 .
 
 ## Annotations
+
+[^c-3ea8b6c71d3b24d58ee06d44c365dead]: Commencement: Art. 86 comes into force in accordance with art. 1
 
 [^f00036]: Footnote: Section 10 was modified by S.I. [1999/787](https://www.legislation.gov.uk/uksi/1999/787), article 88.

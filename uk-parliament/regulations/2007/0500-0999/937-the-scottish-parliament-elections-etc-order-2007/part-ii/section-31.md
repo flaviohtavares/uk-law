@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 31
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '31'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/31
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 31
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 31. False statements in nomination papers etc.
+## 31. False statements in nomination papers etc.[^c-a08e4c50fe128af696a523d3d6e4c8ea]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person is guilty of a corrupt practice if, at a Scottish parliamentary election, he causes or permits to be included in a document delivered or otherwise furnished to a constituency returning officer or a regional returning officer for use in connection with the election–
 
@@ -54,3 +58,7 @@ which he knows to be false in any particular.
 - (a) that he is qualified for being elected;
 - (b) that he will be qualified for being elected; or
 - (c) that to the best of his knowledge and belief he is not disqualified for being elected.
+
+## Annotations
+
+[^c-a08e4c50fe128af696a523d3d6e4c8ea]: Commencement: Art. 31 comes into force in accordance with art. 1

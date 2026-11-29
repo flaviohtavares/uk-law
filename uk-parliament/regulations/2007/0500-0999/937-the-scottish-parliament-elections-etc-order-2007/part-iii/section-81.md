@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 81
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '81'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/81
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 81
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 81. Interpretation of Part III
+## 81. Interpretation of Part III[^c-60690abc292459bf4fc24fb69721a0ed]
+
+*Extent: E+W+S+N.I.*
 
 In this Part, unless the context otherwise requires–
 
@@ -37,3 +41,7 @@ In this Part, unless the context otherwise requires–
 - “payment” includes any pecuniary or other reward;
 - “personal expenses” as used with respect to the expenditure of any candidate in relation to any Scottish parliamentary election includes the reasonable travelling expenses of the candidate, and the reasonable expenses of his living at hotels or elsewhere for the purposes of and in relation to the election; and
 - “return as to election expenses” means a return (including the bills and receipts to be delivered with it) to be made under article 46.
+
+## Annotations
+
+[^c-60690abc292459bf4fc24fb69721a0ed]: Commencement: Art. 81 comes into force in accordance with art. 1

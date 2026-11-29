@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 60
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '60'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/60
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 60
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 60. Right to send election address post free
+## 60. Right to send election address post free[^c-d824d574f469c18b2235f3562eec330b]
+
+*Extent: E+W+S+N.I.*
 
 (1) At a Scottish parliamentary election–
 
@@ -49,5 +53,7 @@ or alternatively one unaddressed such communication may be sent to each place wh
 (9) If the area of a regional returning officer is situated in the area of more than one official designated by a universal postal service provider, the controlling designated official shall be determined by that regional returning officer.
 
 ## Annotations
+
+[^c-d824d574f469c18b2235f3562eec330b]: Commencement: Art. 60 comes into force in accordance with art. 1
 
 [^f00028]: Footnote: [2000 c. 26](https://www.legislation.gov.uk/ukpga/2000/26).

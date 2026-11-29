@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 6
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '6'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 6
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 6. Polling districts and places at elections
+## 6. Polling districts and places at elections[^c-edb3a6c5396b6f45e223f7033130d864]
+
+*Extent: E+W+S+N.I.*
 
 (1) Every constituency shall be divided into polling districts and, subject to the provisions of this article, there shall be a polling place designated for each polling district.
 
@@ -24,3 +28,7 @@ summary: ''
 
 - (a) any non compliance with the provisions of this article; or
 - (b) any informality relating to polling districts or polling places.
+
+## Annotations
+
+[^c-edb3a6c5396b6f45e223f7033130d864]: Commencement: Art. 6 comes into force in accordance with art. 1

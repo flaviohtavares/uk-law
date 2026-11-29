@@ -410,8 +410,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electoral Administration Act 2006 (Commencement No. 5) Order 2007](../uk-parliament/regulations/2007/3000-3499/3376-the-electoral-administration-act-2006-commencement-no-5-order-2007.md) *(as originally made)*
 - [The Electoral Administration Act 2006 (Commencement No.3) Order 2007](../uk-parliament/regulations/2007/0000-0499/230-the-electoral-administration-act-2006-commencement-no-3-order-2007.md) *(as originally made)*
 - [The Greater London Authority Elections Rules 2007](../uk-parliament/regulations/2007/3500-3999/3541-the-greater-london-authority-elections-rules-2007/README.md)
-- [The Local Elections (Communities) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1013-the-local-elections-communities-welsh-forms-order-2007.md) *(as originally made)*
-- [The Local Elections (Principal Areas) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1015-the-local-elections-principal-areas-welsh-forms-order-2007.md) *(as originally made)*
+- [The Local Elections (Communities) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1013-the-local-elections-communities-welsh-forms-order-2007.md) *(changes pending)*
+- [The Local Elections (Principal Areas) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1015-the-local-elections-principal-areas-welsh-forms-order-2007.md) *(changes pending)*
 - [The Local Electoral Administration and Registration Services (Scotland) Act 2006 (Commencement No. 2 and Transitional Provisions) Order 2007](../scotland/regulations/2007/0000-0499/26-the-local-electoral-administration-and-registration-services-scotland-act-2006-c.md) *(as originally made)*
 - [The Parliamentary Constituencies (England) Order 2007](../uk-parliament/regulations/2007/1500-1999/1681-the-parliamentary-constituencies-england-order-2007.md) *(as originally made)*
 - [The Parliamentary Elections (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1014-the-parliamentary-elections-welsh-forms-order-2007.md) *(as originally made)*

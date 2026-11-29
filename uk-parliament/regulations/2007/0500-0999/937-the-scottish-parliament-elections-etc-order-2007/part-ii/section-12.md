@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 12
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '12'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 12. Voting as proxy
+## 12. Voting as proxy[^c-0bce56ea48fcada96eac5b6b98289544]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person entitled to vote as proxy at a Scottish parliamentary election may do so in person at the polling station allotted to the elector under this Order unless he is entitled to vote by post as proxy for the elector at the election, in which case he may vote by post.
 
@@ -53,3 +57,7 @@ and shall forthwith supply to the constituency returning officer a copy of that 
 - (d) if the appointment of the person concerned as the elector’s proxy ceases to be in force (whether or not he is re appointed).
 
 (10) Paragraph (2) does not prevent a person, at the polling station allotted to him, marking a tendered ballot paper in pursuance of rule 49(4) or (6) of the Scottish Parliamentary Election Rules.
+
+## Annotations
+
+[^c-0bce56ea48fcada96eac5b6b98289544]: Commencement: Art. 12 comes into force in accordance with art. 1

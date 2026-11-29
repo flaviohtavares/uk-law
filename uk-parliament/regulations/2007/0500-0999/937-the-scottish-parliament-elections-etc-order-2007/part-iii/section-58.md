@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 58
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '58'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/58
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 58
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 58. Election Expenses – list of matters and general exclusions
+## 58. Election Expenses – list of matters and general exclusions[^c-efda6b3ed86b90d7f09c50fce7d5a305]
+
+*Extent: E+W+S+N.I.*
 
 (1) Matters specified as election expenses are–
 
@@ -40,3 +44,7 @@ summary: ''
 - (h) transport provided free of charge by any other individual if the means of transport was acquired by him principally for his own personal use;
 - (i) computing or printing equipment which was acquired by the candidate principally for his own personal use; and
 - (j) the provision by any other individual of computing or printing equipment which was acquired by the individual principally for his own personal use if the provision is made free of charge.
+
+## Annotations
+
+[^c-efda6b3ed86b90d7f09c50fce7d5a305]: Commencement: Art. 58 comes into force in accordance with art. 1

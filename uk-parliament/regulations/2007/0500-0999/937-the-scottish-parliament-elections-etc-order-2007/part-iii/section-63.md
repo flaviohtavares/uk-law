@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 63
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '63'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 63
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 63. Broadcasting of local items during election period
+## 63. Broadcasting of local items during election period[^c-3db89afda36431024b73dbf61fd6bc6e]
+
+*Extent: E+W+S+N.I.*
 
 (1) Each broadcasting authority shall adopt a code of practice with respect to the participation of candidates at a Scottish parliamentary election in items about the constituency or electoral areas in question which are included in relevant services during the election period.
 
@@ -46,6 +50,8 @@ and ending with the close of the poll.
   - (b) in relation to the Office of Communications, means services licensed under Part 1 or 3 of the Broadcasting Act 1990[^f00031] or Part 1 or 2 of the Broadcasting Act 1996[^f00032].
 
 ## Annotations
+
+[^c-3db89afda36431024b73dbf61fd6bc6e]: Commencement: Art. 63 comes into force in accordance with art. 1
 
 [^f00031]: Footnote: [1990 c. 42](https://www.legislation.gov.uk/ukpga/1990/42).
 

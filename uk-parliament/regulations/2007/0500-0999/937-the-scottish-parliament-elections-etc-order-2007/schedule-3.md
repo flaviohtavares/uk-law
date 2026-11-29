@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 3
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, SCHEDULE 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 3 — ABSENT VOTING
+
+*Extent: E+W+S+N.I.*
 
 Article 13(2)
 
@@ -72,7 +76,7 @@ Records and lists kept under articles 9, 10 and 12
 
 Marked register for polling stations
 
-### 1. General requirements for applications
+### 1. General requirements for applications[^c-3a02218d6940782922b1fc33a05c71b0]
 
 (1) Applications under article 9, 10, 11 or 12 shall, in the case of a person applying to vote by post, state–
 
@@ -97,7 +101,7 @@ and the application shall be signed by the applicant and made and sent or delive
 
 (5) An application under article 9, 10, 11 or 12 shall comply with such further requirements of this Schedule as apply to such an application including the requirements as to time set out by paragraph 6.
 
-### 2. Additional requirements for applications for ballot papers to be sent to different address from that shown in the record kept under article 9(4) or 12(5)
+### 2. Additional requirements for applications for ballot papers to be sent to different address from that shown in the record kept under article 9(4) or 12(5)[^c-00d36a15468c6a4f2886d60bc83156a8]
 
 (1) Sub-paragraph (3) applies to an application under–
 
@@ -115,7 +119,7 @@ for his ballot paper to be sent to a different address from the address shown in
 
 (4) The requirement in sub-paragraph (3) does not apply where an applicant has, or has applied for, an anonymous entry.
 
-### 3. Additional requirements for applications on grounds of disability
+### 3. Additional requirements for applications on grounds of disability[^c-2a49ef82ed90c422746d467b4b6cfe78]
 
 (1) An application under paragraph (1), as read with paragraph (3)(c), of article 9 shall specify the disability by reason of which the application is made.
 
@@ -172,7 +176,7 @@ for his ballot paper to be sent to a different address from the address shown in
 
 (8) In this paragraph and paragraphs 4 and 5 below, “his allotted polling station”, in relation to an elector, means the polling station allotted or likely to be allotted to him under this Order.
 
-### 4. Additional requirements for applications based on occupation, service or employment
+### 4. Additional requirements for applications based on occupation, service or employment[^c-ad9ee534f8d9ce22447754393f716203]
 
 (1) An application under article 9 and under paragraph (1), as read with paragraph (3)(c), of article 9 shall state–
 
@@ -203,7 +207,7 @@ and, in addition, he shall state–
 - (ii) in the case of a person who attests an application under sub-paragraph (2)(b), either that he is the employer of the employed person or the position he holds in the employment of that employer; or
 - (iii) in the case of a person who attests under sub-paragraph (2)(c), the post he holds at the institution.
 
-### 5. Additional requirements for applications for a proxy vote in respect of a particular election
+### 5. Additional requirements for applications for a proxy vote in respect of a particular election[^c-284dac9662b182f2764da938c5097af3]
 
 (1) An application under article 10(2) to vote by proxy at a particular election shall set out why the applicant’s circumstances on the date of the poll for that election in respect of which it is made will be or are likely to be such that he cannot reasonably be expected to vote in person at his allotted polling station.
 
@@ -229,14 +233,14 @@ the requirements of paragraph 3 as to the matters to be specified and the attest
 
 (6) This paragraph does not apply where an applicant has an anonymous entry.
 
-### 6. Additional requirements for applications for appointment of a proxy
+### 6. Additional requirements for applications for appointment of a proxy[^c-208fb418ac0c5865956318a3815f1dfd]
 
 An application for the appointment of a proxy under article 11(6) or (7) shall state the full name and address of the person whom the applicant wishes to appoint as his proxy, together with his family relationship, if any, with the applicant, and–
 
 - (a) if it is signed only by the applicant, shall contain a statement by him that he has consulted the person so named and that that person is capable of being and willing to be appointed to vote as his proxy; or
 - (b) if it is also signed by the person to be appointed, shall contain a statement by that person that he is capable of being and willing to be appointed to vote as the applicant’s proxy.
 
-### 7. Closing dates for applications
+### 7. Closing dates for applications[^c-45ffc89688588b3ffd6d144dfdf47fd5]
 
 (1) An application–
 
@@ -291,7 +295,7 @@ shall be disregarded for the purposes of a particular election if it is received
 
 shall be disregarded.
 
-### 8. Grant or refusal of applications
+### 8. Grant or refusal of applications[^c-29b63d05be66686a230b3de303b4f0a0]
 
 (1) Where the registration officer grants an application under article 9, 10, 11 or 12 he shall, where practicable, notify the applicant of his decision.
 
@@ -307,7 +311,7 @@ shall be disregarded.
 
 (7) At an election where the registration officer is not the returning officer for any constituency or part of a constituency for which he is the registration officer, he shall send to that officer details of any application to vote by post which he has granted as soon as practicable after doing so.
 
-### 9. Notice of appeal
+### 9. Notice of appeal[^c-83bef383428907fa03ff794911a977b3]
 
 (1) A person desiring to appeal under article 5(1) against the decision of a registration officer must give notice of the appeal to the registration officer within 14 days of the receipt of the notice given under paragraph 8(4), specifying the grounds of the appeal.
 
@@ -315,7 +319,7 @@ shall be disregarded.
 
 (3) Where it appears to the registration officer that any notices of appeal given to him are based on similar grounds, he shall inform the sheriff so that the sheriff may consolidate the appeals or select a case as a test case.
 
-### 10. Cancellation of proxy appointment
+### 10. Cancellation of proxy appointment[^c-7457483c42fa5cc7108e79240e16bcbd]
 
 (1) Where the appointment of a proxy is cancelled by notice given to the registration officer under article 11(9) or ceases to be in force under that provision or is no longer in force under article 11(10)(b), the registration officer shall–
 
@@ -324,13 +328,13 @@ shall be disregarded.
 
 (2) The registration officer shall, where practicable, also notify the elector that the appointment has been cancelled or, as the case may be, notify him that the appointment has ceased and the reason for it.
 
-### 11. Inquiries by registration officer
+### 11. Inquiries by registration officer[^c-0feb776c73cd6b9a020a11cf7c2afc85]
 
 (1) The registration officer may, at such times as he thinks fit, make inquiries of a person who is shown in the record kept under article 9(4) by virtue of an application under that article on the grounds set out in article 9(3)(d) or (e);
 
 (2) The registration officer may treat the failure by a person of whom inquiries have been made under sub-paragraph (1) to respond to such inquiries within one month of the date on which they were made as sufficient evidence of a material change in circumstances.
 
-### 12. Records and lists kept under articles 9, 10 and 12
+### 12. Records and lists kept under articles 9, 10 and 12[^c-a88e00384d9af2c1282cbe6a643caf70]
 
 (1) Subject to the provisions of this paragraph, the records kept under articles 9(4) and 12(5) and the lists kept under articles 10(5) and 12(7) shall be in such form as the registration officer thinks fit.
 
@@ -353,15 +357,21 @@ shall be disregarded.
 
 (9) In this paragraph, “electoral number” means a person’s number in the register to be used at the election.
 
-### 13. Marked register for polling stations
+### 13. Marked register for polling stations[^c-f12d429acc8f076f9816b9e2ac01294b]
 
 To indicate that an elector or his proxy is entitled to vote by post and is for that reason not entitled to vote in person, the letter “A” shall be placed against the entry of that elector in any copy of the register, or part of it, provided for a polling station.
 
 ## Annotations
 
+[^c-3a02218d6940782922b1fc33a05c71b0]: Commencement: Sch. 3 para. 1 comes into force in accordance with art. 1
+
 [^f00052]: Footnote: Section 16(d) was amended by the 2000 Act, Schedule 1, paragraph 9(c).
 
 [^f00053]: Footnote: Section 7B was inserted by the 2000 Act, section 6.
+
+[^c-00d36a15468c6a4f2886d60bc83156a8]: Commencement: Sch. 3 para. 2 comes into force in accordance with art. 1
+
+[^c-2a49ef82ed90c422746d467b4b6cfe78]: Commencement: Sch. 3 para. 3 comes into force in accordance with art. 1
 
 [^f00054]: Footnote: S.I. [2002/253](https://www.legislation.gov.uk/uksi/2002/253).
 
@@ -383,4 +393,24 @@ To indicate that an elector or his proxy is entitled to vote by post and is for 
 
 [^f00063]: Footnote: [1992 c. 4](https://www.legislation.gov.uk/ukpga/1992/4).
 
+[^c-ad9ee534f8d9ce22447754393f716203]: Commencement: Sch. 3 para. 4 comes into force in accordance with art. 1
+
+[^c-284dac9662b182f2764da938c5097af3]: Commencement: Sch. 3 para. 5 comes into force in accordance with art. 1
+
 [^f00064]: Footnote: Paragraph 2(5A) was inserted by the 2006 Act, section 35.
+
+[^c-208fb418ac0c5865956318a3815f1dfd]: Commencement: Sch. 3 para. 6 comes into force in accordance with art. 1
+
+[^c-45ffc89688588b3ffd6d144dfdf47fd5]: Commencement: Sch. 3 para. 7 comes into force in accordance with art. 1
+
+[^c-29b63d05be66686a230b3de303b4f0a0]: Commencement: Sch. 3 para. 8 comes into force in accordance with art. 1
+
+[^c-83bef383428907fa03ff794911a977b3]: Commencement: Sch. 3 para. 9 comes into force in accordance with art. 1
+
+[^c-7457483c42fa5cc7108e79240e16bcbd]: Commencement: Sch. 3 para. 10 comes into force in accordance with art. 1
+
+[^c-0feb776c73cd6b9a020a11cf7c2afc85]: Commencement: Sch. 3 para. 11 comes into force in accordance with art. 1
+
+[^c-a88e00384d9af2c1282cbe6a643caf70]: Commencement: Sch. 3 para. 12 comes into force in accordance with art. 1
+
+[^c-f12d429acc8f076f9816b9e2ac01294b]: Commencement: Sch. 3 para. 13 comes into force in accordance with art. 1

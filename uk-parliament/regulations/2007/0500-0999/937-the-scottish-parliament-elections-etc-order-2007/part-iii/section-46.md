@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 46
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '46'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/46
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 46
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 46. Return as to election expenses: candidates for return as constituency members and individual candidates for return as regional members
+## 46. Return as to election expenses: candidates for return as constituency members and individual candidates for return as regional members[^c-4b9de7e71e8ad8bc21420d5a4da857bf]
+
+*Extent: E+W+S+N.I.*
 
 (1) Within 35 days after the day on which the result of a Scottish parliamentary election is declared the election agent of each candidate for return as a constituency member, and of each individual candidate for return as a regional member, at the election shall deliver to the appropriate returning officer a true return in the form C set out in the Appendix, containing as respects that candidate–
 
@@ -42,3 +46,7 @@ summary: ''
 - (g) any declaration of expenses incurred before the person became a candidate which are to be regarded as election expenses incurred by or on behalf of the candidate by virtue of article 57(5)(ii).
 
 (4) Where after the date at which the return as to election expenses is delivered leave is given by the court under article 43(5) for any claims to be paid, the candidate or his election agent shall, within seven days after its payment, deliver to the appropriate returning officer a return of the sums paid in pursuance of the leave accompanied by a copy of the order of the court giving the leave and in default he shall be deemed to have failed to comply with the requirements of this article without such authorised excuse as is mentioned in article 52.
+
+## Annotations
+
+[^c-4b9de7e71e8ad8bc21420d5a4da857bf]: Commencement: Art. 46 comes into force in accordance with art. 1

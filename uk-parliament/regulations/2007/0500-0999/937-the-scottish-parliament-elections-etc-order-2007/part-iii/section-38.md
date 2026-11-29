@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 38
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '38'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/38
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 38
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 38. Payment of expenses through election agent: constituency and individual candidates
+## 38. Payment of expenses through election agent: constituency and individual candidates[^c-cef45835e413d91c16c3b15a53952874]
+
+*Extent: E+W+S+N.I.*
 
 (1) No payment (of whatever nature) shall be made by–
 
@@ -35,3 +39,7 @@ in respect of election expenses incurred by or on behalf of the candidate for re
 - (d) any expenses which are to be regarded as incurred by or on behalf of the candidate by virtue of article 57(5).
 
 (5) A person who makes any payment (of whatever nature) in contravention of paragraph (1) shall be guilty of an illegal practice.
+
+## Annotations
+
+[^c-cef45835e413d91c16c3b15a53952874]: Commencement: Art. 38 comes into force in accordance with art. 1

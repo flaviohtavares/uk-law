@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 56
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '56'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/56
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 56
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 56. Inspection of returns and declarations: candidates
+## 56. Inspection of returns and declarations: candidates[^c-a4955f15585374db87204e7b7b5689c2]
+
+*Extent: E+W+S+N.I.*
 
 (1) Where the appropriate officer receives any return or declaration under article 46, 47 or 48 he shall–
 
@@ -31,3 +35,7 @@ summary: ''
 - (b) if the candidate or his election agent so requires shall return them to the candidate.
 
 (5) Any returns or declarations delivered under article 41 shall be returned not to a candidate (if he or his election agents require) but to the person delivering them, if he so requires.
+
+## Annotations
+
+[^c-a4955f15585374db87204e7b7b5689c2]: Commencement: Art. 56 comes into force in accordance with art. 1

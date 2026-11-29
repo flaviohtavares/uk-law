@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 41
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '41'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/41
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 41
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 41. Prohibition of expenses not authorised by election agent: candidates for return as constituency members and individual candidates for return as regional members
+## 41. Prohibition of expenses not authorised by election agent: candidates for return as constituency members and individual candidates for return as regional members[^c-d6e18c6ed0fb6f672501ffca6c531910]
+
+*Extent: E+W+S+N.I.*
 
 (1) No expenses, with a view to promoting or procuring the election of a candidate for return as a constituency member or an individual candidate for return as a regional member at a Scottish parliamentary election, shall be incurred after he becomes a candidate at such an election by any person other than the candidate or his election agent and persons authorised in writing by the election agent on account–
 
@@ -65,6 +69,8 @@ he shall be guilty of a corrupt practice, and if a person fails to deliver or se
 (9) The appropriate returning officer shall forward to the sheriff clerk (determined in accordance with rule 69(1) of the Scottish Parliamentary Election Rules) every document sent to him in pursuance of paragraph (4), and rule 71(1) of the Scottish Parliamentary Election Rules shall apply to any document sent to the sheriff clerk under this paragraph.
 
 ## Annotations
+
+[^c-d6e18c6ed0fb6f672501ffca6c531910]: Commencement: Art. 41 comes into force in accordance with art. 1
 
 [^f00024]: Footnote: [1990 c. 42](https://www.legislation.gov.uk/ukpga/1990/42).
 

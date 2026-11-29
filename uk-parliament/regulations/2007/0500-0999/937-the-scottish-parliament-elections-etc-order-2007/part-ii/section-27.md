@@ -2,9 +2,9 @@
 title: The Scottish Parliament (Elections etc.) Order 2007, section 27
 act: The Scottish Parliament (Elections etc.) Order 2007
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-03-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/937/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) Order 2007, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (151).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/937
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 27. Other voting offences
+## 27. Other voting offences[^c-3327fd7884821dcea59d089b6f1c0974]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person shall be guilty of an offence if–
 
@@ -58,5 +62,7 @@ summary: ''
 (10) Where a person is entitled to give two votes in an election (whether in person as elector or proxy, or by post as elector or proxy) and so exercises that right he shall, for the purposes of this article, be treated as voting once in relation to each poll for which his votes are given.
 
 ## Annotations
+
+[^c-3327fd7884821dcea59d089b6f1c0974]: Commencement: Art. 27 comes into force in accordance with art. 1
 
 [^f00022]: Footnote: By Schedule 6 to this Order.

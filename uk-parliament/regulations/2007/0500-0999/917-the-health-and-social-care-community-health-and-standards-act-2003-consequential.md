@@ -3,15 +3,15 @@ title: The Health and Social Care (Community Health and Standards) Act 2003 Cons
 id: uksi/2007/917
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-19'
-text_date: null
-extent: null
+text_date: '2007-04-13'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/917
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/917/pdfs/uksiem_20070917_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/917/pdfs/uksi_20070917_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/917/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/917/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Health and Social Care (Community Health and Standards) Act 2003 Consequential Provisions (Recovery of NHS Charges) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/917
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 917
 
@@ -46,7 +50,7 @@ The Secretary of State for Health makes the following Order in exercise of the p
 
 She has consulted the National Assembly for Wales in accordance with section 201(2) of that Act[^f00002] and the Council on Tribunals in accordance with section 8 of the Tribunals and Inquiries Act 1992[^f00003]:
 
-## 1. Citation, commencement, application and interpretation
+## 1. Citation, commencement, application and interpretation[^c-dcc10ff333853a070405666bc9cccbad]
 
 (1) This Order may be cited as the Health and Social Care (Community Health and Standards) Act 2003 Consequential Provisions (Recovery of NHS Charges) Order 2007 and shall come into force on 13th April 2007.
 
@@ -54,7 +58,7 @@ She has consulted the National Assembly for Wales in accordance with section 201
 
 (3) In this Order “Social Security Regulations” means the Social Security and Child Support (Decisions and Appeals) Regulations 1999[^f00004].
 
-## 2. Amendment of regulation 36 of the Social Security Regulations
+## 2. Amendment of regulation 36 of the Social Security Regulations[^c-0f0a218382dbace0938b0fd3adefc77a]
 
 In regulation 36[^f00005] of the Social Security Regulations (composition of appeal tribunals), in paragraph (2)(a) at the end insert,—
 
@@ -88,6 +92,10 @@ A person to whom a certificate is issued may appeal against the certificate unde
 
 [^f00003]: Footnote: [1992 c.53](https://www.legislation.gov.uk/ukpga/1992/53). Section 8 was amended by [S.I. 2001/3649](https://www.legislation.gov.uk/uksi/2001/3649) and Schedule 1, paragraph 41 was substituted by the Social Security Act [1998 (c.14)](https://www.legislation.gov.uk/ukpga/1998/14), Schedule 7, paragraph 121.
 
+[^c-dcc10ff333853a070405666bc9cccbad]: Commencement: Art. 1 in force at 13.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/917/article/1/1)
+
 [^f00004]: Footnote: [S.I. 1999/991](https://www.legislation.gov.uk/uksi/1999/991).
+
+[^c-0f0a218382dbace0938b0fd3adefc77a]: Commencement: Art. 2 in force at 13.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/917/article/1/1)
 
 [^f00005]: Footnote: Amended by [S.I 1999/1466](https://www.legislation.gov.uk/uksi/1999/1466), [2000/1596](https://www.legislation.gov.uk/uksi/2000/1596) and [2004/3368](https://www.legislation.gov.uk/uksi/2004/3368).
