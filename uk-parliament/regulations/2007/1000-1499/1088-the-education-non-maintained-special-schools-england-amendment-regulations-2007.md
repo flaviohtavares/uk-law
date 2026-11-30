@@ -3,16 +3,16 @@ title: The Education (Non-Maintained Special Schools) (England) (Amendment) Regu
 id: uksi/2007/1088
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-28'
-text_date: null
-extent: null
+text_date: '2007-03-28'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1088
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1088/pdfs/uksiem_20071088_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1088/pdfs/uksi_20071088_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1088/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1088/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Non-Maintained Special Schools) (England) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-03-28. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1088
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1088
 
@@ -42,17 +48,17 @@ Coming into force
 
 The Secretary of State for Education and Skills, in exercise of the powers conferred by sections 342(2), (4) and (5) and 569(4) of the Education Act 1996[^f00001], makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-6955b15160f71946acf85b8a95e50f10]
 
 (1) These Regulations may be cited as the Education (Non-Maintained Special Schools) (England) (Amendment) Regulations 2007 and come into force on 1st May 2007.
 
 (2) These Regulations apply in relation to England only.
 
-## 2. Amendments
+## 2. Amendments[^c-4d67ca632360d945ecd83d07c09d1f89]
 
 The Education (Non-Maintained Special Schools) (England) Regulations 1999[^f00002] (“the principal Regulations”) are amended in accordance with regulations 3 and 4.
 
-## 3. Interpretation of the principal Regulations
+## 3. Interpretation of the principal Regulations[^c-666815f2573cafa7a3fcf1d8c90ea2cc]
 
 (1) In regulation 2(1)—
 
@@ -99,7 +105,7 @@ The Education (Non-Maintained Special Schools) (England) Regulations 1999[^f0000
 
 .
 
-## 4. Requirements in relation to staff
+## 4. Requirements in relation to staff[^c-2d5968b34ce6da582514095321e7f7e7]
 
 (1) After paragraph 3 of Part I of the Schedule insert—
 
@@ -217,7 +223,7 @@ The Education (Non-Maintained Special Schools) (England) Regulations 1999[^f0000
 - (a) in sub-paragraph (1) for “chairman” substitute “chair”; and
 - (b) in sub-paragraph (6)(a) for “section 400 of the 1996 Act”, substitute “section 98 of the Learning and Skills Act 2000”[^f00014].
 
-## 5. Saving
+## 5. Saving[^c-6fc7ab22b090a1a68b184598fa410a6e]
 
 (1) Subject to paragraph (3), paragraph (2) applies in the case of a person who immediately before 1st May 2007—
 
@@ -273,7 +279,13 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00001]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56); section 342 was substituted by section 140(1) of, and paragraph 82 of Schedule 30 to, the School Standards and Framework Act 1998. By virtue of the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)), the power conferred by section 342 is exercisable by the Secretary of State only in relation to England. For the meaning of “prescribed” and “regulations”, *see* section 579(1).
 
+[^c-6955b15160f71946acf85b8a95e50f10]: Commencement: Reg. 1 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1088/regulation/1/1)
+
+[^c-4d67ca632360d945ecd83d07c09d1f89]: Commencement: Reg. 2 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1088/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 1999/2257](https://www.legislation.gov.uk/uksi/1999/2257), amended by [SI 2002/1982](https://www.legislation.gov.uk/uksi/2002/1982).
+
+[^c-666815f2573cafa7a3fcf1d8c90ea2cc]: Commencement: Reg. 3 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1088/regulation/1/1)
 
 [^f00003]: Footnote: [1997 c. 50](https://www.legislation.gov.uk/ukpga/1997/50); section 113C was inserted by section 163(2) of the Serious Organised Crime and Police Act [2005 (c. 15)](https://www.legislation.gov.uk/ukpga/2005/15), amended by article 6(1) of [S.I. 2005/3496](https://www.legislation.gov.uk/uksi/2005/3496) and prospectively repealed by section 63(2) of and Schedule 10 to the Safeguarding Vulnerable Groups Act [2006 (c. 47)](https://www.legislation.gov.uk/ukpga/2006/47).
 
@@ -295,6 +307,10 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00012]: Footnote: Section 142 has been prospectively repealed by section 63(2) of, and Schedule 10 to, [2006 c. 47](https://www.legislation.gov.uk/ukpga/2006/47).
 
+[^c-2d5968b34ce6da582514095321e7f7e7]: Commencement: Reg. 4 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1088/regulation/1/1)
+
 [^f00013]: Footnote: [2005 c. 18](https://www.legislation.gov.uk/ukpga/2005/18).
 
 [^f00014]: Footnote: [2000 c.21](https://www.legislation.gov.uk/ukpga/2000/21).
+
+[^c-6fc7ab22b090a1a68b184598fa410a6e]: Commencement: Reg. 5 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1088/regulation/1/1)

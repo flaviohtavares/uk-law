@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 68
 act: The Air Navigation (Isle of Man) Order 2007
 section: '68'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/68
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 68
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 68. Interpretation
+## 68. Interpretation[^c-7544cc59b31f78fc791bc794a20a7f99]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this Order—
 
@@ -171,6 +175,8 @@ summary: ''
 (7) References in this Order to any provision of the Rules of the Air Regulations 1996 or the Civil Aviation (Investigation of Air Accidents and Incidents) Regulations 1996 are to that provision as applied to the Isle of Man under section 11 of the Airports and Civil Aviation Act 1987 (an Act of Tynwald).
 
 ## Annotations
+
+[^c-7544cc59b31f78fc791bc794a20a7f99]: Commencement: Art. 68 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
 
 [^f00007]: Footnote: [1981 c.61](https://www.legislation.gov.uk/ukpga/1981/61).
 

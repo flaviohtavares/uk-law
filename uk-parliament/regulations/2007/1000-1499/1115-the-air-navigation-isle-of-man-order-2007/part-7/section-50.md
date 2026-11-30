@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 50
 act: The Air Navigation (Isle of Man) Order 2007
 section: '50'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/50
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 50
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 50. Production of documents and records
+## 50. Production of documents and records[^c-1b6084784ccf399fc5ba573de2c1da49]
+
+*Extent: E+W+S+N.I.*
 
 (1) The commander of an aircraft shall, within a reasonable time after being requested to do so by an authorised person, cause to be produced to that person—
 
@@ -31,3 +35,7 @@ summary: ''
 - (e) the record made by any flight data recorder required to be carried by or under this Order.
 
 (3) The holder of a licence rendered valid under this Order or of a medical certificate required under article 21(2)(b)(ii) shall, within a reasonable time after being requested to do so by an authorised person, cause to be produced to that person his licence, including any certificate of validation.
+
+## Annotations
+
+[^c-1b6084784ccf399fc5ba573de2c1da49]: Commencement: Art. 50 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

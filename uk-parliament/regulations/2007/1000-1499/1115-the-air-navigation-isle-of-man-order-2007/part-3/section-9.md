@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 9
 act: The Air Navigation (Isle of Man) Order 2007
 section: '9'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 9. Issue, validity etc., of national permits to fly
+## 9. Issue, validity etc., of national permits to fly[^c-44524fe2c9614eccf146fd80693f5b20]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Department shall—
 
@@ -52,3 +56,7 @@ summary: ''
 (8) Nothing in this Order obliges the Department to accept an application for the issue, variation or renewal of a national permit to fly when the application is not supported by such reports from such approved persons as the Department may specify (either generally or in a particular case or class of cases).
 
 (9) In paragraph (7) “**day**” means the time from half an hour before sunrise until half an hour after sunset (both times exclusive), sunset and sunrise being determined at surface level.
+
+## Annotations
+
+[^c-44524fe2c9614eccf146fd80693f5b20]: Commencement: Art. 9 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

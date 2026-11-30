@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 1
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 1 — Classification and marking of aircraft and dealer certification
 
+*Extent: E+W+S+N.I.*
+
 Article 3
 
-### PART A — Classification of aircraft
+### PART A — Classification of aircraft[^c-24c10eac3ad1894faa95f4c81dfd5cfb]
 
 | Column 1 |  | Column 2 |  | Column 3 |  | Column 5 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,7 +56,7 @@ Article 3
 
 ### PART B — Nationality and registration marks of aircraft registered in the Isle of Man
 
-#### 1. General
+#### 1. General[^c-97475629f5e02defa7f6c9578785f607]
 
 (1) The nationality mark of the aircraft shall be the capital letter “**M**” in Roman character and the registration mark shall be a group of four capital letters in Roman character assigned by the Department on the registration of the aircraft. The letters shall be without ornamentation and a hyphen shall be placed between the nationality mark and the registration mark.
 
@@ -64,7 +68,7 @@ Article 3
 
 (5) The nationality and registration marks shall be painted on the aircraft, or shall be affixed thereto by any other means ensuring a similar degree of permanence, in the manner specified in paragraphs 2 and 3 of this Part.
 
-#### 2. Position and size of marks
+#### 2. Position and size of marks[^c-432ada5842b6d5bd4b791f73655db10c]
 
 The position and size of marks on heavier than air aircraft (excluding kites) shall be as follows—
 
@@ -86,7 +90,7 @@ The position and size of marks on heavier than air aircraft (excluding kites) sh
     - (bb) if the lower surface of the fuselage is not large enough for the marks to be of 50 centimetres in height, marks of the greatest height practicable in the circumstances;
 - (c) wherever in this paragraph marks of the greatest height practicable in the circumstances are required, that height shall be such as is consistent with compliance with paragraph 3 of this Part.
 
-#### 3. Width, spacing and thickness of marks
+#### 3. Width, spacing and thickness of marks[^c-6e9a50168e0e88ad7ef53d02fd5e20fa]
 
 (1) For the purposes of this paragraph—
 
@@ -99,7 +103,7 @@ The position and size of marks on heavier than air aircraft (excluding kites) sh
 
 (3) Each letter and hyphen shall be separated from the letter or hyphen which it immediately precedes or follows by a space equal to either one quarter or one half of the width of a standard letter. Each such space shall be equal to every other such space within the marks.
 
-### PART C — Conditions in aircraft dealer’s certificate
+### PART C — Conditions in aircraft dealer’s certificate[^c-f33856c5f0d5f62414075ddcb6edb14c]
 
 The conditions in an aircraft dealer’s certificate shall be as follows—
 
@@ -116,3 +120,15 @@ The conditions in an aircraft dealer’s certificate shall be as follows—
 (3) Without prejudice to article 27 the operator of the aircraft shall satisfy himself before the aircraft takes off that the aircraft is in every way fit for the intended flight.
 
 (4) The aircraft shall fly only within the Isle of Man.
+
+## Annotations
+
+[^c-24c10eac3ad1894faa95f4c81dfd5cfb]: Commencement: Sch. 1 Pt. A in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-97475629f5e02defa7f6c9578785f607]: Commencement: Sch. 1 Pt. B para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-432ada5842b6d5bd4b791f73655db10c]: Commencement: Sch. 1 Pt. B para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-6e9a50168e0e88ad7ef53d02fd5e20fa]: Commencement: Sch. 1 Pt. B para. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-f33856c5f0d5f62414075ddcb6edb14c]: Commencement: Sch. 1 Pt. C in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

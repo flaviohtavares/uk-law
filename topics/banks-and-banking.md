@@ -142,7 +142,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Landsbanki Freezing (Amendment) Order 2008](../uk-parliament/regulations/2008/2500-2999/2766-the-landsbanki-freezing-amendment-order-2008.md) *(as originally made)*
 - [The Landsbanki Freezing Order 2008](../uk-parliament/regulations/2008/2500-2999/2668-the-landsbanki-freezing-order-2008.md) *(as originally made)*
 - [The Northern Rock plc Compensation Scheme Order 2008](../uk-parliament/regulations/2008/0500-0999/718-the-northern-rock-plc-compensation-scheme-order-2008.md) *(changes pending)*
-- [The Northern Rock plc Transfer Order 2008](../uk-parliament/regulations/2008/0000-0499/432-the-northern-rock-plc-transfer-order-2008.md) *(changes pending)*
+- [The Northern Rock plc Transfer Order 2008](../uk-parliament/regulations/2008/0000-0499/432-the-northern-rock-plc-transfer-order-2008.md)
 - [The Takeover Code (Concert Parties) Regulations 2008](../uk-parliament/regulations/2008/3000-3499/3073-the-takeover-code-concert-parties-regulations-2008.md) *(changes pending)*
 - [The Transfer of Rights and Liabilities to ING Order 2008](../uk-parliament/regulations/2008/2500-2999/2666-the-transfer-of-rights-and-liabilities-to-ing-order-2008.md)
 

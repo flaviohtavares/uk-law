@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 5
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '5'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 5. Manner of publication of a competition notice
+## 5. Manner of publication of a competition notice[^c-c694215547a4a584a6916eceef36385d]
+
+*Extent: E+W*
 
 (1) Competition notices must be—
 
@@ -36,3 +40,7 @@ summary: ''
 (2) In respect of mainstream schools, the details from the competition notice specified in Part 1 of Schedule 5 must be published in an appropriate national newspaper covering education issues and at least one newspaper circulating in the area to be served by the school together with details of how complete copies of the notice may be obtained.
 
 (3) In respect of special schools, the details from the competition notice specified in Part 2 of Schedule 5 must be published in an appropriate national newspaper covering education issues and at least one newspaper circulating in the area to be served by the school together with details of how complete copies of the notice may be obtained.
+
+## Annotations
+
+[^c-c694215547a4a584a6916eceef36385d]: Commencement: Reg. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

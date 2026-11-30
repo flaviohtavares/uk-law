@@ -3,14 +3,14 @@ title: The Immigration and Nationality (Fees) Regulations 2007
 id: uksi/2007/1158
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-01'
-text_date: null
-extent: null
+text_date: '2007-04-02'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1158
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1158/pdfs/uksi_20071158_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1158/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1158/data.pdf
 pending_changes: 49
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Immigration and Nationality (Fees) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (49).** Text as at 2007-04-02. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1158
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1158
 
@@ -43,11 +47,11 @@ The Secretary of State makes the following regulations with the consent of the T
 
 In accordance with section 42(6) of the Asylum and Immigration (Treatment of Claimants, etc) Act 2004, the Secretary of State has consulted with such persons as appear to him to be appropriate prior to making these Regulations:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-6d316dc65d737f0f2a93b83eb1f2c99e]
 
 These Regulations may be cited as the Immigration and Nationality (Fees) Regulations 2007 and shall come into force on the day after the day on which they were made.
 
-**2.** In these Regulations—
+**2.**[^c-9e1cfd238d82ef5b3a5c6a6e68c731bb] In these Regulations—
 
 - “an application for naturalisation” means an application for naturalisation as a:
   - (a) British citizen under section 6(1) or (2) of the 1981 Act, or
@@ -83,7 +87,7 @@ These Regulations may be cited as the Immigration and Nationality (Fees) Regulat
 - “the 2007 Order” means the Immigration and Nationality (Fees) Order 2007[^f00021]; and
 - “unmarried or same sex partner” of a person means a person who is living with that other person in a relationship akin to marriage which has subsisted for two years or more.
 
-## 3. Fees for applications for leave in the United Kingdom
+## 3. Fees for applications for leave in the United Kingdom[^c-688aad5cde2914df95a1e77bf5b03c70]
 
 (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for limited leave to remain in the United Kingdom—
 
@@ -101,11 +105,11 @@ under the immigration rules, the fee is that specified in paragraph (2).
 
 (3) This regulation is subject to regulations 9, 10, 12, 13 and 14.
 
-**4.** (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for limited leave to remain in the United Kingdom as a highly skilled migrant under the immigration rules, the fee is £350.
+**4.**[^c-ad739ebf707e333dc5a8bdb51b0b7466] (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for limited leave to remain in the United Kingdom as a highly skilled migrant under the immigration rules, the fee is £350.
 
 (2) This regulation is subject to regulations 9, 10, 12, 13 and 14.
 
-**5.** (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for a limited leave to remain in the United Kingdom as—
+**5.**[^c-3d3e103825024e4fe7140f02b72c4608] (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for a limited leave to remain in the United Kingdom as—
 
 - (a) a person intending to establish himself in business;
 - (b) an innovator;
@@ -117,14 +121,14 @@ under the immigration rules, the fee is £750.
 
 (2) This regulation is subject to regulations 10, 12, 13 and 14.
 
-**6.** (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for indefinite leave to remain in the United Kingdom, the fee is—
+**6.**[^c-093eacce3a0be2e2ca9931ac6d65d262] (1) In the case of an application to which article 3(2)(a) or (b) of the 2007 Order applies, where the application is for indefinite leave to remain in the United Kingdom, the fee is—
 
 - (a) £950 for an application made in person at a Public Enquiry Office of the Border and Immigration Agency of the Home Office; or
 - (b) £750 for an application made by post or courier.
 
 (2) This regulation is subject to regulations 7, 8, 9, 11, 12, 13 and 14.
 
-## 7. Exceptions in respect of fees for leave to remain applications
+## 7. Exceptions in respect of fees for leave to remain applications[^c-0aa3940dec016a423fcbab736a548b6b]
 
 No fee is payable in connection with an application for indefinite leave to remain in the United Kingdom, which is made on the basis that the applicant is—
 
@@ -133,17 +137,17 @@ No fee is payable in connection with an application for indefinite leave to rema
 - (c) a person who has been granted limited leave to enter or remain in the United Kingdom outside the provisions of the immigration rules on the rejection of their claim for asylum; or
 - (d) a dependant of a person referred to in paragraph (a), (b) or (c).
 
-**8.** No fee is payable in connection with an application referred to in regulation 6, where the application is for indefinite leave to remain in the United Kingdom as a victim of domestic violence under the immigration rules, where at the time of making the application, the applicant appears to the Secretary of State to be destitute.
+**8.**[^c-4bbc57a2307c373ebb341cf08146034a] No fee is payable in connection with an application referred to in regulation 6, where the application is for indefinite leave to remain in the United Kingdom as a victim of domestic violence under the immigration rules, where at the time of making the application, the applicant appears to the Secretary of State to be destitute.
 
-**9.** No fee is payable in respect of applications referred to in regulation 3, 4 or, insofar as the application is made for work permit employment or as a highly skilled migrant under the immigration rules, 6, where the application is made in respect of a person who is a national of a state which has ratified the Council of Europe Social Charter[^f00022] or the Council of Europe Revised Social Charter[^f00023].
+**9.**[^c-97e42f9daaa79f8a179a06deffdb248c] No fee is payable in respect of applications referred to in regulation 3, 4 or, insofar as the application is made for work permit employment or as a highly skilled migrant under the immigration rules, 6, where the application is made in respect of a person who is a national of a state which has ratified the Council of Europe Social Charter[^f00022] or the Council of Europe Revised Social Charter[^f00023].
 
-**10.** No fee is payable in respect of applications referred to in regulation 3, 4 or 5, if the application is made in respect of a person seeking variation of leave to enter or remain in the United Kingdom for a period of up to 6 months where the application is made to an immigration officer on arrival at a port of entry in the United Kingdom.
+**10.**[^c-2a6747769c145b6a3e59a6c613daba89] No fee is payable in respect of applications referred to in regulation 3, 4 or 5, if the application is made in respect of a person seeking variation of leave to enter or remain in the United Kingdom for a period of up to 6 months where the application is made to an immigration officer on arrival at a port of entry in the United Kingdom.
 
-**11.** No fee is payable in respect of an application referred to in regulation 6 if the application is made in respect of a person who, at the time of making the application, is a child and is being provided with assistance by a local authority (or, in Northern Ireland, an authority, which has the same meaning given in article 2(2) of the Children (Northern Ireland) Order 1995).
+**11.**[^c-a870d16cc40dcae1e233fd12bbc0cf4c] No fee is payable in respect of an application referred to in regulation 6 if the application is made in respect of a person who, at the time of making the application, is a child and is being provided with assistance by a local authority (or, in Northern Ireland, an authority, which has the same meaning given in article 2(2) of the Children (Northern Ireland) Order 1995).
 
-**12.** No fee is payable in respect of an application referred to in regulation 3, 4, 5 or 6 if it is made under the terms of a European Community Association Agreement.
+**12.**[^c-f6276e032dc19b3eb6a952244534bdaa] No fee is payable in respect of an application referred to in regulation 3, 4, 5 or 6 if it is made under the terms of a European Community Association Agreement.
 
-**13.** (1) If the conditions specified in paragraph (2) are met, a single fee is payable in connection with the applications made.
+**13.**[^c-2629e6cf11a30eccf9d257e43dc3282c] (1) If the conditions specified in paragraph (2) are met, a single fee is payable in connection with the applications made.
 
 (2) The conditions are—
 
@@ -152,9 +156,9 @@ No fee is payable in connection with an application for indefinite leave to rema
 
 (3) The fee payable shall be the fee specified for the application in respect of A.
 
-**14.** Where two or more applications for leave to remain or indefinite leave to remain in the United Kingdom are made at the same time, or are being considered by the Secretary of State, in respect of the same person and fees are specified in respect of those applications, a single fee shall be payable that being the higher, or as the case may be, the highest of the fees specified in respect of those applications where those fees are different.
+**14.**[^c-52288c1f7894c76a22b46698318eb3b6] Where two or more applications for leave to remain or indefinite leave to remain in the United Kingdom are made at the same time, or are being considered by the Secretary of State, in respect of the same person and fees are specified in respect of those applications, a single fee shall be payable that being the higher, or as the case may be, the highest of the fees specified in respect of those applications where those fees are different.
 
-## 15. Fees for immigration employment documents
+## 15. Fees for immigration employment documents[^c-a7d54a031f1acb86836bf790d2aec7ce]
 
 (1) Subject to paragraph (2) and regulations 16 and 18, in the case of an application to which article 3(2)(d) of the 2007 Order applies, namely an application for an immigration employment document, other than where the application is made in respect of a person who is seeking to enter, or remain in, the United Kingdom—
 
@@ -165,20 +169,20 @@ under the immigration rules, the fee is £190.
 
 (2) No fee is payable in respect of an application for an immigration employment document which is made in respect of a person seeking to enter, or remain in, the United Kingdom as a school teacher employed in England.
 
-**16.** (1) Subject to regulation 18, where an application for an immigration employment document is made by a single employer in respect of a number of persons who form a group, each of whom is seeking leave to enter, or remain in, the United Kingdom as a person to whom paragraph (2) applies, a single fee is payable in respect of that application.
+**16.**[^c-b845ee9442d3176a4aecefdb491a66f9] (1) Subject to regulation 18, where an application for an immigration employment document is made by a single employer in respect of a number of persons who form a group, each of whom is seeking leave to enter, or remain in, the United Kingdom as a person to whom paragraph (2) applies, a single fee is payable in respect of that application.
 
 (2) This paragraph applies to a person who is seeking to enter, or remain in, the United Kingdom—
 
 - (a) as a person employed by a ballet or other dance group, theatre group, circus troupe, or orchestra or other group of musicians, and
 - (b) for the purpose of fulfilling a contractual obligation to perform in the United Kingdom.
 
-**17.** Subject to regulation 18, in the case of an application to which article 3(2)(d) of the 2007 Order applies, namely an application for an immigration employment document, where the application is made in respect of a person seeking to enter, or remain in, the United Kingdom under the Highly Skilled Migrant Programme, the fee is £400.
+**17.**[^c-a44a4e98425792b5d6e354c3626e0c41] Subject to regulation 18, in the case of an application to which article 3(2)(d) of the 2007 Order applies, namely an application for an immigration employment document, where the application is made in respect of a person seeking to enter, or remain in, the United Kingdom under the Highly Skilled Migrant Programme, the fee is £400.
 
-**18.** (1) Subject to paragraph (2), an application for an immigration employment document need not be accompanied by a fee if it is made in respect of a person who is a national of a state which has ratified the Council of Europe Social Charter or the Council of Europe Revised Social Charter.
+**18.**[^c-4bd9901a601c773434e448d4b946f6b2] (1) Subject to paragraph (2), an application for an immigration employment document need not be accompanied by a fee if it is made in respect of a person who is a national of a state which has ratified the Council of Europe Social Charter or the Council of Europe Revised Social Charter.
 
 (2) Paragraph (1) will only except an application referred to in regulation 16 from the requirement that it be accompanied by a fee if every person in respect of whom the application is made is a person to whom that regulation applies.
 
-## 19. Fees for nationality applications
+## 19. Fees for nationality applications[^c-edbe47601e4ed37e34eed717abab76b4]
 
 (1) In the case of an application to which article 3(2)(f) or (g) of the 2007 Order applies, namely an application for naturalisation, the fee is £575.
 
@@ -186,13 +190,13 @@ under the immigration rules, the fee is £190.
 
 (3) Paragraph (2) does not apply to any fee which is payable in respect of the arrangement of a citizenship ceremony.
 
-**20.** (1) In the case of an application to which article 3(2)(h) to (k) of the 2007 Order applies, namely an application for registration, the fee to be paid is £400.
+**20.**[^c-41f9341fbd50a6b8bc54f6fe874c0f5c] (1) In the case of an application to which article 3(2)(h) to (k) of the 2007 Order applies, namely an application for registration, the fee to be paid is £400.
 
 (2) Where an application for registration of a child is made at the same time as an application for registration of another child and those children have the same parent, or parents, the total fee payable in respect of the applications shall be the same as that for a single application.
 
 (3) In this regulation, “parent” includes a step-parent and an adoptive parent.
 
-## 21. Consequences of failing to pay the specified fee
+## 21. Consequences of failing to pay the specified fee[^c-6d4b64c004c2546709ea3ff849563956]
 
 (1) Subject to paragraph (2), where an application to which these Regulations refer is to be accompanied by a specified fee, the application will not be considered to have been validly made unless it has been accompanied by that fee.
 
@@ -270,6 +274,10 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00002]: Footnote: [2006. c. 13](https://www.legislation.gov.uk/ukpga/2006/13).
 
+[^c-6d316dc65d737f0f2a93b83eb1f2c99e]: Commencement: Reg. 1 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-9e1cfd238d82ef5b3a5c6a6e68c731bb]: Commencement: Reg. 2 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
 [^f00003]: Footnote: Amended by section 5 of, and paragraphs 3(1) and (2) of Schedule 1 to, the [British Overseas Territories Act 2002, c. 8](https://www.legislation.gov.uk/ukpga/2002/8).
 
 [^f00004]: Footnote: Amended by section 5 of, and paragraphs 3(1) and (4) of Schedule 1 to, the [British Overseas Territories Act 2002, c. 8](https://www.legislation.gov.uk/ukpga/2002/8).
@@ -308,6 +316,44 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00021]: Footnote: [S.I. 2007/807](https://www.legislation.gov.uk/uksi/2007/807)
 
+[^c-688aad5cde2914df95a1e77bf5b03c70]: Commencement: Reg. 3 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-ad739ebf707e333dc5a8bdb51b0b7466]: Commencement: Reg. 4 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-3d3e103825024e4fe7140f02b72c4608]: Commencement: Reg. 5 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-093eacce3a0be2e2ca9931ac6d65d262]: Commencement: Reg. 6 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-0aa3940dec016a423fcbab736a548b6b]: Commencement: Reg. 7 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-4bbc57a2307c373ebb341cf08146034a]: Commencement: Reg. 8 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-97e42f9daaa79f8a179a06deffdb248c]: Commencement: Reg. 9 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
 [^f00022]: Footnote: Signed in Turin on 18<sup>th</sup> October 1961 (CETS NO.: 035).
 
 [^f00023]: Footnote: Signed in Strasbourg on 3<sup>rd</sup> May 1996 (CETS NO.: 163).
+
+[^c-2a6747769c145b6a3e59a6c613daba89]: Commencement: Reg. 10 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-a870d16cc40dcae1e233fd12bbc0cf4c]: Commencement: Reg. 11 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-f6276e032dc19b3eb6a952244534bdaa]: Commencement: Reg. 12 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-2629e6cf11a30eccf9d257e43dc3282c]: Commencement: Reg. 13 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-52288c1f7894c76a22b46698318eb3b6]: Commencement: Reg. 14 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-a7d54a031f1acb86836bf790d2aec7ce]: Commencement: Reg. 15 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-b845ee9442d3176a4aecefdb491a66f9]: Commencement: Reg. 16 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-a44a4e98425792b5d6e354c3626e0c41]: Commencement: Reg. 17 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-4bd9901a601c773434e448d4b946f6b2]: Commencement: Reg. 18 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-edbe47601e4ed37e34eed717abab76b4]: Commencement: Reg. 19 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-41f9341fbd50a6b8bc54f6fe874c0f5c]: Commencement: Reg. 20 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)
+
+[^c-6d4b64c004c2546709ea3ff849563956]: Commencement: Reg. 21 in force at 2.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1158/regulation/1)

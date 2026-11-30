@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 3
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,23 +12,27 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 3 — Aircraft equipment
 
+*Extent: E+W+S+N.I.*
+
 Article 12
 
-**1.** Every aircraft of a description specified in the first column of the Table in paragraph 5 of this Schedule and which is registered in the Isle of Man shall be provided, when flying in the circumstances specified in the second column of the said Table, with adequate equipment, and for the purpose of this paragraph the expression “**adequate equipment**” shall mean, subject to paragraph 2, the scales of equipment respectively indicated in the third column of that Table.
+**1.**[^c-1ab3a1ec10b39df1c4e9fba700dde90a] Every aircraft of a description specified in the first column of the Table in paragraph 5 of this Schedule and which is registered in the Isle of Man shall be provided, when flying in the circumstances specified in the second column of the said Table, with adequate equipment, and for the purpose of this paragraph the expression “**adequate equipment**” shall mean, subject to paragraph 2, the scales of equipment respectively indicated in the third column of that Table.
 
-**2.** (1) If the aircraft is flying in a combination of such circumstances, the scales of equipment shall not on that account be required to be duplicated.
+**2.**[^c-dba8621d4d8f2a104da1ef5933bb030d] (1) If the aircraft is flying in a combination of such circumstances, the scales of equipment shall not on that account be required to be duplicated.
 
 (2) The equipment carried in an aircraft as being necessary for the airworthiness of the aircraft shall be taken into account in determining whether this Schedule is complied with in respect of that aircraft.
 
-**3.** (1) For the purposes of the Table in paragraph 5, flying time in relation to a helicopter or gyroplane shall be calculated on the assumption that it is flying in still air at the speed specified in the relevant flight manual as the speed for compliance with regulations governing flights over water.
+**3.**[^c-be8b693fe398a3370e2ba6e21383fc71] (1) For the purposes of the Table in paragraph 5, flying time in relation to a helicopter or gyroplane shall be calculated on the assumption that it is flying in still air at the speed specified in the relevant flight manual as the speed for compliance with regulations governing flights over water.
 
 (2) In this Schedule “**day**” means the time from half an hour before sunrise until half an hour after sunset (both times exclusive), sunset and sunrise being determined at surface level.
 
-**4.** The following items of equipment shall not be required to be of a type approved by the Department —
+**4.**[^c-1f2c93b24a5612f38683da4343fdfcff] The following items of equipment shall not be required to be of a type approved by the Department —
 
 - (a) the equipment referred to in Scale A (2);
 - (b) first aid equipment and handbook, referred to in Scale A;
@@ -44,7 +48,7 @@ Article 12
 - (l) stoves, cooking utensils, snow shovels, ice saws, sleeping bags and Arctic suits, referred to in Scale V;
 - (m) megaphones, referred to in Scale Y.
 
-**5.** Table
+**5.**[^c-04af310800f12bc5b2c8564735c58234] Table
 
 <table>
 <thead>
@@ -85,7 +89,7 @@ Article 12
 </tbody>
 </table>
 
-**6.** The scales of equipment indicated in the foregoing Table shall be as follows—
+**6.**[^c-7710b0b5b36f6c0f57b5886f1f57542c] The scales of equipment indicated in the foregoing Table shall be as follows—
 
 - *Scale A*
   - (1) Spare fuses for all electrical circuits the fuses of which can be replaced in flight, consisting of 10 per cent of the number of each rating or three of each rating, whichever is the greater.
@@ -497,5 +501,17 @@ Article 12
   - (3) An emergency floor path lighting system in the passenger compartment sufficient to facilitate the evacuation of the aircraft notwithstanding the failure of the lighting systems specified in paragraph (2) of Scale G; provided that if the equipment becomes unserviceable the aircraft may fly or continue to fly in accordance with arrangements approved by the Department.
 
 ## Annotations
+
+[^c-1ab3a1ec10b39df1c4e9fba700dde90a]: Commencement: Sch. 3 para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-dba8621d4d8f2a104da1ef5933bb030d]: Commencement: Sch. 3 para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-be8b693fe398a3370e2ba6e21383fc71]: Commencement: Sch. 3 para. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-1f2c93b24a5612f38683da4343fdfcff]: Commencement: Sch. 3 para. 4 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-04af310800f12bc5b2c8564735c58234]: Commencement: Sch. 3 para. 5 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-7710b0b5b36f6c0f57b5886f1f57542c]: Commencement: Sch. 3 para. 6 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
 
 [^f00013]: Footnote: [S.I. 1980/538](https://www.legislation.gov.uk/uksi/1980/538).

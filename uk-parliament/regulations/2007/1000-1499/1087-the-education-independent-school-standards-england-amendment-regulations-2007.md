@@ -3,16 +3,16 @@ title: The Education (Independent School Standards) (England) (Amendment) Regula
 id: uksi/2007/1087
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-28'
-text_date: null
-extent: null
+text_date: '2007-03-28'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1087
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1087/pdfs/uksiem_20071087_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1087/pdfs/uksi_20071087_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1087/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1087/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Independent School Standards) (England) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-03-28. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1087
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1087
 
@@ -42,7 +48,7 @@ Coming into force
 
 In exercise of the powers conferred on the Secretary of State by sections 157(1) and 210(7) of the Education Act 2002[^f00001], the Secretary of State for Education and Skills makes the following Regulations:
 
-## 1. Citation, commencement, application and interpretation
+## 1. Citation, commencement, application and interpretation[^c-fa2950832b32ba9a8a727e9dac5ae00e]
 
 (1) These Regulations may be cited as the Education (Independent School Standards) (England) (Amendment) Regulations 2007 and come into force on 1st May 2007.
 
@@ -50,13 +56,13 @@ In exercise of the powers conferred on the Secretary of State by sections 157(1)
 
 (3) In these Regulations, “the principal Regulations” means the Education (Independent School Standards) (England) Regulations 2003[^f00002].
 
-## 2. Amendments
+## 2. Amendments[^c-3fafd648673a47591acc5cba2891fa38]
 
 The principal Regulations are amended in accordance with regulations 3, 4, 5 and subject to regulation 6.
 
-**3.** In regulation 3 omit paragraph (c).
+**3.**[^c-91fdeedc3327767c9a2d8a91066545ea] In regulation 3 omit paragraph (c).
 
-**4.** (1) Regulation 4 (interpretation) is renumbered as paragraph (1) of that regulation.
+**4.**[^c-2cf8d032d20ef6da9526266ec44d898e] (1) Regulation 4 (interpretation) is renumbered as paragraph (1) of that regulation.
 
 (2) In regulation 4(1) as so renumbered—
 
@@ -89,7 +95,7 @@ The principal Regulations are amended in accordance with regulations 3, 4, 5 and
 >
 > (3) In these Regulations, the “National Minimum Standards for Boarding Schools” and the “National Minimum Standards for Residential Special Schools” mean the standards published respectively under those titles in March 2002 by the Secretary of State for Health under section 23(1) of the Care Standards Act 2000[^f00006].
 
-**5.** Subject to regulation 6, for paragraph 4 (suitability of proprietors and staff) of the Schedule substitute the following—
+**5.**[^c-392ff54f48643c7cc207af46d17538ed] Subject to regulation 6, for paragraph 4 (suitability of proprietors and staff) of the Schedule substitute the following—
 
 > **4. Suitability of staff, supply staff and proprietors**
 >
@@ -216,7 +222,7 @@ The principal Regulations are amended in accordance with regulations 3, 4, 5 and
 
 .
 
-## 6. Savings
+## 6. Savings[^c-40dd35841aaa8cc1f991a8203fed7fe2]
 
 (1) Subject to paragraphs (2) and (3), the amendments made by these Regulations do not affect the suitability of any staff, supply staff or proprietor appointed before 1st May 2007, and accordingly paragraph 4 of the Schedule to the principal Regulations, as it had effect immediately before these Regulations came into force, continues to have effect in relation to the persons to whom it applied before that date.
 
@@ -260,7 +266,15 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00001]: Footnote: [2002 c.32](https://www.legislation.gov.uk/ukpga/2002/32); by virtue of the definitions of “regulations” in section 212(1), these Regulations are made by the Secretary of State and apply only in relation to England. Section 157 has been prospectively amended by section 47 of the Childcare Act [2006 (c. 21)](https://www.legislation.gov.uk/ukpga/2006/21).
 
+[^c-fa2950832b32ba9a8a727e9dac5ae00e]: Commencement: Reg. 1 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2003/1910](https://www.legislation.gov.uk/uksi/2003/1910), as amended by [S.I. 2004/3374](https://www.legislation.gov.uk/uksi/2004/3374).
+
+[^c-3fafd648673a47591acc5cba2891fa38]: Commencement: Reg. 2 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)
+
+[^c-91fdeedc3327767c9a2d8a91066545ea]: Commencement: Reg. 3 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)
+
+[^c-2cf8d032d20ef6da9526266ec44d898e]: Commencement: Reg. 4 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)
 
 [^f00003]: Footnote: [1997 c.50](https://www.legislation.gov.uk/ukpga/1997/50); section 113C was inserted by section 163(2) of the [Serious Organised Crime and Police Act 2005 (c. 15)](https://www.legislation.gov.uk/ukpga/2005/15), amended by article 6(1) of [S.I. 2005/3496](https://www.legislation.gov.uk/uksi/2005/3496) and prospectively repealed by section 63(2) of and Schedule 10 to the [Safeguarding Vulnerable Groups Act 2006 (c. 47)](https://www.legislation.gov.uk/ukpga/2006/47).
 
@@ -270,6 +284,10 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00006]: Footnote: [2000 c. 14](https://www.legislation.gov.uk/ukpga/2000/14); there are amendments to section 23 not relevant to these Regulations.
 
+[^c-392ff54f48643c7cc207af46d17538ed]: Commencement: Reg. 5 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)
+
 [^f00007]: Footnote: Section 142 has been prospectively repealed by section 63(2) of, and Schedule 10 to, [2006 c. 47](https://www.legislation.gov.uk/ukpga/2006/47).
 
 [^f00008]: Footnote: Section 113B was inserted by section 163(2) of [2005 c. 15](https://www.legislation.gov.uk/ukpga/2005/15) and amended by section 63(1) of, and paragraph 14 of Part 2 of Schedule 9 to, [2006 c. 47](https://www.legislation.gov.uk/ukpga/2006/47).
+
+[^c-40dd35841aaa8cc1f991a8203fed7fe2]: Commencement: Reg. 6 in force at 1.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1087/regulation/1/1)

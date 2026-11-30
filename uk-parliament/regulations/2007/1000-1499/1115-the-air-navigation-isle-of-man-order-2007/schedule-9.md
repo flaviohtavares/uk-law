@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 9
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-9
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 9 — Public transport and aerial work
 
+*Extent: E+W+S+N.I.*
+
 Article 68
 
-### 1. General rules
+### 1. General rules[^c-45aa0847e0067bb0e985e0b3a3257a04]
 
 (1) Subject to the provisions of this Schedule, aerial work means any purpose (other than public transport) for which an aircraft is flown if valuable consideration is given or promised in respect of the flight or the purpose of the flight.
 
@@ -51,7 +55,7 @@ be deemed to be a private flight.
   - (iii) another subsidiary of the same holding company;
 - (b) this paragraph “holding company” and “subsidiary” have the meanings respectively specified in section 736 of the Companies Act 1985[^f00015].
 
-### 2. Exceptions — flying displays etc.
+### 2. Exceptions — flying displays etc.[^c-0f15c50780c457a5c49da5dbcc944757]
 
 (1) A flight shall, for the purposes of Part 4 of this Order, be deemed to be a private flight if—
 
@@ -74,7 +78,7 @@ or falls within both (a) and (b) above.
 
 (3) Any prize falling within sub-paragraph (2)(b) shall be deemed for the purposes of this Order not to constitute remuneration for services as a pilot.
 
-### 3. Exceptions — charity flights
+### 3. Exceptions — charity flights[^c-b6c01ae920b2e04e2e46b3fd68638825]
 
 (1) Subject to sub-paragraph (2), a flight shall be deemed to be a private flight if the only valuable consideration given or promised in respect of the flight or the purpose of the flight other than—
 
@@ -87,7 +91,7 @@ is given or promised to a registered charity which is not the operator of the ai
 
 (3) In this paragraph “**registered charity**” has the same meaning as in the Charities Registration Act 1989 (an Act of Tynwald), and includes an institution which is prescribed under section 2(3) of that Act.
 
-### 4. Exceptions — cost sharing
+### 4. Exceptions — cost sharing[^c-a4e72254e253301fdc55ee1b281cad29]
 
 (1) Subject to sub-paragraph (4), a flight shall be deemed to be a private flight if the only valuable consideration given or promised in respect of the flight or the purpose of the flight falls within sub-paragraph (2) and the criteria in sub-paragraph (3) are satisfied.
 
@@ -108,7 +112,7 @@ or falls within any two or all three of (a) to (c) above.
 
 (4) If valuable consideration specified in paragraph 1(3)(c) is given or promised the flight shall for the purposes of Part 3 of this Order (other than articles 14(2) and 15(2))be deemed to be for the purpose of public transport.
 
-### 5. Exceptions — recovery of direct costs
+### 5. Exceptions — recovery of direct costs[^c-98e76901b8c33c273fdf4b7471f13414]
 
 (1) Subject to sub-paragraph (2), a flight shall be deemed to be a private flight if the only valuable consideration given or promised in respect of the flight or the purpose of the flight other than—
 
@@ -119,7 +123,7 @@ is the payment of the whole or part of the direct costs otherwise payable by the
 
 (2) If valuable consideration specified in paragraph 1(3)(c) is given or promised the flight shall for the purposes of Part 3 of this Order (other than articles 14(2) and 15(2)) be deemed to be for the purpose of public transport.
 
-### 6. Exceptions — jointly owned aircraft
+### 6. Exceptions — jointly owned aircraft[^c-c63922a7297f19a559a45c3e18d0ac41]
 
 (1) A flight shall be deemed to be a private flight if the aircraft falls within sub-paragraph (2) and the only valuable consideration given or promised in respect of the flight or the purpose of the flight falls within sub-paragraph (3).
 
@@ -137,7 +141,7 @@ is the payment of the whole or part of the direct costs otherwise payable by the
 
 or falls within both (a) and (b) above.
 
-### 7. Exceptions — parachuting
+### 7. Exceptions — parachuting[^c-7bff58212ca2463690bdf04bcca68d6b]
 
 (1) A flight shall be deemed to be for the purpose of aerial work if it is a flight in respect of which valuable consideration has been given or promised for the carriage of passengers and which is for the purpose of—
 
@@ -149,4 +153,18 @@ or falls within both (a) and (b) above.
 
 ## Annotations
 
+[^c-45aa0847e0067bb0e985e0b3a3257a04]: Commencement: Sch. 9 para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
 [^f00015]: Footnote: [1985 c.6](https://www.legislation.gov.uk/ukpga/1985/6).
+
+[^c-0f15c50780c457a5c49da5dbcc944757]: Commencement: Sch. 9 para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-b6c01ae920b2e04e2e46b3fd68638825]: Commencement: Sch. 9 para. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-a4e72254e253301fdc55ee1b281cad29]: Commencement: Sch. 9 para. 4 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-98e76901b8c33c273fdf4b7471f13414]: Commencement: Sch. 9 para. 5 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-c63922a7297f19a559a45c3e18d0ac41]: Commencement: Sch. 9 para. 6 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-7bff58212ca2463690bdf04bcca68d6b]: Commencement: Sch. 9 para. 7 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 27
 act: The Air Navigation (Isle of Man) Order 2007
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 27. Pre-flight action by commander of aircraft
+## 27. Pre-flight action by commander of aircraft[^c-1180ba23ef23efa5e2cb9d10e669462c]
+
+*Extent: E+W+S+N.I.*
 
 The commander of an aircraft registered in the Isle of Man shall take all reasonable steps to satisfy himself before the aircraft takes off—
 
@@ -27,3 +31,7 @@ The commander of an aircraft registered in the Isle of Man shall take all reason
 - (e) in the case of a flying machine or airship, that sufficient fuel, oil and engine coolant (if required) are carried for the intended flight, and that a safe margin has been allowed for contingencies;
 - (f) in the case of a flying machine, that having regard to the performance of the flying machine in the conditions to be expected on the intended flight, and to any obstructions at the places of departure and intended destination and on the intended route, it is capable of safely taking off, reaching and maintaining a safe height thereafter and making a safe landing at the place of intended destination; and
 - (g) that any pre-flight check system established by the aircraft manufacturer has been complied with by each member of the crew of the aircraft.
+
+## Annotations
+
+[^c-1180ba23ef23efa5e2cb9d10e669462c]: Commencement: Art. 27 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

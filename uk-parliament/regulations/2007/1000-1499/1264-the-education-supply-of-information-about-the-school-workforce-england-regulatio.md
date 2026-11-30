@@ -3,16 +3,16 @@ title: The Education (Supply of Information about the School Workforce) (England
 id: uksi/2007/1264
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-17'
-text_date: null
-extent: null
+text_date: '2007-04-17'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1264
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1264/pdfs/uksiem_20071264_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1264/pdfs/uksi_20071264_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1264/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1264/data.pdf
+pending_changes: 29
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Supply of Information about the School Workforce) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (29).** Text as at 2007-04-17. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1264
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1264
 
@@ -42,13 +48,13 @@ Coming into force
 
 In exercise of the powers conferred upon the Secretary of State by sections 114(1), (2)(c), (3) and (6) and 120(2) of the Education Act 2005[^f00001], the Secretary of State for Education and Skills makes the following Regulations:
 
-## 1. Citation and Commencement
+## 1. Citation and Commencement[^c-091e920e93b36f48a132bf3084d010aa]
 
 (1) These Regulations may be cited as the Education (Supply of Information about the School Workforce) (England) Regulations 2007 and come into force on 25th May 2007.
 
 (2) These Regulations apply in relation to schools and authorities in England.
 
-## 2. Interpretation
+## 2. Interpretation[^c-2a1b88eea5faa8580b05bd0ffd26ebf5]
 
 (1) In these Regulations—
 
@@ -66,25 +72,25 @@ In exercise of the powers conferred upon the Secretary of State by sections 114(
 
 (2) In these Regulations, a “teaching assistant” means a person who carries out work under paragraph 10 of Schedule 2 to the 2003 Regulations.
 
-## 3. Persons to whom a school proprietor or an authority may be required to supply information
+## 3. Persons to whom a school proprietor or an authority may be required to supply information[^c-f587c7ae95a218f9b44eb6fb62ac3b06]
 
 For the purposes of section 114(2)(c) of the 2005 Act, an authority is a prescribed person.
 
-## 4. Provision of information to authorities by schools maintained by them
+## 4. Provision of information to authorities by schools maintained by them[^c-47e6026b623edbd31f99ee24f171c69b]
 
 On receiving a request from the authority by which a school is maintained, the proprietor of that school must provide to that authority such information referred to in Schedule 1 to these Regulations as is so requested concerning each qualifying worker or qualifying trainee employed at or otherwise engaged to work at that school.
 
-## 5. Provision of information by authorities to the Secretary of State
+## 5. Provision of information by authorities to the Secretary of State[^c-4348b7eec0146cca59ddddcf4347d8cf]
 
 Within twenty-seven days of receiving a request from the Secretary of State, an authority must provide him such information referred to in Schedule 1 as has been supplied to that authority under regulation 4 or concerning each qualifying worker or qualifying trainee employed or otherwise engaged by that authority, as is so requested.
 
-## 6. Provision of information by Academies, city technology colleges, city colleges for the technology of the arts to the Secretary of State
+## 6. Provision of information by Academies, city technology colleges, city colleges for the technology of the arts to the Secretary of State[^c-b96643ef97822b4eb89c378dff2e42f4]
 
 Within twenty-seven days of receiving a request from the Secretary of State, the proprietor of an Academy, a city technology college or a city college for the technology of the arts must provide him such of the information referred to in Schedule 1 to these Regulations as is so requested in respect of qualifying workers or qualifying trainees employed or otherwise engaged to work at that school.
 
 **Persons to whom the Secretary of State may supply information for qualifying purposes**
 
-**7.** (1) For the purposes of section 114(3) of the 2005 Act, the persons referred to in paragraph (2) are prescribed persons.
+**7.**[^c-b2145a2cf292c4d2e93cf4b8f0bc06b3] (1) For the purposes of section 114(3) of the 2005 Act, the persons referred to in paragraph (2) are prescribed persons.
 
 (2) The persons referred to in paragraph (1) are—
 
@@ -104,7 +110,7 @@ Within twenty-seven days of receiving a request from the Secretary of State, the
 
 **Supply by the Secretary of State of information to persons who lawfully held or could have required the supply of that information**
 
-**8.** (1) For the purposes of section 114(6) of the 2005 Act, the persons referred to in paragraph (2) are prescribed persons.
+**8.**[^c-d1dbcdee652550ec134846f1b9d8c3a2] (1) For the purposes of section 114(6) of the 2005 Act, the persons referred to in paragraph (2) are prescribed persons.
 
 (2) The persons referred to in paragraph (1) are—
 
@@ -118,11 +124,11 @@ Within twenty-seven days of receiving a request from the Secretary of State, the
 
 **Prohibition on further disclosure**
 
-**9.** No person to whom information is supplied by virtue of these Regulations may further disclose that information other than pursuant to an order of the court, an enactment or rule of law.
+**9.**[^c-c86e131872c4df680dc5d2acd0cf4189] No person to whom information is supplied by virtue of these Regulations may further disclose that information other than pursuant to an order of the court, an enactment or rule of law.
 
 **Effect of section 497 of the 1996 Act**
 
-**10.** Section 497 of the 1996 Act is, in relation to the duties imposed by these Regulations to have effect as if the reference in subsection (2)(a) of that section to a local education authority were a reference to an authority.
+**10.**[^c-5f1041ffee5eca951edf1a1e49f81cc6] Section 497 of the 1996 Act is, in relation to the duties imposed by these Regulations to have effect as if the reference in subsection (2)(a) of that section to a local education authority were a reference to an authority.
 
 Jim Knight
 
@@ -138,9 +144,9 @@ Regulations 4, 5 and 6
 
 ### PART 1 — All Qualifying Workers and Qualifying Trainees
 
-**1.** In respect of each person who, during all or part of the census period or on the census date, is or has been employed or otherwise engaged to work at the school for a period of at least one month or will have completed such a period by the end of his contract, the following information.
+**1.**[^c-3ffedbc77e4a55af6c272937b6d2a8c9] In respect of each person who, during all or part of the census period or on the census date, is or has been employed or otherwise engaged to work at the school for a period of at least one month or will have completed such a period by the end of his contract, the following information.
 
-**2.** (1) The person’s—
+**2.**[^c-7cca837b8ab5d08d4d34920c42a1af30] (1) The person’s—
 
 - (a) gender;
 - (b) date of birth;
@@ -149,46 +155,46 @@ Regulations 4, 5 and 6
 - (e) ethnic group; and
 - (f) unique reference number assigned by or on behalf of the Department for Education and Skills, where such a number is held.
 
-**3.** The post held by the person and the role or roles the person carries out.
+**3.**[^c-8ce61deade2d12eb926ea6fedcbccbb7] The post held by the person and the role or roles the person carries out.
 
-**4.** Whether the person has met the standards required for higher level teaching assistants published by the Secretary of State under paragraph 10 of Schedule 2 to the 2003 Regulations.
+**4.**[^c-84792393a1bca37369ac38e79d2d5b4b] Whether the person has met the standards required for higher level teaching assistants published by the Secretary of State under paragraph 10 of Schedule 2 to the 2003 Regulations.
 
-**5.** If known, where the person has a disability within the meaning of section 1(1) of the Disability Discrimination Act 1995[^f00013].
+**5.**[^c-996444edbf57f9d5fc5d3260de46c6c4] If known, where the person has a disability within the meaning of section 1(1) of the Disability Discrimination Act 1995[^f00013].
 
-**6.** In respect of the contract of employment or contract for services —
+**6.**[^c-fc3227389b0aea64c363fcfd6c6dba14] In respect of the contract of employment or contract for services —
 
 - (a) the type of contract;
 - (b) the date when that contract started; and
 - (c) where applicable, the date on which that contract ended or is due to end.
 
-**7.** Where the person is absent on the census date the fact of that absence.
+**7.**[^c-5b11ade75045e5ef24ea15f6d53ec9d9] Where the person is absent on the census date the fact of that absence.
 
 ### PART 2 — All school teachers and teaching assistants
 
-**8.** In respect of each teacher or teaching assistant who, at any time during the census period or on the census date, was or is employed or otherwise was or is engaged to work for one month or more at the school or for the authority or will have completed such a period by the end of his contract, the following information.
+**8.**[^c-0689c192796e318c143937a9d6d29a00] In respect of each teacher or teaching assistant who, at any time during the census period or on the census date, was or is employed or otherwise was or is engaged to work for one month or more at the school or for the authority or will have completed such a period by the end of his contract, the following information.
 
-**9.** Where that person has started on a contract of employment or contract for services since the previous census date or the end of the previous census period, details of his employment or otherwise immediately prior to that start.
+**9.**[^c-f238ad8c6c1a767ba6f677633cf5a04b] Where that person has started on a contract of employment or contract for services since the previous census date or the end of the previous census period, details of his employment or otherwise immediately prior to that start.
 
-**10.** In respect of the contract of employment or contract for services the hours and weeks stipulated in the contract.
+**10.**[^c-f86d2e654167640e649b85d25b9fbffb] In respect of the contract of employment or contract for services the hours and weeks stipulated in the contract.
 
-**11.** Where that person was or is employed or engaged to work in a period of continuous employment, the date that period started.
+**11.**[^c-023d3381bbc5447b7a6d2c912bc34783] Where that person was or is employed or engaged to work in a period of continuous employment, the date that period started.
 
-**12.** Whether or not that person is a qualified teacher.
+**12.**[^c-effad00d41be7c46176cb9dcb9ee5cf8] Whether or not that person is a qualified teacher.
 
-**13.** The remuneration including where applicable details of annual salary, the position of that salary on any relevant pay scale and whether any part of such is safeguarded, whether a daily rate of pay is payable and any additional payments as provided for by virtue of the Document or a code which conveys that information.
+**13.**[^c-7024ce19933f19ca2eefa56d0d5df4d1] The remuneration including where applicable details of annual salary, the position of that salary on any relevant pay scale and whether any part of such is safeguarded, whether a daily rate of pay is payable and any additional payments as provided for by virtue of the Document or a code which conveys that information.
 
-**14.** In respect of each subject taught by that person, the subject taught, the National Curriculum year group who are taught that subject by him and the amount of tuition he has provided or will have provided in that subject to that year group during the period of seven days starting on the Monday immediately prior to the census date.
+**14.**[^c-d1eb4ec563fe58a0af7ebb2aa4765e99] In respect of each subject taught by that person, the subject taught, the National Curriculum year group who are taught that subject by him and the amount of tuition he has provided or will have provided in that subject to that year group during the period of seven days starting on the Monday immediately prior to the census date.
 
-**15.** Where that person holds a qualification which is of a higher level than A level, the type, subject or subjects of that qualification and whether it has been verified by his employer or the person to whom he is engaged to provide services.
+**15.**[^c-d45b6fb7dd6296e2d8b98c40fe4d22ce] Where that person holds a qualification which is of a higher level than A level, the type, subject or subjects of that qualification and whether it has been verified by his employer or the person to whom he is engaged to provide services.
 
-**16.** In respect of a qualifying trainee who is undertaking a course of initial teacher training, the type of course or programme.
+**16.**[^c-bcef845c0ea1f7e9fa5bdaae6fed898c] In respect of a qualifying trainee who is undertaking a course of initial teacher training, the type of course or programme.
 
-**17.** In respect of each occasion on which that person was absent at any time during the census period or on the census date—
+**17.**[^c-df5bce5474ae26402f5103b1e5acbce9] In respect of each occasion on which that person was absent at any time during the census period or on the census date—
 
 - (a) the reason for the absence; and
 - (b) for that period of absence, the first and, where applicable, the last day on which the person was absent and the number of working days lost.
 
-**18.** Where that person’s contract of employment or contract for services terminated during the census period, the reason for that termination and where he has secured further employment, its location and type.
+**18.**[^c-28bae9707eb9f79b78a876b7dc7d57e6] Where that person’s contract of employment or contract for services terminated during the census period, the reason for that termination and where he has secured further employment, its location and type.
 
 EXPLANATORY NOTE
 
@@ -214,11 +220,25 @@ A regulatory impact assessment of the effect that this instrument will have on t
 
 [^f00001]: Footnote: [2005 c. 18](https://www.legislation.gov.uk/ukpga/2005/18), for the meaning of “prescribed” and “regulations” see section 114(10).
 
+[^c-091e920e93b36f48a132bf3084d010aa]: Commencement: Reg. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-2a1b88eea5faa8580b05bd0ffd26ebf5]: Commencement: Reg. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
 [^f00002]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56).
 
 [^f00003]: Footnote: [2002 c. 32](https://www.legislation.gov.uk/ukpga/2002/32).
 
 [^f00004]: Footnote: [S.I. 2003/1663](https://www.legislation.gov.uk/uksi/2003/1663).
+
+[^c-f587c7ae95a218f9b44eb6fb62ac3b06]: Commencement: Reg. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-47e6026b623edbd31f99ee24f171c69b]: Commencement: Reg. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-4348b7eec0146cca59ddddcf4347d8cf]: Commencement: Reg. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-b96643ef97822b4eb89c378dff2e42f4]: Commencement: Reg. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-b2145a2cf292c4d2e93cf4b8f0bc06b3]: Commencement: Reg. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
 
 [^f00005]: Footnote: The Qualifications and Curriculum Authority was established by section 21 of the [Education Act (c. 44)](https://www.legislation.gov.uk/ukpga/1997/44).
 
@@ -236,4 +256,46 @@ A regulatory impact assessment of the effect that this instrument will have on t
 
 [^f00012]: Footnote: Service Children’s Education is a part of the Ministry of Defence.
 
+[^c-d1dbcdee652550ec134846f1b9d8c3a2]: Commencement: Reg. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-c86e131872c4df680dc5d2acd0cf4189]: Commencement: Reg. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-5f1041ffee5eca951edf1a1e49f81cc6]: Commencement: Reg. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-3ffedbc77e4a55af6c272937b6d2a8c9]: Commencement: Sch. 1 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-7cca837b8ab5d08d4d34920c42a1af30]: Commencement: Sch. 1 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-8ce61deade2d12eb926ea6fedcbccbb7]: Commencement: Sch. 1 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-84792393a1bca37369ac38e79d2d5b4b]: Commencement: Sch. 1 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-996444edbf57f9d5fc5d3260de46c6c4]: Commencement: Sch. 1 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
 [^f00013]: Footnote: [1995 c. 50](https://www.legislation.gov.uk/ukpga/1995/50).
+
+[^c-fc3227389b0aea64c363fcfd6c6dba14]: Commencement: Sch. 1 para. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-5b11ade75045e5ef24ea15f6d53ec9d9]: Commencement: Sch. 1 para. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-0689c192796e318c143937a9d6d29a00]: Commencement: Sch. 1 para. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-f238ad8c6c1a767ba6f677633cf5a04b]: Commencement: Sch. 1 para. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-f86d2e654167640e649b85d25b9fbffb]: Commencement: Sch. 1 para. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-023d3381bbc5447b7a6d2c912bc34783]: Commencement: Sch. 1 para. 11 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-effad00d41be7c46176cb9dcb9ee5cf8]: Commencement: Sch. 1 para. 12 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-7024ce19933f19ca2eefa56d0d5df4d1]: Commencement: Sch. 1 para. 13 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-d1eb4ec563fe58a0af7ebb2aa4765e99]: Commencement: Sch. 1 para. 14 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-d45b6fb7dd6296e2d8b98c40fe4d22ce]: Commencement: Sch. 1 para. 15 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-bcef845c0ea1f7e9fa5bdaae6fed898c]: Commencement: Sch. 1 para. 16 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-df5bce5474ae26402f5103b1e5acbce9]: Commencement: Sch. 1 para. 17 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)
+
+[^c-28bae9707eb9f79b78a876b7dc7d57e6]: Commencement: Sch. 1 para. 18 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1264/regulation/1/1)

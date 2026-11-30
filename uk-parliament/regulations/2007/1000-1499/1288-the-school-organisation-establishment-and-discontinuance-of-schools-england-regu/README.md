@@ -3,15 +3,15 @@ title: The School Organisation (Establishment and Discontinuance of Schools) (En
 id: uksi/2007/1288
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-26'
-text_date: null
-extent: null
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1288/pdfs/uksiem_20071288_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1288/pdfs/uksi_20071288_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1288/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1288/data.pdf
 pending_changes: 91
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1288
 
@@ -46,10 +50,14 @@ In exercise of the powers conferred upon the Secretary of State by sections 7, 8
 
 ### PART 1 — General
 
+*Extent: E+W*
+
 - [Section 1 — Citation, commencement and application](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 
 ### PART 2 — Proposals for establishment of new schools in a competition
+
+*Extent: E+W*
 
 - [Section 3 — Information to be contained in a competition notice](part-2/section-3.md)
 - [Section 4 — Prescribed interval after which competition notice may specify a date for the submission of proposals](part-2/section-4.md)
@@ -62,16 +70,22 @@ In exercise of the powers conferred upon the Secretary of State by sections 7, 8
 
 ### PART 3 — Proposals for the establishment of new maintained schools with consent of Secretary of State or in special cases
 
+*Extent: E+W*
+
 - [Section 11 — Information to be contained in proposals under section 10](part-3/section-11.md)
 - [Section 12 — Information to be contained in proposals under section 11](part-3/section-12.md)
 - [Section 13 — Manner in which local education authority or proposers must publish details of proposals under sections 10 and 11](part-3/section-13.md)
 
 ### PART 4 — Proposals for discontinuance of schools
 
+*Extent: E+W*
+
 - [Section 14 — Information to be contained in discontinuance proposals](part-4/section-14.md)
 - [Section 15 — Manner in which the local education authority or governing body must submit and publish details of the discontinuance proposals](part-4/section-15.md)
 
 ### PART 5 — Consideration of Proposals by Local Education Authority or by the Adjudicator
+
+*Extent: E+W*
 
 - [Section 16 — Objections and Comments](part-5/section-16.md)
 - [Section 17 — Approval of proposals with modifications after consultation](part-5/section-17.md)
@@ -90,6 +104,8 @@ In exercise of the powers conferred upon the Secretary of State by sections 7, 8
 
 ### PART 6 — Consultation and revocation
 
+*Extent: E+W*
+
 - [Section 30 — Consultation](part-6/section-30.md)
 - [Section 31 — Revocation](part-6/section-31.md)
 
@@ -102,6 +118,8 @@ In exercise of the powers conferred upon the Secretary of State by sections 7, 8
 - [SCHEDULE 7](schedule-7.md)
 - [SCHEDULE 8](schedule-8.md)
 
+*Extent: E+W*
+
 Jim Knight
 
 Minister of State
@@ -109,6 +127,8 @@ Minister of State
 Department for Education and Skills
 
 26th April 2007
+
+*Extent: E+W*
 
 EXPLANATORY NOTE
 

@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 4
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-4
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,19 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 4
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 4 — Radio communication and radio navigation equipment to be carried in aircraft
 
+*Extent: E+W+S+N.I.*
+
 Article 15
 
-**1.** Subject to paragraph 3, every aircraft shall be provided, when flying in the circumstances specified in the first column of the Table in paragraph 2 of this Schedule, with the scales of equipment respectively indicated in the second column of that Table; provided that, if the aircraft is flying in a combination of such circumstances the scales of equipment shall not on that account be required to be duplicated.
+**1.**[^c-49f31c3243f9cff408ddc78310cd30d0] Subject to paragraph 3, every aircraft shall be provided, when flying in the circumstances specified in the first column of the Table in paragraph 2 of this Schedule, with the scales of equipment respectively indicated in the second column of that Table; provided that, if the aircraft is flying in a combination of such circumstances the scales of equipment shall not on that account be required to be duplicated.
 
-**2.** Table
+**2.**[^c-e27719389db9d85435a30c5f981a126f] Table
 
 <table>
 <thead>
@@ -53,11 +57,11 @@ Article 15
 </tbody>
 </table>
 
-**3.** (1) In the case of sub-paragraphs (1), (2), (3), (4)(a), (4)(c) and (5) of paragraph 2, the specified equipment need not be carried if the appropriate air traffic control unit otherwise permits in relation to the particular flight and the aircraft complies with any instructions which the air traffic control unit may give in the particular case.
+**3.**[^c-d3807ab12b6cf130978b64a9484c7a3d] (1) In the case of sub-paragraphs (1), (2), (3), (4)(a), (4)(c) and (5) of paragraph 2, the specified equipment need not be carried if the appropriate air traffic control unit otherwise permits in relation to the particular flight and the aircraft complies with any instructions which the air traffic control unit may give in the particular case.
 
 (2) An aircraft which is not a public transport aircraft and which is flying in Class D or Class E airspace shall not be required to be provided with distance measuring equipment in accordance with paragraph (b) of Scale F when flying in the circumstances specified in sub-paragraph (1)(a) of paragraph 2.
 
-**4.** The scales of radio communication and radio navigation equipment indicated in the foregoing Table shall be as follows—
+**4.**[^c-80878d6594a69704ceedd0b6c7513634] The scales of radio communication and radio navigation equipment indicated in the foregoing Table shall be as follows—
 
 - *Scale A*
 
@@ -108,7 +112,7 @@ Article 15
 
   An airborne collision avoidance system.
 
-**5.** In this Schedule—
+**5.**[^c-f873c7e3933f36bfa38ab4a3ea0b63a3] In this Schedule—
 
 (1) “**Airborne collision avoidance system**” means an aeroplane system which conforms to requirements prescribed for the purpose; is based on secondary surveillance radar transponder signals; operates independently of ground based equipment and which is designed to provide advice and appropriate avoidance manoeuvres to the pilot in relation to other aeroplanes which are equipped with secondary surveillance radar and are in undue proximity;
 
@@ -126,3 +130,15 @@ Article 15
 - (b) being operated in accordance with such instructions as may be given to the aircraft by the appropriate air traffic control unit;
 
 (7) “**VHF omni-range equipment**” means radio navigation equipment capable of giving visual indications of bearings of the aircraft by means of signals received from very high frequency omni-directional radio ranges.
+
+## Annotations
+
+[^c-49f31c3243f9cff408ddc78310cd30d0]: Commencement: Sch. 4 para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-e27719389db9d85435a30c5f981a126f]: Commencement: Sch. 4 para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-d3807ab12b6cf130978b64a9484c7a3d]: Commencement: Sch. 4 para. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-80878d6594a69704ceedd0b6c7513634]: Commencement: Sch. 4 para. 4 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-f873c7e3933f36bfa38ab4a3ea0b63a3]: Commencement: Sch. 4 para. 5 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

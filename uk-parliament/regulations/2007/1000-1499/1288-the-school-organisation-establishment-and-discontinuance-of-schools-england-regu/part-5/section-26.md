@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 26
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '26'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 26
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 26. Publication of revocation proposals
+## 26. Publication of revocation proposals[^c-2592463488a97fafd86d86c01062ec41]
+
+*Extent: E+W*
 
 (1) Schedule 6 has effect for the purpose of applying, with modifications where specified, provisions of Part 1 of Schedule 2 to the Act in relation to proposals published under paragraph 21(4) of Schedule 2 to the Act (“revocation proposals”).
 
@@ -30,3 +34,7 @@ summary: ''
 (4) The proposers must submit their revocation proposals within 1 week of the date of publication to the local education authority.
 
 (5) Where the initial decision in relation to the original proposals was made by the adjudicator, the local education authority must refer the revocation proposals, together with any objections or comments in relation to them, to him, within 2 weeks of the end of the period for making objections and comments prescribed in paragraph 5 of Schedule 2 to the Act as modified by Schedule 6 to these Regulations.
+
+## Annotations
+
+[^c-2592463488a97fafd86d86c01062ec41]: Commencement: Reg. 26 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 12
 act: The Air Navigation (Isle of Man) Order 2007
 section: '12'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 12. Requirement for a certificate of release to service
+## 12. Requirement for a certificate of release to service[^c-4b2fbd286d5ebb8699b10f5280bd0c01]
+
+*Extent: E+W+S+N.I.*
 
 (1) This article applies to any aircraft registered in the Isle of Man in respect of which a certificate of airworthiness is in force.
 
@@ -67,3 +71,7 @@ shall be installed or placed on board for use in an aircraft to which this artic
 - (g) the holder of an aircraft maintenance licence under Part 66 rendered valid under this Order, in accordance with the privileges endorsed on the licence.
 
 (11) In this article the expression “**repair**” includes in relation to a compass the adjustment and compensation thereof and the expression “**repaired**” shall be construed accordingly.
+
+## Annotations
+
+[^c-4b2fbd286d5ebb8699b10f5280bd0c01]: Commencement: Art. 12 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

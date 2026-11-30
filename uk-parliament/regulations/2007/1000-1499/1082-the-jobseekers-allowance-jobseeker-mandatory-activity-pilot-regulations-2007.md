@@ -3,15 +3,15 @@ title: The Jobseeker’s Allowance (Jobseeker Mandatory Activity) Pilot Regulati
 id: uksi/2007/1082
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-28'
-text_date: null
-extent: null
+text_date: '2007-04-02'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1082
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1082/pdfs/uksiem_20071082_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1082/pdfs/uksi_20071082_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1082/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1082/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Jobseeker’s Allowance (Jobseeker Mandatory Activity) Pilot Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-02. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1082
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2007 No. 1082
 
@@ -44,13 +48,13 @@ A draft of these Regulations has been laid before Parliament in accordance with 
 
 The Social Security Advisory Committee has agreed that proposals in respect of these Regulations should not be referred to it[^f00003].
 
-## 1. Citation, commencement and duration
+## 1. Citation, commencement and duration[^c-88ed6c6c8e8ec14d636ec1044aec1fc9]
 
 (1) These Regulations may be cited as the Jobseeker’s Allowance (Jobseeker Mandatory Activity) Pilot Regulations 2007 and shall come into force on 2nd April 2007.
 
 (2) These Regulations shall cease to have effect on 1st April 2008.
 
-## 2. Interpretation
+## 2. Interpretation[^c-549eaef776fe2177527c5adad3569567]
 
 (1) In these Regulations—
 
@@ -61,7 +65,7 @@ The Social Security Advisory Committee has agreed that proposals in respect of t
 
 (2) In respect of any period throughout which a member of a joint-claim couple is claiming a joint-claim jobseeker’s allowance, the other member of that couple shall, for the purposes of these Regulations, also be treated as claiming benefit throughout that period.
 
-## 3. Application of the Jobseeker Mandatory Activity Pilot
+## 3. Application of the Jobseeker Mandatory Activity Pilot[^c-2ec530e67814fedd3fd2637d166bc45f]
 
 (1) In relation to a person to whom paragraph (2) applies—
 
@@ -98,7 +102,7 @@ The Social Security Advisory Committee has agreed that proposals in respect of t
 - (a) his jobseeker’s allowance is not payable under section 19 of the Jobseekers Act 1995, or
 - (b) he be subject to a sanction under section 20A of that Act.
 
-## 4. Transitional provisions
+## 4. Transitional provisions[^c-7cc0f9103b69e43aabfd65820aafa96a]
 
 References in these Regulations to a person to whom regulation 3(2) applies shall include a person to whom regulation 3(2) of the Jobseeker’s Allowance (Jobseeker Mandatory Activity) Pilot Regulations 2005[^f00012] applied immediately before those Regulations ceased to have effect.
 
@@ -112,7 +116,7 @@ Department for Work and Pensions
 
 28th March 2007
 
-## SCHEDULE
+## SCHEDULE[^c-cae022fca49bfd2536d94606d47fd5f2]
 
 Regulation 2(1)
 
@@ -153,11 +157,17 @@ A full Regulatory Impact Assessment has not been produced for this instrument be
 
 [^f00003]: Footnote: *See* section 173(1)(b) of the Social Security Administration Act [1992 (c.5)](https://www.legislation.gov.uk/ukpga/1992/5). Paragraph 67 of Schedule 2 to the Jobseekers Act 1995 added that Act to the list of “relevant enactments” in respect of which regulations must normally be referred to the Committee.
 
+[^c-88ed6c6c8e8ec14d636ec1044aec1fc9]: Commencement: Reg. 1 in force at 2.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1082/regulation/1/1)
+
+[^c-549eaef776fe2177527c5adad3569567]: Commencement: Reg. 2 in force at 2.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1082/regulation/1/1)
+
 [^f00004]: Footnote: [S.I. 1975/556](https://www.legislation.gov.uk/uksi/1975/556). Regulation 8A was inserted by [S.I. 1996/2367](https://www.legislation.gov.uk/uksi/1996/2367); the relevant amending instruments are S.I.s [2000/3120](https://www.legislation.gov.uk/uksi/2000/3120), [2001/518](https://www.legislation.gov.uk/uksi/2001/518) and [1711](https://www.legislation.gov.uk/uksi/2001/1711) and [2002/490](https://www.legislation.gov.uk/uksi/2002/490).
 
 [^f00005]: Footnote: [S.I. 1996/207](https://www.legislation.gov.uk/uksi/1996/207).
 
 [^f00006]: Footnote: [1973 c.50](https://www.legislation.gov.uk/ukpga/1973/50). Section 2 was amended by section 25 of the Employment Act [1988 (c.19)](https://www.legislation.gov.uk/ukpga/1988/19), Schedule 7 to the Employment Act [1989 (c.38)](https://www.legislation.gov.uk/ukpga/1989/38) and section 47 of the Trade Union Reform and Employment Rights Act [1993 (c.19)](https://www.legislation.gov.uk/ukpga/1993/19).
+
+[^c-2ec530e67814fedd3fd2637d166bc45f]: Commencement: Reg. 3 in force at 2.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1082/regulation/1/1)
 
 [^f00007]: Footnote: Regulation 69 was substituted by [S.I. 2000/239](https://www.legislation.gov.uk/uksi/2000/239). Relevant amending instruments are S.I.s [2000/1370](https://www.legislation.gov.uk/uksi/2000/1370) and [1978](https://www.legislation.gov.uk/uksi/2000/1978), [2001/1029](https://www.legislation.gov.uk/uksi/2001/1029) and [2005/3466](https://www.legislation.gov.uk/uksi/2005/3466).
 
@@ -169,4 +179,8 @@ A full Regulatory Impact Assessment has not been produced for this instrument be
 
 [^f00011]: Footnote: Regulation 23A was inserted by [S.I. 2000/1978](https://www.legislation.gov.uk/uksi/2000/1978).
 
+[^c-7cc0f9103b69e43aabfd65820aafa96a]: Commencement: Reg. 4 in force at 2.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1082/regulation/1/1)
+
 [^f00012]: Footnote: [S.I. 2005/3466](https://www.legislation.gov.uk/uksi/2005/3466).
+
+[^c-cae022fca49bfd2536d94606d47fd5f2]: Commencement: Sch. in force at 2.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1082/regulation/1/1)

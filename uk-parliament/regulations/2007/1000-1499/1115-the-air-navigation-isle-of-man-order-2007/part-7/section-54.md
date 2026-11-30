@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 54
 act: The Air Navigation (Isle of Man) Order 2007
 section: '54'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/54
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 54
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 54. Offences in relation to documents and records
+## 54. Offences in relation to documents and records[^c-094ff3858507f6cde27090a70b346e6d]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person shall not with intent to deceive—
 
@@ -33,3 +37,7 @@ and in this paragraph a reference to a certificate, licence, approval, permissio
 (5) A person shall not purport to issue any certificate for the purposes of this Order or of any regulations made thereunder unless he is authorised to do so under this Order.
 
 (6) A person shall not issue any such certificate as aforesaid unless he has satisfied himself that all statements in the certificate are correct.
+
+## Annotations
+
+[^c-094ff3858507f6cde27090a70b346e6d]: Commencement: Art. 54 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

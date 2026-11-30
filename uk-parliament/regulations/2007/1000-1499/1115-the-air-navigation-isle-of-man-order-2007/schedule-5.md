@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 5
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-5
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 5 — Aircraft, engine and propeller log books
 
+*Extent: E+W+S+N.I.*
+
 Article 17
 
-### 1. Aircraft log book
+### 1. Aircraft log book[^c-a6761a11ff2fb914d096cbeaf1a85802]
 
 The following entries shall be included in the aircraft log book—
 
@@ -38,7 +42,7 @@ The following entries shall be included in the aircraft log book—
 
 (8) entries shall not be required to be made under paragraphs (5), (6) and (7) in respect of any engine or variable pitch propeller.
 
-### 2. Engine log book
+### 2. Engine log book[^c-31fc546321de69c409199d3a33ba80fd]
 
 The following entries shall be included in the engine log book—
 
@@ -59,7 +63,7 @@ The following entries shall be included in the engine log book—
 
 (7) particulars of all overhauls, repairs, replacements and modifications relating to the engine or any of its accessories.
 
-### 3. Variable pitch propeller log book
+### 3. Variable pitch propeller log book[^c-61fe2debc83ea34040e610649bbf45b4]
 
 The following entries shall be included in the variable pitch propeller log book—
 
@@ -79,3 +83,11 @@ The following entries shall be included in the variable pitch propeller log book
 (6) particulars of any defects occurring in the propeller, and of the rectification of such defects;
 
 (7) particulars of any overhauls, repairs, replacements and modifications relating to the propeller.
+
+## Annotations
+
+[^c-a6761a11ff2fb914d096cbeaf1a85802]: Commencement: Sch. 5 para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-31fc546321de69c409199d3a33ba80fd]: Commencement: Sch. 5 para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-61fe2debc83ea34040e610649bbf45b4]: Commencement: Sch. 5 para. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

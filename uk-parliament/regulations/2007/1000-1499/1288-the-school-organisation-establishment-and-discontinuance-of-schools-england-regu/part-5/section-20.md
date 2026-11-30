@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 20
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '20'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/20
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 20
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 20. Conditional approvals
+## 20. Conditional approvals[^c-8e0a054e200f38720ae2c5fc0389153f]
+
+*Extent: E+W*
 
 The following events are prescribed as specified events which (if the approval is expressed to take effect only if they occur) must occur by the date specified in the approval—
 
@@ -37,6 +41,8 @@ The following events are prescribed as specified events which (if the approval i
 - (q) where the proposals in question depend upon any of the events specified in paragraphs (a) to (p) occurring by a specified date in relation to proposals relating to any other school or proposed school, the occurrence of such an event.
 
 ## Annotations
+
+[^c-8e0a054e200f38720ae2c5fc0389153f]: Commencement: Reg. 20 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)
 
 [^f00011]: Footnote: [1990 c.8](https://www.legislation.gov.uk/ukpga/1990/8).
 

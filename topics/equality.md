@@ -143,7 +143,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Equality Act (Sexual Orientation) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1263-the-equality-act-sexual-orientation-regulations-2007.md) *(as originally made)*
+- [The Equality Act (Sexual Orientation) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1263-the-equality-act-sexual-orientation-regulations-2007.md) *(changes pending)*
 - [The Religion or Belief (Questions and Replies) Order 2007](../uk-parliament/regulations/2007/1000-1499/1038-the-religion-or-belief-questions-and-replies-order-2007.md) *(as originally made)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

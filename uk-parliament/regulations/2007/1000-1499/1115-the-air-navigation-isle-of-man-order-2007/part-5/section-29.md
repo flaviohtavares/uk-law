@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 29
 act: The Air Navigation (Isle of Man) Order 2007
 section: '29'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/29
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 29
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 29. Operation of radio in aircraft
+## 29. Operation of radio in aircraft[^c-ad30d8934efde3cb913d21b9b27adafe]
+
+*Extent: E+W+S+N.I.*
 
 (1) A radio station in an aircraft shall not be operated, whether or not the aircraft is in flight, except in accordance with the conditions of the licence issued in respect of that station under the law of the country in which the aircraft is registered or the State of the operator and by a person duly licensed or otherwise permitted to operate the radio station under that law.
 
@@ -35,3 +39,7 @@ summary: ''
 - (b) distress, urgency and safety messages and signals, in accordance with general international aeronautical practice;
 - (c) messages and signals relating to the flight of the aircraft, in accordance with general international aeronautical practice; and
 - (d) such public correspondence messages as may be permitted by or under the aircraft radio station licence referred to in paragraph (1).
+
+## Annotations
+
+[^c-ad30d8934efde3cb913d21b9b27adafe]: Commencement: Art. 29 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

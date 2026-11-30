@@ -3,16 +3,16 @@ title: The Courts Boards Areas (Amendment) Order 2007
 id: uksi/2007/1022
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-25'
-text_date: null
-extent: null
+text_date: '2007-03-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1022
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1022/pdfs/uksiem_20071022_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1022/pdfs/uksi_20071022_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1022/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1022/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Courts Boards Areas (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-03-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1022
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1022
 
@@ -46,15 +52,15 @@ Coming into force
 
 The Lord Chancellor, in exercise of the powers conferred on him by section 4(2) of Courts Act 2003[^f00001] and after having consulted the affected courts boards as required by section 4(6) of the same Act, makes the following Order:
 
-## 1. Citation and Commencement
+## 1. Citation and Commencement[^c-7fd1f24b067637dac166cb4b6192a6b9]
 
 This Order may be cited as the Courts Boards Areas (Amendment) Order 2007 and comes into force on 1st May 2007.
 
-## 2. Amendments to the Courts Boards Areas Order 2004
+## 2. Amendments to the Courts Boards Areas Order 2004[^c-44e8cf873eb4fdf1af8c691bc794dce7]
 
 For the Schedule to the Courts Boards Areas Order 2004[^f00002] substitute the Schedule to this Order.
 
-## 3. Revocations
+## 3. Revocations[^c-61852a80fe0c9f44907f7ce51f53283c]
 
 The Courts Boards Areas (Amendment) Order 2004[^f00003] is revoked.
 
@@ -62,7 +68,7 @@ Falconer of Thoroton, C.
 
 25th March 2007
 
-## SCHEDULE
+## SCHEDULE[^c-0dc0185fe9f2d34a318a8b8f0435d7da]
 
 Table 1 England
 
@@ -109,6 +115,14 @@ This Order, which comes in to force on 1st May 2007, substitutes a new Schedule 
 
 [^f00001]: Footnote: [2003 c. 39](https://www.legislation.gov.uk/ukpga/2003/39)
 
+[^c-7fd1f24b067637dac166cb4b6192a6b9]: Commencement: Art. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1022/article/1)
+
+[^c-44e8cf873eb4fdf1af8c691bc794dce7]: Commencement: Art. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1022/article/1)
+
 [^f00002]: Footnote: [S.I. 2004/1192](https://www.legislation.gov.uk/uksi/2004/1192), the original Schedule was substituted by the Schedule to [S.I. 2004/1303](https://www.legislation.gov.uk/uksi/2004/1303)
 
+[^c-61852a80fe0c9f44907f7ce51f53283c]: Commencement: Art. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1022/article/1)
+
 [^f00003]: Footnote: [S.I. 2004/1303](https://www.legislation.gov.uk/uksi/2004/1303)
+
+[^c-0dc0185fe9f2d34a318a8b8f0435d7da]: Commencement: Sch. in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1022/article/1)

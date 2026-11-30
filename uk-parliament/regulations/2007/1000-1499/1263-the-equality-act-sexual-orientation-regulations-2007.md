@@ -3,15 +3,15 @@ title: The Equality Act (Sexual Orientation) Regulations 2007
 id: uksi/2007/1263
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-17'
-text_date: null
-extent: null
+text_date: '2007-04-30'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1263
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1263/pdfs/uksiem_20071263_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1263/pdfs/uksi_20071263_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1263/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1263/data.pdf
 pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Equality Act (Sexual Orientation) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-04-30. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1263
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2007 No. 1263
 
@@ -40,13 +44,13 @@ The Secretary of State for Communities and Local Government makes the following 
 
 In accordance with section 81(4)(b) of that Act, a draft of this instrument was laid before Parliament and approved by a resolution of each House of Parliament.
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-9de3d8d8b0189ed07d53d7a9b4820850]
 
 (1) These Regulations may be cited as the Equality Act (Sexual Orientation) Regulations 2007 and shall come into force on 30th April 2007.
 
 (2) These Regulations do not extend to Northern Ireland.
 
-## 2. Interpretation
+## 2. Interpretation[^c-66f09f4a10a5a9fc03e8f847114b0cea]
 
 (1) References in these Regulations to discrimination are to any discrimination falling within regulation 3 (discrimination on grounds of sexual orientation) and related expressions shall be construed accordingly.
 
@@ -65,7 +69,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (b) a reference to refusal includes a reference to deliberate omission, and
 - (c) a reference to providing a service, facility or benefit of any kind includes a reference to facilitating access to the service, facility or benefit.
 
-## 3. Discrimination on grounds of sexual orientation
+## 3. Discrimination on grounds of sexual orientation[^c-2702f83a0045538f1596a3141a0e2632]
 
 (1) For the purposes of these Regulations, a person (“A”) discriminates against another (“B”) if, on grounds of the sexual orientation of B or any other person except A, A treats B less favourably than he treats or would treat others (in cases where there is no material difference in the relevant circumstances).
 
@@ -93,7 +97,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (a) making or intending to make, not in good faith, a false allegation; or
 - (b) giving or intending to give, not in good faith, false information or evidence.
 
-## 4. Goods, facilities and services
+## 4. Goods, facilities and services[^c-855edd0b3e02e76f1997e75c3c201033]
 
 (1) It is unlawful for a person (“A”) concerned with the provision to the public or a section of the public of goods, facilities or services to discriminate against a person (“B”) who seeks to obtain or to use those goods, facilities or services—
 
@@ -126,7 +130,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 
 (4) For the purposes of paragraph (1) it is immaterial whether or not a person charges for the provision of goods, facilities or services.
 
-## 5. Premises
+## 5. Premises[^c-22426a4896e88c241871940404e167d5]
 
 (1) It is unlawful for a person to discriminate against another—
 
@@ -145,7 +149,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 
 (4) This regulation only applies to premises in Great Britain.
 
-## 6. Exceptions to regulations 4 and 5
+## 6. Exceptions to regulations 4 and 5[^c-fcc68f5ff4da054f857735fb10045a1a]
 
 (1) Regulation 4 does not apply to anything done by a person as a participant in arrangements under which he (for reward or not) takes into his home, and treats as if they were members of his family, children, elderly persons, or persons requiring a special degree of care and attention.
 
@@ -173,7 +177,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (c) does not use the services of an estate agent for the purposes of the disposal, and
 - (d) does not arrange for the publication of an advertisement for the purposes of the disposal.
 
-## 7. Educational establishments, local education authorities, and education authorities
+## 7. Educational establishments, local education authorities, and education authorities[^c-26f1d69db93b492633678d62335f0576]
 
 (1) It is unlawful for the responsible body of an educational establishment listed in Schedule 3 to discriminate against a person—
 
@@ -194,7 +198,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 
 (4) It is unlawful for a local education authority (in England and Wales) or an education authority (in Scotland) in the exercise of their functions to discriminate against a person.
 
-## 8. Public authorities
+## 8. Public authorities[^c-ce3a17ba733ce03efb11ae4b447ea976]
 
 (1) It is unlawful for a public authority exercising a function to do any act which constitutes discrimination.
 
@@ -208,7 +212,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (a) a body listed in Part 1 of Schedule 1, or
 - (b) the functions or actions listed in Part 2 of that Schedule.
 
-## 9. Discriminatory practices
+## 9. Discriminatory practices[^c-b688b859af0032d3c8abdc443bf706a5]
 
 (1) It is unlawful for a person to operate a practice which would be likely to result in unlawful discrimination if applied to persons of any sexual orientation.
 
@@ -221,7 +225,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (a) by the Commission, and
 - (b) in accordance with sections 20 to 24 of the 2006 Act.
 
-## 10. Discriminatory advertisements
+## 10. Discriminatory advertisements[^c-b5f2c5ad993c7050233f6d75dcbbd09e]
 
 (1) It is unlawful to publish, or to cause to be published, an advertisement which indicates (expressly or impliedly) an intention by any person to discriminate unlawfully.
 
@@ -239,7 +243,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 
 (5) A person who knowingly or recklessly makes a false statement of the kind mentioned in paragraph (4)(a) commits an offence and shall be liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
-## 11. Instructing or causing discrimination
+## 11. Instructing or causing discrimination[^c-610e4e6938c2bac86775be729a7a2045]
 
 (1) It is unlawful for a person—
 
@@ -256,7 +260,7 @@ In accordance with section 81(4)(b) of that Act, a draft of this instrument was 
 - (a) by the Commission, and
 - (b) in accordance with section 25 of the 2006 Act.
 
-## 12. Statutory requirements
+## 12. Statutory requirements[^c-1cf21269ad95529788507e276261eb30]
 
 Nothing in these Regulations shall make it unlawful to do anything which is necessary, or in so far as it is necessary, for the purpose of complying with—
 
@@ -270,14 +274,14 @@ Nothing in these Regulations shall make it unlawful to do anything which is nece
   - (v) by or by virtue of a Measure of the General Synod of the Church of England, or
 - (d) a condition or requirement imposed by a Minister of the Crown by virtue of anything listed in paragraphs (a) to (c).
 
-## 13. Education, training and welfare
+## 13. Education, training and welfare[^c-c1ee7d1c4d8e8f6f9199c6ef5ad43bce]
 
 Nothing in these Regulations shall make it unlawful for any person to do anything by way of—
 
 - (a) meeting special needs for education, training or welfare of persons on grounds of their sexual orientation, or
 - (b) providing ancillary benefits in connection with meeting the needs mentioned in paragraph (a).
 
-## 14. Organisations relating to religion or belief
+## 14. Organisations relating to religion or belief[^c-63e44653318fe5a8ab680f579d2b3e03]
 
 (1) Subject to paragraphs (2) and (8) this regulation applies to an organisation the purpose of which is—
 
@@ -326,7 +330,7 @@ in respect of a person on the ground of his sexual orientation.
 
 on behalf of a public authority under the terms of a contract for provision of that kind between that authority and an organisation referred to in paragraph (1) or, if different, the person making that provision.
 
-## 15. Adoption and fostering agencies
+## 15. Adoption and fostering agencies[^c-f0501512ef097bfd02d1014ed35ff9ec]
 
 (1) Paragraph (2) applies to a voluntary adoption agency or fostering agency that —
 
@@ -342,7 +346,7 @@ on behalf of a public authority under the terms of a contract for provision of t
 - (a) if it is necessary to comply with the doctrine of the organisation, or
 - (b) so as to avoid conflicting with the strongly held religious convictions of a significant number of the religion’s followers.
 
-## 16. Associations
+## 16. Associations[^c-76109c0577bfbefa09aa9318bf11009a]
 
 (1) This regulation applies to any association of persons (however described, whether corporate or unincorporated, and whether or not its activities are carried on for profit) if—
 
@@ -373,13 +377,13 @@ on behalf of a public authority under the terms of a contract for provision of t
 - (a) a person is a member of an association if he belongs to it by virtue of his admission to any sort of membership provided for by its constitution (and is not merely a person with certain rights under its constitution by virtue of his membership of some other association), and references to membership of an association shall be construed accordingly,
 - (b) a person is an associate of an association to which this regulation applies if, not being a member of it, he has under its constitution some or all of the rights enjoyed by members (or would have apart from any provision in its constitution authorising the refusal of those rights in particular cases).
 
-## 17. Exceptions from regulation 16 for certain associations
+## 17. Exceptions from regulation 16 for certain associations[^c-cc4563ef44c66a5b9fb39468bb05d08c]
 
 (1) Regulation 16 does not apply to any association if the main object of the association is to enable the benefits of membership (whatever they may be) to be enjoyed by persons of a particular sexual orientation.
 
 (2) In determining whether that is the main object of an association regard shall be had to the essential character of the association and to all relevant circumstances including, in particular, the extent to which the affairs of the association are so conducted that the persons primarily enjoying the benefits of membership are of the sexual orientation in question.
 
-## 18. Charities
+## 18. Charities[^c-a9dc7b45dee3b6ff85977ae9e60c1db9]
 
 (1) Nothing in these Regulations shall make it unlawful for a person to provide benefits only to persons of a particular sexual orientation, if—
 
@@ -397,7 +401,7 @@ on behalf of a public authority under the terms of a contract for provision of t
   - (a) in relation to England and Wales, has the meaning given by the Charities Act 2006[^f00009],
   - (b) in relation to Scotland, means a body entered in the Scottish Charity Register[^f00010].
 
-## 19. Restriction of proceedings
+## 19. Restriction of proceedings[^c-ca97f48b6dffd5c69ba186d1bb87409c]
 
 (1) Except as provided by these Regulations, no proceedings, whether criminal or civil, may be brought against a person on the grounds that an act is unlawful by virtue of these Regulations.
 
@@ -409,7 +413,7 @@ on behalf of a public authority under the terms of a contract for provision of t
 - (d) proceedings under the Special Immigration Appeals Commission Act 1997[^f00012], or
 - (e) in Scotland, the exercise of the jurisdiction of the Court of Session to entertain an application for reduction or suspension of an order or determination or otherwise to consider the validity of an order or determination, or to require reasons for an order or determination to be stated.
 
-## 20. Claims of unlawful action
+## 20. Claims of unlawful action[^c-da7a46e0cf5eceb991a1f2cd42edbe3c]
 
 (1) A claim that a person has done anything that is unlawful by virtue of these Regulations may be brought—
 
@@ -426,7 +430,7 @@ for breach of statutory duty.
 
 (5) In proceedings under this regulation, if the claimant (or pursuer) proves facts from which the court could conclude, in the absence of a reasonable alternative explanation, that an act which is unlawful by virtue of these Regulations has been committed, the court shall assume that the act was unlawful unless the respondent (or defender) proves that it was not.
 
-## 21. Claims of unlawful action: immigration cases
+## 21. Claims of unlawful action: immigration cases[^c-37ea3b607ef8974a6402434c975deaa6]
 
 (1) Proceedings may not be brought under regulation 20 alleging that a person has acted unlawfully by virtue of regulation 8 if the question of the lawfulness of the act could be raised (and has not been raised) in immigration proceedings (disregarding the possibility of proceedings brought out of time with permission).
 
@@ -437,7 +441,7 @@ for breach of statutory duty.
 - (a) the Immigration Acts, or
 - (b) the Special Immigration Appeals Commission Act 1997.
 
-## 22. Remedies for unlawful action
+## 22. Remedies for unlawful action[^c-d8103fd0eedf5d0b7f8c711abca5e10a]
 
 (1) In proceedings under regulation 20, the court (subject to paragraph (2))—
 
@@ -460,7 +464,7 @@ for breach of statutory duty.
 - (f) a reference to an injunction shall be taken as a reference to an interdict, and
 - (g) a reference to staying proceedings shall be taken as a reference to sisting proceedings.
 
-## 23. Claims of unlawful action: timing
+## 23. Claims of unlawful action: timing[^c-f39122152dc642bbae9796a1f618d5a0]
 
 (1) Proceedings under regulation 20 may be brought only—
 
@@ -469,7 +473,7 @@ for breach of statutory duty.
 
 (2) In relation to immigration proceedings (as defined in regulation 21) the period specified in paragraph (1)(a) shall begin with the first date on which proceedings under regulation 20 may be brought.
 
-## 24. Claims of unlawful action: information
+## 24. Claims of unlawful action: information[^c-b5967964f7faa2e24877f1ed13aaf072]
 
 (1) A claimant or a potential claimant may question a respondent or a potential respondent about the reasons for an action or about any matter that is or may be relevant and may do so—
 
@@ -518,7 +522,7 @@ for breach of statutory duty.
 - (b) if the respondent or potential respondent reasonably asserts that to have replied differently or at all would have revealed the reason for not instituting or not continuing criminal proceedings, or
 - (c) if the respondent or potential respondent reasonably asserts that to have replied differently or at all would have frustrated the purpose of national security.
 
-## 25. National security
+## 25. National security[^c-410be5ce8374316b73b6a3c458612347]
 
 (1) Rules of court may make provision for enabling a county court or sheriff court in which a claim is brought under regulation 20, where the court considers it expedient in the interests of national security—
 
@@ -540,7 +544,7 @@ for breach of statutory duty.
 
 (4) A person appointed under paragraph (2) shall not be responsible to the person whose interests he is appointed to represent.
 
-## 26. Validity and revision of contracts
+## 26. Validity and revision of contracts[^c-898224b29195a6ee04d586c881e37233]
 
 (1) A term of a contract is void where—
 
@@ -561,14 +565,14 @@ for breach of statutory duty.
 
 (6) An order under paragraph (5) may include provision in respect of a period before the making of the order.
 
-## 27. Insurance
+## 27. Insurance[^c-7d9b5861538af61d811d0c47181ea97a]
 
 Nothing in these Regulations shall make it unlawful for a person (“A”) to treat a person less favourably than A treats or would treat others on grounds of sexual orientation in relation to an annuity, or life insurance policy, or similar matter involving the assessment of risk, where the treatment—
 
 - (a) is effected by reference to actuarial or other data from a source on which it is reasonable to rely, and
 - (b) is reasonable having regard to that data, and any other relevant factors.
 
-## 28. Blood donation
+## 28. Blood donation[^c-5105b236b4ea7f78788998d1a9e58c9f]
 
 (1) This regulation applies to any person operating a service for the collection and distribution of human blood for the purposes of medical services (“a blood service”).
 
@@ -579,7 +583,7 @@ Nothing in these Regulations shall make it unlawful for a person (“A”) to tr
 - (a) clinical, epidemiological and other data which was obtained from a source on which it was reasonable to rely, and
 - (b) the refusal is reasonable having regard to that data, and any other relevant factors.
 
-## 29. Aiding unlawful acts
+## 29. Aiding unlawful acts[^c-3c46623abdb81eac253faaed9949595c]
 
 (1) It is unlawful knowingly to help another person (whether or not as his employee or agent) to do anything which is unlawful under these Regulations.
 
@@ -587,7 +591,7 @@ Nothing in these Regulations shall make it unlawful for a person (“A”) to tr
 
 (3) A person guilty of an offence under paragraph (2) shall be liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
-## 30. Employers’ and principals’ liability
+## 30. Employers’ and principals’ liability[^c-4c8ebd388eef3f45072cd1e0c441dc84]
 
 (1) Anything done by a person in the course of his employment shall be treated for the purposes of these Regulations as done by the employer as well as by the person.
 
@@ -602,7 +606,7 @@ Nothing in these Regulations shall make it unlawful for a person (“A”) to tr
 
 (5) Paragraphs (1) and (2) shall not apply in relation to an offence committed under regulation 10(5).
 
-## 31. Police etc.
+## 31. Police etc.[^c-ee4dd271c07d1c4e801a7dabb9bb0d98]
 
 (1) This regulation applies to—
 
@@ -632,7 +636,7 @@ Nothing in these Regulations shall make it unlawful for a person (“A”) to tr
 
 .
 
-## 32. Amendment to the Equality Act 2006
+## 32. Amendment to the Equality Act 2006[^c-5a1951f7738bd7477626efe9ce68f4c0]
 
 In section 25(1) of the 2006 Act, there is inserted after paragraph (d)—
 
@@ -640,7 +644,7 @@ In section 25(1) of the 2006 Act, there is inserted after paragraph (d)—
 >
 > - (e) regulations 10 and 11 of the Equality Act (Sexual Orientation) Regulations 2007.
 
-## 33. Crown application
+## 33. Crown application[^c-195b2fa90f558f16690af762da6d5110]
 
 (1) Regulation 8 binds the Crown.
 
@@ -659,7 +663,7 @@ In section 25(1) of the 2006 Act, there is inserted after paragraph (d)—
 
 (5) The provisions of Part 5 of the Crown Proceedings Act 1947 shall apply to proceedings against the Crown under these Regulations as they apply to proceedings in Scotland which by virtue of that Part are treated as civil proceedings by or against the Crown; but the proviso to section 44 of that Act (removal of proceedings from the sheriff court to the Court of Session) shall not apply to proceedings under this Part of these Regulations.
 
-## 34. Territorial application
+## 34. Territorial application[^c-139d7a1d64d1576ed343179f1984e3e8]
 
 (1) These Regulations apply—
 
@@ -699,42 +703,42 @@ Regulation 8
 
 Regulation 8(3)(a)
 
-**1.** The House of Commons.
+**1.**[^c-a8619a53242e00e2258cce08ae2c8f9a] The House of Commons.
 
-**2.** The House of Lords.
+**2.**[^c-d7de4b6014e9a1d0d46ccafc192694b3] The House of Lords.
 
-**3.** The authorities of either House of Parliament.
+**3.**[^c-404fc3c5710dff4372e2b5c1063bf417] The authorities of either House of Parliament.
 
-**4.** The Security Service.
+**4.**[^c-4c55e93e59ca101318b8a73d76b68f78] The Security Service.
 
-**5.** The Secret Intelligence Service.
+**5.**[^c-25c55e94ce7e0aeb5dd9d380fba95956] The Secret Intelligence Service.
 
-**6.** The Government Communications Headquarters.
+**6.**[^c-cecf1eb91ae2794447ea4a8b6577e7dc] The Government Communications Headquarters.
 
-**7.** A part of the armed forces of the Crown which is, in accordance with a requirement of the Secretary of State, assisting the Government Communications Headquarters.
+**7.**[^c-d3b20543b7eecc289db67cf26f5b3147] A part of the armed forces of the Crown which is, in accordance with a requirement of the Secretary of State, assisting the Government Communications Headquarters.
 
 ### PART 2 — Functions and actions to which regulation 8 does not apply
 
 Regulation 8(3)(b)
 
-**1.** The exercise of a judicial function (whether in connection with a court or a tribunal).
+**1.**[^c-302a276455efdd5e338f885fd81f6e04] The exercise of a judicial function (whether in connection with a court or a tribunal).
 
-**2.** Anything done on behalf of or on the instructions of a person exercising a judicial function (whether in connection with a court or tribunal).
+**2.**[^c-55d8b8c79da413bd6cc4eb763de91b2b] Anything done on behalf of or on the instructions of a person exercising a judicial function (whether in connection with a court or tribunal).
 
-**3.** Preparing, passing (or making), confirming, approving or considering an enactment (including legislation made by or by virtue of a Measure of the General Synod of the Church of England).
+**3.**[^c-78bee82b63532f72bd11ac1119511fa8] Preparing, passing (or making), confirming, approving or considering an enactment (including legislation made by or by virtue of a Measure of the General Synod of the Church of England).
 
-**4.** The making of an instrument by a Minister of the Crown under an enactment.
+**4.**[^c-d3c98b4af2c539570c7634139889634b] The making of an instrument by a Minister of the Crown under an enactment.
 
-**5.** The making of an instrument by the Scottish Ministers or a member of the Scottish Executive under an enactment.
+**5.**[^c-ce91dbdead5ec01a53d411545721f342] The making of an instrument by the Scottish Ministers or a member of the Scottish Executive under an enactment.
 
-**6.** A decision not to institute or continue criminal proceedings (and anything done for the purpose of reaching, or in pursuance of, such a decision).
+**6.**[^c-358853b57271b966c980d3e110570188] A decision not to institute or continue criminal proceedings (and anything done for the purpose of reaching, or in pursuance of, such a decision).
 
-**7.** Action which—
+**7.**[^c-39fc60c9651aab9157703bb74b31bc1f] Action which—
 
 - (a) is unlawful by virtue of another provision of these Regulations, or
 - (b) would be unlawful by virtue of another provision of these Regulations other than regulation 4, but for an express exception.
 
-**8.** Action which—
+**8.**[^c-6691cd45aa0f75572d32223f2010474a] Action which—
 
 - (a) is unlawful by virtue of a provision of the Employment Equality (Sexual Orientation) Regulations 2003[^f00020], or
 - (b) would be unlawful by virtue of a provision of those Regulations but for an express exception.
@@ -743,15 +747,15 @@ Regulation 8(3)(b)
 
 Regulation 24
 
-### PART 1 — Form of Questions by Claimant or Potential Claimant
+### PART 1 — Form of Questions by Claimant or Potential Claimant[^c-4e9f852ed0c41e6a564d46c7d91c4578]
 
 Regulation 24(1)(a)
 
-### PART 2 — Form of Reply by Respondent or Potential Respondent
+### PART 2 — Form of Reply by Respondent or Potential Respondent[^c-850161b17c5e9e4793b1a72712b9bd31]
 
 Regulation 24(2)(a)
 
-## SCHEDULE 3 — Responsible bodies of Educational Establishments
+## SCHEDULE 3 — Responsible bodies of Educational Establishments[^c-ffb9e61d1451a96fd123a039723f7062]
 
 Regulation 7
 
@@ -833,6 +837,10 @@ A Regulatory Impact Assessment and an Equality Impact Assessment in relation to 
 
 [^f00001]: Footnote: [2006 c. 3](https://www.legislation.gov.uk/ukpga/2006/3).
 
+[^c-9de3d8d8b0189ed07d53d7a9b4820850]: Commencement: Reg. 1 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-66f09f4a10a5a9fc03e8f847114b0cea]: Commencement: Reg. 2 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00002]: Footnote: [2000 c. 14](https://www.legislation.gov.uk/ukpga/2000/14).
 
 [^f00003]: Footnote: [2001 asp 8](https://www.legislation.gov.uk/asp/2001/8).
@@ -841,23 +849,81 @@ A Regulatory Impact Assessment and an Equality Impact Assessment in relation to 
 
 [^f00005]: Footnote: To be substituted by section 7 of the Adoption and Children Act (Scotland) [2007 (asp 4)](https://www.legislation.gov.uk/asp/2007/4) from a date to be appointed.
 
+[^c-2702f83a0045538f1596a3141a0e2632]: Commencement: Reg. 3 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-855edd0b3e02e76f1997e75c3c201033]: Commencement: Reg. 4 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00006]: Footnote: [S.I. 2003/1661](https://www.legislation.gov.uk/uksi/2003/1661).
+
+[^c-22426a4896e88c241871940404e167d5]: Commencement: Reg. 5 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-fcc68f5ff4da054f857735fb10045a1a]: Commencement: Reg. 6 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-26f1d69db93b492633678d62335f0576]: Commencement: Reg. 7 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
 
 [^f00007]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56).
 
 [^f00008]: Footnote: [1980 c. 44](https://www.legislation.gov.uk/ukpga/1980/44).
 
+[^c-ce3a17ba733ce03efb11ae4b447ea976]: Commencement: Reg. 8 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-b688b859af0032d3c8abdc443bf706a5]: Commencement: Reg. 9 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-b5f2c5ad993c7050233f6d75dcbbd09e]: Commencement: Reg. 10 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-610e4e6938c2bac86775be729a7a2045]: Commencement: Reg. 11 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-1cf21269ad95529788507e276261eb30]: Commencement: Reg. 12 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-c1ee7d1c4d8e8f6f9199c6ef5ad43bce]: Commencement: Reg. 13 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-63e44653318fe5a8ab680f579d2b3e03]: Commencement: Reg. 14 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-f0501512ef097bfd02d1014ed35ff9ec]: Commencement: Reg. 15 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-76109c0577bfbefa09aa9318bf11009a]: Commencement: Reg. 16 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-cc4563ef44c66a5b9fb39468bb05d08c]: Commencement: Reg. 17 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-a9dc7b45dee3b6ff85977ae9e60c1db9]: Commencement: Reg. 18 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00009]: Footnote: [2006 c 50](https://www.legislation.gov.uk/ukpga/2006/50).
 
 [^f00010]: Footnote: See The [Charities and Trustee Investment (Scotland) Act 2005 asp10](https://www.legislation.gov.uk/asp/2005/10).
+
+[^c-ca97f48b6dffd5c69ba186d1bb87409c]: Commencement: Reg. 19 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
 
 [^f00011]: Footnote: See The Asylum and Immigration (Treatment of Claimants, etc.) Act [2004 (c.19)](https://www.legislation.gov.uk/ukpga/2004/19).
 
 [^f00012]: Footnote: [1997 c. 68](https://www.legislation.gov.uk/ukpga/1997/68).
 
+[^c-da7a46e0cf5eceb991a1f2cd42edbe3c]: Commencement: Reg. 20 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-37ea3b607ef8974a6402434c975deaa6]: Commencement: Reg. 21 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-d8103fd0eedf5d0b7f8c711abca5e10a]: Commencement: Reg. 22 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-f39122152dc642bbae9796a1f618d5a0]: Commencement: Reg. 23 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-b5967964f7faa2e24877f1ed13aaf072]: Commencement: Reg. 24 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00013]: Footnote: [1992 c. 52](https://www.legislation.gov.uk/ukpga/1992/52).
 
+[^c-410be5ce8374316b73b6a3c458612347]: Commencement: Reg. 25 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00014]: Footnote: [1990 c. 41](https://www.legislation.gov.uk/ukpga/1990/41).
+
+[^c-898224b29195a6ee04d586c881e37233]: Commencement: Reg. 26 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-7d9b5861538af61d811d0c47181ea97a]: Commencement: Reg. 27 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-5105b236b4ea7f78788998d1a9e58c9f]: Commencement: Reg. 28 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-3c46623abdb81eac253faaed9949595c]: Commencement: Reg. 29 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-4c8ebd388eef3f45072cd1e0c441dc84]: Commencement: Reg. 30 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-ee4dd271c07d1c4e801a7dabb9bb0d98]: Commencement: Reg. 31 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
 
 [^f00015]: Footnote: [1996 c. 16](https://www.legislation.gov.uk/ukpga/1996/16).
 
@@ -865,8 +931,50 @@ A Regulatory Impact Assessment and an Equality Impact Assessment in relation to 
 
 [^f00017]: Footnote: [2005 c. 15](https://www.legislation.gov.uk/ukpga/2005/15).
 
+[^c-5a1951f7738bd7477626efe9ce68f4c0]: Commencement: Reg. 32 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-195b2fa90f558f16690af762da6d5110]: Commencement: Reg. 33 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00018]: Footnote: [1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46).
 
 [^f00019]: Footnote: [1947 c. 44](https://www.legislation.gov.uk/ukpga/1947/44).
 
+[^c-139d7a1d64d1576ed343179f1984e3e8]: Commencement: Reg. 34 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-a8619a53242e00e2258cce08ae2c8f9a]: Commencement: Sch. 1 Pt. 1 para. 1 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-d7de4b6014e9a1d0d46ccafc192694b3]: Commencement: Sch. 1 Pt. 1 para. 2 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-404fc3c5710dff4372e2b5c1063bf417]: Commencement: Sch. 1 Pt. 1 para. 3 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-4c55e93e59ca101318b8a73d76b68f78]: Commencement: Sch. 1 Pt. 1 para. 4 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-25c55e94ce7e0aeb5dd9d380fba95956]: Commencement: Sch. 1 Pt. 1 para. 5 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-cecf1eb91ae2794447ea4a8b6577e7dc]: Commencement: Sch. 1 Pt. 1 para. 6 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-d3b20543b7eecc289db67cf26f5b3147]: Commencement: Sch. 1 Pt. 1 para. 7 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-302a276455efdd5e338f885fd81f6e04]: Commencement: Sch. 1 Pt. 2 para. 1 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-55d8b8c79da413bd6cc4eb763de91b2b]: Commencement: Sch. 1 Pt. 2 para. 2 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-78bee82b63532f72bd11ac1119511fa8]: Commencement: Sch. 1 Pt. 2 para. 3 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-d3c98b4af2c539570c7634139889634b]: Commencement: Sch. 1 Pt. 2 para. 4 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-ce91dbdead5ec01a53d411545721f342]: Commencement: Sch. 1 Pt. 2 para. 5 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-358853b57271b966c980d3e110570188]: Commencement: Sch. 1 Pt. 2 para. 6 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-39fc60c9651aab9157703bb74b31bc1f]: Commencement: Sch. 1 Pt. 2 para. 7 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-6691cd45aa0f75572d32223f2010474a]: Commencement: Sch. 1 para. 8 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
 [^f00020]: Footnote: [S.I. 2003/1661](https://www.legislation.gov.uk/uksi/2003/1661).
+
+[^c-4e9f852ed0c41e6a564d46c7d91c4578]: Commencement: Sch. 2 Pt. 1 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-850161b17c5e9e4793b1a72712b9bd31]: Commencement: Sch. 2 Pt. 2 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)
+
+[^c-ffb9e61d1451a96fd123a039723f7062]: Commencement: Sch. 3 in force at 30.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1263/regulation/1/1)

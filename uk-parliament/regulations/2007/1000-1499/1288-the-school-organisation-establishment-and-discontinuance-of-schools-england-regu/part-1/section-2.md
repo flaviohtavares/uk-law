@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 2
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '2'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 2. Interpretation
+## 2. Interpretation[^c-b91a6262a24520dd778caedfc36bdb74]
+
+*Extent: E+W*
 
 In these Regulations—
 
@@ -50,6 +54,8 @@ In these Regulations—
 and any reference to sections 7, 8, 9, 10, 11, 13, 15, 61 or 62 is a reference to that section of the Act.
 
 ## Annotations
+
+[^c-b91a6262a24520dd778caedfc36bdb74]: Commencement: Reg. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)
 
 [^f00002]: Footnote: [1996 c.56](https://www.legislation.gov.uk/ukpga/1996/56).
 

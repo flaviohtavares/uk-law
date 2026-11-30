@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 21
 act: The Air Navigation (Isle of Man) Order 2007
 section: '21'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/21
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 21
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 21. Members of flight crew — requirement for licence
+## 21. Members of flight crew — requirement for licence[^c-829002e9b2b72a031695214f6f623170]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to the provisions of this article, a person shall not act as a member of the flight crew of an aircraft registered in the Isle of Man unless he is the holder of an appropriate licence rendered valid under this Order.
 
@@ -66,3 +70,7 @@ summary: ''
 (7) Notwithstanding paragraph (1), a person may act as a member of the flight crew (otherwise than as a pilot) of an aircraft registered in the Isle of Man for the purposes of undergoing training or tests for the grant or renewal of a flight navigator’s or a flight engineer’s licence or for the inclusion, renewal or extension of a rating therein, without being the holder of an appropriate licence, if he acts under the supervision and in the presence of another person who is the holder of the type of licence or rating for which the person undergoing the training or tests is being trained or tested.
 
 (8) An appropriate licence for the purposes of this article means a licence which entitles the holder to perform the functions which he undertakes in relation to the aircraft concerned and the flight on which it is engaged.
+
+## Annotations
+
+[^c-829002e9b2b72a031695214f6f623170]: Commencement: Art. 21 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

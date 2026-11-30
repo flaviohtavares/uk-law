@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 57
 act: The Air Navigation (Isle of Man) Order 2007
 section: '57'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 57
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 57. Mandatory reporting of occurrences
+## 57. Mandatory reporting of occurrences[^c-adf26e5c00311b5962c71f7a388469e8]
+
+*Extent: E+W+S+N.I.*
 
 (1) The objective of this article is to contribute to the improvement of air safety by ensuring that relevant information on safety is reported, collected, stored, protected and disseminated.
 
@@ -50,5 +54,7 @@ summary: ''
 (14) The Department shall ensure that relevant safety information deriving from the analysis of reports, which have been subjected to disidentification, are stored and made available to all parties so that they can be used for improving safety in aviation.
 
 ## Annotations
+
+[^c-adf26e5c00311b5962c71f7a388469e8]: Commencement: Art. 57 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
 
 [^f00005]: Footnote: O.J. No. L167, 4.7.2003, p. 23.

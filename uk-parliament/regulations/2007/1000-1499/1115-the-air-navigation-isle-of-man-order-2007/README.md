@@ -3,14 +3,14 @@ title: The Air Navigation (Isle of Man) Order 2007
 id: uksi/2007/1115
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-04'
-text_date: null
-extent: null
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1115/pdfs/uksi_20071115_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1115/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1115/data.pdf
 pending_changes: 24
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1115
 
@@ -49,15 +53,21 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 60 and 61 
 
 ### PART 1 — Registration and Marking of Aircraft
 
+*Extent: E+W+S+N.I.*
+
 - [Section 2 — Aircraft to be registered](part-1/section-2.md)
 - [Section 3 — Registration of aircraft in the Isle of Man](part-1/section-3.md)
 - [Section 4 — Nationality and registration marks](part-1/section-4.md)
 
 ### PART 2 — Prohibition of use for Public Transport or Aerial Work
 
+*Extent: E+W+S+N.I.*
+
 - [Section 5 — Prohibition of use for public transport or aerial work](part-2/section-5.md)
 
 ### PART 3 — Airworthiness and Equipment of Aircraft
+
+*Extent: E+W+S+N.I.*
 
 - [Section 6 — Certificate of airworthiness to be in force](part-3/section-6.md)
 - [Section 7 — Issue, renewal, etc., of certificates of airworthiness](part-3/section-7.md)
@@ -76,12 +86,16 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 60 and 61 
 
 ### PART 4 — Aircraft Crew and Licensing
 
+*Extent: E+W+S+N.I.*
+
 - [Section 20 — Composition of crew of aircraft](part-4/section-20.md)
 - [Section 21 — Members of flight crew — requirement for licence](part-4/section-21.md)
 - [Section 22 — Validation, re-validation and effect of flight crew licences](part-4/section-22.md)
 - [Section 23 — Medical requirements](part-4/section-23.md)
 
 ### PART 5 — Operation of Aircraft
+
+*Extent: E+W+S+N.I.*
 
 - [Section 24 — Aerodrome operating minima — public transport aircraft](part-5/section-24.md)
 - [Section 25 — Aerodrome operating minima — non-public transport aircraft](part-5/section-25.md)
@@ -107,11 +121,15 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 60 and 61 
 
 ### PART 6 — Fatigue and Cosmic Radiation
 
+*Extent: E+W+S+N.I.*
+
 - [Section 45 — Fatigue of crew — responsibilities of crew](part-6/section-45.md)
 - [Section 46 — Flight times — responsibilities of flight crew](part-6/section-46.md)
 - [Section 47 — Protection of air crew from cosmic radiation](part-6/section-47.md)
 
 ### PART 7 — Documents and Records
+
+*Extent: E+W+S+N.I.*
 
 - [Section 48 — Documents to be carried](part-7/section-48.md)
 - [Section 49 — Keeping and production of records of exposure to cosmic radiation](part-7/section-49.md)
@@ -123,9 +141,13 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 60 and 61 
 
 ### PART 8 — Movement of Aircraft
 
+*Extent: E+W+S+N.I.*
+
 - [Section 55 — Rules of the Air](part-8/section-55.md)
 
 ### PART 9 — General
+
+*Extent: E+W+S+N.I.*
 
 - [Section 56 — Flights over foreign country](part-9/section-56.md)
 - [Section 57 — Mandatory reporting of occurrences](part-9/section-57.md)
@@ -155,9 +177,13 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 60 and 61 
 - [SCHEDULE 8](schedule-8.md)
 - [SCHEDULE 9](schedule-9.md)
 
+*Extent: E+W+S+N.I.*
+
 Meriel McCullagh
 
 Deputy Clerk of the Privy Council
+
+*Extent: E+W+S+N.I.*
 
 EXPLANATORY NOTE
 

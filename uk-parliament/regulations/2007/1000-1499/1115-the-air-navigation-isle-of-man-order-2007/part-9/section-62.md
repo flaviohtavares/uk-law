@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 62
 act: The Air Navigation (Isle of Man) Order 2007
 section: '62'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/62
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 62
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 62. Penalties
+## 62. Penalties[^c-a885dd1ada284944570ede6dba2b971f]
+
+*Extent: E+W+S+N.I.*
 
 (1) If any provision of this Order or any regulations made thereunder is contravened in relation to an aircraft, the operator of that aircraft and the commander of that aircraft shall (without prejudice to the liability of any other person for that contravention) be deemed for the purposes of the following provisions of this article to have contravened that provision unless he proves that the contravention occurred without his consent or connivance and that he exercised all due diligence to prevent the contravention.
 
@@ -27,3 +31,7 @@ summary: ''
 (5) If any person contravenes any provision specified in Part A of Schedule 8 he shall be guilty of an offence and liable on summary conviction to a fine not exceeding level 4 on the standard scale.
 
 (6) If any person contravenes any provision specified in Part B of the said Schedule he shall be guilty of an offence and liable on summary conviction to a fine not exceeding the statutory maximum and on conviction on information to a fine or custody for a term not exceeding two years or both.
+
+## Annotations
+
+[^c-a885dd1ada284944570ede6dba2b971f]: Commencement: Art. 62 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

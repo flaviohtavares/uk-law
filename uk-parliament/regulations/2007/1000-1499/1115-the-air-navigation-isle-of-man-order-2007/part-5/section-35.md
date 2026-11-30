@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 35
 act: The Air Navigation (Isle of Man) Order 2007
 section: '35'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/35
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 35
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 35. Carriage of weapons and of munitions of war
+## 35. Carriage of weapons and of munitions of war[^c-ffc70097c770151f938faf4918952c09]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to paragraph (4), an aircraft shall not carry any munition of war unless—
 
@@ -46,3 +50,7 @@ summary: ''
   - (iii) any other thing, including parts, whether components or accessories, for such weapon, ammunition or article;
 
   which is not a munition of war.
+
+## Annotations
+
+[^c-ffc70097c770151f938faf4918952c09]: Commencement: Art. 35 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

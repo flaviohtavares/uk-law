@@ -3,15 +3,15 @@ title: Her Majesty’s Inspectorate of Court Administration (Specified Organisat
 id: uksi/2007/1176
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-03'
-text_date: null
-extent: null
+text_date: '2007-05-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1176
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1176/pdfs/uksiem_20071176_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1176/pdfs/uksi_20071176_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1176/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1176/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # Her Majesty’s Inspectorate of Court Administration (Specified Organisations) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1176
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1176
 
@@ -46,7 +50,7 @@ Coming into force
 
 The Lord Chancellor makes the following Order in exercise of the powers conferred by paragraph 3(3) of Schedule 3A to the Courts Act 2003[^f00001]:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-fa647c322fbcec3298a19d0762f077ef]
 
 (1) This Order may be cited as Her Majesty’s Inspectorate of Court Administration (Specified Organisations) Order 2007 and shall come into force on 1st May 2007.
 
@@ -55,7 +59,7 @@ The Lord Chancellor makes the following Order in exercise of the powers conferre
 - “the 2003 Act” means the Courts Act 2003;
 - “courts” means the courts defined in section 59(2) of the 2003 Act.
 
-## 2. Specified organisations
+## 2. Specified organisations[^c-6f93e1d2cb52ce3e07e074e36ce49ab9]
 
 The following persons are a specified organisation for the purposes of paragraph 3(3) of Schedule 3A to the 2003 Act —
 
@@ -84,3 +88,7 @@ If HMICA considers that a proposed inspection by the Audit Commission would impo
 ## Annotations
 
 [^f00001]: Footnote: [2003 c.39](https://www.legislation.gov.uk/ukpga/2003/39). Schedule 3A was inserted into the 2003 Act by section 32(2) of the Police and Justice Act [2006 (c. 48)](https://www.legislation.gov.uk/ukpga/2006/48).
+
+[^c-fa647c322fbcec3298a19d0762f077ef]: Commencement: Art. 1 in force at 1.5.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1176/article/1/1)
+
+[^c-6f93e1d2cb52ce3e07e074e36ce49ab9]: Commencement: Art. 2 in force at 1.5.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1176/article/1/1)

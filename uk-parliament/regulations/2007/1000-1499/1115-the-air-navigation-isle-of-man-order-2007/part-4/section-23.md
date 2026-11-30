@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 23
 act: The Air Navigation (Isle of Man) Order 2007
 section: '23'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/23
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 23
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 23. Medical requirements
+## 23. Medical requirements[^c-43a905931adf4ff36245268d215b678a]
+
+*Extent: E+W+S+N.I.*
 
 (1) The holder of a licence rendered valid under article 22, other than a Flight Radiotelephony Operator’s Licence, shall not be entitled to perform any of the functions to which his licence relates unless it includes an appropriate valid medical certificate issued by an authorised aviation medical examiner; and the certificate shall, without prejudice to paragraph (4), be valid for such period as is therein specified and shall be deemed to form part of the licence.
 
@@ -32,3 +36,7 @@ shall inform the Department in writing of such injury, illness or pregnancy, as 
 
 - (a) in the case of injury or illness the suspension shall cease upon the holder being medically examined by an authorised aviation medical examiner and pronounced fit to resume his functions as a member of the flight crew;
 - (b) in the case of pregnancy, the suspension shall cease after the pregnancy has ended upon the holder being medically examined by an authorised aviation medical examiner after the pregnancy has ended and pronounced fit to resume her functions as a member of the flight crew by an authorised aviation medical examiner.
+
+## Annotations
+
+[^c-43a905931adf4ff36245268d215b678a]: Commencement: Art. 23 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

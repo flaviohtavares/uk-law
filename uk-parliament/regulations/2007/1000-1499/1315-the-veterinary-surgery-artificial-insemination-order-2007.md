@@ -3,15 +3,15 @@ title: The Veterinary Surgery (Artificial Insemination) Order 2007
 id: uksi/2007/1315
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-24'
-text_date: null
-extent: null
+text_date: '2007-05-22'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1315
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1315/pdfs/uksiem_20071315_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1315/pdfs/uksi_20071315_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1315/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1315/data.pdf
 pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Veterinary Surgery (Artificial Insemination) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-05-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1315
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1315
 
@@ -44,7 +48,7 @@ The Secretary of State for Environment, Food and Rural Affairs, the Secretary of
 
 ## PART 1 — Introduction
 
-### 1. Title, application, commencement and interpretation
+### 1. Title, application, commencement and interpretation[^c-3a55c3c847a8b641a1c96ba9413195a7]
 
 (1) This Order—
 
@@ -60,11 +64,11 @@ The Secretary of State for Environment, Food and Rural Affairs, the Secretary of
 
 ## PART 2 — Artificial insemination of cows
 
-### 2. Specification of artificial insemination of cows as a minor treatment etc.
+### 2. Specification of artificial insemination of cows as a minor treatment etc.[^c-85f9ba6487b373cf1276b9807cf8487f]
 
 The artificial insemination of cows is specified as a minor treatment, test or operation for the purposes of section 19(4)(e) of the Act.
 
-### 3. Exemption from section 19(1): artificial insemination of cows
+### 3. Exemption from section 19(1): artificial insemination of cows[^c-b895aa7af3716423ee479a7c4bdadcd0]
 
 (1) Section 19(1) of the Act does not prohibit any person who is not a veterinary surgeon from carrying out the artificial insemination of a cow, provided that he —
 
@@ -88,25 +92,25 @@ The artificial insemination of cows is specified as a minor treatment, test or o
 
 ## PART 3 — Artificial insemination of mares
 
-### 4. Meaning of approved course
+### 4. Meaning of approved course[^c-e60bd4c1ed77696f8aa2fb2826bbdf17]
 
 In this Part—
 
 - “approved course” means a training course in the artificial insemination of mares that has been approved, whether before or after the coming into force of this Order, by the Secretary of State after consultation with the Royal College of Veterinary Surgeons;
 - “certificate of exemption” has the meaning given by article 7.
 
-### 5. Specification of artificial insemination of mares as a minor treatment etc.
+### 5. Specification of artificial insemination of mares as a minor treatment etc.[^c-9aea3eafeb82063a697c2bdf9270142f]
 
 The artificial insemination of mares is specified as a minor treatment, test or operation for the purposes of section 19(4)(e) of the Act.
 
-### 6. Exemption from section 19(1): artificial insemination of mares
+### 6. Exemption from section 19(1): artificial insemination of mares[^c-26646a9c2843bb8fb3bd86fc29a3988f]
 
 Section 19(1) of the Act does not prohibit a person who is not a veterinary surgeon from carrying out the artificial insemination of a mare, provided that he is aged 18 years or over and—
 
 - (a) is carrying out that artificial insemination under the direct and continuous supervision of a veterinary surgeon as part of an approved course; or
 - (b) has been granted, and is acting in accordance with, a certificate of exemption.
 
-### 7. Certificate of exemption: artificial insemination of mares
+### 7. Certificate of exemption: artificial insemination of mares[^c-6a82d5a90312601e1ce06ef17a157b3a]
 
 (1) A person who is not a veterinary surgeon may apply to the Secretary of State for a certificate of exemption in respect of the carrying out of the artificial insemination of a mare**.**
 
@@ -120,7 +124,7 @@ Section 19(1) of the Act does not prohibit a person who is not a veterinary surg
 - (a) successfully completed an approved course; and
 - (b) is a fit and proper person to carry out the artificial insemination of mares.
 
-### 8. Suspension or revocation of a certificate of exemption
+### 8. Suspension or revocation of a certificate of exemption[^c-22f3a7c07a53318d6cc5c5dd168ad336]
 
 (1) A certificate of exemption may be—
 
@@ -137,7 +141,7 @@ Section 19(1) of the Act does not prohibit a person who is not a veterinary surg
 - (a) successfully to complete an approved course; and
 - (b) to produce a certificate to that effect, granted by the course provider.
 
-### 9. Revocation and saving
+### 9. Revocation and saving[^c-543f7e4d4c93a7b22094226c7ae07f8d]
 
 (1) The Veterinary Surgery (Artificial Insemination of Mares) Order 2004[^f00007] is revoked.
 
@@ -199,6 +203,12 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00002]: Footnote: The functions of the Minister of Agriculture, Fisheries and Food in section 19 were transferred to the Secretary of State for Environment, Food and Rural Affairs by article 3(1) of the Ministry of Agriculture, Fisheries and Food (Dissolution) Order 2002 ([S.I. 2002/794](https://www.legislation.gov.uk/uksi/2002/794)). By virtue of section 95(5) of, and paragraph 10 of Schedule 12 to, the Northern Ireland Act [1998 (c. 47)](https://www.legislation.gov.uk/ukpga/1998/47), the reference in the 1966 Act to the Minister of Agriculture for Northern Ireland is to be construed as a reference to the Northern Ireland department which exercises that function or to the Northern Ireland Minister in charge of that department. The Department of Agriculture for Northern Ireland was renamed the Department of Agriculture and Rural Development by Article 3(4) of the Departments (Northern Ireland) Order 1999 ([S.I. 1999/283 (N.I. 1)](https://www.legislation.gov.uk/nisi/1999/283)). Devolved government in Northern Ireland is currently suspended by virtue of the Northern Ireland Act 2000 (Suspension of Devolved Government) Order 2002 ([S.I. 2002/2574](https://www.legislation.gov.uk/uksi/2002/2574)). Paragraph 4(1)(b) of the Schedule to the Northern Ireland Act [2000 (c. 1)](https://www.legislation.gov.uk/ukpga/2000/1) provides that during suspension the functions of a Northern Ireland Minister who was in charge of a Northern Ireland department immediately before the coming into force of section 1 of that Act may be discharged by that department, subject, according to paragraph 4(1)(f) of the Schedule, to the direction and control of the Secretary of State.
 
+[^c-3a55c3c847a8b641a1c96ba9413195a7]: Commencement: Art. 1 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-85f9ba6487b373cf1276b9807cf8487f]: Commencement: Art. 2 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-b895aa7af3716423ee479a7c4bdadcd0]: Commencement: Art. 3 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
 [^f00003]: Footnote: The Agricultural Training Board (“the Board”) was established by the Industrial Training (Agricultural, Horticultural and Forestry Board) Order 1966 ([S.I. 1966/969](https://www.legislation.gov.uk/uksi/1966/969)). The Agricultural Training Board Act ([1982 c. 9](https://www.legislation.gov.uk/ukpga/1982/9)) listed the approval of courses provided by other persons as a function of the Board. The Agricultural Training Board was wound up by the Agricultural Training Board (Revocation) Order 1994 ([S.I. 1994/555](https://www.legislation.gov.uk/uksi/1994/555)), which lapsed on the repeal of the 1982 Act by the Statute Law (Repeals) Act 2004.
 
 [^f00004]: Footnote: [S.I. 1985/1861](https://www.legislation.gov.uk/uksi/1985/1861), as amended by [S.I. 1992/671](https://www.legislation.gov.uk/uksi/1992/671) and [1995/2549](https://www.legislation.gov.uk/uksi/1995/2549) and, in relation to England, by [S.I. 2001/380](https://www.legislation.gov.uk/uksi/2001/380), [2002/824](https://www.legislation.gov.uk/uksi/2002/824), [2004/3231](https://www.legislation.gov.uk/uksi/2004/3231) and, in relation to Wales, by [S.I. 2002/1131 (W.118)](https://www.legislation.gov.uk/wsi/2002/1131).
@@ -206,5 +216,17 @@ A full regulatory impact assessment has not been produced for this instrument as
 [^f00005]: Footnote: [S.I. 1985/1857 (S. 138)](https://www.legislation.gov.uk/uksi/1985/1857), as amended by [S.1. 1992/1192 (S. 114)](https://www.legislation.gov.uk/uksi/1992/1192), [S.I. 1995/2556 (S. 185)](https://www.legislation.gov.uk/uksi/1995/2556) and [S.S.I. 2002/191](https://www.legislation.gov.uk/ssi/2002/191).
 
 [^f00006]: Footnote: [S.R. (N.I.) 1988 No 339](https://www.legislation.gov.uk/nisr/1988/339), as amended by [S.R. (N.I.) 1990 No 418](https://www.legislation.gov.uk/nisr/1990/418), [S.R. (N.I.) 1997 No 35](https://www.legislation.gov.uk/nisr/1997/35) and [S.R. (N.I.) 2005/264](https://www.legislation.gov.uk/nisr/2005/264).
+
+[^c-e60bd4c1ed77696f8aa2fb2826bbdf17]: Commencement: Art. 4 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-9aea3eafeb82063a697c2bdf9270142f]: Commencement: Art. 5 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-26646a9c2843bb8fb3bd86fc29a3988f]: Commencement: Art. 6 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-6a82d5a90312601e1ce06ef17a157b3a]: Commencement: Art. 7 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-22f3a7c07a53318d6cc5c5dd168ad336]: Commencement: Art. 8 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
+
+[^c-543f7e4d4c93a7b22094226c7ae07f8d]: Commencement: Art. 9 in force at 22.5.2007, see [art. 1(1)(c)](https://www.legislation.gov.uk/uksi/2007/1315/article/1/1/c)
 
 [^f00007]: Footnote: [S.I. 2004/1504](https://www.legislation.gov.uk/uksi/2004/1504).

@@ -122,6 +122,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Immigration and Nationality (Cost Recovery Fees) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/936-the-immigration-and-nationality-cost-recovery-fees-regulations-2007.md) *(as originally made)*
-- [The Immigration and Nationality (Fees) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1158-the-immigration-and-nationality-fees-regulations-2007.md) *(as originally made)*
+- [The Immigration and Nationality (Fees) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1158-the-immigration-and-nationality-fees-regulations-2007.md) *(changes pending)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

@@ -265,7 +265,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Air Navigation (Dangerous Goods) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3159-the-air-navigation-dangerous-goods-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/28-the-air-navigation-dangerous-goods-amendment-regulations-2007.md) *(as originally made)*
-- [The Air Navigation (Isle of Man) Order 2007](../uk-parliament/regulations/2007/1000-1499/1115-the-air-navigation-isle-of-man-order-2007/README.md) *(as originally made)*
+- [The Air Navigation (Isle of Man) Order 2007](../uk-parliament/regulations/2007/1000-1499/1115-the-air-navigation-isle-of-man-order-2007/README.md) *(changes pending)*
 - [The Air Navigation (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/3000-3499/3468-the-air-navigation-overseas-territories-order-2007/README.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Nuclear Installations) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1929-the-air-navigation-restriction-of-flying-nuclear-installations-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Prisons) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2377-the-air-navigation-restriction-of-flying-prisons-amendment-regulations-2007.md) *(as originally made)*

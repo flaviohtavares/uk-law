@@ -77,7 +77,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Veterinary Surgeons and Veterinary Practitioners (Registration) (Amendment) Regulations Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3439-the-veterinary-surgeons-and-veterinary-practitioners-registration-amendment-regu.md) *(as originally made)*
 - [The Veterinary Surgery (Artificial Insemination) (Amendment) Order 2007](../uk-parliament/regulations/2007/1500-1999/1767-the-veterinary-surgery-artificial-insemination-amendment-order-2007.md) *(changes pending)*
-- [The Veterinary Surgery (Artificial Insemination) Order 2007](../uk-parliament/regulations/2007/1000-1499/1315-the-veterinary-surgery-artificial-insemination-order-2007.md) *(as originally made)*
+- [The Veterinary Surgery (Artificial Insemination) Order 2007](../uk-parliament/regulations/2007/1000-1499/1315-the-veterinary-surgery-artificial-insemination-order-2007.md) *(changes pending)*
 
 **2006**
 

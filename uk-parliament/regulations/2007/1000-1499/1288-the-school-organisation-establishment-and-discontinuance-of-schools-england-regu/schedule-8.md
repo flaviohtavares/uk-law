@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, SCHEDULE 8
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: schedule-8
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, SCHEDULE 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## SCHEDULE 8 — REVOCATION
+## SCHEDULE 8 — REVOCATION[^c-893be6eeb29791182d64c4841459c4ef]
+
+*Extent: E+W*
 
 Regulation 31
 
@@ -33,3 +37,7 @@ Regulation 31
 | The Education (School Organisation Proposals) (England) (Amendment) (No.2) Regulations 2005 | [S.I. 2005/3342](https://www.legislation.gov.uk/uksi/2005/3342) | The whole Regulation |
 | The Education (New Secondary School Proposals) (England) Regulations 2006 | [S.I. 2006/2139](https://www.legislation.gov.uk/uksi/2006/2139) | The whole Regulation |
 | The Education (New Secondary School Proposals) (Amendment) (England) Regulations 2007 | [S.I. 2007/59](https://www.legislation.gov.uk/uksi/2007/59) | The whole Regulation |
+
+## Annotations
+
+[^c-893be6eeb29791182d64c4841459c4ef]: Commencement: Sch. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

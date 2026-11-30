@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 3
 act: The Air Navigation (Isle of Man) Order 2007
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 3. Registration of aircraft in the Isle of Man
+## 3. Registration of aircraft in the Isle of Man[^c-c64977835a7179fc759e61b4ece14f44]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Department shall be the authority for the registration of aircraft in the Isle of Man and shall be responsible for maintaining the register and may record therein the particulars specified in paragraph (7) in a legible or a non-legible form so long as the recording is capable of being reproduced in a legible form.
 
@@ -83,3 +87,7 @@ summary: ''
 (17) The registration of an aircraft which is the subject of an undischarged mortgage entered in the Register of Aircraft Mortgages shall not become void by virtue of paragraph (10), nor shall the Department cancel the registration of such an aircraft under this article, unless all persons shown in the Register of Aircraft Mortgages as mortgagees of that aircraft have consented to the cancellation.
 
 (18) In paragraph (17) “**the Register of Aircraft Mortgages**” means the register kept by the Department under an Order in Council made or having effect as if made under section 86 of the Civil Aviation Act 1982 and applied to the Isle of Man under section 11 of the Airports and Civil Aviation Act 1987 (an Act of Tynwald).
+
+## Annotations
+
+[^c-c64977835a7179fc759e61b4ece14f44]: Commencement: Art. 3 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

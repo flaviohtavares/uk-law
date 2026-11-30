@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 10
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '10'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 10
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 10. Promotion of public awareness
+## 10. Promotion of public awareness[^c-2158958d620a6a0e30a155b455eeaa14]
+
+*Extent: E+W*
 
 (1) This regulation prescribes the steps to be taken by a local education authority for the purpose of promoting public awareness of any proposals published under section 7.
 
@@ -38,3 +42,7 @@ summary: ''
 - (h) the Secretary of State
 
 and must send a copy of any particular proposal to any person who requests such a proposal.
+
+## Annotations
+
+[^c-2158958d620a6a0e30a155b455eeaa14]: Commencement: Reg. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

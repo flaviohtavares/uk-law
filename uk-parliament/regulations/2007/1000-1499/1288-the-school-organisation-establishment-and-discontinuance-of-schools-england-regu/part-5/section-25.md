@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 25
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '25'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/25
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 25
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 25. Provision for notification of decisions
+## 25. Provision for notification of decisions[^c-8dfc57f2ca1b6c27148fec9ee4bd0d5d]
+
+*Extent: E+W*
 
 (1) The local education authority must notify the following persons of each decision under paragraph 8 of Schedule 2 to the Act, or determination under paragraph 21(3) of that Schedule, together with their reasons—
 
@@ -41,3 +45,7 @@ summary: ''
 - (b) if there is no such person, notifying the objector whose name appears first on the petition.
 
 (6) Where proposals have been sent to the authority or adjudicator as the case may be, they or he must notify the proposers or the local education authority, as the case may be, if any further proposals sent to them or him appear to them or him, pursuant to paragraph 9 (2) of Schedule 2 to the Act, to be related.
+
+## Annotations
+
+[^c-8dfc57f2ca1b6c27148fec9ee4bd0d5d]: Commencement: Reg. 25 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 7
 act: The Air Navigation (Isle of Man) Order 2007
 section: '7'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 7. Issue, renewal, etc., of certificates of airworthiness
+## 7. Issue, renewal, etc., of certificates of airworthiness[^c-b1759a23fda53acb7a81558a4002ddff]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to paragraph (2), the Department shall issue in respect of any aircraft a certificate of airworthiness if it is satisfied that the aircraft is fit to fly having regard to—
 
@@ -30,3 +34,7 @@ summary: ''
 (5) The Department may issue a certificate of validation rendering valid for the purposes of this Order a certificate of airworthiness issued in respect of any aircraft registered elsewhere than in the Isle of Man under the law of any country other than the Isle of Man.
 
 (6) Nothing in this Order obliges the Department to accept an application for the issue of a certificate of airworthiness or certificate of validation or for the variation or renewal of any such certificate when the application is not supported by such reports from such persons approved under article 70 as the Department may specify (either generally or in a particular case or class of cases).
+
+## Annotations
+
+[^c-b1759a23fda53acb7a81558a4002ddff]: Commencement: Art. 7 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

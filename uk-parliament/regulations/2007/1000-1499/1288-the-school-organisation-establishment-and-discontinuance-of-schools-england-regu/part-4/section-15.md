@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 15
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '15'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/15
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 15
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 15. Manner in which the local education authority or governing body must submit and publish details of the discontinuance proposals
+## 15. Manner in which the local education authority or governing body must submit and publish details of the discontinuance proposals[^c-b07ce1fa28d81059cb3bcef54aff65ba]
+
+*Extent: E+W*
 
 (1) The governing body or the local education authority (as the case may be) must publish—
 
@@ -42,3 +46,7 @@ and must send a copy of their proposals to any person who requests a copy.
 (4) The governing body must submit a copy of their published proposals on the date of publication to the local education authority.
 
 (5) The local education authority must submit a copy of their published proposals on the date of publication to the governing body of the school.
+
+## Annotations
+
+[^c-b07ce1fa28d81059cb3bcef54aff65ba]: Commencement: Reg. 15 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

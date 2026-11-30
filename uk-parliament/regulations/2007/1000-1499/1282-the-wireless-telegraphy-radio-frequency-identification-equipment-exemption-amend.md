@@ -3,14 +3,14 @@ title: The Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemp
 id: uksi/2007/1282
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-20'
-text_date: null
-extent: null
+text_date: '2007-05-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1282
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1282/pdfs/uksi_20071282_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1282/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1282/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-05-14. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1282
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1282
 
@@ -39,11 +43,11 @@ The Office of Communications (“OFCOM”) make the following Regulations in exe
 
 Before making these Regulations OFCOM have given notice of their proposal to do so in accordance with section 122(4)(a) of the Act, published notice of their proposal in accordance with 122(4)(b) of the Act and have considered the representations made to them before the time specified in that notice in accordance with section 122(4)(c) of the Act.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-52df070fcdad9230b30ca20a37471e7e]
 
 These Regulations may be cited as the Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) (Amendment) Regulations 2007 and shall come into force on 14th May 2007.
 
-## 2. Amendment of the Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) Regulations 2005
+## 2. Amendment of the Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) Regulations 2005[^c-1b45866d4b5f9470b50bc2c8e71af4c9]
 
 (1) The Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) Regulations 2005[^f00002] are amended in accordance with the following provisions of this regulation.
 
@@ -78,6 +82,10 @@ A full regulatory impact assessment and report of the effect the Regulations wil
 ## Annotations
 
 [^f00001]: Footnote: [2006 c. 36](https://www.legislation.gov.uk/ukpga/2006/36)
+
+[^c-52df070fcdad9230b30ca20a37471e7e]: Commencement: Reg. 1 in force at 14.5.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1282/regulation/1)
+
+[^c-1b45866d4b5f9470b50bc2c8e71af4c9]: Commencement: Reg. 2 in force at 14.5.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1282/regulation/1)
 
 [^f00002]: Footnote: [S.I. 2005/3471](https://www.legislation.gov.uk/uksi/2005/3471)
 

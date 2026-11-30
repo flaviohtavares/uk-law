@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 8
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-8
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 8 — Penalties
 
+*Extent: E+W+S+N.I.*
+
 Article 62
 
-### PART A — Provisions referred to in article 62(5)
+### PART A — Provisions referred to in article 62(5)[^c-791850dda6d1377461fa3ebc89bdb7de]
 
 | Article | Subject Matter |
 | --- | --- |
@@ -53,7 +57,7 @@ Article 62
 | 55 | Breach of the Rules of the Air |
 | 60 | Obstruction of persons performing duties under the Order |
 
-### PART B — Provisions referred to in article 62(6)
+### PART B — Provisions referred to in article 62(6)[^c-35958501e0dd65a4eca543c368094093]
 
 | Article | Subject Matter |
 | --- | --- |
@@ -74,3 +78,9 @@ Article 62
 | 57(5), (6) and (7) | Failure to report an occurrence |
 | 57(8) | Making a false occurrence report |
 | 58 | Flight in contravention of direction not to fly |
+
+## Annotations
+
+[^c-791850dda6d1377461fa3ebc89bdb7de]: Commencement: Sch. 8 Pt. A in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-35958501e0dd65a4eca543c368094093]: Commencement: Sch. 8 Pt. B in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

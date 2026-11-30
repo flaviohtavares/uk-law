@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, section 17
 act: The Air Navigation (Isle of Man) Order 2007
 section: '17'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/section/17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, section 17
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 17. Aircraft, engine and propeller log books
+## 17. Aircraft, engine and propeller log books[^c-cbfe3484a8f9dea58270b49afa0a3b37]
+
+*Extent: E+W+S+N.I.*
 
 (1) In addition to any other log books required by or under this Order, the following log books shall be kept in respect of aircraft registered in the Isle of Man—
 
@@ -34,3 +38,7 @@ summary: ''
 (5) It shall be the duty of the operator of every aircraft in respect of which log books are required to be kept to keep them or cause them to be kept in accordance with the foregoing provisions of this article.
 
 (6) Subject to article 52 every log book shall be preserved by the operator of the aircraft for a period of at least 2 years after the aircraft, the engine or the variable pitch propeller, as the case may be, has been destroyed or has been permanently withdrawn from use.
+
+## Annotations
+
+[^c-cbfe3484a8f9dea58270b49afa0a3b37]: Commencement: Art. 17 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

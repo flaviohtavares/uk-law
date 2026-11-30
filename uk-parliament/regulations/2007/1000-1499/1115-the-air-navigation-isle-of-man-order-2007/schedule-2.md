@@ -2,9 +2,9 @@
 title: The Air Navigation (Isle of Man) Order 2007, SCHEDULE 2
 act: The Air Navigation (Isle of Man) Order 2007
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1115/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Air Navigation (Isle of Man) Order 2007, SCHEDULE 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2007-05-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1115
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## SCHEDULE 2 — A and B Conditions
 
+*Extent: E+W+S+N.I.*
+
 Article 68
 
-### 1. A Conditions
+### 1. A Conditions[^c-945c23a71ce982ab5e6f3d27cd6f80bd]
 
 (1) An aircraft registered in the Isle of Man may fly for a purpose set out in paragraph (2) subject to the conditions contained in paragraphs (3) to (8) when either:
 
@@ -46,7 +50,7 @@ Article 68
 
 (7) The aircraft shall not fly over any congested area of a city, town or settlement except to the extent that it is necessary to do so in order to take off or land.
 
-### 2. B Conditions
+### 2. B Conditions[^c-239995fce646552bcee502f1f4a677cd]
 
 (1) An aircraft may fly for a purpose set out in paragraph (2) subject to the conditions set out in paragraphs (3) to (8) whether or not it is registered in accordance with article 2(1) and when there is not in force—
 
@@ -80,3 +84,9 @@ Article 68
 - (f) persons employed by the operator or persons acting on behalf of the manufacturers of component parts of the aircraft (including its engines) or of equipment installed in or carried in the aircraft in connection with a purpose specified in paragraph (2)(f) which persons have duties in connection with that purpose.
 
 (8) The aircraft shall not fly, except in accordance with procedures which have been approved by the Department in relation to that flight, over any congested area of a city, town or settlement.
+
+## Annotations
+
+[^c-945c23a71ce982ab5e6f3d27cd6f80bd]: Commencement: Sch. 2 para. 1 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)
+
+[^c-239995fce646552bcee502f1f4a677cd]: Commencement: Sch. 2 para. 2 in force at 1.5.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1115/article/1)

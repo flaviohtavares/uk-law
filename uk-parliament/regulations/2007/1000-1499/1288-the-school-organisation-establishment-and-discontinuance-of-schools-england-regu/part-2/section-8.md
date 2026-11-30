@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 8
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 8. Manner in which the local education authority must publish details of the proposals
+## 8. Manner in which the local education authority must publish details of the proposals[^c-35eca6ecde4bf3e44507883f5815dded]
+
+*Extent: E+W*
 
 (1) The local education authority must—
 
@@ -39,3 +43,7 @@ summary: ''
 - (b) the details from the proposals specified in Part 3 of Schedule 5 to these Regulations in the case of proposals to establish a mainstream school, or in Part 4 of Schedule 5 in the case of special schools.
 
 (5) The local education authority must publish complete copies of proposals submitted to them pursuant to section 7(4)(b), or made by them pursuant to section 7(5)(b), on any website maintained by them and details of the matters specified in sub-paragraphs (1) (e) and (f) above.
+
+## Annotations
+
+[^c-35eca6ecde4bf3e44507883f5815dded]: Commencement: Reg. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

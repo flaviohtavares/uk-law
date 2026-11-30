@@ -3,16 +3,16 @@ title: The Consumer Credit (Exempt Agreements) Order 2007
 id: uksi/2007/1168
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-31'
-text_date: null
-extent: null
+text_date: '2007-03-31'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1168
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1168/pdfs/uksiem_20071168_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1168/pdfs/uksi_20071168_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1168/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1168/data.pdf
+pending_changes: 11
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Consumer Credit (Exempt Agreements) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (11).** Text as at 2007-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1168
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 1168
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Secretary of State makes the following Order in exercise of the powers conferred by sections 16A, 16B(4) and 182(2) of the Consumer Credit Act 1974[^f00001].
 
-## 1. Citation and Commencement
+## 1. Citation and Commencement[^c-0ca7aa8b62bdde287f776f823dff0a81]
 
 This Order may be cited as the Consumer Credit (Exempt Agreements) Order 2007 and shall come into force on 6th April 2008.
 
-## 2. Exemption for high net worth debtors and hirers
+## 2. Exemption for high net worth debtors and hirers[^c-a9aa943352780b7bd8d908d34b616d72]
 
 The Consumer Credit Act 1974 shall not regulate a consumer credit agreement or a consumer hire agreement where—
 
@@ -56,12 +62,12 @@ The Consumer Credit Act 1974 shall not regulate a consumer credit agreement or a
 - (d) that statement was made during the period of one year ending with the day on which the agreement was made; and
 - (e) before the agreement was made a copy of that statement was provided to the debtor or hirer and, if the statement was not made by the creditor or owner, to the creditor or owner.
 
-**3.** A declaration for the purposes of article 2(b) shall—
+**3.**[^c-a791179157747b3327ff6e1b2822c364] A declaration for the purposes of article 2(b) shall—
 
 - (a) be set out in the consumer credit agreement or consumer hire agreement no less prominently than other information in the agreement and be readily distinguishable from the background medium; and
 - (b) be signed by the debtor or hirer, unless the agreement is so signed.
 
-**4.** (1) Subject to article 5, a statement of high net worth shall be signed by—
+**4.**[^c-541c226202c130a2ab4d6aaf33e7603f] (1) Subject to article 5, a statement of high net worth shall be signed by—
 
 - (a) the creditor or owner; or
 - (b) an accountant who is a member of any of the bodies listed in paragraph (2).
@@ -76,7 +82,7 @@ The Consumer Credit Act 1974 shall not regulate a consumer credit agreement or a
 - (f) the Chartered Institute of Public Finance and Accountancy;
 - (g) a professional body for accountants established in a jurisdiction outside the United Kingdom.
 
-**5.** A person who is—
+**5.**[^c-bdfc22a41e8b358efc472c9b8689f762] A person who is—
 
 - (a) the creditor or owner;
 - (b) an employee or agent of the creditor or owner or a person who otherwise acts on behalf of the creditor or owner in relation to the consumer credit agreement or consumer hire agreement; or
@@ -84,7 +90,7 @@ The Consumer Credit Act 1974 shall not regulate a consumer credit agreement or a
 
 may only make a statement of high net worth if the creditor or owner is a person who has permission under Part 4 of the Financial Services and Markets Act 2000[^f00002] to accept deposits.
 
-## 6. Declaration for exemption relating to businesses
+## 6. Declaration for exemption relating to businesses[^c-853936cb10e912258659d62e335eeb15]
 
 A declaration for the purposes of section 16B(2) of the Consumer Credit Act 1974 shall—
 
@@ -100,7 +106,7 @@ Department of Trade and Industry
 
 31st March 2007
 
-## SCHEDULE 1 — DECLARATION BY HIGH NET WORTH DEBTOR OR HIRER
+## SCHEDULE 1 — DECLARATION BY HIGH NET WORTH DEBTOR OR HIRER[^c-22e7ac5db65ef2a2dd067958539eb8c2]
 
 Article 2
 
@@ -108,7 +114,7 @@ The declaration for the purposes of article 2(b) must have the following form an
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1168/images/uksi_20071168_en_001)
 
-## SCHEDULE 2 — STATEMENT OF HIGH NET WORTH
+## SCHEDULE 2 — STATEMENT OF HIGH NET WORTH[^c-2bea287a1a313e591a13b07101e872bf]
 
 Article 2
 
@@ -116,7 +122,7 @@ A statement of high net worth for the purposes of article 2(c) must have the fol
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1168/images/uksi_20071168_en_002)
 
-## SCHEDULE 3 — DECLARATION FOR EXEMPTION RELATING TO BUSINESSES
+## SCHEDULE 3 — DECLARATION FOR EXEMPTION RELATING TO BUSINESSES[^c-953ea004983fcf4f3a37d4ec638633b0]
 
 Article 6
 
@@ -142,4 +148,22 @@ A Regulatory Impact Assessment has been prepared in respect of this Order and ma
 
 [^f00001]: Footnote: [1974 c.39](https://www.legislation.gov.uk/ukpga/1974/39). Sections 16A and 16B were inserted by sections 3 and 4 of the Consumer Credit Act [2006 c.14](https://www.legislation.gov.uk/ukpga/2006/14).
 
+[^c-0ca7aa8b62bdde287f776f823dff0a81]: Commencement: Art. 1 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-a9aa943352780b7bd8d908d34b616d72]: Commencement: Art. 2 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-a791179157747b3327ff6e1b2822c364]: Commencement: Art. 3 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-541c226202c130a2ab4d6aaf33e7603f]: Commencement: Art. 4 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-bdfc22a41e8b358efc472c9b8689f762]: Commencement: Art. 5 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
 [^f00002]: Footnote: [2000 c.8](https://www.legislation.gov.uk/ukpga/2000/8).
+
+[^c-853936cb10e912258659d62e335eeb15]: Commencement: Art. 6 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-22e7ac5db65ef2a2dd067958539eb8c2]: Commencement: Sch. 1 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-2bea287a1a313e591a13b07101e872bf]: Commencement: Sch. 2 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)
+
+[^c-953ea004983fcf4f3a37d4ec638633b0]: Commencement: Sch. 3 in force at 6.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1168/article/1)

@@ -2,9 +2,9 @@
 title: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 9
 act: The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007
 section: '9'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1288/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Establishment and Discontinuance of Schools) (England) Regulations 2007, section 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (91).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1288
+>
+> Extent: England, Wales.
 
-## 9. Proposals published by a local education authority under section 7 relating to community or community special schools
+## 9. Proposals published by a local education authority under section 7 relating to community or community special schools[^c-fa4cc3688ec4a506b7408e9ed5518d70]
+
+*Extent: E+W*
 
 (1) A local education authority may publish proposals under section 7(5)(b)(ii) for the establishment of a community or community special school without the consent of the Secretary of State, if on the day when the competition notice is published, the authority have a current APA rating of 4.
 
@@ -40,3 +44,7 @@ summary: ''
 - (e) the availability of boarding or respite provision,
 
 within relevant schools.
+
+## Annotations
+
+[^c-fa4cc3688ec4a506b7408e9ed5518d70]: Commencement: Reg. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1288/regulation/1/1)

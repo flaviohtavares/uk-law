@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The National Savings Bank (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1265-the-national-savings-bank-amendment-regulations-2007.md) *(as originally made)*
+- [The National Savings Bank (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1265-the-national-savings-bank-amendment-regulations-2007.md) *(changes pending)*
 
 **2006**
 
