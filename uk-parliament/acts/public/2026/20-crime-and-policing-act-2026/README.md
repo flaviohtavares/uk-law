@@ -12,7 +12,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpgaen_20260020_en.pdf
 - http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpga_20260020_en.pdf
 - http://www.legislation.gov.uk/ukpga/2026/20/data.pdf
-pending_changes: 28
+pending_changes: 30
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Crime and Policing Act 2026
 
-> **Warning: changes not yet applied to this text (28).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

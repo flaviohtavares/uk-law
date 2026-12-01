@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 24
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '24'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/24
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 24
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 24. Undetermined Proposals published under SSFA 1998 Act: general
+## 24. Undetermined Proposals published under SSFA 1998 Act: general[^c-560835b14aacd4cd0006557fadc9296f]
+
+*Extent: E+W*
 
 (1) The following provisions of this regulation apply to proposals which were published before 25th May 2007 and which remain undetermined by that date.
 
@@ -44,6 +48,8 @@ must be sent by the school organisation committee (together with any objections 
 (11) In this regulation, references to paragraphs 3(5) and 3(6) of Schedule 6 to the SSFA 1998 include reference to those paragraphs as modified by Schedules 1 and 2 of the Change of Category Regulations.
 
 ## Annotations
+
+[^c-560835b14aacd4cd0006557fadc9296f]: Commencement: Reg. 24 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
 
 [^f00021]: Footnote: Section 28 of SSFA 1998 ceased to apply to England by virtue of its being amended by section 30 of, and paragraph 18 of Schedule 3 to the Act.
 

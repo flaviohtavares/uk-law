@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section A19
 act: Building Regulations (Northern Ireland) 2000
 section: A19
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/A19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,29 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section A19
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## A19. Revocations
+## A19. Revocations[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-Subject to the provisions of regulation A4 the regulations specified in column 1 of the Table to this regulation are hereby revoked.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**Table to Regulation A19**
+## Annotations
 
-<table>
-<thead>
-<tr><th><em>Regulations revoked</em></th><th><em>References</em></th></tr>
-<tr><th><em>(1)</em></th><th><em>(2)</em></th></tr>
-</thead>
-<tbody>
-<tr><td>Building Regulations (Northern Ireland) 1994</td><td><a href="https://www.legislation.gov.uk/nisr/1994/243">SR 1994 No 243</a></td></tr>
-<tr><td>Building (Amendment) Regulations (Northern Ireland) 1995</td><td><a href="https://www.legislation.gov.uk/nisr/1995/473">SR 1995 No 473</a></td></tr>
-<tr><td>Building (Amendment) Regulations (Northern Ireland) 1997</td><td><a href="https://www.legislation.gov.uk/nisr/1997/481">SR 1997 No 481</a></td></tr>
-<tr><td>Building (Amendment) Regulations (Northern Ireland) 1998</td><td><a href="https://www.legislation.gov.uk/nisr/1998/453">SR 1998 No 453</a></td></tr>
-</tbody>
-</table>
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

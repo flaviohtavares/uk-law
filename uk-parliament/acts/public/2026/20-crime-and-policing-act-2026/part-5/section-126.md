@@ -4,7 +4,7 @@ act: Crime and Policing Act 2026
 section: '126'
 status: not-yet-in-force
 text_date: '2026-11-26'
-extent: E+W+N.I.
+extent: S
 source_url: https://www.legislation.gov.uk/ukpga/2026/20/section/126
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -14,17 +14,19 @@ summary: ''
 
 > This provision is not yet in force.
 >
-> Extent: England, Wales, Northern Ireland.
+> Extent: Scotland.
 
 ## 126. Power of entry and search[^c-3009b7fe24b905cdd563e5fe421d873a]
 
-*Extent: E+W+N.I.*
+*Extent: S*
 
 **Not yet in force.**
 
 *Extent: N.I.*
 
 (1) The [Sexual Offences Act 2003](https://www.legislation.gov.uk/ukpga/2003/42/contents) is amended as follows.
+
+*Extent: E+W+N.I.*
 
 (2) In the [section 96A](https://www.legislation.gov.uk/ukpga/2003/42/section/96A) inserted by [section 80](https://www.legislation.gov.uk/asp/2006/10/section/80) of the [Police, Public Order and Criminal Justice (Scotland) Act 2006](https://www.legislation.gov.uk/asp/2006/10/contents) (police powers of entry to and examination of relevant offender’s home address)—
 

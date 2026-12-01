@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 36
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '36'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/36
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 36
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 36. Revocation of Proposals (after approval)
+## 36. Revocation of Proposals (after approval)[^c-3168856a62c7d0c9483d66eaea7a9698]
+
+*Extent: E+W*
 
 (1) If the authority or the adjudicator (where the original proposals were referred to him under regulation 27 (5) only, or a referral is made to him under paragraph (9)) are satisfied that—
 
@@ -69,3 +73,7 @@ the authority or the adjudicator may determine that regulation 35(2) (duty to im
 (12) A request under paragraph (11) must be made within 4 weeks of determination of the revocation proposals.
 
 (13) Where a request is made under paragraph (11) the local authority must submit the proposals and any comments and objections on the proposals to the adjudicator within 2 weeks of receiving the request.
+
+## Annotations
+
+[^c-3168856a62c7d0c9483d66eaea7a9698]: Commencement: Reg. 36 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

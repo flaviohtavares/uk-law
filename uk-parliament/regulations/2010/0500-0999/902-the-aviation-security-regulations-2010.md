@@ -5,13 +5,13 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2010-03-22'
-text_date: '2010-03-22'
+text_date: '2010-04-29'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2010/902
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2010/902/pdfs/uksi_20100902_en.pdf
 - http://www.legislation.gov.uk/uksi/2010/902/data.pdf
-pending_changes: 12
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # The Aviation Security Regulations 2010
 
-> **Warning: changes not yet applied to this text (12).** Text as at 2010-03-22. See https://www.legislation.gov.uk/changes/affected/uksi/2010/902
+> **Warning: changes not yet applied to this text (1).** Text as at 2010-04-29. See https://www.legislation.gov.uk/changes/affected/uksi/2010/902
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2010 No. 902
 
@@ -192,27 +190,27 @@ An Impact Assessment has been prepared and copies may be obtained from the Trans
 
 [^f00002]: Footnote: [1972 c.68](https://www.legislation.gov.uk/ukpga/1972/68).
 
-[^c-5fc4e0495eb82846e4cf7aa981eea341]: Commencement: Reg. 1 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-5fc4e0495eb82846e4cf7aa981eea341]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2010/902/regulation/1) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00003]: Footnote: [1982 c.36](https://www.legislation.gov.uk/ukpga/1982/36).
 
-[^c-4569fa070b824eea95ccb434e97c9955]: Commencement: Reg. 2 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-4569fa070b824eea95ccb434e97c9955]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2010/902/regulation/2) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00004]: Footnote: O.J. L 97/72, 9.4.2008.
 
-[^c-a49ae0c44da5cb051446af0a646e48df]: Commencement: Reg. 3 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-a49ae0c44da5cb051446af0a646e48df]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2010/902/regulation/3) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
-[^c-1f757f954ed4b28a29ae8efe08446eee]: Commencement: Reg. 4 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-1f757f954ed4b28a29ae8efe08446eee]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2010/902/regulation/4) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
-[^c-d171ad826f5dc8f49736c0d4925c6cd2]: Commencement: Reg. 5 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-d171ad826f5dc8f49736c0d4925c6cd2]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2010/902/regulation/5) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00005]: Footnote: Section 20 was amended by the Aviation and Maritime Security Act [1990 (c.31)](https://www.legislation.gov.uk/ukpga/1990/31) (“the 1990 Act”), Schedule 1, paragraph 11(2) to (5).
 
-[^c-e2ccaccf1413e444e40b6b7654d38d6b]: Commencement: Reg. 6 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-e2ccaccf1413e444e40b6b7654d38d6b]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2010/902/regulation/6) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00006]: Footnote: Section 21E was inserted by the 1990 Act, section 5.
 
-[^c-b3f762b840821822a4fda08542c0c947]: Commencement: Reg. 7 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-b3f762b840821822a4fda08542c0c947]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/2010/902/regulation/7) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00007]: Footnote: Section 12(10) was inserted by the 1990 Act, Schedule 1, paragraph 4(3).
 
@@ -224,11 +222,11 @@ An Impact Assessment has been prepared and copies may be obtained from the Trans
 
 [^f00011]: Footnote: Section 18C was inserted by the 1990 Act, section 4.
 
-[^c-61a4ea25ac93f2e844fbd4558f6c16cb]: Commencement: Reg. 8 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-61a4ea25ac93f2e844fbd4558f6c16cb]: Commencement: [Reg. 8](https://www.legislation.gov.uk/uksi/2010/902/regulation/8) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00012]: Footnote: Section 24A was inserted by the 1990 Act, Schedule 1, paragraph 16.
 
-[^c-e2fe9c72a6a7b7b9192f55b274058b0e]: Commencement: Reg. 9 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-e2fe9c72a6a7b7b9192f55b274058b0e]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/2010/902/regulation/9) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
 [^f00013]: Footnote: Section 11(1) was substituted by the 1990 Act, Schedule 1, paragraph 2(2).
 
@@ -244,6 +242,6 @@ An Impact Assessment has been prepared and copies may be obtained from the Trans
 
 [^f00019]: Footnote: Section 23(2)(bc) was inserted by the 1990 Act, Schedule 1, paragraph 14.
 
-[^c-63c30518caf59a978502d937523068b9]: Commencement: Reg. 10 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-63c30518caf59a978502d937523068b9]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/2010/902/regulation/10) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
 
-[^c-4cef46489b996bdf6465e381f7d38a32]: Commencement: Reg. 11 in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)
+[^c-4cef46489b996bdf6465e381f7d38a32]: Commencement: [Reg. 11](https://www.legislation.gov.uk/uksi/2010/902/regulation/11) in force at 29.4.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/902/regulation/1/1)

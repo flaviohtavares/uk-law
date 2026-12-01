@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.5
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.B.5
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.B.5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,39 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.5
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.B.5. Opting out of the scheme[^c-e75b905ca5cb860e51432ff66dda4e3d]
+## 2.B.5. Opting out of the scheme[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A person who is an active member of the scheme in any employment may opt at any time to cease to be such a member by giving notice in writing to the person’s employing authority.
+**No longer in force.**
 
-(2) A person who so opts ceases to be such a member on the date the notice takes effect.
-
-(3) The notice takes effect–
-
-- (a) from the beginning of the first pay period to begin after the notice is received by the employing authority; or
-- (b) if the notice specifies a later date, from the beginning of the first pay period after that in which the specified date falls.
-
-(4) A person falling within regulation 2.B.4(1) in respect of an employment (automatic membership on entering employment) who gives notice in writing under paragraph (1) before the end of the person’s first pay period in the employment is treated as not having become an active member by virtue of that regulation.
-
-(5) Regulation 2.B.4(1) does not apply to a person entering an employment with an employing authority (“the later employment”) if–
-
-- (a) the person has previously given notice under paragraph (1) in respect of an employment with the same authority that has ceased (“the earlier employment”); and
-- (b) either–
-  - (i) the period beginning with the day following that on which the earlier employment ceased and ending with the day before the later employment begins; or
-  - (ii) the period beginning with the day following that on which a relevant intermediate employment ceased and ending with the day before the later employment begins,
-
-  is less than 12 months.
-
-(6) An employment is a relevant intermediate employment for the purposes of paragraph (5) if–
-
-- (a) regulation 2.B.4(1) did not apply to the person on entering it because of paragraph (5); and
-- (b) the person did not opt to become a member of the scheme in that employment under regulation 2.B.4(3).
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-e75b905ca5cb860e51432ff66dda4e3d]: Commencement: Reg. 2.B.5 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

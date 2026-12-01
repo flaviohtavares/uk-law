@@ -3,14 +3,14 @@ title: The Social Security (Ireland) (Further provision in respect of Scotland) 
 id: ssi/2019/93
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2019-03-13'
-text_date: null
-extent: null
+text_date: '2020-12-31'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2019/93
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2019/93/pdfs/ssi_20190093_en.pdf
-- http://www.legislation.gov.uk/ssi/2019/93/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2019/93/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Social Security (Ireland) (Further provision in respect of Scotland) Order 2019
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2020-12-31.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2019 No. 93
 
@@ -51,7 +55,7 @@ Article 65 of the Convention provides that the Government of the United Kingdom 
 
 In order to give effect to the Convention, therefore, Her Majesty, in exercise of the powers conferred on Her by section 179(1) and (2) of the Social Security Administration Act 1992 and of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order as follows:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-17e3b53b2f5c2afbcd938a174b762efb]
 
 (1) This Order may be cited as the Social Security (Ireland) (Further provision in respect of Scotland) Order 2019 and comes into force on the later of the following—
 
@@ -60,7 +64,7 @@ In order to give effect to the Convention, therefore, Her Majesty, in exercise o
 
 (2) In this Order “the 2019 Order” means the Social Security (Ireland) Order 2019[^f00006].
 
-## 2. Application of article 2 of the 2019 Order
+## 2. Application of article 2 of the 2019 Order[^c-99cd718f584af2535db3aa6800753f4c]
 
 Paragraphs (1) and (2) of article 2 of the 2019 Order (modification of legislation) apply insofar as—
 
@@ -89,8 +93,12 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00003]: Footnote: Covering the territories of the United Kingdom, the Channel Islands, the Isle of Man and the Republic of Ireland.
 
+[^c-17e3b53b2f5c2afbcd938a174b762efb]: Commencement: [Art. 1](https://www.legislation.gov.uk/ssi/2019/93/article/1) in force at 31.12.2020, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2019/93/article/1/1)
+
 [^f00004]: Footnote: [S.I. 2019/128](https://www.legislation.gov.uk/uksi/2019/128).
 
 [^f00005]: Footnote: The date on which the Convention enters into force for the United Kingdom will be published on the relevant page on UK Treaties Online which can be found at this link: https://www.gov.uk/guidance/uk-treaties
 
 [^f00006]: Footnote: [S.I. 2019/622](https://www.legislation.gov.uk/uksi/2019/622).
+
+[^c-99cd718f584af2535db3aa6800753f4c]: Commencement: [Art. 2](https://www.legislation.gov.uk/ssi/2019/93/article/2) in force at 31.12.2020, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2019/93/article/1/1)

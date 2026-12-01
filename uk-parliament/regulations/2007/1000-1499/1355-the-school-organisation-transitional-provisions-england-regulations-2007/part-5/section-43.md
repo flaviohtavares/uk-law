@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 43
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '43'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/43
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 43
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 43. Revocation of proposals (after approval)
+## 43. Revocation of proposals (after approval)[^c-6f3afd0a266035b473c7ea5793b2564f]
+
+*Extent: E+W*
 
 (1) If the adjudicator is satisfied that—
 
@@ -39,3 +43,7 @@ the adjudicator may determine that regulation 41(2) (duty to implement) is to ce
 (5) The local education authority or the governing body as the case may be must submit the revocation proposals within 1 week of the date of publication to the adjudicator.
 
 (6) Any person may object to or comment on revocation proposals and such objections and comments must be sent to the adjudicator within 6 weeks from the date of publication of the proposals.
+
+## Annotations
+
+[^c-6f3afd0a266035b473c7ea5793b2564f]: Commencement: Reg. 43 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

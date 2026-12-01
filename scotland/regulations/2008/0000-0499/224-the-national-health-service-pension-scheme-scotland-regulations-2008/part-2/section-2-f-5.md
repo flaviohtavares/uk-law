@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.F.5
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.F.5
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.F.5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,32 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.F.5
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.F.5. Ways in which transfer value payments may be applied[^c-0092ec4491a5378530605c6025bd85e0]
+## 2.F.5. Ways in which transfer value payments may be applied[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A member may only require the Scottish Ministers to apply the guaranteed cash equivalent transfer value payment in one or more of the ways permitted under section 95 (ways of taking right to cash equivalent) of the 1993 Act.
+**No longer in force.**
 
-(2) Paragraph (1) applies whether or not the member is entitled to a guaranteed cash equivalent transfer value payment under Chapter 4 of Part 4 of that Act.
-
-(3) The whole of the guaranteed cash equivalent transfer value payment must be applied, unless paragraph (4) applies.
-
-(4) The benefits attributable to–
-
-- (a) the member’s accrued rights to a guaranteed minimum pension; or
-- (b) the member’s accrued rights attributable to service in contracted-out employment on or after 6th April 1997,
-
-may be excluded from the guaranteed cash equivalent transfer value payment if section 96(2) (further provisions concerning exercise of option under s.95) of the 1993 Act applies (trustees or managers of certain receiving schemes or arrangements able and willing to accept a transfer payment only in respect of the member’s other rights).
-
-(5) A transfer payment may only be made to–
-
-- (a) a pension scheme that is registered under Chapter 2 of Part 4 of the 2004 Act; or
-- (b) an arrangement that is a qualifying recognised overseas pension scheme for the purposes of that Part (see section 169(2) (recognised charges) of that Act).
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-0092ec4491a5378530605c6025bd85e0]: Commencement: Reg. 2.F.5 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

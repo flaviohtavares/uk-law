@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.H.2
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.H.2
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.H.2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,28 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.H.2
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.H.2. Information[^c-55c95a9adf5f9e9b1b160037336b6a96]
+## 3.H.2. Information[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A person who becomes an employed pensioner must inform–
+**No longer in force.**
 
-- (a) the person’s employer in the new employment; and
-- (b) any other person that the Scottish Ministers may specify,
-
-that the old service pension is payable.
-
-(2) A person who ceases to be an employed pensioner in one new employment and becomes an employed pensioner in another new employment must inform–
-
-- (a) the person’s employer in the other new employment; and
-- (b) any other person that the Scottish Ministers may specify,
-
-that the old service pension is payable.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-55c95a9adf5f9e9b1b160037336b6a96]: Commencement: Reg. 3.H.2 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.11
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.A.11
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.A.11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.11
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.A.11. Restriction on pensionable earnings used for calculating benefits in respect of capped transferred in service[^c-ce460af3f9c8f030f0d4900a74e4ed5c]
+## 3.A.11. Restriction on pensionable earnings used for calculating benefits in respect of capped transferred in service[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies for determining the amount of a member’s pensionable earnings for the purposes of calculating so much of any benefit under the scheme as falls to be calculated by reference to capped transferred-in service[^f00124].
+**No longer in force.**
 
-(2) If a member’s pensionable earnings exceeds the permitted maximum, the excess is disregarded for the purposes of any such calculation as is mentioned in paragraph (1).
-
-(3) In this regulation “permitted maximum” means–
-
-- (a) in relation to the tax year 2008 09, £117,600; and
-- (b) in relation to any later tax year, the figure found for that year under paragraphs (4) and (5).
-
-(4) If the retail prices index for the month of September preceding the tax year 2009 10 or any later tax year is higher than it was for the previous September, the figure for that year is an amount arrived at by–
-
-- (a) increasing the figure for the previous tax year by the same percentage as the percentage increase in the retail prices index; and
-- (b) if the result is not a multiple of £600, rounding it up to the nearest amount which is such a multiple.
-
-(5) If the retail prices index for the month of September preceding the tax year 2009 10 or any later tax year is not higher than it was for the previous September, the figure for that year is the same as for the previous tax year.
-
-(6) In this regulation, “pensionable earnings” has the meaning given in regulation 3.A.7.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-ce460af3f9c8f030f0d4900a74e4ed5c]: Commencement: Reg. 3.A.11 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
 
-[^f00124]: Footnote: For the meaning of capped transferred-in service, see regulation 3.F.12.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

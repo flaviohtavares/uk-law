@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.E.12
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.E.12
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.E.12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.E.12
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.E.12. Amount of children’s pension under regulation 3.E.8: deceased deferred members[^c-f79e4c2b90da8c391facdee7dea1610c]
+## 3.E.12. Amount of children’s pension under regulation 3.E.8: deceased deferred members[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies for determining the annual amount of the pension payable under regulation 3.E.8(1) if at the date of death the deceased was a deferred member of the scheme who was not also an active member or a pensioner member.
+**No longer in force.**
 
-(2) That amount is the appropriate fraction of the basic death pension.
-
-(3) In this regulation “the basic death pension”–
-
-- (a) if the deceased died within 12 months after ceasing to be an active member, means the amount that would be the basic death pension for the purposes of regulation 3.E.10 if the deceased had died on the day of so ceasing (disregarding any additional pension); and
-- (b) otherwise, means the greater of–
-  - (i) twice the appropriate proportion of the pension to which the deceased would have been entitled if the deceased had become entitled to a pension under 3.D.1 on the date of death (disregarding any additional pension); and
-  - (ii) twice the appropriate proportion of the pension to which the deceased would have been entitled if the deceased had become so entitled and the pension had been calculated on the assumption that the member was entitled to 10 years' pensionable service (disregarding any additional pension).
-
-(4) In this regulation “the appropriate fraction” means–
-
-- (a) if there is a surviving parent of the dependent child or children or a surviving spouse or civil partner of a parent of the dependent child or children and a surviving adult’s pension is payable–
-  - (i) one-quarter if there is only one dependent child; and
-  - (ii) one-half if there are 2 or more dependent children; and
-- (b) otherwise–
-  - (i) one-third if there is only one dependent child; and
-  - (ii) two-thirds if there are 2 or more dependent children.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-f79e4c2b90da8c391facdee7dea1610c]: Commencement: Reg. 3.E.12 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 4.D.1
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 4.D.1
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/4.D.1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,26 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 4.D.1
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 4.D.1. Pensionable service limit[^c-bc3c051598dfa793b37e22a936409ed3]
+## 4.D.1. Pensionable service limit[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) Subject to paragraph (3), in determining whether or not a member has reached 45 years of pensionable service for the purposes of regulation 2.A.2 (meaning of “pensionable service”), the amount of pensionable service accrued under Part 3 is included in the aggregate calculated under paragraph (1) of that regulation.
+**No longer in force.**
 
-(2) Subject to paragraph (3), in determining whether or not a member has reached 45 years of pensionable service for the purposes of regulation 3.A.3 (meaning of “pensionable service”), the amount of pensionable service accrued under Part 2 is included in the aggregate calculated under paragraph (1) of that regulation.
-
-(3) Where a person is concurrently in officer service and practitioner service in any year, that year counts as a single year for the purpose of calculating 45 years pensionable service.
-
-(4) Where the aggregate of pensionable service under Part 2 and Part 3 is in excess of 45 years–
-
-- (a) benefits under each of Part 2 and Part 3 are calculated by reference to such number of years as the Scottish Ministers determine;
-- (b) the aggregate of pensionable service under Part 2 and Part 3 determined in sub paragraph (a) is 45 years; and
-- (c) the Scottish Ministers must select the years by reference to which the benefits under each Part are to be calculated, selecting the years which produce the most favourable result to the member.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-bc3c051598dfa793b37e22a936409ed3]: Commencement: Reg. 4.D.1 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.C.4
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.C.4
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.C.4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,32 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.C.4
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.C.4. Guarantees, indemnities and bonds[^c-b74d14273e2e15f7593c6224a3ac4b4f]
+## 3.C.4. Guarantees, indemnities and bonds[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies if–
+**No longer in force.**
 
-- (a) an employing authority fails to pay contributions in accordance with regulation 3.C.3; and
-- (b) the authority is–
-  - (i) a GMS practice;
-  - (ii) an HBPMS practice;
-  - (iii) a section 17C agreement provider; or
-  - (iv) an OOH provider.
-
-(2) The Scottish Ministers may require the authority to have in force a guarantee, indemnity or bond which provides for payment to the Scottish Ministers, should that authority fail to meet them, of all future liabilities of the authority under–
-
-- (a) these Regulations; or
-- (b) the National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^f00134].
-
-(3) The guarantee, indemnity or bond must be in such form, in respect of such an amount and provided by such a person as the Scottish Ministers approve for the purpose.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-b74d14273e2e15f7593c6224a3ac4b4f]: Commencement: Reg. 3.C.4 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
 
-[^f00134]: Footnote: S.I. [1998/1451](https://www.legislation.gov.uk/uksi/1998/1451), as amended by S.I. [2001/3649](https://www.legislation.gov.uk/uksi/2001/3649) and [S.S.I. 2001/465](https://www.legislation.gov.uk/ssi/2001/465), [2004/62](https://www.legislation.gov.uk/ssi/2004/62), [2005/544](https://www.legislation.gov.uk/ssi/2005/544), [2006/307](https://www.legislation.gov.uk/ssi/2006/307) and [2008/92](https://www.legislation.gov.uk/ssi/2008/92).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

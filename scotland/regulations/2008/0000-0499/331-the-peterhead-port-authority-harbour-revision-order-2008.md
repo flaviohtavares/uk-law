@@ -3,14 +3,14 @@ title: The Peterhead Port Authority Harbour Revision Order 2008
 id: ssi/2008/331
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-10-02'
-text_date: null
-extent: null
+text_date: '2008-10-03'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/331
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/331/pdfs/ssi_20080331_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/331/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/331/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Peterhead Port Authority Harbour Revision Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2008-10-03. See https://www.legislation.gov.uk/changes/affected/ssi/2008/331
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 331
 
@@ -47,11 +51,11 @@ The Scottish Ministers have considered the information supplied under paragraph 
 
 The Scottish Ministers in exercise of the powers conferred by section 14 of that Act hereby make the following Order:–
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-f782d41810545c784013d47cdec661d5]
 
 This Order may be cited as the Peterhead Port Authority Harbour Revision Order 2008 and shall come into force on 3rd October 2008.
 
-## 2. Interpretation
+## 2. Interpretation[^c-43ba5877601946de172c67e598e1ef03]
 
 (1) In this Order, except where the context otherwise requires–
 
@@ -68,7 +72,7 @@ This Order may be cited as the Peterhead Port Authority Harbour Revision Order 2
 
 (3) Any reference in this Order to a work identified by the number of such work shall be construed as a reference to the work of that number authorised by this Order.
 
-## 3. Power to construct works
+## 3. Power to construct works[^c-b71c1d9f526f5ece5f85662f82956bb5]
 
 (1) Subject to the provisions of this Order, the Authority may in the lines and situations and upon the lands delineated on the deposited plans and within the limits of deviation shown on them and according to the levels shown on the deposited sections, construct and maintain in Aberdeenshire the following works, with all necessary works and conveniences connected with them–
 
@@ -81,11 +85,11 @@ This Order may be cited as the Peterhead Port Authority Harbour Revision Order 2
 
 (3) Subject to the provisions of this Order, the Authority may, within the limits of deviation, reconstruct, extend, enlarge, replace or relay the works authorised by paragraph (1) and may maintain the same as reconstructed, extended, enlarged, replaced or relaid.
 
-## 4. Power to deviate
+## 4. Power to deviate[^c-e87d713f50a01589b3715eccad5f9574]
 
 Subject to the provisions of this Order, in carrying out the works authorised by article 3 (power to construct works) the Authority may deviate laterally from the lines or situations of those works as shown on the deposited plans to any extent not exceeding the limits of deviation and may deviate vertically from the levels of the works as shown on the deposited sections to any extent not exceeding 3 metres upwards and to such extent downwards as may be found necessary or convenient.
 
-## 5. Subsidiary works
+## 5. Subsidiary works[^c-7aebab67000fd1822e4056af7614b620]
 
 (1) Subject to paragraph (2) and to the other provisions of this Order, the Authority may from time to time within the limits of deviation construct, maintain and operate, whether temporarily or permanently, such other works as may be necessary or convenient for the purposes, or in connection with or in consequence, of the construction, maintenance or use of the works or the Authority’s undertaking; including works for the accommodation or convenience of vessels or for the loading and unloading of goods and the embarking and landing of passengers.
 
@@ -96,7 +100,7 @@ Subject to the provisions of this Order, in carrying out the works authorised by
 
 and, in this subparagraph, “decision maker” means either Aberdeenshire Council or the Scottish Ministers.
 
-## 6. Power to dredge
+## 6. Power to dredge[^c-f06f301abc8bac296a5a9b05ae72d8bb]
 
 (1) Without prejudice to any other powers which may be exercisable by the Authority within the port the Authority may, for the purposes of constructing and maintaining the works and of affording access to the works by vessels from time to time deepen, dredge, scour, cleanse, alter and improve so much of the bed, shores and channels of the port as lie within the limits of the port and within the approaches and the channels leading to those limits and may blast any rock in the area so described and may use, appropriate or dispose of the materials (other than wreck within the meaning of Part IX of the Merchant Shipping Act 1995[^f00008]), from time to time dredged by them.
 
@@ -105,15 +109,15 @@ and, in this subparagraph, “decision maker” means either Aberdeenshire Counc
 - (a) in contravention of the provisions of any enactment as respects the disposal of waste; or
 - (b) in any place below the level of high water otherwise than in such position and under such conditions and restrictions as may be approved or prescribed by the Scottish Ministers.
 
-## 7. Obstruction of work
+## 7. Obstruction of work[^c-93170de1f7f8e088a5fda8d1f00ccd54]
 
 Any person who intentionally obstructs any person acting under the authority of the Authority in setting out the lines of or in constructing the works, or who interferes with, moves or removes any pole, stake, station point or bench mark established for the purpose of such setting out, shall be guilty of an offence and liable on summary conviction to a fine not exceeding level 3 on the standard scale.
 
-## 8. Works to be deemed part of undertaking
+## 8. Works to be deemed part of undertaking[^c-f6eaf0e414699d4fd3331087faba53fe]
 
 The works shall be deemed for all purposes to be part of the undertaking and all byelaws, directions, rules and regulations of the Authority for the time being in force relating to the undertaking shall apply to the works and may be enforced by the Authority accordingly.
 
-## 9. Tidal works not to be executed without approval of the Scottish Ministers
+## 9. Tidal works not to be executed without approval of the Scottish Ministers[^c-24c171dc090c62d12fba1014f86c1f0b]
 
 (1) A tidal work shall not be demolished, constructed, renewed, reconstructed or altered except in accordance with plans and sections approved by the Scottish Ministers and subject to any conditions and restrictions imposed by the Scottish Ministers before the work is begun or while work is still in progress.
 
@@ -124,17 +128,17 @@ The works shall be deemed for all purposes to be part of the undertaking and all
 
 and any expenditure incurred by the Scottish Ministers in so doing shall be recoverable from the Authority as a debt.
 
-## 10. Survey of tidal works
+## 10. Survey of tidal works[^c-b4d8ab2665e196e4085a0650a050a19b]
 
 The Scottish Ministers may at any time if they deem it expedient order a survey and examination of a tidal work or a site upon which it is proposed to construct the work and any expense incurred by them in such a survey and examination shall be recoverable from the Authority as a debt.
 
-## 11. Provision against danger to navigation
+## 11. Provision against danger to navigation[^c-62818a812bd663194f0b9e139351bc80]
 
 (1) In the case of injury to or destruction or decay of a tidal work or any part thereof, the Authority shall as soon as practicable notify the Commissioners of Northern Lighthouses and shall lay down such buoys, exhibit such lights and take such other steps for preventing danger to navigation as the Commissioners of Northern Lighthouses shall from time to time direct.
 
 (2) If the Authority fail to comply in any respect with the provisions of this article, they shall be guilty of an offence and liable on summary conviction to a fine not exceeding the statutory maximum and on conviction on indictment to a fine.
 
-## 12. Abatement of works abandoned or decayed
+## 12. Abatement of works abandoned or decayed[^c-3a55e59356b63da11672d13e46dd2ebc]
 
 (1) Where a tidal work is abandoned or suffered to fall into decay the Scottish Ministers may by notice in writing require the Authority at their own expense either to repair and restore the work or any part of it, or to remove the work and restore the site thereof to its former condition, to such an extent and within such limits as the Scottish Ministers think proper.
 
@@ -142,29 +146,29 @@ The Scottish Ministers may at any time if they deem it expedient order a survey 
 
 (3) If, on the expiration of 30 days from the date when a notice under this article is served upon the Authority they have failed to comply with the requirements of the notice, the Scottish Ministers may execute the works specified in the notice and any expenditure incurred by them in so doing shall be recoverable from the Authority as a debt.
 
-## 13. Lights on tidal works during construction
+## 13. Lights on tidal works during construction[^c-663694866acd3d294847657e88700f2e]
 
 (1) During the whole time of the demolition, construction, renewal, reconstruction or alteration of a tidal work the Authority shall at the outer extremity thereof every night from sunset to sunrise exhibit such lights, if any, and take such other steps for the prevention of danger to navigation as the Commissioners of Northern Lighthouses shall from time to time direct.
 
 (2) If the Authority fail to comply in any respect with a direction given under this article they shall be guilty of an offence and liable on summary conviction to a fine not exceeding the statutory maximum and on conviction on indictment to a fine.
 
-## 14. Permanent lights on tidal works
+## 14. Permanent lights on tidal works[^c-907e3f7cbd0f57723fe7ce0fdc52103d]
 
 (1) After completion of a tidal work the Authority shall at the outer extremity thereof every night from sunset to sunrise exhibit such lights, if any, and take such other steps for the prevention of danger to navigation as the Commissioners of Northern Lighthouses shall from time to time direct.
 
 (2) If the Authority fail to comply in any respect with a direction given under this article they shall be guilty of an offence and liable on summary conviction to a fine not exceeding the statutory maximum and on conviction on indictment to a fine.
 
-## 15. Period for completion of works
+## 15. Period for completion of works[^c-b32501c641af86a429805603b8ccfd85]
 
 (1) Subject to paragraph (2), if the works are not completed within five years from the coming into force of this Order or such extended time as the Scottish Ministers may on the application of the Authority allow, then on the expiration of that period or such extended time (as the case may be) the powers by this Order granted to the Authority for making and maintaining the works shall cease except as to so much of those works as is then substantially commenced.
 
 (2) Nothing in paragraph (1) shall apply to any works carried out under paragraph (3) of article 3 (power to construct works) or article 5 (subsidiary works).
 
-## 16. Works to be within area of Aberdeenshire Council
+## 16. Works to be within area of Aberdeenshire Council[^c-824b8fbf03c474ef2c543f8fbb4ce9bf]
 
 The works shall, to the extent that they lie outwith the area of the Aberdeenshire Council, be annexed to and incorporated within that area.
 
-## 17. Defence of due diligence
+## 17. Defence of due diligence[^c-04d7647ffff271fd2895e91d424f8172]
 
 (1) In proceedings for an offence under any provision of this Order mentioned in paragraph (2) it shall be a defence for the Authority to prove that they took all reasonable precautions and exercised all due diligence to avoid the commission of such an offence.
 
@@ -176,11 +180,11 @@ The works shall, to the extent that they lie outwith the area of the Aberdeenshi
 
 (3) If in any case the defence provided by paragraph (1) involves the allegation that the commission of the offence was due to the act or default of another person, the Authority shall not, without leave of the court, be entitled to rely on that defence unless, within a period of 7 clear days before the hearing, they have served on the prosecutor a notice in writing giving such information identifying, or assisting in the identification of, that other person as was then in their possession.
 
-## 18. Saving for Commissioners of Northern Lighthouses
+## 18. Saving for Commissioners of Northern Lighthouses[^c-363d196414e4d053e3d2ddb1e75afe6b]
 
 Nothing in this Order shall prejudice or derogate from any of the rights, duties or privileges of the Commissioners of Northern Lighthouses.
 
-## 19. Crown rights
+## 19. Crown rights[^c-3b25465da6539672a44ce825ea10d997]
 
 (1) Nothing in this Order affects prejudicially any estate, right, power, privilege, authority or exemption of the Crown and in particular and without prejudice to the generality of the foregoing, nothing in this Order authorises the Authority or any licensee to take, use, enter upon or in any manner interfere with any land or interests in land or any rights of whatsoever description (including any portion of the shore or bed of the sea or any river, channel, creek, bay or estuary)–
 
@@ -189,7 +193,7 @@ Nothing in this Order shall prejudice or derogate from any of the rights, duties
 
 (2) A consent under paragraph (1) may be given unconditionally or subject to terms and conditions.
 
-## 20. Environmental measures for cetaceans
+## 20. Environmental measures for cetaceans[^c-ae5156bff8535bd70226e03280972b1d]
 
 (1) For 30 minutes prior to the commencement of any piling or blasting operations which are required for the construction of any of the works, the Authority shall employ and use their reasonable endeavours to have available at any requisite time a person having experience of cetacean monitoring and equipped with a suitable acoustic device to watch for cetaceans and, if that person reports that any cetaceans are swimming within a 500 metre radius of the site of that proposed piling or blasting operation, the Authority shall secure that the proposed piling or blasting operation shall be delayed until that person reports that he or she is reasonably satisfied that there are no cetaceans within that radius.
 
@@ -219,10 +223,50 @@ This Order empowers Peterhead Port Authority to construct and maintain works and
 
 [^f00004]: Footnote: O.J. No. L 175, 5.7.85, p.40; Council Directive [85/337/EEC](https://www.legislation.gov.uk/european/directive/1985/0337) was amended by Council Directive [97/11/EC](https://www.legislation.gov.uk/european/directive/1997/0011) (O.J. No. L 73, 14.3.1997, p.5), and by Council Directive [2003/35/EC](https://www.legislation.gov.uk/european/directive/2003/0035) (O.J. No. L 156, 25.6.2003, p.17).
 
+[^c-f782d41810545c784013d47cdec661d5]: Commencement: Art. 1 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-43ba5877601946de172c67e598e1ef03]: Commencement: Art. 2 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-b71c1d9f526f5ece5f85662f82956bb5]: Commencement: Art. 3 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
 [^f00005]: Footnote: [1997 c. 8](https://www.legislation.gov.uk/ukpga/1997/8).
+
+[^c-e87d713f50a01589b3715eccad5f9574]: Commencement: Art. 4 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-7aebab67000fd1822e4056af7614b620]: Commencement: Art. 5 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
 
 [^f00006]: Footnote: [1997 c. 8](https://www.legislation.gov.uk/ukpga/1997/8).
 
 [^f00007]: Footnote: S.I. [2007/1518](https://www.legislation.gov.uk/uksi/2007/1518).
 
+[^c-f06f301abc8bac296a5a9b05ae72d8bb]: Commencement: Art. 6 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
 [^f00008]: Footnote: [1995 c. 21](https://www.legislation.gov.uk/ukpga/1995/21), see section 255(1).
+
+[^c-93170de1f7f8e088a5fda8d1f00ccd54]: Commencement: Art. 7 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-f6eaf0e414699d4fd3331087faba53fe]: Commencement: Art. 8 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-24c171dc090c62d12fba1014f86c1f0b]: Commencement: Art. 9 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-b4d8ab2665e196e4085a0650a050a19b]: Commencement: Art. 10 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-62818a812bd663194f0b9e139351bc80]: Commencement: Art. 11 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-3a55e59356b63da11672d13e46dd2ebc]: Commencement: Art. 12 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-663694866acd3d294847657e88700f2e]: Commencement: Art. 13 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-907e3f7cbd0f57723fe7ce0fdc52103d]: Commencement: Art. 14 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-b32501c641af86a429805603b8ccfd85]: Commencement: Art. 15 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-824b8fbf03c474ef2c543f8fbb4ce9bf]: Commencement: Art. 16 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-04d7647ffff271fd2895e91d424f8172]: Commencement: Art. 17 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-363d196414e4d053e3d2ddb1e75afe6b]: Commencement: Art. 18 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-3b25465da6539672a44ce825ea10d997]: Commencement: Art. 19 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-ae5156bff8535bd70226e03280972b1d]: Commencement: Art. 20 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)

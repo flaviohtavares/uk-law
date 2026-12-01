@@ -3,15 +3,15 @@ title: Act of Sederunt (Rules of the Court of Session, Sheriff Appeal Court Rule
 id: ssi/2016/312
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2016-10-06'
-text_date: null
-extent: null
+text_date: '2016-10-06'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2016/312
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2016/312/pdfs/ssi_20160312_en.pdf
-- http://www.legislation.gov.uk/ssi/2016/312/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ssi/2016/312/data.pdf
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # Act of Sederunt (Rules of the Court of Session, Sheriff Appeal Court Rules and Sheriff Court Rules Amendment) (Bankruptcy (Scotland) Act 2016) 2016
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (10).** Text as at 2016-10-06. See https://www.legislation.gov.uk/changes/affected/ssi/2016/312
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2016 No. 312
 
@@ -47,7 +53,7 @@ In accordance with section 4 of the Scottish Civil Justice Council and Criminal 
 
 The Court of Session therefore makes this Act of Sederunt under the powers conferred by section 11B of the Judicial Factors (Scotland) Act 1889[^f00002], sections 103(1) and 104(1) of the Courts Reform (Scotland) Act 2014[^f00003] and all other powers enabling it to do so.
 
-## 1. Citation and commencement, etc.
+## 1. Citation and commencement, etc.[^c-7475d5f1b3aa9ede0f89b6623ea7e373]
 
 (1) This Act of Sederunt may be cited as the Act of Sederunt (Rules of the Court of Session, Sheriff Appeal Court Rules and Sheriff Court Rules Amendment) (Bankruptcy (Scotland) Act 2016) 2016.
 
@@ -55,7 +61,7 @@ The Court of Session therefore makes this Act of Sederunt under the powers confe
 
 (3) A certified copy is to be inserted in the Books of Sederunt.
 
-## 2. Amendment of the Rules of the Court of Session 1994
+## 2. Amendment of the Rules of the Court of Session 1994[^c-99bb97413a6282abc43928e503ac6307]
 
 (1) The Rules of the Court of Session 1994[^f00004] are amended in accordance with this paragraph.
 
@@ -113,35 +119,35 @@ The Court of Session therefore makes this Act of Sederunt under the powers confe
 
 (7) In the Appendix, omit Form 72.4 (information to be contained in the Register of Insolvencies)[^f00010].
 
-## 3. Amendment of the Act of Sederunt (Applications under Part VII of the Companies Act 1989) 1991
+## 3. Amendment of the Act of Sederunt (Applications under Part VII of the Companies Act 1989) 1991[^c-d62617f808000f134cf998435a8424e7]
 
 (1) The Act of Sederunt (Applications under Part VII of the Companies Act 1989) 1991[^f00011] is amended in accordance with this paragraph.
 
 (2) In paragraph 1(3) (citation and commencement), for “section 5 or 6 of the Bankruptcy (Scotland) Act 1985” substitute “section 2, 5 or 6 of the Bankruptcy (Scotland) Act 2016”.
 
-## 4. Amendment of the Judicial Factors Rules
+## 4. Amendment of the Judicial Factors Rules[^c-aeb62d757fc762d32144d132dd056d87]
 
 (1) The Act of Sederunt (Judicial Factors Rules) 1992[^f00012] is amended in accordance with this paragraph.
 
 (2) In rule 28 (administration, deathbed and funeral expenses), for “those claims given a preference by section 51(1) and (2) of, and Schedule 3 to, the Bankruptcy (Scotland) Act 1985” substitute “those debts listed in paragraphs (a) to (e) of section 129(1) of the Bankruptcy (Scotland) Act 2016”.
 
-## 5. Amendment of the Ordinary Cause Rules 1993
+## 5. Amendment of the Ordinary Cause Rules 1993[^c-bce593676acb55e6e19f175e5b47955e]
 
 (1) The Ordinary Cause Rules 1993[^f00013] are amended in accordance with this paragraph.
 
 (2) In rule 27.8 (insolvency or death of cautioner of guarantor)[^f00014], in paragraph (a), for “section 7 of the Bankruptcy (Scotland) Act 1985 (constitution of apparent insolvency)” substitute “section 16 of the Bankruptcy (Scotland) Act 2016 (meaning of apparent insolvency)”.
 
-## 6. Revocation of Sheriff Court Bankruptcy Rules 2008
+## 6. Revocation of Sheriff Court Bankruptcy Rules 2008[^c-a86050f04e57a9ac29e7f92cfb39f37b]
 
 The Act of Sederunt (Sheriff Court Bankruptcy Rules) 2008[^f00015] is revoked.
 
-## 7. Amendment of the Sheriff Appeal Court Rules
+## 7. Amendment of the Sheriff Appeal Court Rules[^c-c33d7d49b66786a82c322053e394d518]
 
 (1) The Act of Sederunt (Sheriff Appeal Court Rules) 2015[^f00016] is amended in accordance with this paragraph.
 
 (2) In rule 18.8 (insolvency or death of cautioner or guarantor), in paragraph (3)(a), for “section 7 of the Bankruptcy (Scotland) Act 1985” substitute “section 16 of the Bankruptcy (Scotland) Act 2016”.
 
-## 8. Saving
+## 8. Saving[^c-7bbd8026df32466f1e745fc66ae804ec]
 
 (1) In this paragraph “the 1985 Act” means the Bankruptcy (Scotland) Act 1985.
 
@@ -187,6 +193,10 @@ Paragraph 8 preserves the effect of existing rules for the purpose of proceeding
 
 [^f00003]: Footnote: [2014 asp 18](https://www.legislation.gov.uk/asp/2014/18).
 
+[^c-7475d5f1b3aa9ede0f89b6623ea7e373]: Commencement: Para. 1 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
+[^c-99bb97413a6282abc43928e503ac6307]: Commencement: Para. 2 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
 [^f00004]: Footnote: The Rules of the Court of Session 1994 are in schedule 2 of the Act of Sederunt (Rules of the Court of Session 1994) 1994 ([S.I. 1994/1443](https://www.legislation.gov.uk/uksi/1994/1443), last amended by [S.S.I. 2016/242](https://www.legislation.gov.uk/ssi/2016/242)).
 
 [^f00005]: Footnote: Rule 33.9 was amended by [S.S.I. 2009/63](https://www.legislation.gov.uk/ssi/2009/63).
@@ -201,16 +211,28 @@ Paragraph 8 preserves the effect of existing rules for the purpose of proceeding
 
 [^f00010]: Footnote: Form 72.4 was inserted by [S.S.I. 2008/122](https://www.legislation.gov.uk/ssi/2008/122).
 
+[^c-d62617f808000f134cf998435a8424e7]: Commencement: Para. 3 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
 [^f00011]: Footnote: [S.I. 1991/145](https://www.legislation.gov.uk/uksi/1991/145).
 
+[^c-aeb62d757fc762d32144d132dd056d87]: Commencement: Para. 4 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
 [^f00012]: Footnote: [S.I. 1992/272](https://www.legislation.gov.uk/uksi/1992/272), last amended by [S.S.I. 2008/223](https://www.legislation.gov.uk/ssi/2008/223).
+
+[^c-bce593676acb55e6e19f175e5b47955e]: Commencement: Para. 5 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00013]: Footnote: The Ordinary Cause Rules 1993 are in schedule 1 of the Sheriff Courts (Scotland) Act [1907 (c. 51)](https://www.legislation.gov.uk/ukpga/1907/51). Schedule 1 was last amended by [S.S.I. 2016/242](https://www.legislation.gov.uk/ssi/2016/242).
 
 [^f00014]: Footnote: Rule 27.8 was amended by [S.S.I. 2009/294](https://www.legislation.gov.uk/ssi/2009/294).
 
+[^c-a86050f04e57a9ac29e7f92cfb39f37b]: Commencement: Para. 6 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
 [^f00015]: Footnote: [S.S.I. 2008/119](https://www.legislation.gov.uk/ssi/2008/119), last amended by [S.S.I. 2015/419](https://www.legislation.gov.uk/ssi/2015/419).
 
+[^c-c33d7d49b66786a82c322053e394d518]: Commencement: Para. 7 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
 [^f00016]: Footnote: [S.S.I. 2015/356](https://www.legislation.gov.uk/ssi/2015/356), amended by [S.S.I. 2016/194](https://www.legislation.gov.uk/ssi/2016/194).
+
+[^c-7bbd8026df32466f1e745fc66ae804ec]: Commencement: Para. 8 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00017]: Footnote: Section 28B was substituted by the Bankruptcy and Debt Advice (Scotland) Act [2011 (asp 11)](https://www.legislation.gov.uk/asp/2011/11), section 29.

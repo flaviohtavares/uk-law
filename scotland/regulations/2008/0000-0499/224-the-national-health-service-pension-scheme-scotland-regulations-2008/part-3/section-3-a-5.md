@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.5
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.A.5
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.A.5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,31 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.5
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.A.5. Meaning of “qualifying service”[^c-83656ee68dcf0446caa25420ff7ab6f8]
+## 3.A.5. Meaning of “qualifying service”[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) In this Part, references to a member’s qualifying service, are references to the aggregate of the following periods–
+**No longer in force.**
 
-- (a) the member’s pensionable service under this Part other than such pensionable service as is referred to in regulation 3.A.3(1)(c);
-- (b) in the case of a person in respect of whom a transfer value in respect of his or her rights under another pension arrangement has been accepted under Chapter 3.F (transfers), a period equal to the person’s period as an active member in any occupational pension scheme in respect of which the rights accrued;
-- (c) any period treated as qualifying service under paragraph (3) or under regulation 3.A.6; and
-- (d) where the member ceased to be an active member under Part 2 not less than 12 months before becoming a member under this Part, any period of qualifying service under Part 2.
-
-(2) Paragraph (3) applies if the member is a locum practitioner who–
-
-- (a) ceases to be engaged as such a practitioner and so ceases to be treated as being in pensionable service; and
-- (b) is re-engaged as a locum practitioner before the expiry of a period not exceeding 3 months from the date of such cessation.
-
-(3) Where this paragraph applies–
-
-- (a) a locum practitioner is treated as continuing to be in qualifying service during the period of non-engagement as such a practitioner and is not required to re-join the scheme on being re-engaged as a locum practitioner; and
-- (b) that period does not count as practitioner service.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-83656ee68dcf0446caa25420ff7ab6f8]: Commencement: Reg. 3.A.5 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

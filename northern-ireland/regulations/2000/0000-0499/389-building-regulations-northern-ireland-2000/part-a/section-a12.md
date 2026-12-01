@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section A12
 act: Building Regulations (Northern Ireland) 2000
 section: A12
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/A12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,35 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section A12
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## A12. Regularisation certificates
+## A12. Regularisation certificates[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Where it appears to a district council that—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) a person carried out unauthorised work; and
-- (b) in relation to such work all or any of the substantive requirements of the relevant building regulations have been satisfied, it may on application made to it issue a certificate (in this regulation referred to as a ‘regularisation certificate') to the person who carried out the work or any person appearing to the district council to have control over the work or building as appropriate.
+## Annotations
 
-(2) A district council shall not issue a regularisation certificate in relation to any unauthorised work unless it has taken such steps (if any) as it thinks reasonable (including the carrying out of inspections, testing of drains and private sewers and sampling of materials) to ascertain whether that work complies with the substantive requirements of the relevant building regulations.
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-(3) Where in the opinion of a district council further work is required in relation to any work to which an application under paragraph (1) relates, it shall notify the person who made the application of the fact and give him an opportunity to carry out such work before deciding whether to grant or refuse the certificate.
-
-(4) A regularisation certificate relating to any unauthorised work shall be evidence (but not conclusive evidence) that that work complies with such of the substantive requirements of the relevant building regulations as are specified in the certificate.
-
-(5) An application under paragraph (1) shall be made in writing and shall be accompanied by—
-
-- (a) a statement that it is made in accordance with this regulation;
-- (b) a description of the unauthorised work to which it relates;
-- (c) a statement of the date on which the work was completed; and
-- (d) so far as is reasonably practicable, a plan of that work including, where appropriate, any further building work intended to ensure that the unauthorised work complies with the relevant building regulations.
-
-(6) In this regulation—
-
-- (a) building regulations means these regulations and any of the statutory provisions referred to in regulation A4 and in relation to any unauthorised work “relevant building regulations” means those building regulations in force at the time when such work was completed; and
-- (b) unauthorised work means any work (within the meaning of regulation A4(1)), any building work or any material change of use notification of which was required by building regulations to be given to a district council but was not so given.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

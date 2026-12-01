@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **BUILDING REGULATION
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Building Regulations (Northern Ireland) Order 1979](../northern-ireland/orders-in-council/1979/1709-building-regulations-northern-ireland-order-1979.md) — 13 regulations on this topic made under it
+- [Building Regulations (Northern Ireland) Order 1979](../northern-ireland/orders-in-council/1979/1709-building-regulations-northern-ireland-order-1979.md) — 12 regulations on this topic made under it
 
 ## Regulations
 
-15 in force.
+14 in force.
 
 **2024**
 
@@ -51,10 +51,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2006**
 
 - [The Building (Amendment No. 2) Regulations (Northern Ireland) 2006](../northern-ireland/regulations/2006/0000-0499/440-the-building-amendment-no-2-regulations-northern-ireland-2006.md)
-
-**2000**
-
-- [Building Regulations (Northern Ireland) 2000](../northern-ireland/regulations/2000/0000-0499/389-building-regulations-northern-ireland-2000/README.md) *(changes pending)*
 
 **1997**
 

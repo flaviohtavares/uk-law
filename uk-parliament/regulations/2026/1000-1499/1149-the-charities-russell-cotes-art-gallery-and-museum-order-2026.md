@@ -273,7 +273,7 @@ The 1918 Indenture has effect as if—
 
 ### 13. Modification of the 1919 Indenture
 
-In the 1919 Indenture, for the words from “TO HOLD the same unto the Corporation absolutely Upon the trusts” to “Indenture of the twenty ninth day of October One thousand nine hundred and eighteen and subject thereto” substitute “to the Company to hold upon trust for the objects of the charity known as “Russell-Cotes Art Gallery and Museum” and registered with the Charity Commission for England and Wales under number 306288, as set out in paragraph 3(1)(a) and (c) of the Schedule to the Charities (Russell-Cotes Art Gallery and Museum) Order 2026.
+In the 1919 Indenture, for the words from “TO HOLD the same unto the Corporation absolutely Upon the trusts” to “Indenture of the twenty ninth day of October One thousand nine hundred and eighteen and subject thereto” substitute “to the Company to hold upon trust for the objects of the charity known as “Russell-Cotes Art Gallery and Museum” and registered with the Charity Commission for England and Wales under number 306288, as set out in paragraph 3(1)(a) and (c) of the Schedule to the Charities (Russell-Cotes Art Gallery and Museum) Order 2026”.
 
 ### 14. Modification of the 1920 Indenture
 

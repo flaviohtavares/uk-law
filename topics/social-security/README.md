@@ -9,11 +9,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Social Security Contributions and Benefits Act 1992](../../uk-parliament/acts/public/1992/4-social-security-contributions-and-benefits-act-1992/README.md) *(changes pending)* — 1137 regulations on this topic made under it
 - [Social Security Administration Act 1992](../../uk-parliament/acts/public/1992/5-social-security-administration-act-1992/README.md) *(changes pending)* — 1044 regulations on this topic made under it
 - [Social Security Contributions and Benefits (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/7-social-security-contributions-and-benefits-northern-ireland-act-1992/README.md) *(changes pending)* — 625 regulations on this topic made under it
-- [Social Security Administration (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/8-social-security-administration-northern-ireland-act-1992/README.md) *(changes pending)* — 448 regulations on this topic made under it
+- [Social Security Administration (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/8-social-security-administration-northern-ireland-act-1992/README.md) *(changes pending)* — 447 regulations on this topic made under it
 - [Social Security Act 1975](../../uk-parliament/acts/public/1975/14-social-security-act-1975/README.md) *(as originally made)* — 320 regulations on this topic made under it
 - [Jobseekers Act 1995](../../uk-parliament/acts/public/1995/18-jobseekers-act-1995/README.md) *(changes pending)* — 316 regulations on this topic made under it
 - [Welfare Reform Act 2012](../../uk-parliament/acts/public/2012/5-welfare-reform-act-2012/README.md) *(changes pending)* — 227 regulations on this topic made under it
-- [The Jobseekers (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/2705-the-jobseekers-northern-ireland-order-1995.md) *(changes pending)* — 151 regulations on this topic made under it
+- [The Jobseekers (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/2705-the-jobseekers-northern-ireland-order-1995.md) *(changes pending)* — 150 regulations on this topic made under it
 - [Social Security Act 1986](../../uk-parliament/acts/public/1986/50-social-security-act-1986/README.md) *(changes pending)* — 148 regulations on this topic made under it
 - [The Welfare Reform (Northern Ireland) Order 2015](../../northern-ireland/orders-in-council/2015/2006-the-welfare-reform-northern-ireland-order-2015/README.md) *(changes pending)* — 147 regulations on this topic made under it
 - [Welfare Reform Act 2007](../../uk-parliament/acts/public/2007/5-welfare-reform-act-2007/README.md) *(changes pending)* — 144 regulations on this topic made under it
@@ -79,7 +79,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3780 in force, by year:
+3779 in force, by year:
 
 | year | in force |
 |---|---|
@@ -113,7 +113,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [1999](1999.md) | 147 |
 | [1998](1998.md) | 70 |
 | [1997](1997.md) | 105 |
-| [1996](1996.md) | 150 |
+| [1996](1996.md) | 149 |
 | [1995](1995.md) | 73 |
 | [1994](1994.md) | 68 |
 | [1993](1993.md) | 74 |

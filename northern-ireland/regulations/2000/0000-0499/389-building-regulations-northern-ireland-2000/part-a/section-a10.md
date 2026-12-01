@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section A10
 act: Building Regulations (Northern Ireland) 2000
 section: A10
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/A10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,31 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section A10
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## A10. Giving of notices and deposit of plans
+## A10. Giving of notices and deposit of plans[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Subject to the provisions of paragraphs (3), (4) and (6) any person who intends to carry out any building work or make any material change of use of a building shall, if the provisions of these regulations apply to such work or such change of use—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) give notices, deposit full plans, sections, specifications and written particulars in accordance with the relevant rules of Part A of Schedule 2; or
-- (b) in the case of a dwelling serve such other documents (in this regulation known as a ‘building notice') as may be necessary in accordance with Part B of Schedule 2.
+## Annotations
 
-(2) A building notice shall only be considered to have been validly given under paragraph (1)(b) if the building work or the material change of use to which it relates commenced within three years of the date on which the notice was given.
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-(3) The provisions of paragraph (1) shall not apply to—
-
-- (a) the provision of a heat-producing appliance to which Part L relates, by way of replacement of an existing heat-producing appliance, if compliance with the relevant regulations in that Part does not require the carrying out of any structural alteration;
-- (b) the provision of a fitting to which Part N or P (except regulation P5) relates, by way of replacement of an existing fitting, if compliance with the relevant regulations in that Part does not require the carrying out of any structural alteration; and
-- (c) the replacement of windows.
-
-(4) The provisions of paragraph (1) where they relate to the requirements of regulation F4 shall not apply where the work involves only the extension of an existing system and does not involve the carrying out of any structural alteration.
-
-(5) In paragraph (3)(a) heat-producing appliance has the same meaning as in Part L.
-
-(6) Notwithstanding that the replacement of windows does not require the giving of notices or deposit of plans and other particulars, the work of replacement shall in all respects meet any relevant requirements of these regulations.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

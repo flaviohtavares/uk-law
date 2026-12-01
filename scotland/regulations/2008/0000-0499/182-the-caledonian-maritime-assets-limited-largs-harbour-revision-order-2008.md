@@ -5,13 +5,13 @@ type: ScottishStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2008-05-06'
-text_date: '2008-05-07'
+text_date: '2017-04-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/182
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/182/pdfs/ssi_20080182_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/182/data.pdf
-pending_changes: 4
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Caledonian Maritime Assets Limited (Largs) Harbour Revision Order 2008
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2008-05-07. See https://www.legislation.gov.uk/changes/affected/ssi/2008/182
+> **Warning: changes not yet applied to this text (1).** Text as at 2017-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2008/182
 >
 > Extent: Scotland.
 
@@ -610,8 +610,10 @@ Nothing in this Order shall prejudice or derogate from any of the rights, duties
 
 (1) Nothing in this Order affects prejudicially any estate, right, power, privilege, authority or exemption of the Crown and in particular and without prejudice to the generality of the foregoing, nothing in this Order authorises the Company to take, use, enter upon or in any manner interfere with, any land or interest in land (including any portion of the shore or bed of the sea or of any river, channel, creek, bay or estuary) or any rights of whatsoever description–
 
-- (a) belonging to Her Majesty in right of her Crown and under the management of the Crown Estate Commissioners, without the consent in writing of those Commissioners; or
+- (a) belonging to Her Majesty in right of her Crown and under the management of the Crown Estate Commissioners or a relevant person[^c-c64b757c2dfaabde58b5ae2462119e1b], without the consent in writing of those Commissioners or (as the case may be) that person[^c-aa7b01f139850610243f9860380b6494]; or
 - (b) belonging to a government department or held in trust for Her Majesty for the purposes of a government department, without the consent in writing of that government department.
+
+(1A)[^c-433d1efeec6c6e5e5293b52469b17a7d] In paragraph (1), “relevant person”, in relation to any property, rights or interests to which section 90B(5) of the Scotland Act 1998 applies, means the person who manages that property or those rights or interests.
 
 (2) A consent under paragraph (1) above may be given unconditionally, or subject to terms and conditions.
 
@@ -637,6 +639,8 @@ Edinburgh
 
 Article 4
 
+[^c-44ff7534e70282398270b93351a68ef5]
+
 An area within Largs Bay and Castle Bay enclosed on its seaward sides by imaginary lines–
 
 - from a point in Noddsdale Water at reference point NS 19889, 60421 in an westerly direction to reference point NS 19444, 60421; thence in a generally southerly direction following an irregular line 400 yards from the level of high water to reference point NS 19957, 58455; thence in an easterly direction to reference point NS 20540, 58455; and on its landward sides by the level of high water within the area so enclosed.
@@ -644,6 +648,8 @@ An area within Largs Bay and Castle Bay enclosed on its seaward sides by imagina
 ## SCHEDULE 3 — WORKS[^c-7358187959f213d9a08c0156f934475a]
 
 Article 5
+
+[^c-7358187959f213d9a08c0156f934475a]
 
 - **Work No 1**
 
@@ -812,6 +818,12 @@ Article 60
 [^c-7916876b483c9ca182a654a4b934b1a4]: Commencement: Art. 54 in force at 7.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/182/article/1)
 
 [^c-6df28d56eea02d31fa9f4e8c8719dd9c]: Commencement: Art. 55 in force at 7.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/182/article/1)
+
+[^c-c64b757c2dfaabde58b5ae2462119e1b]: Textual amendment: Words in [art. 55(1)(a)](https://www.legislation.gov.uk/ssi/2008/182/article/55/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 108(a)(i)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/108/a/i)
+
+[^c-aa7b01f139850610243f9860380b6494]: Textual amendment: Words in [art. 55(1)(a)](https://www.legislation.gov.uk/ssi/2008/182/article/55/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 108(a)(ii)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/108/a/ii)
+
+[^c-433d1efeec6c6e5e5293b52469b17a7d]: Textual amendment: [Art. 55(1A)](https://www.legislation.gov.uk/ssi/2008/182/article/55/1A) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 108(b)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/108/b)
 
 [^c-ce03e53d53c44d0af911e7864d6c720d]: Commencement: Art. 56 in force at 7.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/182/article/1)
 

@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section N6
 act: Building Regulations (Northern Ireland) 2000
 section: N6
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/N6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,37 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section N6
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## N6. Cesspools, septic tanks and similar structures
+## N6. Cesspools, septic tanks and similar structures[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Any cesspool, septic tank or similar structure shall be—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) so constructed as to be impervious to both liquid from the inside and subsoil water from the outside; and
-- (b) so sited—
-  - (i) as not to render liable to pollution any spring, stream, well, adit or other source of water which is used, or is likely to be used, for drinking, domestic or kitchen purposes;
-  - (ii) that there is ready means of access for cleansing it and removing its contents without carrying them through any building in which any person resides or is employed in any manufacture, trade or business, or to which the public has access; and
-  - (iii) as not to be in such proximity to any building in which any person resides or is employed in any manufacture, trade or business, or to which the public has access, as to be liable to become a source of nuisance or a danger to health.
+## Annotations
 
-(2) A cesspool shall be—
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-- (a) of suitable depth to enable it to be emptied completely;
-- (b) properly covered so as to be impervious to surface water and rain-water;
-- (c) fitted with a suitable manhole cover for the purposes of inspection (including inspection of the inlet), emptying and cleansing;
-- (d) adequately ventilated;
-- (e) without any outlet for overflow or discharge other than the outlet provided for emptying or cleansing; and
-- (f) of a capacity, measured below the level of the inlet, of not less than 18 m<sup>3</sup>.
-
-(3) Any structure to which paragraph (1) applies other than a cesspool shall be—
-
-- (a) of suitable depth;
-- (b) of adequate size, having in no case a capacity of less than 2.7 m<sup>3</sup>;
-- (c) covered or fenced in;
-- (d) if covered, adequately ventilated and constructed with means of access for the purposes of inspection (including inspection of the inlet and outlet), emptying and cleansing; and
-- (e) fitted with filter or other treatment facility for effluent (including subsurface irrigation) or both, sited to comply with the requirements of paragraph (1)(b)(i) and (iii).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

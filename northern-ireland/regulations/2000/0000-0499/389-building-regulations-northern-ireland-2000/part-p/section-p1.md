@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section P1
 act: Building Regulations (Northern Ireland) 2000
 section: P1
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/P1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,20 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section P1
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## P1. Interpretation
+## P1. Interpretation[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-In this Part—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- domestic hot water means water that has been heated for ablution, culinary and cleansing purposes irrespective of the type of building;
-- sanitary accommodation means a room or space which contains a water closet or urinal whether or not it contains other sanitary appliances;
-- sanitary appliances includes a water closet or urinal and a bath, shower, wash-hand basin, bidet or other fitting for ablutionary purposes;
-- sanitary pipework and underground foul drainage have the meaning assigned to them by regulation N1; and
-- urinal includes one or more slabs, stalls, troughs, bowls and other suitable receptacles.
+## Annotations
+
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

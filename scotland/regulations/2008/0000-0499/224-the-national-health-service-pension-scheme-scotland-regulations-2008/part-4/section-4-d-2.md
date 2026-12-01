@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 4.D.2
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 4.D.2
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/4.D.2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,33 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 4.D.2
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 4.D.2. Applications, claims and notices[^c-15853a6d4e4b7c0e0fe6b97d54b31798]
+## 4.D.2. Applications, claims and notices[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) An application or claim made or a notice given for the purposes of a regulation listed in column 1 of the following table shall be treated as an application or claim made or notice given for the purposes of the corresponding regulation in column 2 (and vice versa).
+**No longer in force.**
 
-**Table**
-
-<table>
-<thead>
-<tr><th>Column 1</th><th>Column 2</th></tr>
-<tr><th>Regulation in Part 2</th><th>Regulation in Part 3</th></tr>
-</thead>
-<tbody>
-<tr><td><em>2.D.8</em></td><td><em>3.D.7</em></td></tr>
-<tr><td><em>2.D.10</em></td><td><em>3.D.9</em></td></tr>
-<tr><td><em>2.D.14</em></td><td><em>3.D.10</em></td></tr>
-<tr><td><em>2.E.21</em></td><td><em>3.E.21</em></td></tr>
-<tr><td><em>2.F.2</em></td><td><em>3.F.2</em></td></tr>
-<tr><td><em>2.F.3</em></td><td><em>3.F.3</em></td></tr>
-</tbody>
-</table>
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-15853a6d4e4b7c0e0fe6b97d54b31798]: Commencement: Reg. 4.D.2 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

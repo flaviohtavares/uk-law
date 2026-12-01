@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, SCHEDULE 4
 act: Building Regulations (Northern Ireland) 2000
 section: schedule-4
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,51 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, SCHEDULE 4
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 4 — Structural loadings
+## SCHEDULE 4 — Structural loadings[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-**Table to Regulation D3(1)(a)**
-
-<table>
-<thead>
-<tr><th><em>Regulations</em></th><th><em>Loadings</em></th><th><em>Publications</em></th><th><em>Amendments</em></th></tr>
-<tr><th><em>(1)</em></th><th><em>(2)</em></th><th><em>(3)</em></th><th><em>(4)</em></th></tr>
-</thead>
-<tfoot>
-<tr><td colspan="4"><strong>Note—</strong></td></tr>
-<tr><td colspan="4">#<br>Excluding imposed roof loads.</td></tr>
-<tr><td colspan="4">$<br>In no case shall S3 be taken as less than 1.</td></tr>
-</tfoot>
-<tbody>
-<tr><td><strong>D1</strong></td><td>dead and imposed loading</td><td>BS 6399: Part 1: 1996</td><td>—</td></tr>
-<tr><td>Stability</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>imposed roof loading</td><td>BS 6399: Part 3: 1988</td><td>AMD 6033</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 9187</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 9452</td></tr>
-<tr><td></td><td>wind loading</td><td>(a) BS 6399: Part 2: 1997; or</td><td>—</td></tr>
-<tr><td></td><td></td><td>(b) CP 3 Chapter V: Part 2: 1972</td><td>AMD 4952</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 5152</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 5343</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 6028</td></tr>
-<tr><td></td><td></td><td></td><td>AMD 7908</td></tr>
-</tbody>
-</table>
-
-[^f01000][^f01001]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f01000]: Footnote: \#
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-    Excluding imposed roof loads.
-
-[^f01001]: Footnote: $
-
-    In no case shall S3 be taken as less than 1.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

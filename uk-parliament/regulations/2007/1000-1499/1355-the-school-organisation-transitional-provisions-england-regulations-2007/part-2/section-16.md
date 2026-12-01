@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 16
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '16'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 16
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 16. Determination whether to implement discontinuance proposals not requiring consideration under regulation 7
+## 16. Determination whether to implement discontinuance proposals not requiring consideration under regulation 7[^c-a3a629aa9adfd9826c57c157cb635550]
+
+*Extent: E+W*
 
 (1) Where any discontinuance proposals have been made and regulation 6 does not require the proposals to be considered under regulation 7, the authority must (subject to the following provisions of this paragraph) determine whether the proposals should be implemented.
 
@@ -34,3 +38,7 @@ summary: ''
 - (b) the requirement to make such a determination does not apply by virtue of paragraph (3) or (4),
 
 the proposals require consideration under regulation 7 and, in a case falling within sub-paragraph (a), must be referred to the adjudicator.
+
+## Annotations
+
+[^c-a3a629aa9adfd9826c57c157cb635550]: Commencement: Reg. 16 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

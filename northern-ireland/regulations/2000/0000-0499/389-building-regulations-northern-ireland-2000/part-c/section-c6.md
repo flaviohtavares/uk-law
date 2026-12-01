@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section C6
 act: Building Regulations (Northern Ireland) 2000
 section: C6
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/C6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,18 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section C6
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## C6. Deemed-to-satisfy provisions for regulations C2(2), C4 and C5
+## C6. Deemed-to-satisfy provisions for regulations C2(2), C4 and C5[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) *The requirements of regulation C2(2) shall be deemed to be satisfied, in the case of a building specified in column (2) of Table C opposite the reference to that regulation, if the measures to prevent or limit the ingress of radon into the building are in accordance with the relevant provisions of the publications or measures specified opposite thereto in column (3), as amended by the publications specified opposite thereto in column (4)*.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) *The requirements of regulation C4 shall be deemed to be satisfied, in the case of a building specified in column (2) of Table C opposite the reference to that regulation, if the walls, floors and roofs of the building are constructed in accordance with the relevant provisions of the publications specified opposite thereto in column (3), as amended by the publications specified opposite thereto in column (4)*.
+## Annotations
 
-(3) *The requirements of regulation C5 shall be deemed to be satisfied, in the case of a building specified in column (2) of Table C opposite the reference to that regulation, if the building is designed and constructed in accordance with the relevant provisions of the publications specified opposite thereto in column (3), as amended by the publications specified opposite thereto in column (4)*.
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

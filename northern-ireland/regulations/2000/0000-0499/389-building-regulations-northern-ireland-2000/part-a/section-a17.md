@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section A17
 act: Building Regulations (Northern Ireland) 2000
 section: A17
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/A17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,25 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section A17
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## A17. Application for dispensation or relaxation
+## A17. Application for dispensation or relaxation[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Any application for a direction dispensing with or relaxing any requirement of these regulations shall be submitted in duplicate.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) Before giving a direction the Department or, as the case may be, the district council may if it thinks fit send—
+## Annotations
 
-- (a) to the applicant, a copy of its draft direction; and
-- (b) to any other person or body appearing to it to be interested, a copy of the application and of its draft direction,
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-inviting comment on the draft direction, and it shall take into account any comments received before making the direction final.
-
-(3) Before giving a direction the Department or, as the case may be, the district council may if it thinks fit afford to the applicant or any other person appearing to it to be interested, an opportunity of appearing before and being heard by a person appointed by the Department or, as the case may be, the district council for that purpose.
-
-(4) After giving a direction the Department or, as the case may be, the district council shall notify the applicant and any other person who was sent a copy of the draft direction under paragraph (2), of the direction and its reasons therefor.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

@@ -4,11 +4,12 @@ Laws in force under the legislation.gov.uk subject heading **TERRORISM**. Repeal
 
 ## Regulations
 
-5 in force.
+6 in force.
 
 **2026**
 
 - [The Crime and Policing Act 2026 (Commencement No.1 and Saving Provision) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/689-the-crime-and-policing-act-2026-commencement-no-1-and-saving-provision-regulatio.md) *(as originally made)*
+- [The Crime and Policing Act 2026 (Youth Diversion Orders: Statutory Guidance) (England and Wales) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1248-the-crime-and-policing-act-2026-youth-diversion-orders-statutory-guidance-englan.md) *(as originally made)*
 
 **2024**
 

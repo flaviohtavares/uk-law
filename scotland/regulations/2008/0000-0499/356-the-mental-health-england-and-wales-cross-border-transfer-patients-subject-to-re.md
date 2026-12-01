@@ -3,15 +3,15 @@ title: 'The Mental Health (England and Wales Cross-border transfer: patients sub
 id: ssi/2008/356
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-11-02'
-text_date: null
-extent: null
+text_date: '2008-11-03'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/356
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/356/pdfs/ssien_20080356_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/356/pdfs/ssi_20080356_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/356/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/356/data.pdf
 pending_changes: 24
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2008-11-03. See https://www.legislation.gov.uk/changes/affected/ssi/2008/356
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 356
 
@@ -42,7 +46,7 @@ In accordance with section 326(4) of that Act a draft of this instrument has bee
 
 ## PART I — GENERAL
 
-### 1. Citation, commencement and interpretation
+### 1. Citation, commencement and interpretation[^c-609657841c6df2085a28fcef07871b59]
 
 (1) These Regulations may be cited as the Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008 and shall come into force on 3rd November 2008.
 
@@ -65,7 +69,7 @@ In accordance with section 326(4) of that Act a draft of this instrument has bee
   - (b) Sunday; or
   - (c) a day which is a bank holiday under the Banking and Financial Dealings Act 1971[^f00007].
 
-### 2. Application of Regulations
+### 2. Application of Regulations[^c-b18cce4bd1a0920ba35def64d210b07d]
 
 (1) Subject to paragraph (4), Parts II and III of these Regulations apply to persons as provided for in paragraphs (2) and (3).
 
@@ -82,7 +86,7 @@ or the reception in Scotland of a person subject to measures corresponding or si
 
 ## PART II — REMOVAL OF PATIENTS FROM SCOTLAND
 
-### 3. Responsible medical officer’s duties: notification of proposed removal
+### 3. Responsible medical officer’s duties: notification of proposed removal[^c-5d37e02ea67163129ec9d6bd6429fc69]
 
 Where–
 
@@ -99,7 +103,7 @@ the responsible medical officer shall as soon as practicable give notice of that
 - (vi) the managers of the hospital specified in the patient’s order; and
 - (vii) the patient’s mental health officer.
 
-### 4. Mental health officer’s duties where notified of proposed removal
+### 4. Mental health officer’s duties where notified of proposed removal[^c-a0780319db0efb71a298f56ab46a6394]
 
 (1) The mental health officer shall as soon as practicable after being notified under regulation 3, and in any event within the period of 3 working days beginning with the day after the day on which notice was given, comply with the requirements in paragraph (2).
 
@@ -111,7 +115,7 @@ the responsible medical officer shall as soon as practicable give notice of that
   - (ii) if the mental health officer disagrees the reason why that is the case; and
   - (iii) of any other matters that the mental health officer considers relevant.
 
-### 5. Information and factors to be considered by responsible medical officer in respect of a warrant for removal
+### 5. Information and factors to be considered by responsible medical officer in respect of a warrant for removal[^c-6214f905033a60218dceb0beeccc10f2]
 
 (1) The responsible medical officer shall, as soon as practicable after receiving the information required from the mental health officer under regulation 4(2)(b), decide whether to authorise the removal of the patient from Scotland.
 
@@ -124,7 +128,7 @@ the responsible medical officer shall as soon as practicable give notice of that
 
 and in any event may give authority for removal of the patient only if satisfied that there are in existence in England or Wales arrangements which will secure for the patient measures, treatment, care or services corresponding or similar to those to which the patient is subject or is receiving by virtue of the 2003 Act or, as the case may be, the 1995 Act.
 
-### 6. Notification of decision
+### 6. Notification of decision[^c-d4da862c153fbbfbb4248d62c3ca1b43]
 
 The responsible medical officer shall, as soon as practicable after making a decision under regulation 5 on whether or not to authorise removal of a patient from Scotland, give notice of that decision to–
 
@@ -138,7 +142,7 @@ The responsible medical officer shall, as soon as practicable after making a dec
 - (h) the responsible hospital in England or Wales; and
 - (i) if applicable, the responsible clinician in England or Wales.
 
-### 7. Warrant for removal
+### 7. Warrant for removal[^c-ae54acc0541c6b350d411e394b5c84cc]
 
 (1) Subject to paragraph (2), where the responsible medical officer decides that a patient be removed from Scotland the responsible medical officer shall issue a warrant for removal which shall authorise that patient’s removal from Scotland.
 
@@ -162,7 +166,7 @@ The responsible medical officer shall, as soon as practicable after making a dec
 
 (6) In this regulation “effective date ” is the date specified by the responsible medical officer in the warrant as the date on or after which the removal is authorised to take place and shall be not sooner than 3 working days beginning with the day after the date on which the warrant is signed by the responsible medical officer.
 
-### 8. Appeal to Tribunal
+### 8. Appeal to Tribunal[^c-738236d6156945f3123a91c6e1506e29]
 
 (1) Where notice is given under regulation 6 that a patient is not to be removed from Scotland, the patient or the patient’s named person, may, during the period of 14 days beginning with the day on which notice is received, appeal to the Tribunal against the decision of the responsible medical officer not to authorise the proposed removal.
 
@@ -175,7 +179,7 @@ The responsible medical officer shall, as soon as practicable after making a dec
 
 (4) The responsible medical officer shall, if so directed by the Tribunal under paragraph (3)(b), issue a warrant for removal, in accordance with regulation 7, which shall authorise that patient’s removal from Scotland, and that as soon as practicable after the direction is made.
 
-### 9. Appeal from Tribunal
+### 9. Appeal from Tribunal[^c-97cb682852359aadd81b38de61a0c25e]
 
 (1) Subject to the modifications in paragraphs (2) and (3), sections 320 and 321 of the 2003 Act apply to decisions of the Tribunal to make or refuse to make an order under regulation 8(2).
 
@@ -183,14 +187,14 @@ The responsible medical officer shall, as soon as practicable after making a dec
 
 (3) In section 321(2) after the words “this Act”, add “as modified by the Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008[^f00008]”.
 
-### 10. Notification requirements: post removal
+### 10. Notification requirements: post removal[^c-753f8471f0611fc23a45e7601219ce5e]
 
 Where the patient is removed from Scotland under this Part of these Regulations the managers of the hospital specified in the patient’s order shall before the expiry of the period of 7 days beginning with the date of removal give notice to the patient’s mental health officer and the Commission of–
 
 - (a) the date of removal; and
 - (b) the address of the place where the patient after removal is to reside.
 
-### 11. Escorts from other territories: powers
+### 11. Escorts from other territories: powers[^c-64beda90676160e6ba231457de96922e]
 
 (1) This regulation applies to persons from England and Wales, who are–
 
@@ -199,7 +203,7 @@ Where the patient is removed from Scotland under this Part of these Regulations 
 
 (2) Persons referred to in paragraph (1) will have the same power in respect of the patient they are escorting, while in Scotland, as persons otherwise authorised to escort patients under or by virtue of the 2003 Act.
 
-### 12. Absconding
+### 12. Absconding[^c-817547db810fa3f8695359ea56d49177]
 
 (1) Paragraph (4) applies if–
 
@@ -226,13 +230,13 @@ Where the patient is removed from Scotland under this Part of these Regulations 
 
   .
 
-### 13. Cessation of requirements
+### 13. Cessation of requirements[^c-ce3cdc8548bd6a4a483ed72270ab306f]
 
 Where a patient who is subject to a relevant requirement by virtue of the 2003 Act or the 1995 Act is removed from Scotland in pursuance of arrangements under this Part of these Regulations the requirement to which the patient is subject shall cease to have effect when the patient becomes subject to a corresponding requirement in England or Wales.
 
 ## PART III — RECEPTION OF PERSONS IN SCOTLAND
 
-### 14. Reception in Scotland: consent
+### 14. Reception in Scotland: consent[^c-9fdbc8ecd7754dc5c742e768ef478995]
 
 (1) This regulation applies where it is proposed that a person (referred to in this Part as a “patient”) who is subject to corresponding requirements in England and Wales and removed from there will be received in Scotland.
 
@@ -257,7 +261,7 @@ Where a patient who is subject to a relevant requirement by virtue of the 2003 A
 - (a) consider the request; and
 - (b) give notice to the appropriate national authority informing them whether they consent to the reception in Scotland of the patient.
 
-### 15. Directions
+### 15. Directions[^c-ee2d0d2f4b5b3ec9e18bce2e1496bf57]
 
 Where the managers of the receiving hospital consent to the reception in Scotland of a patient in accordance with regulation 14, they shall consider whether any directions for the patient’s conveyance to that patient’s destination in Scotland have been given by the appropriate national authority, and may–
 
@@ -265,7 +269,7 @@ Where the managers of the receiving hospital consent to the reception in Scotlan
 - (b) arrange for the patient’s responsible medical officer, appointed by virtue of regulation 18, to give such directions; or
 - (c) do both (a) and (b).
 
-### 16. Notification to relevant local authority
+### 16. Notification to relevant local authority[^c-c6cd0944be39d629048a0c1494d6fd41]
 
 (1) As soon as reasonably practicable after giving notice in accordance with regulation 14 the managers of the receiving hospital shall give notice to the relevant local authority of the matters mentioned in paragraph (2).
 
@@ -276,14 +280,14 @@ Where the managers of the receiving hospital consent to the reception in Scotlan
 - (c) the measure under the 2003 Act or the 1995 Act to which the patient will be treated as if that patient is subject by virtue of regulation 19; and
 - (d) the date on which the patient is expected to be received in Scotland.
 
-### 17. Designation of mental health officer responsible for patient’s case
+### 17. Designation of mental health officer responsible for patient’s case[^c-acbbb57a5d48cd0a8f5e19f0b5beb599]
 
 Section 229 of the 2003 Act shall apply in relation to any patient in respect of whom notice is given under regulation 14 subject to the following modifications–
 
 - (a) in subsection (1)(a) for the words “a relevant event occurs in respect of a patient” substitute “receiving notice in accordance with regulation 14 of the Mental Health (England and Wales Cross border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008”; and
 - (b) in subsection (3)(a) for “resides” substitute “is to reside or will have a contact address in Scotland”.
 
-### 18. Appointment of responsible medical officer
+### 18. Appointment of responsible medical officer[^c-35d91b860227029837e241477b25c099]
 
 Section 230 of the 2003 Act shall apply in relation to any patient in respect of whom notice is given under regulation 16, subject to the modification that in subsection (4)–
 
@@ -298,7 +302,7 @@ Section 230 of the 2003 Act shall apply in relation to any patient in respect of
 
   .
 
-### 19. Reception in Scotland: general
+### 19. Reception in Scotland: general[^c-632b3c4d7c7c588f3a4fa9d45dae7b90]
 
 (1) A patient who is subject to a relevant requirement in England and Wales and who is received in Scotland shall be treated once so received as if that patient’s treatment had been authorised by virtue of a measure under the 2003 Act or the 1995 Act which most closely corresponds or is most similar to the measure to which the patient was subject immediately before the transfer took place.
 
@@ -306,15 +310,15 @@ Section 230 of the 2003 Act shall apply in relation to any patient in respect of
 
 (3) Paragraph (2) does not apply to time limits which are specifically provided for or otherwise amended by these regulations.
 
-### 20. Patients subject to compulsory treatment order
+### 20. Patients subject to compulsory treatment order[^c-3b7dd9eff4cc8dc565044149e9649772]
 
 Where by virtue of regulation 19 a patient is treated as if that patient is subject to a compulsory treatment order, the measures thereby authorised are the measures in section 66(1)(b) to (h) of the 2003 Act which most closely correspond or are most similar to the measures to which the patient was subject immediately before the transfer took place.
 
-### 21. Patients subject to compulsion order
+### 21. Patients subject to compulsion order[^c-5512342c8f54c1215f619bc7bc5e7e6e]
 
 Where by virtue of regulation 19 a patient is treated as if that patient is subject to a compulsion order the measures thereby authorised are the measures in section 57A(8)(b) to (h) and (9) of the 1995 Act[^f00009] which most closely correspond or are most similar to the measures to which the patient was subject immediately before the transfer took place.
 
-### 22. Powers of escorts
+### 22. Powers of escorts[^c-7f511f9fe23c78dbbb646ca839855a73]
 
 (1) Where a patient is being escorted to Scotland by virtue of directions given under regulation 15, from the time when the patient enters Scotland until the patient reaches the patient’s destination, the persons escorting the patient (the escorts) will have the powers set out in paragraphs (2) and (3).
 
@@ -327,7 +331,7 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
 
 (3) The powers conferred by paragraph (2)(c) and (d) include the power to use reasonable force in their exercise.
 
-### 23. Absconding
+### 23. Absconding[^c-794b414022733e312701c1ada97a7da1]
 
 (1) Without prejudice to the powers of an escort under regulation 22, a patient who, while being escorted to their destination in Scotland, absconds within Scotland, will be liable to be taken into custody by a person specified in paragraph (3).
 
@@ -343,7 +347,7 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
 - (c) a member of staff of any hospital; and
 - (d) any other person authorised for the purposes by the patient’s responsible medical officer.
 
-### 24. Mental health officer duties
+### 24. Mental health officer duties[^c-da0b64084441c368cd771a6084a36c38]
 
 (1) The mental health officer shall, as soon as practicable after being designated as the mental health officer having responsibility for the patient’s case, in accordance with section 229 of the 2003 Act as applied by regulation 17, comply with the requirements in paragraph (2).
 
@@ -355,7 +359,7 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
 - (d) to inform the patient of the availability of independent advocacy services under section 259 of the 2003 Act; and
 - (e) to take the appropriate steps to ensure that the patient has the opportunity of making use of those services.
 
-### 25. Assessment of patients: post transfer
+### 25. Assessment of patients: post transfer[^c-01213da7a833258788b246ffdc560d9d]
 
 (1) The patient’s responsible medical officer shall within 7 days of the patient’s reception in Scotland carry out an assessment of the patient in accordance with the requirements of paragraph (2).
 
@@ -395,7 +399,7 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
 
 (5) For the purposes of this regulation, the circumstances where there is to be taken to be a conflict of interest are those circumstances specified in the Mental Health (Conflict of Interest) (Scotland) (No. 2) Regulations 2005[^f00010].
 
-### 26. Responsible medical officer’s duty to revoke: compulsory treatment order
+### 26. Responsible medical officer’s duty to revoke: compulsory treatment order[^c-e3a868fd7f5876ec32af02983298d6b2]
 
 (1) This regulation applies in respect of a patient who has become treated as if that patient is subject to a compulsory treatment order by virtue of regulation 19.
 
@@ -408,7 +412,7 @@ the responsible medical officer shall make a determination revoking the order.
 
 (3) A determination under this regulation will be made as soon as practicable after the duty to make it arises.
 
-### 27. Responsible medical officer’s duty to revoke: compulsion order
+### 27. Responsible medical officer’s duty to revoke: compulsion order[^c-cb3444cf59c8455aadfa41c29aa9b6ab]
 
 (1) This regulation applies in respect of a patient who has become treated as if that patient is subject to a compulsion order by virtue of regulation 19.
 
@@ -421,7 +425,7 @@ the responsible medical officer shall make a determination revoking the order.
 
 (3) A determination under this regulation will be made as soon as practicable after the duty to make it arises.
 
-### 28. Notification requirements: post assessment
+### 28. Notification requirements: post assessment[^c-4fe2de6b860461afc5786e45d211034e]
 
 (1) Where a patient is received in Scotland the patient’s responsible medical officer shall within the appropriate period, prepare and send to the managers of the receiving hospital a report stating–
 
@@ -453,7 +457,7 @@ the responsible medical officer shall make a determination revoking the order.
 - (a) the “appropriate period” is as soon as practicable and in any event within 14 days of the date on which the patient was received in Scotland; and
 - (b) “relevant conditions” are the conditions set out in regulation 25(4).
 
-### 29. Preparation of a care plan
+### 29. Preparation of a care plan[^c-298e6e5f5a268f3684406cc66e4286d4]
 
 (1) Paragraphs (2) and (3) shall apply in respect of the preparation of care plans for patients received in Scotland.
 
@@ -468,11 +472,11 @@ the responsible medical officer shall make a determination revoking the order.
   ; and
 - (b) in subsection (2) for the words “a patient’s responsible medical officer is appointed under section 230 of this Act” substitute “the date on which the patient was assessed in accordance with regulation 25(1) of those Regulations and, in any event, within 28 days of that date”.
 
-### 30. Provision of information to patient
+### 30. Provision of information to patient[^c-2427b0659cab835eefb9c6f625c89c83]
 
 Section 260 of the 2003 Act shall have effect with respect to patients received in Scotland subject to the modification that in subsection (3)(a)(ii) for the words “the making of the order” substitute “the reception of the patient in Scotland under the Mental Health (England and Wales Cross border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008”.
 
-### 31. Provision of assistance to patient with communication difficulties
+### 31. Provision of assistance to patient with communication difficulties[^c-c74a757572571b2314787d16cc4369a0]
 
 Section 261 of the 2003 Act shall have effect with respect to patients received in Scotland subject to the modification that for paragraph (a) of subsection (3) substitute–
 
@@ -480,11 +484,11 @@ Section 261 of the 2003 Act shall have effect with respect to patients received 
 
 .
 
-### 32. Visits to patients: duty on Commission
+### 32. Visits to patients: duty on Commission[^c-baeea2f5d267eb76a0a4533d4f749cc1]
 
 The Commission shall secure that an authorised person (within the meaning of section 14 of the 2003 Act) visits each patient received in Scotland within 6 months from the date on which the patient is so received.
 
-### 33. Future treatment of patient
+### 33. Future treatment of patient[^c-9aaf3c61ca9eed05d8f9f03010dca06b]
 
 (1) Subject to paragraph (2), and the other specific modifications made by these Regulations, the 2003 Act or, as the case may be, the 1995 Act shall apply to patients received in Scotland as they apply to patients whose treatment commenced in Scotland.
 
@@ -501,7 +505,7 @@ The Commission shall secure that an authorised person (within the meaning of sec
 
 ## PART IV — AMENDMENT OF OTHER LEGISLATION
 
-**34.** The Mental Health (Absconding by mentally disordered offenders) (Scotland) Regulations 2005[^f00011] are amended as follows:
+**34.**[^c-2b4e3a2ac73ccfe62d87edd7ebd7eac0] The Mental Health (Absconding by mentally disordered offenders) (Scotland) Regulations 2005[^f00011] are amended as follows:
 
 - In regulation 2(2)(m) for “under section 290” substitute “under section 289 or 290”.
 
@@ -585,6 +589,8 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^f00001]: Footnote: [2003 asp 13](https://www.legislation.gov.uk/asp/2003/13); section 289 was amended by the [Adult Support and Protection (Scotland) Act 2007 (asp 10)](https://www.legislation.gov.uk/asp/2007/10) (“ASP 2007”), section 71(1); section 326(4)(c) was amended by ASP 2007, section 71(4).
 
+[^c-609657841c6df2085a28fcef07871b59]: Commencement: Reg. 1 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
 [^f00002]: Footnote: [1995 c. 46](https://www.legislation.gov.uk/ukpga/1995/46).
 
 [^f00003]: Footnote: [1983 c. 20](https://www.legislation.gov.uk/ukpga/1983/20); section 80ZA, inserted by the Mental Health Act [2007 (c. 12)](https://www.legislation.gov.uk/ukpga/2007/12) (“the 2007 Act”), section 39(2) and Schedule 5, Part 1, paragraphs 1 and 3.
@@ -597,10 +603,76 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^f00007]: Footnote: [1971 c. 80](https://www.legislation.gov.uk/ukpga/1971/80).
 
+[^c-b18cce4bd1a0920ba35def64d210b07d]: Commencement: Reg. 2 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-5d37e02ea67163129ec9d6bd6429fc69]: Commencement: Reg. 3 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-a0780319db0efb71a298f56ab46a6394]: Commencement: Reg. 4 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-6214f905033a60218dceb0beeccc10f2]: Commencement: Reg. 5 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-d4da862c153fbbfbb4248d62c3ca1b43]: Commencement: Reg. 6 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-ae54acc0541c6b350d411e394b5c84cc]: Commencement: Reg. 7 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-738236d6156945f3123a91c6e1506e29]: Commencement: Reg. 8 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-97cb682852359aadd81b38de61a0c25e]: Commencement: Reg. 9 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
 [^f00008]: Footnote: [S.S.I. 2008/ 356](https://www.legislation.gov.uk/ssi/2008/356).
+
+[^c-753f8471f0611fc23a45e7601219ce5e]: Commencement: Reg. 10 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-64beda90676160e6ba231457de96922e]: Commencement: Reg. 11 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-817547db810fa3f8695359ea56d49177]: Commencement: Reg. 12 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-ce3cdc8548bd6a4a483ed72270ab306f]: Commencement: Reg. 13 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-9fdbc8ecd7754dc5c742e768ef478995]: Commencement: Reg. 14 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-ee2d0d2f4b5b3ec9e18bce2e1496bf57]: Commencement: Reg. 15 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-c6cd0944be39d629048a0c1494d6fd41]: Commencement: Reg. 16 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-acbbb57a5d48cd0a8f5e19f0b5beb599]: Commencement: Reg. 17 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-35d91b860227029837e241477b25c099]: Commencement: Reg. 18 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-632b3c4d7c7c588f3a4fa9d45dae7b90]: Commencement: Reg. 19 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-3b7dd9eff4cc8dc565044149e9649772]: Commencement: Reg. 20 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-5512342c8f54c1215f619bc7bc5e7e6e]: Commencement: Reg. 21 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^f00009]: Footnote: Section 57A was inserted by the 2003 Act, section 133.
 
+[^c-7f511f9fe23c78dbbb646ca839855a73]: Commencement: Reg. 22 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-794b414022733e312701c1ada97a7da1]: Commencement: Reg. 23 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-da0b64084441c368cd771a6084a36c38]: Commencement: Reg. 24 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-01213da7a833258788b246ffdc560d9d]: Commencement: Reg. 25 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
 [^f00010]: Footnote: [S.S.I. 2005/380](https://www.legislation.gov.uk/ssi/2005/380).
+
+[^c-e3a868fd7f5876ec32af02983298d6b2]: Commencement: Reg. 26 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-cb3444cf59c8455aadfa41c29aa9b6ab]: Commencement: Reg. 27 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-4fe2de6b860461afc5786e45d211034e]: Commencement: Reg. 28 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-298e6e5f5a268f3684406cc66e4286d4]: Commencement: Reg. 29 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-2427b0659cab835eefb9c6f625c89c83]: Commencement: Reg. 30 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-c74a757572571b2314787d16cc4369a0]: Commencement: Reg. 31 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-baeea2f5d267eb76a0a4533d4f749cc1]: Commencement: Reg. 32 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-9aaf3c61ca9eed05d8f9f03010dca06b]: Commencement: Reg. 33 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-2b4e3a2ac73ccfe62d87edd7ebd7eac0]: Commencement: Reg. 34 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^f00011]: Footnote: [S.S.I. 2005/463](https://www.legislation.gov.uk/ssi/2005/463).

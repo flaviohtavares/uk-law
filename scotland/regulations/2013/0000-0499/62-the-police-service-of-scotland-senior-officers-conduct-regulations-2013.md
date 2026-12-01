@@ -3,16 +3,16 @@ title: The Police Service of Scotland (Senior Officers) (Conduct) Regulations 20
 id: ssi/2013/62
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2013-02-21'
-text_date: '2025-12-29'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2013/62
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2013/62/pdfs/ssipn_20130062_en.pdf
 - http://www.legislation.gov.uk/ssi/2013/62/pdfs/ssi_20130062_en.pdf
 - http://www.legislation.gov.uk/ssi/2013/62/data.pdf
-pending_changes: 103
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Police Service of Scotland (Senior Officers) (Conduct) Regulations 2013
 
-> **Warning: changes not yet applied to this text (103).** Text as at 2025-12-29. See https://www.legislation.gov.uk/changes/affected/ssi/2013/62
+> Text as at 2026-11-26.
 >
 > Extent: Scotland.
 
@@ -58,31 +58,58 @@ In accordance with section 54(2) of that Act, they have consulted and shared a d
 
 In these Regulations—
 
+- “the 2014 Conduct Regulations” means the Police Service of Scotland (Conduct) Regulations 2014,[^c-fd1ff74109b7c1d474fdc467e2fe0e8e]
+- “**accelerated misconduct hearing**” means a hearing to which the senior officer is referred under regulation 24B after the case has been certified as one where special conditions are satisfied,
 - “the Act” means the Police and Fire Reform (Scotland) Act 2012[^f00002];
-- “appeal hearing” means a hearing held by virtue of regulation 26(5)(a) to determine an appeal by the senior officer;
-- “appeal notice” means a written appeal notice sent under regulation 25(4);
+- [^c-78427913ca545ec3725c5438fc45a9f2]...
+- [^c-0069f2374571631dc1363aa1a4978da7]...
 - “audio recording” means a recording made on any disc, tape or other device on which sounds are recorded so as to be capable of being reproduced;
-- “chairing member of the panel” means the individual appointed by virtue of regulation 18(2)(a);
+- “chairing member of the panel” means the individual appointed by virtue of regulation 18(2)(a) or, in the case of an accelerated misconduct hearing, the individual appointed by virtue of regulation 24H(2)(a)[^c-a1b5bcc7e9f5db958ead17137daae86a];
 - “Commissioner” means the Police Investigations and Review Commissioner;
 - “conduct” includes acts and omissions;
-- “disciplinary action” means the action mentioned in regulation 23(3);
+- “[^c-de9c1b0d44c7faa5d68953bfd91931e5]**data subject**” has the same meaning as in section 3 of the Data Protection Act 2018
+- “disciplinary action” means the action mentioned in regulation 23(3) or regulation 24M(4)[^c-7ab809dbebdf52f91a94d721f3b87a49];
+- “[^c-80de2ae2cf4bd3bc3a270c847591d0fe]**document**” means anything in which information of any description is recorded,
+- “[^c-7961c7c4f31c26364ed00885d9f7a742]**First-tier Tribunal**” means the First-tier Tribunal for Scotland General Regulatory Chamber,
 - “gross misconduct” means a breach of the Standards of Professional Behaviour so serious that dismissal may be justified;
 - “investigator” means—
-  - (a) in a case where the Commissioner is required or decides to carry out a misconduct investigation by virtue of regulation 9, a member of the Commissioner’s staff appointed in accordance with regulation 10(2)(b) to carry out that investigation on the Commissioner’s behalf; or
-  - (b) in any other case, an individual appointed in accordance with regulation 11;
+  - (a) [^c-54ae88349a6faabdefb356de489a37cf]... a member of the Commissioner’s staff appointed in accordance with regulation 7C(a)[^c-5437f06e326e618bde189c2f15b20b00] to carry out a misconduct investigation[^c-82fb1684229df3fd74f30442785572e9] on the Commissioner’s behalf; [^c-edce62e253d126fc0959e0308a54012b]...
+  - (b) [^c-d82fb5f059e1ffe76b0d9b740ad2dd64]...
 - “improvement action” means action intended to improve the conduct of the senior officer;
-- “misconduct” means conduct which amounts to a breach of the Standards of Professional Behaviour (but does not, unless the context otherwise requires, include gross misconduct)[^c-49b1491d4c7ced60541213b6d15f5959];
-- “misconduct allegation” means any report, allegation or complaint from which it can reasonably be inferred that any conduct of the senior officer may amount to misconduct or gross misconduct;
+- “[^c-1f9ed80054dafcbdb9b9774a01a63b76]**informant**” means a person who provides information to an investigation on the basis that the person’s identity is not disclosed,
+- “misconduct” means conduct which amounts to a breach of the Standards of Professional Behaviour that is so serious as to justify disciplinary action[^c-3cd68c2325abd50bc1cfc9eef70a92bb] (but does not, unless the context otherwise requires, include gross misconduct)[^c-49b1491d4c7ced60541213b6d15f5959];
+- “[^c-a3c3b1815aa829934bd7a6c9161d2dea]**misconduct allegation**” means any report, allegation, complaint or other information—
+  - (a) whether made or received formally or informally, and
+  - (b) from which it can reasonably be inferred, having regard to—
+    - (i) the substance of that information, and
+    - (ii) any available evidence or surrounding circumstances,
+
+  that any conduct of the senior officer may amount to misconduct or gross misconduct,
 - “misconduct form” means the form sent in accordance with regulation 16(2);
 - “misconduct hearing” means a hearing arranged under regulation 16 to determine whether any conduct of the senior officer amounts to misconduct or, as the case may be, gross misconduct;
 - “misconduct investigation” means an investigation into whether the senior officer has a case to answer in relation to a misconduct allegation;
-- “panel” means the panel appointed under regulation 18(1);
+- “[^c-47124997e493bd0bb5886f14d2263b2d]**misconduct pre-hearing**” means a pre-hearing arranged under regulation 18A(5) to determine preliminary matters,
+- “panel” means the panel appointed under regulation 18(1) or, in the case of an accelerated misconduct hearing, the panel appointed under regulation 24H(1)[^c-f09b74f70e7223f51af5bcb7266109c2];
+- “[^c-14e2c7fee61b3483ae8eb5656ecd50d8]**personal data**” has the same meaning as in section 3 of the Data Protection Act 2018,
 - “police representative[^c-4e93ceee3b32e287ab96f1e7680cff68]” means an individual chosen by the senior officer in accordance with regulation 4;
 - “proved” means established on a balance of probabilities;
 - “reporting officer” has the meaning given in regulation 2 of the Senior Officers’ Performance Regulations;[^c-95d1d6cec9d88515581afac5b9567263]
+- “[^c-ebc0cb17c6e9d60d8bcab5d9f5f2997d]**special conditions**” has the meaning given by regulation 24B,
 - “Standards of Professional Behaviour” means the standards set out in Schedule 1;
-- “the senior officer” means a senior officer in respect of whom a misconduct allegation has been made and who is subject, in relation to that allegation, to any proceedings under these Regulations;
+- “[^c-cde29a831c9be4b6e5a5fa4334a4464d]**the senior officer**” means—
+  - (a) a senior officer in respect of whom a misconduct allegation has been made and who is subject, in relation to that allegation, to any proceedings under these Regulations,
+  - (b) a constable, other than a senior officer, whose conduct occurring on or after 26 November 2026 is the subject of a misconduct allegation, and who subsequent to that conduct, has been promoted (whether permanently or on a temporary basis) to the rank of senior officer and who is subject, in relation to that allegation, to any proceedings under these Regulations, or
+  - (c) a constable, other than a senior officer, whose conduct occurring on or after 26 November 2026 is the subject of a misconduct allegation, and who, at the time of that conduct, was temporarily appointed to the rank of senior officer and who is subject, in relation to that allegation, to any proceedings under these Regulations,
+
+  and, in a case falling within paragraph (b) or (c), references in these Regulations to a senior officer are to be read as references to that constable as if the constable were a senior officer for the purposes of these Regulations,
 - “the Senior Officers’ Performance Regulations” means the Police Service of Scotland (Senior Officers) (Performance) Regulations 2016;[^c-252d3b8f1915e1a0a1049ba2cd202661]
+- “trauma-informed practice” is a means of operating that—[^c-c4a5246bb3925f98db839c972ade3a6a]
+  - (a) recognises that a person may have experienced trauma,
+  - (b) understands the effects which trauma may have on the person, including how trauma may affect any evidence given by the person, and
+  - (c) based on that understanding, involves adapting and implementing processes and practices to—
+    - (i) seek to avoid, or minimise the risk of, exposing the person to any recurrence of past trauma or further trauma,
+    - (ii) seek to avoid, or minimise the risk of, negatively impacting the person’s recovery from trauma,
+    - (iii) enable the person to participate effectively in proceedings,
 - “working day” means any day other than—
   - (a) a Saturday or Sunday;
   - (b) a day which is a bank holiday in Scotland within the meaning given by paragraph 2 of Schedule 1 to the Banking and Financial Dealings Act 1971[^f00003]; or
@@ -90,7 +117,11 @@ In these Regulations—
 
 ### 3. Application[^c-a74700d763d76adbcb605842dd5299e9]
 
-(1) These Regulations apply only to conduct of a senior officer occurring on or after 1st April 2013.
+(1)[^c-d38a92228fab40e1ab318e3d17c32395] These Regulations apply to—
+
+- (a) conduct of a senior officer occurring on or after 1 April 2013,
+- (b) conduct of a constable below the rank of assistant chief constable occurring on or after 26 November 2026 where that constable, subsequent to the conduct, is promoted to senior officer, whether permanently or on a temporary basis, and
+- (c) conduct of a constable below the rank of assistant chief constable occurring on or after 26 November 2026 where the conduct occurred when the constable was promoted temporarily to senior officer.
 
 (2) These Regulations do not apply to conduct on the part of any individual engaged in service as a constable of the Police Service—
 
@@ -110,40 +141,52 @@ In these Regulations—
 (3) A police representative may—
 
 - (a) advise the senior officer throughout any proceedings under these Regulations;
-- (b) unless the senior officer is entitled to be legally represented and chooses to be so represented, represent the senior officer at the misconduct hearing; and
+- (b) unless the senior officer is entitled to be legally represented and chooses to be so represented, represent the senior officer at any misconduct pre-hearing, misconduct hearing or accelerated misconduct hearing[^c-6cff877074b6242284d68d4412b4aeca]; and
 - (c) accompany the senior officer to any interview or hearing which forms part of any proceedings under these Regulations.
+
+(3A)[^c-f129cd298ffa2eec722a506ab9b6c270] A police representative may not answer any question asked of the senior officer at any interview or hearing which forms part of any proceedings under these Regulations.
 
 (4) The chief constable must permit any constable or member of the police staff acting as a police representative under these Regulations to use a reasonable amount of duty time for the purpose of performing the functions mentioned in paragraph (3).
 
 ### 5. Legal representation[^c-bf702e96a31f94978a2e86de0b07dce9]
 
-(1) The senior officer is, in accordance with this regulation, entitled to be legally represented at any misconduct hearing or appeal hearing by an advocate or solicitor of the senior officer’s choice.
+(1) The senior officer is, in accordance with this regulation, entitled to be legally represented at any misconduct pre-hearing,[^c-e5f03b2ae0d6fd40445be1003074fb40] misconduct hearing or accelerated misconduct hearing[^c-8b6d6d38eedaf41218d73aafbee7b79c] by an advocate or solicitor of the senior officer’s choice.
 
-(2) If the senior officer intends to be represented in accordance with paragraph (1), the senior officer must—
-
-- (a) in the case of a misconduct hearing, notify the chairing member of the panel of that intention not less than 5 working days before the date of that hearing; and
-- (b) in the case of an appeal hearing, notify the Authority of that intention not less than 5 working days before the date of that hearing.
+(2)[^c-67e1ca43491cecaf8621d8244004665b] If the senior officer intends to be represented in accordance with paragraph (1), the senior officer must notify the chairing member of the panel of that intention not less than 5 working days before the date of the relevant hearing.
 
 (3) Where the senior officer does not make a notification under paragraph (2), the senior officer—
 
 - (a) is not entitled to be legally represented; and
 - (b) may be dismissed or receive, in accordance with these Regulations, any other disciplinary or improvement action without being so represented.
 
-(4) This regulation is without prejudice to the senior officer’s right to be represented by a police representative[^c-88662a94129a8ef2e76f00e90385d71e] at a misconduct hearing or appeal hearing.
+(3A)[^c-5f2c8a0506ffc8c8631a34310e6d91bf] The senior officer’s legal representative may not answer any question asked of the senior officer during any hearing which the senior officer attends under these Regulations.
+
+(4) This regulation is without prejudice to the senior officer’s right to be represented by a police representative[^c-88662a94129a8ef2e76f00e90385d71e] at any misconduct pre-hearing, misconduct hearing or accelerated misconduct hearing[^c-285451ac21abd5d0f7724b03e5045346].
 
 ### 6. Suspension[^c-a01c1c5e4aeee73303012b7ad79caa9b]
+
+(A1)[^c-f09042becaab5232911f5a92913e5319] The Commissioner may recommend to the Authority that the Authority suspend the senior officer from the office of constable where the Commissioner considers that not suspending the senior officer may—
+
+- (a) prejudice an effective misconduct investigation, or
+- (b) prejudice an effective criminal investigation.
+
+(A2) A recommendation under paragraph (A1) must be made in writing and give supporting reasons for the recommendation.
+
+(A3) The Authority must take into account any recommendation made by the Commissioner when considering whether to suspend the senior officer.
 
 (1) The Authority may suspend a senior officer from the office of constable where an allegation comes to the Authority’s attention from which it can reasonably be inferred that any conduct of that officer may—
 
 - (a) constitute a criminal offence; or
 - (b) amount to misconduct or gross misconduct[^c-d69809673d022bc301095f9a371fc7c3].
 
-(2) But the Authority must not suspend a senior officer unless at least one of the conditions mentioned in paragraph (3) (“the suspension conditions”) is satisfied.
+(2) But the Authority must not suspend a senior officer unless following[^c-e0747f2cc5744de4b2581dff03aa6b4e] the conditions mentioned in paragraph (3) (“the suspension conditions”) are[^c-8cf7675dbac44ec604811a968fc5b46a] satisfied.
 
-(3) The suspension conditions are that—
+(3)[^c-55518e042a205fb1f0dfd3a0b3ac260f] The suspension conditions are that—
 
-- (a) an effective criminal or misconduct investigation may be prejudiced if the senior officer is not suspended; and
-- (b) having regard to the nature of the allegation and any other relevant considerations, the public interest requires the senior officer’s suspension.
+- (a) having considered temporary redeployment to alternative duties or an alternative location as an alternative to suspension, the Authority has determined that such a redeployment is not appropriate in all the circumstances of the case, and
+- (b) it appears to the Authority that at least one of the following applies—
+  - (i) an effective criminal or misconduct investigation may be prejudiced if the senior officer is not suspended, or
+  - (ii) having regard to the nature of the allegation and any other relevant considerations, the public interest requires the senior officer’s suspension.
 
 (4) The Authority must notify the senior officer in writing of any decision to suspend that officer and the reasons for that decision.
 
@@ -167,14 +210,14 @@ In these Regulations—
 
 ### 7. Alleged offences[^c-3140b7f95719b80dbda085430838d429]
 
-(1) Where the Authority considers that it can reasonably be inferred that a senior officer may have committed a criminal offence, it—
+(1) Where the Commissioner[^c-18a6a17f372bb5b05842d38c88d29eb1] considers that it can reasonably be inferred that a senior officer may have committed a criminal offence, it—
 
 - (a) must refer the matter to the appropriate prosecutor; and
 - (b) may suspend or postpone any proceedings under these Regulations until the appropriate prosecutor intimates that—
   - (i) criminal proceedings are not to be brought in respect of any matter mentioned in the misconduct allegation; or
   - (ii) any criminal proceedings which have been brought have been concluded.
 
-(2) Where proceedings are suspended or postponed under paragraph (1)(b), the Authority must inform the senior officer that—
+(2) Where proceedings are suspended or postponed under paragraph (1)(b), the Commissioner[^c-1f7a4ad1255058020bb663293278dcd8] must inform the senior officer that—
 
 - (a) those proceedings have been suspended or postponed; and
 - (b) those proceedings, or any other proceedings under these Regulations, may be taken against the senior officer whether or not criminal proceedings are brought against the senior officer and regardless of the outcome of those proceedings.
@@ -186,112 +229,148 @@ In these Regulations—
   - (i) has responsibility for deciding whether to institute criminal proceedings in that place; or
   - (ii) has instituted such proceedings in relation to the offence.
 
+### 7A. Referral of misconduct allegations[^c-ccbcf1a393663a6e89e837a85fd8b5ca]
+
+Where a misconduct allegation against a senior officer, or a constable to whom these Regulations apply in accordance with regulation 3, is received by, or otherwise comes to the attention of, the Authority or the chief constable, the Authority or the chief constable (as the case may be) must refer the allegation to the Commissioner without delay.
+
+### 7B. Assessment by Commissioner
+
+(1) This regulation applies where a misconduct allegation—
+
+- (a) is referred to the Commissioner under regulation 7A, or
+- (b) is otherwise received by, or comes to the attention of, the Commissioner from any source.
+
+(2) The Commissioner must assess whether the conduct which is the subject matter of the misconduct allegation would, if that conduct were proved, amount to—
+
+- (a) misconduct,
+- (b) gross misconduct, or
+- (c) neither.
+
+(3) The Commissioner must make the assessment under paragraph (2) as soon as reasonably practicable after the misconduct allegation is referred, received or otherwise comes to the Commissioner’s attention, having regard to the information available at that time.
+
+(4) Where the Commissioner assesses that the conduct would, if proved, amount to neither misconduct nor gross misconduct, the Commissioner must return the allegation to the Authority (with any such recommendations as are considered appropriate) and the Authority may—
+
+- (a) take no action,
+- (b) take improvement action, or
+- (c) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations.
+
+(5) Where the Commissioner assesses that the conduct would, if proved, amount to misconduct, the Commissioner must decide whether the misconduct allegation is to be investigated.
+
+(6) Where the Commissioner assesses that the conduct would, if proved, amount to gross misconduct, the Commissioner must investigate the misconduct allegation.
+
+(7) If, following an assessment under paragraph (5), the Commissioner decides not to investigate the misconduct allegation, the Commissioner must send the allegation to the Authority (with such recommendations as are considered appropriate) and the Authority may—
+
+- (a) take no action,
+- (b) take improvement action, or
+- (c) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations.
+
+(8) In making an assessment under paragraph (5) the Commissioner must take into account the public interest and whether the misconduct allegation—
+
+- (a) was made anonymously,
+- (b) was specific in time and location,
+- (c) can reasonably be inferred to be unfounded or frivolous in nature,
+- (d) appears, on the face of the allegation, to be either vexatious or malicious.
+
+(9) Where the Authority decides under this regulation to take no further action, take improvement action or to refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations, the Authority must notify the senior officer as soon as practicable.
+
+(10) The Commissioner may, at any time before sending a misconduct form to the senior officer in accordance with regulation 16(2), revise the assessment made under paragraph (2).
+
+### 7C. Investigation by Commissioner
+
+Where, following an assessment under regulation 7B, a misconduct allegation is to be investigated, the Commissioner must, as soon as reasonably practicable—
+
+- (a) appoint a member of the Commissioner’s staff to carry out that investigation on the Commissioner’s behalf (the “investigator”),
+- (b) notify the Authority that the Commissioner is to carry out a misconduct investigation,
+- (c) keep the Authority informed, by giving further notices as the Commissioner considers appropriate, of any significant developments arising out of the misconduct investigation.
+
+### 7D. Joint investigation by Commissioner and deputy chief constable
+
+(1) This regulation applies where—
+
+- (a) a misconduct investigation arises from facts and circumstances that concern both—
+  - (i) a senior officer to whom these Regulations apply, and
+  - (ii) a constable to whom the 2014 Conduct Regulations apply, and
+- (b) the Commissioner and the deputy chief constable each determine that a joint investigation is appropriate.
+
+(2) Nothing in this regulation—
+
+- (a) affects the separate statutory functions and duties of the Commissioner, and the investigator appointed, under these Regulations,
+- (b) affects the separate statutory functions and duties of the deputy chief constable, and the investigator appointed, under the 2014 Conduct Regulations,
+- (c) permits the substitution, modification or merging of any notice, procedure, report or decision required by these Regulations or the 2014 Conduct Regulations.
+
+(3) A joint investigation report must not be produced.
+
+(4) A joint investigation must not prejudice—
+
+- (a) the procedural fairness to the constables involved in the investigation, in particular—
+  - (i) the right to make representations,
+  - (ii) the right to be represented,
+- (b) the ability of independent determinations to be reached under these Regulations and the 2014 Conduct Regulations.
+
+### 7E. Conducting joint investigations
+
+(1) Where the Commissioner and the deputy chief constable determine that a joint investigation is appropriate, the Commissioner and the deputy chief constable must agree and record in writing a joint investigation strategy to determine—
+
+- (a) the scope of any shared lines of enquiry,
+- (b) whether, in relation to each witness, any interview would more appropriately be conducted—
+  - (i) jointly, by the investigator appointed under these Regulations and the investigator appointed under the 2014 Conduct Regulations, or
+  - (ii) separately, with records or summaries shared between investigators,
+- (c) any safeguarding or welfare considerations in relation to any witness or victim involved in the investigation, including ensuring that any witness or victim is treated in a way that accords with trauma-informed practice.
+
+(2) A joint investigation strategy must state—
+
+- (a) whether a witness will be interviewed jointly or separately by each investigator,
+- (b) the reasons for that decision,
+- (c) the arrangements for sharing documents, audio recordings, written records, evidence or other materials.
+
+### 7F. Joint interviews
+
+(1) A joint interview of a constable and a senior officer must not take place.
+
+(2) A joint interview of a witness may be conducted where—
+
+- (a) the Commissioner and the deputy chief constable agree,
+- (b) the approach is consistent with trauma-informed practice,
+- (c) the rights of each constable under the applicable Regulations are not prejudiced.
+
+(3) A joint interview of a witness must—
+
+- (a) be audio recorded unless both investigators agree that doing so would be inappropriate, in which case a single agreed written record must be prepared,
+- (b) be made available in the appropriate form to both investigators for the purposes of preparation of their respective investigator’s reports.
+
+### 7G. Joint investigations: information sharing
+
+Investigators may share—
+
+- (a) records of interviews (audio or written),
+- (b) witness statements,
+- (c) relevant documents,
+- (d) an investigator’s report, and
+- (e) any other material required for the conduct of each investigation,
+
+including information relating to the matters specified in paragraphs (a) to (e).
+
 ## PART 2 — Investigations
 
-### 8. Preliminary assessment[^c-29e85db96eb6008e722b0bd0f3485623]
+### 8. Preliminary assessment[^c-9bd43a3099692ac626ca7307292af268]
 
-(1) This regulation applies where a misconduct allegation comes to the attention of the Authority.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) The Authority must assess whether the conduct which is the subject matter of the misconduct allegation would, if that conduct were proved, amount to—
+### 9. Assessment by Commissioner[^c-b63323278b5837460ceeaceef9d78b94]
 
-- (a) misconduct;
-- (b) gross misconduct; or
-- (c) neither.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) Where the Authority assesses that the conduct would, if proved, amount to neither misconduct nor gross misconduct, it may—
+### 10. Investigation by Commissioner[^c-d47b9d23cbe8fa0d0a2fbe7df6e206e6]
 
-- (a) take no action;
-- (b) take improvement action; or
-- (c) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations[^c-c07fdd415d9ab27e449eebf37ff655ab].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(4) Where the Authority assesses that the conduct would, if proved, amount to either misconduct or gross misconduct, it must decide whether the misconduct allegation is to be investigated and—
+### 11. Investigation by the Authority[^c-85de64e165d2cf1d5210a93298974344]
 
-- (a) if it is to be investigated, it must refer the allegation to the Commissioner; and
-- (b) if it is not to be investigated, it may—
-  - (i) take no further action; or
-  - (ii) take improvement action.
-
-### 9. Assessment by Commissioner[^c-e4ca0df36604fd2beb1a12c5991fe9cb]
-
-(1) Where a misconduct allegation is referred to the Commissioner in pursuance of regulation 8(4)(a), the Commissioner must assess whether the conduct which is the subject matter of that allegation would, if that conduct were proved, amount to—
-
-- (a) misconduct;
-- (b) gross misconduct; or
-- (c) neither.
-
-(2) Where the Commissioner assesses that the conduct which is the subject matter of the misconduct allegation would, if proved, amount to gross misconduct, the Commissioner must investigate the allegation.
-
-(3) Where the Commissioner assesses that the conduct which is the subject matter of the misconduct allegation would, if proved, amount to misconduct, the Commissioner may—
-
-- (a) investigate the allegation; or
-- (b) refer the allegation back to the Authority (with such recommendations as are considered appropriate).
-
-(4) Where the Commissioner assesses that the conduct which is the subject matter of the misconduct allegation would amount to neither misconduct nor gross misconduct, the Commissioner must refer the allegation back to the Authority (with such recommendations as are considered appropriate).
-
-### 10. Investigation by Commissioner[^c-a4429a96e249c15960910fd17973dc6d]
-
-(1) This regulation applies where the Commissioner—
-
-- (a) is required by virtue of regulation 9(2); or
-- (b) decides in pursuance of regulation 9(3)(a),
-
-to carry out a misconduct investigation.
-
-(2) Where this regulation applies, the Commissioner must—
-
-- (a) inform the Authority that the Commissioner is to carry out a misconduct investigation; and
-- (b) appoint a member of the Commissioner’s staff to carry out that investigation on the Commissioner’s behalf.
-
-### 11. Investigation by the Authority[^c-7d2095a865b08025ad9c26aae3024456]
-
-(1) Where the Commissioner has referred a misconduct allegation back to the Authority under regulation 9(3)(b) or (4), the Authority may—
-
-- (a) carry out a misconduct investigation;
-- (b) take improvement action; or
-- (c) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations[^c-2e341da087ef3aafa5481aa6b176c1b2].
-
-(2) Where the Authority decides, in accordance with paragraph (1)(a), to carry out a misconduct investigation it must—
-
-- (a) appoint a member of the Authority’s staff as an investigator;
-- (b) make arrangements with the chief constable for the appointment of a constable as an investigator; or
-- (c) make arrangements for the appointment of an individual falling within paragraph (3) as an investigator.
-
-(3) An individual falls within this paragraph if the individual is a member of—
-
-- (a) a police force maintained under section 2 of the Police Act 1996[^f00004];
-- (b) the metropolitan police force;
-- (c) the City of London police force;
-- (d) the Police Service of Northern Ireland;
-- (e) the British Transport Police Force;
-- (f) the States of Jersey Police Force;
-- (g) the salaried police force of the Island of Guernsey; or
-- (h) the Isle of Man Constabulary.
-
-(4) A constable appointed in pursuance of paragraph (2)(b) is, for the purposes of the misconduct investigation—
-
-- (a) engaged on temporary service outwith the Police Service; and
-- (b) under the direction and control of the Authority.
-
-(5) The Authority is liable in respect of the carrying out of any unlawful conduct on the part of a constable appointed under arrangements made under paragraph (2)(b) in the carrying out (or purported carrying out) of that constable’s functions in relation to the misconduct investigation in the same manner as an employer is liable in respect of any unlawful conduct on the part of an employee in the course of employment.
-
-(6) An individual appointed in accordance with paragraph (2) must not be—
-
-- (a) a senior officer;
-- (b) a constable working directly under the management of the senior officer; or
-- (c) any other individual whose appointment could give rise to a reasonable concern as to whether that individual could act impartially in relation to the misconduct investigation.
-
-(7) An individual appointed in accordance with paragraph (2) must have, in the opinion of the Authority, the necessary knowledge, skills and expertise to plan and manage the misconduct investigation in relation to which the appointment is made.
-
-(8) If, during the course of the misconduct investigation, the Authority considers that by reason of the scale or complexity of the case a different investigator should be appointed it may—
-
-- (a) appoint, or arrange for the appointment of, an individual to replace the investigator originally appointed; or
-- (b) request the Commissioner to carry out the misconduct investigation.
-
-(9) Paragraphs (2) to (7) apply to the appointment of a replacement investigator.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 12. Notice of investigation[^c-dbced2b2b735ed2967fa86dd04d7f256]
 
-The investigator must, as soon as reasonably practicable following appointment, give the senior officer written notice—
+(1)[^c-f8536a61666927c4d31fbbef4fcce74a] The investigator must, as soon as reasonably practicable following appointment, give the senior officer written notice—
 
 - (a) that the senior officer is the subject of a misconduct investigation;
 - (b) specifying—
@@ -299,6 +378,13 @@ The investigator must, as soon as reasonably practicable following appointment, 
   - (ii) how that conduct is alleged to fall below the Standards of Professional Behaviour;
 - (c) providing an initial assessment of whether, if proved, that conduct would amount to misconduct or gross misconduct; and
 - (d) providing the senior officer with an opportunity to make written or oral representations.
+
+(2)[^c-39d97e5525f9a213e8ab14dc62f364dc] If at any time after the notice mentioned in paragraph (1) is issued but before the report mentioned in regulation 14(1) is issued, the investigator’s assessment of—
+
+- (a) whether the senior officer’s conduct would, if proved, amount to misconduct or gross misconduct, or
+- (b) the conduct forming the subject matter of the misconduct allegation,
+
+changes, the investigator must issue a further notice of investigation as soon as reasonably practicable in accordance with this regulation notifying the senior officer of that change.
 
 ### 13. Misconduct interview[^c-256103020ece18a84ecaf5b4bacac816]
 
@@ -336,7 +422,9 @@ any misconduct or gross misconduct is alleged to have occurred.
 (1) At the conclusion of the misconduct investigation, the investigator must—
 
 - (a) determine whether, in the investigator’s opinion, the senior officer has a case to answer in relation to the misconduct allegation; and
-- (b) submit a written report to the Authority.
+- (b) submit a written report to the Commissioner[^c-5faf709fabf4e38f531b41f0de7e5b30].
+
+(1A)[^c-f533db78bb70445843a68483a06141c2] The investigator must send a summary of the report submitted under paragraph (1) to the Authority.
 
 (2) A report submitted in accordance with paragraph (1) must contain—
 
@@ -345,39 +433,87 @@ any misconduct or gross misconduct is alleged to have occurred.
 
 (3) The investigator must send with the report mentioned in paragraph (1) any documents or other information relevant to that report or to the investigation including, in particular—
 
-- (a) a copy of any audio recording made of an interview under regulation 13(7); and
-- (b) any written record of such an interview.
+- (a) a copy of any audio recording made of an interview under regulation 13(7) , or, where no audio recording is made, a copy of the written record made under regulation 13(8)[^c-5b53b6f798683dc69fd4d11a7d5483a0]; and
+- (b)[^c-d500dee8a82204ac22f953c4fd3b9afd] any written representations made by the senior officer during the misconduct investigation, together with any documents submitted alongside those representations.
+
+(4)[^c-382bfca2fa674a073ca3fe6ba5477f8c] If, at any time during the investigation, the investigator believes that the Commissioner would, on consideration of the matter, be likely to determine that the special conditions are satisfied, the investigator must, whether or not the investigation is complete, submit to the Commissioner—
+
+- (a) a statement of the investigator’s belief and the grounds for it,
+- (b) a written report on the investigation to that point.
+
+(5) If at any time during the investigation the investigator believes that, in light of evidence made available to the investigator that was not available to the Commissioner when the Commissioner made their assessment under regulation 7B, the Commissioner would, on further consideration of the matter, be likely to determine that the conduct which is the subject matter of the allegation, if proved, would amount to neither misconduct nor gross misconduct, the investigator must, whether or not the investigation is complete, submit to the Commissioner—
+
+- (a) a statement of the investigator’s belief and the grounds for it,
+- (b) a written report on the investigation to that point,
+- (c) a statement of the investigator’s opinion as to whether the matter should be referred to be dealt with under the Senior Officers’ Performance Regulations, by improvement action or by taking no action.
+
+(6) Where a report is submitted to the Commissioner under paragraph (5), the Commissioner must make a further assessment under regulation 7B.
+
+(7) If the Commissioner assesses that the conduct, if proved, would amount to misconduct or gross misconduct, the investigator must continue to proceed with the investigation that has been commenced.
+
+(8) If the Commissioner makes an assessment other than that the conduct, if proved, would amount to misconduct or gross misconduct—
+
+- (a) the case must be dealt with in accordance with regulation 7B,
+- (b) the investigation must be promptly concluded, and
+- (c) the Commissioner must, as soon as practicable, give the senior officer notice in writing that—
+  - (i) the notice given to the senior officer under regulation 12(1) has been withdrawn,
+  - (ii) no further action will be taken pursuant to that notice,
+  - (iii) the investigation has been concluded.
 
 ### 15. Referral to misconduct hearing[^c-03b1383ca5b9ffa135ea3e66e0c67f26]
 
-(1) On receipt of the investigator’s report, the Authority must, as soon as reasonably practicable, determine whether the senior officer has a case to answer in respect of—
+(1) Subject to regulation 24B,[^c-8df628a056219a0a9a9e915f1c999b72] On receipt of the investigator’s report, the Commissioner[^c-0124243ef6789358fbbe906a89f04fe0] must, as soon as reasonably practicable, determine whether the senior officer has a case to answer in respect of—
 
 - (a) misconduct;
 - (b) gross misconduct; or
 - (c) neither.
 
-(2) Where the Authority determines that the senior officer has no case to answer in respect of either misconduct or gross misconduct, it may—
+(2) Where the Commissioner[^c-1fac97aaa80987f178c25aecf787d642] determines that the senior officer has no case to answer in respect of either misconduct or gross misconduct, the Commissioner must refer the matter to the Authority, and the Authority may[^c-c0121e8bc59f5fe71da94fe53f279c0b]—
 
 - (a) take no action;
 - (b) take improvement action; or
 - (c) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations[^c-aaf9a0f43f53e6c502bec090ff6ca73a].
 
-(3) Where the Authority determines that the senior officer has a case to answer in respect of either misconduct or gross misconduct, it must refer the misconduct allegation to a misconduct hearing.
+(3) Where the Commissioner[^c-35c70550d2402ad96d570c91986e65ad] determines that the senior officer has a case to answer in respect of either misconduct or gross misconduct, the Commissioner[^c-cb8632544b822224a11be887597a9983] must refer the misconduct allegation to a misconduct hearing.
+
+### 15A. Notification of complainant where there is no case to answer[^c-ab009f1ac9e8417714f2a9c4000a7f73]
+
+(1) This regulation applies where, following consideration under regulation 15(2), the Commissioner determines that the senior officer has no case to answer in respect of misconduct or gross misconduct.
+
+(2) Where this regulation applies and the misconduct allegation arose from a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the Commissioner must notify the person who made the complaint in writing, as soon as reasonably practicable, of—
+
+- (a) the determination that there was no case to answer in respect of misconduct or gross misconduct,
+- (b) whether—
+  - (i) no further action is to be taken,
+  - (ii) improvement action is to be taken, or
+  - (iii) the matter has been referred to be dealt with under the Senior Officers’ Performance Regulations, and
+- (c) the reasons for the determination.
+
+(3) The Commissioner may withhold or limit the notification under paragraph (2) insofar as the Commissioner considers that preventing the disclosure of information is—
+
+- (a) necessary to avoid prejudicing current or future criminal proceedings,
+- (b) necessary for the purpose of the prevention or detection of crime or the apprehension or prosecution of offenders,
+- (c) necessary for the prevention or detection of misconduct by other constables or police staff,
+- (d) necessary and proportionate for the protection of the welfare and safety of any informant, witness or other person,
+- (e) necessary and proportionate to prevent the disclosure of personal data or sensitive information relating to the senior officer or any other person which is not required to enable the member of the public to understand the determination and the reasons for it, or
+- (f) otherwise in the public interest.
+
+(4) Where notification is withheld or limited in reliance on paragraph (3), the Commissioner must record the reasons for that decision.
 
 ## PART 3 — Misconduct hearings
 
 ### 16. Arrangement of misconduct hearing[^c-bc57b519e2b1a744a0008e9649492e5d]
 
-(1) This regulation applies where the Authority has referred a case to a misconduct hearing.
+(1) This regulation applies where the Commissioner[^c-a0e1e821e36cb7ee63ec8a566b02971e] has referred a case to a misconduct hearing and a panel has been appointed in accordance with regulation 18 to conduct the misconduct hearing[^c-5e9de43b582e2f05e97d1a60028de6d5].
 
-(2) The Authority must, not less than 20 working days before the date of the misconduct hearing, send a misconduct form to the senior officer.
+(2)[^c-498961f8ad20a8c602d0fc5d1cdc9952] The Commissioner must send a misconduct form to the senior officer not less than 20 working days before the date of the misconduct hearing set by the chairing member of the panel appointed in accordance with regulation 18(2)(a).
 
 (3) A misconduct form sent in accordance with paragraph (2) must give notice of—
 
 - (a) the date, time and location of the misconduct hearing;
 - (b) the conduct forming the subject matter of the misconduct allegation;
-- (c) in summary, the facts established by the investigator;
-- (d) why, in the Authority’s opinion, it can be inferred from the established facts that the conduct which is the subject matter of the misconduct allegation amounts to—
+- (c) in summary, the evidence gathered and relied upon[^c-edbdf3d293a516f6377a48b8efceaebc] by the investigator;
+- (d) why, in the Commissioner’s[^c-891a4081ff488933ac0e27aa998e5667] opinion, it can be reasonably[^c-7bf71814fa196658f88b7e3238f0e598] inferred from the evidence in the report[^c-235e8d72ef4f83ae8a037759cfda05ee] that the conduct which is the subject matter of the misconduct allegation amounts to—
   - (i) misconduct; or
   - (ii) (as the case may be) gross misconduct;
 - (e) the senior officer’s right to seek advice from a staff association;
@@ -385,17 +521,34 @@ any misconduct or gross misconduct is alleged to have occurred.
 - (g)[^c-8bc8f5554e70b73aa46801741e9b4574] the requirement to provide a notice in response to the misconduct form in accordance with paragraphs (5) to (7);
 - (h) the names of the members of the panel.
 
-(4) The Authority must send with the misconduct form—
+(4) The Commissioner[^c-c83794925d69f4c13ec424cfcbf1d976] must send with the misconduct form—
 
-- (a) copies of any statements made by the senior officer during the investigation; and
+- (a) copies of any statements made by the senior officer during the investigation; [^c-be2b69fdba012f359dc2f214064b3d0c]...
+- (aa)[^c-4c1c8b5737f5e5ea8d7318d4859ada27] a copy of any audio recording made under regulation 13(7), or, where no audio recording is made, a copy of the written record made under regulation 13(8); and
 - (b) unless paragraph (8) applies, a copy of—
   - (i) the report submitted by the investigator in accordance with regulation 14(1)(b); and
   - (ii) any other relevant documents obtained during the course of the misconduct investigation.
 
-(5) Not more than 15 working days from the date of receipt of the misconduct form, the senior officer must provide to the Authority written notice of whether the senior officer accepts that—
+(4A)[^c-c544824814aab6def3b2abb90c0564a5] For the purposes of paragraph (5), a misconduct form is to be treated as having been given to the senior officer—
+
+- (a) if given to the senior officer in person, on the date on which it is given,
+- (b) if sent to the senior officer by email or by any other means of electronic communication, on the date on which it is sent,
+- (c) if left with a person at the senior officer’s last known address, on the date on which it is left,
+- (d) if sent to the senior officer’s last known address by first class post using a recorded delivery service or any other postal service which provides for recorded delivery the next working day, on the second working day after the date on which it is sent.
+
+(4B) Where a misconduct form is required to be sent to the senior officer under paragraph (2), it may instead be sent to—
+
+- (a) a police representative chosen by the senior officer in accordance with regulation 4, or
+- (b) a legal representative acting for the senior officer in accordance with regulation 5,
+
+and any such sending is to be treated for the purposes of this regulation (including paragraph (4A)) as sending the misconduct form to the senior officer.
+
+(5) Not more than 10[^c-7fb1118c2ee2f07bf1d26ccfcd99f7b0] working days from the date on which the misconduct form is treated as having been given to the senior officer[^c-81893f948a1fac4b2f9340001550adf7], the senior officer must provide to the Commissioner[^c-a50aa77bca60b871b0b26024e9d88dd6] written notice of whether the senior officer accepts that—
 
 - (a) the conduct which is the subject matter of the misconduct allegation is conduct of the senior officer; and
 - (b) that conduct amounts to misconduct or (as the case may be) gross misconduct.
+
+(5A)[^c-e8b6028ecde38b59fa5d235ae16a3fff] If the senior officer does not provide the written notice required under paragraph (5), the Commissioner may refer the misconduct allegation to a misconduct hearing notwithstanding the senior officer’s failure to provide the written notice.
 
 (6) A notice provided under paragraph (5) must give the senior officer’s account of the circumstances giving rise to the misconduct allegation and must include—
 
@@ -405,7 +558,7 @@ any misconduct or gross misconduct is alleged to have occurred.
 
 (7) The senior officer must send with the notice sent under paragraph (5) a copy of any document or other information on which the senior officer intends to rely at the misconduct hearing.
 
-(8) This paragraph applies where the Authority considers that preventing the disclosure of any document mentioned in paragraph (4)(b) is—
+(8) This paragraph applies where the Commissioner[^c-0dba9894f1e994b08c2b450434997e0c] considers that preventing the disclosure of any document mentioned in paragraph (4)(b) is—
 
 - (a) necessary to avoid prejudicing current or future criminal proceedings;
 - (b) necessary in the interests of national security;
@@ -414,65 +567,181 @@ any misconduct or gross misconduct is alleged to have occurred.
 - (e) necessary and proportionate for the protection of the welfare and safety of any informant or witness; or
 - (f) otherwise in the public interest.
 
-(9) Where any document is withheld by virtue of the application of paragraph (8), the Authority must, so far as is reasonably possible without prejudicing any of the matters mentioned in that paragraph, provide the senior officer with a summary of the content of that document.
+(9) Where any document is withheld by virtue of the application of paragraph (8), the Commissioner[^c-2caef1b38efcff9f26edb1972aa731b2] must, so far as is reasonably possible without prejudicing any of the matters mentioned in that paragraph, provide the senior officer with a summary of the content of that document.
 
 ### 17. Witnesses[^c-965e53567158d338811f5e4dc1351ec4]
 
-(1) As soon as reasonably practicable before the misconduct hearing—
+(1) Subject to any directions given at any misconduct pre-hearing under regulation 18A(5)[^c-93388110c33afc5956a6ef591c07ec9a] as soon as reasonably practicable before the misconduct hearing—
 
-- (a) the Authority must—
-  - (i) provide to the senior officer a list of witnesses whom the Authority intends will give evidence at the misconduct hearing together with brief details of the evidence each witness is able to adduce; or
+- (a) the chairing member of the panel appointed in accordance with regulation 18(2)(a)[^c-f74fd59f8ee8ff5f2979c48110ff8d37] must—
+  - (i) provide to the senior officer a list of witnesses whom the Commissioner[^c-8a095f5fd93bd4c7b65cb6e359b75d0b] intends will give evidence at the misconduct hearing [^c-eae93520413e1f92513f2d5eb3f36dc6]...; or
   - (ii) notify the senior officer that it does not intend that any witnesses will give evidence; and
 - (b) the senior officer must—
-  - (i) provide to the Authority a list of witnesses whom the senior officer intends will give evidence at the misconduct hearing together with brief details of the evidence each witness is able to adduce; or
-  - (ii) notify the Authority that the senior officer does not intend that any witnesses will give evidence.
+  - (i) provide to the chairing member of the panel[^c-7013d4609e4cdda6a96d8aa462bf2b3c] a list of witnesses whom the senior officer intends will give evidence at the misconduct hearing [^c-b3bcc53311338199bdcb77bf50ff8496]...; or
+  - (ii) notify the chairing member of the panel[^c-249ff9094967c4ee652e8e62c9bd5336] that the senior officer does not intend that any witnesses will give evidence.
 
-(2) The Authority must make arrangements for the attendance at the misconduct hearing of any witnesses specified in a list mentioned in paragraph (1).
+(2) The chairing member of the panel[^c-209566c4c614630d7b9041d591e83f5c] must make arrangements for the attendance at the misconduct hearing of any witnesses specified in a list mentioned in paragraph (1) or identified in accordance with any direction given under regulation 18A(5)(b)[^c-ae5987601537999b7820a1e46782fcef].
 
-### 18. Appointment of panel[^c-fc5bfb6a89460e64817e2d39e3e92fc5]
+(3)[^c-50f68c533d6128b075bb80c84fe61b2c] Where a witness is to give evidence, the chairing member of the panel may, where satisfied that it is appropriate for the effective participation of the witness or for the efficient conduct of proceedings, take any of the following steps—
 
-(1) The Authority must appoint a panel of 3 individuals to conduct the misconduct hearing.
+- (a) allow such other persons to be present during the witness’s evidence as appears reasonable having regard to the circumstances (and, in particular, a parent or guardian may be permitted to attend where the witness is a child),
+- (b) permit the witness to participate in the hearing by live television link or other suitable remote means, or from behind a screen, or with a supporter present, or by any combination of such measures,
+- (c) direct that the witness give evidence in private,
+- (d) make such other provision for the taking of the witness’s evidence as the chairing member of the panel considers necessary to secure the effective giving of evidence.
 
-(2) A panel appointed under paragraph (1) must comprise—
+(4) The chairing member of the panel may take any of the steps mentioned in paragraph (3) only where satisfied that doing so would not give rise to a significant risk of prejudice to the fairness of the proceedings or otherwise to the interests of justice.
 
-- (a) a chairing member who is—
-  - (i) a member of the Authority; or
-  - (ii) a member of the Authority’s staff;
-- (b) one member who is—
-  - (i) a member of the Authority;
-  - (ii) a member of the Authority’s staff;
-  - (iii) a member of any committee of the Authority established under paragraph 9(1) of schedule 1 to the Act; or
-  - (iv) any other individual the Authority considers appropriate, based on that individual’s skills, knowledge and expertise; and
-- (c) one member who is—
-  - (i) an individual considered appropriate by the Authority, based on that individual’s skills, knowledge and expertise;
-  - (ii) not a member of the Authority;
-  - (iii) not a member of the Authority’s staff; and
-  - (iv) not a member of any committee of the Authority established under paragraph 9(1) of schedule 1 to the Act.
+(5) For the purposes of this regulation, “**child**” means a person under the age of 18 years.
 
-(3) The Authority may not appoint to a panel—
+### 17A. Public notification of misconduct hearing[^c-523c816856d3a8d6bc8db7692557b567]
 
-- (a) a senior officer;
-- (b) a constable working directly under the management of the senior officer; or
-- (c) any other individual whose appointment could give rise to a reasonable concern as to whether that individual could act impartially in relation to the misconduct hearing.
+(1) The chairing member of the panel appointed in accordance with regulation 18(2)(a) may require the Authority to give notice of the misconduct hearing which contains information relating to one or more of—
 
-(4) The chairing member of the panel may appoint to assist the panel—
+- (a) the name of the senior officer,
+- (b) the date of the hearing,
+- (c) the time of the hearing,
+- (d) the location at which the hearing will take place, and
+- (e) the conduct that is the subject matter of the case and how that conduct is alleged to amount to misconduct or gross misconduct, as the case may be and as set out in the misconduct form given under regulation 16(2).
 
-- (a) up to two individuals to act as assessors; and
-- (b) in a case where the senior officer has notified an intention to be legally represented, an advocate or a solicitor to act as a legal assessor.
+(2) Where the chairing member of the panel requires notice to be given in accordance with paragraph (1), the Authority must publish the notice on its website as soon as practicable—
+
+- (a) after notice of the hearing is given in a misconduct form issued under regulation 16(2), or
+- (b) where a misconduct pre-hearing takes place, after the date, time and location of the misconduct hearing have been confirmed.
+
+(3) Any person to whom this paragraph applies may make written representations to the chairing member of the panel in relation to—
+
+- (a) whether, and if so the extent to which, the chairing member of the panel should exclude any person from the whole, or part, of the hearing under regulation 21(4)(a),
+- (b) whether the chairing member of the panel should impose any conditions under regulation 21(4)(b),
+- (c) whether the chairing member of the panel should give directions prohibiting the publication of any matter relating to the proceedings under regulation 21(4)(c),
+- (d) in light of representations made under sub-paragraphs (a) to (c)—
+  - (i) whether the chairing member of the panel should require notice to be given under paragraph (1),
+  - (ii) which types of information mentioned in paragraphs (1)(a) to (e) should be included in any such notice.
+
+(4) Paragraph (3) applies to—
+
+- (a) the senior officer,
+- (b) where the proceedings have arisen out of a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the person who made the complaint,
+- (c) any witness, and
+- (d) the Commissioner.
+
+(5) Any written representations made in accordance with paragraph (3) must be provided no later than the date specified by the chairing member of the panel for provision of such representations.
+
+(6) The chairing member of the panel must notify each person listed in paragraph (4) of the date by which any written representations under paragraph (3) must be provided.
+
+### 18. Appointment of panel[^c-fc5bfb6a89460e64817e2d39e3e92fc5][^c-4fd47ed1a722787e492dd00d0263eb54]
+
+(1) Where the Commissioner refers a case to a misconduct hearing under regulation 16, a panel of 3 individuals must be appointed to conduct the misconduct hearing.
+
+(2) A panel under paragraph (1) must comprise—
+
+- (a) a chairing member, appointed by the Lord President from the legal members of the First-tier Tribunal, and
+- (b) two members appointed by the Authority—
+  - (i) one member who is a senior expert in policing,
+  - (ii) one independent lay member, who the Authority considers has the appropriate skills, knowledge and expertise to serve on the panel.
+
+(3) The senior expert in policing must not previously have worked directly with the senior officer.
+
+(4) The Lord President, or the Authority, as appropriate, may not appoint to a panel—
+
+- (a) a member of the Authority,
+- (b) a member of the Authority’s staff,
+- (c) a member of any committee of the Authority established under paragraph 9(1) of schedule 1 of the Act,
+- (d) any individual whose appointment could give rise to a reasonable concern as to whether that individual could act impartially in relation to the misconduct hearing.
+
+(5) An individual appointed to serve on the panel must declare to the person appointing them any conflicts of interest which may arise from appointment to a panel.
+
+(6) The chairing member of the panel may appoint up to two individuals to act as assessors to assist the panel.
+
+(7) An assessor appointed under paragraph (6) may provide the panel with such advice and assistance as the panel requests, but may not otherwise participate in the proceedings.
+
+(8) Where a panel has been constituted under this regulation, a determination of the panel—
+
+- (a) is valid if made by a majority,
+- (b) must not disclose whether it was unanimous or by a majority.
+
+(9) The Authority must pay panel members such remuneration and allowances as the Authority, with the approval of the Scottish Ministers, determines.
+
+(10) In this regulation, “**legal member**” means an individual holding membership of the First-tier Tribunal in accordance with section 15(2) of the Tribunals (Scotland) Act 2014.
+
+### 18A. Role of chairing member of the panel of misconduct hearing[^c-da84d5161c32060230aa5f9de5a9b2df]
+
+(1) The chairing member of the panel appointed under regulation 18(2)(a) must take appropriate action to ensure the efficient and effective bringing of proceedings and that proceedings are conducted in a timely, fair and transparent manner.
+
+(2) In particular, and subject to paragraph (3), the chairing member of the panel must ensure that the first day of the misconduct hearing is not more than 100 working days later than the date on which the misconduct form is treated as having been given to the senior officer in accordance with regulation 16(4A).
+
+(3) Where the chairing member of the panel considers that it would be in the interests of justice to do so, the chairing member of the panel may extend the period of 100 working days specified in paragraph (2).
+
+(4) Failure to comply with the time limits in paragraphs (2) and (3) does not invalidate the proceedings.
+
+(5) The chairing member of the panel must decide, before the end of 6 working days beginning with the date on which the investigator’s report and related documents are received by the chairing member of the panel in accordance with regulation 18B, whether to conduct a misconduct pre-hearing, in order to agree directions in advance of the misconduct hearing, and to determine any outstanding issues relating to—
+
+- (a) the date, time and location of the misconduct hearing as notified in the misconduct form given under regulation 16(2),
+- (b) any lists of witnesses and which, if any, witnesses should attend the misconduct hearing,
+- (c) any documents or other information supplied under regulation 14,
+- (d) any procedural or preliminary legal arguments or points of law raised which the chairing member of the panel considers appropriate to be dealt with at the misconduct pre-hearing,
+- (e) disclosure of documents, and
+- (f) any representations on exclusion from or conditions on attendance at the misconduct hearing, or prohibitions on publication of matters considered at the misconduct hearing.
+
+(6) At the misconduct pre-hearing, the chairing member of the panel may give such directions as the chairing member considers appropriate for the fair, efficient and timely conduct of the proceedings.
+
+(7) Directions given under paragraph (6) are binding on the parties and the panel unless varied or revoked by the chairing member of the panel.
+
+(8) The chairing member of the panel may vary or revoke a direction where satisfied that it is in the interests of justice to do so.
+
+(9) A misconduct pre-hearing—
+
+- (a) must be—
+  - (i) conducted by the chairing member of the panel alone,
+  - (ii) held in private, and
+- (b) may be attended by the senior officer and the Commissioner (including any representative of either).
+
+(10) A misconduct pre-hearing may be conducted by telephone or by such other electronic means as may be agreed between the parties, or, where the parties fail to agree, as decided by the chairing member of the panel.
+
+(11) Where the chairing member of the panel decides to hold a misconduct pre-hearing, the chairing member of the panel must, as soon as practicable, and subject to any reasonable alternative date and time proposed by the senior officer, give reasonable notice to the senior officer and the Commissioner of the date, time, expected duration and location of the misconduct pre-hearing.
+
+(12) Where a person entitled to attend a misconduct pre-hearing has been given reasonable notice in accordance with paragraph (11) but fails to attend, the chairing member of the panel may proceed with the misconduct pre-hearing in that person’s absence.
+
+(13) Where the chairing member of the panel decides to conduct a misconduct pre-hearing, the pre-hearing must be held as soon as reasonably practicable, having regard to the duty under paragraph (1) and the time limit specified in paragraph (2).
+
+(14) Within the period of 5 working days beginning with the date of the misconduct pre-hearing, the chairing member of the panel must serve on the parties—
+
+- (a) a summary of the key matters discussed at the misconduct pre-hearing, and
+- (b) a record of any directions issued,
+
+which must include details of any witness lists agreed by the parties and any determinations and directions made as to the witnesses who are to give evidence at the misconduct hearing.
+
+(15) For the purposes of this regulation, “**the parties**” means the senior officer and the Commissioner and any representatives of the same.
+
+### 18B. Documents to be supplied
+
+(1) Not more than 10 working days from the date on which the senior officer complied with regulation 16(5), the Commissioner must supply the chairing member of the panel appointed under regulation 18(2)(a) with a copy of—
+
+- (a) any documents given to the senior officer under regulation 16(2) and (4),
+- (b) any documents provided by the senior officer under regulation 16(5), (6) and (7).
+
+(2) Where the senior officer has not complied with regulation 16(5), the Commissioner must, as soon as reasonably practicable, supply the chairing member of the panel with a copy of the documents referred to in paragraph (1)(a).
 
 ### 19. Procedure at misconduct hearing[^c-06968990888588927503d36977e33626]
 
 (1) Subject to the following paragraphs of this regulation and regulations 20 and 21, the chairing member of the panel is to determine the procedure at the misconduct hearing.
 
-(2) At the misconduct hearing the panel must permit—
+(2)[^c-03b2dbe519e23b2cd767309e41766f51] At the misconduct hearing the chairing member of the panel must permit—
 
-- (a) the senior officer or any individual representing the senior officer to make representations;
-- (b) evidence to be heard from any witnesses in attendance; and
-- (c) subject to paragraph (3), the senior officer or any individual representing the senior officer to ask questions of any witness.
+- (a) evidence to be heard from any witness,
+- (b) the Commissioner to address the proceedings, and the Commissioner must do so for the purpose of—
+  - (i) presenting the case against the senior officer,
+  - (ii) responding to any view expressed at the proceedings, and
+  - (iii) addressing the panel on any matter arising under these Regulations and, subject to paragraph (3), questioning any witnesses,
+- (c) the senior officer, or their representative, to address the proceedings in order to—
+  - (i) present the case of the senior officer,
+  - (ii) respond to any view expressed at the proceedings, and
+  - (iii) address the panel on any matter arising under these Regulations and, subject to paragraph (3), question any witnesses.
+
+(2A) Where the Commissioner is required to address the proceedings under paragraph (2)(b), the Commissioner may be represented by a solicitor or advocate.
 
 (3) Whether any question is to be put to a witness is to be determined by the chairing member of the panel.
 
-(4) The chairing member of the panel may, with the agreement of the senior officer, permit the admission of written statements in lieu of oral evidence.
+(4)[^c-cedb44d505aacc827ab88275275ba45a] The chairing member of the panel may permit the admission of documents (including written statements) in lieu of oral evidence where satisfied that doing so would not prejudice the fairness of the proceedings, having given the senior officer an opportunity to make representations.
 
 (5) An audio recording may be made of the misconduct hearing and, where such a recording is made, the senior officer must be provided with a copy of that recording as soon as reasonably practicable after the conclusion of the hearing.
 
@@ -481,11 +750,11 @@ any misconduct or gross misconduct is alleged to have occurred.
 - (a) the chairing member of the panel must provide a draft of that record to the senior officer;
 - (b) the senior officer must be given the opportunity to make representations in relation to that draft;
 - (c) the chairing member of the panel must consider any representations made; and
-- (d) having considered those representations (if any), the chairing member of the panel must send the final written record of the interview to the senior officer.
+- (d) having considered those representations (if any), the chairing member of the panel must send the final written record of the misconduct hearing[^c-0c52cc2663e76e7736494c9e37ef593c] to the senior officer.
 
 ### 20. Proceedings in senior officer’s absence[^c-1cf89ceb8b20f6686cb144e5bfe49ec7]
 
-(1) Where the senior officer informs the chairing member of the panel that the senior officer is unable to attend the misconduct hearing on grounds which the chairing member considers to be reasonable, the chairing member may permit the senior officer to participate in the proceedings by video link or other suitable means.
+(1) Where the senior officer informs the chairing member of the panel that the senior officer is unable to attend the misconduct hearing on grounds which the chairing member considers to be reasonable, including the senior officer’s welfare,[^c-a640fd711b0e891bfaddc81051c9d886] the chairing member may permit the senior officer to participate in the proceedings by live television link or other suitable remote means[^c-59e6e56b7000cf459ed761d9411d298d].
 
 (2) Paragraph (3) applies where the senior officer—
 
@@ -497,28 +766,37 @@ any misconduct or gross misconduct is alleged to have occurred.
 - (a) the senior officer may be represented at the misconduct hearing by the senior officer’s police representative[^c-13bed0a6253955baec2baf962e510704], an advocate or a solicitor; and
 - (b) the hearing may be proceeded with and concluded in the senior officer’s absence (whether or not the senior officer is so represented).
 
-### 21. Attendance of third parties[^c-816c3cdc62e399a75b14b8c5f65c8413]
+### 21. Reporting restrictions, participation and exclusions from misconduct hearing[^c-816c3cdc62e399a75b14b8c5f65c8413][^c-b4588539582ec60646c9dedcebb69d7a]
 
-(1) Subject to the following paragraphs of this regulation, the misconduct hearing is to be held in private.
+(1) Subject to paragraph (4), the misconduct hearing must be held in public.
 
-(2) Where the misconduct hearing has arisen from a complaint made by a member of the public, the chairing member of the panel may—
+(2) The investigator, or suitable replacement with sufficient knowledge of the investigation to be able to answer questions, must attend the misconduct hearing at the request of the chairing member of the panel to answer questions.
 
-- (a) inform that member of the public of the time, date and location of that hearing; and
-- (b) permit that member of the public to attend, as an observer, that hearing, or such part or parts of that hearing as the chairing member considers appropriate.
+(3) Where the misconduct hearing has arisen from a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the chairing member of the panel must notify that individual of the date, time and location of that hearing.
 
-(3) Where a witness is giving evidence, the chairing member of the panel may allow such other persons to attend the misconduct hearing as seem reasonable by virtue of any special circumstances (and, in particular, a parent or guardian may be allowed to attend where a child is giving evidence).
+(4) Having considered any representations received under regulations 17A(3) and 18A(5)(f), the chairing member of the panel may—
 
-(4) The chairing member of the panel may, with the agreement of the senior officer, allow any other person to attend the misconduct hearing.
+- (a) in relation to the attendance at the hearing of a person under this regulation, exclude any person as they see fit from the whole or part of it,
+- (b) impose such conditions as they see fit relating to the attendance of any person at the hearing in order to facilitate the proper conduct of it, and
+- (c) give such directions as they think appropriate prohibiting the publication of any matter relating to the hearing.
 
-(5) Paragraphs (2) to (4) do not apply to any part of the misconduct hearing at which disciplinary action is being considered.
+(5) Where it appears to the chairing member of the panel that any person may, in giving evidence, disclose information, being information to which paragraph (6) applies, which ought not to be disclosed to any person attending the proceedings (other than a party to the proceedings) the chairing member must require such attending persons to withdraw while the evidence is given.
+
+(6) This paragraph applies to information insofar as the chairing member of the panel considers that preventing disclosure of it to an attendee is—
+
+- (a) necessary for the purpose of preventing the premature or inappropriate disclosure of information that is relevant to, or may be used in, any criminal proceedings,
+- (b) necessary for the purpose of the prevention or detection of crime, or the apprehension or prosecution of offenders,
+- (c) necessary for the purpose of the prevention or detection of misconduct by other constables or police staff,
+- (d) necessary and proportionate for the protection of the welfare and safety of any informant or witness, or
+- (e) otherwise in the public interest.
 
 ### 22. Determination[^c-524d799237c6bd83ffd1fca79255ded3]
 
 (1) At the conclusion of the misconduct hearing, the panel must—
 
 - (a) determine whether the conduct which is the subject matter of the misconduct allegation is conduct of the senior officer;
-- (b) in a case where the Authority has determined, in accordance with regulation 15(1)(a), that the senior officer has a case to answer in respect of misconduct, determine whether it is established that any conduct of the senior officer amounts to misconduct; and
-- (c) in a case where the Authority has determined, in accordance with regulation 15(1)(b), that the senior officer has a case to answer in respect of gross misconduct, determine whether it is established that any conduct of the senior officer amounts to—
+- (b) in a case where the Commissioner[^c-560f5a76c7de5b8302d079511ee649d2] has determined, in accordance with regulation 15(1)(a), that the senior officer has a case to answer in respect of misconduct, determine whether it is established that any conduct of the senior officer amounts to misconduct; and
+- (c) in a case where the Commissioner[^c-79c397c3b9d4a5c01b0ad9a876a42a9f] has determined, in accordance with regulation 15(1)(b), that the senior officer has a case to answer in respect of gross misconduct, determine whether it is established that any conduct of the senior officer amounts to—
   - (i) gross misconduct;
   - (ii) misconduct; or
   - (iii) neither.
@@ -527,7 +805,7 @@ any misconduct or gross misconduct is alleged to have occurred.
 
 (3) In a case mentioned in paragraph (1)(b), the panel may not determine that any conduct of the senior officer amounts to gross misconduct.
 
-(4) Where the panel has determined that the conduct of the senior officer amounts to neither misconduct nor gross misconduct the Authority may—
+(4) Where the panel has determined that the conduct of the senior officer amounts to neither misconduct nor gross misconduct , the panel must determine whether the Authority is to[^c-4260eaee4824e0f3754100f58f2b6446]—
 
 - (a) take no further action;
 - (b) take improvement action; or
@@ -547,158 +825,484 @@ any misconduct or gross misconduct is alleged to have occurred.
 
 (3) The disciplinary action is—
 
-- (a) a verbal warning;
+- (a)[^c-9d42d3b24cf339a6519c4cf387a4d581] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (b) a written warning;
 - (c) a final written warning;
-- (d) dismissal with such notice as the Authority may specify; or
+- (d) dismissal with such notice as the panel[^c-9adf0e12fc74357b97b7ca39909b5e13] may specify; or
 - (e) dismissal without notice.
 
-(4) Where, at a time when any of the conduct forming the subject matter of the misconduct allegation occurred[^c-4285a8cbd1ee195b4b672fa912716a42], the senior officer was subject to a written warning which was[^c-c8535c48147693606bc458a9de42c519] in effect, neither a verbal warning nor a written warning may be given.
+(4) Where, at a time when any of the conduct forming the subject matter of the misconduct allegation occurred[^c-4285a8cbd1ee195b4b672fa912716a42], the senior officer was subject to a written warning which was[^c-c8535c48147693606bc458a9de42c519] in effect, a further written warning may not be given[^c-e83b3f892ea77ed897175823b563831f].
 
-(5) Where, at a time when any of the conduct forming the subject matter of the misconduct allegation occurred[^c-951ee1ab89c9a5027b966ac9832f11d3], the senior officer was subject to a final written warning which was[^c-7c85567edbe11b19b508e618d5e320fb] in effect—
-
-- (a) none of a verbal warning, a written warning or a final written warning may be given; but
-- (b) in exceptional circumstances, the final written warning may be extended, provided that such a warning may be extended on one occasion only and for a period of no more than 18 months.
+(5)[^c-48ee00deb033e553bca86d9b7c784830] Where, on the date of the determination under regulation 22(1)(b), the senior officer was subject to a final written warning which was in effect, neither a written warning nor a final written warning may be given.
 
 (6) Where the panel has determined that any conduct of the senior officer amounts to misconduct, the disciplinary action mentioned in paragraph (3)(d) or (e) may be taken only where the senior officer was[^c-d39e6ea818ba202abe45c4cc1d2ed130] subject, at a time when any of the conduct forming the subject matter of the misconduct allegation occurred[^c-909b5eb951cf1b0baffc3a9b7d599788], to a final written warning which was[^c-0ba17e0a2adc836887e26b2406030b6e] in effect.
 
-(7) A final written warning remains in effect for a period of 18 months from the date on which it is given (unless extended under paragraph (5)(b)).
+(7)[^c-e219d006a9e486102d5a56e1ca278b18] A written warning or final written warning remains in effect—
 
-(8) The chairing member of the panel must, as soon as reasonably practicable (and not later than 5 working days from the date of conclusion of the misconduct hearing) notify the Authority of—
+- (a) in the case of a written warning, for a period of 18 months from the date on which it is given, or
+- (b) in the case of a final written warning, for a period of 2 years from the date on which it is given.
 
-- (a) the panel’s determination under regulation 22(1); and
-- (b) the action to be taken in accordance with this regulation.
+(8) Where a final written warning is given under paragraph (3)(c), the period in paragraph (7)(b) may be extended by a panel conducting any subsequent misconduct hearing to a maximum period of 5 years.
 
-### 24. Notification of determination and action to be taken[^c-6abb68aa05bcd4034c38620d80860a36]
+### 24. Notification of determination, action to be taken and publication[^c-6abb68aa05bcd4034c38620d80860a36][^c-7187aeec9fd2e8fb46c4a891bc87d33b]
 
-(1) The Authority must, as soon as reasonably practicable after the conclusion of the misconduct hearing (and not later than 10 working days from the date of conclusion of that hearing), notify the senior officer in writing of—
+(1) The chairing member of the panel must, as soon as reasonably practicable and not later than 10 working days from the date of conclusion of the misconduct hearing, submit a report to the Authority setting out—
 
-- (a) the panel’s determination as to whether any conduct of the senior officer amounts to misconduct or, as the case may be, gross misconduct;
-- (b) what improvement or, as the case may be, disciplinary action is to be taken; and
-- (c) the reasons for the determination and the action to be taken.
+- (a) the determination of the panel under regulation 22(1),
+- (b) the reasons for the determination,
+- (c) what improvement or disciplinary action is to be taken, and
+- (d) where it was determined that the conduct of the senior officer amounted to gross misconduct but the disciplinary action imposed was not dismissal without notice, the reasons for that decision.
 
-(2) A notification under paragraph (1) must—
+(2) Before the report under paragraph (1) is submitted to the Authority, the chairing member of the panel must, having regard to paragraph (4), consider, separately in relation to—
 
-- (a) in a case where a written warning has been given, explain the effect of regulation 23(4) in relation to any future misconduct allegation; and
-- (b) in a case where a final written warning has been given, explain the effect of regulation 23(5), (6) and (7) in relation to such an allegation.
+- (a) submission to the Authority,
+- (b) disclosure to the senior officer,
+- (c) disclosure to any person under paragraph (7), and
+- (d) publication under paragraph (9),
 
-(3) Where it has been determined that any conduct of the senior officer amounts to misconduct or, as the case may be, gross misconduct, a notice under paragraph (1) must give notice of—
+whether any information contained in the report should be withheld, redacted or anonymised.
 
-- (a) the senior officer’s right to an appeal under regulation 25; and
-- (b) the name of the individual to whom an appeal should be submitted.
+(3) Where the chairing member of the panel determines that information should be withheld, redacted or anonymised for any purpose specified in paragraph (2), the chairing member of the panel must—
 
-(4) If the misconduct hearing has arisen out of a complaint made by a member of the public, the Authority must notify that member of the public in writing of the determination under this regulation.
+- (a) record the reasons for that determination, including the category of disclosure to which it applies, and
+- (b) ensure that the appropriate version of the report is prepared and used for that purpose.
 
-## PART 4 — Appeals
+(4) In considering the matters mentioned in paragraph (2), the chairing member of the panel may produce different versions of the report where the chairing member of the panel considers this to be necessary and proportionate, having regard to—
+
+- (a) the nature of the information concerned,
+- (b) the purpose of the disclosure,
+- (c) the rights and interests of any data subject.
+
+(5) A report submitted to the Authority under paragraph (1) must—
+
+- (a) in a case where a written warning has been given, explain the effect of regulation 23(4) in relation to any future misconduct allegation,
+- (b) in a case where a final written warning has been given, explain the effect of regulation 23(5), (6) and (7) in relation to such an allegation,
+- (c) include notice of the senior officer’s right to appeal the decision of the panel to impose disciplinary action to the First-tier Tribunal under section 56(1) or (1A) of the Act and the procedure for making such an appeal.
+
+(6) As soon as practicable after receiving the report, the Authority must notify the senior officer of the outcome of the misconduct hearing by providing a copy of the report, subject to such withholding, redaction or anonymisation as the chairing member of the panel considers necessary in accordance with paragraph (2)(b).
+
+(7) The Authority must provide a copy of the report to—
+
+- (a) the Commissioner,
+- (b) where the misconduct hearing arose from a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the person who made the complaint,
+
+subject to such withholding, redaction or anonymisation as the chairing member of the panel considers necessary in accordance with paragraph (2)(c).
+
+(8) In determining what information may be withheld, redacted or anonymised for the purposes of paragraph (7), the chairing member of the panel must have particular regard to whether the information—
+
+- (a) comprises personal data relating to the senior officer or any other individual which is not necessary to enable the recipient to understand the outcome and reasoning of the panel, or
+- (b) relates to private or personal circumstances which do not materially affect the determination or disciplinary outcome.
+
+(9) Subject to paragraph (11), the chairing member of the panel must require the Authority to publish a version of the report.
+
+(10) In relation to publication, the chairing member of the panel may only withhold, redact or anonymise information in the report—
+
+- (a) insofar as the chairing member of the panel considers this is—
+  - (i) necessary for the purpose of preventing the premature or inappropriate disclosure of information that is relevant to, or may be used in, criminal proceedings,
+  - (ii) necessary for the purpose of the prevention or detection of crime, or the apprehension or prosecution of offenders,
+  - (iii) necessary for the purpose of the prevention or detection of misconduct by other constables or police staff,
+  - (iv) necessary and proportionate for the protection of the welfare and safety of any informant or witness,
+  - (v) otherwise in the public interest, and
+- (b) in line with any restrictions imposed on the disclosure of information during the course of the proceedings.
+
+(11) The chairing member of the panel may dispense with the duty to require publishing of the report under paragraph (9) where, having regard to the matters set out in paragraph (10), the chairing member of the panel considers publication to be inappropriate in the particular circumstances of the case.
+
+(12) In making a decision under paragraph (11), the chairing member of the panel may have regard to any representations made during the misconduct hearing.
+
+(13) Information that has already lawfully been published during the course of the proceedings may not be withheld, redacted or anonymised for the purposes of publication under this regulation.
+
+(14) Where the Authority is required to publish the report under paragraph (9), it must do so—
+
+- (a) as soon as practicable after the senior officer is notified under paragraph (6),
+- (b) on its website for a period of 28 days.
+
+## PART 3A — Accelerated Misconduct Hearings[^c-f6872112829d6e1f6521c1b6f52566f7]
+
+### 24A. General
+
+Any time period specified in this Part in relation to an accelerated misconduct hearing may be reduced by agreement between the Commissioner and the chairing member of the panel appointed in accordance with regulation 24H(2)(a).
+
+### 24B. Referral of case to accelerated misconduct hearing
+
+(1) Subject to paragraph (2), after receipt of the investigator’s report under regulation 14(1), the Commissioner may at any time determine whether the special conditions specified in paragraph (4) are satisfied.
+
+(2) Where the case is referred to a misconduct hearing, the Commissioner must not make a determination under paragraph (1) on or after the date of the misconduct hearing.
+
+(3) On receipt of a statement submitted by the investigator under regulation 14(4), the Commissioner must determine whether the special conditions are satisfied.
+
+(4) The special conditions are that—
+
+- (a) there is sufficient evidence, in the form of written statements or other documents, to establish on the balance of probabilities that the conduct of the senior officer constitutes gross misconduct, and
+- (b) it is in the public interest for the senior officer to cease to hold office without delay.
+
+(5) In a case where a misconduct hearing or an accelerated misconduct hearing has been suspended or postponed by virtue of regulation 7(1), as soon as practicable after—
+
+- (a) the appropriate prosecutor intimates to the Commissioner that criminal proceedings are not to be brought in respect of any matter mentioned in the misconduct allegation, or
+- (b) any criminal proceedings which have been brought have been concluded,
+
+the Commissioner may make a determination, or in the case of an accelerated misconduct hearing must make a further determination, as to whether the special conditions are satisfied.
+
+(6) Where the Commissioner determines that the special conditions are satisfied, unless the Commissioner considers that the circumstances are such as to make it inappropriate to do so, the Commissioner must certify the case as one where the special conditions are satisfied and refer it to an accelerated misconduct hearing.
+
+(7) Where the Commissioner determines—
+
+- (a) that the special conditions are not satisfied, or
+- (b) that, although those conditions are satisfied, the circumstances are such as to make such certification inappropriate,
+
+the Commissioner must, if the investigation was incomplete, return the case to the investigator to complete the investigation or, in any other case, proceed in accordance with regulation 15 and Part 3.
+
+(8) Where the Commissioner is to proceed in accordance with regulation 15 and Part 3, regulation 15(1) must be read as if the words “Subject to regulation 24B, on receipt of the investigator’s report,” were omitted.
+
+(9) In this regulation, “**appropriate prosecutor**” has the same meaning as in regulation 7.
+
+### 24C. Remission of case
+
+(1) At any time after the case has been referred to an accelerated misconduct hearing but before the beginning of that hearing, the Commissioner may direct that the case be dealt with in accordance with regulation 15 and Part 3 if the Commissioner considers that the special conditions are no longer satisfied.
+
+(2) Where a direction is made under paragraph (1), the senior officer must be notified before the end of 4 working days beginning with the date on which that direction is made and the Commissioner must proceed in accordance with regulation 15 and Part 3.
+
+(3) Where the Commissioner is to proceed in accordance with regulation 15 and Part 3, regulation 15(1) must be read as if the words “Subject to regulation 24B, on receipt of the investigator’s report,” were omitted.
+
+### 24D. Notice of referral to accelerated misconduct hearing
+
+(1) Where a case is certified under regulation 24B(6) as one where the special conditions are satisfied and referred to an accelerated misconduct hearing, the Commissioner must, unless paragraph (2) applies, as soon as practicable give the senior officer notice of these matters and must supply the senior officer with a copy of—
+
+- (a) the certificate issued under regulation 24B(6),
+- (b) any statement or written representations the senior officer may have made to the investigator during the course of the investigation,
+- (c) the investigator’s report (together with any document attached to or referred to in that report as relates to the senior officer), and
+- (d) any other relevant document obtained during the course of the investigation.
+
+(2) This paragraph applies where the Commissioner considers that preventing the disclosure of any document mentioned in paragraph (1) is—
+
+- (a) necessary to avoid prejudicing current or future criminal proceedings,
+- (b) necessary for the purpose of the prevention or detection of crime or the apprehension or prosecution of offenders,
+- (c) necessary for the purpose of the prevention or detection of misconduct by other constables or police staff,
+- (d) necessary and proportionate for the protection of the welfare and safety of any informant or witness, or
+- (e) otherwise in the public interest.
+
+(3) Where any document is withheld by virtue of the application of paragraph (2), the Commissioner must, so far as is reasonably possible without prejudicing any of the matters mentioned in that paragraph, provide the senior officer with a summary of the content of that document.
+
+(4) The notice given under paragraph (1) must—
+
+- (a) describe the conduct that is the subject matter of the case and how that conduct is alleged to amount to gross misconduct,
+- (b) specify that the Commissioner will address the proceedings under regulation 24L(5),
+- (c) notify the senior officer of the effect of regulations 4 and 5,
+- (d) notify the senior officer of the right to seek advice from a staff association.
+
+(5) For the purposes of paragraph (1), a notice is to be treated as having been given to the senior officer—
+
+- (a) if given to the senior officer in person, on the date on which it is given,
+- (b) if sent to the senior officer by email or by any other means of electronic communication, on the date on which it is sent,
+- (c) if left with a person at the senior officer’s last known address, on the date on which it is left,
+- (d) if sent to the senior officer’s last known address by first class post using a recorded delivery service or any other postal service which provides for recorded delivery the next working day, on the second working day after the date on which it is sent.
+
+(6) Where a notice is required to be given to the senior officer under paragraph (1), it may instead be given to—
+
+- (a) a police representative chosen by the senior officer in accordance with regulation 4, or
+- (b) a legal representative acting for the senior officer in accordance with regulation 5,
+
+and any such giving is to be treated for the purposes of this regulation (including paragraph (5)) as giving the notice to the senior officer.
+
+### 24E. Notice of accelerated misconduct hearing
+
+The chairing member of the panel appointed in accordance with regulation 24H(2)(a) must specify a date for the accelerated misconduct hearing which must be not less than 10 and not more than 15 working days after the date on which notice is given under regulation 24D(1) and must as soon as practicable—
+
+- (a) notify the senior officer of the date, time and place of that hearing, and
+- (b) notify the senior officer of the effect of regulations 4 and 5 in relation to an accelerated misconduct hearing,
+- (c) notify the senior officer of the names of the persons appointed to the panel in accordance with regulation 24H(1).
+
+### 24F. Public notification of accelerated misconduct hearing
+
+(1) The chairing member of the panel may require the Authority to give notice of the hearing which contains information relating to one or more of—
+
+- (a) the name of the senior officer,
+- (b) the date of the hearing,
+- (c) the time of the hearing,
+- (d) the place at which the hearing will take place, and
+- (e) the conduct that is the subject matter of the case and how that conduct is alleged to amount to gross misconduct, as set out in the notice given in accordance with regulation 24D(1).
+
+(2) Where the chairing member of the panel requires notice to be given in accordance with paragraph (1), the Authority must publish the notice on its website as soon as practicable after notice of the hearing is given under regulation 24E(1).
+
+(3) Any person to whom this paragraph applies may make written representations to the chairing member of the panel in relation to—
+
+- (a) whether, and if so the extent to which, the chairing member of the panel should exclude any person from the whole or part of the hearing under regulation 24K(2)(a),
+- (b) whether the chairing member of the panel should impose any conditions under regulation 24K(2)(b),
+- (c) whether the chairing member of the panel should give directions prohibiting the publication of any matter relating to the proceedings under regulation 24K(2)(c),
+- (d) in light of the representations made under sub-paragraphs (a) to (c)—
+  - (i) whether the chairing member of the panel should require notice to be given under paragraph (1),
+  - (ii) which types of information mentioned in paragraph (1)(a) to (e) should be included in any such notice.
+
+(4) Paragraph (3) applies to—
+
+- (a) the senior officer,
+- (b) where the proceedings have arisen out of a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the person who made the complaint, and
+- (c) the Commissioner.
+
+(5) Any written representations made in accordance with paragraph (3) must be provided no later than the date specified by the chairing member of the panel for provision of such representations.
+
+(6) The chairing member of the panel must notify each person listed in paragraph (4) of the date by which any written representations under paragraph (3) must be provided.
+
+### 24G. Procedure on receipt of notice
+
+(1) Before the end of 8 working days beginning with the date on which the senior officer is notified in accordance with regulation 24D(1), the senior officer must give the Commissioner and the chairing member of the panel—
+
+- (a) written notice of whether or not they accept that their conduct amounts to gross misconduct,
+- (b) where they accept that their conduct amounts to gross misconduct, any written submission they wish to make in mitigation,
+- (c) where they do not accept that their conduct amounts to gross misconduct, written notice of—
+  - (i) the allegations they dispute and their account of the relevant events, and
+  - (ii) any arguments on points of law they wish to be considered by the chairing member of the panel,
+- (d) a copy of any document they intend to rely on at the accelerated misconduct hearing.
+
+(2) If the senior officer does not provide the written notice required under paragraph (1)(a) to (d), the Commissioner may refer the misconduct allegation to an accelerated misconduct hearing notwithstanding the senior officer’s failure to provide the written notice.
+
+### 24H. Appointment of panel
+
+(1)  Where a case is—
+
+- (a) certified under regulation 24B(6) as one where the special conditions are satisfied, and
+- (b) referred to an accelerated misconduct hearing,
+
+a panel of 3 individuals must be appointed to conduct the accelerated misconduct hearing.
+
+(2) A panel under paragraph (1) must comprise—
+
+- (a) a chairing member, appointed by the Lord President from the legal members of the First-tier Tribunal, and
+- (b) two members appointed by the Authority—
+  - (i) one member who is a senior expert in policing, and
+  - (ii) one independent lay member, who the Authority considers has the appropriate skills, knowledge and expertise to serve on the panel.
+
+(3) The senior expert in policing must not previously have worked directly with the senior officer.
+
+(4) The chairing member of the panel must take appropriate action to ensure the efficient and effective bringing of proceedings and that they are conducted in a timely, fair and transparent manner.
+
+(5) An individual appointed to serve on the panel must declare to the person appointing them any conflicts of interest which may arise from appointment to a panel.
+
+(6) The Lord President, or the Authority, as appropriate, may not appoint to a panel—
+
+- (a) a member of the Authority,
+- (b) a member of the Authority’s staff,
+- (c) a member of any committee of the Authority established under paragraph 9(1) of schedule 1 of the Act,
+- (d) any individual whose appointment could give rise to a reasonable concern as to whether that individual could act impartially in relation to the misconduct hearing.
+
+(7) The chairing member of the panel may appoint up to two individuals to act as assessors to assist the panel.
+
+(8) An assessor appointed under paragraph (7) may provide the panel with such advice and assistance as the panel requests, but may not otherwise participate in the proceedings.
+
+(9) Where a panel has been constituted under this regulation, a determination of the panel—
+
+- (a) is valid if made by a majority,
+- (b) must not disclose whether it was unanimous or by a majority.
+
+(10) The Authority must pay panel members such remuneration and allowances as the Authority, with the approval of the Scottish Ministers, determines.
+
+(11) In this regulation, “**legal member**” means an individual holding membership of the First-tier Tribunal in accordance with section 15(2) of the Tribunals (Scotland) Act 2014.
+
+### 24I. Documents to be supplied
+
+As soon as reasonably practicable prior to the accelerated misconduct hearing, the Commissioner must supply the chairing member of the panel with a copy of—
+
+- (a) the notice given to the senior officer under regulation 24D(1),
+- (b) the other documents given to the senior officer under regulation 24D(1), and
+- (c) the documents provided by the senior officer under regulation 24G(1).
+
+### 24J. Proceedings in senior officer’s absence
+
+(1) Where the senior officer informs the chairing member of the panel that the senior officer is unable to attend the accelerated misconduct hearing on grounds which the chairing member considers to be reasonable, including the senior officer’s welfare, the chairing member may permit the senior officer to participate in the proceedings by live television link or other suitable remote means.
+
+(2) Paragraph (3) applies where the senior officer—
+
+- (a) participates in the accelerated misconduct hearing in accordance with paragraph (1), or
+- (b) otherwise does not attend that hearing.
+
+(3) Where this paragraph applies—
+
+- (a) the senior officer may be represented at the accelerated misconduct hearing by the senior officer’s police representative, an advocate or a solicitor, and
+- (b) the hearing may proceed and conclude in the senior officer’s absence, whether or not the senior officer is so represented.
+
+### 24K. Reporting restrictions, participation and exclusions from accelerated misconduct hearing
+
+(1) Subject to paragraph (2), an accelerated misconduct hearing must be held in public.
+
+(2) Having considered any representations received under regulation 24F(3), the chairing member of the panel may—
+
+- (a) in relation to the attendance at the hearing of a person under this regulation, exclude any person as they see fit from the whole or a part of it,
+- (b) impose such conditions as they see fit relating to the attendance of any person at the hearing in order to facilitate the proper conduct of it, and
+- (c) give such directions as they think appropriate prohibiting the publication of any matter relating to the hearing.
+
+(3) Where it appears to the chairing member of the panel that any person may, in giving evidence, disclose information, being information to which paragraph (4) applies, which ought not to be disclosed to any person attending the proceedings (other than a party to the proceedings) the chairing member must require such attending persons to withdraw while the evidence is given.
+
+(4) This paragraph applies to information insofar as the chairing member of the panel considers that preventing disclosure of it to an attendee is—
+
+- (a) necessary for the purpose of preventing the premature or inappropriate disclosure of information that is relevant to, or may be used in, any criminal proceedings,
+- (b) necessary for the purpose of the prevention or detection of crime, or the apprehension or prosecution of offenders,
+- (c) necessary for the purpose of the prevention or detection of misconduct by other constables or police staff,
+- (d) necessary and proportionate for the protection of the welfare and safety of any informant or witness, or
+- (e) otherwise in the public interest.
+
+(5) Where the accelerated misconduct hearing has arisen from a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the chairing member of the panel must notify the person who made the complaint of the date, time and location of that hearing.
+
+### 24L. Procedure at accelerated misconduct hearing
+
+(1) Subject to the following paragraphs of this regulation, the chairing member of the panel is to determine the procedure at the accelerated misconduct hearing.
+
+(2) At the beginning of the accelerated misconduct hearing, the chairing member of the panel must give the senior officer the opportunity to say whether or not the senior officer accepts that the senior officer’s conduct amounts to gross misconduct.
+
+(3) Subject to paragraph (4), no witnesses other than the senior officer may give evidence at the accelerated misconduct hearing and the chairing member of the panel must determine whether and by whom the senior officer can be questioned.
+
+(4) The investigator, or suitable replacement with sufficient knowledge of the investigation to be able to answer questions, must attend the accelerated misconduct hearing at the request of the chairing member of the panel to answer questions.
+
+(5) The Commissioner must address the proceedings for the purpose of—
+
+- (a) presenting the case against the senior officer,
+- (b) responding to any view expressed at the proceedings, and
+- (c) addressing the panel on any matter arising under these Regulations.
+
+(6) Where the Commissioner is required to address the proceedings under paragraph (5), the Commissioner may be represented for that purpose by a solicitor or advocate.
+
+(7) The senior officer, or their representative, may address the proceedings in order to—
+
+- (a) present the case of the senior officer,
+- (b) respond to any view expressed at the proceedings, and
+- (c) address the panel on any matter arising under these Regulations.
+
+(8) An audio recording may be made of the accelerated misconduct hearing and, where such a recording is made, the senior officer must be provided with a copy of that recording as soon as reasonably practicable after the conclusion of the hearing.
+
+(9) Where no audio recording is made under paragraph (8), a written record of the accelerated misconduct hearing must be prepared and—
+
+- (a) the chairing member of the panel must provide a draft of that record to the senior officer,
+- (b) the senior officer must be given the opportunity to make representations in relation to that draft,
+- (c) the chairing member of the panel must consider any representations made, and
+- (d) having considered those representations, if any, the chairing member of the panel must send the final written record of the accelerated misconduct hearing to the senior officer.
+
+### 24M. Determination and disciplinary action
+
+(1) At the conclusion of the accelerated misconduct hearing, the panel must—
+
+- (a) determine whether the conduct which is the subject matter of the misconduct allegation is the conduct of the senior officer,
+- (b) determine whether it is established that any conduct of the senior officer amounts to gross misconduct.
+
+(2) A determination under paragraph (1) is to be made on the balance of probabilities.
+
+(3) Where the panel has determined that the conduct of the senior officer does not amount to gross misconduct, the panel may—
+
+- (a) dismiss the case, or
+- (b) return the case to be dealt with in accordance with regulation 15 and Part 3.
+
+(4) Where the panel has determined that the conduct of the senior officer amounts to gross misconduct, the panel must impose disciplinary action which, subject to the provisions of this regulation, may be—
+
+- (a) a final written warning,
+- (b) dismissal with such notice as the panel may specify, or
+- (c) dismissal without notice.
+
+(5) Where, on the date of the determination under paragraph (1)(b), the senior officer was subject to a final written warning which was in effect, a final written warning may not be given.
+
+(6) A final written warning remains in effect for a period of 2 years from the date on which it is given.
+
+(7) Where a final written warning is given under paragraph (4)(a), the period in paragraph (6) may be extended by a panel conducting any subsequent accelerated misconduct hearing to a maximum period of 5 years.
+
+### 24N. Notification of outcome and publication
+
+(1) The chairing member of the panel must, as soon as reasonably practicable and not later than 10 working days from the date of conclusion of the accelerated misconduct hearing, submit a report to the Authority setting out—
+
+- (a) the determination of the panel under regulation 24M(1),
+- (b) the reasons for the determination,
+- (c) any disciplinary action imposed under regulation 24M(4), and
+- (d) where it was determined that the conduct of the senior officer amounted to gross misconduct but the disciplinary action imposed was not dismissal without notice, the reasons for that decision.
+
+(2) Before the report is submitted to the Authority, the chairing member of the panel must, having regard to paragraph (4), consider, separately in relation to—
+
+- (a) submission to the Authority,
+- (b) disclosure to the senior officer,
+- (c) disclosure to any person under paragraph (7), and
+- (d) publication under paragraph (9),
+
+whether any information contained in the report should be withheld, redacted or anonymised.
+
+(3) Where the chairing member of the panel determines that information should be withheld, redacted or anonymised for any purpose specified in paragraph (2), the chairing member of the panel must—
+
+- (a) record the reasons for that determination, including the category of disclosure to which it applies, and
+- (b) ensure that the appropriate version of the report is prepared and used for that purpose.
+
+(4) In considering the matters mentioned in paragraph (2), the chairing member of the panel may produce different versions of the report where the chairing member of the panel considers this to be necessary and proportionate, having regard to—
+
+- (a) the nature of the information concerned,
+- (b) the purpose of the disclosure,
+- (c) the rights and interests of any data subject.
+
+(5) A report submitted to the Authority under paragraph (1) must—
+
+- (a) in a case where a final written warning has been given, explain the effect of regulation 24M(5), (6) and (7) in relation to any future misconduct allegation,
+- (b) include notice of the senior officer’s right to appeal the decision of the panel to impose disciplinary action to the First-tier Tribunal under section 56(1) or (1A) of the Act and the procedure for making such an appeal.
+
+(6) As soon as practicable after receiving the report, the Authority must notify the senior officer of the outcome of the accelerated misconduct hearing by providing a copy of the report, subject to such withholding, redaction or anonymisation as the chairing member of the panel considers necessary in accordance with paragraph (2)(b).
+
+(7) The Authority must provide a copy of the report to—
+
+- (a) the Commissioner,
+- (b) where the accelerated misconduct hearing arose from a complaint made by a member of the public, a constable, a member of the Authority’s staff or a member of police staff, the person who made the complaint,
+
+subject to such withholding, redaction or anonymisation as the chairing member of the panel considers necessary in accordance with paragraph (2)(c).
+
+(8) In determining what information may be withheld, redacted or anonymised for the purposes of paragraph (7), the chairing member of the panel must have particular regard to whether the information—
+
+- (a) comprises personal data relating to the senior officer or any other individual which is not necessary to enable the recipient to understand the outcome and reasoning of the panel, or
+- (b) relates to private or personal circumstances which do not materially affect the determination or disciplinary outcome.
+
+(9) Subject to paragraph (11), the chairing member of the panel must require the Authority to publish a version of the report.
+
+(10) In relation to publication, the chairing member of the panel may only withhold, redact or anonymise information in the report—
+
+- (a) insofar as the chairing member of the panel considers this is—
+  - (i) necessary for the purpose of preventing the premature or inappropriate disclosure of information that is relevant to, or may be used in, criminal proceedings,
+  - (ii) necessary for the purpose of the prevention or detection of crime, or the apprehension or prosecution of offenders,
+  - (iii) necessary for the purpose of the prevention or detection of misconduct by other constables or police staff,
+  - (iv) necessary and proportionate for the protection of the welfare and safety of any informant or witness, or
+  - (v) otherwise in the public interest, and
+- (b) in line with restrictions imposed on the disclosure of information during the course of proceedings.
+
+(11) The chairing member of the panel may dispense with the duty to require publishing of the report under paragraph (9) where, having regard to the matters set out in paragraph (10), the chairing member of the panel considers publication to be inappropriate in the particular circumstances of the case.
+
+(12) In making a decision under paragraph (11), the chairing member of the panel may have regard to any representations made during the accelerated misconduct hearing.
+
+(13) Information that has already lawfully been published during the course of the proceedings may not be withheld, redacted or anonymised for the purposes of publication under this regulation.
+
+(14) Where the Authority is required to publish the report under paragraph (9), it must do so—
+
+- (a) as soon as practicable after the senior officer is notified under paragraph (6),
+- (b) on its website for a period of 28 days.
+
+## Part 4 — Appeals[^c-7758c505e211e493c6a99c1ff2685685]
 
 ### 25. Appeals[^c-e70ff032ae9581700d39b2ad4e498829]
 
-(1) This regulation applies where—
+(1) For the purposes of section 56(1) and (1A) of the Act, a decision of the panel under—
 
-- (a) it has been determined by the panel that any conduct of the senior officer amounts to misconduct or, as the case may be, gross misconduct; or
-- (b) the senior officer has admitted that any conduct of the senior officer amounts to misconduct or, as the case may be, gross misconduct.
+- (a) regulation 23(2)(b), or
+- (b) where applicable, regulation 24M(4),
 
-(2) Where this regulation applies, the senior officer may appeal against—
+is to be treated as the decision against which an appeal to the First-tier Tribunal lies.
 
-- (a) in a case mentioned in paragraph (1)(a)—
-  - (i) any determination made under regulation 22(1); and
-  - (ii) any disciplinary action to be taken; or
-- (b) in a case mentioned in paragraph (1)(b), any disciplinary action to be taken.
+(2) The date on which the senior officer is sent the report under regulation 24(6), or as the case may be, regulation 24N(6), is to be treated as the date on which that decision is made.
 
-(3) An appeal under this regulation may be requested only on the grounds that—
+### 26. Appeal procedure[^c-7758c505e211e493c6a99c1ff2685685]
 
-- (a) any determination under regulation 22(1) or any disciplinary action to be taken is unreasonable;
-- (b) there is evidence that could not reasonably have been considered at the misconduct hearing which could have affected materially such a determination or the determination that particular disciplinary action is to be taken; or
-- (c) there was a breach of the procedures set out in these Regulations which could have affected materially such a determination or the determination that particular disciplinary action is to be taken.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(4) An appeal may be requested by the senior officer sending a written appeal notice to the Authority not more than 30[^c-8bfc5042a057cd2e117176b3a97f0930] working days from the date on which the senior officer received a notice under regulation 24(1).
+### 27. Procedure where misconduct allegation remitted back to panel[^c-7758c505e211e493c6a99c1ff2685685]
 
-(5) The appeal notice must specify—
-
-- (a) whether the senior officer appeals against;
-  - (i) a determination made under regulation 22(1);
-  - (ii) the disciplinary action to be taken; or
-  - (iii) both;
-- (b) the ground (or grounds) of appeal; and
-- (c) whether the senior officer requests an appeal hearing.
-
-(6) The senior officer must—
-
-- (a) send with the appeal notice a copy of any document or other information which it is considered supports the senior officer’s appeal; and
-- (b) without prejudice to the generality of sub-paragraph (a), where the senior officer seeks to rely on the ground of appeal mentioned in paragraph (3)(b), submit with the appeal notice details of the evidence which the senior officer considers could have affected materially any determination or decision of the panel.
-
-### 26. Appeal procedure[^c-86f93dcfc993ab942e2806846b89b45c]
-
-(1) Subject to the following provisions of this regulation, the appeal may be determined in such manner as the Authority determines.
-
-(2) The appeal is not to be determined by any individual who was a member of the panel at the misconduct hearing.
-
-(3) Where the senior officer does not request an appeal hearing, the Authority must determine the appeal on the basis of—
-
-- (a) the appeal notice and any documents or other information sent with that notice;
-- (b) the audio or written record of the misconduct hearing;
-- (c) any notices, submissions or other documents or information provided by the Authority or the senior officer in accordance with regulation 16;
-
-(4) Where the senior officer does request an appeal hearing, the following paragraphs of this regulation apply.
-
-(5) The Authority must determine whether the appeal notice sets out arguable grounds of appeal and—
-
-- (a) if it determines that it does, it must hold an appeal hearing;
-- (b) if it determines that it does not, it must dismiss the appeal;
-- (c) in either case, it must inform the senior officer in writing of its decision under this paragraph; and
-- (d) where an appeal hearing is to be held, it must as soon as reasonably practicable specify by notice in writing to the senior officer a date and time for that hearing.
-
-(6)[^c-4c925161acc60807743d7e33c44adeb9] The senior officer may, by notice in writing to the Authority, request the postponement of the appeal hearing to a later date and time.
-
-(7) The appeal hearing is to be conducted in such manner as the Authority may determine, provided that—
-
-- (a) the senior officer’s police representative[^c-c2cc359af424dc9a093a8d46bc447307] must be permitted to attend; and
-- (b) the senior officer (or any individual representing the senior officer) must be permitted to make oral representations.
-
-(8) After the appeal hearing the Authority may—
-
-- (a) confirm or reverse any determination made under regulation 22(1);
-- (b) confirm the disciplinary action to be taken in accordance with the determination of the panel under regulation 23(2);
-- (c) require disciplinary action to be taken which is less serious than that which was to be taken in accordance with that determination;
-- (d) require improvement action to be taken instead of disciplinary action;
-- (e) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations[^c-70dc13a23f0f5b064daae9f043e4842d]; or
-- (f) in a case where the ground of appeal mentioned in regulation 25(3)(b) is found to be established, remit the misconduct allegation back to the panel.
-
-(9) The Authority must, not more than 60 working days from the date the appeal notice was submitted under regulation 25(4)[^c-1d37a9fe31d94be9a83282ce4dee5fbc], give notice to the senior officer of—
-
-- (a) the outcome of the appeal; and
-- (b) the reasons for that outcome.
-
-(9A)[^c-1f3b76d5688a1e40518f11dd6530ace8] The period mentioned in paragraph (9) may be extended to not more than 120 working days if the Authority considers there to be exceptional circumstances to justify doing so.
-
-(10) In a case where a decision to dismiss the senior officer has been confirmed, a notice under paragraph (9) must inform the senior officer of that officer’s right under section 56 of the Act to appeal to the First-tier Tribunal[^c-abbd62eb751f3260a4b3986025764ee0].
-
-### 27. Procedure where misconduct allegation remitted back to panel[^c-fc21c7761e032273c22dd9c461766a63]
-
-(1) This regulation applies where a misconduct allegation is remitted back to the panel in accordance with regulation 26(8)(f).
-
-(2) Where this regulation applies, the panel must—
-
-- (a) consider the evidence submitted by the senior officer in accordance with regulation 25(6)(b); and
-- (b) determine whether it should—
-  - (i) reverse any determination made under regulation 22(1);
-  - (ii) require disciplinary action to be taken which is less serious than that which was to be taken in accordance with the decision of the panel under regulation 23(2);
-  - (iii) require improvement action to be taken instead of disciplinary action; or
-  - (iv) refer the matter to the senior officer’s reporting officer to be dealt with in accordance with the Senior Officers’ Performance Regulations[^c-bd7512dcbd1028e2ab25a3e61bcf6ef2].
-
-(3) Before making a determination under paragraph (2), the panel may, by notice in writing, require the senior officer to attend a further hearing (and regulations 5, 17, 19, 20 and 22 apply to such a hearing as they apply to a misconduct hearing).
-
-(4) As soon as reasonably practicable after a determination is made under paragraph (2), the panel must notify the senior officer of that determination.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## PART 5 — Expenses
 
-### 28. Expenses[^c-890abae38792e9605856dd694dfea4bb]
+### 28. Expenses[^c-b3e63c6a281d299a0e07c5f53b60b202]
 
-(1) All reasonable expenses incurred by the senior officer in connection with any misconduct hearing or appeal hearing (including reasonable expenses incurred in the course of preparing for such a hearing) are to be met by the Authority.
+(1) Subject to paragraph (2), all reasonable expenses incurred by the senior officer in connection with any misconduct hearing, or as the case may be, accelerated misconduct hearing (including reasonable expenses incurred in the course of preparing for either hearing) are to be met by the Authority.
 
-(2) Any expenses payable by virtue of paragraph (1) may be subject to taxation in such manner as the Scottish Ministers direct.
+(2) The Authority is not liable to pay any legal expenses incurred by the senior officer in connection with any misconduct hearing, or as the case may be, accelerated misconduct hearing, to the extent that such legal expenses are payable under any private insurance policy accessible by the senior officer.
 
-(3) The Authority may reimburse to any extent any other expenses reasonably incurred by the senior officer in connection with proceedings under these Regulations.
+(3) Any expenses payable by virtue of paragraph (1) may be subject to taxation in such manner as the Scottish Ministers direct.
+
+(4) The Authority may reimburse any other expenses reasonably incurred by the senior officer in connection with proceedings under these Regulations.
 
 ## PART 6 — Revocations, savings and transitional provisions
 
@@ -1075,75 +1679,249 @@ Part 6 and Schedule 2 contain a revocation and savings and transitional provisio
 
 [^c-2d725d38701e8ff1916d3d81c8d1eff7]: Commencement: [Reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-fd1ff74109b7c1d474fdc467e2fe0e8e]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^f00002]: Footnote: [2012 asp 8](https://www.legislation.gov.uk/asp/2012/8).
 
+[^c-78427913ca545ec3725c5438fc45a9f2]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-0069f2374571631dc1363aa1a4978da7]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-a1b5bcc7e9f5db958ead17137daae86a]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(d)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/d) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-de9c1b0d44c7faa5d68953bfd91931e5]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(e)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/e) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7ab809dbebdf52f91a94d721f3b87a49]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(f)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/f) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-80de2ae2cf4bd3bc3a270c847591d0fe]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(g)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/g) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7961c7c4f31c26364ed00885d9f7a742]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(h)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/h) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-54ae88349a6faabdefb356de489a37cf]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(j)(i)(aa)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/j/i/aa) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-5437f06e326e618bde189c2f15b20b00]: Textual amendment: Word in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(j)(i)(bb)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/j/i/bb) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-82fb1684229df3fd74f30442785572e9]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(j)(i)(cc)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/j/i/cc) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-edce62e253d126fc0959e0308a54012b]: Textual amendment: Word in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(j)(i)(dd)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/j/i/dd) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-d82fb5f059e1ffe76b0d9b740ad2dd64]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(j)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/j/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-1f9ed80054dafcbdb9b9774a01a63b76]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-3cd68c2325abd50bc1cfc9eef70a92bb]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(k)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/k) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-49b1491d4c7ced60541213b6d15f5959]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(2)(a)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/2/a) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
+
+[^c-a3c3b1815aa829934bd7a6c9161d2dea]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(l)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/l) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-47124997e493bd0bb5886f14d2263b2d]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(m)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/m) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-f09b74f70e7223f51af5bcb7266109c2]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(n)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/n) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-14e2c7fee61b3483ae8eb5656ecd50d8]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(o)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/o) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-4e93ceee3b32e287ab96f1e7680cff68]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(2)(b)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/2/b) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
 [^c-95d1d6cec9d88515581afac5b9567263]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [10(a)](https://www.legislation.gov.uk/ssi/2020/453/regulation/10/a)
 
+[^c-ebc0cb17c6e9d60d8bcab5d9f5f2997d]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(p)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/p) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-cde29a831c9be4b6e5a5fa4334a4464d]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(q)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/q) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-252d3b8f1915e1a0a1049ba2cd202661]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [10(b)](https://www.legislation.gov.uk/ssi/2020/453/regulation/10/b)
+
+[^c-c4a5246bb3925f98db839c972ade3a6a]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/62/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [4(r)](https://www.legislation.gov.uk/ssi/2026/277/regulation/4/r) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^f00003]: Footnote: [1971 c.80](https://www.legislation.gov.uk/ukpga/1971/80). Paragraph 2 of Schedule 1 has been amended by section 1 of the St Andrew’s Day Bank Holiday (Scotland) Act [2007 (asp 2)](https://www.legislation.gov.uk/asp/2007/2).
 
 [^c-a74700d763d76adbcb605842dd5299e9]: Commencement: [Reg. 3](https://www.legislation.gov.uk/ssi/2013/62/regulation/3) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-d38a92228fab40e1ab318e3d17c32395]: Textual amendment: [Reg. 3(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/3/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [5](https://www.legislation.gov.uk/ssi/2026/277/regulation/5) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-353f4295d5c29538c7e594bb3537b3cc]: Commencement: [Reg. 4](https://www.legislation.gov.uk/ssi/2013/62/regulation/4) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
 [^c-c86fe839b0bac5133d02ecf99f51f608]: Textual amendment: Words in [reg. 4](https://www.legislation.gov.uk/ssi/2013/62/regulation/4) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(3)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/3) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-6cff877074b6242284d68d4412b4aeca]: Textual amendment: Words in [reg. 4(3)(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/4/3/b) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [6(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/6/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-f129cd298ffa2eec722a506ab9b6c270]: Textual amendment: [Reg. 4(3A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/4/3A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [6(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/6/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-bf702e96a31f94978a2e86de0b07dce9]: Commencement: [Reg. 5](https://www.legislation.gov.uk/ssi/2013/62/regulation/5) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-e5f03b2ae0d6fd40445be1003074fb40]: Textual amendment: Words in [reg. 5(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [7(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/7/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-8b6d6d38eedaf41218d73aafbee7b79c]: Textual amendment: Words in [reg. 5(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [7(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/7/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-67e1ca43491cecaf8621d8244004665b]: Textual amendment: [Reg. 5(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [7(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/7/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-5f2c8a0506ffc8c8631a34310e6d91bf]: Textual amendment: [Reg. 5(3A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/3A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [7(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/7/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-88662a94129a8ef2e76f00e90385d71e]: Textual amendment: Words in [reg. 5(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/4) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/4) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-285451ac21abd5d0f7724b03e5045346]: Textual amendment: Words in [reg. 5(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/5/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [7(d)](https://www.legislation.gov.uk/ssi/2026/277/regulation/7/d) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-a01c1c5e4aeee73303012b7ad79caa9b]: Commencement: [Reg. 6](https://www.legislation.gov.uk/ssi/2013/62/regulation/6) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-f09042becaab5232911f5a92913e5319]: Textual amendment: [Regs. 6(A1)-(A3)](https://www.legislation.gov.uk/ssi/2013/62/regulation/6/A1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [8(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/8/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-d69809673d022bc301095f9a371fc7c3]: Textual amendment: Words in [reg. 6(1)(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/6/1/b) inserted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(5)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/5) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-e0747f2cc5744de4b2581dff03aa6b4e]: Textual amendment: Word in [reg. 6(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/6/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [8(b)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/8/b/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-8cf7675dbac44ec604811a968fc5b46a]: Textual amendment: Word in [reg. 6(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/6/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [8(b)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/8/b/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-55518e042a205fb1f0dfd3a0b3ac260f]: Textual amendment: [Reg. 6(3)](https://www.legislation.gov.uk/ssi/2013/62/regulation/6/3) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [8(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/8/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-3140b7f95719b80dbda085430838d429]: Commencement: [Reg. 7](https://www.legislation.gov.uk/ssi/2013/62/regulation/7) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
-[^c-29e85db96eb6008e722b0bd0f3485623]: Commencement: [Reg. 8](https://www.legislation.gov.uk/ssi/2013/62/regulation/8) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+[^c-18a6a17f372bb5b05842d38c88d29eb1]: Textual amendment: Word in [reg. 7(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/7/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [9](https://www.legislation.gov.uk/ssi/2026/277/regulation/9) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-c07fdd415d9ab27e449eebf37ff655ab]: Textual amendment: Words in [reg. 8(3)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/8/3/c) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(a)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/a)
+[^c-1f7a4ad1255058020bb663293278dcd8]: Textual amendment: Word in [reg. 7(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/7/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [9](https://www.legislation.gov.uk/ssi/2026/277/regulation/9) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-e4ca0df36604fd2beb1a12c5991fe9cb]: Commencement: [Reg. 9](https://www.legislation.gov.uk/ssi/2013/62/regulation/9) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+[^c-ccbcf1a393663a6e89e837a85fd8b5ca]: Textual amendment: [Regs. 7A-7G](https://www.legislation.gov.uk/ssi/2013/62/regulation/7A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [10](https://www.legislation.gov.uk/ssi/2026/277/regulation/10) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-a4429a96e249c15960910fd17973dc6d]: Commencement: [Reg. 10](https://www.legislation.gov.uk/ssi/2013/62/regulation/10) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+[^c-9bd43a3099692ac626ca7307292af268]: Textual amendment: [Reg. 8](https://www.legislation.gov.uk/ssi/2013/62/regulation/8) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [11](https://www.legislation.gov.uk/ssi/2026/277/regulation/11) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-7d2095a865b08025ad9c26aae3024456]: Commencement: [Reg. 11](https://www.legislation.gov.uk/ssi/2013/62/regulation/11) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+[^c-b63323278b5837460ceeaceef9d78b94]: Textual amendment: [Reg. 9](https://www.legislation.gov.uk/ssi/2013/62/regulation/9) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [12](https://www.legislation.gov.uk/ssi/2026/277/regulation/12) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-2e341da087ef3aafa5481aa6b176c1b2]: Textual amendment: Words in [reg. 11(1)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/11/1/c) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(b)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/b)
+[^c-d47b9d23cbe8fa0d0a2fbe7df6e206e6]: Textual amendment: [Reg. 10](https://www.legislation.gov.uk/ssi/2013/62/regulation/10) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [13](https://www.legislation.gov.uk/ssi/2026/277/regulation/13) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^f00004]: Footnote: [1996 c.16](https://www.legislation.gov.uk/ukpga/1996/16). Section 2 has been amended by Schedule 16 to the Police Reform and Social Responsibility Act [2011 (c.13)](https://www.legislation.gov.uk/ukpga/2011/13).
+[^c-85de64e165d2cf1d5210a93298974344]: Textual amendment: [Reg. 11](https://www.legislation.gov.uk/ssi/2013/62/regulation/11) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [14](https://www.legislation.gov.uk/ssi/2026/277/regulation/14) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-dbced2b2b735ed2967fa86dd04d7f256]: Commencement: [Reg. 12](https://www.legislation.gov.uk/ssi/2013/62/regulation/12) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-f8536a61666927c4d31fbbef4fcce74a]: Textual amendment: [Reg. 12](https://www.legislation.gov.uk/ssi/2013/62/regulation/12) renumbered as reg. 12(1) (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [15(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/15/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-39d97e5525f9a213e8ab14dc62f364dc]: Textual amendment: [Reg. 12(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/12/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [15(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/15/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-256103020ece18a84ecaf5b4bacac816]: Commencement: [Reg. 13](https://www.legislation.gov.uk/ssi/2013/62/regulation/13) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
 [^c-cd06ecdc88ccc200fb07f59e48439989]: Commencement: [Reg. 14](https://www.legislation.gov.uk/ssi/2013/62/regulation/14) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-5faf709fabf4e38f531b41f0de7e5b30]: Textual amendment: Word in [reg. 14(1)(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/14/1/b) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [16(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/16/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-f533db78bb70445843a68483a06141c2]: Textual amendment: [Reg. 14(1A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/14/1A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [16(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/16/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-5b53b6f798683dc69fd4d11a7d5483a0]: Textual amendment: Words in [reg. 14(3)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/14/3/a) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [16(c)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/16/c/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-d500dee8a82204ac22f953c4fd3b9afd]: Textual amendment: [Reg. 14(3)(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/14/3/b) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [16(c)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/16/c/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-382bfca2fa674a073ca3fe6ba5477f8c]: Textual amendment: [Reg. 14(4)-(8)](https://www.legislation.gov.uk/ssi/2013/62/regulation/14/4) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [16(d)](https://www.legislation.gov.uk/ssi/2026/277/regulation/16/d) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-03b1383ca5b9ffa135ea3e66e0c67f26]: Commencement: [Reg. 15](https://www.legislation.gov.uk/ssi/2013/62/regulation/15) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-8df628a056219a0a9a9e915f1c999b72]: Textual amendment: Words in [reg. 15(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-0124243ef6789358fbbe906a89f04fe0]: Textual amendment: Word in [reg. 15(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-1fac97aaa80987f178c25aecf787d642]: Textual amendment: Word in [reg. 15(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(b)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/b/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-c0121e8bc59f5fe71da94fe53f279c0b]: Textual amendment: Words in [reg. 15(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(b)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/b/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-aaf9a0f43f53e6c502bec090ff6ca73a]: Textual amendment: Words in [reg. 15(2)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/2/c) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(c)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/c)
 
+[^c-35c70550d2402ad96d570c91986e65ad]: Textual amendment: Word in [reg. 15(3)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/3) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(c)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/c/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-cb8632544b822224a11be887597a9983]: Textual amendment: Words in [reg. 15(3)](https://www.legislation.gov.uk/ssi/2013/62/regulation/15/3) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [17(c)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/17/c/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-ab009f1ac9e8417714f2a9c4000a7f73]: Textual amendment: [Reg. 15A](https://www.legislation.gov.uk/ssi/2013/62/regulation/15A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [18](https://www.legislation.gov.uk/ssi/2026/277/regulation/18) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-bc57b519e2b1a744a0008e9649492e5d]: Commencement: [Reg. 16](https://www.legislation.gov.uk/ssi/2013/62/regulation/16) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-a0e1e821e36cb7ee63ec8a566b02971e]: Textual amendment: Word in [reg. 16(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-5e9de43b582e2f05e97d1a60028de6d5]: Textual amendment: Words in [reg. 16(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-498961f8ad20a8c602d0fc5d1cdc9952]: Textual amendment: [Reg. 16(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-edbdf3d293a516f6377a48b8efceaebc]: Textual amendment: Words in [reg. 16(3)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/3/c) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(c)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/c/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-891a4081ff488933ac0e27aa998e5667]: Textual amendment: Word in [reg. 16(3)(d)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/3/d) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(c)(ii)(aa)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/c/ii/aa) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7bf71814fa196658f88b7e3238f0e598]: Textual amendment: Word in [reg. 16(3)(d)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/3/d) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(c)(ii)(bb)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/c/ii/bb) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-235e8d72ef4f83ae8a037759cfda05ee]: Textual amendment: Words in [reg. 16(3)(d)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/3/d) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(c)(ii)(cc)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/c/ii/cc) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-8bc8f5554e70b73aa46801741e9b4574]: Textual amendment: [Reg. 16(3)(g)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/3/g) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(6)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/6) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-c83794925d69f4c13ec424cfcbf1d976]: Textual amendment: Word in [reg. 16(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(d)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/d/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-be2b69fdba012f359dc2f214064b3d0c]: Textual amendment: Word in [reg. 16(4)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/4/a) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(d)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/d/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-4c1c8b5737f5e5ea8d7318d4859ada27]: Textual amendment: [Reg. 16(4)(aa)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/4/aa) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(d)(iii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/d/iii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-c544824814aab6def3b2abb90c0564a5]: Textual amendment: [Reg. 16(4A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/4A)[(4B)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/4B) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(e)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/e) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7fb1118c2ee2f07bf1d26ccfcd99f7b0]: Textual amendment: Word in [reg. 16(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/5) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(f)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/f/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-81893f948a1fac4b2f9340001550adf7]: Textual amendment: Words in [reg. 16(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/5) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(f)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/f/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-a50aa77bca60b871b0b26024e9d88dd6]: Textual amendment: Word in [reg. 16(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/5) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(f)(iii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/f/iii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-e8b6028ecde38b59fa5d235ae16a3fff]: Textual amendment: [Reg. 16(5A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/5A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(g)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/g) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-0dba9894f1e994b08c2b450434997e0c]: Textual amendment: Word in [reg. 16(8)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/8) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(h)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/h) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-2caef1b38efcff9f26edb1972aa731b2]: Textual amendment: Word in [reg. 16(9)](https://www.legislation.gov.uk/ssi/2013/62/regulation/16/9) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [19(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/19/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-965e53567158d338811f5e4dc1351ec4]: Commencement: [Reg. 17](https://www.legislation.gov.uk/ssi/2013/62/regulation/17) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-93388110c33afc5956a6ef591c07ec9a]: Textual amendment: Words in [reg. 17(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-f74fd59f8ee8ff5f2979c48110ff8d37]: Textual amendment: Words in [reg. 17(1)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/a) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-8a095f5fd93bd4c7b65cb6e359b75d0b]: Textual amendment: Word in [reg. 17(1)(a)(i)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/a/i) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(iii)(aa)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/iii/aa) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-eae93520413e1f92513f2d5eb3f36dc6]: Textual amendment: Words in [reg. 17(1)(a)(i)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/a/i) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(iii)(bb)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/iii/bb) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7013d4609e4cdda6a96d8aa462bf2b3c]: Textual amendment: Words in [reg. 17(1)(b)(i)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/b/i) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(iv)(aa)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/iv/aa) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-b3bcc53311338199bdcb77bf50ff8496]: Textual amendment: Words in [reg. 17(1)(b)(i)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/b/i) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(iv)(bb)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/iv/bb) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-249ff9094967c4ee652e8e62c9bd5336]: Textual amendment: Words in [reg. 17(1)(b)(ii)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/1/b/ii) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(a)(v)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/a/v) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-209566c4c614630d7b9041d591e83f5c]: Textual amendment: Words in [reg. 17(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/2) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(b)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/b/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-ae5987601537999b7820a1e46782fcef]: Textual amendment: Words in [reg. 17(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/2) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(b)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/b/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-50f68c533d6128b075bb80c84fe61b2c]: Textual amendment: [Reg. 17(3)-(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/17/3) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [20(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/20/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-523c816856d3a8d6bc8db7692557b567]: Textual amendment: [Reg. 17A](https://www.legislation.gov.uk/ssi/2013/62/regulation/17A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [21](https://www.legislation.gov.uk/ssi/2026/277/regulation/21) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-fc5bfb6a89460e64817e2d39e3e92fc5]: Commencement: [Reg. 18](https://www.legislation.gov.uk/ssi/2013/62/regulation/18) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-4fd47ed1a722787e492dd00d0263eb54]: Textual amendment: [Reg. 18](https://www.legislation.gov.uk/ssi/2013/62/regulation/18) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [22](https://www.legislation.gov.uk/ssi/2026/277/regulation/22) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-da84d5161c32060230aa5f9de5a9b2df]: Textual amendment: [Regs. 18A](https://www.legislation.gov.uk/ssi/2013/62/regulation/18A), [18B](https://www.legislation.gov.uk/ssi/2013/62/regulation/18B) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [23](https://www.legislation.gov.uk/ssi/2026/277/regulation/23) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-06968990888588927503d36977e33626]: Commencement: [Reg. 19](https://www.legislation.gov.uk/ssi/2013/62/regulation/19) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-03b2dbe519e23b2cd767309e41766f51]: Textual amendment: [Reg. 19(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/19/2)[(2A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/19/2A) substituted for [reg. 19(2)](https://www.legislation.gov.uk/ssi/2013/62/regulation/19/2) (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [24(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/24/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-cedb44d505aacc827ab88275275ba45a]: Textual amendment: [Reg. 19(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/19/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [24(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/24/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-0c52cc2663e76e7736494c9e37ef593c]: Textual amendment: Words in [reg. 19(6)(d)](https://www.legislation.gov.uk/ssi/2013/62/regulation/19/6/d) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [24(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/24/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-1cf89ceb8b20f6686cb144e5bfe49ec7]: Commencement: [Reg. 20](https://www.legislation.gov.uk/ssi/2013/62/regulation/20) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-a640fd711b0e891bfaddc81051c9d886]: Textual amendment: Words in [reg. 20(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/20/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [25(a)](https://www.legislation.gov.uk/ssi/2026/277/regulation/25/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-59e6e56b7000cf459ed761d9411d298d]: Textual amendment: Words in [reg. 20(1)](https://www.legislation.gov.uk/ssi/2013/62/regulation/20/1) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [25(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/25/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-13bed0a6253955baec2baf962e510704]: Textual amendment: Words in [reg. 20(3)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/20/3/a) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(7)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/7) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
 [^c-816c3cdc62e399a75b14b8c5f65c8413]: Commencement: [Reg. 21](https://www.legislation.gov.uk/ssi/2013/62/regulation/21) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
+[^c-b4588539582ec60646c9dedcebb69d7a]: Textual amendment: [Reg. 21](https://www.legislation.gov.uk/ssi/2013/62/regulation/21) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [26](https://www.legislation.gov.uk/ssi/2026/277/regulation/26) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-524d799237c6bd83ffd1fca79255ded3]: Commencement: [Reg. 22](https://www.legislation.gov.uk/ssi/2013/62/regulation/22) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-560f5a76c7de5b8302d079511ee649d2]: Textual amendment: Word in [reg. 22(1)(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/22/1/b) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [27(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/27/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-79c397c3b9d4a5c01b0ad9a876a42a9f]: Textual amendment: Word in [reg. 22(1)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/22/1/c) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [27(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/27/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-4260eaee4824e0f3754100f58f2b6446]: Textual amendment: Words in [reg. 22(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/22/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [27(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/27/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-b671aa3ce8965217da67194da66598be]: Textual amendment: Words in [reg. 22(4)(c)](https://www.legislation.gov.uk/ssi/2013/62/regulation/22/4/c) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(d)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/d)
 
@@ -1151,13 +1929,17 @@ Part 6 and Schedule 2 contain a revocation and savings and transitional provisio
 
 [^c-28b93c35ce54b0228407d5d604843403]: Textual amendment: [Reg. 23(2)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/2/a)[(b)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/2/b) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(a)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/a) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-9d42d3b24cf339a6519c4cf387a4d581]: Textual amendment: [Reg. 23(3)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/3/a) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [28(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/regulation/28/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-9adf0e12fc74357b97b7ca39909b5e13]: Textual amendment: Word in [reg. 23(3)(d)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/3/d) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [28(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/regulation/28/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-4285a8cbd1ee195b4b672fa912716a42]: Textual amendment: Words in [reg. 23(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/4) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(b)(i)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/b/i) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
 [^c-c8535c48147693606bc458a9de42c519]: Textual amendment: Word in [reg. 23(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/4) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(b)(ii)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/b/ii) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
-[^c-951ee1ab89c9a5027b966ac9832f11d3]: Textual amendment: Words in [reg. 23(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/5) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(b)(i)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/b/i) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
+[^c-e83b3f892ea77ed897175823b563831f]: Textual amendment: Words in [reg. 23(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [28(b)](https://www.legislation.gov.uk/ssi/2026/277/regulation/28/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
-[^c-7c85567edbe11b19b508e618d5e320fb]: Textual amendment: Word in [reg. 23(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/5) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(b)(ii)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/b/ii) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
+[^c-48ee00deb033e553bca86d9b7c784830]: Textual amendment: [Reg. 23(5)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/5) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [28(c)](https://www.legislation.gov.uk/ssi/2026/277/regulation/28/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-d39e6ea818ba202abe45c4cc1d2ed130]: Textual amendment: Word in [reg. 23(6)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/6) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(c)(i)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/c/i) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
@@ -1165,31 +1947,19 @@ Part 6 and Schedule 2 contain a revocation and savings and transitional provisio
 
 [^c-0ba17e0a2adc836887e26b2406030b6e]: Textual amendment: Word in [reg. 23(6)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/6) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(8)(c)(iii)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/8/c/iii) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
 
+[^c-e219d006a9e486102d5a56e1ca278b18]: Textual amendment: [Reg. 23(7)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/7)[(8)](https://www.legislation.gov.uk/ssi/2013/62/regulation/23/8) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [28(d)](https://www.legislation.gov.uk/ssi/2026/277/regulation/28/d) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-6abb68aa05bcd4034c38620d80860a36]: Commencement: [Reg. 24](https://www.legislation.gov.uk/ssi/2013/62/regulation/24) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+
+[^c-7187aeec9fd2e8fb46c4a891bc87d33b]: Textual amendment: [Reg. 24](https://www.legislation.gov.uk/ssi/2013/62/regulation/24) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [29](https://www.legislation.gov.uk/ssi/2026/277/regulation/29) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-f6872112829d6e1f6521c1b6f52566f7]: Textual amendment: [Pt. 3A](https://www.legislation.gov.uk/ssi/2013/62/part/3A) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [30](https://www.legislation.gov.uk/ssi/2026/277/regulation/30) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-7758c505e211e493c6a99c1ff2685685]: Textual amendment: [Pt. 4](https://www.legislation.gov.uk/ssi/2013/62/part/4) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [31](https://www.legislation.gov.uk/ssi/2026/277/regulation/31) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-e70ff032ae9581700d39b2ad4e498829]: Commencement: [Reg. 25](https://www.legislation.gov.uk/ssi/2013/62/regulation/25) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 
-[^c-8bfc5042a057cd2e117176b3a97f0930]: Textual amendment: Word in [reg. 25(4)](https://www.legislation.gov.uk/ssi/2013/62/regulation/25/4) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(9)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/9) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
-
-[^c-86f93dcfc993ab942e2806846b89b45c]: Commencement: [Reg. 26](https://www.legislation.gov.uk/ssi/2013/62/regulation/26) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
-
-[^c-4c925161acc60807743d7e33c44adeb9]: Textual amendment: [Reg. 26(6)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/6) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(10)(a)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/10/a) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
-
-[^c-c2cc359af424dc9a093a8d46bc447307]: Textual amendment: Words in [reg. 26(7)(a)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/7/a) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(10)(b)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/10/b) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
-
-[^c-70dc13a23f0f5b064daae9f043e4842d]: Textual amendment: Words in [reg. 26(8)(e)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/8/e) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(e)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/e)
-
-[^c-1d37a9fe31d94be9a83282ce4dee5fbc]: Textual amendment: Words in [reg. 26(9)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/9) substituted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(10)(c)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/10/c) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
-
-[^c-1f3b76d5688a1e40518f11dd6530ace8]: Textual amendment: [Reg. 26(9A)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/9A) inserted (1.4.2014) by [The Police Service of Scotland (Conduct) Regulations 2014 (S.S.I. 2014/68)](https://www.legislation.gov.uk/ssi/2014/68), [reg. 1](https://www.legislation.gov.uk/ssi/2014/68/regulation/1), [sch. 2 para. 1(10)(d)](https://www.legislation.gov.uk/ssi/2014/68/schedule/2/paragraph/1/10/d) (with [reg. 3](https://www.legislation.gov.uk/ssi/2014/68/regulation/3))
-
-[^c-abbd62eb751f3260a4b3986025764ee0]: Textual amendment: Words in [reg. 26(10)](https://www.legislation.gov.uk/ssi/2013/62/regulation/26/10) substituted (29.12.2025) by [The First-tier Tribunal for Scotland (Transfer of Functions and Members of the Police Appeals Tribunal) Regulations 2025 (S.S.I. 2025/378)](https://www.legislation.gov.uk/ssi/2025/378), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2025/378/regulation/1/1), [sch. 2 para. 2](https://www.legislation.gov.uk/ssi/2025/378/schedule/2/paragraph/2) (with [sch. 1](https://www.legislation.gov.uk/ssi/2025/378/schedule/1))
-
-[^c-fc21c7761e032273c22dd9c461766a63]: Commencement: [Reg. 27](https://www.legislation.gov.uk/ssi/2013/62/regulation/27) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
-
-[^c-bd7512dcbd1028e2ab25a3e61bcf6ef2]: Textual amendment: Words in [reg. 27(2)(b)(iv)](https://www.legislation.gov.uk/ssi/2013/62/regulation/27/2/b/iv) substituted (1.3.2021) by [The Police Service of Scotland (Miscellaneous Amendments) Regulations 2020 (S.S.I. 2020/453)](https://www.legislation.gov.uk/ssi/2020/453), [regs. 1](https://www.legislation.gov.uk/ssi/2020/453/regulation/1), [11(2)(f)](https://www.legislation.gov.uk/ssi/2020/453/regulation/11/2/f)
-
-[^c-890abae38792e9605856dd694dfea4bb]: Commencement: [Reg. 28](https://www.legislation.gov.uk/ssi/2013/62/regulation/28) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
+[^c-b3e63c6a281d299a0e07c5f53b60b202]: Textual amendment: [Reg. 28](https://www.legislation.gov.uk/ssi/2013/62/regulation/28) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [regs. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [32](https://www.legislation.gov.uk/ssi/2026/277/regulation/32) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-01111149ba8670daec3741fbfebac006]: Commencement: [Reg. 29](https://www.legislation.gov.uk/ssi/2013/62/regulation/29) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/62/regulation/1)
 

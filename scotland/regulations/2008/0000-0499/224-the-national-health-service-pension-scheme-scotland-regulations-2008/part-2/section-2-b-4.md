@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.4
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.B.4
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.B.4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.4
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.B.4. Joining the scheme[^c-2997da0ff7a3a8d9ffc12bf2a44f1c83]
+## 2.B.4. Joining the scheme[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A person entering employment with an employing authority in which the person is eligible to be an active member of the scheme becomes such a member, unless regulation 2.B.5(4) applies.
+**No longer in force.**
 
-(2) A person who is eligible to be such a member by virtue of falling within regulation 2.B.1(3)(b) may opt to become such a member by giving notice in writing to the employing authority.
-
-(3) A person who whilst an active member in any employment has exercised the option to opt out of the scheme under regulation 2.B.5(1) and is eligible to be an active member–
-
-- (a) in that employment; or
-- (b) in a later employment to which paragraph (1) does not apply because of regulation 2.B.5(5),
-
-may opt to become an active member in the employment in which the member is eligible to be such a member by giving notice in writing to the employing authority in such form as the Scottish Ministers require.
-
-(4) A notice under paragraph (3) takes effect–
-
-- (a) from the beginning of the first pay period to begin after the notice is received by the employing authority; or
-- (b) if the notice specifies a date that is the first day of a later pay period, from that date.
-
-(5) A notice under paragraph (3) may not be given by a person who is absent from work for any reason.
-
-(6) Paragraph (1) is subject to regulation 2.B.5(5).
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-2997da0ff7a3a8d9ffc12bf2a44f1c83]: Commencement: Reg. 2.B.4 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section R1
 act: Building Regulations (Northern Ireland) 2000
 section: R1
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/R1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section R1
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## R1. Application and interpretation
+## R1. Application and interpretation[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Subject to paragraphs (2) and (3) this Part shall apply to any building or part of a building.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) This Part shall not apply to—
+## Annotations
 
-- (a) any garage or outbuilding associated with a dwelling;
-- (b) any part of a building which is used solely to enable the building or any service or fitting in the building to be inspected, maintained or repaired; and
-- (c) the alteration or extension of an existing dwelling to which this Part did not apply when the dwelling was erected other than where the alteration or extension affects a facility suitable for use by disabled people, in the existing building.
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-(3) The requirements of regulation R4 shall not apply to a dwelling.
-
-(4) In this Part—
-
-- disabled people means people who have—
-  - (a) an impairment which limits their ability to walk or which requires them to use a wheelchair for mobility; or
-  - (b) impaired hearing or sight;
-- dwelling means a house, flat, maisonette and any purpose built student living accommodation which is comprised of self-contained units of accommodation;
-- entrance storey in a dwelling means the storey which contains the principal entrance for the dwelling;
-- principal entrance in relation to a dwelling means the entrance a visitor (not familiar with the dwelling) will normally expect to use to enter it;
-- principal storey in a dwelling means the storey nearest to the entrance storey which contains a habitable room, or if there are two such storeys equally near, either such storey;
-- sanitary accommodation has the meaning assigned to it by regulation P1; and
-- sanitary convenience means a water closet and a wash-hand basin.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

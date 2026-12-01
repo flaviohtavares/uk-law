@@ -51,12 +51,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Serious Crime Act 2015](../../uk-parliament/acts/public/2015/9-serious-crime-act-2015/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Crime and Punishment (Scotland) Act 1997](../../uk-parliament/acts/public/1997/48-crime-and-punishment-scotland-act-1997/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Criminal Justice (Scotland) Act 2016](../../scotland/acts/2016/1-criminal-justice-scotland-act-2016/README.md) *(changes pending)* — 6 regulations on this topic made under it
+- [Sentencing Act 2026](../../uk-parliament/acts/public/2026/2-sentencing-act-2026/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Administration of Justice (Miscellaneous Provisions) Act 1933](../../uk-parliament/acts/public/geo5-23-24/36-administration-of-justice-miscellaneous-provisions-act-1933.md) — 5 regulations on this topic made under it
 - [Air Weapons and Licensing (Scotland) Act 2015](../../scotland/acts/2015/10-air-weapons-and-licensing-scotland-act-2015/README.md) — 5 regulations on this topic made under it
 - [Bail Act 1976](../../uk-parliament/acts/public/1976/63-bail-act-1976/README.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Police, Public Order and Criminal Justice (Scotland) Act 2006](../../scotland/acts/2006/10-police-public-order-and-criminal-justice-scotland-act-2006/README.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Prisoners and Criminal Proceedings (Scotland) Act 1993](../../uk-parliament/acts/public/1993/9-prisoners-and-criminal-proceedings-scotland-act-1993/README.md) *(changes pending)* — 5 regulations on this topic made under it
-- [Sentencing Act 2026](../../uk-parliament/acts/public/2026/2-sentencing-act-2026/README.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Corporate Manslaughter and Corporate Homicide Act 2007](../../uk-parliament/acts/public/2007/19-corporate-manslaughter-and-corporate-homicide-act-2007.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Criminal Appeal Act 1995](../../uk-parliament/acts/public/1995/35-criminal-appeal-act-1995.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Criminal Justice Act 1982](../../uk-parliament/acts/public/1982/48-criminal-justice-act-1982/README.md) *(changes pending)* — 4 regulations on this topic made under it
@@ -75,11 +75,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1269 in force, by year:
+1270 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 27 |
+| [2026](2026.md) | 28 |
 | [2025](2025.md) | 24 |
 | [2024](2024.md) | 20 |
 | [2023](2023.md) | 22 |

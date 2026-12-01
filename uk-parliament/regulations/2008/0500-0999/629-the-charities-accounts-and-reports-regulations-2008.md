@@ -3,16 +3,16 @@ title: The Charities (Accounts and Reports) Regulations 2008
 id: uksi/2008/629
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-03-06'
-text_date: '2008-04-01'
+text_date: '2024-08-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/629
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/629/pdfs/uksiem_20080629_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/629/pdfs/uksi_20080629_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/629/data.pdf
-pending_changes: 11
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Charities (Accounts and Reports) Regulations 2008
 
-> **Warning: changes not yet applied to this text (11).** Text as at 2008-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2008/629
+> Text as at 2024-08-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -90,15 +90,23 @@ These Regulations may be cited as the Charities (Accounts and Reports) Regulatio
 - “restricted fund” means any fund of a charity other than an unrestricted fund;
 - “the SORP” means the Statement of Recommended Practice for Accounting and Reporting by Charities, issued by the Commission on 4th March 2005[^f00008];
 - **“**special case charity” means—
-  - (a) a charity which is a registered social landlord within the meaning of the Housing Act 1996[^f00009] and whose registration has been the subject of a notice under section 3(3)(a) of that Act;
+  - (a) a charity which is—[^c-0501f95f5033f09e4ffce644cc789d53]
+    - (i) a registered social landlord within the meaning of the Housing Act 1996 and whose registration has been the subject of a notice under section 3(3)(a) of that Act (Welsh registered social landlord);
+    - (ii) a non-profit registered provider of social housing by virtue of section 278 of the Housing and Regeneration Act 2008 and whose registration as social landlord was the subject of a notice under section 3(3)(a) of the Housing Act 1996 (English registered provider of social housing which was a registered social landlord); or
+    - (iii) a non-profit registered provider of social housing and whose registration as a provider of social housing has been the subject of a notice under section 120(1)(a) of the Housing and Regeneration Act 2008 (English registered provider of social housing);
   - (b) a charity which has during the financial year in question—
-    - (i) conducted an institution in relation to which a designation made, or having effect as if made, under section 129 of the Education Reform Act 1988[^f00010] has effect;
-    - (ii) received financial support from funds administered by a higher education funding council within the meaning of the Further and Higher Education Act 1992[^f00011] in respect of expenditure incurred or to be incurred by the charity in connection with that institution; and
-    - (iii) incurred no expenditure for charitable purposes other than the purposes of that institution or any other such institution; and
+    - (i) conducted an institution in relation to which a designation made, or having effect as if made, under section 129 of the Education Reform Act 1988[^f00010] has effect or, in relation to an English higher education provider within the meaning of section 83(1) of the Higher Education and Research Act 2017, had effect on 31st July 2019[^c-476339e830c17e26d7559627f284c448];
+    - (ii) received financial support from the Office for Students, or[^c-12590682a54f1dfc34af20445e07ddf0] funds administered by the Commission for Tertiary Education and Research[^c-9808650d2e361663da22643ec6bfeec5] in respect of expenditure incurred or to be incurred by the charity in connection with that institution; and
+    - (iii) incurred no expenditure for charitable purposes other than the purposes of that institution or any other such institution; [^c-a88fa6cdcd17427479596813d86f4c2e]...
+  - (c) a charity which is a college or hall in the University of Cambridge;[^c-519e3b2472a7653079aca82c5a5e3d40]
+  - (d) a charity which was an exempt charity by virtue of an Order in Council made under paragraph (c) of Schedule 2 to the 1993 Act but ceased to be so when that Order was amended or revoked by the Charities Act 2006 (Changes in Exempt Charities) Order 2009;
+  - (e) a charity which is a Welsh higher education corporation;
 - “subsidiary undertaking” has the meaning given by paragraph 1 of Schedule 5A to the 1993 Act;
 - “trustee for a charity” means a person other than the charity itself (“A”) or a charity trustee of A who holds title to property belonging to A and includes a custodian trustee and a nominee;
 - “unrestricted fund” means a fund which is to be used, or applied, in any way determined by the charity trustees of a charity for the furtherance of the objects of the charity;
 - “Welsh National Health Service Charity” has the meaning given by section 43B(4) of the 1993 Act.
+
+(1A)[^c-eaea90ad36575f932518d4b35b5b679e] For the purposes of these Regulations, a higher education corporation is a “Welsh higher education corporation” if the activities of the institution conducted by that corporation are carried on, or principally carried on, in Wales.
 
 (2) Subject to paragraph (3), in these Regulations, “common investment fund” means a common investment fund established by a scheme under section 22 of the 1960 Act or section 24 of the 1993 Act.
 
@@ -429,10 +437,10 @@ the interest of the parent charity or subsidiary undertaking in that associated 
 
 (9) In this regulation**—**
 
-- (a) “applicable accounting principles” means, in relation to a parent charity that is required to prepare group accounts, the methods and principles set out in—
-  - (i) the financial reporting standards and statements of standard accounting practice issued by the body known as The Accounting Standards Board[^f00012] (“the Board”) that are relevant to the preparation of those accounts by that parent charity;
-  - (ii) any abstract issued by the committee of the Board known as the Urgent Issues Task Force which is relevant to the preparation of those accounts by that parent charity; and
-  - (iii) any statement of recommended practice (including the SORP) issued by a body recognised by the Board for the purpose of issuing guidance on the standards in paragraph (i) relevant to the preparation of those accounts by that parent charity.
+- (a)[^c-e24ce6f19976f308b051e48a9139bd2e] “**applicable accounting principles**” means, in relation to a parent charity that is required to prepare group accounts, the methods and principles set out in—
+  - (i) he financial reporting standards and statements of standard accounting practice issued by the Financial Reporting Council Limited (“**the Council**”);
+  - (ii) any abstract issued by the Council which is relevant to the preparation of those accounts by that parent charity; and
+  - (iii) any statement of recommended practice (including the SORP) issued by a body recognised by the Council for the purpose of issuing guidance on the standards in paragraph (i) relevant to the preparation of those accounts by that parent charity.
 - (b) “parent financial year” means the financial year of the parent charity in respect of which the group accounts are prepared;
 - (c) “relevant subsidiary undertaking” means a subsidiary undertaking of the parent charity which is not excluded under regulation 19 from the group accounts required to be prepared for the parent financial year.
 
@@ -448,11 +456,11 @@ the interest of the parent charity or subsidiary undertaking in that associated 
 
 ### CHAPTER 3 — EXCEPTIONS TO THE REQUIREMENT TO PREPARE GROUP ACCOUNTS
 
-#### 18. Exceptions relating to requirement to prepare group accounts[^c-f4b46359ca860560d9772d2ea0888d3f]
+#### 18. Exceptions relating to requirement to prepare group accounts[^c-bba8b7853e44a10eb0ad958f20a949b0]
 
-The sum specified for the purposes of paragraph 4(2) of Schedule 5A to the 1993 Act is £500,000.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**19.**[^c-e2aefda19c7eee9ad6fd2be4a662556a] (1) The circumstances in which a subsidiary undertaking may be excluded from group accounts required to be prepared under paragraph 3(2) of Schedule 5A to the 1993 Act are—
+**19.**[^c-e2aefda19c7eee9ad6fd2be4a662556a][^c-f4b46359ca860560d9772d2ea0888d3f] (1) The circumstances in which a subsidiary undertaking may be excluded from group accounts required to be prepared under paragraph 3(2) of Schedule 5A to the 1993 Act are—
 
 - (a) subject to paragraph (2), where the inclusion of the subsidiary undertaking is not material for the purposes of giving a true and fair view;
 - (b) severe long term restrictions substantially hinder the exercise of the rights of the parent charity over the assets or management of the undertaking;
@@ -476,13 +484,13 @@ The duties of an auditor carrying out an audit of the accounts of a charity are�
 - (b) in the case of an audit carried out under section 43A of the 1993 Act, specified in regulation 27;
 - (c) in the case of an audit carried out under section 43B of the 1993 Act, specified in regulation 28.
 
-**21.**[^c-5c408eb3088e435a8fe34d1d47439d37] The duties of an auditor carrying out an audit of the group accounts of a parent charity under paragraph 6 of Schedule 5A to the 1993 Act, specified in regulation 30.
+**21.**[^c-5c408eb3088e435a8fe34d1d47439d37][^c-d48972cc29ddecd5f5fe2efbffaf531e] The duties of an auditor carrying out an audit of the group accounts of a parent charity under paragraph 6 of Schedule 5A to the 1993 Act, specified in regulation 30.
 
 #### 22. Duties of examiners: general[^c-f4da6d60913937b6352e6c72482a776f]
 
 The duties of an independent examiner with respect to the making of a report in respect of an examination carried out by him under section 43 of the 1993 Act are specified in regulation 31.
 
-**23.**[^c-10168ef1edf0096245797efca42ba08c] The duties of an examiner with respect to the making of a report in respect of an examination carried out by him under section 43A or 43B are specified in regulation 32.
+**23.**[^c-10168ef1edf0096245797efca42ba08c][^c-f4da6d60913937b6352e6c72482a776f] The duties of an examiner with respect to the making of a report in respect of an examination carried out by him under section 43A or 43B are specified in regulation 32.
 
 ### CHAPTER 2 — AUDIT OF INDIVIDUAL CHARITY ACCOUNTS
 
@@ -640,9 +648,9 @@ regulation 26 applies to the Auditor General for Wales with the modifications sp
 
 ### CHAPTER 3 — AUDIT OF GROUP ACCOUNTS
 
-#### 29. Audit of accounts of larger groups[^c-ba94d13d66ea55f37c4ef76449ae729f]
+#### 29. Audit of accounts of larger groups[^c-03cec21462ccaa21f449d6633442255b]
 
-The sum prescribed as the relevant income threshold for the purpose of paragraph 6(1)(a) of Schedule 5A to the 1993 Act is £500,000.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 #### 30. Duties of auditors carrying out an audit of group accounts under paragraph 6 of Schedule 5A to the Charities Act 1993[^c-50ff782a69e55835a60dbe049aeed811]
 
@@ -1497,11 +1505,21 @@ A full regulatory impact assessment of the effect that these Regulations will ha
 
 [^f00008]: Footnote: Copies of the SORP can be obtained from the Charity Commission’s website: http://www.charitycommission.gov.uk/investigations/sorp/sorp05docs.asp. Printed copies can be obtained from CCH on 0870 777 2906 or customerservices@cch.co.uk (quoting product code CCSORP) or via the CCH website: http://www.cch.co.uk . There may be a charge for obtaining printed copies of the SORP.
 
-[^f00009]: Footnote: [1996 c. 52](https://www.legislation.gov.uk/ukpga/1996/52). Eligibility for registration as a social landlord is determined in accordance with section 2 of that Act. Section 3(3)(a) of the 1996 Act was amended by the Charities Act [2006 (c.50)](https://www.legislation.gov.uk/ukpga/2006/50), Schedule 8, paragraph 184. There are other amendments to the 1996 Act not relevant for the purposes of these Regulations.
+[^c-0501f95f5033f09e4ffce644cc789d53]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/2008/629/regulation/2) substituted (1.4.2010) by [The Housing and Regeneration Act 2008 (Consequential Provisions) (No. 2) Order 2010 (S.I. 2010/671)](https://www.legislation.gov.uk/uksi/2010/671), [art. 1(2)](https://www.legislation.gov.uk/uksi/2010/671/article/1/2), [Sch. 1 para. 69](https://www.legislation.gov.uk/uksi/2010/671/schedule/1/paragraph/69) (with [Sch. 2](https://www.legislation.gov.uk/uksi/2010/671/schedule/2)); [S.I. 2010/862](https://www.legislation.gov.uk/uksi/2010/862), [art. 2](https://www.legislation.gov.uk/uksi/2010/862/article/2)
 
 [^f00010]: Footnote: [1988 c. 40](https://www.legislation.gov.uk/ukpga/1988/40). Section 129 of the 1988 Act was amended by section 72(1) of the Further and Higher Education Act [1992 (c. 13)](https://www.legislation.gov.uk/ukpga/1992/13).
 
-[^f00011]: Footnote: [1992 c. 13](https://www.legislation.gov.uk/ukpga/1992/13).
+[^c-476339e830c17e26d7559627f284c448]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1) inserted (1.8.2019) by [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [30(a)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/30/a)
+
+[^c-12590682a54f1dfc34af20445e07ddf0]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1) inserted (1.8.2019) by [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [30(b)(i)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/30/b/i)
+
+[^c-9808650d2e361663da22643ec6bfeec5]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1) substituted (1.8.2024) by [The Tertiary Education and Research (Wales) Act 2022 (Consequential Amendments) (No. 2) Order 2024 (S.I. 2024/670)](https://www.legislation.gov.uk/uksi/2024/670), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/670/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/670/article/2); [S.I. 2024/806](https://www.legislation.gov.uk/uksi/2024/806), [art. 2(b)](https://www.legislation.gov.uk/uksi/2024/806/article/2/b) (with [art. 28](https://www.legislation.gov.uk/uksi/2024/806/article/28))
+
+[^c-a88fa6cdcd17427479596813d86f4c2e]: Textual amendment: Word in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1) omitted (1.6.2010) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2010 (S.I. 2010/500)](https://www.legislation.gov.uk/uksi/2010/500), [art. 1](https://www.legislation.gov.uk/uksi/2010/500/article/1), [Sch. 1 para. 10(2)(a)](https://www.legislation.gov.uk/uksi/2010/500/schedule/1/paragraph/10/2/a) (with [Sch. 2](https://www.legislation.gov.uk/uksi/2010/500/schedule/2)); S.I. 2010/503, art. 2, Sch. 1
+
+[^c-519e3b2472a7653079aca82c5a5e3d40]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1) inserted (1.6.2010) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2010 (S.I. 2010/500)](https://www.legislation.gov.uk/uksi/2010/500), [art. 1](https://www.legislation.gov.uk/uksi/2010/500/article/1), [Sch. 1 para. 10(2)(b)](https://www.legislation.gov.uk/uksi/2010/500/schedule/1/paragraph/10/2/b) (with [Sch. 2](https://www.legislation.gov.uk/uksi/2010/500/schedule/2)); S.I. 2010/503, art. 2, Sch. 1
+
+[^c-eaea90ad36575f932518d4b35b5b679e]: Textual amendment: [Reg. 2(1A)](https://www.legislation.gov.uk/uksi/2008/629/regulation/2/1A) inserted (1.6.2010) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2010 (S.I. 2010/500)](https://www.legislation.gov.uk/uksi/2010/500), [art. 1](https://www.legislation.gov.uk/uksi/2010/500/article/1), [Sch. 1 para. 10(3)](https://www.legislation.gov.uk/uksi/2010/500/schedule/1/paragraph/10/3) (with [Sch. 2](https://www.legislation.gov.uk/uksi/2010/500/schedule/2)); S.I. 2010/503, art. 2, Sch. 1
 
 [^c-7b423aeb5a79f60f64250152380348d0]: Commencement: Reg. 3 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
@@ -1531,13 +1549,15 @@ A full regulatory impact assessment of the effect that these Regulations will ha
 
 [^c-37f4e6fbd51373746416d2c0185f2d0d]: Commencement: Reg. 16 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
-[^f00012]: Footnote: The Accounting Standards Board was established under the articles of association of The Accounting Standards Board Limited.
+[^c-e24ce6f19976f308b051e48a9139bd2e]: Textual amendment: [Reg. 16(9)(a)](https://www.legislation.gov.uk/uksi/2008/629/regulation/16/9/a) substituted (2.7.2012) by [The Statutory Auditors (Amendment of Companies Act 2006 and Delegation of Functions etc) Order 2012 (S.I. 2012/1741)](https://www.legislation.gov.uk/uksi/2012/1741), [art. 1(2)](https://www.legislation.gov.uk/uksi/2012/1741/article/1/2), [Sch. para. 9](https://www.legislation.gov.uk/uksi/2012/1741/schedule/paragraph/9)
 
 [^c-fda12c6e869458df54e02437a13c9456]: Commencement: Reg. 17 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
-[^c-f4b46359ca860560d9772d2ea0888d3f]: Commencement: Reg. 18 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
+[^c-bba8b7853e44a10eb0ad958f20a949b0]: Textual amendment: [Reg. 18](https://www.legislation.gov.uk/uksi/2008/629/regulation/18) omitted (31.3.2015 with application in accordance with reg. 6 of the amending S.I.) by virtue of [The Charities Act 2011 (Group Accounts) Regulations 2015 (S.I. 2015/322)](https://www.legislation.gov.uk/uksi/2015/322), [regs. 1](https://www.legislation.gov.uk/uksi/2015/322/regulation/1), [3](https://www.legislation.gov.uk/uksi/2015/322/regulation/3)
 
 [^c-e2aefda19c7eee9ad6fd2be4a662556a]: Commencement: Reg. 19 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
+
+[^c-f4b46359ca860560d9772d2ea0888d3f]: Commencement: Reg. 18 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
 [^c-d48972cc29ddecd5f5fe2efbffaf531e]: Commencement: Reg. 20 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
@@ -1557,7 +1577,7 @@ A full regulatory impact assessment of the effect that these Regulations will ha
 
 [^c-387835217331a9792b3a50e76b56772b]: Commencement: Reg. 28 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 
-[^c-ba94d13d66ea55f37c4ef76449ae729f]: Commencement: Reg. 29 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
+[^c-03cec21462ccaa21f449d6633442255b]: Textual amendment: [Reg. 29](https://www.legislation.gov.uk/uksi/2008/629/regulation/29) omitted (31.3.2015 with application in accordance with reg. 6 of the amending S.I.) by virtue of [The Charities Act 2011 (Group Accounts) Regulations 2015 (S.I. 2015/322)](https://www.legislation.gov.uk/uksi/2015/322), [regs. 1](https://www.legislation.gov.uk/uksi/2015/322/regulation/1), [5](https://www.legislation.gov.uk/uksi/2015/322/regulation/5)
 
 [^c-50ff782a69e55835a60dbe049aeed811]: Commencement: Reg. 30 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/uksi/2008/629/regulation/1)
 

@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.13
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.A.13
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.A.13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,18 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.A.13
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.A.13. Exclusions and deductions from pensionable earnings: all practitioners[^c-e9a052d7dd1a29487485d2222be1388e]
+## 3.A.13. Exclusions and deductions from pensionable earnings: all practitioners[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-Any sum that is withheld or otherwise recovered from a practitioner under the National Health Service (Service Committees and Tribunal) (Scotland) Regulations 1992[^f00125] will be excluded or deducted from the practitioner’s pensionable earnings in such manner and to such extent as the Scottish Ministers may approve.
+**No longer in force.**
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-e9a052d7dd1a29487485d2222be1388e]: Commencement: Reg. 3.A.13 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
 
-[^f00125]: Footnote: S.I. [1992/434](https://www.legislation.gov.uk/uksi/1992/434), as amended by S.I. [1994/3038](https://www.legislation.gov.uk/uksi/1994/3038), [1996/938](https://www.legislation.gov.uk/uksi/1996/938) and [2002/3135](https://www.legislation.gov.uk/uksi/2002/3135), [S.S.I. 1999/53](https://www.legislation.gov.uk/ssi/1999/53), [2005/118](https://www.legislation.gov.uk/ssi/2005/118) and [334](https://www.legislation.gov.uk/ssi/2005/334) and [2006/139](https://www.legislation.gov.uk/ssi/2006/139).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

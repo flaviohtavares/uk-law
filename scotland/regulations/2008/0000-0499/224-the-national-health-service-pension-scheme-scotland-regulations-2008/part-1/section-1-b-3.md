@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 1.B.3
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 1.B.3
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/1.B.3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 1.B.3
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 1.B.3. Provision of information for tax purposes[^c-37ededee7170081a6f0f5b9bb48d70d2]
+## 1.B.3. Provision of information for tax purposes[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A person who is entitled to a benefit under these Regulations must give the scheme administrator such information as will enable the scheme administrator to determine–
+**No longer in force.**
 
-- (a) whether a lifetime allowance charge arises on the person becoming entitled to the benefit; and
-- (b) if any such charge arises, the amount of the tax payable.
-
-(2) Paragraph (1) applies whether or not the person intends to rely on having given notice under any of the provisions specified in section 256(1) of the 2004 Act (enhanced lifetime allowance regulations).
-
-(3) If a person applying for a benefit under these Regulations intends to rely on entitlement by virtue of any such notice, in addition to the information mentioned in paragraph (1), the person must give the scheme administrator the reference number issued by the Commissioners for Her Majesty’s Revenue and Customs[^f00007] under the Registered Pension Schemes (Enhanced Lifetime Allowance) Regulations 2006[^f00008] in respect of that entitlement.
-
-(4) The information that a person is required to give under this regulation must be given–
-
-- (a) at the time the person makes a claim for a benefit, or
-- (b) within such period ending after that time as the scheme administrator specifies in writing.
-
-(5) If a person fails to comply with paragraph (4)(b), the scheme administrator may calculate and pay tax due in respect of the lifetime allowance charge on the basis that the whole benefit is chargeable.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-37ededee7170081a6f0f5b9bb48d70d2]: Commencement: Reg. 1.B.3 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
 
-[^f00007]: Footnote: The functions of the Commissioner for Inland Revenue were transferred to the Commissioner for Her Majesty’s Revenue and Customs by the Commissioners for Revenue and Customs Act [2005 (c. 11)](https://www.legislation.gov.uk/ukpga/2005/11), section 5.
-
-[^f00008]: Footnote: S.I. [2006/131](https://www.legislation.gov.uk/uksi/2006/131).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

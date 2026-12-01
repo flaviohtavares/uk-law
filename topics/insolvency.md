@@ -415,7 +415,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Insolvency Practitioners (Amendment) Regulations 2002](../uk-parliament/regulations/2002/2500-2999/2710-the-insolvency-practitioners-amendment-regulations-2002.md) *(as originally made)*
 - [The Insolvent Partnerships (Amendment) (No. 2)Order 2002](../uk-parliament/regulations/2002/2500-2999/2708-the-insolvent-partnerships-amendment-no-2-order-2002.md) *(as originally made)*
 - [The Insolvent Partnerships (Amendment) Order 2002](../uk-parliament/regulations/2002/1000-1499/1308-the-insolvent-partnerships-amendment-order-2002.md) *(as originally made)*
-- [The Occupational and Personal Pension Schemes (Bankruptcy) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/127-the-occupational-and-personal-pension-schemes-bankruptcy-regulations-northern-ir.md) *(changes pending)*
+- [The Occupational and Personal Pension Schemes (Bankruptcy) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/127-the-occupational-and-personal-pension-schemes-bankruptcy-regulations-northern-ir.md)
 - [The Occupational and Personal Pension Schemes (Bankruptcy) Regulations 2002](../uk-parliament/regulations/2002/0000-0499/427-the-occupational-and-personal-pension-schemes-bankruptcy-regulations-2002.md) *(as originally made)*
 
 **2001**

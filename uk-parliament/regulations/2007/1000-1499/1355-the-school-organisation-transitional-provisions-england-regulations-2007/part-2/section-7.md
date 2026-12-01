@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 7
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '7'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 7. Consideration of proposals
+## 7. Consideration of proposals[^c-a11c868effa13ef4cceb01b973ef0b8b]
+
+*Extent: E+W*
 
 (1) Proposals which require consideration under this regulation, other than proposals to which regulation 16 applies, must be considered in the first instance by the relevant authority, or, where regulation 9 applies, by the adjudicator.
 
@@ -61,6 +65,8 @@ summary: ''
 (7) Part 2 of Schedule 1 to these Regulations has effect for specifying the modifications to which this Part of these Regulations are to be subject where proposals published under section 28, 28A, or 31 of SSFA 1998 relate to a school which is proposed to be established in an area other than that of the authority who it is proposed should maintain the school.
 
 ## Annotations
+
+[^c-a11c868effa13ef4cceb01b973ef0b8b]: Commencement: Reg. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
 
 [^f00014]: Footnote: [1990 c.8](https://www.legislation.gov.uk/ukpga/1990/8).
 

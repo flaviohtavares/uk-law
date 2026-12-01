@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.3
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.B.3
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.B.3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,26 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.B.3
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.B.3. Concurrent employments[^c-22a53ff99a7e9cc7aa852026311a7398]
+## 2.B.3. Concurrent employments[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies if for any period a person holds 2 or more employments in respect of which the person is (or apart from this regulation would be) eligible to be an active member of the scheme.
+**No longer in force.**
 
-(2) The person may only be such a member in respect of so many hours or, as the case may be, sessions in each such employment as, in the opinion of the Scottish Ministers, do not, taken together, exceed a comparable whole-time employment not held concurrently with any other employment.
-
-(3) If the person is such a member in respect of 2 or more employments which, in the opinion of the Scottish Ministers, when taken together exceed a comparable whole-time employment not held concurrently with any other employment, the person is not eligible to be an active member in respect of any employment (or part of an employment) which exceeds a comparable whole time employment not held concurrently with any other employment.
-
-(4) For the purposes of paragraphs (2) and (3), 2 or more employments taken together exceed a comparable whole-time employment if the total number of hours or sessions under the employments exceeds the number of hours or sessions that would, in the opinion of the Scottish Ministers, constitute a comparable whole-time employment under which services of the kinds performed in the 2 or more employments were performed.
-
-(5) For the purposes of this regulation an employment is “whole-time” if it is employment for such number of hours or sessions as in the opinion of the Scottish Ministers amounts to whole-time employment in the case of an employment for services of the kind performed in the 2 or more employments.
-
-(6) A person may participate in the scheme in respect of employment as an officer even if he or she also participates in the scheme under Part 3 in respect of concurrent employment as a practitioner.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-22a53ff99a7e9cc7aa852026311a7398]: Commencement: Reg. 2.B.3 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

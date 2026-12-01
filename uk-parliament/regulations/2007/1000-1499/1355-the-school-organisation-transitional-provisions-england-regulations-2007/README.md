@@ -3,15 +3,15 @@ title: The School Organisation (Transitional Provisions) (England) Regulations 2
 id: uksi/2007/1355
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-26'
-text_date: null
-extent: null
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1355/pdfs/uksiem_20071355_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1355/pdfs/uksi_20071355_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1355/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1355/data.pdf
 pending_changes: 40
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1355
 
@@ -46,10 +50,14 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 
 ### PART 1 — General
 
+*Extent: E+W*
+
 - [Section 1 — Citation, commencement and application](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 
 ### PART 2 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published under SSFA 1998 or EA 2005 and undetermined
+
+*Extent: E+W*
 
 - [Section 3 — Undetermined Proposals published under SSFA 1998 and EA 2005: general](part-2/section-3.md)
 - [Section 4 — Objections and comments](part-2/section-4.md)
@@ -71,12 +79,16 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 
 ### PART 3 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published and determined under SSFA 1998 or EA 2005
 
+*Extent: E+W*
+
 - [Section 20 — Requirement to Implement Proposals](part-3/section-20.md)
 - [Section 21 — Modification post determination](part-3/section-21.md)
 - [Section 22 — Revocation of proposals](part-3/section-22.md)
 - [Section 23 — Proposals not falling to be implemented](part-3/section-23.md)
 
 ### PART 4 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published under SSFA 1998 and are undetermined
+
+*Extent: E+W*
 
 - [Section 24 — Undetermined Proposals published under SSFA 1998 Act: general](part-4/section-24.md)
 - [Section 25 — Consideration of proposals published under SSFA 1998: general](part-4/section-25.md)
@@ -98,6 +110,8 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 
 ### PART 5 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published and determined under SSFA 1998
 
+*Extent: E+W*
+
 - [Section 41 — Requirement to Implement Proposals](part-5/section-41.md)
 - [Section 42 — Modification post determination](part-5/section-42.md)
 - [Section 43 — Revocation of proposals (after approval)](part-5/section-43.md)
@@ -110,6 +124,8 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 - [SCHEDULE 3](schedule-3.md)
 - [SCHEDULE 4](schedule-4.md)
 
+*Extent: E+W*
+
 Jim Knight
 
 Minister of State
@@ -117,6 +133,8 @@ Minister of State
 Department for Education and Skills
 
 26th April 2007
+
+*Extent: E+W*
 
 EXPLANATORY NOTE
 

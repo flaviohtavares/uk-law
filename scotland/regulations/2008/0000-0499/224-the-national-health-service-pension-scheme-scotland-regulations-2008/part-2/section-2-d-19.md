@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.D.19
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.D.19
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.D.19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,34 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.D.19
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.D.19. Procedure for election under regulation 2.D.18[^c-6dbb7e4bc205fe506257e3414cc8cdf8]
+## 2.D.19. Procedure for election under regulation 2.D.18[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) An election under regulation 2.D.18 in respect of a member’s pension must be made–
+**No longer in force.**
 
-- (a) at the time when the member claims the pension or, if the member does not become entitled to the pension at that time, when the member does become so entitled; or
-- (b) if the member is in pensionable service after reaching the age of 65, at any time after reaching that age and before reaching the age of 75.
-
-(2) The election must be made by giving notice in writing to the Scottish Ministers.
-
-(3) The notice must be in such form and contain such information as the Scottish Ministers require.
-
-(4) Subject to paragraphs (6) and (7), an election under regulation 2.D.18 takes effect once it has been accepted by the Scottish Ministers.
-
-(5) The election may not be withdrawn, amended or revoked after it has taken effect.
-
-(6) The election does not take effect if–
-
-- (a) the member or the person in whose favour the election was made (“the beneficiary”) dies on or before the day on which the Scottish Ministers accept it; or
-- (b) the Scottish Ministers are not satisfied that at the time when the election is made the member is in good health.
-
-(7) The election is treated as not having taken effect if the beneficiary dies before the member is notified in writing that the Scottish Ministers have accepted the election.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-6dbb7e4bc205fe506257e3414cc8cdf8]: Commencement: Reg. 2.D.19 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

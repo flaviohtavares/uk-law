@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 27
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 27. Consideration and determination of proposals by the local education authority or the adjudicator
+## 27. Consideration and determination of proposals by the local education authority or the adjudicator[^c-4de6cb51525455fe2b4412c2b1fcb7d9]
+
+*Extent: E+W*
 
 (1) Where any proposals have been published by the governing body or a local education authority, the authority may —
 
@@ -39,3 +43,7 @@ summary: ''
 (7) Before modifying and determining any proposal, the adjudicator must consult the relevant governing body and the local education authority (unless they proposed the modification).
 
 (8) Where the proposals are approved by the adjudicator (whether with or without modifications) the approval may be conditional on the occurrence of an event prescribed in regulation 33.
+
+## Annotations
+
+[^c-4de6cb51525455fe2b4412c2b1fcb7d9]: Commencement: Reg. 27 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

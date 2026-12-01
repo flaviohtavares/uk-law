@@ -111,14 +111,9 @@ This Part applies where—
 - (a) in section 83(1)(a)(ii)[^f00073] (scope of Chapter 2), the reference to the date on which P’s pensionable service ends is to be taken as a reference to the date on which P’s pensionable service ends under this scheme; and
 - (b) subsequent references in that Chapter to “the termination date” and the “pre-pension period” are to be construed accordingly.
 
-#### 7. Protection of increases in guaranteed minimum pensions[^c-4afdec72566a38dfdadbc7ec20206745]
+#### 7. Protection of increases in guaranteed minimum pensions[^M_F_2e98f04f-d34c-4da2-aff5-ff7eac74d162]
 
-(1) Chapter 3 of Part 4 of the PSA 1993 (protection for early leavers: protection of increases in guaranteed minimum pensions (“anti-franking”)) is modified as follows.
-
-(2) In the application of that Chapter to P as a member of the old scheme—
-
-- (a) in section 87(1)(a)(i)[^f00074] (general protection principle), the reference to the time when P ceases to be in contracted-out employment by reference to a scheme is to be taken as a reference to the time when P ceases to be in service in a qualifying judicial office which is contracted-out by reference to this scheme; and
-- (b) subsequent references to “the cessation date” are to be construed accordingly.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 #### 8. Protection of increases in guaranteed minimum pensions after abolition of contracting-out[^c-4ec3100f91c431c85edb49504380e574]
 
@@ -247,9 +242,7 @@ a reference to termination of P’s pensionable service is to be taken as a refe
 
 [^f00073]: Footnote: Section 83 was amended by section 84(1) of, and paragraphs 28 and 31 of Schedule 12 to, the Welfare Reform and Pensions Act [1999 (c. 30)](https://www.legislation.gov.uk/ukpga/1999/30). It was amended further in relation to the definition of “normal pension age” by section 27 of, and paragraphs 18 and 20 of Schedule 8 to, the Public Service Pensions Act [2013 (c. 25)](https://www.legislation.gov.uk/ukpga/2013/25).
 
-[^c-4afdec72566a38dfdadbc7ec20206745]: Commencement: [Sch. 3 para. 7](https://www.legislation.gov.uk/uksi/2015/182/schedule/3/paragraph/7) in force at 1.4.2015, see [reg. 1(4)](https://www.legislation.gov.uk/uksi/2015/182/regulation/1/4)
-
-[^f00074]: Footnote: Section 87 was amended by section 15(3)(a) of, and paragraphs 1 and 28 of Schedule 4 to, the Pensions Act [2007 (c. 22)](https://www.legislation.gov.uk/ukpga/2007/22). It is prospectively amended by section 24 of, and paragraph 38 of Schedule 13 to, the Pensions Act [2014 (c. 19)](https://www.legislation.gov.uk/ukpga/2014/19).
+[^M_F_2e98f04f-d34c-4da2-aff5-ff7eac74d162]: Textual amendment: Sch. 3 para. 7 ceases to have effect (6.4.2016) by virtue of [The Judicial Pensions Regulations 2015 (S.I. 2015/182)](https://www.legislation.gov.uk/uksi/2015/182), [reg. 1(3)](https://www.legislation.gov.uk/uksi/2015/182/regulation/1/3)
 
 [^c-4ec3100f91c431c85edb49504380e574]: Commencement: [Sch. 3 para. 8](https://www.legislation.gov.uk/uksi/2015/182/schedule/3/paragraph/8) in force at 6.4.2016, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2015/182/regulation/1/3)
 

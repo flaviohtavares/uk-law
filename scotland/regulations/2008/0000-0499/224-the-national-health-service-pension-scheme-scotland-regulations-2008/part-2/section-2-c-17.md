@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.C.17
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.C.17
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.C.17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,38 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.C.17
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.C.17. Revaluation of increases bought under options: members' pensions[^c-5a761ccb7fb644881aec2d4a9a80f5ec]
+## 2.C.17. Revaluation of increases bought under options: members' pensions[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies for the purposes of determining the final amount of the increase in a member’s pension as a result of the exercise of an option under regulation 2.C.8, 2.C.10 or 2.C.11.
+**No longer in force.**
 
-(2) The amount of that increase immediately before the beginning date for that pension is found as follows–
-
-- Step 1–
-  - calculate the amount of the increase in accordance with regulations 2.C.14 to 2.C.16 immediately before that date to find “the basic amount”;
-- Step 2–
-  - multiply the basic amount by the retail prices index for the second month before that in which the person becomes entitled to it to find the Step 2 amount;
-- Step 3–
-  - divide the Step 2 amount by the retail prices index for the month in which the option was exercised to find the Step 3 amount;
-- Step 4–
-  - add to the Step 3 amount any amount by which the Step 3 amount would be increased under the Pensions (Increase) Act 1971 if it were the amount of the member’s pension, to find the Step 4 amount;
-- Step 5–
-  - divide the Step 4 amount by the Step 3 amount to find the Step 5 factor; and
-- Step 6–
-  - divide the Step 3 amount by the Step 5 factor to find the adjusted basic amount.
-
-(3) The amount of the increase in a member’s pension as a result of the exercise of an option under regulation 2.C.8, 2.C.10 or 2.C.11 as at the beginning date for that pension is–
-
-- (a) if the adjusted basic amount is greater than the basic amount, the adjusted basic amount; and
-- (b) otherwise the basic amount.
-
-(4) In this regulation “the beginning date”, in relation to a pension, means the date on which it is treated as beginning for the purposes of the Pensions (Increase) Act 1971 (see section 8(2) of that Act).
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-5a761ccb7fb644881aec2d4a9a80f5ec]: Commencement: Reg. 2.C.17 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

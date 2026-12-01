@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 23
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '23'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/23
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 23
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 23. Proposals not falling to be implemented
+## 23. Proposals not falling to be implemented[^c-677af19e6f996b24d182d39a3ec2c6b9]
+
+*Extent: E+W*
 
 (1) Where, by virtue of regulation 22(1), regulation 20(2) (duty to implement) ceases to apply to any proposals, those proposals are to be treated for the purposes of this Part of these Regulations as if they had been rejected.
 
@@ -26,3 +30,7 @@ summary: ''
 regulation 20 (2) ceases to apply to the proposals.
 
 (3) Where, by virtue of paragraph (2), regulation 20(2) ceases to apply to any proposals, those proposals must be considered afresh by the adjudicator under paragraph 8 of Schedule 2.
+
+## Annotations
+
+[^c-677af19e6f996b24d182d39a3ec2c6b9]: Commencement: Reg. 23 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

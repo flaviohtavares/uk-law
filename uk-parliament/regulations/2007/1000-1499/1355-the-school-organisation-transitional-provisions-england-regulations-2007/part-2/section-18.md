@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 18
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '18'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 18. Requirement to implement proposals, revocation and modification
+## 18. Requirement to implement proposals, revocation and modification[^c-bf6bbd023740b03f839f8860eee64b3f]
+
+*Extent: E+W*
 
 (1) Where—
 
@@ -98,3 +102,7 @@ the authority or the adjudicator may determine that paragraph (1) is to cease to
 - (a) the relevant authority may refer to the adjudicator with the matter their comments on it,
 - (b) the adjudicator must consider the matter afresh, and
 - (c) such of the provisions of paragraphs (2) and (3) as are relevant shall apply to him in connection with his decision on that matter as they apply to the authority.
+
+## Annotations
+
+[^c-bf6bbd023740b03f839f8860eee64b3f]: Commencement: Reg. 18 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

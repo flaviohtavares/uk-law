@@ -6,7 +6,6 @@ Laws in force under the legislation.gov.uk subject heading **FUGITIVE CRIMINAL**
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Aviation Security Act 1982](../uk-parliament/acts/public/1982/36-aviation-security-act-1982/README.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Internationally Protected Persons Act 1978](../uk-parliament/acts/public/1978/17-internationally-protected-persons-act-1978.md) *(changes pending)* — 3 regulations on this topic made under it
 
 ## Regulations

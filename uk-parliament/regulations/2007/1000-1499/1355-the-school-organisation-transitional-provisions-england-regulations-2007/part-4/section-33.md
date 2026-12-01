@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 33
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '33'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/33
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 33
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 33. Conditional approvals
+## 33. Conditional approvals[^c-02afc71de4870feb9c953a7a22c3b34c]
+
+*Extent: E+W*
 
 (1) The following events are events which (if the approval is expressed to take effect only if they occur) must occur by the date specified in the approval—
 
@@ -40,6 +44,8 @@ summary: ''
 - (c) in a case where the change arises from a variation made under those regulations where the variation is not required to be referred to the adjudicator, when the variation is made.
 
 ## Annotations
+
+[^c-02afc71de4870feb9c953a7a22c3b34c]: Commencement: Reg. 33 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
 
 [^f00027]: Footnote: [1990 c.8](https://www.legislation.gov.uk/ukpga/1990/8).
 

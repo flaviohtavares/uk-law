@@ -3,14 +3,14 @@ title: The Social Security (Ireland) Order (Northern Ireland) 2019
 id: nisr/2019/77
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2019-03-29'
-text_date: null
-extent: null
+text_date: '2020-12-31'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2019/77
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2019/77/pdfs/nisr_20190077_en.pdf
-- http://www.legislation.gov.uk/nisr/2019/77/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2019/77/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Social Security (Ireland) Order (Northern Ireland) 2019
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2020-12-31.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2019 No. 77
 
@@ -35,14 +39,14 @@ Coming into operation in accordance with article 1
 
 The Secretary of State and the Commissioners for Her Majesty’s Revenue and Customs make the following Order in exercise of the powers conferred by section 155(1) and (2) of the Social Security Administration (Northern Ireland) Act 1992[^f00001].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-dc0b3cc45bba87ee173d10dbc912a7b2]
 
 This Order may be cited as the Social Security (Ireland) Order (Northern Ireland) 2019 and shall come into operation on the later of the following—
 
 - (a) immediately after the coming into force of the Social Security (Amendment) (Northern Ireland) (EU Exit) Regulations 2019[^f00002];
 - (b) the date of the later of the notifications referred to in Article 65 of the Convention set out in the Schedule to this Order[^f00003].
 
-## 2. Modification of legislation
+## 2. Modification of legislation[^c-178c2682b6915332b593aa1a901b971e]
 
 (1) The legislation to which this paragraph applies is modified to the extent required to give effect to the provisions contained in the Convention set out in the Schedule to this Order.
 
@@ -82,7 +86,7 @@ Two of the Commissioners for Her Majesty’s Revenue and Customs
 
 28th March 2019
 
-## SCHEDULE
+## SCHEDULE[^c-cdd1444ce2439d704898c0a0dd546657]
 
 Articles 1 and 2
 
@@ -102,9 +106,13 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00001]: Footnote: [1992 c. 8](https://www.legislation.gov.uk/ukpga/1992/8); section 155 is to be amended by [S.I. 2019/129](https://www.legislation.gov.uk/uksi/2019/129) with effect from exit day and there are other amendments that are not relevant to this Order. In relation to Child Benefit and Guardian’s Allowance in Northern Ireland, the power under section 155 was transferred to the Board by section 50(1)(d) of the Tax Credits Act [2002 (c. 21)](https://www.legislation.gov.uk/ukpga/2002/21). The Board is defined in section 67 of that Act as the Commissioners of Inland Revenue however expressed. The functions of the Commissioners of Inland Revenue were transferred to the Commissioners for Her Majesty’s Commissioners for Revenue and Customs by section 5(2) of the Commissioners for Revenue and Customs Act [2005 (c. 11)](https://www.legislation.gov.uk/ukpga/2005/11). Section 50(1) of that Act provides that, insofar as is appropriate, in consequence of section 5, a reference to the Commissioners of Inland Revenue shall be taken as a reference to the Commissioners for Her Majesty’s Revenue and Customs
 
+[^c-dc0b3cc45bba87ee173d10dbc912a7b2]: Commencement: [Art. 1](https://www.legislation.gov.uk/nisr/2019/77/article/1) in operation at 31.12.2020, see [art. 1](https://www.legislation.gov.uk/nisr/2019/77/article/1)
+
 [^f00002]: Footnote: [S.I. 2019/129](https://www.legislation.gov.uk/uksi/2019/129)
 
 [^f00003]: Footnote: The date on which the Convention enters in force for the United Kingdom will be published on the relevant page on UK Treaties Online which can be found at this link: https://www.gov.uk/uk-treaties
+
+[^c-178c2682b6915332b593aa1a901b971e]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2019/77/article/2) in operation at 31.12.2020, see [art. 1](https://www.legislation.gov.uk/nisr/2019/77/article/1)
 
 [^f00004]: Footnote: [1992 c. 7](https://www.legislation.gov.uk/ukpga/1992/7)
 
@@ -121,3 +129,5 @@ The Order does not impose any costs on business, charities or the voluntary sect
 [^f00010]: Footnote: [2015 c. 5 (N.I.)](https://www.legislation.gov.uk/nia/2015/5)
 
 [^f00011]: Footnote: [2018 c. 16](https://www.legislation.gov.uk/ukpga/2018/16)
+
+[^c-cdd1444ce2439d704898c0a0dd546657]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2019/77/schedule) in operation at 31.12.2020, see [art. 1](https://www.legislation.gov.uk/nisr/2019/77/article/1)

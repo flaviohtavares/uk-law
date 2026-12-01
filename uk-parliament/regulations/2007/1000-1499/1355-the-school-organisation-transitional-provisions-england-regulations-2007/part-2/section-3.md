@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 3
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 3. Undetermined Proposals published under SSFA 1998 and EA 2005: general
+## 3. Undetermined Proposals published under SSFA 1998 and EA 2005: general[^c-8ea6ed626badd9e7edf50a2945adda7d]
+
+*Extent: E+W*
 
 (1) The following provisions of this regulation apply to—
 
@@ -43,6 +47,8 @@ summary: ''
 must be determined by the adjudicator afresh as provided for in regulation 14.
 
 ## Annotations
+
+[^c-8ea6ed626badd9e7edf50a2945adda7d]: Commencement: Reg. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
 
 [^f00011]: Footnote: Sections 28, 28A and 29 of SSFA 1998 ceased to apply to England by virtue of being amended by section 30 of and paragraph 18 and 20 of Schedule 3 to the Act.
 

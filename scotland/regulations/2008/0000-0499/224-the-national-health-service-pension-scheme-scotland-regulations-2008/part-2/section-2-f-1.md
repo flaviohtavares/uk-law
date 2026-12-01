@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.F.1
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 2.F.1
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/2.F.1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,33 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 2.F.1
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 2.F.1. Introduction: rights to transfer value payment[^c-e9279346198b6367e817614d811906d6]
+## 2.F.1. Introduction: rights to transfer value payment[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This Chapter supplements the rights conferred by or under Chapter 4 of Part 4 of the 1993 Act (transfer values).
+**No longer in force.**
 
-(2) This Chapter is without prejudice to that Chapter or Chapter 5 of that Part[^f00067] (early leavers: cash transfer sums and contribution refunds).
-
-(3) Accordingly–
-
-- (a) a member to whom Chapter 4 of that Part applies (see section 93(1)(a) of that Act) is entitled to require the payment of a transfer value in respect of the rights to benefit that have accrued to or in respect of the member under the scheme; and
-- (b) a member to whom Chapter 5 of that Part applies (see section 101AA(1) of that Act) is entitled to a cash transfer sum or a contribution refund in accordance with that Chapter.
-
-(4) Subject to paragraph (5) and the other provisions of this Chapter, any other member is entitled to require such a payment as if such rights had accrued to or in respect of him or her by reference to the pensionable service the member is entitled to count under the scheme (and references in this Chapter to the member’s accrued rights or benefits are to be read accordingly).
-
-(5) Paragraph (4) does not–
-
-- (a) give any rights to an active member;
-- (b) give any rights to a pensioner member in respect of the pension to which the member has become entitled; or
-- (c) give any rights to a pension credit member in respect of rights that are directly attributable to a pension credit.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-e9279346198b6367e817614d811906d6]: Commencement: Reg. 2.F.1 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
 
-[^f00067]: Footnote: Chapter 5 (sections 101AA to 101AI) is inserted by section 264 of the Pensions Act [2004 (c. 35)](https://www.legislation.gov.uk/ukpga/2004/35).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

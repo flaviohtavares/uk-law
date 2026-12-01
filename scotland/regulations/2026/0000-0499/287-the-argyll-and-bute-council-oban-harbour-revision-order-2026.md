@@ -64,8 +64,8 @@ In this Order—
 
 - “**the 1847 Act**” means the Harbours, Docks and Piers Clauses Act 1847[^f00003];
 - “**the 1862 Act**” means the Pier and Harbour Orders Confirmation Act 1862[^f00004];
-- “**the 1864 Act**” means the Pier and Harbour Orders Confirmation (No. 5) Act 1864[^f00005];
-- “**the 1896 Act**” means the Pier and Harbour Orders Confirmation Act 1896[^f00006];
+- “**the 1864 Act**” means the Pier and Harbour Orders Confirmation Act 1864[^f00005];
+- “**the 1896 Act**” means the Pier and Harbour Orders Confirmation (No. 5) Act 1896[^f00006];
 - “**the 1897 Act**” means the Callander and Oban Railway Act 1897[^f00007];
 - “**the 1964 Act**” means the Harbours Act 1964[^f00008];
 - “**the 1974 Act**” means the Scottish Transport Group (Oban Quay) Order Confirmation Act 1974[^f00009];

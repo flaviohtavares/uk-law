@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.D.3
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.D.3
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.D.3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,27 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.D.3
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.D.3. Late payment of pension with actuarial increase[^c-0f03534d7c98f198fb59e34f937cbba1]
+## 3.D.3. Late payment of pension with actuarial increase[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) This regulation applies if a member becomes entitled to immediate payment of pension under regulation 3.D.1 after reaching the age of 65.
+**No longer in force.**
 
-(2) So much of the amount of the pension to which the member would otherwise be entitled under that regulation (before any commutation under regulation 3.D.10) as is attributable–
-
-- (a) to the member’s pensionable service before that age; or
-- (b) to any contributions paid under regulations 3.C.6 or 3.C.9 before that age,
-
-is increased.
-
-(3) The amount of the increase must be calculated in accordance with guidance and tables provided by the scheme actuary to the Scottish Ministers for the purposes of this regulation.
-
-(4) In preparing that guidance and those tables the scheme actuary must use such factors as the scheme actuary considers appropriate, having regard, in particular, to the period after reaching the age of 65 before the member becomes entitled to immediate payment of the pension and the life expectancy of the member.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-0f03534d7c98f198fb59e34f937cbba1]: Commencement: Reg. 3.D.3 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

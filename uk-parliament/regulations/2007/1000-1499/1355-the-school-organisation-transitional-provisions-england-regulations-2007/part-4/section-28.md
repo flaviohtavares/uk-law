@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, section 28
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: '28'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, section 28
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
-## 28. Provision for notification of decisions
+## 28. Provision for notification of decisions[^c-2872a882de86b67ca6aa653f730f4cd9]
+
+*Extent: E+W*
 
 (1) The local education authority must notify the following persons of each decision under regulation 27, together with their reasons—
 
@@ -38,3 +42,7 @@ summary: ''
 - (b) if there is no such person, notifying the objector whose name first appears on the petition.
 
 (4) Where proposals have been sent to the authority or adjudicator as the case may be, they or he must notify the proposers or the local education authority, as the case may be, if any further proposals sent to them or him appear to them or him to be related.
+
+## Annotations
+
+[^c-2872a882de86b67ca6aa653f730f4cd9]: Commencement: Reg. 28 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

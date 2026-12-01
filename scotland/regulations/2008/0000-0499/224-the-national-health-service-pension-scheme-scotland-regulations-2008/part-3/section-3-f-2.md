@@ -2,8 +2,8 @@
 title: The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.F.2
 act: The National Health Service Pension Scheme (Scotland) Regulations 2008
 section: 3.F.2
-status: revised-with-pending-changes
-text_date: '2008-06-28'
+status: repealed
+text_date: '2013-07-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/224/section/3.F.2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,32 +12,20 @@ summary: ''
 
 # The National Health Service Pension Scheme (Scotland) Regulations 2008, section 3.F.2
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-06-28. See https://www.legislation.gov.uk/changes/affected/ssi/2008/224
+> This provision is no longer in force.
 >
 > Extent: Scotland.
 
-## 3.F.2. Applications for statements of entitlement[^c-18615923c0037c77fe7405e56feda091]
+## 3.F.2. Applications for statements of entitlement[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]
 
 *Extent: S*
 
-(1) A member who requires a transfer value payment to be made must apply in writing to the Scottish Ministers for a statement of the amount of the cash equivalent of the member’s accrued benefits under the scheme at the guarantee date (a “statement of entitlement”).
+**No longer in force.**
 
-(2) In this Part, “the guarantee date” means any date that–
-
-- (a) falls within the required period;
-- (b) is chosen by the Scottish Ministers;
-- (c) is specified in the statement of entitlement; and
-- (d) is within the period of 10 days ending with the date on which the member is provided with the statement of entitlement,
-
-and in counting the period of 10 days referred to in sub-paragraph (d), Saturdays, Sundays, Christmas Day, New Year’s Day and Good Friday are excluded.
-
-(3) In paragraph (2) “the required period” means–
-
-- (a) the period of 3 months beginning with the date of the member’s application for a statement of entitlement; or
-- (b) such longer period beginning with that date (but not exceeding 6 months) as may reasonably be required if, for reasons beyond the control of the Scottish Ministers, the requisite information cannot be obtained to calculate the amount of the cash equivalent.
-
-(4) The member may withdraw the application for a statement of entitlement by notice in writing at any time before the statement is provided.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-18615923c0037c77fe7405e56feda091]: Commencement: Reg. 3.F.2 in force at 28.6.2008, see [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2008/224/regulation/1.A.1/2)
+[^c-f9c7ef926fdea7c3f91a5b10570d1ce5]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/224) revoked (1.7.2013) by [The National Health Service Superannuation Scheme (2008 Section) (Scotland) Regulations 2013 (S.S.I. 2013/174)](https://www.legislation.gov.uk/ssi/2013/174), [reg. 1.A.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/1/chapter/1.A/regulation/1n1), [sch.](https://www.legislation.gov.uk/ssi/2013/174/schedule) (with [reg. 5.B.1(2)](https://www.legislation.gov.uk/ssi/2013/174/part/5/chapter/5.B/regulation/5))
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.S.I. made prior to its final revocation. A revised version of how the S.S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

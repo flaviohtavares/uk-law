@@ -3,16 +3,16 @@ title: The Gas Safety (Installation and Use) (Amendment) Regulations (Northern I
 id: nisr/2026/178
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-10-13'
-text_date: '2026-10-13'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/178
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/178/pdfs/nisrem_20260178_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/178/pdfs/nisr_20260178_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/178/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-10-13. See https://www.legislation.gov.uk/changes/affected/nisr/2026/178
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 178
 
@@ -135,9 +133,9 @@ In Great Britain the corresponding Regulations are the Gas Safety (Installation 
 
 [^f00005]: Footnote: Article 46(3) was amended by [S.I. 1998/2795 (N.I. 18)](https://www.legislation.gov.uk/nisi/1998/2795), Article 6(1) and Schedule 1, paragraphs 8 and 18
 
-[^c-24dbb01e232a8830a98470a62091d839]: Commencement: Reg. 1 in operation at 30.11.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1)
+[^c-24dbb01e232a8830a98470a62091d839]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1) in operation at 30.11.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1)
 
-[^c-41fae85e9a86020d870ca3159aed80e5]: Commencement: Reg. 2 in operation at 30.11.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1)
+[^c-41fae85e9a86020d870ca3159aed80e5]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/178/regulation/2) in operation at 30.11.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1)
 
 [^f00006]: Footnote: [S.R. 2004 No. 63](https://www.legislation.gov.uk/nisr/2004/63); relevant amending regulations are [S.R. 2006 No. 205](https://www.legislation.gov.uk/nisr/2006/205) and [S.R. 2016 No. 146](https://www.legislation.gov.uk/nisr/2016/146)
 

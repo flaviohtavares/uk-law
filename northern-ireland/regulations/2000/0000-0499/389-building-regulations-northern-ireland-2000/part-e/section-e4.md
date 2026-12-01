@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section E4
 act: Building Regulations (Northern Ireland) 2000
 section: E4
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/E4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,20 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section E4
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## E4. Internal fire spread – Structure
+## E4. Internal fire spread – Structure[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) A building shall be so designed and constructed that, in the event of a fire, its stability will be retained for a reasonable period.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) A wall common to two or more buildings shall be so designed and constructed that it provides adequate resistance to the spread of fire between those buildings and for the purposes of this paragraph a dwellinghouse in a terrace and a semi-detached dwellinghouse shall be considered as a separate building.
+## Annotations
 
-(3) To inhibit the spread of fire within it, a building shall be adequately sub-divided with fire-resisting construction.
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-(4) A building shall be so designed and constructed that the spread of fire (and in particular smoke) within concealed spaces in its structure and fabric is adequately inhibited.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

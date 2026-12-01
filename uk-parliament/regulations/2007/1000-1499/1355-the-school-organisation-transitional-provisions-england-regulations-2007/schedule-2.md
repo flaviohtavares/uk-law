@@ -2,9 +2,9 @@
 title: The School Organisation (Transitional Provisions) (England) Regulations 2007, SCHEDULE 2
 act: The School Organisation (Transitional Provisions) (England) Regulations 2007
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-05-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,19 +12,23 @@ summary: ''
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007, SCHEDULE 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 2 — IMPLEMENTATION OF ESTABLISHMENT AND DISCONTINUANCE PROPOSALS
 
+*Extent: E+W*
+
 Regulations 18 and 20
 
-### 1. Proposals relating to community schools, community special schools or maintained nursery schools
+### 1. Proposals relating to community schools, community special schools or maintained nursery schools[^c-66271722b0d0421fc651334d99cd3877]
 
 (1) This paragraph applies to proposals which fall to be implemented under regulation 18 or 20 and relate to a community school, a community special school or a maintained nursery school or to a proposed such school.
 
 (2) The proposals must be implemented by the relevant authority.
 
-### 2. Proposals relating to foundation or voluntary controlled schools
+### 2. Proposals relating to foundation or voluntary controlled schools[^c-423594ae576e0aead649d4ac70747da9]
 
 (1) This paragraph applies to proposals which fall to be implemented under regulation 18 or 20 and relate to a foundation or voluntary controlled school, or a proposed such school.
 
@@ -32,7 +36,7 @@ Regulations 18 and 20
 
 (3) Proposals made by proposers (including, in particular, such proposals so far as relating to the provision of the site for a proposed school) must be implemented by the relevant authority and by the proposers, respectively, to such extent as the proposals provide for each of them to do so.
 
-### 3. Proposals relating to voluntary aided schools
+### 3. Proposals relating to voluntary aided schools[^c-a25786ec8176676341148226d79e2ef6]
 
 (1) This regulation applies to proposals which fall to be implemented under regulation 18 or 20 and relate to a voluntary aided school, or a proposed voluntary aided school.
 
@@ -54,7 +58,7 @@ Regulations 18 and 20
   - (i) were part of the premises of any of the existing schools (whether it was an independent school or a foundation or voluntary school), and
   - (ii) (if it was a foundation or voluntary school) were not provided by the authority.
 
-### 4. Proposals relating to foundation special schools
+### 4. Proposals relating to foundation special schools[^c-5aeafcf8de8cfa3de83f5ea7d3389363]
 
 (1) This paragraph applies to proposals which fall to be implemented under regulation 18 or regulation 20 and relate to a foundation special school or a proposed foundation special school.
 
@@ -62,11 +66,11 @@ Regulations 18 and 20
 
 (3) Proposals made by proposers (including, in particular, proposals so far as relating to the provision of the site for a proposed school) must be implemented by the relevant authority and by the proposers, respectively, to such extent as the proposals provide for each of them to do so.
 
-### 5. Proposals relating to Academies
+### 5. Proposals relating to Academies[^c-fd2e113643ccc16303140f39df647492]
 
 Where proposals published under section 66 of EA 2005 to establish an Academy are implemented by the Secretary of State making an agreement under section 482 of EA 1996, subsection (3) of that section (requirement to consult certain LEAs about the establishment of the school) does not apply.
 
-### 6. Provision of site and buildings for proposed foundation, voluntary controlled or foundation special school
+### 6. Provision of site and buildings for proposed foundation, voluntary controlled or foundation special school[^c-f6c723e2325a0fe736928741c08cf2ca]
 
 (1) This paragraph applies where a local education authority are required—
 
@@ -111,7 +115,7 @@ those persons must notify the local education authority that sub-paragraph (b) a
 - “site” does not include playing fields but otherwise includes any site which is to form part of the premises of the school in question.
 - “trustees of the school” means any person (other than the foundation body or governing body) holding property on trust for the purposes of the school.
 
-### 7. Grants in respect of certain expenditure relating to proposed voluntary aided school
+### 7. Grants in respect of certain expenditure relating to proposed voluntary aided school[^c-f22e837df6e521a0d1468bd862e54ae0]
 
 (1) This paragraph applies where any proposers are required by virtue of paragraph 3 (2) to implement proposals involving the establishment of a new voluntary aided school.
 
@@ -122,11 +126,11 @@ those persons must notify the local education authority that sub-paragraph (b) a
 - (a) the references to the governing body, in relation to any time before the governing body are constituted, are to be read as references to the proposers;
 - (b) where requirements are imposed in relation to grant paid by virtue of this paragraph to the proposers, the requirements must be complied with by the governing body, when they are constituted, as well as by the proposers.
 
-### 8. Assistance for proposers of proposed voluntary aided school
+### 8. Assistance for proposers of proposed voluntary aided school[^c-4f2fcf9dc8f01d1c09a92de7569cd6eb]
 
 A local education authority may give to persons required by virtue of paragraph 3 (2) to implement proposals involving the establishment of a voluntary aided school such assistance as the authority think fit in relation to the carrying out by those persons of any obligation arising by virtue of that provision.
 
-### 9. Duty to transfer interest in premises provided under paragraph 8
+### 9. Duty to transfer interest in premises provided under paragraph 8[^c-03308ca449b39533705b982a90ec3310]
 
 (1) Where assistance under paragraph 8 consists of the provision of any premises for use for the purposes of a school, the local education authority must transfer their interest in the premises
 
@@ -141,8 +145,26 @@ A local education authority may give to persons required by virtue of paragraph 
 
 ## Annotations
 
+[^c-66271722b0d0421fc651334d99cd3877]: Commencement: Sch. 2 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-423594ae576e0aead649d4ac70747da9]: Commencement: Sch. 2 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-a25786ec8176676341148226d79e2ef6]: Commencement: Sch. 2 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-5aeafcf8de8cfa3de83f5ea7d3389363]: Commencement: Sch. 2 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-fd2e113643ccc16303140f39df647492]: Commencement: Sch. 2 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-f6c723e2325a0fe736928741c08cf2ca]: Commencement: Sch. 2 para. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
 [^f00030]: Footnote: [1841 c. 38](https://www.legislation.gov.uk/ukpga/1841/38).
 
 [^f00031]: Footnote: [1987 c 15](https://www.legislation.gov.uk/ukpga/1987/15).
 
 [^f00032]: Footnote: Paragraphs A1 to A16 were inserted by Schedule 4 to the Act.
+
+[^c-f22e837df6e521a0d1468bd862e54ae0]: Commencement: Sch. 2 para. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-4f2fcf9dc8f01d1c09a92de7569cd6eb]: Commencement: Sch. 2 para. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)
+
+[^c-03308ca449b39533705b982a90ec3310]: Commencement: Sch. 2 para. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1355/regulation/1/1)

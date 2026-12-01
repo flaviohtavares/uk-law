@@ -219,7 +219,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Fuel-testing Pilot Projects (Biobutanol Project) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3098-the-fuel-testing-pilot-projects-biobutanol-project-regulations-2007.md) *(as originally made)*
 - [The Fuel-testing Pilot Projects (Biomix Project) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/314-the-fuel-testing-pilot-projects-biomix-project-regulations-2007.md) *(as originally made)*
 - [The Gaming Duty (Additional Games) Order 2007](../uk-parliament/regulations/2007/2500-2999/2910-the-gaming-duty-additional-games-order-2007.md) *(as originally made)*
-- [The Gaming Duty (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2167-the-gaming-duty-amendment-regulations-2007.md) *(as originally made)*
+- [The Gaming Duty (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2167-the-gaming-duty-amendment-regulations-2007.md) *(changes pending)*
 - [The Hydrocarbon Oil (Marking) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1416-the-hydrocarbon-oil-marking-amendment-regulations-2007.md) *(as originally made)*
 - [The Hydrocarbon Oil Duties (Reliefs for Electricity Generation) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2191-the-hydrocarbon-oil-duties-reliefs-for-electricity-generation-amendment-regulati.md) *(as originally made)*
 - [The Hydrocarbon Oil Duties (Sulphur-free Diesel) (Hydrogenation of Biomass) (Reliefs) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2406-the-hydrocarbon-oil-duties-sulphur-free-diesel-hydrogenation-of-biomass-reliefs.md) *(changes pending)*

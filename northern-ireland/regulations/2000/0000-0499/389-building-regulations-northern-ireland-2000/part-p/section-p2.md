@@ -2,8 +2,8 @@
 title: Building Regulations (Northern Ireland) 2000, section P2
 act: Building Regulations (Northern Ireland) 2000
 section: P2
-status: not-yet-in-force
-text_date: '2000-12-11'
+status: repealed
+text_date: '2012-10-31'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/389/section/P2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,33 +12,20 @@ summary: ''
 
 # Building Regulations (Northern Ireland) 2000, section P2
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## P2. Provision of sanitary appliances
+## P2. Provision of sanitary appliances[^c-a8be79af470298c619c04b4ed311726f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) A dwelling shall have at least one water closet, one wash-hand basin and one fixed bath or shower.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) A wash-hand basin shall be provided, in the case of—
+## Annotations
 
-- (a) a dwelling – either in the same room as a water closet or in an adjoining room; and
-- (b) any other building – either in the same room as a water closet or in an adjoining room which provides the sole means of access to the room containing the water closet:
+[^c-a8be79af470298c619c04b4ed311726f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2000/389) revoked (31.10.2012) by [The Building Regulations (Northern Ireland) 2012 (S.R. 2012/192)](https://www.legislation.gov.uk/nisr/2012/192), [regs. 1](https://www.legislation.gov.uk/nisr/2012/192/regulation/1), [21](https://www.legislation.gov.uk/nisr/2012/192/regulation/21) (with [regs. 3(2)](https://www.legislation.gov.uk/nisr/2012/192/regulation/3/2), [4](https://www.legislation.gov.uk/nisr/2012/192/regulation/4), [Sch. 1](https://www.legislation.gov.uk/nisr/2012/192/schedule/1));
 
-- Provided that where the wash-hand basin is located in the adjoining room, that room is not used for the preparation of food.
-
-(3) A water closet fitted with a macerator shall not be provided in any building unless the building has another water closet, accessible to all occupants, which discharges directly to sanitary pipework or underground foul drainage.
-
-(1) Every sanitary appliance shall have smooth and readily cleansed, non-absorbent surfaces and shall discharge through an effective trap of suitable dimensions.
-
-(2) Every wash-hand basin, bath and shower shall have provision for the piped supply of hot and cold water and where a sequential single control mixer valve is provided it shall start from the cold supply.
-
-(3) Every water closet and urinal shall have flushing apparatus capable of effectively cleansing the receptacle, no part of which shall be directly connected to any pipe other than a flush pipe or sanitary pipework.
-
-(4) The outlet of an urinal shall have an effective grating.
-
-(5) A sanitary appliance fitted with a macerator, pump and drainage pipe shall ensure the hygienic conveyance of foul water to an underground foul drainage system.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]
