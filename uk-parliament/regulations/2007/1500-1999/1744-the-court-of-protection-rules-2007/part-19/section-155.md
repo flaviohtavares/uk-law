@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 155
 act: The Court of Protection Rules 2007
 section: '155'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/155
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 155
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 155. Interpretation
+## 155. Interpretation[^c-f1fac5b2f4795b9373017cf557187902]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) In this Part—
 
@@ -47,6 +53,8 @@ summary: ''
 (4) In paragraph (3), the reference to a conditional fee agreement is to an agreement which satisfies all the conditions applicable to it by virtue of section 58 of the Courts and Legal Services Act 1990[^f00017].
 
 ## Annotations
+
+[^c-f1fac5b2f4795b9373017cf557187902]: Commencement: Rule 155 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
 
 [^f00016]: Footnote: [1990 c. 41](https://www.legislation.gov.uk/ukpga/1990/41).
 

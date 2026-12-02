@@ -3,15 +3,15 @@ title: The Lebanon (United Nations Sanctions) (Overseas Territories) (Amendment)
 id: uksi/2007/2131
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-07-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2131
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2131/pdfs/uksiem_20072131_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2131/pdfs/uksi_20072131_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2131/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2131/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Lebanon (United Nations Sanctions) (Overseas Territories) (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2131
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2131
 
@@ -48,7 +52,7 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred upon Her by section 1 of the United Nations Act 1946[^f00001], is pleased, by and with the advice of Her Privy Council, to order as follows:—
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-e5bce9f05bd5ff304e32230137ef2eaf]
 
 (1) This Order may be cited as the Lebanon (United Nations Sanctions) (Overseas Territories) (Amendment) Order 2007 and shall come into force on 27th July 2007.
 
@@ -56,7 +60,7 @@ Her Majesty, in exercise of the powers conferred upon Her by section 1 of the Un
 
 (3) This Order shall extend to the territories listed in Schedule 1 to the Order.
 
-## 2. Amendment of the Order
+## 2. Amendment of the Order[^c-d6a022062151d0a47af25a88909da8c3]
 
 The Order is amended as follows:—
 
@@ -123,4 +127,8 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1946 c. 45](https://www.legislation.gov.uk/ukpga/1946/45).
 
+[^c-e5bce9f05bd5ff304e32230137ef2eaf]: Commencement: Art. 1 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2131/article/1/1)
+
 [^f00002]: Footnote: [S.I. 2007/283](https://www.legislation.gov.uk/uksi/2007/283).
+
+[^c-d6a022062151d0a47af25a88909da8c3]: Commencement: Art. 2 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2131/article/1/1)

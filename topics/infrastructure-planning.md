@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **INFRASTRUCTURE PLAN
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 411 regulations on this topic made under it
+- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 413 regulations on this topic made under it
 - [Infrastructure (Wales) Act 2024](../wales/acts/2024/3-infrastructure-wales-act-2024/README.md) *(changes pending)* — 14 regulations on this topic made under it
 
 ## Regulations
 
-442 in force.
+444 in force.
 
 **2026**
 
@@ -44,10 +44,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The M25 Junction 10/A3 Wisley Interchange Development Consent (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1057-the-m25-junction-10-a3-wisley-interchange-development-consent-amendment-order-20.md) *(as originally made)*
 - [The Morecambe Offshore Windfarm Generation Assets (Correction) Order 2026](../uk-parliament/regulations/2026/0500-0999/608-the-morecambe-offshore-windfarm-generation-assets-correction-order-2026.md) *(as originally made)*
 - [The Morgan Offshore Wind Project Generation Assets (Correction) Order 2026](../uk-parliament/regulations/2026/0000-0499/441-the-morgan-offshore-wind-project-generation-assets-correction-order-2026.md) *(as originally made)*
+- [The Morgan Offshore Wind Project and Morecambe Offshore Windfarm Transmission Assets Order 2026](../uk-parliament/regulations/2026/1000-1499/1254-the-morgan-offshore-wind-project-and-morecambe-offshore-windfarm-transmission-as/README.md) *(as originally made)*
 - [The Net Zero Teesside (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/890-the-net-zero-teesside-amendment-order-2026.md) *(as originally made)*
 - [The North Falls Offshore Wind Farm Order 2026](../uk-parliament/regulations/2026/0500-0999/567-the-north-falls-offshore-wind-farm-order-2026/README.md) *(as originally made)*
 - [The North Killingholme (Generating Station) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/445-the-north-killingholme-generating-station-amendment-order-2026.md) *(as originally made)*
 - [The North Lincolnshire Green Energy Park (Correction) Order 2026](../uk-parliament/regulations/2026/0500-0999/533-the-north-lincolnshire-green-energy-park-correction-order-2026.md) *(as originally made)*
+- [The Oaklands Farm Solar Park (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1265-the-oaklands-farm-solar-park-amendment-order-2026.md) *(as originally made)*
 - [The One Earth Solar Farm Order 2026](../uk-parliament/regulations/2026/0500-0999/934-the-one-earth-solar-farm-order-2026/README.md) *(as originally made)*
 - [The Outer Dowsing Offshore Wind Farm Order 2026](../uk-parliament/regulations/2026/0000-0499/138-the-outer-dowsing-offshore-wind-farm-order-2026/README.md) *(as originally made)*
 - [The Peartree Hill Solar Farm Order 2026](../uk-parliament/regulations/2026/0500-0999/869-the-peartree-hill-solar-farm-order-2026/README.md) *(as originally made)*

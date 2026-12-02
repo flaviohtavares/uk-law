@@ -3,14 +3,14 @@ title: The Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) Regulation
 id: uksi/2007/2084
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-20'
-text_date: null
-extent: null
+text_date: '2007-08-13'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2084
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2084/pdfs/uksi_20072084_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2084/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2084/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2084
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2084
 
@@ -39,11 +43,11 @@ The Office of Communications (“OFCOM”) make the following Regulations in exe
 
 Before making these Regulations OFCOM have given notice of their proposal to do so in accordance with section 122(4)(a) of the Act, published notice of their proposal in accordance with 122(4)(b) of the Act and have considered the representations made to them before the time specified in that notice in accordance with section 122(4)(c) of the Act.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-fb2f92f2239b5583d32d90ab09e77a5f]
 
 These Regulations may be cited as the Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) Regulations 2007 and shall come into force on 13th August 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-ad77a488c7677a305c02f954048f5511]
 
 In these Regulations—
 
@@ -60,11 +64,11 @@ In these Regulations—
 - “**railway vehicle**” has the meaning given by Article 3 of EC Regulation 91/2003 of the European Parliament and of the Council of 16 December 2002 on rail transport statistics[^f00004], as amended[^f00005];
 - “**ultra-wideband equipment**” means a wireless telegraphy station or wireless telegraphy apparatus incorporating, as an integral part or as an accessory, technology for short-range radiocommunication involving the intentional generation and transmission of radio-frequency energy that spreads over a frequency range wider than 50 MHz, which may overlap several frequency bands allocated to wireless telegraphy.
 
-## 3. Exemption
+## 3. Exemption[^c-433cf2e0e7a44260e9720fe9a95ca6ee]
 
 The establishment, installation or use of ultra-wideband equipment complying with the terms, provisions and limitations set out in regulation 4 is hereby exempt from the provisions of section 8(1) of the Act.
 
-## 4. Terms, provisions and limitations
+## 4. Terms, provisions and limitations[^c-e127b5243d7a2441d18df3cb2c17f5ea]
 
 (1) The exemption provided for in regulation 3 shall be limited to ultra-wideband equipment which satisfies the conditions set out in paragraphs (2) to (5) of this regulation.
 
@@ -140,6 +144,10 @@ A full regulatory impact assessment and report of the effect of the Regulations 
 
 [^f00001]: Footnote: [2006 c.36](https://www.legislation.gov.uk/ukpga/2006/36).
 
+[^c-fb2f92f2239b5583d32d90ab09e77a5f]: Commencement: Reg. 1 in force at 13.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2084/regulation/1)
+
+[^c-ad77a488c7677a305c02f954048f5511]: Commencement: Reg. 2 in force at 13.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2084/regulation/1)
+
 [^f00002]: Footnote: OJ No L 42, 23.2.70, p1.
 
 [^f00003]: Footnote: Article 2 was amended by Council Directive No [92/53/EEC](https://www.legislation.gov.uk/european/directive/1992/0053) amending Directive 70/156 on the approximation of laws of the Member States relating to the type-approval of motor vehicles and their trailers, OJ No L 225, 10.8.92, p1. There are other amendments to Article 2 and to other parts of Directive 70/156 not relevant to these Regulations.
@@ -147,5 +155,9 @@ A full regulatory impact assessment and report of the effect of the Regulations 
 [^f00004]: Footnote: OJ No L 14, 21.1.03, p1.
 
 [^f00005]: Footnote: Article 3 was amended by [Commission Regulation (EC) No 1192/2003](https://www.legislation.gov.uk/european/regulation/2003/1192), OJ No L 167, 4.7.03, p13. There are other amendments to Article 3 and to other parts of Regulation [(EC) No 91/2003](https://www.legislation.gov.uk/european/regulation/2003/0091) not relevant to these Regulations.
+
+[^c-433cf2e0e7a44260e9720fe9a95ca6ee]: Commencement: Reg. 3 in force at 13.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2084/regulation/1)
+
+[^c-e127b5243d7a2441d18df3cb2c17f5ea]: Commencement: Reg. 4 in force at 13.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2084/regulation/1)
 
 [^f00006]: Footnote: OJ No L55, 23.2.07, p33.

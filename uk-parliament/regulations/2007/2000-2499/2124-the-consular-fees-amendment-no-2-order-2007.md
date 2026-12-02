@@ -3,15 +3,15 @@ title: The Consular Fees (Amendment) (No. 2) Order 2007
 id: uksi/2007/2124
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-08-16'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2124
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2124/pdfs/uksiem_20072124_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2124/pdfs/uksi_20072124_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2124/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2124/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Consular Fees (Amendment) (No. 2) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-08-16. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2124
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2124
 
@@ -44,9 +48,9 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred on Her by section 1(1) of the Consular Fees Act 1980[^f00001] is pleased, by and with the advice of Her Privy Council, to order, and it is ordered, as follows:
 
-**1.** This Order may be cited as the Consular Fees (Amendment) (No. 2) Order 2007 and shall come into force on 16th August 2007.
+**1.**[^c-383e8e09f076b40bf4c7c70e6f62161d] This Order may be cited as the Consular Fees (Amendment) (No. 2) Order 2007 and shall come into force on 16th August 2007.
 
-**2.** In Schedule 1 to the Consular Fees Order 2007[^f00002], Part II, fee 18(1) (c) shall be replaced with the following—
+**2.**[^c-76b953cbfac31adab1b774ab91302dea] In Schedule 1 to the Consular Fees Order 2007[^f00002], Part II, fee 18(1) (c) shall be replaced with the following—
 
 > <table>
 > <tbody>
@@ -83,5 +87,9 @@ A full regulatory impact assessment of the effect that this instrument will have
 ## Annotations
 
 [^f00001]: Footnote: [1980 c.23](https://www.legislation.gov.uk/ukpga/1980/23).
+
+[^c-383e8e09f076b40bf4c7c70e6f62161d]: Commencement: Art. 1 in force at 16.8.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2124/article/1)
+
+[^c-76b953cbfac31adab1b774ab91302dea]: Commencement: Art. 2 in force at 16.8.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2124/article/1)
 
 [^f00002]: Footnote: [S.I. 2007/649](https://www.legislation.gov.uk/uksi/2007/649).

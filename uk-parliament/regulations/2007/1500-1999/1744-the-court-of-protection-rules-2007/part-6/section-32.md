@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 32
 act: The Court of Protection Rules 2007
 section: '32'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 32
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 32. Service of documents on children and protected parties
+## 32. Service of documents on children and protected parties[^c-9dbbb631d818c370c8b20b8be9950fac]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) The following table shows the person on whom a document must be served if it is a document which would otherwise be served on—
 
@@ -47,6 +53,8 @@ summary: ''
 (5) This rule does not apply in relation to the service of documents upon a child in any case where the court has made an order under rule 141(4) permitting the child to conduct proceedings without a litigation friend.
 
 ## Annotations
+
+[^c-9dbbb631d818c370c8b20b8be9950fac]: Commencement: Rule 32 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
 
 [^f01000]: Footnote: (a)
 

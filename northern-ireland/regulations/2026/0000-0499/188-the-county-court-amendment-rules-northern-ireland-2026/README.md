@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2026-11-09'
-text_date: '2026-11-09'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/188
 pdf_urls:
@@ -20,13 +20,11 @@ summary: ''
 
 # The County Court (Amendment) Rules (Northern Ireland) 2026
 
-> Text as at 2026-11-09.
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 188
 
@@ -54,8 +52,6 @@ The County Court Rules Committee makes and the Department of Justice, after cons
 - [SCHEDULE](schedule.md)
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 Philip Gilpin
 
@@ -88,8 +84,6 @@ Naomi Long
 Minister of Justice
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 EXPLANATORY NOTE
 

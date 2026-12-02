@@ -3,9 +3,9 @@ title: The Radio Equipment Regulations 2017
 id: uksi/2017/1206
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2017-12-04'
-text_date: '2026-01-05'
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2017/1206
 pdf_urls:
@@ -13,7 +13,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2017/1206/pdfs/uksiem_20171206_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/1206/pdfs/uksi_20171206_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/1206/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -21,7 +21,7 @@ summary: ''
 
 # The Radio Equipment Regulations 2017
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-01-05. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1206
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

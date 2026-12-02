@@ -3,15 +3,15 @@ title: The Family Proceedings Courts (Matrimonial Proceedings etc.) (Amendment) 
 id: uksi/2007/1628
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-06'
-text_date: null
-extent: null
+text_date: '2007-07-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1628
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1628/pdfs/uksiem_20071628_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1628/pdfs/uksi_20071628_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1628/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1628/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Family Proceedings Courts (Matrimonial Proceedings etc.) (Amendment) Rules 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1628
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1628 (L. 11)
 
@@ -42,15 +46,15 @@ Coming into force
 
 The Lord Chief Justice with the concurrence of the Lord Chancellor, after having consulted with the rule committee appointed under section 144(A1) of the Magistrates’ Courts Act 1980[^f00001], makes the following Rules in exercise of the powers conferred by section 144 of the Magistrates’ Courts Act 1980:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-5a09675dc58a5e93f179163b3f1bcfcc]
 
 These Rules may be cited as the Family Proceedings Courts (Matrimonial Proceedings etc.) (Amendment) Rules 2007 and shall come into force on 1st July 2007.
 
-## 2. Amendments to the Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991
+## 2. Amendments to the Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^c-4e1a3ec325b02398451ca736e4bc861b]
 
 The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002] are amended in accordance with rules 3 to 8.
 
-**3.** In rule 3A—
+**3.**[^c-9c25a8b129dd9b50778175240f627973] In rule 3A—
 
 - (a) for paragraph (3), substitute—
 
@@ -59,7 +63,7 @@ The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002]
   ; and
 - (b) in paragraph (4)(b), for “evidence” substitute “statement”.
 
-**4.** In rule 12 for paragraph (8) substitute—
+**4.**[^c-8dbc4a3016303de9630c648cbb17161e] In rule 12 for paragraph (8) substitute—
 
 > (8) The designated officer for the court shall supply a copy of the record of the reasons for a decision made in pursuance of paragraph (5)(b) to—
 >
@@ -70,7 +74,7 @@ The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002]
 
 .
 
-**5.** (1) In rule 12A—
+**5.**[^c-cf0c7a20d778c9a36c547d8b73c0ec96] (1) In rule 12A—
 
 - (a) in paragraph (1)—
   - (i) in sub-paragraph (a), omit “and”;
@@ -85,7 +89,7 @@ The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002]
 
 (2) In paragraph (2) after “with”, insert “a copy of the record of the reasons for a decision made in pursuance of rule 12(5)(b), ”.
 
-**6.** In rule 20—
+**6.**[^c-5985abb590b44b94114abbd3ed753ce5] In rule 20—
 
 - (a) for paragraph (1), substitute—
 
@@ -112,12 +116,12 @@ The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002]
   - (i) after “power of arrest”, insert “attached to an occupation order under section 47(2) or (3) of the Family Law Act 1996”; and
   - (ii) after “warrant of arrest”, insert “issued on an application under section 47(8) of that Act”.
 
-**7.** In rule 21(1)—
+**7.**[^c-d0b111b36af84d14db8854eb2b695983] In rule 21(1)—
 
 - (a) after “power of arrest”, insert “attached to an occupation order under section 47(2) or (3) of the Family Law Act 1996”; and
 - (b) after “warrant of arrest”, insert “issued on an application under section 47(8) of that Act”.
 
-**8.** In Schedule 1—
+**8.**[^c-be3cb11319a1b643c416385b89d0ba1b] In Schedule 1—
 
 - (a) in the list of forms—
   - (i) for the entry in the second column relating to Form FL404, substitute “Occupation Order”; and
@@ -126,7 +130,7 @@ The Family Proceedings Courts (Matrimonial Proceedings etc.) Rules 1991[^f00002]
 - (c) after Form FL404, insert Form FL404a as set out in the Schedule to these Rules; and
 - (d) for Form FL406, substitute Form FL406 set out in the Schedule to these Rules.
 
-## 9. Transitional Provisions
+## 9. Transitional Provisions[^c-44c8f42fa86513b2ea05e797d99d6d7a]
 
 Where—
 
@@ -152,7 +156,7 @@ Ministry of Justice
 
 6th June 2007
 
-## SCHEDULE
+## SCHEDULE[^c-491a0191e813bcfa4b4f18e04a985895]
 
 Rule 8
 
@@ -182,4 +186,24 @@ Rule 9 provides for transitional provisions.
 
 [^f00001]: Footnote: [1980 c.43](https://www.legislation.gov.uk/ukpga/1980/43); sub-section (A1) was inserted by the Constitutional Reform Act [2005 (c.4)](https://www.legislation.gov.uk/ukpga/2005/4), Schedule 4, paragraphs 99 and 102 and sub-section (1) was amended by the Constitutional Reform Act [2005 (c.4)](https://www.legislation.gov.uk/ukpga/2005/4), Schedule 4, paragraphs 99 and 102 and the Courts Act [2003 (c.39)](https://www.legislation.gov.uk/ukpga/2003/39), Schedule 8, paragraph 245 (on a date to be appointed).
 
+[^c-5a09675dc58a5e93f179163b3f1bcfcc]: Commencement: Rule 1 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-4e1a3ec325b02398451ca736e4bc861b]: Commencement: Rule 2 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
 [^f00002]: Footnote: [S.I. 1991/1991](https://www.legislation.gov.uk/uksi/1991/1991); relevant amending instruments are [S.I. 1997/1894](https://www.legislation.gov.uk/uksi/1997/1894), [S.I. 2005/617](https://www.legislation.gov.uk/uksi/2005/617) and [S.I. 2005/2930](https://www.legislation.gov.uk/uksi/2005/2930).
+
+[^c-9c25a8b129dd9b50778175240f627973]: Commencement: Rule 3 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-8dbc4a3016303de9630c648cbb17161e]: Commencement: Rule 4 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-cf0c7a20d778c9a36c547d8b73c0ec96]: Commencement: Rule 5 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-5985abb590b44b94114abbd3ed753ce5]: Commencement: Rule 6 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-d0b111b36af84d14db8854eb2b695983]: Commencement: Rule 7 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-be3cb11319a1b643c416385b89d0ba1b]: Commencement: Rule 8 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-44c8f42fa86513b2ea05e797d99d6d7a]: Commencement: Rule 9 in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)
+
+[^c-491a0191e813bcfa4b4f18e04a985895]: Commencement: Sch. in force at 1.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1628/rule/1)

@@ -3,15 +3,15 @@ title: The Street Works (Registers, Notices, Directions and Designations) (Wales
 id: wsi/2008/540
 type: WelshStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-28'
-text_date: '2008-02-28'
+text_date: '2009-06-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2008/540
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2008/540/pdfs/wsi_20080540_mi.pdf
 - http://www.legislation.gov.uk/wsi/2008/540/data.pdf
-pending_changes: 38
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # The Street Works (Registers, Notices, Directions and Designations) (Wales) (No 2) Regulations 2008
 
-> **Warning: changes not yet applied to this text (38).** Text as at 2008-02-28. See https://www.legislation.gov.uk/changes/affected/wsi/2008/540
+> Text as at 2009-06-01.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 2008 No. 540 (W.52)
 
@@ -569,7 +567,7 @@ Before designating a street as protected under section 61, the street authority 
 
 Before designating a street as having special engineering difficulties under section 63 or as being traffic-sensitive in accordance with regulation 16(1), the street authority must give notice of their intention to make the designation to —
 
-- (a) every undertaker whom the authority know to be working in their area, or who has given notice under section 54 or section 55 of its intention to execute street works in their area;
+- (a)[^c-8bc31310ee938f1cb0c8acb1ff89862b] every undertaker whom the authority know to be working in their area, or who has given notice under section 54 or section 55 of its intention to execute street works in their area;
 - (b) every local authority (other than the street authority) in whose area any street to which the proposed designation relates is situated;
 - (c) any local transport authority or local transport authority group in whose area the street is located
 - (d) the Chief Officer of Police, the Chief Fire Officer and the Chief Executive of the Welsh Ambulance Services Trust in whose respective areas the street is located; and
@@ -672,41 +670,41 @@ A full Regulatory Impact Assessment and Explanatory Memorandum can be obtained f
 
 [^f00002]: Footnote: All functions of a Minister of the Crown under the 1991 Act, except section 167(3), so far as exercisable in relation to Wales, were transferred to the National Assembly for Wales by the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)), article 2, Schedule 1, as amended by section 96 of the Traffic Management Act [2004 (c. 18)](https://www.legislation.gov.uk/ukpga/2004/18) (“the 2004 Act”). The functions of the National Assembly for Wales under the New Roads and Street Works Act 1991 were transferred to the Welsh Ministers by virtue of paragraph 30 of Schedule 11 to the Government of Wales Act 2006 ([2006 c. 32)](https://www.legislation.gov.uk/ukpga/2006/32).
 
-[^c-02d05b125007f45f74f881b36efdfcfb]: Commencement: Reg. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-02d05b125007f45f74f881b36efdfcfb]: Commencement: [Reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-629aedbac0e64b8b73e5fa583cad3535]: Commencement: Reg. 2 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-629aedbac0e64b8b73e5fa583cad3535]: Commencement: [Reg. 2](https://www.legislation.gov.uk/wsi/2008/540/regulation/2) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00003]: Footnote: [S.I. 1992/2985](https://www.legislation.gov.uk/uksi/1992/2985); as amended by [S.I. 1995/990](https://www.legislation.gov.uk/uksi/1995/990) and [2128](https://www.legislation.gov.uk/uksi/1995/2128) and [1999/1049](https://www.legislation.gov.uk/uksi/1999/1049).
 
-[^c-7feec22791c0458de26d1f3b18c771ec]: Commencement: Reg. 3 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-7feec22791c0458de26d1f3b18c771ec]: Commencement: [Reg. 3](https://www.legislation.gov.uk/wsi/2008/540/regulation/3) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00004]: Footnote: [1984 c. 27](https://www.legislation.gov.uk/ukpga/1984/27). Section 14 was substituted by the Road Traffic (Temporary Restrictions) Act 1991, section 1(1) and Schedule 1. Section 138(3) was amended by the Road Traffic (Consequential Provisions) Act 1988, section 4 and Schedule 3, paragraph 25(8).
 
 [^f00005]: Footnote: Part 1 of [S.I. 2002/3113](https://www.legislation.gov.uk/uksi/2002/3113), as amended by [S.I. 2005/1670](https://www.legislation.gov.uk/uksi/2005/1670). There are other amendments not relevant to these Regulations.
 
-[^c-4587852f7b6de8b88822afdf36384f9b]: Commencement: Reg. 4 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-4587852f7b6de8b88822afdf36384f9b]: Commencement: [Reg. 4](https://www.legislation.gov.uk/wsi/2008/540/regulation/4) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00006]: Footnote: ISBN 0 580 48710 5.
 
 [^f00007]: Footnote: *See* sections 61 and 62 New Roads and Street Works Act 1991 ([1991 c. 22)](https://www.legislation.gov.uk/ukpga/1991/22).
 
-[^c-6a3fc7f0df61d81e006626e691281b73]: Commencement: Reg. 5 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-6a3fc7f0df61d81e006626e691281b73]: Commencement: [Reg. 5](https://www.legislation.gov.uk/wsi/2008/540/regulation/5) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-23e448f10d69e28eebd3a048649ce218]: Commencement: Reg. 6 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-23e448f10d69e28eebd3a048649ce218]: Commencement: [Reg. 6](https://www.legislation.gov.uk/wsi/2008/540/regulation/6) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00008]: Footnote: [2000 c. 7](https://www.legislation.gov.uk/ukpga/2000/7). Section 15(1) was amended by the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21), section 406(1) and Schedule 17, paragraph 158.
 
-[^c-405b8f3d68c190e410270f5af428af4a]: Commencement: Reg. 7 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-405b8f3d68c190e410270f5af428af4a]: Commencement: [Reg. 7](https://www.legislation.gov.uk/wsi/2008/540/regulation/7) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-64c98b4b802b89841fc080882709df2d]: Commencement: Reg. 8 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-64c98b4b802b89841fc080882709df2d]: Commencement: [Reg. 8](https://www.legislation.gov.uk/wsi/2008/540/regulation/8) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-b3ffb84975d5d692ccde14569656e601]: Commencement: Reg. 9 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-b3ffb84975d5d692ccde14569656e601]: Commencement: [Reg. 9](https://www.legislation.gov.uk/wsi/2008/540/regulation/9) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00009]: Footnote: [1991 c. 56](https://www.legislation.gov.uk/ukpga/1991/56). The definition of “service pipe” in section 219(1) was amended by section 92(6) of the Water Act [2003 (c. 37)](https://www.legislation.gov.uk/ukpga/2003/37). There are other amendments not relevant to these Regulations.
 
-[^c-0c4e650482c7b0023353a1ab8f50d75f]: Commencement: Reg. 10 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-0c4e650482c7b0023353a1ab8f50d75f]: Commencement: [Reg. 10](https://www.legislation.gov.uk/wsi/2008/540/regulation/10) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-50aa1b7b1cbf0d955058b76a79683386]: Commencement: Reg. 11 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-50aa1b7b1cbf0d955058b76a79683386]: Commencement: [Reg. 11](https://www.legislation.gov.uk/wsi/2008/540/regulation/11) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00010]: Footnote: [S.I. 1998/2451](https://www.legislation.gov.uk/uksi/1998/2451).
 
@@ -716,61 +714,63 @@ A full Regulatory Impact Assessment and Explanatory Memorandum can be obtained f
 
 [^f00013]: Footnote: [1980 c. 66](https://www.legislation.gov.uk/ukpga/1980/66); section 329(1) was amended by section 1(1) of the Cycle Tracks Act [1984 (c. 38)](https://www.legislation.gov.uk/ukpga/1984/38) and by the Road Traffic (Consequential Provisions) Act [1988 (c. 54)](https://www.legislation.gov.uk/ukpga/1988/54), section 4 and Schedule 3, paragraph 21(2).
 
-[^c-b818819e76a8cedcc08ae40ce0d69657]: Commencement: Reg. 12 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-b818819e76a8cedcc08ae40ce0d69657]: Commencement: [Reg. 12](https://www.legislation.gov.uk/wsi/2008/540/regulation/12) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-81959d58dc6905adc32c116a82193ab0]: Commencement: Reg. 13 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-81959d58dc6905adc32c116a82193ab0]: Commencement: [Reg. 13](https://www.legislation.gov.uk/wsi/2008/540/regulation/13) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-854942cdbc3dda2cdb0ea511dfe6543f]: Commencement: Reg. 14 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-854942cdbc3dda2cdb0ea511dfe6543f]: Commencement: [Reg. 14](https://www.legislation.gov.uk/wsi/2008/540/regulation/14) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-b9c9a3b83714f5826e13fbc967b66c7d]: Commencement: Reg. 15 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-b9c9a3b83714f5826e13fbc967b66c7d]: Commencement: [Reg. 15](https://www.legislation.gov.uk/wsi/2008/540/regulation/15) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-cfbc994a79b4165aecf5abd78287d578]: Commencement: Reg. 16 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-cfbc994a79b4165aecf5abd78287d578]: Commencement: [Reg. 16](https://www.legislation.gov.uk/wsi/2008/540/regulation/16) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00014]: Footnote: [2000 (c. 38)](https://www.legislation.gov.uk/ukpga/2000/38).
 
-[^c-cd803be2c90c48e0d1e18b8404c5a8fa]: Commencement: Reg. 17 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-cd803be2c90c48e0d1e18b8404c5a8fa]: Commencement: [Reg. 17](https://www.legislation.gov.uk/wsi/2008/540/regulation/17) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-2adda0a30b34e1f5c988cf3bf19cd3bf]: Commencement: Reg. 18 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-2adda0a30b34e1f5c988cf3bf19cd3bf]: Commencement: [Reg. 18](https://www.legislation.gov.uk/wsi/2008/540/regulation/18) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-175bbaa7e9c5ffd30e2c73e381a61697]: Commencement: Reg. 19 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-175bbaa7e9c5ffd30e2c73e381a61697]: Commencement: [Reg. 19](https://www.legislation.gov.uk/wsi/2008/540/regulation/19) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-101ff704ad8f9b6cccb5e05323c6cb6b]: Commencement: Reg. 20 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-101ff704ad8f9b6cccb5e05323c6cb6b]: Commencement: [Reg. 20](https://www.legislation.gov.uk/wsi/2008/540/regulation/20) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00015]: Footnote: [S.I. 2008/101 (W.14)](https://www.legislation.gov.uk/wsi/2008/101).
 
-[^c-9471c3fc0e5a29fdb18d70039eb228ce]: Commencement: Sch. para. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-9471c3fc0e5a29fdb18d70039eb228ce]: Commencement: [Sch. para. 1](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/1) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-b358b6cabd72739a3343c21820b0700f]: Commencement: Sch. para. 2 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-b358b6cabd72739a3343c21820b0700f]: Commencement: [Sch. para. 2](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/2) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-2ced0ae5428c3ce695b8207db966e55d]: Commencement: Sch. para. 3 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-2ced0ae5428c3ce695b8207db966e55d]: Commencement: [Sch. para. 3](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/3) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-483bd2bc96b33c08e0add68002f5f0b6]: Commencement: Sch. para. 4 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-483bd2bc96b33c08e0add68002f5f0b6]: Commencement: [Sch. para. 4](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/4) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-047148747f92eda5de93d0baf4b70594]: Commencement: Sch. para. 5 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-047148747f92eda5de93d0baf4b70594]: Commencement: [Sch. para. 5](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/5) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-0881e07f39a6a9f78243f77964b7fec5]: Commencement: Sch. para. 6 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-0881e07f39a6a9f78243f77964b7fec5]: Commencement: [Sch. para. 6](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/6) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-f1c59e74c718945fa51313ae2d1aa178]: Commencement: Sch. para. 7 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-f1c59e74c718945fa51313ae2d1aa178]: Commencement: [Sch. para. 7](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/7) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-4d99fee5952969426652f0b626d41d90]: Commencement: Sch. para. 8 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-8bc31310ee938f1cb0c8acb1ff89862b]: Modification: [Sch. para. 7(a)](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/37) modified (1.6.2009) by [The Traffic Management Permit Scheme (Wales) Regulations 2009 (S.I. 2009/1267)](https://www.legislation.gov.uk/wsi/2009/1267), [regs. 1](https://www.legislation.gov.uk/wsi/2009/1267/regulation/1), [38](https://www.legislation.gov.uk/wsi/2009/1267/regulation/38)
 
-[^c-c05c6048db176412ca11c4fa4af54808]: Commencement: Sch. para. 9 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-4d99fee5952969426652f0b626d41d90]: Commencement: [Sch. para. 8](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/8) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-697293767fc20663cde72dfc374697c3]: Commencement: Sch. para. 10 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-c05c6048db176412ca11c4fa4af54808]: Commencement: [Sch. para. 9](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/9) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-1c79c052a2488e97bf5c0b9ad436d479]: Commencement: Sch. para. 11 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-697293767fc20663cde72dfc374697c3]: Commencement: [Sch. para. 10](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/10) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-9041dae971917a0599db49b901d16c9e]: Commencement: Sch. para. 12 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-1c79c052a2488e97bf5c0b9ad436d479]: Commencement: [Sch. para. 11](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/11) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-d2adf5940a436986833da5aa1df46017]: Commencement: Sch. para. 13 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-9041dae971917a0599db49b901d16c9e]: Commencement: [Sch. para. 12](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/12) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-b1ddcc6d64a953e7aa74c4ab7de563a0]: Commencement: Sch. para. 14 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-d2adf5940a436986833da5aa1df46017]: Commencement: [Sch. para. 13](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/13) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-a0b1b0a00f298953dc45df8ecb671f94]: Commencement: Sch. para. 15 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-b1ddcc6d64a953e7aa74c4ab7de563a0]: Commencement: [Sch. para. 14](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/14) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-601b36a2c31fcd4be7358f020149a86f]: Commencement: Sch. para. 16 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-a0b1b0a00f298953dc45df8ecb671f94]: Commencement: [Sch. para. 15](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/15) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
-[^c-aebfec066e63019739dfd5c4ea71919d]: Commencement: Sch. para. 17 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+[^c-601b36a2c31fcd4be7358f020149a86f]: Commencement: [Sch. para. 16](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/16) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
+
+[^c-aebfec066e63019739dfd5c4ea71919d]: Commencement: [Sch. para. 17](https://www.legislation.gov.uk/wsi/2008/540/schedule/paragraph/17) in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/wsi/2008/540/regulation/1)
 
 [^f00016]: Footnote: [1972 c. 70](https://www.legislation.gov.uk/ukpga/1972/70). Section 270(1) was amended by the Local Government Act [1985 (c. 51)](https://www.legislation.gov.uk/ukpga/1985/51), section 102(2) and Schedule 17. There are other amendments which are not relevant to these Regulations.
 

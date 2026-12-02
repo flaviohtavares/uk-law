@@ -2,8 +2,8 @@
 title: The Pressure Equipment (Safety) Regulations 2016, SCHEDULE 2
 act: The Pressure Equipment (Safety) Regulations 2016
 section: schedule-2
-status: revised-with-pending-changes
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1105/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Pressure Equipment (Safety) Regulations 2016, SCHEDULE 2
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1105
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -436,6 +436,7 @@ For assemblies, the final assessment must also include a check of the safety dev
 
 - (a) is certified by a competent body established in—
   - (i) the United Kingdom;
+  - (ia)[^c-8b37f25f9e6be37447c365237114dadd] the territory of the Republic of India.
   - (ii) the territory of an EEA state; or
   - (iii) the territory of a party to the CPTPP; and
 - (b) has undergone a specific assessment for materials.
@@ -598,6 +599,8 @@ Unless other values are required in accordance with other criteria that must be 
 [^c-1d27d935cf8b15cd18401ee1ae021426]: Textual amendment: Sch. 2 para. 31(8) substituted (E.W.S.) (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 10(3)](https://www.legislation.gov.uk/uksi/2024/504/regulation/10/3)
 
 [^c-55471bcdf67f24b532018d9bd39a48f6]: Textual amendment: Words in Sch. 2 para. 31(8) substituted (E.W.S.) (22.4.2024) by [The Pressure Equipment (Safety) (Amendment) Regulations 2024 (S.I. 2024/490)](https://www.legislation.gov.uk/uksi/2024/490), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/490/regulation/1/2), [2(4)(c)](https://www.legislation.gov.uk/uksi/2024/490/regulation/2/4/c)
+
+[^c-8b37f25f9e6be37447c365237114dadd]: Textual amendment: [Sch. 2 para. 31(8)(a)(ia)](https://www.legislation.gov.uk/uksi/2016/1105/schedule/2/paragraph/31/8/a) inserted (E.W.S.) (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [6(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/6/2)
 
 [^M_E_506901c4-1bc5-454c-9cc7-2c0c8b1c71b8]: Extent: This version of this provision extends to Northern Ireland only; a separate version has been created for England and Wales and Scotland only
 

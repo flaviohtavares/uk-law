@@ -2,8 +2,8 @@
 title: The County Court (Amendment) Rules (Northern Ireland) 2026, SCHEDULE
 act: The County Court (Amendment) Rules (Northern Ireland) 2026
 section: schedule
-status: not-yet-in-force
-text_date: '2026-11-09'
+status: revised
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/188/schedule
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The County Court (Amendment) Rules (Northern Ireland) 2026, SCHEDULE
 
-> This provision is not yet in force.
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 ## SCHEDULE[^c-a87fbb5a9a0be656a5ea566fd6f0a33e]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 Rule 3(5)
 

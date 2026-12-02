@@ -308,7 +308,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Value Added Tax (Amendment) (No.3) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1418-the-value-added-tax-amendment-no-3-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) (No.4) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1599-the-value-added-tax-amendment-no-4-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/313-the-value-added-tax-amendment-regulations-2007.md) *(as originally made)*
-- [The Value Added Tax (Betting, Gaming and Lotteries) Order 2007](../uk-parliament/regulations/2007/2000-2499/2163-the-value-added-tax-betting-gaming-and-lotteries-order-2007.md) *(as originally made)*
+- [The Value Added Tax (Betting, Gaming and Lotteries) Order 2007](../uk-parliament/regulations/2007/2000-2499/2163-the-value-added-tax-betting-gaming-and-lotteries-order-2007.md) *(changes pending)*
 - [The Value Added Tax (Consideration for Fuel Provided for Private Use) Order 2007](../uk-parliament/regulations/2007/0500-0999/966-the-value-added-tax-consideration-for-fuel-provided-for-private-use-order-2007.md) *(as originally made)*
 - [The Value Added Tax (Health and Welfare) Order 2007](../uk-parliament/regulations/2007/0000-0499/206-the-value-added-tax-health-and-welfare-order-2007.md) *(as originally made)*
 - [The Value Added Tax (Increase of Registration Limits) Order 2007](../uk-parliament/regulations/2007/0500-0999/941-the-value-added-tax-increase-of-registration-limits-order-2007.md) *(as originally made)*

@@ -7,9 +7,9 @@ Laws in force under the legislation.gov.uk subject heading **EDUCATION**. Repeal
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [School Standards and Framework Act 1998](../../uk-parliament/acts/public/1998/31-school-standards-and-framework-act-1998/README.md) *(changes pending)* — 722 regulations on this topic made under it
-- [Education Act 1996](../../uk-parliament/acts/public/1996/56-education-act-1996/README.md) *(changes pending)* — 491 regulations on this topic made under it
+- [Education Act 1996](../../uk-parliament/acts/public/1996/56-education-act-1996/README.md) *(changes pending)* — 490 regulations on this topic made under it
 - [Education Reform Act 1988](../../uk-parliament/acts/public/1988/40-education-reform-act-1988/README.md) *(changes pending)* — 413 regulations on this topic made under it
-- [Education Act 2002](../../uk-parliament/acts/public/2002/32-education-act-2002/README.md) *(changes pending)* — 399 regulations on this topic made under it
+- [Education Act 2002](../../uk-parliament/acts/public/2002/32-education-act-2002/README.md) *(changes pending)* — 397 regulations on this topic made under it
 - [Teaching and Higher Education Act 1998](../../uk-parliament/acts/public/1998/30-teaching-and-higher-education-act-1998/README.md) *(changes pending)* — 303 regulations on this topic made under it
 - [Further and Higher Education Act 1992](../../uk-parliament/acts/public/1992/13-further-and-higher-education-act-1992/README.md) *(changes pending)* — 276 regulations on this topic made under it
 - [Education (Scotland) Act 1980](../../uk-parliament/acts/public/1980/44-education-scotland-act-1980/README.md) *(changes pending)* — 223 regulations on this topic made under it
@@ -24,13 +24,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Education (Schools) Act 1992](../../uk-parliament/acts/public/1992/38-education-schools-act-1992.md) — 45 regulations on this topic made under it
 - [Education (Schools) Act 1997](../../uk-parliament/acts/public/1997/59-education-schools-act-1997.md) — 44 regulations on this topic made under it
 - [Higher Education Act 2004](../../uk-parliament/acts/public/2004/8-higher-education-act-2004/README.md) *(changes pending)* — 44 regulations on this topic made under it
-- [The Education Reform (Northern Ireland) Order 1989](../../northern-ireland/orders-in-council/1989/2406-the-education-reform-northern-ireland-order-1989/README.md) *(changes pending)* — 42 regulations on this topic made under it
 - [Education Act 1997](../../uk-parliament/acts/public/1997/44-education-act-1997/README.md) *(changes pending)* — 40 regulations on this topic made under it
+- [The Education Reform (Northern Ireland) Order 1989](../../northern-ireland/orders-in-council/1989/2406-the-education-reform-northern-ireland-order-1989/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Learning and Skills Act 2000](../../uk-parliament/acts/public/2000/21-learning-and-skills-act-2000/README.md) *(changes pending)* — 37 regulations on this topic made under it
 - [Education (Additional Support for Learning) (Scotland) Act 2004](../../scotland/acts/2004/4-education-additional-support-for-learning-scotland-act-2004.md) — 33 regulations on this topic made under it
 - [Education Act 1994](../../uk-parliament/acts/public/1994/30-education-act-1994.md) *(changes pending)* — 32 regulations on this topic made under it
 - [Higher Education (Wales) Act 2015](../../wales/acts/2015/1-higher-education-wales-act-2015.md) — 32 regulations on this topic made under it
-- [Education Act 1973](../../uk-parliament/acts/public/1973/16-education-act-1973.md) — 31 regulations on this topic made under it
+- [Education Act 1973](../../uk-parliament/acts/public/1973/16-education-act-1973.md) — 30 regulations on this topic made under it
 - [Education and Skills Act 2008](../../uk-parliament/acts/public/2008/25-education-and-skills-act-2008/README.md) *(changes pending)* — 30 regulations on this topic made under it
 - [The Higher Education (Northern Ireland) Order 2005](../../northern-ireland/orders-in-council/2005/1116-the-higher-education-northern-ireland-order-2005.md) — 29 regulations on this topic made under it
 - [Additional Learning Needs and Education Tribunal (Wales) Act 2018](../../wales/acts/2018/2-additional-learning-needs-and-education-tribunal-wales-act-2018/README.md) — 27 regulations on this topic made under it
@@ -45,10 +45,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Education (Wales) Measure 2011](../../wales/measures/2011/7-education-wales-measure-2011.md) — 15 regulations on this topic made under it
 - [The Education (Northern Ireland) Order 2006](../../northern-ireland/orders-in-council/2006/1915-the-education-northern-ireland-order-2006.md) — 14 regulations on this topic made under it
 - [Education Act 2011](../../uk-parliament/acts/public/2011/21-education-act-2011/README.md) *(changes pending)* — 13 regulations on this topic made under it
-- [Education and Training (Scotland) Act 2000](../../scotland/acts/2000/8-education-and-training-scotland-act-2000.md) — 13 regulations on this topic made under it
 - [Standards in Scotland’s Schools etc. Act 2000](../../scotland/acts/2000/6-standards-in-scotlands-schools-etc-act-2000.md) — 13 regulations on this topic made under it
 - [Academies Act 2010](../../uk-parliament/acts/public/2010/32-academies-act-2010.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Curriculum and Assessment (Wales) Act 2021](../../wales/acts/2021/4-curriculum-and-assessment-wales-act-2021/README.md) *(changes pending)* — 12 regulations on this topic made under it
+- [Education and Training (Scotland) Act 2000](../../scotland/acts/2000/8-education-and-training-scotland-act-2000.md) — 12 regulations on this topic made under it
 - [Education (No. 2) Act 1986](../../uk-parliament/acts/public/1986/61-education-no-2-act-1986/README.md) — 11 regulations on this topic made under it
 - [School Standards and Organisation (Wales) Act 2013](../../wales/acts/2013/1-school-standards-and-organisation-wales-act-2013/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Self-Governing Schools etc. (Scotland) Act 1989](../../uk-parliament/acts/public/1989/39-self-governing-schools-etc-scotland-act-1989/README.md) — 11 regulations on this topic made under it
@@ -85,7 +85,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4632 in force, by year:
+4624 in force, by year:
 
 | year | in force |
 |---|---|
@@ -107,8 +107,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2011](2011.md) | 89 |
 | [2010](2010.md) | 119 |
 | [2009](2009.md) | 102 |
-| [2008](2008.md) | 132 |
-| [2007](2007.md) | 213 |
+| [2008](2008.md) | 131 |
+| [2007](2007.md) | 209 |
 | [2006](2006.md) | 171 |
 | [2005](2005.md) | 192 |
 | [2004](2004.md) | 154 |
@@ -119,7 +119,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [1999](1999.md) | 251 |
 | [1998](1998.md) | 195 |
 | [1997](1997.md) | 105 |
-| [1996](1996.md) | 133 |
+| [1996](1996.md) | 130 |
 | [1995](1995.md) | 95 |
 | [1994](1994.md) | 138 |
 | [1993](1993.md) | 119 |

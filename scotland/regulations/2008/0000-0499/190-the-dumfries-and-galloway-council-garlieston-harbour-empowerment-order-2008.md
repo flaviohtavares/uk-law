@@ -3,15 +3,15 @@ title: The Dumfries and Galloway Council (Garlieston) Harbour Empowerment Order 
 id: ssi/2008/190
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-05-14'
-text_date: '2008-05-23'
+text_date: '2017-04-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/190
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/190/pdfs/ssi_20080190_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/190/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Dumfries and Galloway Council (Garlieston) Harbour Empowerment Order 2008
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2008-05-23. See https://www.legislation.gov.uk/changes/affected/ssi/2008/190
+> Text as at 2017-04-01.
 >
 > Extent: Scotland.
 
@@ -70,6 +70,7 @@ This Order may be cited as the Dumfries and Galloway Council (Garlieston) Harbou
   - (a) by means of a handlebar operated linkage system (with or without a rudder at the stern); or
   - (b) by the person or persons riding the craft using his or their body weight for the purpose; or
   - (c) by a combination of the methods referred to respectively in (a) and (b) above;
+- “relevant person”, in relation to any property, rights or interests to which section 90B(5) of the Scotland Act 1998 applies, means the person who manages that property or those rights or interests;[^c-e6342cc4feeb9678d55142ac14a01338]
 - “special direction” means a direction given under article 21 below;
 - “tidal work” means so much of any work authorised by this Order as is in, under or over tidal waters or tidal lands below the level of high water;
 - “vessel” means every description of vessel, however propelled or moved, and includes any thing constructed or adapted for floating on or being submersed in water (whether permanently or temporarily), a seaplane on or in the water, a hovercraft, a hydrofoil and any amphibious vehicle.
@@ -138,7 +139,7 @@ This Order may be cited as the Dumfries and Galloway Council (Garlieston) Harbou
 (2) The Council shall not exercise the powers of paragraph (1)–
 
 - (a) in relation to any land not owned by it unless it first obtains the consent in writing of the owner thereof; or
-- (b) in relation to any part of the harbour in front of or adjoining land belonging to Her Majesty in right of Her Crown or to a government department or held in trust for Her Majesty for the purposes of a government department and protected by article 56 below, without the consent in writing of the Crown Estate Commissioners or, as the case may be, the government department.
+- (b) in relation to any part of the harbour in front of or adjoining land belonging to Her Majesty in right of Her Crown or to a government department or held in trust for Her Majesty for the purposes of a government department and protected by article 56 below, without the consent in writing of the Crown Estate Commissioners or, as the case may be, the government department or the relevant person[^c-b3429eb77ed4d8552aeebb00cc2a6289].
 
 #### 8. Tidal works not to be executed without approval by the Scottish Ministers[^c-4aaa60b38ae1354615f39b7a264615f4]
 
@@ -693,7 +694,7 @@ Nothing in this Order shall affect the jurisdiction or authority of the Commissi
 
 (1) Nothing in this Order affects prejudicially any estate, right, power, privilege, authority or exemption of the Crown and in particular and without prejudice to the generality of the foregoing, nothing in this Order authorises the Council to take, use, enter upon or in any manner interfere with, any land or interest in land (including any portion of the shore or bed of the sea or of any river, channel, creek, bay or estuary) or any rights of whatsoever description–
 
-- (a) belonging to Her Majesty in right of Her Crown and under the management of the Crown Estate Commissioners, without the consent in writing of those commissioners; or
+- (a) belonging to Her Majesty in right of Her Crown and under the management of the Crown Estate Commissioners or a relevant person[^c-9c87410fd23471d9d151202bd3bafd5a], without the consent in writing of those commissioners or (as the case may be) that person[^c-649fabdfaa764ac5841f5ce8028d3f8b]; or
 - (b) belonging to a government department or held in trust for Her Majesty for the purposes of a government department, without the consent in writing of that government department.
 
 (2) A consent under paragraph (1) above may be given unconditionally, or subject to terms and conditions.
@@ -711,6 +712,8 @@ Edinburgh
 ## SCHEDULE 1 — THE HARBOUR[^c-e9fc1381a602e11bb9dd3c95e4853e62]
 
 Articles 2 and 4
+
+[^c-e9fc1381a602e11bb9dd3c95e4853e62]
 
 An area of the sea enclosed on its seaward sides by imaginary straight lines–
 
@@ -787,6 +790,8 @@ This Order establishes Dumfries and Galloway Council as the harbour authority fo
 
 [^f00003]: Footnote: [1847 c. 27](https://www.legislation.gov.uk/ukpga/1847/27).
 
+[^c-e6342cc4feeb9678d55142ac14a01338]: Textual amendment: Words in [art. 2(1)](https://www.legislation.gov.uk/ssi/2008/190/article/2/1) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 109(2)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/109/2)
+
 [^c-8b44a3a11e5af2d3e200a5273a115a7c]: Commencement: Art. 3 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
 
 [^c-953d23bb6faa55cd09ee96dd98e63adf]: Commencement: Art. 4 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
@@ -798,6 +803,8 @@ This Order establishes Dumfries and Galloway Council as the harbour authority fo
 [^f00004]: Footnote: [1995 c. 21](https://www.legislation.gov.uk/ukpga/1995/21).
 
 [^c-ce6fd5b51aad2b52c05d879c1bcd3a07]: Commencement: Art. 7 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
+
+[^c-b3429eb77ed4d8552aeebb00cc2a6289]: Textual amendment: Words in [art. 7(2)(b)](https://www.legislation.gov.uk/ssi/2008/190/article/7/2/b) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 109(3)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/109/3)
 
 [^c-4aaa60b38ae1354615f39b7a264615f4]: Commencement: Art. 8 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
 
@@ -924,6 +931,10 @@ This Order establishes Dumfries and Galloway Council as the harbour authority fo
 [^c-8a5cc118a91774795a6227bf2296bbf8]: Commencement: Art. 55 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
 
 [^c-8c3ad161f796a855e8a7616ef47ae9e1]: Commencement: Art. 56 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
+
+[^c-9c87410fd23471d9d151202bd3bafd5a]: Textual amendment: Words in [art. 56(1)(a)](https://www.legislation.gov.uk/ssi/2008/190/article/56/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 109(4)(a)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/109/4/a)
+
+[^c-649fabdfaa764ac5841f5ce8028d3f8b]: Textual amendment: Words in [art. 56(1)(a)](https://www.legislation.gov.uk/ssi/2008/190/article/56/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [para. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 109(4)(b)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/109/4/b)
 
 [^c-e9fc1381a602e11bb9dd3c95e4853e62]: Commencement: Sch. 1 in force at 23.5.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/190/article/1)
 

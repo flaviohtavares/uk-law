@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 201
 act: The Court of Protection Rules 2007
 section: '201'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/201
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 201
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 201. Objections to registration of an enduring power of attorney: request for directions
+## 201. Objections to registration of an enduring power of attorney: request for directions[^c-a0ce4dbf3c9d403b9fadccf6cc31c772]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) This rule applies in any case where—
 
@@ -42,3 +48,7 @@ summary: ''
 - (c) set out the steps required to make such an application.
 
 (7) “**Notice of objection**” means a notice of objection which is made in accordance with paragraph 13(4) of Schedule 4 to the Act.
+
+## Annotations
+
+[^c-a0ce4dbf3c9d403b9fadccf6cc31c772]: Commencement: Rule 201 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

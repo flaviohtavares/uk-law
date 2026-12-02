@@ -3,16 +3,16 @@ title: The Police Service of Scotland (Special Constables) Regulations 2013
 id: ssi/2013/43
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2013-02-06'
-text_date: '2020-12-31'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2013/43
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2013/43/pdfs/ssipn_20130043_en.pdf
 - http://www.legislation.gov.uk/ssi/2013/43/pdfs/ssi_20130043_en.pdf
 - http://www.legislation.gov.uk/ssi/2013/43/data.pdf
-pending_changes: 9
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Police Service of Scotland (Special Constables) Regulations 2013
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2020-12-31. See https://www.legislation.gov.uk/changes/affected/ssi/2013/43
+> Text as at 2026-11-26.
 >
 > Extent: Scotland.
 
@@ -61,14 +61,15 @@ These Regulations may be cited as the Police Service of Scotland (Special Consta
 (1) In these Regulations—
 
 - “the 2012 Act” means the Police and Fire Reform (Scotland) Act 2012;
+- “[^c-07689a1f8bff11ffd2f4935b96119e50]**Conduct Regulations**” means the Police Service of Scotland (Conduct) Regulations 2014 and the Police Service of Scotland (Senior Officers) (Conduct) Regulations 2013,
 - “the deputy chief constable” means the deputy chief constable designated under regulation 4 of the Police Service of Scotland (Conduct) Regulations 2013[^f00002];
 - “[^c-cde40ec9222868fb5ce4899fbe394750]EEA State” means—
   - (a) a State which is a member State of the EU; or
   - (b) any other State which is a party to the Agreement on the European Economic Area signed at Oporto on 2nd May 1992, together with the Protocol adjusting that Agreement signed at Brussels on 17th March 1993;
-- “inquiry officer” means a constable who is selected under regulation 14;
-- “misconduct” is construed in accordance with regulation 11;
-- “misconduct officer” means a constable who is selected under regulation 16;
-- “nominated officer” means a constable who is selected under regulation 13;
+- [^c-1911c52c6bbc6c1d0e22c158febcafdc]...
+- [^c-d3924c5be8837b023795141c734d04da]...
+- [^c-fdec241d78ca0bc3a89e379047a943d5]...
+- [^c-29508cf4169a7672b8de9ea137c98d4a]...
 - “police force” means, except in relation to Schedule 3—
   - (a) a police force maintained under section 2(1) of the Police Act 1996[^f00003];
   - (b) a police force maintained before 1st April 2013 under the Police (Scotland) Act 1967[^f00004];
@@ -162,10 +163,7 @@ These Regulations may be cited as the Police Service of Scotland (Special Consta
 - (h)[^c-5dcec94c1bba73004dfd73ad0e54dc18] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (i) a record of the special constable’s service in the Police Service, including postings, transfers, removals, injuries received, periods of illness, attendances at training courses, commendations, rewards, punishments, disposals and the date of the special constable ceasing to be a special constable with the reason, cause or manner thereof.
 
-(3) The chief constable must expunge from the personal record of a special constable—
-
-- (a) any record of any disposal made by the misconduct officer under regulation 17(2)(e) after 3 years from the relevant date; and
-- (b) any record of any other final disposals made under regulation 17 or 18, after 3 consecutive years free, from the relevant date, of any such disposal being imposed on that special constable in relation to another matter.
+(3)[^c-5cfdee73f7480f2a92d3304a7b0b5f24] The chief constable must expunge from the personal record of a special constable any record of a disposal made under the Conduct Regulations where, for a period of 3 years beginning with the date of that disposal, the special constable has not received any further disciplinary sanction other than a single written warning.
 
 (4) Where any such record as is mentioned in paragraph (3) is expunged from a special constable’s record, so much of that personal record as relates to any such expunged record must be destroyed and a new part made out so as not to disclose that the expunged record existed.
 
@@ -173,10 +171,7 @@ These Regulations may be cited as the Police Service of Scotland (Special Consta
 
 (6) Where a special constable ceases to be a special constable, that special constable’s personal record must be kept for such time as the chief constable thinks fit and must then be destroyed.
 
-(7) In this regulation “relevant date” means—
-
-- (a) if the chief constable was not requested to review the matter in accordance with regulation 18, the date on which the disposal was, or disposals were, imposed on the special constable concerned by the misconduct officer; or
-- (b) if the chief constable is requested to review the matter in accordance with regulation 18, the date on which the disposal was, or disposals were, imposed on the special constable concerned by the chief constable.
+(7)[^c-fc07d1a2b076bbf461de726adae3238f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 8. Personal record of special constable leaving the Police Service[^c-d89edf31ef4f58b726e8a1738a33ea67]
 
@@ -227,184 +222,49 @@ These Regulations may be cited as the Police Service of Scotland (Special Consta
 
 (3) In this regulation “travelling time” means time spent by a special constable in travelling to and from that special constable’s home or place of employment to any place where that special constable is required to attend for the purpose of, or in connection with, carrying out his or her duties.
 
-## PART 4 — MISCONDUCT
+## PART 4 — MISCONDUCT[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-### 11. Misconduct[^c-cae2dd984d9ad6f9a115abe985e3dfcc]
+**No longer in force.**
 
-For the purposes of these Regulations, an act or omission of a special constable amounts to misconduct if it is conduct of a type mentioned in Schedule 2.
+### 11. Misconduct[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-### 12. Preliminary procedures[^c-edb652f4326c2cc20a60fac240e1fecb]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) The deputy chief constable must prepare and maintain procedures for the consideration and handling of any report, complaint or allegation from which it may reasonably be inferred that an act, omission or an alleged act or omission of a special constable amounts, or may amount, to misconduct.
+### 12. Preliminary procedures[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(2) Where a report, complaint or allegation of the type specified in paragraph (1) has been received, the deputy chief constable may—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) consider that report, complaint or allegation in the first instance and, unless regulation 20 applies, decide whether an inquiry into the matter should take place; or
-- (b) select a nominated officer to consider the report, complaint or allegation in the first instance who will, unless regulation 20 applies, decide whether an inquiry into the matter should take place.
+### 13. The nominated officer[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(3) Where it is decided that an inquiry into the report, complaint or allegation should not take place, the deputy chief constable or, if paragraph (2)(b) is applicable, the nominated officer may conclude the matter in accordance with any procedures set down by the deputy chief constable under paragraph (1).
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(4) Where it is decided that an inquiry into the report, complaint or allegation should take place, the deputy chief constable or, if paragraph (2)(b) is applicable, the nominated officer must select an inquiry officer to carry out an inquiry into the matter.
+### 14. The inquiry officer[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-### 13. The nominated officer[^c-6e62043e4fd2482a78133dbfbb68500e]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) The nominated officer must be selected by the deputy chief constable.
+### 15. Inquiry procedure[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(2) The nominated officer must be a constable—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) other than a special constable; and
-- (b) holding such rank as the deputy chief constable considers to be appropriate.
+### 16. The misconduct officer[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(3) The nominated officer must not be—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) the chief constable;
-- (b) a deputy chief constable;
-- (c) any constable who the deputy chief constable considers is or appears to be a material witness to the complaint, report or allegation which has been received; or
-- (d) any other constable who the deputy chief constable considers is or appears to be an interested party.
+### 17. Procedure on receipt of inquiry officer’s report[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-### 14. The inquiry officer[^c-ededf73ef53d28654b8a0694ca3d672c]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) The inquiry officer must be selected by the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer.
+### 18. Review by the chief constable[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(2) The inquiry officer must be a constable of at least the rank of inspector.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) The inquiry officer must not be—
+### 19. Suspension[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-- (a) the chief constable;
-- (b) a deputy chief constable;
-- (c) the misconduct officer;
-- (d) any constable who the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer considers is or appears to be a material witness to the report, complaint or allegation which has been received; or
-- (e) any other constable who the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer considers is or appears to be an interested party.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 15. Inquiry procedure[^c-69f0f81b17211465fdc63c75445926fd]
+### 20. Alleged criminal offence[^c-7b3aa1119ddb1c457e027fa8a1822017]
 
-(1) Subject to regulation 20, and unless it would be prejudicial to the carrying out of an inquiry, the inquiry officer must as soon as reasonably practicable after his or her selection give oral or written notice to the special constable concerned—
-
-- (a) of the nature of the report, complaint or allegation;
-- (b) that there is to be an inquiry into the report, complaint or allegation;
-- (c) of that special constable’s right to make written or oral comments on the report, complaint or allegation but that any comments which are made may be used in evidence in relation to any misconduct matter considered in accordance with these Regulations; and
-- (d) of that special constable’s right to be accompanied by a representative whom he or she may select, who must not be an interested party, to any meeting, interview or hearing with the inquiry officer.
-
-(2) The inquiry officer must give notice of the information specified in paragraph (1) to the special constable concerned before submitting a written report to the misconduct officer in accordance with paragraph (3).
-
-(3) After completing the inquiry into the report, complaint or allegation, the inquiry officer must submit a written report to the misconduct officer in relation to the matter.
-
-### 16. The misconduct officer[^c-b254da33144d7a477c966614261bfb1d]
-
-(1) The misconduct officer must be selected by the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer.
-
-(2) The misconduct officer must be a constable of at least the rank of superintendent.
-
-(3) The misconduct officer shall not be—
-
-- (a) the chief constable;
-- (b) a deputy chief constable;
-- (c) the inquiry officer;
-- (d) any constable who the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer considers is or appears to be a material witness to the report, complaint or allegation which has been received; or
-- (e) any other constable who the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer considers is or appears to be an interested party.
-
-### 17. Procedure on receipt of inquiry officer’s report[^c-985b4f0005ef88bbc7df3f0c1de0b810]
-
-(1) After considering the report submitted by the inquiry officer, the misconduct officer may—
-
-- (a) take no further action; or
-- (b) record a finding of misconduct and impose any of the disposals in paragraph (2).
-
-(2) The disposals are—
-
-- (a) dismissal from the Police Service;
-- (b) requirement to resign from the Police Service, either forthwith or at such date as is specified in the decision, as an alternative to dismissal;
-- (c) warning;
-- (d) requirement to attend any counselling which the misconduct officer considers to be necessary; or
-- (e) requirement to attend any training which the misconduct officer considers to be necessary,
-
-and separate disposals may be made in relation to separate findings.
-
-(3) The special constable concerned must be notified in writing of—
-
-- (a) the finding of the misconduct officer;
-- (b) any disposal which has been imposed by the misconduct officer; and
-- (c) the reasons why the misconduct officer has made such a finding and imposed any such disposal,
-
-within 7 days of such a decision being made.
-
-(4) The misconduct officer must not make a finding of misconduct and impose a disposal specified in paragraph (2) unless the special constable concerned has—
-
-- (a) been given the opportunity of being heard at a meeting before the misconduct officer;
-- (b) been provided with at least 21 days written notice of—
-  - (i) the date, place and time of such a meeting;
-  - (ii) the nature of the report, complaint or allegation; and
-  - (iii) the disposals which are available to the misconduct officer under paragraph (2); and
-- (c) been informed of his or her right to be accompanied by a representative whom he or she may select, who must not be an interested party, to any meeting with the misconduct officer.
-
-(5) Where the special constable concerned—
-
-- (a) has been given written notice of a meeting with the misconduct officer in accordance with paragraph (4)(b); and
-- (b) does not attend that meeting with the misconduct officer,
-
-the misconduct officer may make a finding of misconduct and impose a disposal under paragraph (2) without having heard from the special constable, if it appears to the misconduct officer just and proper to do so.
-
-### 18. Review by the chief constable[^c-13e91fe11eb29718bf45988436d387ca]
-
-(1) Where a finding of misconduct has been recorded and a disposal has been imposed on a special constable under regulation 17(2)(a), (b) or (c), the special constable concerned is entitled to request the chief constable to review that finding or that disposal or both.
-
-(2) A request for a review must be made in writing to the chief constable within 28 days of the special constable concerned receiving written notification from the misconduct officer of the matters specified in regulation 17(3).
-
-(3) The request for a review must state the grounds on which the review is requested.
-
-(4) A review which is requested by a special constable in accordance with this regulation must not be carried out by the chief constable unless that special constable has—
-
-- (a) been given the opportunity of being heard before the chief constable; and
-- (b) been informed in writing of his or her right to be accompanied by a representative whom he or she may select, who must not be an interested party, to any meeting or interview with the chief constable.
-
-(5) The chief constable may—
-
-- (a) confirm or overturn the finding of the misconduct officer;
-- (b) decide to overturn a disposal which has been imposed by the misconduct officer because he or she considers that it is not necessary to take any action in relation to the finding;
-- (c) impose a different disposal which is specified in regulation 17(2) but may not impose a sanction which is greater than that imposed by the misconduct officer,
-
-and separate disposals may be made in relation to separate findings.
-
-(6) The special constable concerned must be notified in writing of the decision of the chief constable under paragraph (5) and must be provided with a written statement of the reasons made for making such a decision, within 7 days of the decision being made.
-
-(7) The decision of the chief constable under paragraph (5) takes effect by substituting the decision or, as the case may be, part of the decision of the misconduct officer from the date on which that decision was made.
-
-(8) Where a special constable decides to request a review of the finding made or the disposal imposed by the misconduct officer, the decision of the chief constable following such a review is final.
-
-### 19. Suspension[^c-cdc2daa155403421f58ceb9d3fb691e5]
-
-(1) Where a report, complaint or allegation is received from which it may reasonably be inferred that an act, omission or an alleged act or omission of a special constable concerned—
-
-- (a) may amount to misconduct; or
-- (b) may constitute a criminal offence,
-
-the special constable concerned may be suspended from duty by the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer.
-
-(2) The deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer—
-
-- (a) may terminate a suspension imposed on the special constable under paragraph (1), with effect from the date of the suspension or any subsequent date;
-- (b) must terminate a suspension imposed on the special constable concerned under paragraph (1) when—
-  - (i) it is decided, in accordance with regulation 12(2)(b), that there will not be an inquiry into the report, complaint or allegation, unless the special constable concerned has submitted his or her resignation; or
-  - (ii) misconduct proceedings have been completed but have not resulted in a disposal of dismissal from the Police Service or a requirement to resign from the Police Service as an alternative to dismissal, unless the special constable concerned submitted his or her resignation before misconduct proceedings were concluded.
-
-(3) Where the deputy chief constable or the nominated officer have terminated the suspension of the special constable concerned, that special constable may not be suspended again in respect of the report, complaint or allegation which led to the initial suspension, unless further information comes to light and the deputy chief constable or the nominated officer, after considering that information, determine that it would be in the best interests of the Police Service to suspend that special constable for a further period.
-
-(4) Subject to the provisions of this regulation, these Regulations apply to a special constable who has been suspended from duty.
-
-### 20. Alleged criminal offence[^c-89f1cfe5097b97dda3c37dd088785f5d]
-
-(1) Despite anything in regulations 11 to 19, where a report, complaint or allegation is received from which it may reasonably be inferred that a special constable may have committed a criminal offence, the deputy chief constable must, as soon as possible, refer the matter to the procurator fiscal.
-
-(2) If the matter is referred to the procurator fiscal, the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer, may decide—
-
-- (a) not to select an inquiry officer, in accordance with regulation 14, for the purpose of inquiring into the matter; or
-- (b) where an inquiry officer has been selected in accordance with regulation 14, to instruct that officer not to give written notice to the special constable concerned of the matters specified in regulation 15(1) and not to carry out an inquiry into any matter arising out of or referred to in that report, complaint or allegation, in so far as it might be the subject of criminal proceedings,
-
-until the procurator fiscal has intimated either that criminal proceedings are not to be brought in respect of any matter arising out of or referred to in that report, complaint or allegation or, if he or she has intimated that criminal proceedings are to be brought, those proceedings are completed.
-
-(3) If the deputy chief constable or, if regulation 12(2)(b) is applicable, the nominated officer decides to exercise the power conferred by paragraph (2), he or she must ensure that the special constable concerned is informed in writing that misconduct proceedings may be taken, irrespective of whether or not criminal proceedings are brought against him or her or of the disposal of any such proceedings.
-
-(4) Where the criminal offence referred to in paragraph (1) may have been committed in any part of the United Kingdom (other than Scotland) or in any of the Channel Islands or the Isle of Man, the references to “procurator fiscal” are to be construed as references to the person who either has responsibility for considering whether to institute criminal proceedings in relation to the matter or has instituted such proceedings.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## PART 5 — ALLOWANCES, PERIODIC PAYMENTS AND EXPENSES
 
@@ -481,36 +341,29 @@ Regulation 3(1)
 
 **3.**[^c-5d690f839cbda91f97d05328d75a9b26] A special constable must not wilfully refuse or neglect to discharge any lawful debt.
 
-## SCHEDULE 2 — CONDUCT CONSTITUTING MISCONDUCT
+## SCHEDULE 2 — CONDUCT CONSTITUTING MISCONDUCT[^c-66efea3a611d8cf7b2213185250fbf87]
+
+**No longer in force.**
 
 Regulation 11
 
-**1.**[^c-4c18126c1a0af090c6d1254ab4446808] Conduct likely to bring discredit on the police, including—
+**1.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) insubordination or incivility;
-- (b) corrupt practice;
-- (c) breach of confidence;
-- (d) drinking any intoxicating liquor while on duty or being unfit for duty through such liquor;
-- (e) suppression of complaints;
-- (f) wilful or careless damage to, or loss of, property belonging to the Police Service, the Authority, the chief constable or within the care of the Police Service;
-- (g) disorderly conduct; or
-- (h) acting towards, or treating, any person in an oppressive or improper manner.
+**2.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**2.**[^c-abdf218bb0cb7d1d09d36667c4b0c971] Failure to comply, without good and sufficient cause, with a lawful order.
+**3.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-d57c5c041d06c9ed0983fbd1474c7be6] Failure to report any matter which it is the special constable’s duty to report or to account for any act or omission occurring in the ordinary course of duty which he or she has a duty to account for.
+**4.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.**[^c-39f73ea571b90a57fc0a5c7acbaa5c55] Neglect of duty.
+**5.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.**[^c-2069420873ff77438d53e8c05b02d6f5] Wilful or careless falsehood.
+**6.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-7ed8d6d55fb4912c9791703b1095d5c6] Malingering.
+**7.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**7.**[^c-31b5667cfac35ea27e9aef571ffe6687] Being absent from duty, or late for duty, without leave.
+**8.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**8.**[^c-5faa879d8934e74fed4284b936c8bde2] Contravention of regulation 4 or Schedule 1.
-
-**9.**[^c-43113992161a4140aa7fbc73e8b5cc3e] Having been found guilty of a criminal offence in a criminal court in any part of the United Kingdom or in any of the Channel Islands or the Isle of Man.
+**9.**[^c-66efea3a611d8cf7b2213185250fbf87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## SCHEDULE 3 — TRANSITIONALS, SAVINGS AND REVOCATIONS
 
@@ -647,9 +500,19 @@ Part 8 and Schedule 3 make transitional provision in respect of special constab
 
 [^c-6cc556bc4a5ce6caa0ab0818df2061d1]: Commencement: [Reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 
+[^c-07689a1f8bff11ffd2f4935b96119e50]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) inserted (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(2)(a)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/2/a) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
 [^f00002]: Footnote: [S.S.I. 2013/60](https://www.legislation.gov.uk/ssi/2013/60).
 
 [^c-cde40ec9222868fb5ce4899fbe394750]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2013/43/regulation/2/1) inserted (13.5.2013) by [The Police Service of Scotland (Amendment) Regulations 2013 (S.S.I. 2013/122)](https://www.legislation.gov.uk/ssi/2013/122), [regs. 1](https://www.legislation.gov.uk/ssi/2013/122/regulation/1), [3(2)](https://www.legislation.gov.uk/ssi/2013/122/regulation/3/2)
+
+[^c-1911c52c6bbc6c1d0e22c158febcafdc]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(2)(b)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/2/b) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
+[^c-d3924c5be8837b023795141c734d04da]: Textual amendment: Word in [reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(2)(c)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/2/c) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
+[^c-fdec241d78ca0bc3a89e379047a943d5]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(2)(d)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/2/d) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
+[^c-29508cf4169a7672b8de9ea137c98d4a]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/ssi/2013/43/regulation/2) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(2)(e)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/2/e) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
 
 [^f00003]: Footnote: [1996 c.16](https://www.legislation.gov.uk/ukpga/1996/16); section 2 was amended by the Police Reform and Social Responsibility Act [2011 (c.13)](https://www.legislation.gov.uk/ukpga/2011/13), section 99 and Schedule 16, paragraph 4.
 
@@ -689,6 +552,10 @@ Part 8 and Schedule 3 make transitional provision in respect of special constab
 
 [^c-5dcec94c1bba73004dfd73ad0e54dc18]: Textual amendment: [Reg. 7(2)(h)](https://www.legislation.gov.uk/ssi/2013/43/regulation/7/2/h) omitted (18.5.2013) by virtue of [The Police Service of Scotland (Amendment) (No. 2) Regulations 2013 (S.S.I. 2013/125)](https://www.legislation.gov.uk/ssi/2013/125), [regs. 1](https://www.legislation.gov.uk/ssi/2013/125/regulation/1), [4(2)(b)](https://www.legislation.gov.uk/ssi/2013/125/regulation/4/2/b)
 
+[^c-5cfdee73f7480f2a92d3304a7b0b5f24]: Textual amendment: [Reg. 7(3)](https://www.legislation.gov.uk/ssi/2013/43/regulation/7/3) substituted (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(3)(a)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/3/a) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
+[^c-fc07d1a2b076bbf461de726adae3238f]: Textual amendment: [Reg. 7(7)](https://www.legislation.gov.uk/ssi/2013/43/regulation/7/7) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 1(3)(b)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/1/3/b) (with [sch. 2 para. 1(4)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/4))
+
 [^c-d89edf31ef4f58b726e8a1738a33ea67]: Commencement: [Reg. 8](https://www.legislation.gov.uk/ssi/2013/43/regulation/8) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 
 [^c-82d15cf8d34a9d60c0a2fbc3a106a546]: Commencement: [Reg. 9](https://www.legislation.gov.uk/ssi/2013/43/regulation/9) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
@@ -707,25 +574,7 @@ Part 8 and Schedule 3 make transitional provision in respect of special constab
 
 [^c-2487c1a0a0d6b6392373657958641da8]: Commencement: [Reg. 10](https://www.legislation.gov.uk/ssi/2013/43/regulation/10) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 
-[^c-cae2dd984d9ad6f9a115abe985e3dfcc]: Commencement: [Reg. 11](https://www.legislation.gov.uk/ssi/2013/43/regulation/11) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-edb652f4326c2cc20a60fac240e1fecb]: Commencement: [Reg. 12](https://www.legislation.gov.uk/ssi/2013/43/regulation/12) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-6e62043e4fd2482a78133dbfbb68500e]: Commencement: [Reg. 13](https://www.legislation.gov.uk/ssi/2013/43/regulation/13) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-ededf73ef53d28654b8a0694ca3d672c]: Commencement: [Reg. 14](https://www.legislation.gov.uk/ssi/2013/43/regulation/14) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-69f0f81b17211465fdc63c75445926fd]: Commencement: [Reg. 15](https://www.legislation.gov.uk/ssi/2013/43/regulation/15) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-b254da33144d7a477c966614261bfb1d]: Commencement: [Reg. 16](https://www.legislation.gov.uk/ssi/2013/43/regulation/16) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-985b4f0005ef88bbc7df3f0c1de0b810]: Commencement: [Reg. 17](https://www.legislation.gov.uk/ssi/2013/43/regulation/17) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-13e91fe11eb29718bf45988436d387ca]: Commencement: [Reg. 18](https://www.legislation.gov.uk/ssi/2013/43/regulation/18) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-cdc2daa155403421f58ceb9d3fb691e5]: Commencement: [Reg. 19](https://www.legislation.gov.uk/ssi/2013/43/regulation/19) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-89f1cfe5097b97dda3c37dd088785f5d]: Commencement: [Reg. 20](https://www.legislation.gov.uk/ssi/2013/43/regulation/20) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
+[^c-7b3aa1119ddb1c457e027fa8a1822017]: Textual amendment: [Pt. 4](https://www.legislation.gov.uk/ssi/2013/43/part/4) revoked (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 2 para. 1(1)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/1) (with [sch. 2 para. 1(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/2))
 
 [^c-44c2295efe6c9258ce465333b86baf2b]: Commencement: [Reg. 21](https://www.legislation.gov.uk/ssi/2013/43/regulation/21) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 
@@ -743,23 +592,7 @@ Part 8 and Schedule 3 make transitional provision in respect of special constab
 
 [^c-5d690f839cbda91f97d05328d75a9b26]: Commencement: [Sch. 1 para. 3](https://www.legislation.gov.uk/ssi/2013/43/schedule/1/paragraph/3) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 
-[^c-4c18126c1a0af090c6d1254ab4446808]: Commencement: [Sch. 2 para. 1](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/1) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-abdf218bb0cb7d1d09d36667c4b0c971]: Commencement: [Sch. 2 para. 2](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/2) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-d57c5c041d06c9ed0983fbd1474c7be6]: Commencement: [Sch. 2 para. 3](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/3) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-39f73ea571b90a57fc0a5c7acbaa5c55]: Commencement: [Sch. 2 para. 4](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/4) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-2069420873ff77438d53e8c05b02d6f5]: Commencement: [Sch. 2 para. 5](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/5) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-7ed8d6d55fb4912c9791703b1095d5c6]: Commencement: [Sch. 2 para. 6](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/6) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-31b5667cfac35ea27e9aef571ffe6687]: Commencement: [Sch. 2 para. 7](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/7) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-5faa879d8934e74fed4284b936c8bde2]: Commencement: [Sch. 2 para. 8](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/8) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
-
-[^c-43113992161a4140aa7fbc73e8b5cc3e]: Commencement: [Sch. 2 para. 9](https://www.legislation.gov.uk/ssi/2013/43/schedule/2/paragraph/9) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
+[^c-66efea3a611d8cf7b2213185250fbf87]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/ssi/2013/43/schedule/2) revoked (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 2 para. 1(1)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/1) (with [sch. 2 para. 1(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/1/2))
 
 [^c-2d7ceec3081166ef3979940da9315185]: Commencement: [Sch. 3 para. 1](https://www.legislation.gov.uk/ssi/2013/43/schedule/3/paragraph/1) in force at 1.4.2013, see [reg. 1](https://www.legislation.gov.uk/ssi/2013/43/regulation/1)
 

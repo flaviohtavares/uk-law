@@ -3,16 +3,16 @@ title: The Consular Fees (Amendment) Order 2007
 id: uksi/2007/1680
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-13'
-text_date: null
-extent: null
+text_date: '2007-06-13'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1680
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1680/pdfs/uksiem_20071680_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1680/pdfs/uksi_20071680_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1680/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1680/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Consular Fees (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1680
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 1680
 
@@ -44,9 +50,9 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred on Her by section 1(1) of the Consular Fees Act 1980[^f00001] is pleased, by and with the advice of Her Privy Council, to order, and it is ordered, as follows:
 
-**1.** This Order may be cited as the Consular Fees (Amendment) Order 2007 and shall come into force on 4th October 2007.
+**1.**[^c-fc1cf5a4f78828d178dd0cb34fff74ee] This Order may be cited as the Consular Fees (Amendment) Order 2007 and shall come into force on 4th October 2007.
 
-**2.** Schedule 1 to the Consular Fees Order 2007[^f00002] shall be amended as follows—
+**2.**[^c-ac08d945ecdb10cff4b2b27162795b72] Schedule 1 to the Consular Fees Order 2007[^f00002] shall be amended as follows—
 
 - (a) In Part 1, fee 6 (b) shall be replaced with the following—
 
@@ -118,5 +124,9 @@ A full regulatory impact assessment of the effect that this instrument will have
 ## Annotations
 
 [^f00001]: Footnote: [1980 c.23](https://www.legislation.gov.uk/ukpga/1980/23).
+
+[^c-fc1cf5a4f78828d178dd0cb34fff74ee]: Commencement: Art. 1 in force at 4.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1680/article/1)
+
+[^c-ac08d945ecdb10cff4b2b27162795b72]: Commencement: Art. 2 in force at 4.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1680/article/1)
 
 [^f00002]: Footnote: [S.I. 2007/649](https://www.legislation.gov.uk/uksi/2007/649).

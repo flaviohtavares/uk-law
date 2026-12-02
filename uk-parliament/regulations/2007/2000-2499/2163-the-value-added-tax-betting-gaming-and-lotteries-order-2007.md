@@ -3,16 +3,16 @@ title: The Value Added Tax (Betting, Gaming and Lotteries) Order 2007
 id: uksi/2007/2163
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-07-25'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2163
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2163/pdfs/uksiem_20072163_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2163/pdfs/uksi_20072163_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2163/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2163/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Value Added Tax (Betting, Gaming and Lotteries) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2163
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 2163
 
@@ -44,17 +50,17 @@ Coming into force
 
 The Treasury make the following Order in exercise of the powers conferred by sections 31(2) and 96(9) of the Value Added Tax Act 1994[^f00001]:
 
-**1.** This Order may be cited as the Value Added Tax (Betting, Gaming and Lotteries) Order 2007 and comes into force on 1st September 2007.
+**1.**[^c-4c15633b1e2a282397df2a846259c42a] This Order may be cited as the Value Added Tax (Betting, Gaming and Lotteries) Order 2007 and comes into force on 1st September 2007.
 
-**2.** Group 4 of Schedule 9 to the Value Added Tax Act 1994[^f00002] (exemptions: betting, gaming and lotteries) is amended as follows.
+**2.**[^c-448f2e55ce7c4e85f1ac136777b98f93] Group 4 of Schedule 9 to the Value Added Tax Act 1994[^f00002] (exemptions: betting, gaming and lotteries) is amended as follows.
 
-**3.** In Note (1) (matters not included within item 1), for paragraph (b) (together with the “or” following it) substitute–
+**3.**[^c-a19383f0f765aba706197c5914ff2e95] In Note (1) (matters not included within item 1), for paragraph (b) (together with the “or” following it) substitute–
 
 > - (b) the granting of a right to play a game of chance for a prize unless the playing of the game is excepted from this paragraph by Note (5); or
 
 .
 
-**4.** After Note 4 insert–
+**4.**[^c-ece7a2e407b3ad060ab3b307661865ae] After Note 4 insert–
 
 > (5) The playing of a game of chance for a prize is excepted from Note (1)(b) if the playing of the game constitutes–
 >
@@ -130,7 +136,15 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1994 c. 23](https://www.legislation.gov.uk/ukpga/1994/23).
 
+[^c-4c15633b1e2a282397df2a846259c42a]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
+
+[^c-448f2e55ce7c4e85f1ac136777b98f93]: Commencement: Art. 2 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
+
 [^f00002]: Footnote: Group 4 of Schedule 9 was amended by [S.I. 2006/2685](https://www.legislation.gov.uk/uksi/2006/2685).
+
+[^c-a19383f0f765aba706197c5914ff2e95]: Commencement: Art. 3 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
+
+[^c-ece7a2e407b3ad060ab3b307661865ae]: Commencement: Art. 4 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
 
 [^f00003]: Footnote: See sections 26A – 26M of the Betting and Gaming Duties Act [1981 (c. 63)](https://www.legislation.gov.uk/ukpga/1981/63), inserted by Part 1 of Schedule 1 to the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11).
 

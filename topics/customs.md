@@ -7,13 +7,13 @@ Laws in force under the legislation.gov.uk subject heading **CUSTOMS**. Repealed
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Taxation (Cross-border Trade) Act 2018](../uk-parliament/acts/public/2018/22-taxation-cross-border-trade-act-2018/README.md) *(changes pending)* — 145 regulations on this topic made under it
-- [Export Control Act 2002](../uk-parliament/acts/public/2002/28-export-control-act-2002.md) — 55 regulations on this topic made under it
-- [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 44 regulations on this topic made under it
+- [Export Control Act 2002](../uk-parliament/acts/public/2002/28-export-control-act-2002.md) — 53 regulations on this topic made under it
+- [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 45 regulations on this topic made under it
 - [Finance Act 2003](../uk-parliament/acts/public/2003/14-finance-act-2003/README.md) *(changes pending)* — 23 regulations on this topic made under it
 
 ## Regulations
 
-289 in force.
+288 in force.
 
 **2026**
 
@@ -33,6 +33,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Free Zone (Customs Site No. 1 Celtic) Designation Order 2026](../uk-parliament/regulations/2026/0000-0499/80-the-free-zone-customs-site-no-1-celtic-designation-order-2026.md) *(as originally made)*
 - [The Free Zone (Customs Site No. 2 Freeport East) Designation Order 2026](../uk-parliament/regulations/2026/1000-1499/1007-the-free-zone-customs-site-no-2-freeport-east-designation-order-2026.md) *(changes pending)*
 - [The Free Zone (Customs Site No. 3 Thames Freeport) Designation Order 2026](../uk-parliament/regulations/2026/0000-0499/314-the-free-zone-customs-site-no-3-thames-freeport-designation-order-2026.md) *(changes pending)*
+- [The Free Zones (Revocation and Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1261-the-free-zones-revocation-and-amendment-order-2026.md) *(as originally made)*
 - [The Pleasure Craft (Arrival and Report) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/819-the-pleasure-craft-arrival-and-report-amendment-no-2-regulations-2026.md) *(as originally made)*
 
 **2025**
@@ -346,8 +347,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Control of Cash (Penalties) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1509-the-control-of-cash-penalties-regulations-2007.md)
-- [The Export Control (Iran) Order 2007](../uk-parliament/regulations/2007/1500-1999/1526-the-export-control-iran-order-2007.md) *(changes pending)*
-- [The Export Control (North Korea) Order 2007](../uk-parliament/regulations/2007/1000-1499/1334-the-export-control-north-korea-order-2007.md) *(changes pending)*
 - [The Export and Trade Control Order 2007](../uk-parliament/regulations/2007/1500-1999/1863-the-export-and-trade-control-order-2007.md) *(as originally made)*
 - [The Goods Infringing the Olympics and Paralympics Association Rights (Customs) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1508-the-goods-infringing-the-olympics-and-paralympics-association-rights-customs-reg.md) *(as originally made)*
 

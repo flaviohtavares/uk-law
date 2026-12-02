@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2016-12-11'
-text_date: '2026-10-30'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2016/1154
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2016/1154/pdfs/uksiem_20161154_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1154/pdfs/uksi_20161154_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1154/data.pdf
-pending_changes: 74
+pending_changes: 73
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Environmental Permitting (England and Wales) Regulations 2016
 
-> **Warning: changes not yet applied to this text (74).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1154
+> **Warning: changes not yet applied to this text (73).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1154
 >
 > Extent: England, Wales.
 

@@ -3,16 +3,16 @@ title: The Social Fund (Child Funeral Fund) (No. 2) (Amendment) Regulations (Nor
 id: nisr/2026/182
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-10-20'
-text_date: '2026-10-20'
+text_date: '2026-12-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/182
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/182/pdfs/nisrem_20260182_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/182/pdfs/nisr_20260182_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/182/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Social Fund (Child Funeral Fund) (No. 2) (Amendment) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-10-20. See https://www.legislation.gov.uk/changes/affected/nisr/2026/182
+> Text as at 2026-12-01.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 182
 
@@ -90,8 +88,8 @@ A regulatory impact assessment has not been produced for these Regulations as th
 
 [^f00003]: Footnote: *See* Article 8(b) of [S.R. 1999 No. 481](https://www.legislation.gov.uk/nisr/1999/481) and section 1(7) of the Departments Act (Northern Ireland) [2016 (c. 5)](https://www.legislation.gov.uk/ukpga/2016/5)
 
-[^c-81e0b1ea0ae1d966a80991121ffc3854]: Commencement: Reg. 1 in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/182/regulation/1)
+[^c-81e0b1ea0ae1d966a80991121ffc3854]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/182/regulation/1) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/182/regulation/1)
 
-[^c-2e5c753aa003c8a94f54e2d2cd777edd]: Commencement: Reg. 2 in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/182/regulation/1)
+[^c-2e5c753aa003c8a94f54e2d2cd777edd]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/182/regulation/2) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/182/regulation/1)
 
 [^f00004]: Footnote: [S.R. 2022 No. 179](https://www.legislation.gov.uk/nisr/2022/179)

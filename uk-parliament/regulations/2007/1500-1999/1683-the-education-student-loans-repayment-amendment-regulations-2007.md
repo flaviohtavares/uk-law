@@ -3,16 +3,16 @@ title: The Education (Student Loans) (Repayment) (Amendment) Regulations 2007
 id: uksi/2007/1683
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-08'
-text_date: null
-extent: null
+text_date: '2007-06-08'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1683
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1683/pdfs/uksiem_20071683_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1683/pdfs/uksi_20071683_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1683/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1683/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Student Loans) (Repayment) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-06-08. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1683
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 1683
 
@@ -48,25 +54,25 @@ for the purpose of regulation 4
 
 The Secretary of State for Education and Skills makes the following Regulations in exercise of the powers conferred by sections 22 and 42 of the Teaching and Higher Education Act 1998[^f00001] and sections 73(f) and 73B of the Education (Scotland) Act 1980[^f00002]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-8f85686801c143a06e21bc11bc0a6614]
 
 These Regulations may be cited as the Education (Student Loans) (Repayment) (Amendment) Regulations 2007 and—
 
 - (a) this regulation and regulations 2 and 3 come into force on 20th July 2007,
 - (b) regulation 4 comes into force on 6th April 2008.
 
-## 2. Amendment of the Education (Student Loans) (Repayment) Regulations 2000
+## 2. Amendment of the Education (Student Loans) (Repayment) Regulations 2000[^c-240f1bc2f0d93f3b7eb2e0e7a2d53ec4]
 
 The Education (Student Loans) (Repayment) Regulations 2000[^f00003] are amended as follows.
 
-**3.** In regulation 11—
+**3.**[^c-f9f37906458f4b97d49766b625ee9c5e] In regulation 11—
 
 - (a) in paragraph (5)(e)(v) after “eligible employment”, insert “or”, and
 - (b) after paragraph (5)(e)(v) insert—
 
   > - (vi) the borrower has undertaken to repay the loan in full after that date by fixed instalments or a lump sum.
 
-**4.** In regulation 35—
+**4.**[^c-f87da637d2eefa6fd5b20e706be7986c] In regulation 35—
 
 - (a) in paragraph (1) for the words following sub-paragraph (c) substitute the following—
 
@@ -104,4 +110,12 @@ Regulation 4 amends regulation 35 of the principle Regulations. Regulation 35 de
 
 [^f00002]: Footnote: [1980 c44](https://www.legislation.gov.uk/ukpga/1980/44); Section 73(f) was amended by the Teaching and Higher Education Act 1998, section 29(1); section 73B was inserted by the same Act, section 29(2) and was amended by section 722 of, and paragraph 149 of Schedule 6 to, the Income Tax (Earnings and Pensions) Act [2003 (c.1)](https://www.legislation.gov.uk/ukpga/2003/1).
 
+[^c-8f85686801c143a06e21bc11bc0a6614]: Commencement: Reg. 1 in force at 20.7.2007, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/2007/1683/regulation/1/a)
+
+[^c-240f1bc2f0d93f3b7eb2e0e7a2d53ec4]: Commencement: Reg. 2 in force at 20.7.2007, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/2007/1683/regulation/1/a)
+
 [^f00003]: Footnote: [S.I. 2000/944](https://www.legislation.gov.uk/uksi/2000/944); relevant amending instruments are [SI 2001/971](https://www.legislation.gov.uk/uksi/2001/971), [SI 2002/2087](https://www.legislation.gov.uk/uksi/2002/2087), [SI 2005/2690](https://www.legislation.gov.uk/uksi/2005/2690), [SI 2006/2009](https://www.legislation.gov.uk/uksi/2006/2009)
+
+[^c-f9f37906458f4b97d49766b625ee9c5e]: Commencement: Reg. 3 in force at 20.7.2007, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/2007/1683/regulation/1/a)
+
+[^c-f87da637d2eefa6fd5b20e706be7986c]: Commencement: Reg. 4 in force at 6.4.2008, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/2007/1683/regulation/1/b)

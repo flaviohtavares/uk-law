@@ -75,7 +75,7 @@ In these Regulations—
   - (b) in relation to England—
     - (i) NHS England,
     - (ii) prior to 1 April 2013 and after 30 September 2002, a Primary Care Trust, or
-    - (iii) prior to 1 October 2002, a Health Authority in England, or
+    - (iii) prior to 1 October 2002, a Health Authority in England;
   - (c) in relation to Northern Ireland—
     - (i) a Health and Social Care Board, or
     - (ii) prior to 1 April 2009, a Health and Social Services Board;

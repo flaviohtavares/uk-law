@@ -67,7 +67,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2017**
 
 - [The Drug Dealing Telecommunications Restriction Orders Regulations 2017](../uk-parliament/regulations/2017/1000-1499/1240-the-drug-dealing-telecommunications-restriction-orders-regulations-2017.md) *(as originally made)*
-- [The Radio Equipment Regulations 2017](../uk-parliament/regulations/2017/1000-1499/1206-the-radio-equipment-regulations-2017/README.md) *(changes pending)*
+- [The Radio Equipment Regulations 2017](../uk-parliament/regulations/2017/1000-1499/1206-the-radio-equipment-regulations-2017/README.md)
 - [The Telecommunications Restriction Orders (Custodial Institutions) (Scotland) Regulations 2017](../scotland/regulations/2017/0000-0499/423-the-telecommunications-restriction-orders-custodial-institutions-scotland-regula.md) *(as originally made)*
 
 **2016**

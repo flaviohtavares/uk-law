@@ -8,7 +8,7 @@ Laws in force under the legislation.gov.uk subject heading **PESTICIDES**. Repea
 
 **2026**
 
-- [The Official Controls (Plant Protection Products) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/179-the-official-controls-plant-protection-products-amendment-regulations-northern-i.md) *(changes pending)*
+- [The Official Controls (Plant Protection Products) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/179-the-official-controls-plant-protection-products-amendment-regulations-northern-i.md)
 
 **2023**
 

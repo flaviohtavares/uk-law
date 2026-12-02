@@ -7,13 +7,13 @@ Laws in force under the legislation.gov.uk subject heading **COMPETITION**. Repe
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 73 regulations on this topic made under it
-- [Competition Act 1998](../uk-parliament/acts/public/1998/41-competition-act-1998/README.md) *(changes pending)* — 54 regulations on this topic made under it
+- [Competition Act 1998](../uk-parliament/acts/public/1998/41-competition-act-1998/README.md) *(changes pending)* — 53 regulations on this topic made under it
 - [Competition Act 1980](../uk-parliament/acts/public/1980/21-competition-act-1980.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 5 regulations on this topic made under it
 
 ## Regulations
 
-168 in force.
+167 in force.
 
 **2026**
 
@@ -157,7 +157,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Competition Act 1998 (Public Policy Exclusion) Order 2007](../uk-parliament/regulations/2007/1500-1999/1896-the-competition-act-1998-public-policy-exclusion-order-2007.md) *(changes pending)*
 - [The Competition Commission (Water Industry) Penalties Order 2007](../uk-parliament/regulations/2007/0000-0499/461-the-competition-commission-water-industry-penalties-order-2007.md) *(changes pending)*
 - [The Enterprise Act 2002 (Part 9 Restrictions on Disclosure of Information) (Amendment and Specification) Order 2007](../uk-parliament/regulations/2007/2500-2999/2977-the-enterprise-act-2002-part-9-restrictions-on-disclosure-of-information-amendme.md) *(as originally made)*
 

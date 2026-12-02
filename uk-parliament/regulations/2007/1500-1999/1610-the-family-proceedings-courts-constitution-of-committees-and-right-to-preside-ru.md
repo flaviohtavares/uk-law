@@ -3,16 +3,16 @@ title: The Family Proceedings Courts (Constitution of Committees and Right to Pr
 id: uksi/2007/1610
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-13'
-text_date: null
-extent: null
+text_date: '2007-06-13'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1610
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1610/pdfs/uksiem_20071610_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1610/pdfs/uksi_20071610_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1610/made/data.pdf
-pending_changes: 5
+- http://www.legislation.gov.uk/uksi/2007/1610/data.pdf
+pending_changes: 17
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Family Proceedings Courts (Constitution of Committees and Right to Preside) Rules 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (17).** Text as at 2007-06-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1610
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1610 (L. 8)
 
@@ -46,11 +52,11 @@ sections 18(6) and (7) and 19(1) and (2) of the Courts Act 2003[^f00001], and af
 
 section 67(4) of the Magistrates’ Court Act 1980[^f00003] after consultation with the Lord Chancellor and after consultation with the Family Procedure Rule Committee in accordance with section 67(6) of that Act:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-3f4698b999f0c41b183bc9b243885d7c]
 
 These Rules may be cited as the Family Proceedings Courts (Constitution of Committees and Right to Preside) Rules 2007 and shall come into force on 13th July 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-3d402ef443f69d42b39645d209a09928]
 
 In these Rules—
 
@@ -67,7 +73,7 @@ In these Rules—
   - (a) in relation to the Greater London area, the family panel for Greater London established in accordance with the Family Proceedings Courts (Constitution) (Greater London) Rules 2003[^f00006]; and
   - (b) in any other case, the family panel formed for a local justice area in accordance with the Family Proceedings Courts (Constitution) Rules 1991[^f00007].
 
-## 3. Formation of Family Panels
+## 3. Formation of Family Panels[^c-ef86f8e6105a1e93ced282cc4b1274b5]
 
 (1) Subject to rule 5, there shall be a Committee, to be known as a family panel, for each local justice area.
 
@@ -75,13 +81,13 @@ In these Rules—
 
 (3) A District Judge (Magistrates’ Courts) who has been nominated by the Lord Chief Justice to hear family proceedings shall be a member of the family panel for a local justice area in which he is usually nominated to sit as a justice of the peace, except where that local justice area is within the Greater London area.
 
-## 4. Meetings of Family Panels
+## 4. Meetings of Family Panels[^c-eb2b70aa70c39efc2553e6060ba9c566]
 
 (1) A family panel shall meet as often as necessary but not less than twice a year.
 
 (2) One of the meetings of the family panel, to be known as the family election meeting, shall take place between the 1st September and 30th November each year.
 
-## 5. Combined Family Panels
+## 5. Combined Family Panels[^c-f1e013d24dea9b2ac00e515599da0e96]
 
 (1) Where, immediately before 13th July 2007, two or more outgoing panels had formed a combined panel, there shall be a combined family panel for the local justice areas covered by the combined outgoing panel.
 
@@ -92,7 +98,7 @@ In these Rules—
 - (a) the formation of a combined family panel in respect of two or more local justice areas; or
 - (b) the dissolution of a combined family panel (including a combined family panel referred to in paragraph (1) or (2)).
 
-## 6. Chairman and deputy chairmen of Family Panels
+## 6. Chairman and deputy chairmen of Family Panels[^c-665f5ecab52a295fb5513635afedb874]
 
 (1) A person who, immediately before 13th July 2007, held office as a chairman of an outgoing panel or a combined outgoing panel shall hold office as chairman of the family panel for the corresponding local justice area or areas for a term beginning on 13th July 2007 and ending on 31st December 2007.
 
@@ -114,7 +120,7 @@ In these Rules—
 
 (6) If a vacancy occurs in the chairmanship or deputy chairmanship, the members of the family panel shall, as soon as practicable, elect by secret ballot a chairman or, as the case may be, deputy chairman, to hold office for the remainder of the period for which the person replaced would have served.
 
-## 7. Eligibility for re-election of chairman or deputy chairman
+## 7. Eligibility for re-election of chairman or deputy chairman[^c-3d1d2948c519b02bc98929d231d43a00]
 
 (1) In this rule—
 
@@ -127,20 +133,20 @@ In these Rules—
 
 (4) A family justice who has held office as deputy chairman of a family panel established under these Rules, or of an outgoing panel or combined outgoing panel, shall not be eligible for re-election as deputy chairman if on 1st January after the election he will have held such office for periods totalling more than five years.
 
-## 8. Conduct of ballots
+## 8. Conduct of ballots[^c-e05c2192b241c72126393ca5f6ba4d67]
 
 (1) Where there is an equality of votes between any candidates in a ballot and the addition of a vote would entitle one of them to be elected the justices’ clerk for the local justice area shall decide between the candidates by lot.
 
 (2) Where a ballot paper is returned unmarked or marked in such a manner that there is a doubt as to the identity of the justice or justices for whom the vote is cast the ballot paper or the vote, as the case may be, shall be rejected when the votes are counted.
 
-## 9. Functions of Family Panels
+## 9. Functions of Family Panels[^c-f3f24d1c75e81a1345613b84227fc01b]
 
 A family panel shall—
 
 - (a) make recommendations to the FTDC, or if there is no FTDC, the BTDC for its local justice area, in relation to the number of new justices required to sit and preside in family proceedings courts; and
 - (b) liaise with other bodies in order to share information and represent the views of family justices.
 
-## 10. Chairmanship of Family Proceedings Courts
+## 10. Chairmanship of Family Proceedings Courts[^c-053848fd6ad8ba8ce4cbffd9b3797a65]
 
 (1) A family court, other than one consisting of a District Judge (Magistrates’ Courts) sitting alone, shall sit under the chairmanship of—
 
@@ -154,7 +160,7 @@ A family panel shall—
 
 (3) In this rule “**list of approved family court chairmen**” means a list kept by a FTDC or, where there is no FTDC, a BTDC in accordance with rules 32 and 35 of the 2007 Rules.
 
-## 11. Absence of family justice entitled to preside
+## 11. Absence of family justice entitled to preside[^c-b6e403df55bb938ebc893a27589218a5]
 
 (1) The family justices present may appoint one of their number to preside in a family proceedings court to deal with any case in the absence of a justice entitled to preside under rule 10 if—
 
@@ -163,7 +169,7 @@ A family panel shall—
 
 (2) The condition in paragraph (1)(b) does not apply if by reason of illness, circumstances unforeseen when the family justices to sit were chosen or other emergency no justice who complies with that condition is present.
 
-## 12. Revocations
+## 12. Revocations[^c-34060f6c69b1b2cf0ce4c92e3425e3b2]
 
 The Family Proceedings Courts (Constitution) Rules 1991 and the Family Proceedings Courts (Constitution) (Greater London) Rules 2003 are hereby revoked.
 
@@ -187,6 +193,10 @@ The Rules also make provision for the chairmanship of family proceedings courts.
 
 [^f00003]: Footnote: [1980 c.43](https://www.legislation.gov.uk/ukpga/1980/43); section 67 was substituted by the Courts Act 2003, section 49(1) and amended by the Constitutional Reform Act 2005 Schedule 4, Part I, paragraphs 99 and 101.
 
+[^c-3f4698b999f0c41b183bc9b243885d7c]: Commencement: Rule 1 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-3d402ef443f69d42b39645d209a09928]: Commencement: Rule 2 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
 [^f00004]: Footnote: [S.I. 2007/1609](https://www.legislation.gov.uk/uksi/2007/1609)
 
 [^f00005]: Footnote: section 22 was amended by the Constitutional Reform Act [2005 (c.4)](https://www.legislation.gov.uk/ukpga/2005/4), Schedule 4, Part 1, paragraphs 308 and 323 and section 24 was amended by that Act, Schedule 4, Part I, paragraphs 308 and 324.
@@ -194,3 +204,23 @@ The Rules also make provision for the chairmanship of family proceedings courts.
 [^f00006]: Footnote: [S.I.2003/2960](https://www.legislation.gov.uk/uksi/2003/2960); as amended by [S.I. 2005/617](https://www.legislation.gov.uk/uksi/2005/617) and [2006/680](https://www.legislation.gov.uk/uksi/2006/680).
 
 [^f00007]: Footnote: [S.I. 1991/1405](https://www.legislation.gov.uk/uksi/1991/1405); as amended by [S.I. 2000/1873](https://www.legislation.gov.uk/uksi/2000/1873) and [1920](https://www.legislation.gov.uk/uksi/2000/1920), [2003/3367](https://www.legislation.gov.uk/uksi/2003/3367), [2005/617](https://www.legislation.gov.uk/uksi/2005/617) and [2006/680](https://www.legislation.gov.uk/uksi/2006/680).
+
+[^c-ef86f8e6105a1e93ced282cc4b1274b5]: Commencement: Rule 3 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-eb2b70aa70c39efc2553e6060ba9c566]: Commencement: Rule 4 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-f1e013d24dea9b2ac00e515599da0e96]: Commencement: Rule 5 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-665f5ecab52a295fb5513635afedb874]: Commencement: Rule 6 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-3d1d2948c519b02bc98929d231d43a00]: Commencement: Rule 7 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-e05c2192b241c72126393ca5f6ba4d67]: Commencement: Rule 8 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-f3f24d1c75e81a1345613b84227fc01b]: Commencement: Rule 9 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-053848fd6ad8ba8ce4cbffd9b3797a65]: Commencement: Rule 10 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-b6e403df55bb938ebc893a27589218a5]: Commencement: Rule 11 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)
+
+[^c-34060f6c69b1b2cf0ce4c92e3425e3b2]: Commencement: Rule 12 in force at 13.7.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1610/rule/1)

@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-06-07'
-text_date: '2007-07-09'
-extent: E+W+S+NI
+text_date: '2007-06-07'
+extent: E+W+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1671
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1671/pdfs/uksiem_20071671_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1671/pdfs/uksi_20071671_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1671/data.pdf
-pending_changes: 1
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,11 +20,13 @@ summary: ''
 
 # The Financial Assistance for Environmental Purposes Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-09. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1671
+> **Warning: changes not yet applied to this text (4).** Text as at 2007-06-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1671
 >
-> Extent: England, Wales, Scotland, NI.
+> Extent: England, Wales, Northern Ireland.
 
-*Extent: E+W+S+NI*
+*Extent: E+W+N.I.*
+
+**Not yet in force.**
 
 2007 No. 1671
 
@@ -48,18 +50,18 @@ Coming into force
 
 In exercise of the powers conferred by section 153(4) of the Environmental Protection Act 1990[^f00001], the Secretary of State makes the following Order.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-22b211e197d45823cfaf7ba50854ee61]
 
 This Order—
 
 - (a) may be cited as the Financial Assistance for Environmental Purposes Order 2007; and
 - (b) comes into force on 9th July 2007.
 
-## 2. Extent
+## 2. Extent[^c-3d9ba82f4bdc0f7b455ce8d74dbf53e3]
 
 This Order extends to England and Wales and Northern Ireland, except for article 3(a) which extends to England and Wales only.
 
-## 3. Variation of section 153(1) of the Environmental Protection Act 1990
+## 3. Variation of section 153(1) of the Environmental Protection Act 1990[^c-57e02cbc4e16881d8a7f96fc017625bd]
 
 In section 153(1)[^f00002] of the Environmental Protection Act 1990 (purposes for which financial assistance may be given)—
 
@@ -91,5 +93,11 @@ A Regulatory Impact Assessment has not been produced for this instrument as no i
 ## Annotations
 
 [^f00001]: Footnote: [1990 c.43](https://www.legislation.gov.uk/ukpga/1990/43). The relevant functions of the Secretary of State insofar as they are exercisable within the devolved competence were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c.46)](https://www.legislation.gov.uk/ukpga/1998/46). In relation to Wales, the Secretary of State has concurrent powers with the Welsh Ministers: see article 2 of, and the entry relating to the Environmental Protection Act 1990 in Schedule 1 to, the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)) and paragraphs 30 to 32 of Schedule 11 to the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32).
+
+[^c-22b211e197d45823cfaf7ba50854ee61]: Commencement: Art. 1 in force at 9.7.2007, see [art. 1(b)](https://www.legislation.gov.uk/uksi/2007/1671/article/1/b)
+
+[^c-3d9ba82f4bdc0f7b455ce8d74dbf53e3]: Commencement: Art. 2 in force at 9.7.2007, see [art. 1(b)](https://www.legislation.gov.uk/uksi/2007/1671/article/1/b)
+
+[^c-57e02cbc4e16881d8a7f96fc017625bd]: Commencement: Art. 3 in force at 9.7.2007, see [art. 1(b)](https://www.legislation.gov.uk/uksi/2007/1671/article/1/b)
 
 [^f00002]: Footnote: Relevant varying S.I.s are [S.I. 2003/2119](https://www.legislation.gov.uk/uksi/2003/2119) and [S.I. 2006/1735](https://www.legislation.gov.uk/uksi/2006/1735).

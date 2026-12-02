@@ -5,14 +5,14 @@ type: ScottishStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2010-11-18'
-text_date: '2026-10-29'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2010/407
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2010/407/pdfs/ssien_20100407_en.pdf
 - http://www.legislation.gov.uk/ssi/2010/407/pdfs/ssi_20100407_en.pdf
 - http://www.legislation.gov.uk/ssi/2010/407/data.pdf
-pending_changes: 4
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Sale of Tobacco (Register of Tobacco Retailers) Regulations 2010
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-10-29. See https://www.legislation.gov.uk/changes/affected/ssi/2010/407
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ssi/2010/407
 >
 > Extent: Scotland.
 
@@ -58,6 +58,7 @@ These Regulations may be cited as the Sale of Tobacco (Register of Tobacco Retai
   - (a) at least 90% of its cigarette sales are in pre-packed quantities of 200 or more cigarettes in their original package, and the remainder in pre-packed quantities of 100 or more cigarettes in their original package;
   - (b) at least 90% of its hand rolling tobacco sales are in pre-packed quantities with a weight of 250 grams or more in their original package, and the remainder in pre-packed quantities with a weight of 125 grams or more in their original package; and
   - (c) it is not a trade tobacconist;
+- “[^c-c7c64a38c7496c189f69c18d4d799112]**character**” means a letter or number;
 - “duty free shop” means an export shop as defined in regulation 3 of the Excise Goods (Export Shops) Regulations 2000[^f00004];
 - “relevant floor area” means the internal floor area of so much of the premises as consists of or is comprised in a building but excluding any part of the premises which is used neither for the serving of customers in connection with the sale of goods nor for the display of goods;
 - “specialist tobacconist” has the meaning given by section 6(2) of the Tobacco Advertising and Promotion Act 2002[^f00005];
@@ -82,11 +83,14 @@ The information prescribed for the purposes of section 11(2)(d) of the Act is—
 
 (1) The following are prescribed for the purposes of section 19(5) of the Act.
 
-(2) The dimensions of the notice are not less than 297 millimetres by 420 millimetres.
+(2) The dimensions of the notice are not less than 420 millimetres by 594[^c-40257d21c38c87a8d658a5090ceb51a6] millimetres.
 
 (3) The wording of the statement to be displayed on the notice is in the form set out in the Schedule to these Regulations.
 
-(4) The statement on the notice is of a size such that no character is less than 36 millimetres high.
+(4)[^c-7e42621cc6092c505f40d43e0fdbf3a9] The statement on the notice is of a size such that no character is less than—
+
+- (a) 18 millimetres high in respect of the heading, and
+- (b) 10 millimetres high in respect of the rest of the statement.
 
 SHONA ROBISON
 
@@ -140,6 +144,8 @@ Section 19(3) sets out the requirements for the notice. In section 19(5) the Sco
 
 [^f00003]: Footnote: “Premises” is defined in section 35 of the Tobacco and Primary Medical Services (Scotland) Act 2010 to include any place and any vehicle, vessel or moveable structure.
 
+[^c-c7c64a38c7496c189f69c18d4d799112]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2010/407/regulation/2/1) inserted (27.11.2026) by [The Sale of Tobacco (Miscellaneous and Consequential Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/278)](https://www.legislation.gov.uk/ssi/2026/278), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/278/regulation/1/2), [2(2)](https://www.legislation.gov.uk/ssi/2026/278/regulation/2/2)
+
 [^f00004]: Footnote: [S.I. 2000/645](https://www.legislation.gov.uk/uksi/2000/645).
 
 [^f00005]: Footnote: [2002 c.36](https://www.legislation.gov.uk/ukpga/2002/36).
@@ -153,5 +159,9 @@ Section 19(3) sets out the requirements for the notice. In section 19(5) the Sco
 [^c-d787bba6f57da07f6464ab0a2c4cfc35]: Textual amendment: Words in [reg. 3(d)](https://www.legislation.gov.uk/ssi/2010/407/regulation/3/d) omitted (1.4.2011) by virtue of [The Sale of Tobacco (Display of Warning Statements) (Scotland) Regulations 2011 (S.S.I. 2011/132)](https://www.legislation.gov.uk/ssi/2011/132), [art. 4](https://www.legislation.gov.uk/ssi/2011/132/article/4), [reg. 1](https://www.legislation.gov.uk/ssi/2011/132/regulation/1)
 
 [^c-cda973084d6f01096174b1add9c34ba1]: Commencement: [Reg. 4](https://www.legislation.gov.uk/ssi/2010/407/regulation/4) in force at 1.4.2011, see [reg. 1](https://www.legislation.gov.uk/ssi/2010/407/regulation/1)
+
+[^c-40257d21c38c87a8d658a5090ceb51a6]: Textual amendment: Words in [reg. 4(2)](https://www.legislation.gov.uk/ssi/2010/407/regulation/4/2) substituted (27.11.2026) by [The Sale of Tobacco (Miscellaneous and Consequential Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/278)](https://www.legislation.gov.uk/ssi/2026/278), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/278/regulation/1/2), [2(3)](https://www.legislation.gov.uk/ssi/2026/278/regulation/2/3)
+
+[^c-7e42621cc6092c505f40d43e0fdbf3a9]: Textual amendment: [Reg. 4(4)](https://www.legislation.gov.uk/ssi/2010/407/regulation/4/4) substituted (27.11.2026) by [The Sale of Tobacco (Miscellaneous and Consequential Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/278)](https://www.legislation.gov.uk/ssi/2026/278), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/278/regulation/1/2), [2(4)](https://www.legislation.gov.uk/ssi/2026/278/regulation/2/4)
 
 [^c-0b24b5ff57d2f42794f60763eccb1f3d]: Textual amendment: [Sch.](https://www.legislation.gov.uk/ssi/2010/407/schedule) substituted (1.4.2017) by [The Sale of Tobacco (Register of Tobacco Retailers) (Scotland) Amendment Regulations 2017 (S.S.I. 2017/51)](https://www.legislation.gov.uk/ssi/2017/51), [reg. 1](https://www.legislation.gov.uk/ssi/2017/51/regulation/1), [sch.](https://www.legislation.gov.uk/ssi/2017/51/schedule)

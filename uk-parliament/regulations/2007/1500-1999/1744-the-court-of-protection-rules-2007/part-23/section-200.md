@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 200
 act: The Court of Protection Rules 2007
 section: '200'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/200
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 200
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 200. Order or directions requiring a person to give security for discharge of functions
+## 200. Order or directions requiring a person to give security for discharge of functions[^c-8f9b6e06d0c63f322515332840418356]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) This rule applies where the court makes an order or gives a direction—
 
@@ -37,5 +43,7 @@ summary: ''
 (7) “The Public Guardian Regulations” means the Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian Regulations 2007[^f00020].
 
 ## Annotations
+
+[^c-8f9b6e06d0c63f322515332840418356]: Commencement: Rule 200 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
 
 [^f00020]: Footnote: [S.I. 2007/1253](https://www.legislation.gov.uk/uksi/2007/1253).

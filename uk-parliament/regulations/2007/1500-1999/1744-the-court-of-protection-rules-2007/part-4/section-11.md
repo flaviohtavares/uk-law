@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 11
 act: The Court of Protection Rules 2007
 section: '11'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 11
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 11. Documents required to be verified by a statement of truth
+## 11. Documents required to be verified by a statement of truth[^c-f8ca3169dc0b76f7930bd6cc72bd19e9]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) The following documents must be verified by a statement of truth—
 
@@ -57,3 +63,7 @@ is a statement that the litigation friend believes the facts stated in the docum
 - (b) two or more parties jointly,
 
 where this is permitted by a relevant practice direction.
+
+## Annotations
+
+[^c-f8ca3169dc0b76f7930bd6cc72bd19e9]: Commencement: Rule 11 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

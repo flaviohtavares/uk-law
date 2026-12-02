@@ -3,7 +3,7 @@ title: The Environmental Permitting (England and Wales) Regulations 2016, sectio
 act: The Environmental Permitting (England and Wales) Regulations 2016
 section: '12'
 status: revised-with-pending-changes
-text_date: '2026-10-30'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2016/1154/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # The Environmental Permitting (England and Wales) Regulations 2016, section 12
 
-> **Warning: changes not yet applied to this text (74).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1154
+> **Warning: changes not yet applied to this text (73).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1154
 >
 > Extent: England, Wales.
 
-## 12. Requirement for an environmental permit[^c-7bb44ed1bbaee50a181e1581e3d59a6c][^c-318661102ea06d8807a426dff08e5e69][^c-8b9bff804c5dd411a9d07d16163d49dc][^c-f8d1401a9d9994d179d7caf9868b6304][^c-0b680674e1b4c72bf1952fd17ce4df8d][^c-b25956ff6e120cb48696765fb31bdf4b][^c-f9050c56470e5748f22910bf5f8a6570][^c-81a7b263c16a9889613b2952bcaa224e][^c-5d21cb9e3d925192251f99120855ff9e][^c-7114a55a11212e4b0fd1d90ce59c36e0][^c-5dfa8c1cee89834de2a49845de9cd0a9][^c-2d3173bd32e48bc24e67f076d8d4e361][^c-ab0673bdfc460b2ca9db03eef7e8b52a][^c-61ae18033b5d5cac5da454aa54339ae0][^c-ac1f82cc05a67b8946147224e869f9be][^c-de89ec4693d9d3750371d43d7c11cadf][^c-3012d51c7b2cfabfc43f22e231061746][^c-ddce02aac3ab7696c0323db1d7a3b6fc][^c-8a1483bff11fa9a8e1d9052f25cc1e6f][^c-5ad072868db91e962df0b6f32a2a6180][^c-e2aeb780405f4ce1c0e154fd593535bb][^c-5c240686c8313070fe1c977d1e619343][^c-db8ef703ea94a41a52757d57113fdb73][^c-02b80a321c41f3608e4a80d4bf5b651c][^c-985b5e186a660bbd15f2eae61020990b][^c-788e8905c10bde2f1472e067256122ec][^c-2d2a822b27b9b9f8efee0c37d37a7b84][^c-4c53494f8d4761dd9dc4f86ae638a51c][^c-a52f15b74bb73066bb41f7d7a4fbe456][^c-b2e2a65788e9087a165a2cd78980490a][^c-165f64e949b21902ae146b2436b46134][^c-ca48d7951598a63936d085c018ff9a4e][^c-e5b2bfe78d992f6188bc28c045761629][^c-52252ad33d113154057c305510307d74][^c-d4605e1947f00d7c52d829360ee04c82][^c-c155b049f59e466d7f3c05ab808623c9]
+## 12. Requirement for an environmental permit[^c-7bb44ed1bbaee50a181e1581e3d59a6c][^c-318661102ea06d8807a426dff08e5e69][^c-8b9bff804c5dd411a9d07d16163d49dc][^c-f8d1401a9d9994d179d7caf9868b6304][^c-0b680674e1b4c72bf1952fd17ce4df8d][^c-b25956ff6e120cb48696765fb31bdf4b][^c-f9050c56470e5748f22910bf5f8a6570][^c-81a7b263c16a9889613b2952bcaa224e][^c-5d21cb9e3d925192251f99120855ff9e][^c-7114a55a11212e4b0fd1d90ce59c36e0][^c-5dfa8c1cee89834de2a49845de9cd0a9][^c-2d3173bd32e48bc24e67f076d8d4e361][^c-ab0673bdfc460b2ca9db03eef7e8b52a][^c-61ae18033b5d5cac5da454aa54339ae0][^c-ac1f82cc05a67b8946147224e869f9be][^c-de89ec4693d9d3750371d43d7c11cadf][^c-3012d51c7b2cfabfc43f22e231061746][^c-ddce02aac3ab7696c0323db1d7a3b6fc][^c-8a1483bff11fa9a8e1d9052f25cc1e6f][^c-5ad072868db91e962df0b6f32a2a6180][^c-e2aeb780405f4ce1c0e154fd593535bb][^c-5c240686c8313070fe1c977d1e619343][^c-db8ef703ea94a41a52757d57113fdb73][^c-02b80a321c41f3608e4a80d4bf5b651c][^c-985b5e186a660bbd15f2eae61020990b][^c-788e8905c10bde2f1472e067256122ec][^c-2d2a822b27b9b9f8efee0c37d37a7b84][^c-4c53494f8d4761dd9dc4f86ae638a51c][^c-a52f15b74bb73066bb41f7d7a4fbe456][^c-b2e2a65788e9087a165a2cd78980490a][^c-165f64e949b21902ae146b2436b46134][^c-ca48d7951598a63936d085c018ff9a4e][^c-e5b2bfe78d992f6188bc28c045761629][^c-52252ad33d113154057c305510307d74][^c-d4605e1947f00d7c52d829360ee04c82][^c-c155b049f59e466d7f3c05ab808623c9][^c-5bad9f2463c41bb11f12812b34d3fd96]
 
 *Extent: E+W*
 
@@ -128,6 +128,8 @@ unless that medium combustion plant, mobile medium combustion plant or specified
 [^c-d4605e1947f00d7c52d829360ee04c82]: Modification: [Reg. 12](https://www.legislation.gov.uk/uksi/2016/1154/regulation/12) excluded (30.7.2026) by [The One Earth Solar Farm Order 2026 (S.I. 2026/934)](https://www.legislation.gov.uk/uksi/2026/934), [arts. 1](https://www.legislation.gov.uk/uksi/2026/934/article/1), [6(1)](https://www.legislation.gov.uk/uksi/2026/934/article/6/1) (with [art. 47](https://www.legislation.gov.uk/uksi/2026/934/article/47))
 
 [^c-c155b049f59e466d7f3c05ab808623c9]: Modification: [Reg. 12](https://www.legislation.gov.uk/uksi/2016/1154/regulation/12) excluded (30.10.2026) by [The Green Hill Solar Farm Order 2026 (S.I. 2026/1074)](https://www.legislation.gov.uk/uksi/2026/1074), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1074/article/1), [6(1)](https://www.legislation.gov.uk/uksi/2026/1074/article/6/1) (with [Sch. 15](https://www.legislation.gov.uk/uksi/2026/1074/schedule/15))
+
+[^c-5bad9f2463c41bb11f12812b34d3fd96]: Modification: [Reg. 12](https://www.legislation.gov.uk/uksi/2016/1154/regulation/12) excluded (26.11.2026) by [The Cambourne to Cambridge Order 2026 (S.I. 2026/1227)](https://www.legislation.gov.uk/uksi/2026/1227), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1227/article/1), [3(2)](https://www.legislation.gov.uk/uksi/2026/1227/article/3/2) (with [arts. 54](https://www.legislation.gov.uk/uksi/2026/1227/article/54), [60](https://www.legislation.gov.uk/uksi/2026/1227/article/60), [Sch. 12](https://www.legislation.gov.uk/uksi/2026/1227/schedule/12))
 
 [^c-88fc4837aaa2ed3b0a503c408c567ece]: Modification: Reg. 12(1) excluded (11.2.2021) by [High Speed Rail (West Midlands - Crewe) Act 2021 (c. 2)](https://www.legislation.gov.uk/ukpga/2021/2), [s. 64(1)](https://www.legislation.gov.uk/ukpga/2021/2/section/64/1), [Sch. 21 para. 4(1)](https://www.legislation.gov.uk/ukpga/2021/2/schedule/21/paragraph/4/1)
 

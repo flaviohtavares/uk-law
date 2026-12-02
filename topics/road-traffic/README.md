@@ -14,7 +14,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Finance Act 1973](../../uk-parliament/acts/public/1973/51-finance-act-1973.md) — 89 regulations on this topic made under it
 - [Vehicle Excise and Registration Act 1994](../../uk-parliament/acts/public/1994/22-vehicle-excise-and-registration-act-1994/README.md) *(changes pending)* — 86 regulations on this topic made under it
 - [Road Traffic Act 1972](../../uk-parliament/acts/public/1972/20-road-traffic-act-1972/README.md) *(as originally made)* — 80 regulations on this topic made under it
-- [Transport Act 1968](../../uk-parliament/acts/public/1968/73-transport-act-1968/README.md) *(changes pending)* — 43 regulations on this topic made under it
+- [Transport Act 1968](../../uk-parliament/acts/public/1968/73-transport-act-1968/README.md) *(changes pending)* — 42 regulations on this topic made under it
 - [Chronically Sick and Disabled Persons Act 1970](../../uk-parliament/acts/public/1970/44-chronically-sick-and-disabled-persons-act-1970.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Transport Act 2000](../../uk-parliament/acts/public/2000/38-transport-act-2000/README.md) *(changes pending)* — 36 regulations on this topic made under it
 - [Road Traffic Offenders Act 1988](../../uk-parliament/acts/public/1988/53-road-traffic-offenders-act-1988/README.md) *(changes pending)* — 35 regulations on this topic made under it
@@ -38,7 +38,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2567 in force, by year:
+2566 in force, by year:
 
 | year | in force |
 |---|---|
@@ -61,7 +61,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 34 |
 | [2009](2009.md) | 50 |
 | [2008](2008.md) | 66 |
-| [2007](2007.md) | 75 |
+| [2007](2007.md) | 74 |
 | [2006](2006.md) | 53 |
 | [2005](2005.md) | 78 |
 | [2004](2004.md) | 60 |

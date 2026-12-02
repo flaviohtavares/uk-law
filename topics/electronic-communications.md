@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **ELECTRONIC COMMUNIC
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 115 regulations on this topic made under it
+- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 116 regulations on this topic made under it
 - [Communications Act 2003](../uk-parliament/acts/public/2003/21-communications-act-2003/README.md) *(changes pending)* — 109 regulations on this topic made under it
 - [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Office of Communications Act 2002](../uk-parliament/acts/public/2002/11-office-of-communications-act-2002.md) — 9 regulations on this topic made under it
@@ -15,7 +15,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-355 in force.
+356 in force.
 
 **2026**
 
@@ -42,6 +42,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Exemption) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/396-the-wireless-telegraphy-exemption-amendment-no-2-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy (Exemption) (Amendment) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1133-the-wireless-telegraphy-exemption-amendment-no-3-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy (Exemption) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/203-the-wireless-telegraphy-exemption-amendment-regulations-2026.md) *(as originally made)*
+- [The Wireless Telegraphy (Licence Award) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1256-the-wireless-telegraphy-licence-award-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy Act 2006 (Directions to OFCOM) (Revocation) Order 2026](../uk-parliament/regulations/2026/0500-0999/838-the-wireless-telegraphy-act-2006-directions-to-ofcom-revocation-order-2026.md) *(as originally made)*
 
 **2025**
@@ -348,7 +349,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Spectrum Trading) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3387-the-wireless-telegraphy-spectrum-trading-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Spectrum Trading) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/380-the-wireless-telegraphy-spectrum-trading-amendment-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2440-the-wireless-telegraphy-ultra-wideband-equipment-exemption-amendment-regulations.md) *(changes pending)*
-- [The Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2084-the-wireless-telegraphy-ultra-wideband-equipment-exemption-regulations-2007.md) *(as originally made)*
+- [The Wireless Telegraphy (Ultra-Wideband Equipment) (Exemption) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2084-the-wireless-telegraphy-ultra-wideband-equipment-exemption-regulations-2007.md) *(changes pending)*
 
 **2006**
 

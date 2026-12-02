@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 176
 act: The Court of Protection Rules 2007
 section: '176'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/176
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 176
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 176. Respondent’s notice
+## 176. Respondent’s notice[^c-dc48475728803623e2b3a41f06c23621]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) A respondent who—
 
@@ -41,3 +47,7 @@ must file a respondent’s notice.
 (5) The court will issue a respondent’s notice and, unless it orders otherwise, the respondent must serve the respondent’s notice on the appellant, any other respondent and on such other parties as the court may direct, as soon as practicable and in any event within 21 days of the date on which it was issued.
 
 (6) The respondent must file a certificate of service within 7 days beginning with the date on which the copy of the respondent’s notice was served.
+
+## Annotations
+
+[^c-dc48475728803623e2b3a41f06c23621]: Commencement: Rule 176 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

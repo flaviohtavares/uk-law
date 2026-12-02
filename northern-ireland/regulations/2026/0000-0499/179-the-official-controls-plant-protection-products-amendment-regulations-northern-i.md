@@ -3,16 +3,16 @@ title: The Official Controls (Plant Protection Products) (Amendment) Regulations
 id: nisr/2026/179
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-10-13'
-text_date: '2026-10-13'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/179
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/179/pdfs/nisrem_20260179_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/179/pdfs/nisr_20260179_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/179/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Official Controls (Plant Protection Products) (Amendment) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-10-13. See https://www.legislation.gov.uk/changes/affected/nisr/2026/179
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 179
 
@@ -96,11 +94,11 @@ Regulation 2(3) inserts a new regulation 14A into the PPP Official Controls Regu
 
 [^f00002]: Footnote: “[2018 (c.16)](https://www.legislation.gov.uk/ukpga/2018/16); Part 1C of Schedule 2 was inserted by section 22 of the European Union (Withdrawal Agreement) Act [2020 “(c.1)”](https://www.legislation.gov.uk/ukpga/2020/1) (the 2020 Act).
 
-[^c-c98ca81ef5d1b6032f5374e82df2361e]: Commencement: Reg. 1 in operation at 30.11.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/179/regulation/1/1)
+[^c-c98ca81ef5d1b6032f5374e82df2361e]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/179/regulation/1) in operation at 30.11.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/179/regulation/1/1)
 
 [^f00003]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33).
 
-[^c-7dcec385d879f862cd1e8f81686520e9]: Commencement: Reg. 2 in operation at 30.11.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/179/regulation/1/1)
+[^c-7dcec385d879f862cd1e8f81686520e9]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/179/regulation/2) in operation at 30.11.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/179/regulation/1/1)
 
 [^f00004]: Footnote: [SR 2020 No. 360](https://www.legislation.gov.uk/nisr/2020/360).
 

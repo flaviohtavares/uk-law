@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Finance Act 2006](../uk-parliament/acts/public/2006/25-finance-act-2006/README.md) *(changes pending)* — 105 regulations on this topic made under it
 - [Taxation (International and Other Provisions) Act 2010](../uk-parliament/acts/public/2010/8-taxation-international-and-other-provisions-act-2010/README.md) *(changes pending)* — 100 regulations on this topic made under it
-- [Capital Allowances Act 2001](../uk-parliament/acts/public/2001/2-capital-allowances-act-2001/README.md) *(changes pending)* — 34 regulations on this topic made under it
+- [Capital Allowances Act 2001](../uk-parliament/acts/public/2001/2-capital-allowances-act-2001/README.md) *(changes pending)* — 33 regulations on this topic made under it
 - [Corporation Tax Act 2009](../uk-parliament/acts/public/2009/4-corporation-tax-act-2009/README.md) *(changes pending)* — 32 regulations on this topic made under it
 - [Finance Act 2002](../uk-parliament/acts/public/2002/23-finance-act-2002/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Corporation Tax Act 2010](../uk-parliament/acts/public/2010/4-corporation-tax-act-2010/README.md) *(changes pending)* — 27 regulations on this topic made under it
@@ -22,7 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-527 in force.
+526 in force.
 
 **2026**
 
@@ -495,7 +495,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Authorised Investment Funds (Tax) (Amendment No. 2) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/794-the-authorised-investment-funds-tax-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Authorised Investment Funds (Tax) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/683-the-authorised-investment-funds-tax-amendment-regulations-2007.md) *(as originally made)*
 - [The Business Premises Renovation Allowances Regulations 2007](../uk-parliament/regulations/2007/0500-0999/945-the-business-premises-renovation-allowances-regulations-2007.md) *(as originally made)*
-- [The Capital Allowances (Energy-saving Plant and Machinery) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2165-the-capital-allowances-energy-saving-plant-and-machinery-amendment-order-2007.md) *(changes pending)*
 - [The Capital Allowances (Environmentally Beneficial Plant and Machinery) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2166-the-capital-allowances-environmentally-beneficial-plant-and-machinery-amendment.md) *(as originally made)*
 - [The Capital Allowances (Leases of Background Plant or Machinery for a Building) Order 2007](../uk-parliament/regulations/2007/0000-0499/303-the-capital-allowances-leases-of-background-plant-or-machinery-for-a-building-or.md) *(as originally made)*
 - [The Corporation Tax (Implementation of the Mergers Directive) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3186-the-corporation-tax-implementation-of-the-mergers-directive-regulations-2007.md)
@@ -510,8 +509,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Finance Act 2005, Section 92 and Schedule 6, (Appointed Day) Order 2007](../uk-parliament/regulations/2007/0500-0999/949-the-finance-act-2005-section-92-and-schedule-6-appointed-day-order-2007.md) *(as originally made)*
 - [The Finance Act 2007 (Schedules 13 and 14) Order 2007](../uk-parliament/regulations/2007/2000-2499/2483-the-finance-act-2007-schedules-13-and-14-order-2007.md) *(as originally made)*
 - [The Finance Act 2007, Schedule 25 (Commencement and Transitional Provisions) Order 2007](../uk-parliament/regulations/2007/2500-2999/2532-the-finance-act-2007-schedule-25-commencement-and-transitional-provisions-order.md) *(as originally made)*
-- [The Friendly Societies (Modification of the Corporation Tax Acts) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2134-the-friendly-societies-modification-of-the-corporation-tax-acts-amendment-regula.md) *(as originally made)*
-- [The Group Relief for Overseas Losses (Modification of the Corporation Tax Acts for Non-resident Insurance Companies) (No. 2) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2147-the-group-relief-for-overseas-losses-modification-of-the-corporation-tax-acts-fo.md) *(as originally made)*
+- [The Friendly Societies (Modification of the Corporation Tax Acts) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2134-the-friendly-societies-modification-of-the-corporation-tax-acts-amendment-regula.md) *(changes pending)*
+- [The Group Relief for Overseas Losses (Modification of the Corporation Tax Acts for Non-resident Insurance Companies) (No. 2) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2147-the-group-relief-for-overseas-losses-modification-of-the-corporation-tax-acts-fo.md) *(changes pending)*
 - [The Income Tax (Manufactured Overseas Dividends) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2487-the-income-tax-manufactured-overseas-dividends-amendment-regulations-2007.md) *(as originally made)*
 - [The Income Tax Act 2007 (Amendment) (No. 2) Order 2007](../uk-parliament/regulations/2007/1500-1999/1820-the-income-tax-act-2007-amendment-no-2-order-2007.md) *(as originally made)*
 - [The Income Tax Act 2007 (Amendment) (No. 3) Order 2007](../uk-parliament/regulations/2007/3500-3999/3506-the-income-tax-act-2007-amendment-no-3-order-2007.md) *(as originally made)*
@@ -520,7 +519,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Insurance Companies (Overseas Life Assurance Business) (Compliance) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2088-the-insurance-companies-overseas-life-assurance-business-compliance-amendment-re.md) *(as originally made)*
 - [The Insurance Companies (Overseas Life Assurance Business) (Excluded Business) (Amendment No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3445-the-insurance-companies-overseas-life-assurance-business-excluded-business-amend.md) *(as originally made)*
 - [The Insurance Companies (Overseas Life Assurance Business) (Excluded Business) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2086-the-insurance-companies-overseas-life-assurance-business-excluded-business-amend.md) *(as originally made)*
-- [The Insurance Companies (Tax Exempt Business) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2145-the-insurance-companies-tax-exempt-business-regulations-2007.md) *(as originally made)*
+- [The Insurance Companies (Tax Exempt Business) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2145-the-insurance-companies-tax-exempt-business-regulations-2007.md) *(changes pending)*
 - [The Insurance Companies (Taxation of Reinsurance Business) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2087-the-insurance-companies-taxation-of-reinsurance-business-amendment-regulations-2.md) *(as originally made)*
 - [The Insurance Companies (Taxation of Reinsurance Business) (Corporation Tax Acts) (Amendment) Order 2007](../uk-parliament/regulations/2007/3000-3499/3430-the-insurance-companies-taxation-of-reinsurance-business-corporation-tax-acts-am.md) *(as originally made)*
 - [The Loan Relationships and Derivative Contracts (Change of Accounting Practice) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3432-the-loan-relationships-and-derivative-contracts-change-of-accounting-practice-am.md) *(as originally made)*

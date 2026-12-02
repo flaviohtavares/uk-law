@@ -3,15 +3,15 @@ title: The Representation of the People (Northern Ireland)(Amendment) Regulation
 id: uksi/2007/1612
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-05-23'
-text_date: null
-extent: null
+text_date: '2007-06-06'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1612
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1612/pdfs/uksiem_20071612_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1612/pdfs/uksi_20071612_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1612/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1612/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Representation of the People (Northern Ireland)(Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-06-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1612
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2007 No. 1612
 
@@ -42,7 +46,7 @@ A draft of these Regulations was laid before Parliament in accordance with secti
 
 Accordingly, the Secretary of State, in exercise of the powers conferred by section 53(1)(b)(i) and (3) of, and paragraphs 1(4), (4A), (4B) and (6) to (8) and 13(1ZA)of Schedule 2 to, that Act[^f00003] makes the following Regulations:
 
-## 1. Citation, commencement, extent and interpretation
+## 1. Citation, commencement, extent and interpretation[^c-8b6ffb0bd74cefbfc117f833e5a028c8]
 
 (1) These Regulations may be cited as the Representation of the People (Northern Ireland)(Amendment) Regulations 2007 and shall come into force on the expiry of fourteen days beginning with the day on which the Regulations are made.
 
@@ -55,14 +59,14 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 
 (4) Nothing in these Regulations shall be taken to require a specified authority or person mentioned in regulation 35(1) of the 2001 Regulations, as substituted by regulation 3 of these Regulations, to disclose information which came into their control before these Regulations came into force.
 
-## 2. Amendment of the interpretation provisions
+## 2. Amendment of the interpretation provisions[^c-1313e1b7d794cef1f1f5c6ed0483a23c]
 
 In regulation 3(1)(interpretation) of the 2001 Regulations insert the following at the appropriate places—
 
 > - “specified authorities” means the authorities set out in regulation 35A(2); and
 > - “specified information” means the information set out in regulation 35A(3) to (6).
 
-## 3. Provision of data to the registration officer
+## 3. Provision of data to the registration officer[^c-2fd1402ccfbd9cef8a9a0426593b1301]
 
 For regulations 35 (registration officer’s right to inspect certain records) and 35A (disclosures relating to national insurance numbers)[^f00005] of the 2001 Regulations substitute—
 
@@ -163,6 +167,12 @@ Regulation 3 substitutes new regulations 35, 35A and 35B for regulations 35 and 
 
 [^f00003]: Footnote: Paragraphs 1(4A), (4B), (6) to (8) and 13(1ZA) of Schedule 2 to the 1983 Act were inserted by section 7 of the Northern Ireland (Miscellaneous Provisions) Act [2006 (c.33)](https://www.legislation.gov.uk/ukpga/2006/33). Paragraphs 1(7) and (8) are interpretation provisions and are cited here because they define the meaning of “the relevant registration objectives” and “third party” respectively.
 
+[^c-8b6ffb0bd74cefbfc117f833e5a028c8]: Commencement: Reg. 1 in force at 6.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1612/regulation/1/1)
+
 [^f00004]: Footnote: [S.I.2001/400](https://www.legislation.gov.uk/uksi/2001/400) as amended by the Representation of the People (Northern Ireland)(Amendment) Regulations 2002 ([S.I.2002/1873](https://www.legislation.gov.uk/uksi/2002/1873)).
+
+[^c-1313e1b7d794cef1f1f5c6ed0483a23c]: Commencement: Reg. 2 in force at 6.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1612/regulation/1/1)
+
+[^c-2fd1402ccfbd9cef8a9a0426593b1301]: Commencement: Reg. 3 in force at 6.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1612/regulation/1/1)
 
 [^f00005]: Footnote: Regulation 35A was inserted by the Representation of the People (Northern Ireland)(Amendment) Regulations 2002 ([S.I.2002/1873](https://www.legislation.gov.uk/uksi/2002/1873)).

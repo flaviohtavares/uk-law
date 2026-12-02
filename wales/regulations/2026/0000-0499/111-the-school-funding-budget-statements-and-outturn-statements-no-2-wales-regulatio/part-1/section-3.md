@@ -82,7 +82,7 @@ summary: ''
 - “**school year**” (“***blwyddyn ysgol***”) has the meaning given to it in section 579(1) of the 1996 Act[^f00031];
 - “**schools**” (“***ysgolion***”) has the meaning given to it in section 4 of the 1996 Act[^f00032];
 - “**schools budget**” (“***cyllideb ysgolion***”) has the meaning given to it in section 45A(2) of the 1998 Act;
-- “**school’s budget share**” (“***cyfran ysgol o’r gyllideb***”) has the meaning given to it in section 45A(2) of the 1998 Act;
+- “**school’s budget share**” (“***cyfran ysgol o’r gyllideb***”) has the meaning given to it in section 47(1) of the 1998 Act;
 - “**schools forum**” (“***fforwm ysgolion***”) means a forum established by a local authority under section 47A(1) of the 1998 Act[^f00033];
 - “**school’s reference number**” (“***cyfeirnod yr ysgol***”) means the reference number allocated to a maintained school by the Welsh Ministers or the Secretary of State;
 - “**secondary school**” (“***ysgol uwchradd***”) has the meaning given to it in section 5(2) of the 1996 Act and which is or will be a maintained school;

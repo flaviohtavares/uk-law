@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 89
 act: The Court of Protection Rules 2007
 section: '89'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/89
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 89
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 89. Orders made without a hearing or without notice to any person
+## 89. Orders made without a hearing or without notice to any person[^c-2a0f5b56efcca6c414974a7e57d9779f]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) This rule applies where the court makes an order—
 
@@ -53,3 +59,7 @@ may apply to the court for reconsideration of the order made.
 (9) Any order made without a hearing or without notice to any person, other than one made under paragraph (5), must contain a statement of the right to apply for a reconsideration of the decision in accordance with this rule.
 
 (10) An application made under this rule may include a request that the court reconsider the matter at a hearing.
+
+## Annotations
+
+[^c-2a0f5b56efcca6c414974a7e57d9779f]: Commencement: Rule 89 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

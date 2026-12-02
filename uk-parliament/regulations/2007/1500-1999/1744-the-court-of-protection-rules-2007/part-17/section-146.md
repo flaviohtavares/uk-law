@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 146
 act: The Court of Protection Rules 2007
 section: '146'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/146
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 146
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 146. Procedure where appointment of litigation friend comes to an end – for a child or protected party
+## 146. Procedure where appointment of litigation friend comes to an end – for a child or protected party[^c-1611c7d096ee36fb315123e7095d9b7f]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) This rule applies—
 
@@ -42,3 +48,7 @@ summary: ''
 - (c) providing his address for service.
 
 (7) Where paragraph (3) applies, the former protected party must provide his address for service to all other parties to the proceedings.
+
+## Annotations
+
+[^c-1611c7d096ee36fb315123e7095d9b7f]: Commencement: Rule 146 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

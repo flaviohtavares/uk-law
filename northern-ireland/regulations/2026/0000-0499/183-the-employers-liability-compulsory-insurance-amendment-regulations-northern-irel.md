@@ -3,16 +3,16 @@ title: The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations
 id: nisr/2026/183
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-10-20'
-text_date: '2026-10-20'
+text_date: '2026-12-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/183
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/183/pdfs/nisrem_20260183_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/183/pdfs/nisr_20260183_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/183/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-10-20. See https://www.legislation.gov.uk/changes/affected/nisr/2026/183
+> Text as at 2026-12-01.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 183
 
@@ -187,17 +185,17 @@ These Regulations add the Northern Ireland Climate Commissioner, the Children’
 
 [^f00003]: Footnote: [S.R. & O. (N. I.) No. 1973 No. 504](https://www.legislation.gov.uk/nisro/1973/504), Article 6 and Schedule 3
 
-[^c-22f7ee8ba32686e0ec230cb7fc83f69e]: Commencement: Reg. 1 in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
+[^c-22f7ee8ba32686e0ec230cb7fc83f69e]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
 
-[^c-61120628395e332082229dd6286e960b]: Commencement: Reg. 2 in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
+[^c-61120628395e332082229dd6286e960b]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/183/regulation/2) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
 
 [^f00004]: Footnote: [S.R. 1999 No. 448](https://www.legislation.gov.uk/nisr/1999/448)
 
-[^c-a3515db44fd01e906c45e212f38529de]: Commencement: Reg. 3 in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
+[^c-a3515db44fd01e906c45e212f38529de]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/2026/183/regulation/3) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
 
 [^f00005]: Footnote: [S.R. 2022 No. 101](https://www.legislation.gov.uk/nisr/2022/101)
 
-[^c-fdb3d9ebeb5a07ccc5d3e064fe8a2fc8]: Commencement: Sch. in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
+[^c-fdb3d9ebeb5a07ccc5d3e064fe8a2fc8]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2026/183/schedule) in operation at 1.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1)
 
 [^f00006]: Footnote: [S.I. 1995/2994 (N.I. 18)](https://www.legislation.gov.uk/nisi/1995/2994)
 

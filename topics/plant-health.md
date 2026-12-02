@@ -11,10 +11,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-347 in force.
+348 in force.
 
 **2026**
 
+- [The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1259-the-official-controls-extension-of-transitional-periods-amendment-regulations-20.md) *(as originally made)*
 - [The Official Controls (Location of Border Control Posts) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/61-the-official-controls-location-of-border-control-posts-scotland-regulations-2026.md) *(as originally made)*
 - [The Plant Health, Seeds, Seed Potatoes and Plant Propagating Material (Amendment) (Northern Ireland) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1030-the-plant-health-seeds-seed-potatoes-and-plant-propagating-material-amendment-no.md) *(as originally made)*
 

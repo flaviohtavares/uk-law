@@ -3,15 +3,15 @@ title: The Iran (United Nations Measures) (Overseas Territories) (Amendment) Ord
 id: uksi/2007/2132
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-07-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2132
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2132/pdfs/uksiem_20072132_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2132/pdfs/uksi_20072132_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2132/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2132/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Iran (United Nations Measures) (Overseas Territories) (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2132
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2132
 
@@ -54,7 +58,7 @@ The measures in resolution 1747 (2007) were given effect by the Council of the E
 
 Her Majesty, in exercise of the powers conferred on Her by section 1 of the United Nations Act 1946 [^f00003], section 112 of the Saint Helena Act 1833 [^f00004], and the British Settlements Acts 1887 and 1945 [^f00005], and in exercise of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order as follows:-
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-2b3b24671d4241bfc323e9af3833d903]
 
 (1) This Order may be cited as the Iran (United Nations Measures) (Overseas Territories) (Amendment) Order 2007 and shall come into force on 27th July 2007.
 
@@ -62,7 +66,7 @@ Her Majesty, in exercise of the powers conferred on Her by section 1 of the Unit
 
 (3) This Order shall extend to the territories listed in Schedule 1 to the principal Order except Bermuda.
 
-## 2. Amendment of the Principal Order
+## 2. Amendment of the Principal Order[^c-5cd003cba7768c9f9ee45a011a11374f]
 
 The principal Order is amended as follows:
 
@@ -210,7 +214,11 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00005]: Footnote: [1887 c. 54](https://www.legislation.gov.uk/ukpga/1887/54) and [1945 c. 7](https://www.legislation.gov.uk/ukpga/1945/7).
 
+[^c-2b3b24671d4241bfc323e9af3833d903]: Commencement: Art. 1 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2132/article/1/1)
+
 [^f00006]: Footnote: [S.I. 2007/282](https://www.legislation.gov.uk/uksi/2007/282).
+
+[^c-5cd003cba7768c9f9ee45a011a11374f]: Commencement: Art. 2 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2132/article/1/1)
 
 [^f00007]: Footnote: OJ No L 103, 20.4.07, p.1.
 

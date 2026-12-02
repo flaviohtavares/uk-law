@@ -3,16 +3,16 @@ title: The Local Government Pension Scheme (Amendment) (No.3) Regulations 2007
 id: uksi/2007/1561
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-05-30'
-text_date: null
-extent: null
+text_date: '2007-05-30'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1561
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1561/pdfs/uksiem_20071561_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1561/pdfs/uksi_20071561_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1561/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1561/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Local Government Pension Scheme (Amendment) (No.3) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-05-30. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1561
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1561
 
@@ -44,17 +50,17 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 In accordance with section 7(5) of that Act the Secretary of State consulted such associations of local authorities as appeared to her to be concerned; the local authorities with whom consultation appeared to her to be desirable; and such representatives of other persons likely to be affected by the Regulations as appeared to her to be appropriate.
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-12e3e7de5ecbfe1e024b8e8e660629a1]
 
 (1) These Regulations may be cited as the Local Government Pension Scheme (Amendment) (No.3) Regulations 2007 and shall come into force on 30th June 2007.
 
 (2) These Regulations extend to England and Wales[^f00002].
 
-## 2. Amendment of Regulations
+## 2. Amendment of Regulations[^c-624b3d7670fcd6259e2dfb451db8339d]
 
 The Local Government Pension Scheme Regulations 1997[^f00003] are amended in accordance with the following regulations.
 
-## 3. Governance compliance statement
+## 3. Governance compliance statement[^c-791490e02ffcefc5859b67d5eb9667e7]
 
 For regulation 73A (governance policy statement)[^f00004] substitute—
 
@@ -82,7 +88,7 @@ For regulation 73A (governance policy statement)[^f00004] substitute—
 
 .
 
-## 4. Reports and strategies
+## 4. Reports and strategies[^c-124ab9e1a8fce301d50f3131b530c707]
 
 After regulation 76A (funding strategy statement)[^f00005] insert—
 
@@ -141,7 +147,7 @@ After regulation 76A (funding strategy statement)[^f00005] insert—
 
 .
 
-## 5. Payments by employing authorities to appropriate administering authorities
+## 5. Payments by employing authorities to appropriate administering authorities[^c-634cd7cce23319662402109d0c443085]
 
 In regulation 81—
 
@@ -156,7 +162,7 @@ In regulation 81—
 
   .
 
-## 6. Additional costs
+## 6. Additional costs[^c-73d7df11c4d19cb400cc8cee06cb562d]
 
 After regulation 81 (payments by employing authorities to appropriate administering authorities) insert—
 
@@ -179,7 +185,7 @@ After regulation 81 (payments by employing authorities to appropriate administer
 
 .
 
-## 7. Interest
+## 7. Interest[^c-eb722414e1cf7b9b888776cf9c0d89bb]
 
 In regulation 82—
 
@@ -222,11 +228,19 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1972 c.11](https://www.legislation.gov.uk/ukpga/1972/11).
 
+[^c-12e3e7de5ecbfe1e024b8e8e660629a1]: Commencement: Reg. 1 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
+
 [^f00002]: Footnote: The Secretary of State’s functions under section 7 of the Superannuation Act 1972 in so far as they were exercisable in relation to Scotland were devolved to Scottish Ministers by section 63 of the Scotland Act 1998 ([1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46)) and article 2 of, and Schedule 1 to, the Scotland Act 1998 (Transfer of Functions to Scottish Ministers etc) Order 1999 ([S.I. 1999/1750](https://www.legislation.gov.uk/uksi/1999/1750)).
+
+[^c-624b3d7670fcd6259e2dfb451db8339d]: Commencement: Reg. 2 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
 
 [^f00003]: Footnote: [S.I. 1997/1612](https://www.legislation.gov.uk/uksi/1997/1612).
 
+[^c-791490e02ffcefc5859b67d5eb9667e7]: Commencement: Reg. 3 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
+
 [^f00004]: Footnote: Regulation 73A was inserted by [S.I. 2005/3199](https://www.legislation.gov.uk/uksi/2005/3199).
+
+[^c-124ab9e1a8fce301d50f3131b530c707]: Commencement: Reg. 4 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
 
 [^f00005]: Footnote: Regulation 76A was inserted by [S.I. 2004/573](https://www.legislation.gov.uk/uksi/2004/573).
 
@@ -236,4 +250,10 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00008]: Footnote: Regulation 106B was inserted by [S.I. 2005/3199](https://www.legislation.gov.uk/uksi/2005/3199).
 
+[^c-634cd7cce23319662402109d0c443085]: Commencement: Reg. 5 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
+
 [^f00009]: Footnote: Regulation L4 of the Local Government Pension Regulations ([S.I. 1995/1019](https://www.legislation.gov.uk/uksi/1995/1019)) was revoked by the Local Government Pension Scheme (Management and Investment of Funds) Regulations 1998 ([S.I. 1998/1831](https://www.legislation.gov.uk/uksi/1998/1831)).
+
+[^c-73d7df11c4d19cb400cc8cee06cb562d]: Commencement: Reg. 6 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)
+
+[^c-eb722414e1cf7b9b888776cf9c0d89bb]: Commencement: Reg. 7 in force at 30.6.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1561/regulation/1/1)

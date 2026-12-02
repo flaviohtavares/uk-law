@@ -2,8 +2,8 @@
 title: The County Court (Amendment) Rules (Northern Ireland) 2026, section 1
 act: The County Court (Amendment) Rules (Northern Ireland) 2026
 section: '1'
-status: not-yet-in-force
-text_date: '2026-11-09'
+status: revised
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/188/section/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The County Court (Amendment) Rules (Northern Ireland) 2026, section 1
 
-> This provision is not yet in force.
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 ## 1. Citation, commencement and interpretation[^c-4ad5d733ef647f79d83c33eaa75f6220]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 These Rules may be cited as the County Court (Amendment) Rules (Northern Ireland) 2026 and shall come into operation on 30th November 2026.
 

@@ -3,16 +3,16 @@ title: 'The Climate Change (Duties of Public Bodies: Reporting Requirements) (Sc
 id: ssi/2015/347
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2015-10-06'
-text_date: '2026-04-01'
+text_date: '2026-11-19'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2015/347
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2015/347/pdfs/ssipn_20150347_en.pdf
 - http://www.legislation.gov.uk/ssi/2015/347/pdfs/ssi_20150347_en.pdf
 - http://www.legislation.gov.uk/ssi/2015/347/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Order 2015
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2015/347
+> Text as at 2026-11-19.
 >
 > Extent: Scotland.
 
@@ -147,6 +147,7 @@ Article 2
 - The Loch Lomond and The Trossachs National Park Authority
 - The Moredun Research Institute
 - The National Library of Scotland
+- Qualifications Scotland[^c-87bcf1838e20a037468e03c75db8fb93]
 - The Scottish Children’s Reporter Administration
 - Scottish Enterprise
 - The Scottish Environment Protection Agency
@@ -156,7 +157,7 @@ Article 2
 - The Scottish Legal Aid Board
 - Scottish Natural Heritage
 - The Scottish Public Services Ombudsman
-- The Scottish Qualifications Authority
+- [^c-77f30e2f2a56eaad0a3dffce8dc27bff]...
 - The Scottish Social Services Council
 - The Scottish Sports Council
 - Scottish Water
@@ -211,7 +212,11 @@ It also sets out the information to be reported, the form of the reports and the
 
 [^f00008]: Footnote: [2014 asp 9](https://www.legislation.gov.uk/asp/2014/9).
 
+[^c-87bcf1838e20a037468e03c75db8fb93]: Textual amendment: Words in [sch. 1](https://www.legislation.gov.uk/ssi/2015/347/schedule/1) inserted (19.11.2026) by [The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Amendment Order 2026 (S.S.I. 2026/266)](https://www.legislation.gov.uk/ssi/2026/266), [arts. 1](https://www.legislation.gov.uk/ssi/2026/266/article/1), [2(2)(a)](https://www.legislation.gov.uk/ssi/2026/266/article/2/2/a)
+
 [^c-5f0cd513f9c555818f0f1cb9e748fe8b]: Textual amendment: Words in [sch. 1](https://www.legislation.gov.uk/ssi/2015/347/schedule/1) inserted (9.11.2020) by [The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Amendment Order 2020 (S.S.I. 2020/281)](https://www.legislation.gov.uk/ssi/2020/281), [arts. 1](https://www.legislation.gov.uk/ssi/2020/281/article/1), [2(2)(b)](https://www.legislation.gov.uk/ssi/2020/281/article/2/2/b) (with [art. 3](https://www.legislation.gov.uk/ssi/2020/281/article/3))
+
+[^c-77f30e2f2a56eaad0a3dffce8dc27bff]: Textual amendment: Words in [sch. 1](https://www.legislation.gov.uk/ssi/2015/347/schedule/1) omitted (19.11.2026) by virtue of [The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Amendment Order 2026 (S.S.I. 2026/266)](https://www.legislation.gov.uk/ssi/2026/266), [arts. 1](https://www.legislation.gov.uk/ssi/2026/266/article/1), [2(2)(b)](https://www.legislation.gov.uk/ssi/2026/266/article/2/2/b)
 
 [^c-8bce47f7a0b00543e48d4f666dd51945]: Textual amendment: Words in [sch. 1](https://www.legislation.gov.uk/ssi/2015/347/schedule/1) inserted (16.10.2019) by [South of Scotland Enterprise Act 2019 (asp 9)](https://www.legislation.gov.uk/asp/2019/9), [s. 24(2)](https://www.legislation.gov.uk/asp/2019/9/section/24/2), [sch. 2 para. 10](https://www.legislation.gov.uk/asp/2019/9/schedule/2/paragraph/10); [S.S.I. 2019/308](https://www.legislation.gov.uk/ssi/2019/308), [reg. 2](https://www.legislation.gov.uk/ssi/2019/308/regulation/2)
 

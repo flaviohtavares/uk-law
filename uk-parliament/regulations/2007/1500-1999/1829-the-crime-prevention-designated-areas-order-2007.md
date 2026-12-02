@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-06-22'
-text_date: '2007-08-01'
+text_date: '2007-06-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1829
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1829/pdfs/uksiem_20071829_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1829/pdfs/uksi_20071829_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1829/data.pdf
-pending_changes: 1
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,11 +20,13 @@ summary: ''
 
 # The Crime Prevention (Designated Areas) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-08-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1829
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1829
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1829
 
@@ -46,7 +48,7 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred upon him by sections 118B(1)(a) and 325(1)(d) of the Highways Act 1980[^f00001], makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-28c71e46f639a38577c8d238a0b9b437]
 
 (1) This Order may be cited as the Crime Prevention (Designated Areas) Order 2007 and comes into force on 1<sup>st</sup> August 2007.
 
@@ -55,7 +57,7 @@ The Secretary of State, in exercise of the powers conferred upon him by sections
 - (a) the Department for Environment, Food and Rural Affairs, at Zone 1/01, Temple Quay House, 2 The Square, Temple Quay, Bristol, BS1 6EB; and
 - (b) Darlington Borough Council, at Town Hall, Darlington, DL1 5QT.
 
-## 2. Designated area
+## 2. Designated area[^c-cca5e98abc536a55ccb508cb64bf1e3f]
 
 The area hatched and edged red on the map is hereby designated for the purposes of section 118B of the Highways Act 1980.
 
@@ -80,3 +82,7 @@ A full impact assessment has not been produced for this instrument as no impact 
 ## Annotations
 
 [^f00001]: Footnote: [1980 c.66](https://www.legislation.gov.uk/ukpga/1980/66); section 118B was inserted by the [Countryside and Rights of Way Act 2000(c.37)](https://www.legislation.gov.uk/ukpga/2000/37), Schedule 6, paragraph 8.
+
+[^c-28c71e46f639a38577c8d238a0b9b437]: Commencement: Art. 1 in force at 1.8.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1829/article/1/1)
+
+[^c-cca5e98abc536a55ccb508cb64bf1e3f]: Commencement: Art. 2 in force at 1.8.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1829/article/1/1)

@@ -3,16 +3,16 @@ title: The Court of Protection Rules 2007
 id: uksi/2007/1744
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-25'
-text_date: null
-extent: null
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1744/pdfs/uksiem_20071744_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1744/pdfs/uksi_20071744_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1744/made/data.pdf
-pending_changes: 144
+- http://www.legislation.gov.uk/uksi/2007/1744/data.pdf
+pending_changes: 346
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Court of Protection Rules 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (346).** Text as at 2007-06-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1744
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1744 (L. 12)
 
@@ -46,10 +52,18 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 1 — PRELIMINARY
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 1 — Title and commencement](part-1/section-1.md)
 - [Section 2 — Revocations](part-1/section-2.md)
 
 ### PART 2 — THE OVERRIDING OBJECTIVE
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 3 — The overriding objective](part-2/section-3.md)
 - [Section 4 — The duty of the parties](part-2/section-4.md)
@@ -57,12 +71,20 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 3 — INTERPRETATION AND GENERAL PROVISIONS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 6 — Interpretation](part-3/section-6.md)
 - [Section 7 — Court officers](part-3/section-7.md)
 - [Section 8 — Computation of time](part-3/section-8.md)
 - [Section 9 — Application of the Civil Procedure Rules](part-3/section-9.md)
 
 ### PART 4 — COURT DOCUMENTS
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 10 — Documents used in court proceedings](part-4/section-10.md)
 - [Section 11 — Documents required to be verified by a statement of truth](part-4/section-11.md)
@@ -82,6 +104,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 5 — GENERAL CASE MANAGEMENT POWERS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 25 — The court’s general powers of case management](part-5/section-25.md)
 - [Section 26 — Court’s power to dispense with requirement of any rule](part-5/section-26.md)
 - [Section 27 — Exercise of powers on the court’s own initiative](part-5/section-27.md)
@@ -89,7 +115,15 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 6 — SERVICE OF DOCUMENTS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 #### Service generally
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 29 — Scope](part-6/section-29.md)
 - [Section 30 — Who is to serve](part-6/section-30.md)
@@ -104,16 +138,32 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Service out of the jurisdiction
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 39 — Application of Family Procedure (Adoption) Rules 2005](part-6/section-39.md)
 
 ### PART 7 — NOTIFYING P
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 #### General requirement to notify P
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 40 — General](part-7/section-40.md)
 - [Section 41 — Who is to notify P](part-7/section-41.md)
 
 #### Circumstances in which P must be notified
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 42 — Application forms](part-7/section-42.md)
 - [Section 43 — Appeals](part-7/section-43.md)
@@ -122,12 +172,20 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Manner of notification, and accompanying documents
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 46 — Manner of notification](part-7/section-46.md)
 - [Section 47 — Acknowledgment of notification](part-7/section-47.md)
 - [Section 48 — Certificate of notification](part-7/section-48.md)
 - [Section 49 — Dispensing with requirement to notify, etc](part-7/section-49.md)
 
 ### PART 8 — PERMISSION
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 50 — General](part-8/section-50.md)
 - [Section 51 — Where the court’s permission is not required](part-8/section-51.md)
@@ -143,7 +201,15 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 9 — HOW TO START PROCEEDINGS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 #### Initial steps
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 61 — General](part-9/section-61.md)
 - [Section 62 — When proceedings are started](part-9/section-62.md)
@@ -152,6 +218,10 @@ The President of the Family Division of the High Court (the judicial office hold
 - [Section 65 — What the court will do when an application form is filed](part-9/section-65.md)
 
 #### Steps following issue of application form
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 66 — Applicant to serve the application form on named respondents](part-9/section-66.md)
 - [Section 67 — Applications relating to lasting powers of attorney](part-9/section-67.md)
@@ -162,9 +232,17 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Responding to an application
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 72 — Responding to an application](part-9/section-72.md)
 
 #### The parties to the proceedings
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 73 — Parties to the proceedings](part-9/section-73.md)
 - [Section 74 — Persons to be bound as if parties](part-9/section-74.md)
@@ -172,6 +250,10 @@ The President of the Family Division of the High Court (the judicial office hold
 - [Section 76 — Applications for removal as a party to proceedings](part-9/section-76.md)
 
 ### PART 10 — APPLICATIONS WITHIN PROCEEDINGS
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 77 — Types of applications for which the Part 10 procedure may be used](part-10/section-77.md)
 - [Section 78 — Application notice to be filed](part-10/section-78.md)
@@ -181,55 +263,111 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Interim Remedies
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 82 — Orders for interim remedies](part-10/section-82.md)
 
 ### PART 11 — HUMAN RIGHTS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 83 — General](part-11/section-83.md)
 
 ### PART 12 — DEALING WITH APPLICATIONS
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 84 — Dealing with the application](part-12/section-84.md)
 - [Section 85 — Directions](part-12/section-85.md)
 
 #### Allocation of proceedings
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 86 — Court’s jurisdiction in certain kinds of case to be exercised by certain judges](part-12/section-86.md)
 
 #### Disputing the jurisdiction of the court
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 87 — Procedure for disputing the court’s jurisdiction](part-12/section-87.md)
 
 #### Participation in hearings
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 88 — Participation in hearings](part-12/section-88.md)
 
 #### Reconsideration of court orders
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 89 — Orders made without a hearing or without notice to any person](part-12/section-89.md)
 
 ### PART 13 — HEARINGS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 #### Private hearings
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 90 — General rule – hearing to be in private](part-13/section-90.md)
 - [Section 91 — Court’s general power to authorise publication of information about proceedings](part-13/section-91.md)
 
 #### Power to order a public hearing
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 92 — Court’s power to order that a hearing be held in public](part-13/section-92.md)
 
 #### Supplementary
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 93 — Supplementary provisions relating to public or private hearings](part-13/section-93.md)
 
 ### PART 14 — ADMISSIONS, EVIDENCE AND DEPOSITIONS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 #### Admissions
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 94 — Making an admission](part-14/section-94.md)
 
 #### Evidence
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 95 — Power of court to control evidence](part-14/section-95.md)
 - [Section 96 — Evidence of witnesses – general rule](part-14/section-96.md)
@@ -247,6 +385,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Depositions
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 108 — Evidence by deposition](part-14/section-108.md)
 - [Section 109 — Conduct of examination](part-14/section-109.md)
 - [Section 110 — Fees and expenses of examiners of the court](part-14/section-110.md)
@@ -256,16 +398,28 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Taking evidence outside the jurisdiction
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 114 — Interpretation](part-14/section-114.md)
 - [Section 115 — Where a person to be examined is in another Regulation State](part-14/section-115.md)
 - [Section 116 — Where a person to be examined is out of the jurisdiction – letter of request](part-14/section-116.md)
 
 #### Section 49 reports
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 117 — Reports under section 49 of the Act](part-14/section-117.md)
 - [Section 118 — Written questions to person making a report under section 49](part-14/section-118.md)
 
 ### PART 15 — EXPERTS
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 119 — References to expert](part-15/section-119.md)
 - [Section 120 — Restriction on filing an expert’s report](part-15/section-120.md)
@@ -283,6 +437,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 16 — DISCLOSURE
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 132 — Meaning of disclosure](part-16/section-132.md)
 - [Section 133 — General or specific disclosure](part-16/section-133.md)
 - [Section 134 — Procedure for general or specific disclosure](part-16/section-134.md)
@@ -293,6 +451,10 @@ The President of the Family Division of the High Court (the judicial office hold
 - [Section 139 — Consequence of failure to disclose documents or permit inspection](part-16/section-139.md)
 
 ### PART 17 — LITIGATION FRIEND
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 140 — Who may act as a litigation friend](part-17/section-140.md)
 - [Section 141 — Requirement for a litigation friend](part-17/section-141.md)
@@ -307,6 +469,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 18 — CHANGE OF SOLICITOR
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 150 — Change of solicitor](part-18/section-150.md)
 - [Section 151 — LSC funded clients](part-18/section-151.md)
 - [Section 152 — Order that a solicitor has ceased to act](part-18/section-152.md)
@@ -314,6 +480,10 @@ The President of the Family Division of the High Court (the judicial office hold
 - [Section 154 — Practice direction relating to change of solicitor](part-18/section-154.md)
 
 ### PART 19 — COSTS
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 155 — Interpretation](part-19/section-155.md)
 - [Section 156 — Property and affairs – the general rule](part-19/section-156.md)
@@ -332,6 +502,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 20 — APPEALS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 169 — Scope of this Part](part-20/section-169.md)
 - [Section 170 — Interpretation](part-20/section-170.md)
 - [Section 171 — Dealing with appeals](part-20/section-171.md)
@@ -347,15 +521,27 @@ The President of the Family Division of the High Court (the judicial office hold
 
 #### Appeals to the Court of Appeal
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 181 — Appeals against decision of a puisne judge of the High Court, etc](part-20/section-181.md)
 - [Section 182 — Second appeals](part-20/section-182.md)
 
 ### PART 21 — ENFORCEMENT
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 183 — Enforcement methods – general](part-21/section-183.md)
 - [Section 184 — Application of the Civil Procedure Rules 1998 and RSC Orders](part-21/section-184.md)
 
 #### Orders for committal
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 - [Section 185 — Contempt of court – generally](part-21/section-185.md)
 - [Section 186 — Application for order of committal](part-21/section-186.md)
@@ -370,6 +556,10 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 22 — TRANSITORY AND TRANSITIONAL PROVISIONS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 195 — Transitory provision: applications by former receivers](part-22/section-195.md)
 - [Section 196 — Transitory provision: dealing with applications under rule 195](part-22/section-196.md)
 - [Section 197 — Appeal against a decision of a nominated officer](part-22/section-197.md)
@@ -378,9 +568,17 @@ The President of the Family Division of the High Court (the judicial office hold
 
 ### PART 23 — MISCELLANEOUS
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 - [Section 200 — Order or directions requiring a person to give security for discharge of functions](part-23/section-200.md)
 - [Section 201 — Objections to registration of an enduring power of attorney: request for directions](part-23/section-201.md)
 - [Section 202 — Disposal of property where P ceases to lack capacity](part-23/section-202.md)
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 Sir Mark Potter
 
@@ -393,6 +591,10 @@ I agree
 Falconer of Thoroton, C
 
 25th June 2007
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 EXPLANATORY NOTE
 

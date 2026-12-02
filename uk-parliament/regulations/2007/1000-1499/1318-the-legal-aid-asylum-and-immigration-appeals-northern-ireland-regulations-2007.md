@@ -3,15 +3,15 @@ title: The Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulat
 id: uksi/2007/1318
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-04-24'
-text_date: null
-extent: null
+text_date: '2007-04-30'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1318
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1318/pdfs/uksiem_20071318_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1318/pdfs/uksi_20071318_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1318/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1318/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-30. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1318
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2007 No. 1318
 
@@ -46,11 +50,11 @@ In accordance with section 112(6) of that Act, a draft of this instrument has be
 
 Accordingly, the Secretary of State makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-fbcd8735ee149ec875a13070b9c8ca43]
 
 These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulations 2007 and shall come into operation on 30th April 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-8a838d6e90b16b51e7e52d4e58d2312d]
 
 (1) In these Regulations—
 
@@ -72,7 +76,7 @@ These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals)
 
 (2) References to a section by number alone refer to the section so numbered in the 2002 Act.
 
-## 3. General restrictions on power to make section 103D orders
+## 3. General restrictions on power to make section 103D orders[^c-95bc2b66a17dc32087a5155b4319605c]
 
 (1) The High Court or the Tribunal shall only make a section 103D order in immigration review proceedings where an appellant is represented by a solicitor acting pursuant to a grant of legal aid.
 
@@ -80,7 +84,7 @@ These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals)
 
 (3) Regulations 4 to 7 apply in relation to immigration review proceedings in which the High Court or the Tribunal has power, under section 103D(1) to (3) and this regulation, to make a section 103D order.
 
-## 4. Criteria for making orders under section 103D(1)
+## 4. Criteria for making orders under section 103D(1)[^c-60fa47658082b6486d780f1e1132ed9f]
 
 (1) The appropriate court must exercise the power to make an order under section 103D(1) in accordance with this regulation.
 
@@ -98,7 +102,7 @@ These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals)
 - (a) the High Court; or
 - (b) a member of the Tribunal who considers a section 103A application by virtue of paragraph 30 of Schedule 2 to the 2004 Act.
 
-## 5. Criteria for making orders under section 103D(3)
+## 5. Criteria for making orders under section 103D(3)[^c-7290cfc34296ccfbe873cb3d6bff94e1]
 
 (1) The Tribunal must exercise the power to make an order under section 103D(3) in accordance with this regulation.
 
@@ -117,7 +121,7 @@ These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals)
 
 (6) If, where paragraph (4) or (5) applies, the Tribunal decides not to make an order under section 103D(3), it must give reasons for its decision.
 
-## 6. Review by Tribunal of decision not to make an order under section 103D(3)
+## 6. Review by Tribunal of decision not to make an order under section 103D(3)[^c-2d731e40c404293a6537e6b36805e6c4]
 
 (1) A solicitor, or counsel instructed by a solicitor, may apply to the Tribunal in writing for a review of a decision by the Tribunal—
 
@@ -140,7 +144,7 @@ These Regulations may be cited as the Legal Aid (Asylum and Immigration Appeals)
 
 (6) The senior immigration judge must give reasons for his decision on a review.
 
-## 7. Terms and effect of section 103D orders
+## 7. Terms and effect of section 103D orders[^c-79027c739c168250112ee326a7c6d27e]
 
 (1) Subject to paragraph (2), a section 103D order shall have effect as an order for payment of all the costs incurred by a solicitor representing the appellant in the proceedings to which the order relates, including the fees of counsel instructed by the solicitor, for which payment is allowable.
 
@@ -187,6 +191,10 @@ When it determines these forms of onward appeal, the High Court or Tribunal can 
 
 [^f00001]: Footnote: [2002 c. 41](https://www.legislation.gov.uk/ukpga/2002/41); section 103D was inserted by section 26 of the 2004 Act
 
+[^c-fbcd8735ee149ec875a13070b9c8ca43]: Commencement: Reg. 1 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
+[^c-8a838d6e90b16b51e7e52d4e58d2312d]: Commencement: Reg. 2 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
 [^f00002]: Footnote: [S.I. 2003/435 (N.I. 10)](https://www.legislation.gov.uk/nisi/2003/435)
 
 [^f00003]: Footnote: [2004 c. 19](https://www.legislation.gov.uk/ukpga/2004/19)
@@ -194,5 +202,15 @@ When it determines these forms of onward appeal, the High Court or Tribunal can 
 [^f00004]: Footnote: [2002 c. 41](https://www.legislation.gov.uk/ukpga/2002/41); section 103A was inserted by section 26 of the 2004 Act
 
 [^f00005]: Footnote: [S.I. 1981/228 (N.I. 8)](https://www.legislation.gov.uk/nisi/1981/228)
+
+[^c-95bc2b66a17dc32087a5155b4319605c]: Commencement: Reg. 3 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
+[^c-60fa47658082b6486d780f1e1132ed9f]: Commencement: Reg. 4 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
+[^c-7290cfc34296ccfbe873cb3d6bff94e1]: Commencement: Reg. 5 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
+[^c-2d731e40c404293a6537e6b36805e6c4]: Commencement: Reg. 6 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
+
+[^c-79027c739c168250112ee326a7c6d27e]: Commencement: Reg. 7 in force at 30.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1318/regulation/1)
 
 [^f00006]: Footnote: [S.R. 1965 No. 217](https://www.legislation.gov.uk/nisr/1965/217), which has been modified by paragraph 4(3) of Schedule 3 to the Access to Justice (Northern Ireland) Order 2003, and to which there have been other amendments not relevant to these regulations

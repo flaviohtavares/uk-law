@@ -3,15 +3,15 @@ title: The Charities Act 2006 (Commencement No. 5, Transitional and Transitory P
 id: uksi/2008/3267
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-12-19'
-text_date: '2008-12-19'
+text_date: '2011-08-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/3267
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/3267/pdfs/uksi_20083267_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/3267/data.pdf
-pending_changes: 46
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Charities Act 2006 (Commencement No. 5, Transitional and Transitory Provisions and Savings) Order 2008
 
-> **Warning: changes not yet applied to this text (46).** Text as at 2008-12-19. See https://www.legislation.gov.uk/changes/affected/uksi/2008/3267
+> Text as at 2011-08-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -46,21 +46,44 @@ The Minister for the Cabinet Office makes the following Order in exercise of the
 - “the 2006 Act” means the Charities Act 2006;
 - “the Commission” means the Charity Commission;
 - “company” has the meaning given by section 97(1) of the 1993 Act[^f00002];
+- “Education Action Forum” means an Education Action Forum established by virtue of section 10(1) of the School Standards and Framework Act 1998;[^c-f934e116c14aa3a5e4090a0f239d2c37]
 - “enactment” includes section 36 of the Charities and Trustee Investment (Scotland) Act 2005[^f00003];
+- “exempt charity appointed day” means the day appointed for the commencement of section 11(3) of the 2006 Act;[^c-01d26a5690431b39c8f3dad3849267b2]
 - “financial year” has the meaning given by section 97(1) of the 1993 Act;
-- “formerly specified educational institution” means—
-  - (a) a body to which section 23(1)(a) or (b) of the School Standards and Framework Act 1998[^f00004] applies;
-  - (b) an Education Action Forum established by virtue of section 10(1) of that Act; or
-  - (c) an institution to which section 23(2) of that Act applies;
+- “formerly specified educational institution” means—[^c-f5d514d18b1b5e94358b0529cd36a236]
+  - (a) a body to which section 23(1)(a) or (b) of the School Standards and Framework Act 1998[^f00005] applies; or
+  - (b) an institution to which subsection (2) of that section of that Act would have applied had it not been repealed by the Charities Act 2006 (Changes in Exempt Charities) Order 2011;[^c-3f9ab46d2c9d11471a8bb8b6c3c631d5]
 - “old section 3(2) of the 1993 Act” means section 3(2) of the 1993 Act as it was in force immediately before 31st January 2009[^f00005];
 - “old section 3(5) of the 1993 Act” means section 3(5) of the 1993 Act as it was in force immediately before 31st January 2009[^f00006];
 - “qualifying excepted charity” means a charity within section 3A(2)(b), (c) or (d) of the 1993 Act;
 - “the register” and “registered” are to be construed in accordance with section 97(1) of the 1993 Act;
 - “relevant date” means the day appointed for the commencement of section 9 of the 2006 Act for the purpose of inserting new section 3A(6) of the 1993 Act;
-- “relevant specified institution” means a formerly specified educational institution which falls within section 3A(2)(d) of the 1993 Act.
-- “transitory financial year” means, in relation to a formerly specified educational institution, a financial year which begins—
-  - (a) on or after 31st January 2009; but
-  - (b) before 1st October 2009.
+- “relevant educational charity” means a charity which is—[^c-c6c4584b59a012ce6cde0aca80820da5]
+  - (a) an Education Action Forum; or
+  - (b) a formerly specified educational institution;
+- “relevant specified institution” means a relevant educational charity which falls within section 3A(2)(d) of the 1993 Act;[^c-6db9f231ce3abfb8418a128edc325508]
+- “standard financial year” means, in relation to a relevant educational charity, the first financial year of that charity to begin on or after the transitional period end date;[^c-d7142654f21b5bd3f26093464dc5ee43]
+- “the transitional period end date” has the meaning given by paragraph (3);
+- “transitory financial year” means—[^c-0aadec79c704fe22138e7e66e674163d]
+  - (a) in relation to an Education Action Forum, a financial year which begins—
+    - (i) on or after 31st January 2009; but
+    - (ii) before the exempt charity appointed day;
+  - (b) in relation to a formerly specified educational institution, a financial year which begins—
+    - (i) on or after 31st January 2009; but
+    - (ii) before 1st August 2011[^c-e86b6477a0832697ff96059001540c60];
+
+(3)[^c-937f5ca2dde16f5f8b7dfd7bc2cdeab3] For the purposes of this Order, “transitional period end date” means—
+
+- (a) in relation to—
+  - (i) an Education Action Forum, or
+  - (ii) a person acting, or who has acted, as charity trustee for or trustee of such a charity,
+
+  the exempt charity appointed day;
+- (b) in relation to—
+  - (i) a formerly specified educational institution, or
+  - (ii) a person acting, or who has acted, as charity trustee for or trustee of such a charity,
+
+  1st August 2011.
 
 ## 2. Commencement[^c-2ea76eb350bb15529a74ec8bcaf2ed49]
 
@@ -81,7 +104,9 @@ The commencement of section 9 of the 2006 Act by article 2 of this Order, for th
   - (i) on or after 31st January 2009; and
   - (ii) in respect of a decision falling within sub-paragraph (a).
 
-**4.**[^c-bd8f8e6563d569402ae29660621f6c94] (1) Subject to paragraph (2), where—
+## 4.[^c-bd8f8e6563d569402ae29660621f6c94]
+
+(1) Subject to paragraph (2), where—
 
 - (a) a request had been made before 31st January 2009 by a relevant charity under old section 3(2) of the 1993 Act; and
 - (b) the Commission had not made a decision in respect of that request before that date,
@@ -97,7 +122,9 @@ the Commission may enter the charity in the register or, as the case may be, mus
 
 (4) In this article, “relevant charity” means a charity excepted from the requirement to register by paragraph (b) or paragraph (c) of old section 3(5) of the 1993 Act immediately before 31st January 2009.
 
-**5.**[^c-ec29f0ff59ec5aa37ca1c84bcf3e4f35] In addition to the name, and particulars, of every charity registered in accordance with section 3A of the 1993 Act, the register shall contain—
+## 5.[^c-ec29f0ff59ec5aa37ca1c84bcf3e4f35]
+
+In addition to the name, and particulars, of every charity registered in accordance with section 3A of the 1993 Act, the register shall contain—
 
 - (a) the name of—
   - (i) every charity which—
@@ -107,17 +134,18 @@ the Commission may enter the charity in the register or, as the case may be, mus
   - (iii) every charity registered in accordance with article 6; and
 - (b) such other particulars of, and such other information relating to, every such charity as the Commission thinks fit.
 
-**6.**[^c-ea0e48e9a135786486782dbf9e85e389] (1) The Commission may enter a qualifying excepted charity in the register if that charity requests to be so registered—
+## 6.[^c-ea0e48e9a135786486782dbf9e85e389]
+
+(1) The Commission may enter a qualifying excepted charity in the register if that charity requests to be so registered—
 
 - (a) on or after 31st January 2009; but
 - (b) before the relevant date.
 
-(2) Despite paragraph (1), the Commission must not enter in the register any qualifying excepted charity which—
+(2)[^c-6f8854c028b505aa3a1ce0e11392f536] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) is a formerly specified educational institution; and
-- (b) requests to be so registered before 1st October 2009.
+## 7.[^c-6ad1a46cc472e5b640a6888b979fbfa3]
 
-**7.**[^c-6ad1a46cc472e5b640a6888b979fbfa3] (1) During such time as section 3A(6) of the 1993 Act is not in force—
+(1) During such time as section 3A(6) of the 1993 Act is not in force—
 
 - (a) section 3(6) of the 1993 Act applies with the modifications specified in paragraph (2); and
 - (b) any reference to “a charity registered in accordance with section 3A of the Charities Act 1993” in any enactment other than the 1993 Act is to be treated as a reference to a charity—
@@ -131,11 +159,15 @@ the Commission may enter the charity in the register or, as the case may be, mus
 
 (2) The reference to “a charity which is for the time being registered under section 3A(6) below” in section 3(6) is to be treated as a reference to a qualifying excepted charity which is for the time being registered.
 
-**8.**[^c-0ab5c731a248b7ec6342572a9570221e] (1) The Commission may, at any time before the relevant date, remove a qualifying excepted charity, which is for the time being registered, from the register without that charity requesting to be so removed.
+## 8.[^c-0ab5c731a248b7ec6342572a9570221e]
+
+(1) The Commission may, at any time before the relevant date, remove a qualifying excepted charity, which is for the time being registered, from the register without that charity requesting to be so removed.
 
 (2) This article applies in addition to section 3(4) of the 1993 Act.
 
-**9.**[^c-f289fb06729b11e752446c15b922f4a7] For the purposes of articles 7 and 8 it does not matter whether a qualifying excepted charity was excepted from the requirement to register under old section 3(5) of the 1993 Act or section 3A(2) of the 1993 Act, as the case may be, at the time it was registered.
+## 9.[^c-f289fb06729b11e752446c15b922f4a7]
+
+For the purposes of articles 7 and 8 it does not matter whether a qualifying excepted charity was excepted from the requirement to register under old section 3(5) of the 1993 Act or section 3A(2) of the 1993 Act, as the case may be, at the time it was registered.
 
 ## 10. Preparation etc. of accounts by excepted charities: transitory provision and savings[^c-37c914b83430b1f3379dfbd10ad885bb]
 
@@ -143,51 +175,72 @@ the Commission may enter the charity in the register or, as the case may be, mus
 
 (2) Section 46(3) of the 1993 Act applies as if the reference to “subsections (3A) and (3B) below” were a reference to subsection (3B) only.
 
-## 11. Formerly specified educational institutions: transitional and transitory provisions and savings[^c-5de21a2989e062aa78dad81b5fc9f878]
+## 11. Education Action Forums and formerly specified educational institutions: transitional and transitory provisions and savings[^c-5de21a2989e062aa78dad81b5fc9f878][^c-458ba2bb0263e29b77b9a5c41a6c0b3a]
 
 (1) A formerly specified educational institution to which this article applies—
 
-- (a) is excepted from the duty to be registered under subsection (1) of section 3A of the 1993 Act until 1st October 2009; and
-- (b) for the purposes of any enactment other than the 1993 Act is to be treated, before 1st October 2009, as a charity which is not required to be registered by virtue of subsection (2) of section 3A of the 1993 Act.
+- (a) is excepted from the duty to be registered under subsection (1) of section 3A of the 1993 Act until 1st August 2011[^c-e7f31b11deaf41f1b6048795c272516a]; and
+- (b) for the purposes of any enactment other than the 1993 Act is to be treated, before 1st August 2011, as a charity which is not required to be registered by virtue of subsection (2) of section 3A of the 1993 Act.
 
 (2) This article applies to any formerly specified educational institution which is not excepted under section 3A(2)(c) of the 1993 Act from the requirement to be registered under section 3A(1) of that Act[^f00007].
 
-**12.**[^c-fe6e1d5f7ad7fb9077868a17c18659dd] (1) Subsections (1) and (2) of section 46 of the 1993 Act continue to apply to a formerly specified educational institution in relation to—
+## 11A.[^c-a2ba065c894e357739ce241c19f913c6]
+
+(1) An Education Action Forum to which this article applies—
+
+- (a) is excepted from the duty to be registered under subsection (1) of section 3A of the 1993 Act until the exempt charity appointed day; and
+- (b) for the purposes of any enactment other than the 1993 Act is to be treated, before that day, as a charity which is not required to be registered by virtue of subsection (2) of section 3A of the 1993 Act.
+
+(2) This article applies to any Education Action Forum which is not excepted under section 3A(2)(c) of the 1993 Act from the requirement to be registered under section 3A(1) of that Act[^f00006].
+
+## 12.[^c-fe6e1d5f7ad7fb9077868a17c18659dd]
+
+(1) Subsections (1) and (2) of section 46 of the 1993 Act continue to apply to a relevant educational charity[^c-39f8f7a0ef1694a1adea5d8ccf09a0e6] in relation to—
 
 - (a) any relevant financial year; and
 - (b) the books of accounts kept and statements of account prepared in respect of—
   - (i) any such financial year; or
-  - (ii) any financial year of the institution which ended before 31st January 2009.
+  - (ii) any financial year of the charity[^c-ed6045ed7529a4f8b826b2efd924a88c] which ended before 31st January 2009.
 
-(2) In this article, “relevant financial year” means, in relation to a formerly specified educational institution, a financial year—
+(2) In this article, “relevant financial year” means, in relation to a relevant educational charity, a financial year—
 
 - (a) which began before 31st January 2009; but
 - (b) ends on or after that date.
 
-**13.**[^c-7950a5f56a16712b9073b403c02615fd] (1) The charity trustees of a formerly specified educational institution are not required to comply with the provisions of the 1993 Act specified in paragraph (2) in respect of any transitory financial year.
+## 13.[^c-7950a5f56a16712b9073b403c02615fd]
+
+(1)[^c-d4b9b89f210f5562a1a42ab4953ec82c] The charity trustees of a relevant educational charity are not required to comply with the provisions of the 1993 Act specified in paragraph (2) in respect of any financial year of the charity which is a transitory financial year.
 
 (2) The specified provisions are—
 
-- (a) if the formerly specified educational institution is not a company—
+- (a) if the relevant educational charity[^c-bed02317581e9a55af951983c4a8d2b0] is not a company—
   - (i) sections 41, 42, 48 and 49A; and
   - (ii) Schedule 5A;
-- (b) if the formerly specified education institution is a company—
+- (b) if the relevant educational charity is a company—
   - (i) sections 48 and 49A; and
   - (ii) Schedule 5A.
 
-(3) Nothing in sections 43, 44 and 44A of the 1993 Act applies to a formerly specified educational institution which is not a relevant specified institution in respect of any transitory financial year.
+(3)[^c-00442608090a9ae7e5e42477eaa7ba15] Nothing in sections 43, 44 and 44A of the 1993 Act applies to—
 
-(4) In addition—
+- (a) a formerly specified educational institution; or
+- (b) an Education Action Forum which does not fall within section 3A(2)(d) of the 1993 Act,
 
-- (a) the charity trustees of a formerly specified educational institution which is not a qualifying excepted charity are not required to comply with section 45 of the 1993 Act in respect of any transitory financial year; and
-- (b) accordingly, in so far as it relates to compliance with section 45 of the 1993 Act, section 49 of the 1993 Act does not apply to those charity trustees in respect of any transitory financial year.
+in respect of any financial year of the charity which is a transitory financial year.
 
-**14.**[^c-9e170426b946c56f62db21b055327c0b] The Commission may not require, under section 46(5) of the 1993 Act, the charity trustees of a formerly specified educational institution which is not a relevant specified institution to prepare an annual report in respect of any transitory financial year.
+(4)[^c-c038bbe6194d5955a88e6a527d8be85a] The charity trustees of a relevant educational charity which is not a qualifying excepted charity are not required to comply with section 45 of the 1993 Act in respect of any financial year of the charity which is a transitory financial year.
 
-**15.**[^c-b99044732be3283506aa0787fc12cdb3] (1) Despite articles 13 and 14, the charity trustees of a formerly specified educational institution must—
+(5) In so far as it relates to compliance with section 45 of the 1993 Act, section 49 of the 1993 Act does not apply to the charity trustees of a relevant educational charity which is not a qualifying excepted charity in respect of any financial year of the charity which is a transitory financial year.
 
-- (a) keep proper books of account with respect to the affairs of the institution during any transitory financial year; and
-- (b) if not required by or under the authority of any Act of Parliament to prepare a statement of accounts for a transitory financial year, prepare—
+## 14.[^c-9e170426b946c56f62db21b055327c0b][^c-d1cf3b41fbd1b6aa8ac96babc2de439a]
+
+The Commission may not require, under section 46(5) of the 1993 Act, the charity trustees of a relevant educational charity which is not a relevant specified institution to prepare an annual report in respect of any financial year of the charity which is a transitory financial year.
+
+## 15.[^c-b99044732be3283506aa0787fc12cdb3]
+
+(1)[^c-5c3112a32d9919f8ad8d9496c32fbbe2] Despite articles 13 and 14, the charity trustees of a relevant educational charity must—
+
+- (a) keep proper books of account with respect to the affairs of the charity during any financial year of the charity which is a transitory financial year; and
+- (b) if not required by or under the authority of any Act to prepare a statement of accounts in respect of any such financial year, prepare—
   - (i) an income and expenditure account relating to that financial year; and
   - (ii) a balance sheet relating to the end of that financial year.
 
@@ -196,52 +249,149 @@ the Commission may enter the charity in the register or, as the case may be, mus
 - (a) the institution ceases to exist; and
 - (b) the Commission consents in writing to their being destroyed or otherwise disposed of.
 
-**16.**[^c-8c7494e28794d399829e730cb152934f] (1) Where a qualifying request is made, the accounts to be treated as the most recent accounts of the relevant formerly specified educational institution for the purposes of section 47 of the 1993 Act are the accounts specified in paragraph (2).
+## 16.[^c-8c7494e28794d399829e730cb152934f][^c-e85f186838713e819b67123d2893aa56]
 
-(2) The specified accounts are—
+(1) Where a qualifying request is made, the accounts to be treated as the most recent accounts of the relevant educational charity are the accounts specified in paragraph (2).
 
-- (a) the accounts of the institution most recently audited in pursuance of any statutory or other requirement; or
-- (b) if its accounts are not required to be audited, the accounts most recently prepared in respect of that institution whether under article 15 or otherwise.
+(2) The specified accounts of the charity are—
 
-(3) In this article—
+- (a) the accounts of the charity most recently audited in pursuance of any statutory or other requirement; or
+- (b) if its accounts are not required to be so audited, the accounts most recently prepared in respect of that charity (whether under article 15 or otherwise).
 
-- (a) subject to paragraphs (4) and (5), “qualifying period” means, in relation to a formerly specified educational institution, the period of ten months from the end of the relevant financial year.
-- (b) “qualifying request” means a request—
-  - (i) made under section 47(2) of the 1993 Act for the most recent accounts of a formerly specified educational institution; and
-  - (ii) made—
-    - (aa) on or after 31st January 2009; but
-    - (bb) before the end of the qualifying period.
-- (c) “relevant financial year” means—
-  - (i) in relation to a formerly specified educational institution which is not a company, the first financial year in respect of which the charity trustees are required to prepare—
-    - (aa) a statement of accounts under section 42(1) of the 1993 Act; or
-    - (bb) an account and statement under section 42(3) of that Act;
-  - (ii) in relation to a formerly specified educational institution which is a company, the first financial year in respect of which the charity trustees are required to prepare an annual report under section 45 of that Act.
+(3)[^c-1100b30d18766b30b99e0a7eb72c329a] In this article “qualifying request” means a request made under section 47(2) of the 1993 Act for the most recent accounts of a relevant educational charity at any time before—
 
-(4) Where the Commission allows a longer period under section 45(3)(b) or (3A) of the 1993 Act for the transmission to it by the charity trustees of the annual report for the relevant financial year, the “qualifying period”, in relation to the relevant institution, is such longer period as is allowed by the Commission.
+- (a) in the case of an Education Action Forum, the charity trustees of that charity have prepared—
+  - (i) a statement of accounts under section 42(1) of that Act; or
+  - (ii) an account and statement under section 42(3) of that Act,
 
-(5) Where—
+  in respect of the standard financial year;
+- (b) in the case of a formerly specified educational institution, the charity trustees of that charity have prepared a statement of account in respect of the standard financial year (whether under section 46 of that Act or otherwise).
 
-- (a) the Commission makes a request for the transmission of the annual report for the relevant financial year under subsection (3A) of section 45 of that Act; and
-- (b) paragraph (b) of that subsection applies to the request,
+## 17.[^c-5448d3d0122f5532af8063b0548f54f7][^c-d3932d02efbcec44444e93296a62656a]
 
-the “qualifying period”, in relation to the relevant institution, is the period of three months from the date of the request.
+(1) The provisions of the 1993 Act specified in paragraph (2) do not apply to a relevant educational charity before the transitional period end date.
 
-(6) Paragraphs (4) and (5) apply whether the longer period is allowed or the request made, as the case may be—
+(2) The provisions of the 1993 Act specified for the purposes of paragraph (1) are sections 6, 18 and 28(1).
 
-- (a) before the expiry of the period mention in paragraph (3)(a) above; or
-- (b) after the expiry of that period.
+**18.**[^c-7b51530f348bef3f6e7020778a8b8858] (1) No inquiry instituted by the Commission under section 8 of the 1993 Act before the exempt charity appointed day may extend to an Education Action Forum.
 
-**17.**[^c-5448d3d0122f5532af8063b0548f54f7] (1) The provisions of the 1993 Act specified in paragraph (5) do not apply to any formerly specified educational institution before 1st October 2009.
+(2) Subject to paragraph (3), the Commission must not instigate an inquiry under that section on or after the exempt charity appointed day—
 
-(2) For the purposes of the provisions of the 1993 Act specified in paragraph (6) a formerly specified educational institution is to be treated, before 1st October 2009, as if it were an exempt charity.
+- (a) in relation to one or more Education Action Forums and in respect of any period beginning before that day; or
+- (b) which covers any period beginning before that day and would extend to one or more Education Action Forums.
 
-(3) No inquiry instituted by the Commission under section 8 of the 1993 Act before 1st October 2009 may extend to any formerly specified educational institution.
+(3) The Commission may, if it considers it appropriate to do so, instigate an inquiry under that section on or after the exempt charity appointed day into an Education Action Forum in respect of any matter—
 
-(4) For the purposes of section 37(10) of the 1993 Act, a formerly specified educational institution is to be treated as ceasing to be an exempt charity on 1st October 2009.
+- (a) arising before that day but during a financial year of the charity which—
+  - (i) began before the exempt charity appointed day; but
+  - (ii) ends on or after that day; and
+- (b) of which it becomes aware on or after that day.
 
-(5) The provisions of the 1993 Act specified for the purposes of paragraph (1) are sections 6, 17(7), 18, 28(1), 36 and 38.
+## 19.
 
-(6) The provisions of the 1993 Act specified for the purposes of paragraph (2) are sections 9, 16, 24, 25, 33, 69G, and 73(4).
+(1) No inquiry instituted by the Commission under section 8 of the 1993 Act before 1st August 2011[^c-fef02941da0d625b07f0e2c84a240028] may extend to a formerly specified educational institution.
+
+(2)[^c-1f6bd5ad4bb4326e7ac810d25e51f8f3] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(3)[^c-1f6bd5ad4bb4326e7ac810d25e51f8f3] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+## 20.
+
+(1) For the purposes of the provisions of the 1993 Act specified in paragraph (2), a relevant educational charity is to be treated before the transitional period end date as if it were an exempt charity.
+
+(2) The provisions of the 1993 Act specified for the purposes of paragraph (1) are sections 9, 16 and 69G.
+
+## 21.
+
+(1) Section 17(7) of the 1993 Act does not apply to a relevant educational charity before the transitional period end date.
+
+(2) Where immediately before the exempt charity appointed day an Education Action Forum[^c-7094c7751164a8e072ede6c29192cf55] was preparing or promoting a Bill in Parliament, section 17(7) of the 1993 Act does not apply to any expenditure incurred on or after that date in the preparation or promotion of that Bill.
+
+## 22.
+
+(1)[^c-98d54099ebea126f8f024083726c0fd4] For the purposes of section 24 of the 1993 Act (including the purposes of that section as applied by section 25 of that Act), a relevant educational charity is to be treated—
+
+- (a) in the case of a formerly specified institution, as having been an exempt charity during the period starting on 31st January 2009 and ending immediately before the tranche 2 exempt status day;
+- (b) in the case of an Education Action Forum, before the appointed day, as if it were an exempt charity.
+
+(2) In this article, “appointed day” means the day appointed for the commencement of section 11(10) of the 2006 Act.
+
+## 23.
+
+(1) For the purposes of section 33 of the 1993 Act, a Education Action Forum[^c-217f440ae2d8769179693ace0e655567] is to be treated before the transitional period end date as if it were an exempt charity.
+
+(2) Any charity proceedings—
+
+- (a) relating to a Education Action Forum; and
+- (b) taken before the transitional period end date,
+
+continue on or after that date as if they had been authorised by the Commission.
+
+(3) In this article “charity proceedings” has the meaning given by section 33(8) of the 1993 Act.
+
+## 24.
+
+(1) Section 36 of the 1993 Act does not apply—
+
+- (a) to a relevant educational charity before the transitional period end date; or
+- (b) after that date to a disposition of land held by or in trust for such a charity to which paragraph (2) [^c-ff1ccb272d041f1283ac2db987a67f51]... applies.
+
+(2) This paragraph applies to a disposition of land held by or in trust for an Education Action Forum if—
+
+- (a) the charity trustees proposed that the relevant land be disposed of (whether by conveyance, transfer, lease or otherwise) before the exempt charity appointed day; but
+- (b) the disposition had not been effected before that day.
+
+(3)[^c-63ca6ac44b92743e70972c39d7e177ef] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+## 25.[^c-fd3d7f7bac702bcb959dbc3b0d09ad31]
+
+For the purposes of section 37(10) of the 1993 Act—
+
+- (a) an Education Action Forum is to be treated as ceasing to be an exempt charity on the exempt charity appointed day;
+- (b) a formerly specified educational institution is to be treated—
+  - (i) until the tranche 2 exempt status day as if it were an exempt charity; and
+  - (ii) on or after that day as if it had never ceased to be such a charity.
+
+## 26.
+
+(1) Section 38 of the 1993 Act does not apply—
+
+- (a) to a relevant educational charity before the transitional period end date; or
+- (b) after that date to a mortgage of land held by or in trust for such a charity to which paragraph (2) [^c-08952d2a162c8d4aad43e8564a9f2be4]... applies.
+
+(2) This paragraph applies to a mortgage of land held by or in trust for an Education Action Forum if the charity trustees—
+
+- (a) proposed that the mortgage be executed before the exempt charity appointed day; but
+- (b) had not executed it before that day.
+
+(3)[^c-ab14b1b924cd6d9d580a9c6a22ee2657] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(4) For the purposes of this article it does not matter whether the mortgage—
+
+- (a) will only have effect to secure the repayment of sums paid by way of the proposed loan or grant or discharge of the proposed obligation; or
+- (b) will also have effect to secure the repayment of sums paid by way of loan or grant, or the discharge of other obligations undertaken, after the date of its execution.
+
+(5) In this article “mortgage” has the meaning given by section 38 of the 1993 Act.
+
+## 27.
+
+(1) For the purposes of section 73(4) of the 1993 Act, a relevant educational charity is to be treated before the transitional period end date as if it were an exempt charity.
+
+(2) The Commission may not make an order under section 73(4) of the 1993 Act which would require a person (“P”) to—
+
+- (a) repay to a Education Action Forum[^c-89be3f5a1b1ff27ddf8c4daae7340e14] (“C”) the whole or part of any relevant sums received by P by way of remuneration or expenses; or
+- (b) pay to C the whole or part of the monetary value of any relevant benefit in kind received by P.
+
+(3) For the purposes of this article—
+
+- (a) a sum by way of remuneration or expenses or a benefit in kind received by P is a relevant sum or benefit in kind if it is received by P in connection with P’s acting as charity trustee of or trustee for C at any time—
+  - (i) before the transitional period end date; and
+  - (ii) when P was disqualified by section 72 of the 1993 Act for acting as such a trustee; and
+- (b) it does not matter whether—
+  - (i) the sums received by P by way of remuneration or expenses are; or
+  - (ii) the benefit in kind received by P is,
+
+  received by P before, on or after the transitional period end date.
 
 Kevin Brennan
 
@@ -282,7 +432,7 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 
 The following provisions of the Act have been brought into force by a commencement order made before the date of this Order:
 
-| Provision | Date of Commencement | S.I. No. |
+| Provision | Date of Commencement | S.I.No. |
 | --- | --- | --- |
 | s.1 | 01.04.2008 | [S.I. 2008/945](https://www.legislation.gov.uk/uksi/2008/945) |
 | s.2:<br>partially<br>for all remaining purposes | <br>27.02.2007<br>01.04.2008 | <br>[S.I. 2007/309](https://www.legislation.gov.uk/uksi/2007/309)<br>[S.I. 2008/945](https://www.legislation.gov.uk/uksi/2008/945) |
@@ -341,13 +491,31 @@ The following provisions of the Act have been brought into force by a commenceme
 
 [^f00002]: Footnote: See the definition of “1993 Act” in section 78(1) of the Charities Act [2006 (c.50)](https://www.legislation.gov.uk/ukpga/2006/50).
 
+[^c-f934e116c14aa3a5e4090a0f239d2c37]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(i)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/i)
+
 [^f00003]: Footnote: [2005 asp. 10](https://www.legislation.gov.uk/asp/2005/10).
 
-[^f00004]: Footnote: [1998 c.31](https://www.legislation.gov.uk/ukpga/1998/31). Section 23 was amended by the Charities Act [2006 (c.50)](https://www.legislation.gov.uk/ukpga/2006/50), Schedule 8, paragraph 194. Paragraph 10 of Schedule 1 was amended by the Charities Act 2006, Schedule 8, paragraph 195.
+[^c-01d26a5690431b39c8f3dad3849267b2]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(ii)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/ii)
+
+[^c-f5d514d18b1b5e94358b0529cd36a236]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(iii)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/iii)
 
 [^f00005]: Footnote: Section 3(2) of the 1993 Act was in force immediately before 31st January 2009 as originally enacted.
 
+[^c-3f9ab46d2c9d11471a8bb8b6c3c631d5]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(2)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/2)
+
 [^f00006]: Footnote: Section 3(5) of the 1993 Act was in force immediately before 31st January 2009 as amended by [S.I. 2007/789](https://www.legislation.gov.uk/uksi/2007/789), article 2.
+
+[^c-c6c4584b59a012ce6cde0aca80820da5]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(iv)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/iv)
+
+[^c-6db9f231ce3abfb8418a128edc325508]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(v)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/v)
+
+[^c-d7142654f21b5bd3f26093464dc5ee43]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(vi)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/vi)
+
+[^c-0aadec79c704fe22138e7e66e674163d]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/2) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(a)(vii)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/a/vii)
+
+[^c-e86b6477a0832697ff96059001540c60]: Textual amendment: Words in [art. 1](https://www.legislation.gov.uk/uksi/2008/3267/article/1) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(3)(a)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/3/a)
+
+[^c-937f5ca2dde16f5f8b7dfd7bc2cdeab3]: Textual amendment: [Art. 1(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/1/3) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(2)(b)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/2/b)
 
 [^c-2ea76eb350bb15529a74ec8bcaf2ed49]: Commencement: Art. 2 in force at made date
 
@@ -359,6 +527,8 @@ The following provisions of the Act have been brought into force by a commenceme
 
 [^c-ea0e48e9a135786486782dbf9e85e389]: Commencement: Art. 6 in force at made date
 
+[^c-6f8854c028b505aa3a1ce0e11392f536]: Textual amendment: [Art. 6(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/6/2) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(4)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/4)
+
 [^c-6ad1a46cc472e5b640a6888b979fbfa3]: Commencement: Art. 7 in force at made date
 
 [^c-0ab5c731a248b7ec6342572a9570221e]: Commencement: Art. 8 in force at made date
@@ -369,18 +539,70 @@ The following provisions of the Act have been brought into force by a commenceme
 
 [^c-5de21a2989e062aa78dad81b5fc9f878]: Commencement: Art. 11 in force at made date
 
+[^c-458ba2bb0263e29b77b9a5c41a6c0b3a]: Textual amendment: [Art. 11](https://www.legislation.gov.uk/uksi/2008/3267/article/11) heading substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(4)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/4)
+
+[^c-e7f31b11deaf41f1b6048795c272516a]: Textual amendment: Words in [art. 11](https://www.legislation.gov.uk/uksi/2008/3267/article/11) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(3)(b)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/3/b)
+
 [^f00007]: Footnote: Only those formerly specified educational institutions (as defined in article 1 of this Order) whose gross income does not exceed the financial limit in section 3A(2)(c) of the Charities Act 1993 are excepted under that section from the requirement to be registered by the Charities Act 1993 (Exception from Registration) Regulations 2008 ([S.I. 2008/3268](https://www.legislation.gov.uk/uksi/2008/3268)).
+
+[^c-a2ba065c894e357739ce241c19f913c6]: Textual amendment: [Art. 11A](https://www.legislation.gov.uk/uksi/2008/3267/article/11A) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(6)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/6)
 
 [^c-fe6e1d5f7ad7fb9077868a17c18659dd]: Commencement: Art. 12 in force at made date
 
+[^c-39f8f7a0ef1694a1adea5d8ccf09a0e6]: Textual amendment: Words in [art. 12(1)](https://www.legislation.gov.uk/uksi/2008/3267/article/12/1)[(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/12/2) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(7)(a)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/7/a)
+
+[^c-ed6045ed7529a4f8b826b2efd924a88c]: Textual amendment: Word in [art. 12(1)(b)(ii)](https://www.legislation.gov.uk/uksi/2008/3267/article/12/1/b/ii) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(7)(b)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/7/b)
+
 [^c-7950a5f56a16712b9073b403c02615fd]: Commencement: Art. 13 in force at made date
+
+[^c-d4b9b89f210f5562a1a42ab4953ec82c]: Textual amendment: [Art. 13(1)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/1) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(8)(a)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/8/a)
+
+[^c-bed02317581e9a55af951983c4a8d2b0]: Textual amendment: Words in [art. 13(2)(a)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/2/a)[(b)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/2/b) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(8)(b)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/8/b)
+
+[^c-00442608090a9ae7e5e42477eaa7ba15]: Textual amendment: [Art. 13(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/3) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(5)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/5)
+
+[^c-c038bbe6194d5955a88e6a527d8be85a]: Textual amendment: [Art. 13(4)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/4)[(5)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/5) substituted for [art. 13(4)](https://www.legislation.gov.uk/uksi/2008/3267/article/13/4) (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(8)(d)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/8/d)
 
 [^c-9e170426b946c56f62db21b055327c0b]: Commencement: Art. 14 in force at made date
 
+[^c-d1cf3b41fbd1b6aa8ac96babc2de439a]: Textual amendment: [Art. 14](https://www.legislation.gov.uk/uksi/2008/3267/article/14) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(9)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/9)
+
 [^c-b99044732be3283506aa0787fc12cdb3]: Commencement: Art. 15 in force at made date
+
+[^c-5c3112a32d9919f8ad8d9496c32fbbe2]: Textual amendment: [Art. 15(1)](https://www.legislation.gov.uk/uksi/2008/3267/article/15/1) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(10)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/10)
 
 [^c-8c7494e28794d399829e730cb152934f]: Commencement: Art. 16 in force at made date
 
+[^c-e85f186838713e819b67123d2893aa56]: Textual amendment: [Art. 16](https://www.legislation.gov.uk/uksi/2008/3267/article/16) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(11)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/11)
+
+[^c-1100b30d18766b30b99e0a7eb72c329a]: Textual amendment: [Art. 16(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/16/3) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(6)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/6)
+
 [^c-5448d3d0122f5532af8063b0548f54f7]: Commencement: Art. 17 in force at made date
+
+[^c-d3932d02efbcec44444e93296a62656a]: Textual amendment: [Art. 17](https://www.legislation.gov.uk/uksi/2008/3267/article/17) substituted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(12)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/12)
+
+[^c-7b51530f348bef3f6e7020778a8b8858]: Textual amendment: [Arts. 18-27](https://www.legislation.gov.uk/uksi/2008/3267/article/18) inserted (29.9.2009) by [The Charities Act 2006 (Commencement No.6 and Commencement No.5, Transitional and Transitory Provisions and Savings (Amendment)) Order 2009 (S.I. 2009/2648)](https://www.legislation.gov.uk/uksi/2009/2648), [art. 3(13)](https://www.legislation.gov.uk/uksi/2009/2648/article/3/13)
+
+[^c-fef02941da0d625b07f0e2c84a240028]: Textual amendment: Words in [art. 19(1)](https://www.legislation.gov.uk/uksi/2008/3267/article/19/1) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(3)(c)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/3/c)
+
+[^c-1f6bd5ad4bb4326e7ac810d25e51f8f3]: Textual amendment: [Art. 19(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/19/2)[(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/19/3) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(7)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/7)
+
+[^c-7094c7751164a8e072ede6c29192cf55]: Textual amendment: Words in [art. 21(2)](https://www.legislation.gov.uk/uksi/2008/3267/article/21/2) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(8)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/8)
+
+[^c-98d54099ebea126f8f024083726c0fd4]: Textual amendment: [Art. 22(1)](https://www.legislation.gov.uk/uksi/2008/3267/article/22/1) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(9)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/9)
+
+[^c-217f440ae2d8769179693ace0e655567]: Textual amendment: Words in [art. 23](https://www.legislation.gov.uk/uksi/2008/3267/article/23) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(10)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/10)
+
+[^c-ff1ccb272d041f1283ac2db987a67f51]: Textual amendment: Words in [art. 24(1)(b)](https://www.legislation.gov.uk/uksi/2008/3267/article/24/1/b) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(11)(a)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/11/a)
+
+[^c-63ca6ac44b92743e70972c39d7e177ef]: Textual amendment: [Art. 24(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/24/3) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(11)(b)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/11/b)
+
+[^c-fd3d7f7bac702bcb959dbc3b0d09ad31]: Textual amendment: [Art. 25](https://www.legislation.gov.uk/uksi/2008/3267/article/25) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(12)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/12)
+
+[^c-08952d2a162c8d4aad43e8564a9f2be4]: Textual amendment: Words in [art. 26(1)(b)](https://www.legislation.gov.uk/uksi/2008/3267/article/26/1/b) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(13)(a)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/13/a)
+
+[^c-ab14b1b924cd6d9d580a9c6a22ee2657]: Textual amendment: [Art. 26(3)](https://www.legislation.gov.uk/uksi/2008/3267/article/26/3) omitted (1.8.2011) by virtue of [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(13)(b)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/13/b)
+
+[^c-89be3f5a1b1ff27ddf8c4daae7340e14]: Textual amendment: Words in [art. 27(2)(a)](https://www.legislation.gov.uk/uksi/2008/3267/article/27/2/a) substituted (1.8.2011) by [The Charities Act 2006 (Changes in Exempt Charities) Order 2011 (S.I. 2011/1725)](https://www.legislation.gov.uk/uksi/2011/1725), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/1725/article/1/2), [Sch. para. 6(14)](https://www.legislation.gov.uk/uksi/2011/1725/schedule/paragraph/6/14)
 
 [^c-5af1c6cfa44ec9cd7f979d3a3d1ac719]: Commencement: Sch. in force at made date

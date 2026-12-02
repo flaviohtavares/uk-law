@@ -2,8 +2,8 @@
 title: The County Court (Amendment) Rules (Northern Ireland) 2026, section 3
 act: The County Court (Amendment) Rules (Northern Ireland) 2026
 section: '3'
-status: not-yet-in-force
-text_date: '2026-11-09'
+status: revised
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/188/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The County Court (Amendment) Rules (Northern Ireland) 2026, section 3
 
-> This provision is not yet in force.
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
 ## 3. Amendments to the principal Rules[^c-e3a2bced2cd8c1f01df69beeb5ced682]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 The principal Rules are amended as follows—
 

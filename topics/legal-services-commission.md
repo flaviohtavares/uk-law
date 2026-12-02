@@ -82,7 +82,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Community Legal Service (Asylum and Immigration Appeals) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1317-the-community-legal-service-asylum-and-immigration-appeals-amendment-regulations.md) *(as originally made)*
+- [The Community Legal Service (Asylum and Immigration Appeals) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1317-the-community-legal-service-asylum-and-immigration-appeals-amendment-regulations.md) *(changes pending)*
 - [The Criminal Defence Service (Financial Eligibility) (Amendment No. 2) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2937-the-criminal-defence-service-financial-eligibility-amendment-no-2-regulations-20.md) *(as originally made)*
 - [The Criminal Defence Service (Financial Eligibility) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/777-the-criminal-defence-service-financial-eligibility-amendment-regulations-2007.md) *(as originally made)*
 - [The Criminal Defence Service (Funding) (Amendment) Order 2007](../uk-parliament/regulations/2007/3500-3999/3552-the-criminal-defence-service-funding-amendment-order-2007.md) *(as originally made)*
@@ -90,7 +90,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Criminal Defence Service (General) (No. 2) (Amendment No. 2) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2936-the-criminal-defence-service-general-no-2-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Criminal Defence Service (General) (No. 2) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/780-the-criminal-defence-service-general-no-2-amendment-regulations-2007.md) *(as originally made)*
 - [The Criminal Defence Service (General) (No.2) (Amendment No. 3) Regulations 2007](../uk-parliament/regulations/2007/3500-3999/3550-the-criminal-defence-service-general-no-2-amendment-no-3-regulations-2007.md) *(as originally made)*
-- [The Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1318-the-legal-aid-asylum-and-immigration-appeals-northern-ireland-regulations-2007.md) *(as originally made)*
+- [The Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1318-the-legal-aid-asylum-and-immigration-appeals-northern-ireland-regulations-2007.md) *(changes pending)*
 
 **2006**
 

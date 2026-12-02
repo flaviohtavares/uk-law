@@ -3,7 +3,7 @@ title: The Toys (Safety) Regulations 2011, SCHEDULE 7
 act: The Toys (Safety) Regulations 2011
 section: schedule-7
 status: revised-with-pending-changes
-text_date: '2025-02-27'
+text_date: '2026-07-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2011/1881/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Toys (Safety) Regulations 2011, SCHEDULE 7
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2025-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2011/1881
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-07-15. See https://www.legislation.gov.uk/changes/affected/uksi/2011/1881
 >
 > Extent: England, Wales, Scotland.
 
@@ -24,8 +24,9 @@ Regulation 3 and 40A
 
 **1.**[^c-1a418d9731cb921d8feca2d34968d908] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; [^c-c4493063d2551c4a05883c062599c1be]...
+- (b) the territory of a party to the CPTPP ; or[^c-669cad66cf70d82d85f768f27a64aacb]
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -79,3 +80,7 @@ Regulation 3 and 40A
 [^c-ba5d96504e6e6e33be830a43d095f45d]: Textual amendment: [Schs. 1-7](https://www.legislation.gov.uk/uksi/2011/1881/schedule/1) inserted (E.W.S.) (31.12.2020) by [The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)](https://www.legislation.gov.uk/uksi/2019/696), [reg. 1](https://www.legislation.gov.uk/uksi/2019/696/regulation/1), [Sch. 15 para. 43](https://www.legislation.gov.uk/uksi/2019/696/schedule/15/paragraph/43) (with [Sch. 15 para. 3](https://www.legislation.gov.uk/uksi/2019/696/schedule/15/paragraph/3)) (as amended by [S.I. 2020/676](https://www.legislation.gov.uk/uksi/2020/676), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/676/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2020/676/regulation/2) and [S.I. 2020/1460](https://www.legislation.gov.uk/uksi/2020/1460), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2020/1460/regulation/1/4), [Sch. 3 para. 9(5)](https://www.legislation.gov.uk/uksi/2020/1460/schedule/3/paragraph/9/5)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-1a418d9731cb921d8feca2d34968d908]: Textual amendment: [Sch. 7 para. 1](https://www.legislation.gov.uk/uksi/2011/1881/schedule/7/paragraph/1) substituted (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 4](https://www.legislation.gov.uk/uksi/2024/504/regulation/4)
+
+[^c-c4493063d2551c4a05883c062599c1be]: Textual amendment: Word in [Sch. 7 para. 1(1)](https://www.legislation.gov.uk/uksi/2011/1881/schedule/7/paragraph/1/1) omitted (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [2(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/2/a)
+
+[^c-669cad66cf70d82d85f768f27a64aacb]: Textual amendment: [Sch. 7 para. 1(1)(c)](https://www.legislation.gov.uk/uksi/2011/1881/schedule/7/paragraph/1/1/c) and word inserted (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [2(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/2/b)

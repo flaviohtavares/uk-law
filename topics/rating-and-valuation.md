@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **RATING AND VALUATIO
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Local Government Finance Act 1988](../uk-parliament/acts/public/1988/41-local-government-finance-act-1988/README.md) *(changes pending)* — 537 regulations on this topic made under it
+- [Local Government Finance Act 1988](../uk-parliament/acts/public/1988/41-local-government-finance-act-1988/README.md) *(changes pending)* — 538 regulations on this topic made under it
 - [Local Government (Scotland) Act 1975](../uk-parliament/acts/public/1975/30-local-government-scotland-act-1975/README.md) *(changes pending)* — 164 regulations on this topic made under it
 - [Local Government etc. (Scotland) Act 1994](../uk-parliament/acts/public/1994/39-local-government-etc-scotland-act-1994/README.md) *(changes pending)* — 70 regulations on this topic made under it
 - [Valuation and Rating (Scotland) Act 1956](../uk-parliament/acts/public/eliz2-4-5/60-valuation-and-rating-scotland-act-1956.md) — 50 regulations on this topic made under it
@@ -24,7 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-956 in force.
+957 in force.
 
 **2026**
 
@@ -38,6 +38,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Non-Domestic Rates (Miscellaneous Amendment) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/135-the-non-domestic-rates-miscellaneous-amendment-scotland-regulations-2026.md) *(as originally made)*
 - [The Non-Domestic Rates (Retail, Hospitality and Leisure Relief) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/69-the-non-domestic-rates-retail-hospitality-and-leisure-relief-scotland-regulation.md)
 - [The Non-Domestic Rates (Transitional Relief) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/70-the-non-domestic-rates-transitional-relief-scotland-regulations-2026.md)
+- [The Non-Domestic Rating (Alteration of Lists and Appeals) (England) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1264-the-non-domestic-rating-alteration-of-lists-and-appeals-england-amendment-regula.md) *(as originally made)*
 - [The Non-Domestic Rating (Amendment of Definition of Domestic Property) (Wales) Order 2026](../wales/regulations/2026/0000-0499/7-the-non-domestic-rating-amendment-of-definition-of-domestic-property-wales-order.md) *(as originally made)*
 - [The Non-Domestic Rating (Artificial Avoidance Arrangements) (Local Lists) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/43-the-non-domestic-rating-artificial-avoidance-arrangements-local-lists-wales-regu.md) *(as originally made)*
 - [The Non-Domestic Rating (Chargeable Amounts) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/81-the-non-domestic-rating-chargeable-amounts-england-regulations-2026.md) *(as originally made)*

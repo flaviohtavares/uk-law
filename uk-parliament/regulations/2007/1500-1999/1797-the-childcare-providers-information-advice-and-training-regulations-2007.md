@@ -3,16 +3,16 @@ title: The Childcare Providers (Information, Advice and Training) Regulations 20
 id: uksi/2007/1797
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-21'
-text_date: null
-extent: null
+text_date: '2007-06-21'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1797
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1797/pdfs/uksiem_20071797_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1797/pdfs/uksi_20071797_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1797/made/data.pdf
-pending_changes: 4
+- http://www.legislation.gov.uk/uksi/2007/1797/data.pdf
+pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Childcare Providers (Information, Advice and Training) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-06-21. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1797
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1797
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Secretary of State for Education and Skills makes the following Regulations in exercise of the powers conferred by sections 13(1) and 104(2) of the Childcare Act 2006[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-2a8cd4f911dc30215f894b51beb7610c]
 
 (1) These Regulations may be cited as the Childcare Providers (Information, Advice and Training) Regulations 2007 and come into force on 1st October 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-1f2f76977c080bc788e2fda84d71737a]
 
 In these Regulations—
 
@@ -54,13 +60,13 @@ In these Regulations—
 - “the equality enactments” means the Sex Discrimination Act 1975[^f00002], the Race Relations Act 1976[^f00003], the Disability Discrimination Act 1995[^f00004], Part 2 of the Equality Act 2006[^f00005] and regulations under Part 3 of that Act, the Employment Equality (Sexual Orientation) Regulations 2003[^f00006] and the Employment Equality (Religion or Belief) Regulations 2003[^f00007]; and
 - “Early Years Foundation Stage” has the meaning in section 39 of the Act.
 
-## 3. Childcare providers and employees
+## 3. Childcare providers and employees[^c-bbf771ef87dc22afbd858e35e6419148]
 
 (1) An English local authority must secure the provision of information, advice and training on the matters mentioned in regulation 4(1) to persons falling within section 13(1)(a) to (d) of the Act.
 
 (2) An English local authority must secure the provision of information, advice and training on matters mentioned in regulation 4(1)(d) to (i) to any person falling within section 13(1)(e) of the Act.
 
-## 4. Information, advice and training
+## 4. Information, advice and training[^c-df1b0675b8ef4b8c69f7aad30136250a]
 
 (1) The matters referred to in regulation 3(1) are—
 
@@ -88,7 +94,7 @@ In these Regulations—
 - (b) “disabled child” means a child who has a disability[^f00012] for the purposes of the Disability Discrimination Act 1995; and
 - (c) “special educational needs” has the meaning in section 312(1) of the Education Act 1996[^f00013].
 
-## 5. Additional support
+## 5. Additional support[^c-4ffedbd96595866bacb118d58ea89663]
 
 (1) An English local authority must secure the provision of information, advice and training to any person falling within section 13(1)(a) to (d) of the Act—
 
@@ -127,6 +133,10 @@ A regulatory impact assessment of the effect that this instrument will have on t
 
 [^f00001]: Footnote: [2006 c. 21](https://www.legislation.gov.uk/ukpga/2006/21). See section 21 for the definition of “regulations”.
 
+[^c-2a8cd4f911dc30215f894b51beb7610c]: Commencement: Reg. 1 in force at 1.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1797/regulation/1/1)
+
+[^c-1f2f76977c080bc788e2fda84d71737a]: Commencement: Reg. 2 in force at 1.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1797/regulation/1/1)
+
 [^f00002]: Footnote: [1975 c. 65](https://www.legislation.gov.uk/ukpga/1975/65).
 
 [^f00003]: Footnote: [1976 c. 74](https://www.legislation.gov.uk/ukpga/1976/74).
@@ -139,6 +149,10 @@ A regulatory impact assessment of the effect that this instrument will have on t
 
 [^f00007]: Footnote: [S.I. 2003/1660](https://www.legislation.gov.uk/uksi/2003/1660).
 
+[^c-bbf771ef87dc22afbd858e35e6419148]: Commencement: Reg. 3 in force at 1.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1797/regulation/1/1)
+
+[^c-df1b0675b8ef4b8c69f7aad30136250a]: Commencement: Reg. 4 in force at 1.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1797/regulation/1/1)
+
 [^f00008]: Footnote: See sections 35(3), 36(3), 54(3), 55(3), 62(3) and 63(4) of the Act as to the prescribed requirements for registration.
 
 [^f00009]: Footnote: The Common Assessment Framework is a nationally standardised assessment of the needs of children and is set out in Every Child Matters: Change for Children, published by the Department for Education and Skills with reference number DfES-1110-2004. *The Common Assessment Framework for children and young people: Practitioners’ guide* was published by the Department for Education and Skills in April 2006, ISBN 1 84478-707-9.
@@ -150,5 +164,7 @@ A regulatory impact assessment of the effect that this instrument will have on t
 [^f00012]: Footnote: See section 1 of, and Schedule 1 to, that Act. Schedule 1 was amended by section 18 of the Disability Discrimination Act [2005 (c.13)](https://www.legislation.gov.uk/ukpga/2005/13).
 
 [^f00013]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56). Section 312 was amended by paragraph 23 of Schedule 7 to the Education Act [1997 (c.44)](https://www.legislation.gov.uk/ukpga/1997/44); paragraph 71 of Schedule 30 to the School Standards and Framework Act [1998 (c.31)](https://www.legislation.gov.uk/ukpga/1998/31); paragraph 56 of Schedule 9 to the Learning and Skills Act [2000 (c.21)](https://www.legislation.gov.uk/ukpga/2000/21); and paragraph 3 of Schedule 1 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
+
+[^c-4ffedbd96595866bacb118d58ea89663]: Commencement: Reg. 5 in force at 1.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1797/regulation/1/1)
 
 [^f00014]: Footnote: The office of Her Majesty’s Chief Inspector of Education, Children’s Services and Skills was established by section 113 of the Education and Inspections Act [2006 (c. 40)](https://www.legislation.gov.uk/ukpga/2006/40).

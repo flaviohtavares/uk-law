@@ -16,7 +16,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/asc/2026/6/pdfs/asc_20260006_en.pdf
 - http://www.legislation.gov.uk/asc/2026/6/pdfs/asc_20260006_mi.pdf
 - http://www.legislation.gov.uk/asc/2026/6/data.pdf
-pending_changes: 103
+pending_changes: 112
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -24,7 +24,7 @@ summary: ''
 
 # Planning (Wales) Act 2026
 
-> **Warning: changes not yet applied to this text (103).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/asc/2026/6
+> **Warning: changes not yet applied to this text (112).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/asc/2026/6
 >
 > Extent: England, Wales.
 

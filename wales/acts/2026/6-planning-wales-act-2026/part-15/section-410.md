@@ -12,7 +12,7 @@ summary: ''
 
 # Planning (Wales) Act 2026, section 410
 
-> **Warning: changes not yet applied to this text (103).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/asc/2026/6
+> **Warning: changes not yet applied to this text (112).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/asc/2026/6
 >
 > Extent: England, Wales.
 

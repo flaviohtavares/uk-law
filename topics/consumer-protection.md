@@ -174,7 +174,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electronic Cigarettes etc. (Fees) Regulations 2016](../uk-parliament/regulations/2016/0500-0999/521-the-electronic-cigarettes-etc-fees-regulations-2016.md)
 - [The Lifts (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1186-the-lifts-amendment-regulations-2016.md)
 - [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md) *(changes pending)*
-- [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md) *(changes pending)*
+- [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md)
 - [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md) *(changes pending)*
 - [The Tobacco and Related Products (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1127-the-tobacco-and-related-products-amendment-regulations-2016.md) *(as originally made)*
 - [The Tobacco and Related Products Regulations 2016](../uk-parliament/regulations/2016/0500-0999/507-the-tobacco-and-related-products-regulations-2016.md) *(changes pending)*

@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 141
 act: The Court of Protection Rules 2007
 section: '141'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/141
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 141
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 141. Requirement for a litigation friend
+## 141. Requirement for a litigation friend[^c-38bc96ca3c735ab87ddc920c23004351]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) Subject to rule 147, P (if a party to proceedings) must have a litigation friend.
 
@@ -36,3 +42,7 @@ summary: ''
 - (b) it subsequently appears to the court that it is desirable for a litigation friend to conduct the proceedings on behalf of the child,
 
 the court may appoint a person to be the child’s litigation friend.
+
+## Annotations
+
+[^c-38bc96ca3c735ab87ddc920c23004351]: Commencement: Rule 141 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

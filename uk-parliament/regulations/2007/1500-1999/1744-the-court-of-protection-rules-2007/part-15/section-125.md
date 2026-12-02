@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 125
 act: The Court of Protection Rules 2007
 section: '125'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/125
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 125
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 125. Written questions to experts
+## 125. Written questions to experts[^c-83ec915e70e35ffc83e70a429e467251]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) A party may put written questions to—
 
@@ -48,3 +54,7 @@ about a report prepared by such person.
 - (b) that the party may not recover the fees and expenses of that expert, or part of them, from any other party.
 
 (7) Unless the court otherwise directs, and subject to any final costs order that may be made, the instructing party is responsible for the payment of the expert’s fees and expenses, including the expert’s costs of answering questions put by any other party.
+
+## Annotations
+
+[^c-83ec915e70e35ffc83e70a429e467251]: Commencement: Rule 125 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

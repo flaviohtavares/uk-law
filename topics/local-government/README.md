@@ -13,7 +13,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Local Government Act 2000](../../uk-parliament/acts/public/2000/22-local-government-act-2000/README.md) *(changes pending)* — 212 regulations on this topic made under it
 - [Local Government and Housing Act 1989](../../uk-parliament/acts/public/1989/42-local-government-and-housing-act-1989/README.md) *(changes pending)* — 201 regulations on this topic made under it
 - [Local Government (Scotland) Act 1973](../../uk-parliament/acts/public/1973/65-local-government-scotland-act-1973/README.md) *(changes pending)* — 197 regulations on this topic made under it
-- [Local Government and Public Involvement in Health Act 2007](../../uk-parliament/acts/public/2007/28-local-government-and-public-involvement-in-health-act-2007/README.md) *(changes pending)* — 133 regulations on this topic made under it
+- [Local Government and Public Involvement in Health Act 2007](../../uk-parliament/acts/public/2007/28-local-government-and-public-involvement-in-health-act-2007/README.md) *(changes pending)* — 134 regulations on this topic made under it
 - [Local Government etc. (Scotland) Act 1994](../../uk-parliament/acts/public/1994/39-local-government-etc-scotland-act-1994/README.md) *(changes pending)* — 80 regulations on this topic made under it
 - [Local Government Act 2003](../../uk-parliament/acts/public/2003/26-local-government-act-2003/README.md) *(changes pending)* — 73 regulations on this topic made under it
 - [Local Government Act 1985](../../uk-parliament/acts/public/1985/51-local-government-act-1985/README.md) *(changes pending)* — 63 regulations on this topic made under it
@@ -56,11 +56,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3609 in force, by year:
+3610 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 55 |
+| [2026](2026.md) | 56 |
 | [2025](2025.md) | 42 |
 | [2024](2024.md) | 52 |
 | [2023](2023.md) | 73 |

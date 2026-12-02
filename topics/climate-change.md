@@ -143,7 +143,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Carbon Accounting (2013–2017 Budgetary Period) Regulations 2015](../uk-parliament/regulations/2015/0500-0999/775-the-carbon-accounting-20132017-budgetary-period-regulations-2015.md) *(as originally made)*
 - [The Carbon Accounting Scheme (Scotland) Amendment Regulations 2015](../scotland/regulations/2015/0000-0499/189-the-carbon-accounting-scheme-scotland-amendment-regulations-2015.md) *(as originally made)*
 - [The Climate Change (Additional Greenhouse Gas) (Scotland) Order 2015](../scotland/regulations/2015/0000-0499/197-the-climate-change-additional-greenhouse-gas-scotland-order-2015.md) *(as originally made)*
-- [The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Order 2015](../scotland/regulations/2015/0000-0499/347-the-climate-change-duties-of-public-bodies-reporting-requirements-scotland-order.md) *(changes pending)*
+- [The Climate Change (Duties of Public Bodies: Reporting Requirements) (Scotland) Order 2015](../scotland/regulations/2015/0000-0499/347-the-climate-change-duties-of-public-bodies-reporting-requirements-scotland-order.md)
 - [The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations 2015](../uk-parliament/regulations/2015/1500-1999/1849-the-greenhouse-gas-emissions-trading-scheme-amendment-regulations-2015.md)
 
 **2014**

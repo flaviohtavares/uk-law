@@ -3,15 +3,15 @@ title: The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 
 id: uksi/2007/2138
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-07-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2138
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2138/pdfs/uksiem_20072138_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2138/pdfs/uksi_20072138_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2138/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2138/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2138
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2138
 
@@ -48,7 +52,7 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred upon Her by section 112 of the Saint Helena Act 1833[^f00001], the British Settlements Acts 1887 and 1945[^f00002], and in exercise of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order, as follows:—
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-99423cb78ebef099a413c72a643e3828]
 
 (1) This Order may be cited as the Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007 and shall come into force on 27th July 2007.
 
@@ -56,19 +60,19 @@ Her Majesty, in exercise of the powers conferred upon Her by section 112 of the 
 
 (3) This Order shall extend to the territories listed in Schedule 1 to the Order.
 
-## 2. Amendment of the Order
+## 2. Amendment of the Order[^c-83e4076201ac5fcb8b659fb2f09d5822]
 
 The Order, is amended as follows:—
 
-**3.** In Article 1(2) a new sub-paragraph shall be added as follows:—
+**3.**[^c-d89a1d191460a5a48630db278281433e] In Article 1(2) a new sub-paragraph shall be added as follows:—
 
 > - (d) Article 17 shall apply to the Falkland Islands and South Georgia and the South Sandwich Islands subject to the Modification set out in Schedule 4.
 
-**4.** Article 6 of the Order shall be deleted.
+**4.**[^c-ac81eb72bb2a53fbf4abb1da1f526068] Article 6 of the Order shall be deleted.
 
-**5.** In Article 17(1) of the Order for the words “article 3(1), 4(3), 5, 6(2), 8(3), 8A, 8B(9) or 8C” there shall be substituted “article 3(1), 4(3), 5, 8(3), 8A, 8B(9) or 8C”.
+**5.**[^c-a8db2aa0c2a9c74e27093c3f3efc0be9] In Article 17(1) of the Order for the words “article 3(1), 4(3), 5, 6(2), 8(3), 8A, 8B(9) or 8C” there shall be substituted “article 3(1), 4(3), 5, 8(3), 8A, 8B(9) or 8C”.
 
-**6.** For Schedule 2 of the Order there shall be substituted the following:—
+**6.**[^c-06d3d2e8b22f2f371d25b5d40b1c6f43] For Schedule 2 of the Order there shall be substituted the following:—
 
 > **SCHEDULE 2 — APPLICATION OF ARTICLE 17 TO THE SOVEREIGN BASE AREAS OF AKROTIRI AND DHEKELIA IN THE ISLAND OF CYPRUS**
 >
@@ -93,7 +97,7 @@ The Order, is amended as follows:—
 > - (a) the arrest, or the issue or execution of a warrant for the arrest, of any person in respect of such an offence;
 > - (b) remand in custody or on bail of any person charged with such an offence.
 
-**7.** A new Schedule shall be added as follows:—
+**7.**[^c-5dd31b4b77d08f298fd17a39fe402501] A new Schedule shall be added as follows:—
 
 > **SCHEDULE 4 — APPLICATION OF ARTICLE 17 TO THE FALKLAND ISLANDS AND TO SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS**
 >
@@ -127,4 +131,18 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00002]: Footnote: [1887 c.54](https://www.legislation.gov.uk/ukpga/1887/54) and [1945 c.7](https://www.legislation.gov.uk/ukpga/1945/7).
 
+[^c-99423cb78ebef099a413c72a643e3828]: Commencement: Art. 1 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
 [^f00003]: Footnote: [S.I. 2004/347](https://www.legislation.gov.uk/uksi/2004/347) as previously amended by [S.I. 2004/1112](https://www.legislation.gov.uk/uksi/2004/1112) and [S.I. 2007/284](https://www.legislation.gov.uk/uksi/2007/284).
+
+[^c-83e4076201ac5fcb8b659fb2f09d5822]: Commencement: Art. 2 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
+[^c-d89a1d191460a5a48630db278281433e]: Commencement: Art. 3 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
+[^c-ac81eb72bb2a53fbf4abb1da1f526068]: Commencement: Art. 4 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
+[^c-a8db2aa0c2a9c74e27093c3f3efc0be9]: Commencement: Art. 5 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
+[^c-06d3d2e8b22f2f371d25b5d40b1c6f43]: Commencement: Art. 6 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+
+[^c-5dd31b4b77d08f298fd17a39fe402501]: Commencement: Art. 7 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)

@@ -3,16 +3,16 @@ title: The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulatio
 id: uksi/2007/1615
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-06'
-text_date: null
-extent: null
+text_date: '2007-06-06'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1615
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1615/pdfs/uksiem_20071615_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1615/pdfs/uksi_20071615_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1615/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1615/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1615
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 1615
 
@@ -46,11 +52,11 @@ In accordance with section 48(4A) of that Act she has had regard to relevant adv
 
 As required by Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00003], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
 
-## 1. Title and commencement
+## 1. Title and commencement[^c-230e4eb9418b40b80e28b7b1a6fdb0ec]
 
 These Regulations may be cited as the Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007 and come into force on 12th July 2007.
 
-## 2. Amendment of the Spreadable Fats (Marketing Standards) (England) Regulations 1999
+## 2. Amendment of the Spreadable Fats (Marketing Standards) (England) Regulations 1999[^c-1f0929481e2d4aa6de68041e19386566]
 
 (1) The Spreadable Fats (Marketing Standards) (England) Regulations 1999[^f00004] are amended in accordance with paragraph (2).
 
@@ -87,6 +93,10 @@ EXPLANATORY NOTE
 [^f00002]: Footnote: Functions formerly exercisable by “**the Ministers**” (being, in relation to England and Wales and acting jointly, the Minister of Agriculture, Fisheries and Food and the Secretaries of State respectively concerned with health in England and food and health in Wales and, in relation to Scotland, the Secretary of State) are now exercisable in relation to England by the Secretary of State pursuant to paragraph 8 of Schedule 5 to the 1999 Act. Those functions, so far as exercisable in relation to Wales, were transferred to the National Assembly for Wales by [S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672) as read with section 40(3) of the 1999 Act. Those functions, so far as exercisable in relation to Scotland, were transferred to the Scottish Ministers by section 53 of the Scotland Act 1998 ([1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46)) as read with section 40(2) of the 1999 Act.
 
 [^f00003]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended as at the date these Regulations are made by Commission Regulation (EC) No. 575/2006 (OJ No. L100, 8.4.2006, p.3).
+
+[^c-230e4eb9418b40b80e28b7b1a6fdb0ec]: Commencement: Reg. 1 in force at 12.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1615/regulation/1)
+
+[^c-1f0929481e2d4aa6de68041e19386566]: Commencement: Reg. 2 in force at 12.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1615/regulation/1)
 
 [^f00004]: Footnote: [S.I. 1999/2457](https://www.legislation.gov.uk/uksi/1999/2457), as previously amended by [SI 2005/2626](https://www.legislation.gov.uk/uksi/2005/2626).
 

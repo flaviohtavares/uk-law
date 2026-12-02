@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **UNITED NATIONS**. R
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [United Nations Act 1946](../uk-parliament/acts/public/geo6-9-10/45-united-nations-act-1946.md) — 208 regulations on this topic made under it
+- [United Nations Act 1946](../uk-parliament/acts/public/geo6-9-10/45-united-nations-act-1946.md) — 207 regulations on this topic made under it
 
 ## Regulations
 
-213 in force.
+212 in force.
 
 **2020**
 
@@ -54,11 +54,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Iran (United Nations Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2132-the-iran-united-nations-measures-overseas-territories-amendment-order-2007.md) *(as originally made)*
+- [The Iran (United Nations Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2132-the-iran-united-nations-measures-overseas-territories-amendment-order-2007.md) *(changes pending)*
 - [The Iran (United Nations Measures) (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/0000-0499/282-the-iran-united-nations-measures-overseas-territories-order-2007.md) *(changes pending)*
-- [The Lebanon (United Nations Sanctions) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2131-the-lebanon-united-nations-sanctions-overseas-territories-amendment-order-2007.md) *(as originally made)*
+- [The Lebanon (United Nations Sanctions) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2131-the-lebanon-united-nations-sanctions-overseas-territories-amendment-order-2007.md) *(changes pending)*
 - [The Lebanon (United Nations Sanctions) (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/0000-0499/283-the-lebanon-united-nations-sanctions-overseas-territories-order-2007.md) *(changes pending)*
-- [The North Korea (United Nations Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/1000-1499/1347-the-north-korea-united-nations-measures-overseas-territories-amendment-order-200.md) *(changes pending)*
 
 **2006**
 

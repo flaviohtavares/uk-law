@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **REPRESENTATION OF T
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Representation of the People Act 1983](../uk-parliament/acts/public/1983/2-representation-of-the-people-act-1983/README.md) *(changes pending)* — 247 regulations on this topic made under it
+- [Representation of the People Act 1983](../uk-parliament/acts/public/1983/2-representation-of-the-people-act-1983/README.md) *(changes pending)* — 246 regulations on this topic made under it
 - [Political Parties, Elections and Referendums Act 2000](../uk-parliament/acts/public/2000/41-political-parties-elections-and-referendums-act-2000/README.md) *(changes pending)* — 182 regulations on this topic made under it
 - [Representation of the People Act 1985](../uk-parliament/acts/public/1985/50-representation-of-the-people-act-1985/README.md) *(changes pending)* — 39 regulations on this topic made under it
-- [Electoral Administration Act 2006](../uk-parliament/acts/public/2006/22-electoral-administration-act-2006/README.md) — 22 regulations on this topic made under it
 - [Recall of MPs Act 2015](../uk-parliament/acts/public/2015/25-recall-of-mps-act-2015/README.md) — 22 regulations on this topic made under it
+- [Electoral Administration Act 2006](../uk-parliament/acts/public/2006/22-electoral-administration-act-2006/README.md) — 21 regulations on this topic made under it
 - [Parliamentary Constituencies Act 1986](../uk-parliament/acts/public/1986/56-parliamentary-constituencies-act-1986.md) — 21 regulations on this topic made under it
 - [Electoral Registration and Administration Act 2013](../uk-parliament/acts/public/2013/6-electoral-registration-and-administration-act-2013/README.md) — 17 regulations on this topic made under it
 - [Local Electoral Administration and Registration Services (Scotland) Act 2006](../scotland/acts/2006/14-local-electoral-administration-and-registration-services-scotland-act-2006/README.md) — 16 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-578 in force.
+576 in force.
 
 **2026**
 
@@ -417,15 +417,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Parliamentary Elections (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1014-the-parliamentary-elections-welsh-forms-order-2007.md) *(as originally made)*
 - [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/170-the-representation-of-the-people-absent-voting-at-local-government-elections-sco.md) *(changes pending)*
 - [The Representation of the People (England and Wales) and the Representation of the People (Combination of Polls) (England and Wales) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1025-the-representation-of-the-people-england-and-wales-and-the-representation-of-the.md) *(as originally made)*
-- [The Representation of the People (National Assembly for Wales) (Access to Election Documents) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1368-the-representation-of-the-people-national-assembly-for-wales-access-to-election.md) *(changes pending)*
 - [The Representation of the People (National Assembly for Wales) (Relevant Registration Officer) Order 2007](../uk-parliament/regulations/2007/1000-1499/1372-the-representation-of-the-people-national-assembly-for-wales-relevant-registrati.md) *(as originally made)*
-- [The Representation of the People (Northern Ireland)(Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1612-the-representation-of-the-people-northern-ireland-amendment-regulations-2007.md) *(as originally made)*
+- [The Representation of the People (Northern Ireland)(Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1612-the-representation-of-the-people-northern-ireland-amendment-regulations-2007.md) *(changes pending)*
 - [The Representation of the People (Post-Local Government Elections Supply and Inspection of Documents) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/264-the-representation-of-the-people-post-local-government-elections-supply-and-insp.md)
 - [The Representation of the People (Postal Voting for Local Government Elections) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/263-the-representation-of-the-people-postal-voting-for-local-government-elections-sc.md) *(as originally made)*
 - [The Representation of the People (Scotland) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/925-the-representation-of-the-people-scotland-amendment-regulations-2007.md) *(as originally made)*
 - [The Scottish Local Government Elections Amendment Order 2007](../scotland/regulations/2007/0000-0499/379-the-scottish-local-government-elections-amendment-order-2007.md) *(as originally made)*
 - [The Scottish Local Government Elections Order 2007](../scotland/regulations/2007/0000-0499/42-the-scottish-local-government-elections-order-2007/README.md) *(as originally made)*
-- [The Scottish Parliamentary Elections (Returning Officers' Charges) Order 2007](../uk-parliament/regulations/2007/1000-1499/1354-the-scottish-parliamentary-elections-returning-officers-charges-order-2007.md) *(changes pending)*
 
 **2006**
 

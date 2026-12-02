@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 116
 act: The Court of Protection Rules 2007
 section: '116'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/116
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 116
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 116. Where a person to be examined is out of the jurisdiction – letter of request
+## 116. Where a person to be examined is out of the jurisdiction – letter of request[^c-5f251fa2e64d5566d87e8d5d30525acd]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) This rule applies where a party wishes to take a deposition from a person who is—
 
@@ -41,3 +47,7 @@ summary: ''
 
 - (a) English is one of the official languages of the country where the examination is to take place; or
 - (b) a practice direction has specified that country is a country where no translation is necessary.
+
+## Annotations
+
+[^c-5f251fa2e64d5566d87e8d5d30525acd]: Commencement: Rule 116 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

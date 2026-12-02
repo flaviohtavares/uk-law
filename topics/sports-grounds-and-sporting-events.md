@@ -164,7 +164,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Football Spectators (2007 European Under-21 Championship Control Period) Order 2007](../uk-parliament/regulations/2007/1000-1499/1411-the-football-spectators-2007-european-under-21-championship-control-period-order.md) *(as originally made)*
 - [The London Olympic Games and Paralympic Games Act 2006 (Commencement No. 2) Order 2007](../uk-parliament/regulations/2007/1000-1499/1064-the-london-olympic-games-and-paralympic-games-act-2006-commencement-no-2-order-2.md) *(as originally made)*
-- [The Safety of Sports Grounds (Designation) Order 2007](../uk-parliament/regulations/2007/1500-1999/1587-the-safety-of-sports-grounds-designation-order-2007.md) *(as originally made)*
+- [The Safety of Sports Grounds (Designation) Order 2007](../uk-parliament/regulations/2007/1500-1999/1587-the-safety-of-sports-grounds-designation-order-2007.md) *(changes pending)*
 - [The Sports Grounds and Sporting Events (Designation) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/324-the-sports-grounds-and-sporting-events-designation-scotland-amendment-order-2007.md) *(as originally made)*
 - [The Ticket Touting (Designation of Football Matches) Order 2007](../uk-parliament/regulations/2007/0500-0999/790-the-ticket-touting-designation-of-football-matches-order-2007.md) *(as originally made)*
 

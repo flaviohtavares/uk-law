@@ -3,16 +3,16 @@ title: The Farm Sustainability Standards Regulations (Northern Ireland) 2025
 id: nisr/2025/165
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2025-10-09'
-text_date: '2025-10-09'
+text_date: '2026-01-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2025/165
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2025/165/pdfs/nisrem_20250165_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2025/165/pdfs/nisr_20250165_en.pdf
 - http://www.legislation.gov.uk/nisr/2025/165/data.pdf
-pending_changes: 30
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Farm Sustainability Standards Regulations (Northern Ireland) 2025
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2025-10-09. See https://www.legislation.gov.uk/changes/affected/nisr/2025/165
+> Text as at 2026-01-01.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2025 No. 165
 
@@ -73,7 +71,7 @@ The Department of Agriculture, Environment and Rural Affairs, in exercise of the
 
 (1) For Annex II of the Horizontal Regulation, substitute Annexe II as set out in Part 2 of Schedule 1.
 
-(2) The Farm Sustainability Standards set out in Part 2 of the Schedule apply as the minimum requirements for the purposes of Article 94 of, and Annex II to, the Horizontal Regulation.
+(2) The Farm Sustainability Standards set out in Part 2 of Schedule 1[^c-efb5471df1aa0ad505a881148ba84d09] apply as the minimum requirements for the purposes of Article 94 of, and Annex II to, the Horizontal Regulation.
 
 ## 3. Amendment of the Horizontal Regulation[^c-ae6d8bf9504c1eaad5cca1d14c895702]
 
@@ -152,11 +150,13 @@ Anna Campbell
 
 A senior officer of the Department of Agriculture, Environment and Rural Affairs
 
-## SCHEDULE 1 — Amendments of the Horizontal Regulation, Commission Delegated Regulation and Commission Implementing Regulation
+## SCHEDULE 1
 
 Regulations 3,4,5 and 6
 
-### 12. Amendment of the Horizontal Regulation[^c-4ae915f374ce7e3605c3836e566e0224]
+### PART 1 — Amendments of the Horizontal Regulation, Commission Delegated Regulation and Commission Implementing Regulation[^c-d230b1393a8f5c618e8377c009ad0460]
+
+#### 1. Amendment of the Horizontal Regulation[^c-b7f942a06311bdfffb2f77b86d2539fb]
 
 (1) The Horizontal Regulation is amended as follows.
 
@@ -182,13 +182,13 @@ Regulations 3,4,5 and 6
 
 (6) For Article 94, substitute–
 
-> Article 94
+**“Article 94[^c-775f71694c210843d006f8a6885a05b4]**
 
-> Obligations relating to farm sustainability standards environmental protection requirements
+**Obligations relating to farm sustainability standards environmental protection requirements**
 
-> **1.** The Department of Agriculture, Environment and Rural Affairs shall ensure that the farm sustainability standards are underpinned by environmental protection requirements and shall set out in legislation, as a constituent part of the farm sustainability standards, the minimum standards for beneficiaries for environmental protection requirements.
+- 1. The Department of Agriculture, Environment and Rural Affairs shall ensure that the farm sustainability standards are underpinned by environmental protection requirements and shall set out in legislation, as a constituent part of the farm sustainability standards, the minimum standards for beneficiaries for environmental protection requirements."
 
-(7) Article 96 shall be amended as follows.
+(7)[^c-9821a3af199dadff46a0a3589840b10a] In Article 96 –
 
 - (a) in paragraph 3, for “this Title” substitute “Schedule 1, Part 1”;
 - (b) in paragraph 4, for “this Title” substitute “Schedule 1, Part 1”.
@@ -199,15 +199,17 @@ Regulations 3,4,5 and 6
 
 - (a) for paragraph 2 substitute–
 
-  > - (a) the minimum penalty to be applied in respect of any non-compliance determined shall be the sending of a warning letter by or on behalf of the competent authority and completion of mandatory training;
-  > - (b) the maximum penalty to be applied shall no exceed 100% of all payments made or due to be made in the scheme year in which that recurrence was determined and exclusion from payment from all schemes for the two scheme years immediately following;
+  > **2.**[^c-a7556f576902164d1f6ea4908e216b51]
+  >
+  > - (a) The minimum penalty to be applied in respect of any non-compliance determined shall be the sending of a warning letter by or on behalf of the competent authority and completion of mandatory training.
+  > - (b) The maximum penalty to be applied shall not exceed 100% of all payments made or due to be made in the scheme year in which that recurrence was determined and exclusion from payment from all schemes for the two scheme years immediately following.
 - (b) omit paragraphs 3 and 4.
 
 (10) Omit Article 105.
 
 (11) Omit Article 106.
 
-### 13. Amendment of Commission Delegated Regulation[^c-f9358932065abaada9507b124836bcf7]
+#### 2. Amendment of Commission Delegated Regulation
 
 (1) The Commission Delegated Regulation is amended as follows.
 
@@ -217,7 +219,7 @@ Regulations 3,4,5 and 6
 
 > - (b) for Farm Sustainability standards, non-compliance with the Farm Sustainability Standards referred to in Part 2 of Schedule 1 and the Farm Sustainability Standards – Further Underpinning Requirements referred to in Schedule 2 which form part of the total area of an agricultural parcel shall be considered part of the eligible area.
 
-(4) For Article 10 at paragraph 2 substitute–
+(4) For Article 10 [^c-4b8e1bb8b6653b04f6e12580822f2de8]... paragraph 2 substitute–
 
 > **2.** Any landscape features subject to the requirements and standards listed in Farm Sustainability Standards referred to in Part 2 of Schedule 1 and the Farm Sustainability Standards – Further Underpinning Requirements referred to in Schedule 2.
 
@@ -247,7 +249,7 @@ Regulations 3,4,5 and 6
 
 (7) Omit Article 40.
 
-### 14. Amendment of the Commission Implementing Regulation[^c-a89a07706cbe379cb6a58970465765c0]
+#### 3. Amendment of the Commission Implementing Regulation
 
 (1) The Commission Implementing Regulation is amended as follows.
 
@@ -262,7 +264,7 @@ Regulations 3,4,5 and 6
 - (g) for “requirements or standards” substitute “standards”;
 - (h) for “severity, extent, permanence”, substitute “severity”.
 
-(3) In Article 65(d), omit from”, extent” to the end.
+(3)[^c-a9320b3870c7edb8d664f8949f76ec06] In Article 65(1)(d), omit from “extent” to the end of the sentence.
 
 (4) In Article 67, in paragraph 1(b) omit from “in accordance with” to the end and substitute “Regulation 2 of Schedule 1 Part 1 of the Farm Sustainability Standards Regulations (Northern Ireland) 2025.”
 
@@ -277,7 +279,7 @@ Regulations 3,4,5 and 6
 - (a) for paragraph 1(c), substitute–
 
   > - (c) an evaluation part giving an assessment of the non-compliance in respect of each act and/or standard on the basis of the criteria ‘severity’.
-- (b) in paragraph 4–
+- (b)[^c-1380f256b394dd31debaa9cbc86967a4][^c-eab41c9e34252420d192df827256e040][^c-9c0616cf0bd6b53c4c74a929b60e8b9b] in paragraph 4–
   - (i) omit the first paragraph;
   - (ii) in the second sub paragraph, omit from “the coordinating authority” to the end;
   - (iii) in the third sub paragraph, omit from “the coordinating authority” to the end.
@@ -291,12 +293,24 @@ Regulations 3,4,5 and 6
   > Calculation and application of administrative penalties
 
   .
-- (b) in the second sub paragraph–
-  - (i) omit “percentages of”;
-  - (ii) omit from “However,” to the end;
+- (b)[^c-7339166934b9e0300f176b1839154797] in paragraph 1 –
+  - (i) in the first subparagraph, omit “negligent”;
+  - (ii) in the second subparagraph, omit “percentages of” and the words from “However,” to the end of the subparagraph.
 - (c) omit paragraph 2.
 
 (11) Omit Article 75.
+
+#### 12. Amendment of the Horizontal Regulation[^c-b7f942a06311bdfffb2f77b86d2539fb]
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+#### 13. Amendment of Commission Delegated Regulation[^c-b7f942a06311bdfffb2f77b86d2539fb]
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+#### 14. Amendment of the Commission Implementing Regulation[^c-b7f942a06311bdfffb2f77b86d2539fb]
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### PART 2[^c-70fb848b39ca60c74d0ee3f441e157c5]
 
@@ -358,7 +372,7 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^f00001]: Footnote: [2020 c. 21](https://www.legislation.gov.uk/ukpga/2020/21)
 
-[^c-3bf3b1355ef182a4097b4f62a76bbdbf]: Commencement: Reg. 1 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-3bf3b1355ef182a4097b4f62a76bbdbf]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2025/165/regulation/1) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
 [^f00002]: Footnote: [1954 c. 33(NI)](https://www.legislation.gov.uk/apni/1954/33)
 
@@ -374,32 +388,50 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^f00008]: Footnote: 2013 No. 1306
 
-[^c-9a300c122712ef585b7ebeac682779f0]: Commencement: Reg. 2 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-9a300c122712ef585b7ebeac682779f0]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2025/165/regulation/2) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-ae6d8bf9504c1eaad5cca1d14c895702]: Commencement: Reg. 3 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-efb5471df1aa0ad505a881148ba84d09]: Textual amendment: Words in [reg. 2(2)](https://www.legislation.gov.uk/nisr/2025/165/regulation/2/2) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(2)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/2)
 
-[^c-965cb22f64c37162ce7f49086fca6f4c]: Commencement: Reg. 4 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-ae6d8bf9504c1eaad5cca1d14c895702]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/2025/165/regulation/3) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-6a6c40d4634e4893bb2edbdbb9800fff]: Commencement: Reg. 5 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-965cb22f64c37162ce7f49086fca6f4c]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/2025/165/regulation/4) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-014c4d6d2f3af6d619375c3db9874444]: Commencement: Reg. 6 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-6a6c40d4634e4893bb2edbdbb9800fff]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/2025/165/regulation/5) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-7031ab9552b6dd98645144ad26f0c61e]: Commencement: Reg. 7 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-014c4d6d2f3af6d619375c3db9874444]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/2025/165/regulation/6) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-371b853abacbb9c25763679cdb584be7]: Commencement: Reg. 8 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-7031ab9552b6dd98645144ad26f0c61e]: Commencement: [Reg. 7](https://www.legislation.gov.uk/nisr/2025/165/regulation/7) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-58a73d2586f106ba55ebf0cd4a6b591c]: Commencement: Reg. 9 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-371b853abacbb9c25763679cdb584be7]: Commencement: [Reg. 8](https://www.legislation.gov.uk/nisr/2025/165/regulation/8) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-76a5febf785554c3ecd4ccc6e3b4c6e3]: Commencement: Reg. 10 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-58a73d2586f106ba55ebf0cd4a6b591c]: Commencement: [Reg. 9](https://www.legislation.gov.uk/nisr/2025/165/regulation/9) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-1e908926227c2265cbbd5e60e7539a9a]: Commencement: Reg. 11 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-76a5febf785554c3ecd4ccc6e3b4c6e3]: Commencement: [Reg. 10](https://www.legislation.gov.uk/nisr/2025/165/regulation/10) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-4ae915f374ce7e3605c3836e566e0224]: Commencement: Sch. 1 para. 12 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-1e908926227c2265cbbd5e60e7539a9a]: Commencement: [Reg. 11](https://www.legislation.gov.uk/nisr/2025/165/regulation/11) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
 
-[^c-f9358932065abaada9507b124836bcf7]: Commencement: Sch. 1 para. 13 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-d230b1393a8f5c618e8377c009ad0460]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/nisr/2025/165/schedule/1) heading inserted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(3)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/3)
 
-[^c-a89a07706cbe379cb6a58970465765c0]: Commencement: Sch. 1 para. 14 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-b7f942a06311bdfffb2f77b86d2539fb]: Textual amendment: [Sch. 1 paras. 12-14](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/12) renumbered as Sch. 1 paras. 1-3 (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(a)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/a)
 
-[^c-70fb848b39ca60c74d0ee3f441e157c5]: Commencement: Sch. 1 Pt. 2 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-775f71694c210843d006f8a6885a05b4]: Textual amendment: Words in [Sch. 1 para. 1(6)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/1/6) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(b)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/b)
 
-[^c-2a1a2173732b6e008aee1c0f386886b6]: Commencement: Sch. 2 in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+[^c-9821a3af199dadff46a0a3589840b10a]: Textual amendment: [Sch. 1 para. 1(7)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/1/7) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(c)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/c)
+
+[^c-a7556f576902164d1f6ea4908e216b51]: Textual amendment: Words in [Sch. 1 para. 1(9)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/1/9) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(d)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/d)
+
+[^c-4b8e1bb8b6653b04f6e12580822f2de8]: Textual amendment: Word in [Sch. 1 para. 2(4)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/2/4) omitted (1.1.2026) by virtue of [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(e)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/e)
+
+[^c-a9320b3870c7edb8d664f8949f76ec06]: Textual amendment: [Sch. 1 para. 3(3)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/3/3) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(f)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/f)
+
+[^c-1380f256b394dd31debaa9cbc86967a4]: Textual amendment: By [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(i)(i)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/i) it is provided that in [Sch. 1 para. 3(8)(b)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/3/8/b), in Article 72, in paragraph 4, the first subparagraph is omitted (1.1.2026)
+
+[^c-eab41c9e34252420d192df827256e040]: Textual amendment: By [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(i)(ii)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/i) it is provided that in [Sch. 1 para. 3(8)(b)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/3/8/b), in Article 72, in paragraph 4, in the second subparagraph the words from “or co-ordinating authority” to the end of the subparagraph are omitted (1.1.2026)
+
+[^c-9c0616cf0bd6b53c4c74a929b60e8b9b]: Textual amendment: By [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(i)(iii)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/i) it is provided that in [Sch. 1 para. 3(8)(b)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/3/8/b), in Article 72, in paragraph 4, in the third subparagraph the words from “or co-ordinating authority” to the end of the subparagraph are omitted (1.1.2026)
+
+[^c-7339166934b9e0300f176b1839154797]: Textual amendment: [Sch. 1 para. 3(10)(b)](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/paragraph/3/10/b) substituted (1.1.2026) by [The Farm Sustainability Standards (Amendment) Regulations (Northern Ireland) 2025 (S.R. 2025/191)](https://www.legislation.gov.uk/nisr/2025/191), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2025/191/regulation/1/1), [2(4)(j)](https://www.legislation.gov.uk/nisr/2025/191/regulation/2/4/j)
+
+[^c-70fb848b39ca60c74d0ee3f441e157c5]: Commencement: [Sch. 1 Pt. 2](https://www.legislation.gov.uk/nisr/2025/165/schedule/1/part/2) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)
+
+[^c-2a1a2173732b6e008aee1c0f386886b6]: Commencement: [Sch. 2](https://www.legislation.gov.uk/nisr/2025/165/schedule/2) in operation at 1.1.2026, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2025/165/regulation/1/1)

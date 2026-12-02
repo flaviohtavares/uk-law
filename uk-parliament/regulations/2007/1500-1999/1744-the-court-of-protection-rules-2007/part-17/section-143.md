@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 143
 act: The Court of Protection Rules 2007
 section: '143'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/143
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 143
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 143. Litigation friend by court order
+## 143. Litigation friend by court order[^c-6a4f5ba4e05b6a73c8640c0ed2454b41]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) The court may make an order appointing—
 
@@ -33,3 +39,7 @@ to act as a litigation friend.
 (4) The court may not appoint a litigation friend under this rule unless it is satisfied that the person to be appointed satisfies the conditions specified in rule 140(1).
 
 (5) The court may at any stage of the proceedings give directions as to the appointment of a litigation friend.
+
+## Annotations
+
+[^c-6a4f5ba4e05b6a73c8640c0ed2454b41]: Commencement: Rule 143 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

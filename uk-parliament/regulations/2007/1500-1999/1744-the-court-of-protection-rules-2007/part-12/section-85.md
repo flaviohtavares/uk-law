@@ -2,9 +2,9 @@
 title: The Court of Protection Rules 2007, section 85
 act: The Court of Protection Rules 2007
 section: '85'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2007-06-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/85
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 85
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 85. Directions
+## 85. Directions[^c-ab903af04fa90ada75620768350065ba]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) The court may—
 
@@ -50,3 +56,7 @@ summary: ''
 - (b) the period within which the final hearing is to take place.
 
 (6) The time specified by a rule or practice direction or by the court may not be varied by the parties if the variation would make it necessary to vary the date the court has fixed for any hearing or the period within which the final hearing is to take place.
+
+## Annotations
+
+[^c-ab903af04fa90ada75620768350065ba]: Commencement: Rule 85 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)

@@ -178,7 +178,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Making Available on the Market and Supervision of Transfers of Explosives Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/366-the-making-available-on-the-market-and-supervision-of-transfers-of-explosives-re/README.md)
 - [The Mines Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/427-the-mines-regulations-northern-ireland-2016/README.md)
 - [The Offshore Installations (Offshore Safety Directive) (Safety Case etc.) Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/406-the-offshore-installations-offshore-safety-directive-safety-case-etc-regulations/README.md)
-- [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md) *(changes pending)*
+- [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md)
 - [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md) *(changes pending)*
 
 **2015**

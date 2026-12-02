@@ -3,16 +3,16 @@ title: The Sale of Tobacco (Registration of Moveable Structures and Fixed Penalt
 id: ssi/2011/23
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2011-01-18'
-text_date: '2026-10-29'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2011/23
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2011/23/pdfs/ssien_20110023_en.pdf
 - http://www.legislation.gov.uk/ssi/2011/23/pdfs/ssi_20110023_en.pdf
 - http://www.legislation.gov.uk/ssi/2011/23/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Sale of Tobacco (Registration of Moveable Structures and Fixed Penalty Notices) (Scotland) Regulations 2011
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-29. See https://www.legislation.gov.uk/changes/affected/ssi/2011/23
+> Text as at 2026-11-27.
 >
 > Extent: Scotland.
 
@@ -106,7 +106,7 @@ The time prescribed for the purpose of paragraph 3 of schedule 1 to the Act is
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 7. Amount of fixed penalty and discounted amount for all other offences under Chapters 1 and 2 of Part 1 of the Act[^c-2031af01e026bd83616b3259fb65eda5]
+## 7. Amount of fixed penalty and discounted amount for ... offences under Chapters 1 and 2 of Part 1 of the Act[^c-2031af01e026bd83616b3259fb65eda5][^c-80981c5a57dea389d11946bb7cf59da2]
 
 (1) Subject to paragraph (2), the amounts prescribed for the purposes of paragraph 4(1)(a) and (b) of schedule 1 to the Act for offences under Chapters 1 and 2 of Part 1 of the Act [^c-4b690e6c5a923d6991033dce55139d81]...  are respectively—
 
@@ -214,6 +214,8 @@ If the person receiving the fixed penalty notice has already had a fixed penalty
 [^c-e012c033aa30e8625146e5ec0efadb5d]: Textual amendment: Reg. 6 omitted (29.10.2026) by virtue of [The Tobacco and Vapes Act 2026 (Consequential, Transitional and Saving Provisions) (Scotland) Regulations 2026 (S.S.I. 2026/213)](https://www.legislation.gov.uk/ssi/2026/213), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/213/regulation/1/2), [6(2)](https://www.legislation.gov.uk/ssi/2026/213/regulation/6/2)
 
 [^c-2031af01e026bd83616b3259fb65eda5]: Commencement: Reg. 7 in force at 1.4.2011, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2011/23/regulation/1/1)
+
+[^c-80981c5a57dea389d11946bb7cf59da2]: Textual amendment: Words in [reg. 7](https://www.legislation.gov.uk/ssi/2011/23/regulation/7) heading omitted (27.11.2026) by virtue of [The Sale of Tobacco (Miscellaneous and Consequential Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/278)](https://www.legislation.gov.uk/ssi/2026/278), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/278/regulation/1/2), [4](https://www.legislation.gov.uk/ssi/2026/278/regulation/4)
 
 [^c-4b690e6c5a923d6991033dce55139d81]: Textual amendment: Words in reg. 7(1) omitted (29.10.2026) by virtue of [The Tobacco and Vapes Act 2026 (Consequential, Transitional and Saving Provisions) (Scotland) Regulations 2026 (S.S.I. 2026/213)](https://www.legislation.gov.uk/ssi/2026/213), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/213/regulation/1/2), [6(3)](https://www.legislation.gov.uk/ssi/2026/213/regulation/6/3)
 
