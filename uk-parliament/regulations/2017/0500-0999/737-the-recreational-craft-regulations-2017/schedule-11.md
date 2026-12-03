@@ -2,8 +2,8 @@
 title: The Recreational Craft Regulations 2017, SCHEDULE 11
 act: The Recreational Craft Regulations 2017
 section: schedule-11
-status: revised-with-pending-changes
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2017/737/schedule/11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Recreational Craft Regulations 2017, SCHEDULE 11
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2017/737
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -24,8 +24,12 @@ Regulation 2(1)
 
 **1.**[^c-b42a973c5d7433bd3c137c2dc401a53a] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; or *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-13e7f1787872c8ebd285e539549e6ee5]
+- (b) the territory of a party to the CPTPP ; or *(Extent: E+W+S)*[^c-85f980ea0eef1c5b89b53da2c20537cc]
+
+*Extent: E+W+S*
+
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -116,6 +120,10 @@ of the watercraft, or represent the persons engaged in those activities.
 [^c-d70091ef2cdc811127dba4d75b518d11]: Textual amendment: [Sch. 11](https://www.legislation.gov.uk/uksi/2017/737/schedule/11) heading substituted (E.W.S) (31.12.2020) by [The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)](https://www.legislation.gov.uk/uksi/2019/696), [reg. 1](https://www.legislation.gov.uk/uksi/2019/696/regulation/1), [Sch. 28 para. 52(a)](https://www.legislation.gov.uk/uksi/2019/696/schedule/28/paragraph/52/a) (with [Sch. 28 para. 41](https://www.legislation.gov.uk/uksi/2019/696/schedule/28/paragraph/41)) (as amended by [S.I. 2020/676](https://www.legislation.gov.uk/uksi/2020/676), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/676/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2020/676/regulation/2)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-b42a973c5d7433bd3c137c2dc401a53a]: Textual amendment: [Sch. 11 para. 1](https://www.legislation.gov.uk/uksi/2017/737/schedule/11/paragraph/1) substituted (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/504/regulation/1/2), [14](https://www.legislation.gov.uk/uksi/2024/504/regulation/14)
+
+[^c-13e7f1787872c8ebd285e539549e6ee5]: Textual amendment: Word in [Sch. 11 para. 1(1)](https://www.legislation.gov.uk/uksi/2017/737/schedule/11/paragraph/1/1) omitted (E.W.S.) (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [10(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/10/a)
+
+[^c-85f980ea0eef1c5b89b53da2c20537cc]: Textual amendment: [Sch. 11 para. 1(1)(c)](https://www.legislation.gov.uk/uksi/2017/737/schedule/11/paragraph/1/1/c) and word inserted (E.W.S.) (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [10(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/10/b)
 
 [^c-210ddd562e593069a7e3325e8c647bd3]: Commencement: Sch. 11 para. 2 in force at 3.8.2017, see [reg. 1](https://www.legislation.gov.uk/uksi/2017/737/regulation/1)
 

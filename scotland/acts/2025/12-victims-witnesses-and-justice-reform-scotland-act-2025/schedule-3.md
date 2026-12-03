@@ -2,8 +2,8 @@
 title: Victims, Witnesses, and Justice Reform (Scotland) Act 2025, Schedule 3
 act: Victims, Witnesses, and Justice Reform (Scotland) Act 2025
 section: schedule-3
-status: not-yet-in-force
-text_date: '2026-11-16'
+status: revised-with-pending-changes
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2025/12/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Victims, Witnesses, and Justice Reform (Scotland) Act 2025, Schedule 3
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2025/12
 >
 > Extent: Scotland.
 
@@ -20,13 +20,11 @@ summary: ''
 
 *Extent: S*
 
-**Not yet in force.**
-
 (introduced by sections 36 and 39)
 
 ### Part 1 — Right of eligible persons to receive information in event of death or incapacity of victim
 
-**1.**[^c-1b3be65a63c45fe3bc52866c9b2ec4e7] (1) The Criminal Justice (Scotland) Act 2003 is amended as follows.
+**1.**[^c-1b3be65a63c45fe3bc52866c9b2ec4e7] (1)[^c-16cc31f5b0a29a7cc8e7b931e4f3f5e6] The Criminal Justice (Scotland) Act 2003 is amended as follows.
 
 (2) In section 16 (victim’s right to receive information concerning release etc. of offender)—
 
@@ -175,7 +173,7 @@ summary: ''
 
   .
 
-(4) After section 18, insert—
+(4)[^c-40a20009ec6df3c4246cd694e517fd21] After section 18, insert—
 
 > **18ZA. Code of practice in relation to designated persons and determinations made under sections 16 and 16B**
 >
@@ -218,10 +216,12 @@ summary: ''
 
 (5) In section 88(2)(a)—
 
-- (a) after “16(4)” insert “, 16(9), 16B(7)”,
-- (b) after “**17DB(2)**” (as inserted by section 43(3)(b)) insert “, 18ZA(5)”.
+- (a)[^c-16cc31f5b0a29a7cc8e7b931e4f3f5e6] after “16(4)” insert “, 16(9), 16B(7)”,
+- (b)[^c-40a20009ec6df3c4246cd694e517fd21] after “**17DB(2)**” (as inserted by section 43(3)(b)) insert “, 18ZA(5)”.
 
 ### Part 2 — Notification of individual other than supporter to receive information
+
+**Not yet in force.**
 
 **2.**[^c-668062ba45c008f79275aa55b57aac1c] (1) The Criminal Justice (Scotland) Act 2003 is amended as follows.
 
@@ -602,5 +602,9 @@ summary: ''
 ## Annotations
 
 [^c-1b3be65a63c45fe3bc52866c9b2ec4e7]: Commencement: Sch. 3 para. 1 not in force at Royal Assent, see [s. 116(2)](https://www.legislation.gov.uk/asp/2025/12/section/116/2)
+
+[^c-16cc31f5b0a29a7cc8e7b931e4f3f5e6]: Commencement: [Sch. 3 para. 1(1)(5)(a)](https://www.legislation.gov.uk/asp/2025/12/schedule/3/paragraph/1/1/5/a) in force at 1.12.2026 for specified purposes by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)
+
+[^c-40a20009ec6df3c4246cd694e517fd21]: Commencement: [Sch. 3 para. 1(4)(5)(b)](https://www.legislation.gov.uk/asp/2025/12/schedule/3/paragraph/1/4/5/b) in force at 1.12.2026 by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)
 
 [^c-668062ba45c008f79275aa55b57aac1c]: Commencement: Sch. 3 para. 2 not in force at Royal Assent, see [s. 116(2)](https://www.legislation.gov.uk/asp/2025/12/section/116/2)

@@ -3,36 +3,36 @@ title: The Value Added Tax (Betting, Gaming and Lotteries) Order 2007
 id: uksi/2007/2163
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-07-25'
-text_date: '2007-07-25'
+text_date: '2009-04-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2163
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2163/pdfs/uksiem_20072163_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2163/pdfs/uksi_20072163_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2163/data.pdf
-pending_changes: 5
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Value Added Tax (Betting, Gaming and Lotteries) Order 2007
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2163
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 2007 No. 2163
 
 value added tax
 
-The Value Added Tax (Betting, Gaming and Lotteries) Order 2007
+The Value Added Tax (Betting, Gaming and Lotteries) Order 2007 (revoked)[^c-08c7fb0610c556fdf867a348e1728d3c]
 
 Approved by the House of Commons
 
@@ -48,106 +48,24 @@ Coming into force
 
 1st September 2007
 
-The Treasury make the following Order in exercise of the powers conferred by sections 31(2) and 96(9) of the Value Added Tax Act 1994[^f00001]:
+[^c-08c7fb0610c556fdf867a348e1728d3c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**1.**[^c-4c15633b1e2a282397df2a846259c42a] This Order may be cited as the Value Added Tax (Betting, Gaming and Lotteries) Order 2007 and comes into force on 1st September 2007.
+**May not be in force at this date. Check the source.**
 
-**2.**[^c-448f2e55ce7c4e85f1ac136777b98f93] Group 4 of Schedule 9 to the Value Added Tax Act 1994[^f00002] (exemptions: betting, gaming and lotteries) is amended as follows.
+**1.**[^c-08c7fb0610c556fdf867a348e1728d3c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-a19383f0f765aba706197c5914ff2e95] In Note (1) (matters not included within item 1), for paragraph (b) (together with the “or” following it) substitute–
+**2.**[^c-08c7fb0610c556fdf867a348e1728d3c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> - (b) the granting of a right to play a game of chance for a prize unless the playing of the game is excepted from this paragraph by Note (5); or
+**3.**[^c-08c7fb0610c556fdf867a348e1728d3c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-.
+**4.**[^c-08c7fb0610c556fdf867a348e1728d3c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.**[^c-ece7a2e407b3ad060ab3b307661865ae] After Note 4 insert–
+[^c-08c7fb0610c556fdf867a348e1728d3c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> (5) The playing of a game of chance for a prize is excepted from Note (1)(b) if the playing of the game constitutes–
->
-> - (a) remote gaming for the purposes of remote gaming duty[^f00003],
-> - (b) prize gaming under a permit or at any qualifying centre or fair,
-> - (c) non-commercial gaming,
-> - (d) equal chance gaming at a qualifying club or institute, or
-> - (e) gaming for small prizes in a bingo hall.
->
-> (6) In Note (5) “prize gaming under a permit or at any qualifying centre or fair”–
->
-> - (a) in Great Britain, means the playing of a game where the provision of facilities for its playing falls within section 289, 290 or 292 of the 2005 Act (prize gaming under a permit, at gaming and entertainment centres and fairs), and
-> - (b) in Northern Ireland, means the playing of a game to which Article 154 of the 1985 Order applies and which takes place in accordance with the requirements of that Article (amusements with prizes at certain other places).
->
-> (7) In that Note “non-commercial gaming”–
->
-> - (a) in Great Britain, means the playing of a game in respect of which the conditions in section 299 or 300 of the 2005 Act are complied with (non-commercial prize and equal chance gaming), and
-> - (b) in Northern Ireland, means the playing of a game to which Article 126 or 153 of the 1985 Order applies and which takes place in accordance with the requirements of that Article (gaming otherwise than for private gain).
->
-> (8) In that Note “equal chance gaming at a qualifying club or institute”–
->
-> - (a) in Great Britain, means the playing of a game where the provision of facilities for its playing falls within section 269 of the 2005 Act (equal chance gaming by members’ or commercial clubs and miners’ welfare institutes), and
-> - (b) in Northern Ireland, means the playing of a game to which Article 128 of the 1985 Order applies (special charges for play at certain clubs).
->
-> (9) In that Note “gaming for small prizes in a bingo hall”–
->
-> - (a) in Great Britain, means the playing of a game where the provision of facilities for its playing falls within section 291 of the 2005 Act (bingo halls) or the playing at any licensed premises of bingo in respect of which the conditions in Note (10) are complied with, and
-> - (b) in Northern Ireland, means the playing of a game to which Article 77(1) of the 1985 Order applies (gaming for prizes on bingo club premises).
->
->   For the purposes of paragraph (a) “licensed premises” means premises in respect of which a bingo premises licence (within the meaning of Part 8 of the 2005 Act) has effect.
->
-> (10) The conditions in this Note are that–
->
-> - (a) the amount charged for any one chance to win one or more prizes in a particular game does not exceed 50 pence,
-> - (b) the aggregate amount charged for participating in a particular game does not exceed £500,
-> - (c) no money prize for which a game is played exceeds £50, and
-> - (d) the aggregate amount or value of the prizes for which a game is played does not exceed £500.
->
-> (11) In Notes (6) to (9)–
->
-> - “the 1985 Order” means the Betting, Gaming, Lotteries and Amusements (Northern Ireland) Order 1985[^f00004], and
-> - “the 2005 Act” means the Gambling Act 2005[^f00005].
+**May not be in force at this date. Check the source.**
 
-Alan Campbell
-
-Frank Roy
-
-Two of the Lords Commissioners of Her Majesty’s Treasury
-
-25th July 2007
-
-EXPLANATORY NOTE
-
-(This note is not part of the Order)
-
-This Order, which comes into force on 1st September 2007, amends Group 4 of Schedule 9 to the Value Added Tax Act 1994 to reflect the coming into force in Great Britain of the Gambling Act 2005.
-
-Group 4 of Schedule 9 exempts from VAT certain types of betting, gaming and lotteries. Note (1)(b) to Group 4 contains an exception from that exemption. Betting or gaming falling within Note 1(b) is therefore subject to VAT.
-
-Article 3 substitutes a new Note (1)(b). The previous Note (1)(b) referred to a provision of the Gaming Act 1968, which is repealed by the Gambling Act 2005. The new Note (1)(b) provides that the grant of the right to play a game of chance for a prize will not fall within the item 1 exemption unless the playing of the game falls into one of the categories specified in Note (5).
-
-Article 4 inserts additional Notes (5) to (11). Note (5) specifies the five categories of gaming which are excepted from Note (1)(b). Fees charged for the grant of a right to play those games therefore fall within the item 1 exemption from VAT.
-
-The first category, remote gaming, is defined by reference to remote gaming duty. Sections 26A – 26M (remote gaming duty) are inserted into the Betting and Gaming Duties Act [1981 (c. 63)](https://www.legislation.gov.uk/ukpga/1981/63) by Part 1 of Schedule 1 to the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11). It is anticipated that the provisions of Schedule 1 will be brought into force with effect from 1st September 2007.
-
-The other four categories are defined by Notes (6) - (10).
-
-Note (11) contains relevant legislative definitions.
-
-A full regulatory impact assessment has not been produced for this instrument as no impact on the private or voluntary sectors is foreseen.
+[^c-08c7fb0610c556fdf867a348e1728d3c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1994 c. 23](https://www.legislation.gov.uk/ukpga/1994/23).
-
-[^c-4c15633b1e2a282397df2a846259c42a]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
-
-[^c-448f2e55ce7c4e85f1ac136777b98f93]: Commencement: Art. 2 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
-
-[^f00002]: Footnote: Group 4 of Schedule 9 was amended by [S.I. 2006/2685](https://www.legislation.gov.uk/uksi/2006/2685).
-
-[^c-a19383f0f765aba706197c5914ff2e95]: Commencement: Art. 3 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
-
-[^c-ece7a2e407b3ad060ab3b307661865ae]: Commencement: Art. 4 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2163/article/1)
-
-[^f00003]: Footnote: See sections 26A – 26M of the Betting and Gaming Duties Act [1981 (c. 63)](https://www.legislation.gov.uk/ukpga/1981/63), inserted by Part 1 of Schedule 1 to the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11).
-
-[^f00004]: Footnote: [S.I. 1985/1204 (N.I.11)](https://www.legislation.gov.uk/nisi/1985/1204); relevant amending instruments are [S.R. (NI) 1987 No 186](https://www.legislation.gov.uk/nisr/1987/186) (Article 128), [S.R. (NI) 1996 No 572](https://www.legislation.gov.uk/nisr/1996/572) (Article 154), [S.R. (NI) 2001 No 414](https://www.legislation.gov.uk/nisr/2001/414) (Articles 77(1), 126, 128), [S.R. (NI) 2003 No 15](https://www.legislation.gov.uk/nisr/2003/15) (Article 77(1)).
-
-[^f00005]: Footnote: [2005 c. 19](https://www.legislation.gov.uk/ukpga/2005/19). Orders made under section 358 of the Act bring the relevant provisions into force on or before 1st September 2007.
+[^c-08c7fb0610c556fdf867a348e1728d3c]: Textual amendment: Order revoked (27.4.2009) by [Finance Act 2009 (c. 10)](https://www.legislation.gov.uk/ukpga/2009/10), [s. 113(4)](https://www.legislation.gov.uk/ukpga/2009/10/section/113/4)

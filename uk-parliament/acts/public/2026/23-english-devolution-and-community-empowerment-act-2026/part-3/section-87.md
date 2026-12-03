@@ -2,8 +2,8 @@
 title: English Devolution and Community Empowerment Act 2026, section 87
 act: English Devolution and Community Empowerment Act 2026
 section: '87'
-status: not-yet-in-force
-text_date: '2026-11-13'
+status: revised
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/section/87
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, section 87
 
-> This provision is not yet in force.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
-## 87. Licensing of gambling premises: impact assessments[^c-7b993948f4e04c6863819d5385063f3e]
+## 87. Licensing of gambling premises: impact assessments[^c-7b993948f4e04c6863819d5385063f3e][^c-67da440c1b4122c6b633ede9b7e625d0]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 (1) The Gambling Act 2005 is amended in accordance with this section.
 
@@ -130,3 +128,5 @@ summary: ''
 ## Annotations
 
 [^c-7b993948f4e04c6863819d5385063f3e]: Commencement: S. 87 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-67da440c1b4122c6b633ede9b7e625d0]: Commencement: [S. 87](https://www.legislation.gov.uk/ukpga/2026/23/section/87) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/a) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

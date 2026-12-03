@@ -3,16 +3,16 @@ title: The Local Government (Payments to Councillors) Regulations (Northern Irel
 id: nisr/2019/174
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2019-09-09'
-text_date: null
-extent: null
+text_date: '2019-10-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2019/174
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2019/174/pdfs/nisrem_20190174_en.pdf
 - http://www.legislation.gov.uk/nisr/2019/174/pdfs/nisr_20190174_en.pdf
-- http://www.legislation.gov.uk/nisr/2019/174/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2019/174/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Local Government (Payments to Councillors) Regulations (Northern Ireland) 2019
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2019-10-01. See https://www.legislation.gov.uk/changes/affected/nisr/2019/174
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2019 No. 174
 
@@ -42,11 +46,11 @@ In accordance with section 44(1) of that Act the Department has consulted counci
 
 ## PART 1 — GENERAL
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-39446dff72323fdeade640abc743b541]
 
 These Regulations may be cited as the Local Government (Payments to Councillors) Regulations (Northern Ireland) 2019 and shall come into operation on 1st<sup> </sup>October 2019.
 
-### 2. Interpretation
+### 2. Interpretation[^c-b7360078685d66af43fe0a3af2a6d7f6]
 
 In these Regulations—
 
@@ -61,7 +65,7 @@ In these Regulations—
 
 ## PART 2 — SCHEMES FOR COUNCILLORS’ ALLOWANCES
 
-### 3. Scheme of allowances
+### 3. Scheme of allowances[^c-832878bfdb93afaeab30a552eed041a2]
 
 (1) A council shall make a scheme in accordance with these Regulations for the payment of allowances to councillors and committee members in respect of each year.
 
@@ -81,7 +85,7 @@ In these Regulations—
 
 (6) When a scheme is revoked in accordance with this regulation, a council shall, before the revocation takes effect, make a further scheme for the period beginning with the date on which the revocation takes effect and ending at the end of the year in question.
 
-### 4. Basic allowance
+### 4. Basic allowance[^c-a3d73f420fbccd405b9640769c9c2297]
 
 (1) A council may make a payment to each councillor by way of an allowance (“basic allowance”) for carrying out the duties of a councillor.
 
@@ -89,7 +93,7 @@ In these Regulations—
 
 (3) Where the term of office of a councillor begins or ends otherwise than at the beginning or end of a year, the entitlement to payment of such part of the basic allowance shall be the relevant proportionate amount of the yearly rate.
 
-### 5. Special responsibility allowance
+### 5. Special responsibility allowance[^c-a55e53f2e0113d7f71db7f9f34b676de]
 
 (1) A council may, in addition to any allowance under regulation 4, make a payment to a councillor by way of an allowance (“special responsibility allowance”), if the council is satisfied that the councillor has special responsibilities in relation to the discharge of the functions of the council.
 
@@ -103,7 +107,7 @@ In these Regulations—
 
 (6) A council may not pay more than one special responsibility allowance to a councillor.
 
-### 6. Dependants’ carers’ allowance
+### 6. Dependants’ carers’ allowance[^c-367adbad0731d02cab6c0389c28527e5]
 
 (1) Subject to paragraphs (2) to (4), a council may, in addition to any allowance under regulations 4 and 5, make a payment to a councillor by way of an allowance (“dependants’ carers’ allowance”), in respect of such expenses of arranging for the care of their children or dependants as are necessarily incurred in respect of the performance of any approved duty.
 
@@ -120,7 +124,7 @@ In these Regulations—
 - (b) to more than one councillor in relation to the care of the same child or dependant; or
 - (c) of more than one dependants’ carers’ allowance to any councillor for each performance of approved duty.
 
-### 7. Travel and subsistence allowances
+### 7. Travel and subsistence allowances[^c-52a41ec1807321fe4e56c8c224796096]
 
 (1) Subject to paragraph (2), a councillor or committee member shall be entitled to receive payment by way of travel and subsistence allowance as determined by the council where expenditure on travel or on subsistence is necessarily incurred in the carrying out of an approved duty.
 
@@ -132,7 +136,7 @@ In these Regulations—
 
 ## PART 3 — ADMINISTRATIVE ARRANGEMENTS
 
-### 8. Claims for allowances
+### 8. Claims for allowances[^c-3f46d61986db0d5902236f7bb31c45de]
 
 (1) A councillor entitled to an allowance under regulation 6 shall make a claim for dependants’ carers’ allowance, in such form as the council may direct, and shall make a declaration that—
 
@@ -144,11 +148,11 @@ In these Regulations—
 
 (2) A councillor or committee member entitled to an allowance under regulation 7 shall make a claim for travel and subsistence, in such form as the council may direct, and shall make a declaration that there has not been and will not be any claim for allowances from any other body in respect of the travel and subsistence to which the claim relates.
 
-### 9. Time for submission of claims
+### 9. Time for submission of claims[^c-1cc7c5be48e52ddb64d60f49889aa963]
 
 A claim for any allowance under regulation 6 or regulation 7 shall be submitted within 3 months from the date on which the approved duty was performed.
 
-### 10. Records of allowances
+### 10. Records of allowances[^c-fade09ea0b9ef7bb215acdb4bd1cb8ca]
 
 (1) A council shall keep a record of the payments made by it in accordance with these Regulations or any scheme made pursuant to them.
 
@@ -165,7 +169,7 @@ A claim for any allowance under regulation 6 or regulation 7 shall be submitted 
 - (b) a person liable for rates in respect of any hereditament situated in that district; or
 - (c) a representative of a person mentioned in sub-paragraph (a) or (b).
 
-### 11. Publicity
+### 11. Publicity[^c-061801456b37588420b28f9f441fd889]
 
 (1) A council shall, as soon as practicable after the making or amendment of any scheme of payments made pursuant to these Regulations—
 
@@ -180,7 +184,7 @@ A claim for any allowance under regulation 6 or regulation 7 shall be submitted 
 
 (3) As soon as practicable after the end of a year to which a scheme relates, a council shall make arrangements for the publication on the council website of the total sum paid in that year to each councillor or committee member in respect of travel and subsistence.
 
-### 12. Revocations and savings
+### 12. Revocations and savings[^c-7048c7c5d1e3d0bddb209fd828dd2226]
 
 (1) Subject to paragraph (2) the Local Government (Payments to Councillors) Regulations (Northern Ireland) 2012[^f00004] are revoked.
 
@@ -232,6 +236,30 @@ Regulation 12 revokes the previous Local Government (Payments to Councillors) Re
 
 [^f00002]: Footnote: [2011 c.10 (N.I.)](https://www.legislation.gov.uk/nia/2011/10), now vested in the Department for Communities [S.R. 2016 No.76](https://www.legislation.gov.uk/nisr/2016/76)
 
+[^c-39446dff72323fdeade640abc743b541]: Commencement: Reg. 1 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-b7360078685d66af43fe0a3af2a6d7f6]: Commencement: Reg. 2 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
 [^f00003]: Footnote: [2014 c.8 (N.I.)](https://www.legislation.gov.uk/nia/2014/8)
+
+[^c-832878bfdb93afaeab30a552eed041a2]: Commencement: Reg. 3 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-a3d73f420fbccd405b9640769c9c2297]: Commencement: Reg. 4 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-a55e53f2e0113d7f71db7f9f34b676de]: Commencement: Reg. 5 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-367adbad0731d02cab6c0389c28527e5]: Commencement: Reg. 6 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-52a41ec1807321fe4e56c8c224796096]: Commencement: Reg. 7 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-3f46d61986db0d5902236f7bb31c45de]: Commencement: Reg. 8 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-1cc7c5be48e52ddb64d60f49889aa963]: Commencement: Reg. 9 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-fade09ea0b9ef7bb215acdb4bd1cb8ca]: Commencement: Reg. 10 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-061801456b37588420b28f9f441fd889]: Commencement: Reg. 11 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
+
+[^c-7048c7c5d1e3d0bddb209fd828dd2226]: Commencement: Reg. 12 in operation at 1.10.2019, see [reg. 1](https://www.legislation.gov.uk/nisr/2019/174/regulation/1)
 
 [^f00004]: Footnote: [S.R. 2012 No. 85](https://www.legislation.gov.uk/nisr/2012/85)

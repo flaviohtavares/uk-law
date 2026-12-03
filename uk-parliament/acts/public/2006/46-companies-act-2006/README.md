@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2006-11-08'
-text_date: '2026-07-16'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2006/46
 pdf_urls:
@@ -15,7 +15,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en_002.pdf
 - http://www.legislation.gov.uk/ukpga/2006/46/pdfs/ukpga_20060046_en_001.pdf
 - http://www.legislation.gov.uk/ukpga/2006/46/data.pdf
-pending_changes: 20
+pending_changes: 18
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -23,7 +23,7 @@ summary: ''
 
 # Companies Act 2006
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

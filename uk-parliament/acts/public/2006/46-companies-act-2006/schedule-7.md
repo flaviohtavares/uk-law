@@ -3,7 +3,7 @@ title: Companies Act 2006, SCHEDULE 7
 act: Companies Act 2006
 section: schedule-7
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2006/46/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Companies Act 2006, SCHEDULE 7
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -56,7 +56,7 @@ Section 1162
 
 ### Rights exercisable only in certain circumstances or temporarily incapable of exercise
 
-**5.**[^c19934151][^c19934061][^c19933921][^c19932891][^c19932771] (1) Rights which are exercisable only in certain circumstances shall be taken into account only—
+**5.**[^c19934151][^c19934061][^c19933921][^c19932891][^c19932771][^c-165ffbad9b4784e1cf38fd69639c6169] (1) Rights which are exercisable only in certain circumstances shall be taken into account only—
 
 - (a) when the circumstances have arisen, and for so long as they continue to obtain, or
 - (b) when the circumstances are within the control of the person having the rights.
@@ -65,22 +65,22 @@ Section 1162
 
 ### Rights held by one person on behalf of another
 
-**6.**[^c19934171][^c19934081][^c19933941][^c19932901][^c19932791] Rights held by a person in a fiduciary capacity shall be treated as not held by him.
+**6.**[^c19934171][^c19934081][^c19933941][^c19932901][^c19932791][^c-165ffbad9b4784e1cf38fd69639c6169] Rights held by a person in a fiduciary capacity shall be treated as not held by him.
 
-**7.**[^c19934181][^c19934091][^c19933951][^c19932911][^c19932801] (1) Rights held by a person as nominee for another shall be treated as held by the other.
+**7.**[^c19934181][^c19934091][^c19933951][^c19932911][^c19932801][^c-165ffbad9b4784e1cf38fd69639c6169] (1) Rights held by a person as nominee for another shall be treated as held by the other.
 
 (2) Rights shall be regarded as held as nominee for another if they are exercisable only on his instructions or with his consent or concurrence.
 
 ### Rights attached to shares held by way of security
 
-**8.**[^c19934191][^c19934101][^c19933961][^c19932921][^c19932811] Rights attached to shares held by way of security shall be treated as held by the person providing the security—
+**8.**[^c19934191][^c19934101][^c19933961][^c19932921][^c19932811][^c-165ffbad9b4784e1cf38fd69639c6169] Rights attached to shares held by way of security shall be treated as held by the person providing the security—
 
 - (a) where apart from the right to exercise them for the purpose of preserving the value of the security, or of realising it, the rights are exercisable only in accordance with his instructions, and
 - (b) where the shares are held in connection with the granting of loans as part of normal business activities and apart from the right to exercise them for the purpose of preserving the value of the security, or of realising it, the rights are exercisable only in his interests.
 
 ### Rights attributed to parent undertaking
 
-**9.**[^c19934201][^c19934111][^c19933971][^c19932931][^c19932821] (1) Rights shall be treated as held by a parent undertaking if they are held by any of its subsidiary undertakings.
+**9.**[^c19934201][^c19934111][^c19933971][^c19932931][^c19932821][^c-165ffbad9b4784e1cf38fd69639c6169] (1) Rights shall be treated as held by a parent undertaking if they are held by any of its subsidiary undertakings.
 
 (2) Nothing in paragraph 7 or 8 shall be construed as requiring rights held by a parent undertaking to be treated as held by any of its subsidiary undertakings.
 
@@ -88,11 +88,11 @@ Section 1162
 
 ### Disregard of certain rights
 
-**10.**[^c19934211][^c19934121][^c19933981][^c19932941][^c19932831] The voting rights in an undertaking shall be reduced by any rights held by the undertaking itself.
+**10.**[^c19934211][^c19934121][^c19933981][^c19932941][^c19932831][^c-165ffbad9b4784e1cf38fd69639c6169] The voting rights in an undertaking shall be reduced by any rights held by the undertaking itself.
 
 ### Supplementary
 
-**11.**[^c19934221][^c19934131][^c19933991][^c19932951][^c19932841] References in any provision of paragraphs 6 to 10 to rights held by a person include rights falling to be treated as held by him by virtue of any other provision of those paragraphs but not rights which by virtue of any such provision are to be treated as not held by him.
+**11.**[^c19934221][^c19934131][^c19933991][^c19932951][^c19932841][^c-165ffbad9b4784e1cf38fd69639c6169] References in any provision of paragraphs 6 to 10 to rights held by a person include rights falling to be treated as held by him by virtue of any other provision of those paragraphs but not rights which by virtue of any such provision are to be treated as not held by him.
 
 ## Annotations
 
@@ -123,6 +123,8 @@ Section 1162
 [^c19932891]: Modification: Sch. 7 paras. 5-11 applied (1.10.2008) by The Large and Medium-sized [Limited Liability Partneships (Accounts) Regulations 2008 (S.I. 2008/1913)](https://www.legislation.gov.uk/uksi/2008/1913), [reg. 6](https://www.legislation.gov.uk/uksi/2008/1913/regulation/6), [Sch. 3 para. 19(4)](https://www.legislation.gov.uk/uksi/2008/1913/schedule/3/paragraph/19/4)
 
 [^c19932771]: Modification: Sch. 7 paras. 5-11 applied (1.10.2008) by [The Small Limited Liability Partnerships (Accounts) Regulations 2008 (S.I. 2008/1912)](https://www.legislation.gov.uk/uksi/2008/1912), [regs. 6](https://www.legislation.gov.uk/uksi/2008/1912/regulation/6), [7](https://www.legislation.gov.uk/uksi/2008/1912/regulation/7), [Sch. 4 para. 19(4)](https://www.legislation.gov.uk/uksi/2008/1912/schedule/4/paragraph/19/4)
+
+[^c-165ffbad9b4784e1cf38fd69639c6169]: Modification: [Sch. 7 paras. 5-11](https://www.legislation.gov.uk/ukpga/2006/46/schedule/7/paragraph/5) applied (27.11.2026) by 2014 c. 2, Sch. 1D para. 2(8) (as inserted by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 35](https://www.legislation.gov.uk/ukpga/2026/23/schedule/35); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(g)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/g) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6)))
 
 [^c19934171]: Modification: Sch. 7 paras. 5-11 applied (6.4.2008) by [The Small Companies and Groups (Accounts and Directors' Report) Regulations 2008 (S.I. 2008/409)](https://www.legislation.gov.uk/uksi/2008/409), [regs. 8(1)](https://www.legislation.gov.uk/uksi/2008/409/regulation/8/1), [10](https://www.legislation.gov.uk/uksi/2008/409/regulation/10), [Sch. 6 para. 19(4)](https://www.legislation.gov.uk/uksi/2008/409/schedule/6/paragraph/19/4)
 

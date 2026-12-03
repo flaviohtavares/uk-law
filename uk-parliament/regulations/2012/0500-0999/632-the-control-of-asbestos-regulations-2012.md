@@ -3,16 +3,16 @@ title: The Control of Asbestos Regulations 2012
 id: uksi/2012/632
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised
+status: revised-with-pending-changes
 made_date: '2012-02-27'
-text_date: '2020-12-31'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/632
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2012/632/pdfs/uksiem_20120632_en.pdf
 - http://www.legislation.gov.uk/uksi/2012/632/pdfs/uksi_20120632_en.pdf
 - http://www.legislation.gov.uk/uksi/2012/632/data.pdf
-pending_changes: 0
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Control of Asbestos Regulations 2012
 
-> Text as at 2020-12-31.
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/uksi/2012/632
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -687,7 +687,7 @@ The Secretary of State for Defence may, in the interests of national security, e
 
 ### 31. Extension outside Great Britain
 
-These Regulations apply to any work outside Great Britain to which sections 1 to 59 and 80 to 82 of the 1974 Act apply by virtue of the Health and Safety at Work etc. Act 1974 (Application Outside Great Britain) Order 2001 [^c21193651] as they apply to work in Great Britain.
+These Regulations apply to any work outside Great Britain to which sections 1 to 59 and 80 to 82 of the 1974 Act apply by virtue of the Health and Safety at Work etc. Act 1974 (Application outside Great Britain) Order 2013[^c-708760c61f9929bb73ab9435e4cddbcb] as they apply to work in Great Britain.
 
 ### 32. Existing licences and exemption certificates
 
@@ -829,7 +829,7 @@ Regulation 33(2)
 |  |  |  |
 | The Health and Safety (Enforcing Authority for Railways and Other Guided Transport Systems) Regulations 2006 | SI 2006/557 | In regulation 4(5) for the words “the Control of Asbestos Regulations 2006” substitute “ the Control of Asbestos Regulations 2012 ” |
 |  |  |  |
-| The Construction (Design and Management) Regulations 2007 | SI 2007/320 | In regulation 17(1) for the words “the Control of Asbestos Regulations 2006” substitute “ the Control of Asbestos Regulations 2012 ” |
+| [^c-7995c977d07ca70f89beea36123b670c]. . . | [^c-7995c977d07ca70f89beea36123b670c]. . . | [^c-7995c977d07ca70f89beea36123b670c]. . . |
 |  |  |  |
 | The REACH Enforcement Regulations 2008 | SI 2008/2852 | In Schedule 3 paragraph 2(b) for the words “the Control of Asbestos Regulations 2006” substitute “ the Control of Asbestos Regulations 2012 ” |
 |  |  |  |
@@ -923,7 +923,7 @@ Regulation 33(2)
 
 [^c21193641]: Marginal citation: [S.I. 1969/690](https://www.legislation.gov.uk/uksi/1969/690) revoked by [S.I. 1987/2115](https://www.legislation.gov.uk/uksi/1987/2115).
 
-[^c21193651]: Marginal citation: [S.I. 2001/2127](https://www.legislation.gov.uk/uksi/2001/2127), amended by [S.I. 2009/1750](https://www.legislation.gov.uk/uksi/2009/1750) and 2011/745.
+[^c-708760c61f9929bb73ab9435e4cddbcb]: Textual amendment: Words in [reg. 31](https://www.legislation.gov.uk/uksi/2012/632/regulation/31) substituted (25.11.2026) by [The Control of Asbestos (Amendment etc.) Regulations 2026 (S.I. 2026/1153)](https://www.legislation.gov.uk/uksi/2026/1153), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1153/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2026/1153/regulation/2/3)
 
 [^c21193661]: Marginal citation: [S.I. 2006/2739](https://www.legislation.gov.uk/uksi/2006/2739).
 
@@ -940,3 +940,5 @@ Regulation 33(2)
 [^c21193701]: Marginal citation: [S.I.1999/3242](https://www.legislation.gov.uk/uksi/1999/3242), as amended by [S.I. 2003/2457](https://www.legislation.gov.uk/uksi/2003/2457), 2005/1541, 2006/438, 2006/457 and 2006/484.
 
 [^c-35767d196a8c2f7db23f9f578598e090]: Textual amendment: [Sch. 2 para. 1(1)(a)](https://www.legislation.gov.uk/uksi/2012/632/schedule/2/paragraph/1/1/a) substituted (1.6.2015) by [The Classification, Labelling and Packaging of Chemicals (Amendments to Secondary Legislation) Regulations 2015 (S.I. 2015/21)](https://www.legislation.gov.uk/uksi/2015/21), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/21/regulation/1/3), [21(2)](https://www.legislation.gov.uk/uksi/2015/21/regulation/21/2)
+
+[^c-7995c977d07ca70f89beea36123b670c]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/2012/632/schedule/3) omitted (25.11.2026) by virtue of [The Control of Asbestos (Amendment etc.) Regulations 2026 (S.I. 2026/1153)](https://www.legislation.gov.uk/uksi/2026/1153), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1153/regulation/1/2), [2(4)](https://www.legislation.gov.uk/uksi/2026/1153/regulation/2/4)

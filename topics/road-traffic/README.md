@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Road Traffic Regulation Act 1984](../../uk-parliament/acts/public/1984/27-road-traffic-regulation-act-1984/README.md) *(changes pending)* — 882 regulations on this topic made under it
 - [Road Traffic Act 1991](../../uk-parliament/acts/public/1991/40-road-traffic-act-1991/README.md) *(changes pending)* — 679 regulations on this topic made under it
-- [Road Traffic Act 1988](../../uk-parliament/acts/public/1988/52-road-traffic-act-1988/README.md) *(changes pending)* — 495 regulations on this topic made under it
+- [Road Traffic Act 1988](../../uk-parliament/acts/public/1988/52-road-traffic-act-1988/README.md) *(changes pending)* — 494 regulations on this topic made under it
 - [Tribunals and Inquiries Act 1992](../../uk-parliament/acts/public/1992/53-tribunals-and-inquiries-act-1992.md) *(changes pending)* — 175 regulations on this topic made under it
 - [Traffic Management Act 2004](../../uk-parliament/acts/public/2004/18-traffic-management-act-2004/README.md) *(changes pending)* — 90 regulations on this topic made under it
 - [Finance Act 1973](../../uk-parliament/acts/public/1973/51-finance-act-1973.md) — 89 regulations on this topic made under it
@@ -38,7 +38,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2566 in force, by year:
+2565 in force, by year:
 
 | year | in force |
 |---|---|
@@ -61,7 +61,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 34 |
 | [2009](2009.md) | 50 |
 | [2008](2008.md) | 66 |
-| [2007](2007.md) | 74 |
+| [2007](2007.md) | 73 |
 | [2006](2006.md) | 53 |
 | [2005](2005.md) | 78 |
 | [2004](2004.md) | 60 |

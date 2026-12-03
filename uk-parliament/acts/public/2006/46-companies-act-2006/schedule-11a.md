@@ -3,7 +3,7 @@ title: Companies Act 2006, SCHEDULE 11A
 act: Companies Act 2006
 section: schedule-11a
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2006/46/schedule/11a
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Companies Act 2006, SCHEDULE 11A
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/46
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -58,13 +58,19 @@ summary: ''
 
 **17.** The Independent Supervisor.
 
-**17A.**[^c-f09e0913dc606cbe94340baf07babfa9] A recognised supervisory body as defined in section 1217(4) and Schedule 10 as they have effect by virtue of Schedule 5 to the Local Audit and Accountability Act 2014.
+**17A.**[^c-c466e146768683ffa4df5c8f3536e8e8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**17B.** A recognised qualifying body as defined in section 1219(13) as it has effect by virtue of that Schedule.
+**17B.**[^c-c466e146768683ffa4df5c8f3536e8e8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**17C.** A body designated by the Secretary of State under section 1252 (delegation of the Secretary of State's functions) as it has effect by virtue of that Schedule.
+**17C.**[^c-c466e146768683ffa4df5c8f3536e8e8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**17D.** A body with which a recognised supervisory body within the meaning of that Act is participating in arrangements for the purposes of paragraph 23 (independent monitoring of certain audits) or 24 (independent investigation of public interest cases) of Schedule 10 as it has effect by virtue of that Schedule.
+**17D.**[^c-c466e146768683ffa4df5c8f3536e8e8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+**17E.** The Local Audit Office.
+
+**17F.** An external registration body within the meaning of the Local Audit and Accountability Act 2014.
+
+**17G.** Any person given functions by rules or arrangements made for the purposes of Schedule 1C of that Act (eligibility and regulation of registered local audit providers).
 
 ### PART 2 — Specified descriptions of disclosures[^c21178081]
 
@@ -257,7 +263,7 @@ summary: ''
 
 [^c-658dc61b6e95ff1032c6d22b9dc5a60c]: Textual amendment: Sch. 11A para. 16 substituted (17.6.2016) by [The Statutory Auditors and Third Country Auditors Regulations 2016 (S.I. 2016/649)](https://www.legislation.gov.uk/uksi/2016/649), [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2016/649/regulation/1/1/a), [Sch. 3 para. 73(2)](https://www.legislation.gov.uk/uksi/2016/649/schedule/3/paragraph/73/2)
 
-[^c-f09e0913dc606cbe94340baf07babfa9]: Textual amendment: Sch. 11A paras. 17A-17D inserted (1.4.2015) by [Local Audit and Accountability Act 2014 (c. 2)](https://www.legislation.gov.uk/ukpga/2014/2), [s. 49(1)](https://www.legislation.gov.uk/ukpga/2014/2/section/49/1), [Sch. 12 para. 78](https://www.legislation.gov.uk/ukpga/2014/2/schedule/12/paragraph/78); [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(x)](https://www.legislation.gov.uk/uksi/2015/841/article/3/x)
+[^c-c466e146768683ffa4df5c8f3536e8e8]: Textual amendment: [Sch. 11A paras. 17E-17G](https://www.legislation.gov.uk/ukpga/2006/46/schedule/11A/paragraph/17E) substituted for [Sch. 11A paras. 17A-17D](https://www.legislation.gov.uk/ukpga/2006/46/schedule/11A) (27.11.2026) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 35](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/35); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c21178081]: Modification: Sch. 11A Pt. 2 applied (with modifications) (8.2.2011) by [The Investment Bank Special Administration Regulations 2011 (S.I. 2011/245)](https://www.legislation.gov.uk/uksi/2011/245), [reg. 27](https://www.legislation.gov.uk/uksi/2011/245/regulation/27), [Sch. 6 Pt. 2 para. 5(6)](https://www.legislation.gov.uk/uksi/2011/245/schedule/6/part/2/paragraph/5/6)
 

@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, section 58
 act: The Electromagnetic Compatibility Regulations 2016
 section: '58'
-status: repealed
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/section/58
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, section 58
 
-> This provision is no longer in force.
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 ## 58. EU safeguard procedure
 
 *Extent: E+W+S+N.I.*
-
-**No longer in force (ended 2020-12-31).**
 
 (1 (Extent: E+W+S) (affected by repeal, see note))[^c-ce5b11c0006c54a038ad43adf87d7b2b] Where another *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-ce5b11c0006c54a038ad43adf87d7b2b] relevant state[^c-dd1485542cef4fa7e9ce4b76030eca4e] *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-ce5b11c0006c54a038ad43adf87d7b2b] has initiated the procedure under Article 38 of the Directive (as amended from time to time), each enforcing authority (other than the Secretary of State) must, without delay, inform the Secretary of State of— *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-ce5b11c0006c54a038ad43adf87d7b2b]
 

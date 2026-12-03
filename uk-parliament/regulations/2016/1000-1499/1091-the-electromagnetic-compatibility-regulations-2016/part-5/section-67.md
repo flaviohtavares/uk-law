@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, section 67
 act: The Electromagnetic Compatibility Regulations 2016
 section: '67'
-status: repealed
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/section/67
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, section 67
 
-> This provision is no longer in force.
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 ## 67. Action by enforcing authority
 
 *Extent: E+W+S+N.I.*
-
-**No longer in force (ended 2020-12-31).**
 
 (1) An enforcing authority may itself take any action which an economic operator could have been required to take by a notice served under these Regulations where the conditions for serving such a notice are met and either—
 

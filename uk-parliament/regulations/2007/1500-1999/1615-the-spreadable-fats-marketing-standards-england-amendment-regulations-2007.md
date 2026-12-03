@@ -3,36 +3,36 @@ title: The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulatio
 id: uksi/2007/1615
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-06-06'
-text_date: '2007-06-06'
+text_date: '2008-07-01'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1615
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1615/pdfs/uksiem_20071615_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1615/pdfs/uksi_20071615_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1615/data.pdf
-pending_changes: 3
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1615
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales, Scotland.
 
 *Extent: E+W+S*
 
-**Not yet in force.**
+**No longer in force.**
 
 2007 No. 1615
 
 food, england
 
-The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007
+The Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007 (revoked)[^c-78d5dfbc8c5f51c45d990e33dc88f585]
 
 Made
 
@@ -46,58 +46,24 @@ Coming into force
 
 12th July 2007
 
-The Secretary of State makes the following Regulations in exercise of the powers conferred by sections 16(1), 17(2), 26(1) and (3) and 48(1) of the Food Safety Act 1990[^f00001], and now vested in her[^f00002].
+[^c-78d5dfbc8c5f51c45d990e33dc88f585]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-In accordance with section 48(4A) of that Act she has had regard to relevant advice given by the Food Standards Agency.
+**No longer in force.**
 
-As required by Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00003], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
+## 1. Title and commencement[^c-78d5dfbc8c5f51c45d990e33dc88f585]
 
-## 1. Title and commencement[^c-230e4eb9418b40b80e28b7b1a6fdb0ec]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-These Regulations may be cited as the Spreadable Fats (Marketing Standards) (England) (Amendment) Regulations 2007 and come into force on 12th July 2007.
+## 2. Amendment of the Spreadable Fats (Marketing Standards) (England) Regulations 1999[^c-78d5dfbc8c5f51c45d990e33dc88f585]
 
-## 2. Amendment of the Spreadable Fats (Marketing Standards) (England) Regulations 1999[^c-1f0929481e2d4aa6de68041e19386566]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) The Spreadable Fats (Marketing Standards) (England) Regulations 1999[^f00004] are amended in accordance with paragraph (2).
+[^c-78d5dfbc8c5f51c45d990e33dc88f585]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In regulation 2(1) (interpretation), for the definition of the Commission Regulation substitute—
+**May not be in force at this date. Check the source.**
 
-> - “**the Commission Regulation**” means Commission Regulation (EC) No.445/2007 laying down certain detailed rules for the application of Council Regulation [(EC) No. 2991/94](https://www.legislation.gov.uk/european/regulation/1994/2991) laying down standards for spreadable fats and of [Council Regulation (EEC) No. 1898/87](https://www.legislation.gov.uk/european/regulation/1987/1898) on the protection of designations used in the marketing of milk and milk products[^f00005];
-
-.
-
-Signed by Authority of the Secretary of State for Health
-
-Caroline Flint
-
-Minister of State
-
-Department of Health
-
-6th June 2007
-
-EXPLANATORY NOTE
-
-(This note is not part of the Order)
-
-**1.** These Regulations amend the definition of the “the Commission Regulation” contained in the Spreadable Fats (Marketing Standards) (England) Regulations 1999 ([S.I. 1999/2457](https://www.legislation.gov.uk/uksi/1999/2457), as amended), “the 1999 Regulations”.
-
-**2.** In amending that definition in the 1999 Regulations, these Regulations provide for the execution and enforcement of Commission Regulation (EC) No.445/2007 laying down certain detailed rules for the application of Council Regulation [(EC) No. 2991/94](https://www.legislation.gov.uk/european/regulation/1994/2991) laying down standards for spreadable fats and of [Council Regulation (EEC) No. 1898/87](https://www.legislation.gov.uk/european/regulation/1987/1898) on the protection of designations used in the marketing of milk and milk products (OJ No. L106, 24.4.2007, p.24). [Commission Regulation (EC) No. 445/2007](https://www.legislation.gov.uk/european/regulation/2007/0445) revoked and replaced without further amendment [Commission Regulation (EC) No. 577/97](https://www.legislation.gov.uk/european/regulation/1997/0577) as amended.
-
-**3.** A full regulatory impact assessment has not been prepared for these Regulations because no impact on the private or voluntary sectors is foreseen.
+[^c-78d5dfbc8c5f51c45d990e33dc88f585]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1990 c. 16](https://www.legislation.gov.uk/ukpga/1990/16). Section 1(1) and (2) (definition of “food”) was substituted by [S.I. 2004/2990](https://www.legislation.gov.uk/uksi/2004/2990). Sections 17 and 48 were amended by paragraphs 12 and 21 respectively of Schedule 5 to the Food Standards Act 1999 ([1999 c.28](https://www.legislation.gov.uk/ukpga/1999/28)), “the 1999Act”. Section 48 was also amended by [S.I. 2004/2990](https://www.legislation.gov.uk/uksi/2004/2990). Section 26(3) was amended by Schedule 6 to the 1999 Act. Section 53(2) was amended by paragraph 19 of Schedule 16 to the Deregulation and Contracting Out Act 1994 ([1994 c.40](https://www.legislation.gov.uk/ukpga/1994/40)), Schedule 6 to the 1999 Act and [S.I. 2004/2990](https://www.legislation.gov.uk/uksi/2004/2990).
-
-[^f00002]: Footnote: Functions formerly exercisable by “**the Ministers**” (being, in relation to England and Wales and acting jointly, the Minister of Agriculture, Fisheries and Food and the Secretaries of State respectively concerned with health in England and food and health in Wales and, in relation to Scotland, the Secretary of State) are now exercisable in relation to England by the Secretary of State pursuant to paragraph 8 of Schedule 5 to the 1999 Act. Those functions, so far as exercisable in relation to Wales, were transferred to the National Assembly for Wales by [S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672) as read with section 40(3) of the 1999 Act. Those functions, so far as exercisable in relation to Scotland, were transferred to the Scottish Ministers by section 53 of the Scotland Act 1998 ([1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46)) as read with section 40(2) of the 1999 Act.
-
-[^f00003]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended as at the date these Regulations are made by Commission Regulation (EC) No. 575/2006 (OJ No. L100, 8.4.2006, p.3).
-
-[^c-230e4eb9418b40b80e28b7b1a6fdb0ec]: Commencement: Reg. 1 in force at 12.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1615/regulation/1)
-
-[^c-1f0929481e2d4aa6de68041e19386566]: Commencement: Reg. 2 in force at 12.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1615/regulation/1)
-
-[^f00004]: Footnote: [S.I. 1999/2457](https://www.legislation.gov.uk/uksi/1999/2457), as previously amended by [SI 2005/2626](https://www.legislation.gov.uk/uksi/2005/2626).
-
-[^f00005]: Footnote: OJ No. L. L106, 24.4.2007, p.24.
+[^c-78d5dfbc8c5f51c45d990e33dc88f585]: Textual amendment: Regulations revoked (1.7.2008) by [The Spreadable Fats (Marketing Standards) and the Milk and Milk Products (Protection of Designations) (England) Regulations 2008 (S.I. 2008/1287)](https://www.legislation.gov.uk/uksi/2008/1287), [regs. 1](https://www.legislation.gov.uk/uksi/2008/1287/regulation/1), [8(c)](https://www.legislation.gov.uk/uksi/2008/1287/regulation/8/c)

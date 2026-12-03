@@ -3,15 +3,15 @@ title: The Social Security and Child Support (Decisions and Appeals) (Miscellane
 id: nisr/2002/189
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2002-05-16'
-text_date: '2004-12-21'
+text_date: '2005-03-18'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2002/189
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2002/189/pdfs/nisr_20020189_en.pdf
 - http://www.legislation.gov.uk/nisr/2002/189/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations (Northern Ireland) 2002
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2004-12-21. See https://www.legislation.gov.uk/changes/affected/nisr/2002/189
+> Text as at 2005-03-18.
 >
 > Extent: Northern Ireland.
 
@@ -254,20 +254,14 @@ These Regulations may be cited as the Social Security and Child Support (Decisio
 - (d) in paragraph (12)—
   - (i) for “a copy of the decision may, within one month of the decision” there shall be substituted “notice of the determination may, within one month of the determination”, and
   - (ii) for “that decision” there shall be substituted “that determination”; and
-- (e) in paragraph (12A)(b)[^f00019] at the end there shall be added “, except where the decision was not set aside because of a refusal to extend the time for applying”.
+- (e)[^c-70ce9f268742e689308c13cfeba79f35] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (17) In regulation 57 (setting aside decisions on certain grounds)—
 
 - (a) in paragraph (2) for “the chairman or, in the case of an appeal tribunal which has only one member, that member,” there shall be substituted “that member”; and
 - (b) in paragraph (10)(a)[^f00020] for “spouse” there shall be substituted “partner”.
 
-(18) In regulation 57A(1)[^f00021] (provisions common to regulations 56 and 57) for the words from “notice was given of a correction of a decision” to the end there shall be substituted
-
-> - notice was given of—
->   - (a) a correction of a decision or the record thereof pursuant to regulation 56; or
->   - (b) a determination that a decision shall not be set aside following an application made under regulation 57, except where the decision was not set aside because of a refusal to extend the time for applying.
-
-.
+(18)[^c-3d17001244ce2936c6e39f796d0e9b7d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (19) In regulation 58 (application for leave to appeal to a Commissioner from an appeal tribunal)—
 
@@ -467,11 +461,11 @@ These Regulations do not impose a charge on business.
 
 [^f00018]: Footnote: Paragraph (4) was amended by regulation 6(15)(b) of [S.R. 2000 No. 215](https://www.legislation.gov.uk/nisr/2000/215)
 
-[^f00019]: Footnote: Paragraph (12A) was inserted by regulation 6(16)(b) of [S.R. 2000 No. 215](https://www.legislation.gov.uk/nisr/2000/215)
+[^c-70ce9f268742e689308c13cfeba79f35]: Textual amendment: [Reg. 2(16)(e)](https://www.legislation.gov.uk/nisr/2002/189/regulation/2/16/e) revoked (18.3.2005) by [The Social Security, Child Support and Tax Credits (Miscellaneous Amendments) Regulations (Northern Ireland) 2005 (S.R. 2005/46)](https://www.legislation.gov.uk/nisr/2005/46), [reg. 1](https://www.legislation.gov.uk/nisr/2005/46/regulation/1), [Sch.](https://www.legislation.gov.uk/nisr/2005/46/schedule)
 
 [^f00020]: Footnote: Paragraph (10) was added by regulation 6(18)(b) of [S.R. 2000 No. 215](https://www.legislation.gov.uk/nisr/2000/215)
 
-[^f00021]: Footnote: Regulation 57A was inserted by regulation 6(19) of [S.R. 2000 No. 215](https://www.legislation.gov.uk/nisr/2000/215)
+[^c-3d17001244ce2936c6e39f796d0e9b7d]: Textual amendment: [Reg. 2(18)](https://www.legislation.gov.uk/nisr/2002/189/regulation/2/18) revoked (18.3.2005) by [The Social Security, Child Support and Tax Credits (Miscellaneous Amendments) Regulations (Northern Ireland) 2005 (S.R. 2005/46)](https://www.legislation.gov.uk/nisr/2005/46), [reg. 1](https://www.legislation.gov.uk/nisr/2005/46/regulation/1), [Sch.](https://www.legislation.gov.uk/nisr/2005/46/schedule)
 
 [^f00022]: Footnote: Paragraph (6) was amended by regulation 6(20) of [S.R. 2000 No. 215](https://www.legislation.gov.uk/nisr/2000/215)
 

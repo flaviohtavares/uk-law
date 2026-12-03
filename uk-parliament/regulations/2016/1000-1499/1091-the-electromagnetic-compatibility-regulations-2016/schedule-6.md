@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, SCHEDULE 6
 act: The Electromagnetic Compatibility Regulations 2016
 section: schedule-6
-status: revised-with-pending-changes
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/schedule/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, SCHEDULE 6
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1091
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -3,7 +3,7 @@ title: English Devolution and Community Empowerment Act 2026, Schedule 34
 act: English Devolution and Community Empowerment Act 2026
 section: schedule-34
 status: revised
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/schedule/34
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, Schedule 34
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
@@ -24,7 +24,7 @@ Section 89(2)
 
 ### Part 1 — Constitution, proceedings etc
 
-**1.**[^c-6a0c1b490c4ccbf4620d427e9176464e][^c-8a30ca31a1bcd625b08555a9dd99e9bf] In the Local Audit and Accountability Act 2014, after Schedule 1 insert—
+**1.**[^c-6a0c1b490c4ccbf4620d427e9176464e][^c-8a30ca31a1bcd625b08555a9dd99e9bf][^c-e45062f6cf655a28f068a3d4162f2c09] In the Local Audit and Accountability Act 2014, after Schedule 1 insert—
 
 > **Schedule 1A — Local Audit Office: constitution, proceedings etc**
 >
@@ -338,6 +338,8 @@ In Part 1 of Schedule 19 to the Equality Act 2010 (authorities subject to the pu
 [^c-6a0c1b490c4ccbf4620d427e9176464e]: Commencement: Sch. 34 para. 1 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-8a30ca31a1bcd625b08555a9dd99e9bf]: Commencement: [Sch. 34 para. 1](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/paragraph/1) in force at 15.7.2026 for specified purposes by [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(2)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/2)[(3)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/3)
+
+[^c-e45062f6cf655a28f068a3d4162f2c09]: Commencement: [Sch. 34 para. 1](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/paragraph/1) in force at 27.11.2026 in so far as not already in force by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(f)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/f) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1242/regulation/3), [6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-93ff88e38aab06e217483c3dc2ff2eb3]: Commencement: Sch. 34 para. 2 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 

@@ -3,7 +3,7 @@ title: Gambling Act 2005, section 79
 act: Gambling Act 2005
 section: '79'
 status: revised-with-pending-changes
-text_date: '2025-07-22'
+text_date: '2026-11-27'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/2005/19/section/79
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Gambling Act 2005, section 79
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2025-07-22. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
 >
 > Extent: England, Wales, Scotland.
 

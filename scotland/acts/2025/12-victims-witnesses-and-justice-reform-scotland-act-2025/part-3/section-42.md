@@ -2,8 +2,8 @@
 title: Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 42
 act: Victims, Witnesses, and Justice Reform (Scotland) Act 2025
 section: '42'
-status: not-yet-in-force
-text_date: '2026-11-16'
+status: revised-with-pending-changes
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2025/12/section/42
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 42
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2025/12
 >
 > Extent: Scotland.
 
@@ -20,9 +20,7 @@ summary: ''
 
 *Extent: S*
 
-**Not yet in force.**
-
-(1) The Criminal Justice (Scotland) Act 2003 is amended as follows.
+(1)[^c-6e48e56e4179e7b52d92bd82c0abfcc6] The Criminal Justice (Scotland) Act 2003 is amended as follows.
 
 (2) In section 16 (victim’s right to receive information concerning release etc. of offender), in subsection (4)(b)—
 
@@ -77,8 +75,10 @@ summary: ''
 
 (5) In section 18B (power to modify part) in subsection (1)(b), after “adding” insert “, amending or repealing”.
 
-(6) In section 88(2)(a), after “16B(7)” (as inserted by paragraph 1(5)(a) of schedule 3) insert “, 17A(5), 17B(7)”.
+(6)[^c-6e48e56e4179e7b52d92bd82c0abfcc6] In section 88(2)(a), after “16B(7)” (as inserted by paragraph 1(5)(a) of schedule 3) insert “, 17A(5), 17B(7)”.
 
 ## Annotations
 
 [^c-25f0212542c85ef3a02987fcd7199b2f]: Commencement: S. 42 not in force at Royal Assent, see [s. 116(2)](https://www.legislation.gov.uk/asp/2025/12/section/116/2)
+
+[^c-6e48e56e4179e7b52d92bd82c0abfcc6]: Commencement: [S. 42(1)](https://www.legislation.gov.uk/asp/2025/12/section/42/1)[(6)](https://www.legislation.gov.uk/asp/2025/12/section/42/6) in force at 1.12.2026 for specified purposes by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)

@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **LICENCES AND LICENS
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Licensing Act 2003](../uk-parliament/acts/public/2003/17-licensing-act-2003/README.md) *(changes pending)* — 72 regulations on this topic made under it
+- [Licensing Act 2003](../uk-parliament/acts/public/2003/17-licensing-act-2003/README.md) *(changes pending)* — 73 regulations on this topic made under it
 - [Civic Government (Scotland) Act 1982](../uk-parliament/acts/public/1982/45-civic-government-scotland-act-1982/README.md) *(changes pending)* — 22 regulations on this topic made under it
 - [Air Weapons and Licensing (Scotland) Act 2015](../scotland/acts/2015/10-air-weapons-and-licensing-scotland-act-2015/README.md) — 4 regulations on this topic made under it
 - [Business and Planning Act 2020](../uk-parliament/acts/public/2020/16-business-and-planning-act-2020.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-122 in force.
+123 in force.
 
 **2026**
 
@@ -24,6 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Licensing Act 2003 (FIFA World Cup Licensing Hours) (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/742-the-licensing-act-2003-fifa-world-cup-licensing-hours-amendment-order-2026.md) *(as originally made)*
 - [The Licensing Act 2003 (FIFA World Cup Licensing Hours) Order 2026](../uk-parliament/regulations/2026/0500-0999/520-the-licensing-act-2003-fifa-world-cup-licensing-hours-order-2026.md)
 - [The Licensing Act 2003 (Mandatory Licensing Conditions) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1022-the-licensing-act-2003-mandatory-licensing-conditions-amendment-order-2026.md) *(as originally made)*
+- [The Licensing Act 2003 (Permitted Temporary Activities) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1258-the-licensing-act-2003-permitted-temporary-activities-amendment-order-2026.md) *(as originally made)*
 
 **2025**
 

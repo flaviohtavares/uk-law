@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised
 made_date: '2019-11-15'
-text_date: '2024-12-26'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2019/17
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Transport (Scotland) Act 2019
 
-> Text as at 2024-12-26.
+> Text as at 2026-11-27.
 >
 > Extent: Scotland.
 

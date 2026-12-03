@@ -3,16 +3,16 @@ title: The Plastic Materials and Articles in Contact with Food (Lid Gaskets) (En
 id: uksi/2007/2786
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-19'
-text_date: null
-extent: null
+text_date: '2007-09-19'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2786
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2786/pdfs/uksiem_20072786_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2786/pdfs/uksi_20072786_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2786/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/2786/data.pdf
+pending_changes: 14
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Plastic Materials and Articles in Contact with Food (Lid Gaskets) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (14).** Text as at 2007-09-19. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2786
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 2786
 
@@ -46,11 +52,11 @@ In accordance with section 48(4A) of that Act, he has had regard to relevant adv
 
 As required by Article 9 of Regulation (EC) No. 178/2002 of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00003], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
 
-## 1. Title, application and commencement
+## 1. Title, application and commencement[^c-eb19169cb55faa4917834a3c80c21bab]
 
 These Regulations may be cited as the Plastic Materials and Articles in Contact with Food (Lid Gaskets) (England) Regulations 2007, apply in relation to England only and come into force on 29th October 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-7f1cc9eee26b82af13209c398eb8cb94]
 
 (1) In these Regulations —
 
@@ -66,11 +72,11 @@ These Regulations may be cited as the Plastic Materials and Articles in Contact 
 
 (2) Any other expression used in these Regulations and in the Commission Regulation has the same meaning in these Regulations as it bears in the Commission Regulation.
 
-## 3. Enforcement
+## 3. Enforcement[^c-bb67d083fe50a4b802a4a2c6ae3fb0e8]
 
 It shall be the duty of each food authority within its area and each port health authority within its district to execute and enforce these Regulations and the Commission Regulation.
 
-## 4. Offences and penalties
+## 4. Offences and penalties[^c-a9256c057ddde03b61d06769b6bea407]
 
 (1) Any person who —
 
@@ -90,7 +96,7 @@ is guilty of an offence.
 
 (3) Nothing in paragraph (1)(c) is to be construed as requiring any person to answer any question or give any information if to do so might incriminate him.
 
-## 5. Offences by corporate bodies or Scottish partnerships
+## 5. Offences by corporate bodies or Scottish partnerships[^c-73be86c6474131c6708c0bb5c32d230b]
 
 (1) Where an offence under these Regulations which has been committed by a body corporate is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of —
 
@@ -101,15 +107,15 @@ he as well as the body corporate shall be deemed to be guilty of that offence an
 
 (2) Where an offence under these Regulations which has been committed by a Scottish partnership is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of a partner, he as well as the partnership shall be deemed to be guilty of that offence and liable to be proceeded against and punished accordingly.
 
-## 6. Offences due to the act or default of a third party
+## 6. Offences due to the act or default of a third party[^c-511feb0dcd94da0045c54b48f2f7cb23]
 
 Where the commission by any person of an offence under these Regulations is due to the act or default of some other person, that other person shall be guilty of the offence; and a person may be charged with and convicted of the offence whether or not proceedings are taken against the first mentioned person.
 
-## 7. Time limit for prosecutions
+## 7. Time limit for prosecutions[^c-8d8844dfd1a8d14822bf28c5ae2af5d3]
 
 No prosecution for an offence under these Regulations shall be begun after the expiry of three years from the commission of the offence or one year from its discovery by the prosecutor, whichever is the earlier.
 
-## 8. Defence of due diligence
+## 8. Defence of due diligence[^c-7efaef46e76910658b30372ad835d64c]
 
 (1) In any proceedings for an offence under these Regulations it shall, subject to paragraph (4), be a defence for the person accused to prove that he took all reasonable precautions and exercised all due diligence to avoid the commission of the offence by himself or by a person under his control.
 
@@ -136,7 +142,7 @@ shall be taken to have established the defence provided by paragraph (1) if he s
 
 he has served on the prosecutor a written notice giving such information identifying or assisting in the identification of that other person as was then in his possession.
 
-## 9. Procedure where a sample is to be analysed
+## 9. Procedure where a sample is to be analysed[^c-39e1e08e2c98a3159ed0b96de091b8c0]
 
 (1) An authorised officer who has procured a sample under section 29 of the Act and who considers it should be analysed shall divide the sample into three parts.
 
@@ -150,7 +156,7 @@ he has served on the prosecutor a written notice giving such information identif
 - (d) submit one part for analysis in accordance with section 30 of the Act; and
 - (e) retain one part for future submission under regulation 10.
 
-## 10. Secondary analysis by the Government Chemist
+## 10. Secondary analysis by the Government Chemist[^c-c307ceece0846ace0404b6d6f2bc9db1]
 
 (1) Where a sample has been retained under regulation 9 and —
 
@@ -179,7 +185,7 @@ send the retained part of the sample to the Government Chemist for analysis.
 
 (7) In this regulation “defendant” includes a prospective defendant.
 
-## 11. Application of various sections of the Food Safety Act 1990
+## 11. Application of various sections of the Food Safety Act 1990[^c-847ffabb2a69bcf16963c25e8992b4ef]
 
 The following provisions of the Act shall apply for the purposes of these Regulations with the modification that any reference in those provisions to the Act or Part thereof shall be construed as a reference to these Regulations —
 
@@ -187,7 +193,7 @@ The following provisions of the Act shall apply for the purposes of these Regula
 - (b) section 30(8) (which relates to documentary evidence);
 - (c) section 44 (protection of officers acting in good faith).
 
-## 12. Amendment of the Food Safety (Sampling and Qualifications) Regulations 1990
+## 12. Amendment of the Food Safety (Sampling and Qualifications) Regulations 1990[^c-6e8683667ab85ff5fc16c6f11235e229]
 
 In the Food Safety (Sampling and Qualifications) Regulations 1990[^f00006], in Schedule 1 (provisions to which those Regulations do not apply), at the end add the title and reference of these Regulations.
 
@@ -230,8 +236,32 @@ EXPLANATORY NOTE
 
 [^f00003]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended by Commission Regulation (EC) No. 575/2006 (OJ No. L100, 8.4.2006, p.3).
 
+[^c-eb19169cb55faa4917834a3c80c21bab]: Commencement: Reg. 1 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-7f1cc9eee26b82af13209c398eb8cb94]: Commencement: Reg. 2 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
 [^f00004]: Footnote: OJ No. L92, 3.4.2007, p.9. Recital 2 of the Regulation was corrected by a corrigendum, (OJ No. L97, 12.4.2007, p.70), which made a minor correction to a date forming part of the citation to an EC instrument in one of the recitals.
 
 [^f00005]: Footnote: [1984 c. 22](https://www.legislation.gov.uk/ukpga/1984/22).
+
+[^c-bb67d083fe50a4b802a4a2c6ae3fb0e8]: Commencement: Reg. 3 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-a9256c057ddde03b61d06769b6bea407]: Commencement: Reg. 4 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-73be86c6474131c6708c0bb5c32d230b]: Commencement: Reg. 5 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-511feb0dcd94da0045c54b48f2f7cb23]: Commencement: Reg. 6 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-8d8844dfd1a8d14822bf28c5ae2af5d3]: Commencement: Reg. 7 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-7efaef46e76910658b30372ad835d64c]: Commencement: Reg. 8 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-39e1e08e2c98a3159ed0b96de091b8c0]: Commencement: Reg. 9 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-c307ceece0846ace0404b6d6f2bc9db1]: Commencement: Reg. 10 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-847ffabb2a69bcf16963c25e8992b4ef]: Commencement: Reg. 11 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
+
+[^c-6e8683667ab85ff5fc16c6f11235e229]: Commencement: Reg. 12 in force at 29.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2786/regulation/1)
 
 [^f00006]: Footnote: [S.I. 1990/2463](https://www.legislation.gov.uk/uksi/1990/2463)

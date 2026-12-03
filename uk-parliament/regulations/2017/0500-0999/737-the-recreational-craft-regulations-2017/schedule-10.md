@@ -3,7 +3,7 @@ title: The Recreational Craft Regulations 2017, SCHEDULE 10
 act: The Recreational Craft Regulations 2017
 section: schedule-10
 status: repealed
-text_date: '2024-10-01'
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2017/737/schedule/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -24,15 +24,9 @@ summary: ''
 
 Regulation 49
 
-**No longer in force (ended 2020-12-31).**
-
 **1 (Extent: E+W+S) (affected by repeal, see note).**[^c-063d3be8b79ebc7215acd7c1317af003][^c-1a8eed6a36c6015101e7d6e9efc720c5] For the purposes of regulation 49, the conformity assessment carried out in accordance with Module B will be carried out in the manner set out in paragraphs 2, 3 and 4. *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
 
-**No longer in force (ended 2020-12-31).**
-
 **2 (Extent: E+W+S) (affected by repeal, see note).**[^c-afce86301845f840b65667a7a7b149b6][^c-1a8eed6a36c6015101e7d6e9efc720c5] The conformity assessment must include an assessment of the adequacy of the technical design of the watercraft through examination of the technical documentation specified in paragraph 3, plus examination of specimens, representative of the production envisaged, of one or more critical parts of the watercraft (combination of production type and design type). *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
-
-**No longer in force (ended 2020-12-31).**
 
 **3 (Extent: E+W+S) (affected by repeal, see note).**[^c-4d8bafc9a1ede88e29e8de37e7cbf9e8][^c-1a8eed6a36c6015101e7d6e9efc720c5] The conformity assessment must include an assessment of the adequacy of the following technical documentation— *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
 
@@ -42,8 +36,6 @@ Regulation 49
 - (d (Extent: E+W+S) (affected by repeal, see note))[^c-1a8eed6a36c6015101e7d6e9efc720c5] results of design calculations made, examinations carried out, *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5] etc. *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]; *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
 - (e (Extent: E+W+S) (affected by repeal, see note))[^c-1a8eed6a36c6015101e7d6e9efc720c5] test reports; and *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
 - (f (Extent: E+W+S) (affected by repeal, see note))[^c-1a8eed6a36c6015101e7d6e9efc720c5] the supporting evidence for the adequacy of the technical design solution. This supporting evidence shall mention any documents that have been used, in particular where the relevant harmonised standards and/or technical specifications have not been applied in full. The supporting evidence shall include, where necessary, the results of tests carried out by the appropriate laboratory of the manufacturer, or by another testing laboratory on the manufacturer’s behalf and under the manufacturer’s responsibility. *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
-
-**No longer in force (ended 2020-12-31).**
 
 **4 (Extent: E+W+S) (affected by repeal, see note).**[^c-1bef063d62725327cf9642e2572e7e8d][^c-1a8eed6a36c6015101e7d6e9efc720c5] The technical documentation must include a general description of the watercraft. *(Extent: E+W+S)* *(affected by repeal, see note)*[^c-1a8eed6a36c6015101e7d6e9efc720c5]
 

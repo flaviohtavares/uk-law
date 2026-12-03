@@ -3,30 +3,36 @@ title: The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations
 id: nisr/2022/101
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: repealed
 made_date: '2022-03-11'
-text_date: null
-extent: null
+text_date: '2026-12-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2022/101
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2022/101/pdfs/nisrem_20220101_en.pdf
 - http://www.legislation.gov.uk/nisr/2022/101/pdfs/nisr_20220101_en.pdf
-- http://www.legislation.gov.uk/nisr/2022/101/made/data.pdf
-pending_changes: 1
-repealed_on: null
+- http://www.legislation.gov.uk/nisr/2022/101/data.pdf
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2022
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This law has been repealed or revoked.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**No longer in force.**
 
 2022 No. 101
 
 Employer’s Liability
 
-The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2022
+The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2022 (revoked)[^c-cd9e78c7722623dcb2d9193ba343fcb0]
 
 Made
 
@@ -36,153 +42,130 @@ Coming into operation
 
 1st April 2022
 
-The Department for the Economy[^f00001] makes the following Regulations in exercise of the powers conferred by Articles 7(c) and 10 of the Employer’s Liability (Defective Equipment and Compulsory Insurance) (Northern Ireland) Order 1972[^f00002] and now vested in it[^f00003].
+[^c-cd9e78c7722623dcb2d9193ba343fcb0]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement
+**No longer in force.**
 
-These Regulations may be cited as the Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2022 and shall come into operation on 1st April 2022.
+## 1. Citation and commencement[^c-cd9e78c7722623dcb2d9193ba343fcb0]
 
-## 2. Amendment of the Employer’s Liability (Compulsory Insurance) Regulations (Northern Ireland) 1999
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-For Schedule 2 to the Employer’s Liability (Compulsory Insurance) Regulations (Northern Ireland) 1999[^f00004] substitute the Schedule set out in the Schedule to these Regulations.
+## 2. Amendment of the Employer’s Liability (Compulsory Insurance) Regulations (Northern Ireland) 1999[^c-cd9e78c7722623dcb2d9193ba343fcb0]
 
-## 3. Revocation
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2019[^f00005] are revoked.
+## 3. Revocation[^c-cd9e78c7722623dcb2d9193ba343fcb0]
 
-Sealed with the Official Seal of the Department for the Economy on 11th March 2022.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Colin Jack
+[^c-cd9e78c7722623dcb2d9193ba343fcb0]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-A senior officer of the
+**No longer in force.**
 
-Department for the Economy
-
-## SCHEDULE — SCHEDULE TO BE SUBSTITUTED FOR SCHEDULE 2 TO THE EMPLOYER’S LIABILITY (COMPULSORY INSURANCE) REGULATIONS (NORTHERN IRELAND) 1999
+## SCHEDULE — SCHEDULE TO BE SUBSTITUTED FOR SCHEDULE 2 TO THE EMPLOYER’S LIABILITY (COMPULSORY INSURANCE) REGULATIONS (NORTHERN IRELAND) 1999[^c-cd9e78c7722623dcb2d9193ba343fcb0]
 
 Regulation 2
 
-> **SCHEDULE 2 — EMPLOYERS EXEMPTED FROM INSURANCE**
+> **SCHEDULE 2 — EMPLOYERS EXEMPTED FROM INSURANCE[^c-cd9e78c7722623dcb2d9193ba343fcb0]**
 >
 > Regulation 9
 >
-> **1.** Any district council.
+> **1.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **2.** Any employer to the extent that they are required by paragraph (1) of Article 5 of the 1972 Order to insure and maintain insurance against liability for personal injury suffered by their employees when the employees are—
+> **2.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> - (i) carried in or upon a motor vehicle; or
-> - (ii) entering or getting on to, or alighting from, a motor vehicle,
+> **3.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> in the circumstances specified in that paragraph and where that personal injury is caused by, or arises out of, the use by the employer of a motor vehicle on a road; and the expressions “**road**” and “**motor vehicle**” have the same meanings as in Part 1 of the Road Traffic (Northern Ireland) Order 1995[^f00006].
+> **4.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **3.** Any employer which is a company that has only one employee and that employee also owns fifty per cent or more of the issued share capital in that company.
+> **5.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **4.** Any subsidiary of any such body as is mentioned in Article 7(b) of the 1972 Order (which exempts any body corporate established by or under any statutory provision for the carrying on of any industry or part of an industry, or of any undertaking, under public ownership or control) and any company of which two or more such bodies are members and which would, if these bodies were a single body corporate, be a subsidiary of that body corporate.
+> **6.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **5.** Comhairle na Gaelscolaíochta.
+> **7.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **6.** Council for Catholic Maintained Schools.
+> **8.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **7.** Education Authority.
+> **9.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **8.** General Consumer Council for Northern Ireland.
+> **10.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **9.** General Teaching Council for Northern Ireland.
+> **11.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **10.** Invest Northern Ireland.
+> **12.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **11.** Labour Relations Agency
+> **13.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **12.** Northern Ireland Council for Integrated Education.
+> **14.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **13.** Northern Ireland Judicial Appointments Commission.
+> **15.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **14.** Northern Ireland Medical and Dental Training Agency.
+> **16.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **15.** Northern Ireland Tourist Board.
+> **17.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **16.** Strategic Investment Board Limited.
+> **18.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **17.** The Agri-Food and Biosciences Institute.
+> **19.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **18.** The Attorney General for Northern Ireland.
+> **20.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **19.** The Charity Commission for Northern Ireland.
+> **21.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **20.** The Commissioner for Children and Young People for Northern Ireland.
+> **22.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **21.** The Commissioner for Older People for Northern Ireland.
+> **23.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **22.** The Commissioner for Public Appointments for Northern Ireland.
+> **24.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **23.** The Commissioner for Survivors of Institutional Childhood Abuse.
+> **25.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **24.** The Commission for Victims and Survivors for Northern Ireland.
+> **26.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **25.** The Construction Industry Training Board[^f00007].
+> **27.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **26.** The Equality Commission for Northern Ireland.
+> **28.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **27.** The Guardian Ad Litem Special Agency.
+> **29.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **28.** The Health and Social Care Regulation and Quality Improvement Authority.
+> **30.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **29.** The Inquiry into Historical Institutional Abuse 1922 to 1995.
+> **31.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **30.** The Local Government Staff Commission for Northern Ireland.
+> **32.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **31.** The Maze / Long Kesh Development Corporation.
+> **33.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **32.** The Northern Ireland Blood Transfusion Service Special Agency.
+> **34.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **33.** The Northern Ireland Community Relations Council.
+> **35.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **34.** The Northern Ireland Council for the Curriculum, Examinations and Assessment.
+> **36.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **35.** The Northern Ireland Fire and Rescue Service Board.
+> **37.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **36.** The Northern Ireland Library Authority.
+> **38.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **37.** The Northern Ireland Local Government Officers’ Superannuation Committee.
+> **39.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **38.** The Northern Ireland Practice and Education Council for Nursing and Midwifery.
+> **40.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **39.** The Northern Ireland Social Care Council.
+> **41.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **40.** The Patient and Client Council.
+> **42.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **41.** The Regional Agency for Public Health and Social Well-being.
+> **43.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **42.** The Regional Business Services Organisation.
+> **44.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **43.** The Regional Health and Social Care Board.
+> **45.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **44.** The Victims’ Payments Board.
->
-> **45.** Victims and Survivors Service.
->
-> **46.** Youth Council for Northern Ireland.
+> **46.**[^c-cd9e78c7722623dcb2d9193ba343fcb0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-EXPLANATORY NOTE
+**May not be in force at this date. Check the source.**
 
-(This note is not part of the Regulations)
-
-These Regulations amend the Employer’s Liability (Compulsory Insurance) Regulations (Northern Ireland) 1999 (“**the 1999 Regulations**”). The 1999 Regulations specify employers who are exempted from the requirements of Part III of the Employer’s Liability (Defective Equipment and Compulsory Insurance) (Northern Ireland) Order 1972 (“**the 1972 Order**”) to insure and maintain insurance against liability for personal injury suffered by their employees and arising out of and in the course of their employment. The specified employers are certain public bodies; the specified classes of employer include any employers to the extent that they are required to insure under a compulsory motor insurance scheme by virtue of the fact that their employees are carried on, or are alighting from or are entering into, a motor vehicle. The exemptions specified in the 1999 Regulations are additional to those contained in Article 7 of the 1972 Order.
-
-These Regulations add the Commissioner for Survivors of Institutional Childhood Abuse, the Construction Industry Training Board, and the Victims’ Payments Board to the exemptions in Schedule 2 to the 1999 Regulations.
+[^c-cd9e78c7722623dcb2d9193ba343fcb0]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: Formerly the Department of Enterprise, Trade and Investment; see [2016 c.5](https://www.legislation.gov.uk/ukpga/2016/5), section 1(3); that Department was formerly the Department of Economic Development; see [S.I. 1999/283 (N.I. 1)](https://www.legislation.gov.uk/nisi/1999/283), Article 3(5); that Department was formerly the Department of Manpower Services; see [S.I. 1982/846 (N.I. 11)](https://www.legislation.gov.uk/nisi/1982/846), Article 3
-
-[^f00002]: Footnote: [S.I. 1972/963 (N.I. 6)](https://www.legislation.gov.uk/nisi/1972/963)
-
-[^f00003]: Footnote: [S.R. & O. (N. I.) 1973 No. 504](https://www.legislation.gov.uk/nisro/1973/504), Article 6 and Schedule 3
-
-[^f00004]: Footnote: [S.R. 1999 No. 448](https://www.legislation.gov.uk/nisr/1999/448)
-
-[^f00005]: Footnote: [S.R. 2019 No. 205](https://www.legislation.gov.uk/nisr/2019/205)
-
-[^f00006]: Footnote: [S.I. 1995/2994 (N.I. 18)](https://www.legislation.gov.uk/nisi/1995/2994)
-
-[^f00007]: Footnote: The Construction Industry Training Board was established by Article 2 of the Industrial Training (Construction Board) Order (Northern Ireland) 1964 ([S.R. & O. (N. I.) 1964 No. 145](https://www.legislation.gov.uk/nisro/1964/145))
+[^c-cd9e78c7722623dcb2d9193ba343fcb0]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/2022/101) revoked (1.12.2026) by [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/183)](https://www.legislation.gov.uk/nisr/2026/183), [regs. 1](https://www.legislation.gov.uk/nisr/2026/183/regulation/1), [3](https://www.legislation.gov.uk/nisr/2026/183/regulation/3)

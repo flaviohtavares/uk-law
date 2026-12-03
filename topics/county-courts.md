@@ -85,7 +85,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Civil Proceedings Fees (Amendment) Order 2013](../uk-parliament/regulations/2013/0500-0999/734-the-civil-proceedings-fees-amendment-order-2013.md) *(as originally made)*
 - [The County Court (Amendment No.2) Rules (Northern Ireland) 2013](../northern-ireland/regulations/2013/0000-0499/140-the-county-court-amendment-no-2-rules-northern-ireland-2013.md) *(as originally made)*
 - [The County Court (Amendment) Rules (Northern Ireland) 2013](../northern-ireland/regulations/2013/0000-0499/19-the-county-court-amendment-rules-northern-ireland-2013/README.md) *(as originally made)*
-- [The County Courts (Financial Limits) Order (Northern Ireland) 2013](../northern-ireland/regulations/2013/0000-0499/18-the-county-courts-financial-limits-order-northern-ireland-2013.md) *(as originally made)*
+- [The County Courts (Financial Limits) Order (Northern Ireland) 2013](../northern-ireland/regulations/2013/0000-0499/18-the-county-courts-financial-limits-order-northern-ireland-2013.md) *(changes pending)*
 - [The Courts and Tribunals Fee Remissions Order 2013](../uk-parliament/regulations/2013/2000-2499/2302-the-courts-and-tribunals-fee-remissions-order-2013.md) *(changes pending)*
 - [The Crime and Courts Act 2013 (Commencement No. 3) Order 2013](../uk-parliament/regulations/2013/1500-1999/1725-the-crime-and-courts-act-2013-commencement-no-3-order-2013.md)
 - [The Crime and Courts Act 2013 (Commencement No. 4) Order 2013](../uk-parliament/regulations/2013/2000-2499/2200-the-crime-and-courts-act-2013-commencement-no-4-order-2013.md) *(as originally made)*
@@ -171,20 +171,20 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Civil Procedure (Amendment No.2) Rules 2007](../uk-parliament/regulations/2007/3500-3999/3543-the-civil-procedure-amendment-no-2-rules-2007.md) *(as originally made)*
 - [The Civil Procedure (Amendment) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2204-the-civil-procedure-amendment-rules-2007.md) *(as originally made)*
 - [The Civil Proceedings Fees (Amendment) (No.2) (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2801-the-civil-proceedings-fees-amendment-no-2-amendment-order-2007.md) *(as originally made)*
-- [The Civil Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2176-the-civil-proceedings-fees-amendment-no-2-order-2007.md) *(as originally made)*
+- [The Civil Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2176-the-civil-proceedings-fees-amendment-no-2-order-2007.md) *(changes pending)*
 - [The Civil Proceedings Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/680-the-civil-proceedings-fees-amendment-order-2007.md) *(as originally made)*
 - [The Common Investment (Amendment) Scheme 2007](../uk-parliament/regulations/2007/1000-1499/1095-the-common-investment-amendment-scheme-2007.md) *(as originally made)*
 - [The County Court (Amendment) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0500-0999/500-the-county-court-amendment-rules-northern-ireland-2007.md) *(as originally made)*
 - [The County Court Fees (Amendment) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/378-the-county-court-fees-amendment-order-northern-ireland-2007.md) *(as originally made)*
-- [The Court Funds (Amendment No 2) Rules 2007](../uk-parliament/regulations/2007/2500-2999/2617-the-court-funds-amendment-no-2-rules-2007.md) *(as originally made)*
+- [The Court Funds (Amendment No 2) Rules 2007](../uk-parliament/regulations/2007/2500-2999/2617-the-court-funds-amendment-no-2-rules-2007.md) *(changes pending)*
 - [The Courts Boards Areas (Amendment) Order 2007](../uk-parliament/regulations/2007/1000-1499/1022-the-courts-boards-areas-amendment-order-2007.md) *(changes pending)*
 - [The Family Proceedings (Amendment) (No.2) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2187-the-family-proceedings-amendment-no-2-rules-2007.md) *(as originally made)*
 - [The Family Proceedings (Amendment) (No.3) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2268-the-family-proceedings-amendment-no-3-rules-2007.md) *(as originally made)*
 - [The Family Proceedings (Amendment) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/324-the-family-proceedings-amendment-rules-northern-ireland-2007.md) *(as originally made)*
 - [The Family Proceedings (Amendment) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1622-the-family-proceedings-amendment-rules-2007.md) *(as originally made)*
-- [The Family Proceedings Fees (Amendment) (No.2) (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2800-the-family-proceedings-fees-amendment-no-2-amendment-order-2007.md) *(as originally made)*
-- [The Family Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2175-the-family-proceedings-fees-amendment-no-2-order-2007.md) *(as originally made)*
-- [The Family Proceedings Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/682-the-family-proceedings-fees-amendment-order-2007.md) *(as originally made)*
+- [The Family Proceedings Fees (Amendment) (No.2) (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2800-the-family-proceedings-fees-amendment-no-2-amendment-order-2007.md) *(changes pending)*
+- [The Family Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2175-the-family-proceedings-fees-amendment-no-2-order-2007.md) *(changes pending)*
+- [The Family Proceedings Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/682-the-family-proceedings-fees-amendment-order-2007.md) *(changes pending)*
 
 **2006**
 

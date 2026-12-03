@@ -8,7 +8,7 @@ Laws in force under the legislation.gov.uk subject heading **MARINE MANAGEMENT**
 
 **2026**
 
-- [The Requirement to Assist with Certain Plan Making (Prescribed Public Bodies) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/188-the-requirement-to-assist-with-certain-plan-making-prescribed-public-bodies-engl.md) *(as originally made)*
+- [The Requirement to Assist with Certain Plan Making (Prescribed Public Bodies) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/188-the-requirement-to-assist-with-certain-plan-making-prescribed-public-bodies-engl.md) *(changes pending)*
 
 **2025**
 

@@ -3,7 +3,7 @@ title: Police and Fire Reform (Scotland) Act 2012, section 52
 act: Police and Fire Reform (Scotland) Act 2012
 section: '52'
 status: revised-with-pending-changes
-text_date: '2025-12-29'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2012/8/section/52
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Police and Fire Reform (Scotland) Act 2012, section 52
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2025-12-29. See https://www.legislation.gov.uk/changes/affected/asp/2012/8
+> **Warning: changes not yet applied to this text (8).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/asp/2012/8
 >
 > Extent: Scotland.
 
@@ -51,7 +51,10 @@ summary: ''
 
 (2B) In subsection (2A)(b), criteria specified must include that it would be in the public interest for the procedures to apply to the person.
 
-(3) Such regulations must provide for the Authority to determine any case which relates to the standard of behaviour or performance of a senior officer.
+(3)[^c-5fdd42b0979f0072c2cda6a31717e14d] Such regulations must provide for—
+
+- (a) the Authority to determine any case which relates to the standard of performance of a senior officer,
+- (b) a panel independent of the Authority to determine any case which relates to the standard of behaviour of a senior officer or a person who has ceased to be a senior officer.
 
 (4) A constable suspended by virtue of regulations made under section 48 is not entitled to carry out any functions as a constable unless the regulations otherwise specify.
 
@@ -66,5 +69,7 @@ summary: ''
 [^c-d8573a83c64e50f098995d0928d53874]: Textual amendment: [S. 52(2)(f)](https://www.legislation.gov.uk/asp/2012/8/section/52/2/f) inserted (25.6.2025) by [Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (asp 5)](https://www.legislation.gov.uk/asp/2025/5), [ss. 8(a)](https://www.legislation.gov.uk/asp/2025/5/section/8/a), [22(2)](https://www.legislation.gov.uk/asp/2025/5/section/22/2); [S.S.I. 2025/175](https://www.legislation.gov.uk/ssi/2025/175), [reg. 2(h)](https://www.legislation.gov.uk/ssi/2025/175/regulation/2/h)
 
 [^c-c349706e18822a9687204dc174833919]: Textual amendment: [S. 52(2A)](https://www.legislation.gov.uk/asp/2012/8/section/52/2A)[(2B)](https://www.legislation.gov.uk/asp/2012/8/section/52/2B) inserted (25.6.2025) by [Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (asp 5)](https://www.legislation.gov.uk/asp/2025/5), [ss. 8(b)](https://www.legislation.gov.uk/asp/2025/5/section/8/b), [22(2)](https://www.legislation.gov.uk/asp/2025/5/section/22/2); [S.S.I. 2025/175](https://www.legislation.gov.uk/ssi/2025/175), [reg. 2(h)](https://www.legislation.gov.uk/ssi/2025/175/regulation/2/h)
+
+[^c-5fdd42b0979f0072c2cda6a31717e14d]: Textual amendment: [S. 52(3)](https://www.legislation.gov.uk/asp/2012/8/section/52/3) substituted (26.11.2026) by [Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (asp 5)](https://www.legislation.gov.uk/asp/2025/5), [ss. 10(2)](https://www.legislation.gov.uk/asp/2025/5/section/10/2), [22(2)](https://www.legislation.gov.uk/asp/2025/5/section/22/2); [S.S.I. 2026/262](https://www.legislation.gov.uk/ssi/2026/262), [reg. 2](https://www.legislation.gov.uk/ssi/2026/262/regulation/2)
 
 [^c-2c1108a4fc6e8452872c1af6c866300f]: Textual amendment: [S. 52(5)](https://www.legislation.gov.uk/asp/2012/8/section/52/5) inserted (25.6.2025) by [Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (asp 5)](https://www.legislation.gov.uk/asp/2025/5), [ss. 8(c)](https://www.legislation.gov.uk/asp/2025/5/section/8/c), [22(2)](https://www.legislation.gov.uk/asp/2025/5/section/22/2); [S.S.I. 2025/175](https://www.legislation.gov.uk/ssi/2025/175), [reg. 2(h)](https://www.legislation.gov.uk/ssi/2025/175/regulation/2/h)

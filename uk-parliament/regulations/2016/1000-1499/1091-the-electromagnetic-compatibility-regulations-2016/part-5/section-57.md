@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, section 57
 act: The Electromagnetic Compatibility Regulations 2016
 section: '57'
-status: repealed
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S | N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, section 57
 
-> This provision is no longer in force.
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland; Northern Ireland (the versions of this text differ in extent).
 
 ## 57. Enforcement action in respect of apparatus that is not in conformity and which present a risk[^M_E_4dfde509-823f-48b6-bdc3-caf23b7b47f4]
 
 *Extent: E+W+S*
-
-**No longer in force (ended 2020-12-31).**
 
 (1) Where in the course of the evaluation referred to in regulation 56 (evaluation of apparatus presenting a risk) the enforcing authority finds that the apparatus is not in conformity with Part 2, it must, without delay, require the relevant economic operator to—
 

@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, section 59
 act: The Electromagnetic Compatibility Regulations 2016
 section: '59'
-status: repealed
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S | N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/section/59
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, section 59
 
-> This provision is no longer in force.
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland; Northern Ireland (the versions of this text differ in extent).
 
 ## 59. Enforcement action in respect of formal non-compliance[^M_E_72538723-b494-4089-ad13-8d1cd859de48]
 
 *Extent: E+W+S*
-
-**No longer in force (ended 2020-12-31).**
 
 (1) Where an enforcing authority makes one of the following findings relating to apparatus, it must require a relevant economic operator to put an end to the non-compliance within a specified period—
 

@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **VETERINARY SURGEONS
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Veterinary Surgeons Act 1966](../uk-parliament/acts/public/1966/36-veterinary-surgeons-act-1966.md) — 58 regulations on this topic made under it
+- [Veterinary Surgeons Act 1966](../uk-parliament/acts/public/1966/36-veterinary-surgeons-act-1966.md) — 57 regulations on this topic made under it
 
 ## Regulations
 
-74 in force.
+73 in force.
 
 **2026**
 
@@ -76,7 +76,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Veterinary Surgeons and Veterinary Practitioners (Registration) (Amendment) Regulations Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3439-the-veterinary-surgeons-and-veterinary-practitioners-registration-amendment-regu.md) *(as originally made)*
-- [The Veterinary Surgery (Artificial Insemination) (Amendment) Order 2007](../uk-parliament/regulations/2007/1500-1999/1767-the-veterinary-surgery-artificial-insemination-amendment-order-2007.md) *(changes pending)*
 - [The Veterinary Surgery (Artificial Insemination) Order 2007](../uk-parliament/regulations/2007/1000-1499/1315-the-veterinary-surgery-artificial-insemination-order-2007.md) *(changes pending)*
 
 **2006**

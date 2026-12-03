@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **SPORTS GROUNDS AND 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Safety of Sports Grounds Act 1975](../uk-parliament/acts/public/1975/52-safety-of-sports-grounds-act-1975.md) — 52 regulations on this topic made under it
+- [Safety of Sports Grounds Act 1975](../uk-parliament/acts/public/1975/52-safety-of-sports-grounds-act-1975.md) — 51 regulations on this topic made under it
 - [Football Spectators Act 1989](../uk-parliament/acts/public/1989/37-football-spectators-act-1989.md) *(changes pending)* — 44 regulations on this topic made under it
 - [Criminal Law (Consolidation) (Scotland) Act 1995](../uk-parliament/acts/public/1995/39-criminal-law-consolidation-scotland-act-1995.md) *(changes pending)* — 16 regulations on this topic made under it
 - [Glasgow Commonwealth Games Act 2008](../scotland/acts/2008/4-glasgow-commonwealth-games-act-2008.md) — 11 regulations on this topic made under it
@@ -18,7 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-168 in force.
+167 in force.
 
 **2026**
 
@@ -164,7 +164,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Football Spectators (2007 European Under-21 Championship Control Period) Order 2007](../uk-parliament/regulations/2007/1000-1499/1411-the-football-spectators-2007-european-under-21-championship-control-period-order.md) *(as originally made)*
 - [The London Olympic Games and Paralympic Games Act 2006 (Commencement No. 2) Order 2007](../uk-parliament/regulations/2007/1000-1499/1064-the-london-olympic-games-and-paralympic-games-act-2006-commencement-no-2-order-2.md) *(as originally made)*
-- [The Safety of Sports Grounds (Designation) Order 2007](../uk-parliament/regulations/2007/1500-1999/1587-the-safety-of-sports-grounds-designation-order-2007.md) *(changes pending)*
 - [The Sports Grounds and Sporting Events (Designation) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/324-the-sports-grounds-and-sporting-events-designation-scotland-amendment-order-2007.md) *(as originally made)*
 - [The Ticket Touting (Designation of Football Matches) Order 2007](../uk-parliament/regulations/2007/0500-0999/790-the-ticket-touting-designation-of-football-matches-order-2007.md) *(as originally made)*
 

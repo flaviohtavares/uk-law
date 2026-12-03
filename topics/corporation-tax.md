@@ -22,7 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-526 in force.
+525 in force.
 
 **2026**
 
@@ -510,7 +510,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Finance Act 2007 (Schedules 13 and 14) Order 2007](../uk-parliament/regulations/2007/2000-2499/2483-the-finance-act-2007-schedules-13-and-14-order-2007.md) *(as originally made)*
 - [The Finance Act 2007, Schedule 25 (Commencement and Transitional Provisions) Order 2007](../uk-parliament/regulations/2007/2500-2999/2532-the-finance-act-2007-schedule-25-commencement-and-transitional-provisions-order.md) *(as originally made)*
 - [The Friendly Societies (Modification of the Corporation Tax Acts) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2134-the-friendly-societies-modification-of-the-corporation-tax-acts-amendment-regula.md) *(changes pending)*
-- [The Group Relief for Overseas Losses (Modification of the Corporation Tax Acts for Non-resident Insurance Companies) (No. 2) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2147-the-group-relief-for-overseas-losses-modification-of-the-corporation-tax-acts-fo.md) *(changes pending)*
 - [The Income Tax (Manufactured Overseas Dividends) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2487-the-income-tax-manufactured-overseas-dividends-amendment-regulations-2007.md) *(as originally made)*
 - [The Income Tax Act 2007 (Amendment) (No. 2) Order 2007](../uk-parliament/regulations/2007/1500-1999/1820-the-income-tax-act-2007-amendment-no-2-order-2007.md) *(as originally made)*
 - [The Income Tax Act 2007 (Amendment) (No. 3) Order 2007](../uk-parliament/regulations/2007/3500-3999/3506-the-income-tax-act-2007-amendment-no-3-order-2007.md) *(as originally made)*

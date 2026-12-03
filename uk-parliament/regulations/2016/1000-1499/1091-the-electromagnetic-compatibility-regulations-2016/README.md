@@ -3,16 +3,16 @@ title: The Electromagnetic Compatibility Regulations 2016
 id: uksi/2016/1091
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2016-11-15'
-text_date: '2024-10-01'
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2016/1091/pdfs/uksiem_20161091_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1091/pdfs/uksi_20161091_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1091/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1091
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -140,8 +140,6 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 - [Section 51 — UK national accreditation body](part-4/section-51.md)
 
 ### PART 5 — Enforcement and market surveillance
-
-**No longer in force (ended 2020-12-31).**
 
 - [Section 52 — Designation of enforcing authorities](part-5/section-52.md)
 - [Section 53 — Designation of market surveillance authorities](part-5/section-53.md)

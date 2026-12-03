@@ -2,8 +2,8 @@
 title: English Devolution and Community Empowerment Act 2026, section 95
 act: English Devolution and Community Empowerment Act 2026
 section: '95'
-status: not-yet-in-force
-text_date: '2026-11-13'
+status: revised
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/section/95
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, section 95
 
-> This provision is not yet in force.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
-## 95. Review of audit and reporting arrangements at Secretary of State’s request[^c-c6e13d283f592d05b922bc3b306eda46]
+## 95. Review of audit and reporting arrangements at Secretary of State’s request[^c-c6e13d283f592d05b922bc3b306eda46][^c-6446e299505037e5dcc51a5429cdfb45]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 In the Local Audit and Accountability Act 2014, after section 33A (inserted by section 94) insert—
 
@@ -58,3 +56,5 @@ In the Local Audit and Accountability Act 2014, after section 33A (inserted by s
 ## Annotations
 
 [^c-c6e13d283f592d05b922bc3b306eda46]: Commencement: S. 95 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-6446e299505037e5dcc51a5429cdfb45]: Commencement: [S. 95](https://www.legislation.gov.uk/ukpga/2026/23/section/95) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(d)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/d) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

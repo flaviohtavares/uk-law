@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2025-07-31'
-text_date: '2026-09-15'
+text_date: '2026-11-30'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2025/10
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Scottish Languages Act 2025
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-09-15. See https://www.legislation.gov.uk/changes/affected/asp/2025/10
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/asp/2025/10
 >
 > Extent: Scotland.
 
@@ -292,9 +292,9 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 #### National Gaelic language strategy and standards
 
-**Not yet in force.**
-
 ##### 5. National Gaelic language strategy[^c-4f1e192f19ea400677fd469953bcd9af]
+
+**Not yet in force.**
 
 (1) The Gaelic Language (Scotland) Act 2005 is modified as follows.
 
@@ -359,7 +359,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 (4) Section 2 is repealed.
 
-##### 6. Gaelic language standards[^c-28502ecb90fb64942d075382307a9941]
+##### 6. Gaelic language standards[^c-28502ecb90fb64942d075382307a9941][^c-8483dd8f57945632b1c405dacc418203]
 
 (1) The Gaelic Language (Scotland) Act 2005 is modified as follows.
 
@@ -1774,6 +1774,8 @@ The short title of this Act is the Scottish Languages Act 2025.
 [^c-4f1e192f19ea400677fd469953bcd9af]: Commencement: S. 5 not in force at Royal Assent, see [s. 48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2)
 
 [^c-28502ecb90fb64942d075382307a9941]: Commencement: S. 6 not in force at Royal Assent, see [s. 48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2)
+
+[^c-8483dd8f57945632b1c405dacc418203]: Commencement: [S. 6](https://www.legislation.gov.uk/asp/2025/10/section/6) in force at 30.11.2026 by [S.S.I. 2026/342](https://www.legislation.gov.uk/ssi/2026/342), [reg. 2](https://www.legislation.gov.uk/ssi/2026/342/regulation/2)
 
 [^c-ca8efe13fdfecefb96e79d8b23dd3c51]: Commencement: S. 7 not in force at Royal Assent, see [s. 48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2)
 

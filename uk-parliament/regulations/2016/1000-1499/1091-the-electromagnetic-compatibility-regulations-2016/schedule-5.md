@@ -2,8 +2,8 @@
 title: The Electromagnetic Compatibility Regulations 2016, SCHEDULE 5
 act: The Electromagnetic Compatibility Regulations 2016
 section: schedule-5
-status: revised-with-pending-changes
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1091/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Electromagnetic Compatibility Regulations 2016, SCHEDULE 5
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1091
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -24,8 +24,9 @@ Regulation 2(1)
 
 **1.**[^c-fde572228b61fd69072df9a24bb41485] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; [^c-749feaaf0c597caa4744e36b7a201ab2]...
+- (b) the territory of a party to the CPTPP ; or[^c-4572dbfe1cf326a2dfc06d3e8bf9c8bc]
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -120,6 +121,10 @@ Regulation 2(1)
 [^c-581fc2c8c5ccedb6f6af4d01a5be0620]: Textual amendment: Word in [Sch. 5](https://www.legislation.gov.uk/uksi/2016/1091/schedule/5) heading substituted (E.W.S.) (31.12.2020) by [The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)](https://www.legislation.gov.uk/uksi/2019/696), [reg. 1](https://www.legislation.gov.uk/uksi/2019/696/regulation/1), [Sch. 20 para. 39(a)](https://www.legislation.gov.uk/uksi/2019/696/schedule/20/paragraph/39/a) (with [Sch. 20 para. 33](https://www.legislation.gov.uk/uksi/2019/696/schedule/20/paragraph/33)) (as amended by [S.I. 2020/676](https://www.legislation.gov.uk/uksi/2020/676), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/676/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2020/676/regulation/2)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-fde572228b61fd69072df9a24bb41485]: Textual amendment: Sch. 5 para. 1 substituted (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 7](https://www.legislation.gov.uk/uksi/2024/504/regulation/7)
+
+[^c-749feaaf0c597caa4744e36b7a201ab2]: Textual amendment: Word in [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/uksi/2016/1091/schedule/5/paragraph/1/1) omitted (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [3(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/3/a)
+
+[^c-4572dbfe1cf326a2dfc06d3e8bf9c8bc]: Textual amendment: [Sch. 5 para. 1(1)(c)](https://www.legislation.gov.uk/uksi/2016/1091/schedule/5/paragraph/1/1/c) and word inserted (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [3(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/3/b)
 
 [^M_E_7b473613-9019-4786-f804-101324be7e2b]: Extent: This version of this provision extends to England, Wales and Scotland only; a separate version has been created for Northern Ireland only
 

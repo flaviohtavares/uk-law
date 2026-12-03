@@ -3,15 +3,15 @@ title: The Magistrates’ Courts Fees (Amendment) Order 2007
 id: uksi/2007/2619
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-07'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2619
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2619/pdfs/uksiem_20072619_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2619/pdfs/uksi_20072619_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2619/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2619/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Magistrates’ Courts Fees (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2619
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2619 (L.25)
 
@@ -44,15 +48,15 @@ The Lord Chancellor, with the consent of the Treasury, makes the following Order
 
 In accordance with section 92(5) and (6) of that Act the Lord Chancellor has consulted the Lord Chief Justice, the Master of the Rolls, the President of the Queen’s Bench Division, the President of the Family Division, the Chancellor of the High Court, the Head of Civil Justice, the Deputy Head of Civil Justice and the Civil Justice Council.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-2879b16fcb127167faa8530d24316bb7]
 
 This Order may be cited as the Magistrates’ Courts Fees (Amendment) Order 2007 and shall come into force on 1st October 2007.
 
-## 2. Amendments to the Magistrates’ Courts Fees Order 2005
+## 2. Amendments to the Magistrates’ Courts Fees Order 2005[^c-03a3aa84713b22588691bd303c0e3cf4]
 
 The Magistrates’ Courts Fees Order 2005[^f00003] is amended in accordance with the following articles.
 
-**3.** For article 4 substitute—
+**3.**[^c-ccfe282cc53479a0df8138a2d8be567a] For article 4 substitute—
 
 > **4. Remissions and part remissions**
 >
@@ -60,7 +64,7 @@ The Magistrates’ Courts Fees Order 2005[^f00003] is amended in accordance with
 
 .
 
-**4.** For the Schedule substitute Schedule 1 and Schedule 2 as set out in the Schedule to this Order.
+**4.**[^c-5ffdbc0b11a7cb57058294b3bfbaeb29] For the Schedule substitute Schedule 1 and Schedule 2 as set out in the Schedule to this Order.
 
 Jack Straw
 
@@ -78,7 +82,7 @@ Two of the Lords Commissioners of Her Majesty’s Treasury
 
 7th September 2007
 
-## SCHEDULE
+## SCHEDULE[^c-f0ca3d05a8681380191e6c3ecd7cc1bd]
 
 Article 4
 
@@ -351,7 +355,17 @@ This Order amends the Magistrates’ Courts Fees Order 2005 ([S.I. 2005/3444](ht
 
 [^f00002]: Footnote: [1990 c.29](https://www.legislation.gov.uk/ukpga/1990/29).
 
+[^c-2879b16fcb127167faa8530d24316bb7]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2619/article/1)
+
+[^c-03a3aa84713b22588691bd303c0e3cf4]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2619/article/1)
+
 [^f00003]: Footnote: [S.I. 2005/3444](https://www.legislation.gov.uk/uksi/2005/3444); as amended by [S.I. 2006/715](https://www.legislation.gov.uk/uksi/2006/715).
+
+[^c-ccfe282cc53479a0df8138a2d8be567a]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2619/article/1)
+
+[^c-5ffdbc0b11a7cb57058294b3bfbaeb29]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2619/article/1)
+
+[^c-f0ca3d05a8681380191e6c3ecd7cc1bd]: Commencement: Sch. in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2619/article/1)
 
 [^f00004]: Footnote: [1980 c.43](https://www.legislation.gov.uk/ukpga/1980/43).
 

@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Medical Act 1983](../uk-parliament/acts/public/1983/54-medical-act-1983/README.md) *(changes pending)* — 63 regulations on this topic made under it
 - [Health Act 1999](../uk-parliament/acts/public/1999/8-health-act-1999/README.md) *(changes pending)* — 38 regulations on this topic made under it
-- [Dentists Act 1984](../uk-parliament/acts/public/1984/24-dentists-act-1984/README.md) *(changes pending)* — 23 regulations on this topic made under it
+- [Dentists Act 1984](../uk-parliament/acts/public/1984/24-dentists-act-1984/README.md) *(changes pending)* — 22 regulations on this topic made under it
 - [Opticians Act 1989](../uk-parliament/acts/public/1989/44-opticians-act-1989/README.md) *(changes pending)* — 17 regulations on this topic made under it
 - [Chiropractors Act 1994](../uk-parliament/acts/public/1994/17-chiropractors-act-1994/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [National Health Service Reform and Health Care Professions Act 2002](../uk-parliament/acts/public/2002/17-national-health-service-reform-and-health-care-professions-act-2002/README.md) *(changes pending)* — 8 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-318 in force.
+317 in force.
 
 **2026**
 
@@ -276,7 +276,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The General Dental Council (Appointments Committee and Appointment of Members of Committees) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3005-the-general-dental-council-appointments-committee-and-appointment-of-members-of.md) *(as originally made)*
 - [The General Dental Council (Constitution) (Amendment) Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3172-the-general-dental-council-constitution-amendment-order-of-council-2007.md) *(as originally made)*
 - [The General Dental Council (Election of Members) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3006-the-general-dental-council-election-of-members-amendment-rules-order-of-council.md) *(as originally made)*
-- [The General Dental Council (Overseas Registration Examination Regulations) Order of Council 2007](../uk-parliament/regulations/2007/1500-1999/1884-the-general-dental-council-overseas-registration-examination-regulations-order-o.md) *(changes pending)*
 - [The General Medical Council (Constitution) (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/616-the-general-medical-council-constitution-amendment-order-2007.md) *(changes pending)*
 - [The General Medical Council (Fitness to Practise) (Amendments in Relation to Undertakings) Rules Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3168-the-general-medical-council-fitness-to-practise-amendments-in-relation-to-undert.md) *(as originally made)*
 - [The Health Professions Council (Registration and Fees) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/1000-1499/1280-the-health-professions-council-registration-and-fees-amendment-rules-order-of-co.md) *(as originally made)*

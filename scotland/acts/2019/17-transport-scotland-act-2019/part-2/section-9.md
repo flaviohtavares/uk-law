@@ -3,7 +3,7 @@ title: Transport (Scotland) Act 2019, section 9
 act: Transport (Scotland) Act 2019
 section: '9'
 status: revised
-text_date: '2024-12-26'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2019/17/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Transport (Scotland) Act 2019, section 9
 
-> Text as at 2024-12-26.
+> Text as at 2026-11-27.
 >
 > Extent: Scotland.
 

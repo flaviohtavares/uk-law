@@ -2,8 +2,8 @@
 title: Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 109
 act: Victims, Witnesses, and Justice Reform (Scotland) Act 2025
 section: '109'
-status: not-yet-in-force
-text_date: '2026-11-16'
+status: revised-with-pending-changes
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2025/12/section/109
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 109
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2025/12
 >
 > Extent: Scotland.
 
-## 109. Offences relating to protective orders made outwith Scotland[^c-489b0d471df1ae56c44b1717f04e6bc6]
+## 109. Offences relating to protective orders made outwith Scotland[^c-489b0d471df1ae56c44b1717f04e6bc6][^c-46a01aa4ca41fa637a11484e14f3a90e]
 
 *Extent: S*
-
-**Not yet in force.**
 
 (1) A person commits an offence if the person knowingly and without reasonable excuse—
 
@@ -63,3 +61,5 @@ summary: ''
 ## Annotations
 
 [^c-489b0d471df1ae56c44b1717f04e6bc6]: Commencement: S. 109 not in force at Royal Assent, see [s. 116(2)](https://www.legislation.gov.uk/asp/2025/12/section/116/2)
+
+[^c-46a01aa4ca41fa637a11484e14f3a90e]: Commencement: [S. 109](https://www.legislation.gov.uk/asp/2025/12/section/109) in force at 1.12.2026 by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)

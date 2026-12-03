@@ -3,14 +3,14 @@ title: The Value Added Tax Regulations 1995
 id: uksi/1995/2518
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised
+status: revised-with-pending-changes
 made_date: '1995-09-27'
 text_date: '2026-07-29'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1995/2518
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1995/2518/data.pdf
-pending_changes: 0
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Value Added Tax Regulations 1995
 
-> Text as at 2026-07-29.
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-07-29. See https://www.legislation.gov.uk/changes/affected/uksi/1995/2518
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -528,16 +528,16 @@ The Commissioners of Customs and Excise, in exercise of the powers conferred on 
 ### PART 20A — Repayments to EU traders incurring VAT on goods in Northern Ireland[^c-83f98c4be49b4d8b9c8a00f5e4980abb]
 
 - [Section 184A — Application of this Part](part-20a/section-184a.md)
-- [Section u376 — Application of this Part](part-20a/section-u376.md)
-- [Section u377 — Application of this Part](part-20a/section-u377.md)
+- [Section 184B](part-20a/section-184b.md)
+- [Section 184C](part-20a/section-184c.md)
 - [Section 184D](part-20a/section-184d.md)
-- [Section u379 — Application of this Part](part-20a/section-u379.md)
-- [Section u380 — Application of this Part](part-20a/section-u380.md)
-- [Section u381 — Application of this Part](part-20a/section-u381.md)
-- [Section u382 — Application of this Part](part-20a/section-u382.md)
-- [Section u383 — Application of this Part](part-20a/section-u383.md)
-- [Section u384 — Application of this Part](part-20a/section-u384.md)
-- [Section u385 — Application of this Part](part-20a/section-u385.md)
+- [Section 184E](part-20a/section-184e.md)
+- [Section 184F](part-20a/section-184f.md)
+- [Section 184G](part-20a/section-184g.md)
+- [Section 184H](part-20a/section-184h.md)
+- [Section 184I](part-20a/section-184i.md)
+- [Section 184J](part-20a/section-184j.md)
+- [Section 184K](part-20a/section-184k.md)
 - [Section 184KA](part-20a/section-184ka.md)
 - [Section 184KB](part-20a/section-184kb.md)
 

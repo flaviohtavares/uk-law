@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND PERSONAL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 182 regulations on this topic made under it
+- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 181 regulations on this topic made under it
 - [Superannuation (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1073-superannuation-northern-ireland-order-1972.md) *(changes pending)* — 51 regulations on this topic made under it
 - [The Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003](../northern-ireland/orders-in-council/2003/431-the-health-and-personal-social-services-quality-improvement-and-regulation-north.md) *(changes pending)* — 37 regulations on this topic made under it
 - [The Health and Personal Social Services (Northern Ireland) Order 1991](../northern-ireland/orders-in-council/1991/194-the-health-and-personal-social-services-northern-ireland-order-1991.md) *(changes pending)* — 32 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-401 in force.
+400 in force.
 
 **2026**
 
@@ -500,7 +500,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Health and Personal Social Services (Disciplinary Procedures) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/137-health-and-personal-social-services-disciplinary-procedures-regulations-northern.md) *(changes pending)*
 - [Optical Charges and Payments (Amendment No. 2) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/424-optical-charges-and-payments-amendment-no-2-regulations-northern-ireland-1996.md) *(as originally made)*
 - [Optical Charges and Payments (Amendment No. 3) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/484-optical-charges-and-payments-amendment-no-3-regulations-northern-ireland-1996.md) *(as originally made)*
-- [Optical Charges and Payments (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/124-optical-charges-and-payments-amendment-regulations-northern-ireland-1996.md) *(changes pending)*
 - [The Foyle Health and Social Services Trust (Establishment) (Amendment) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/117-the-foyle-health-and-social-services-trust-establishment-amendment-order-norther.md) *(as originally made)*
 - [The Health and Personal Social Services (Assessment of Resources) (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/83-the-health-and-personal-social-services-assessment-of-resources-amendment-regula.md) *(as originally made)*
 - [The Health and Personal Social Services (Fund-holding Practices) Amendment Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/131-the-health-and-personal-social-services-fund-holding-practices-amendment-regulat.md) *(as originally made)*

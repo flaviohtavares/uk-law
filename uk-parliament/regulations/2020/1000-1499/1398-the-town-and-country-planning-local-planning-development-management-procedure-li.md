@@ -3,16 +3,16 @@ title: The Town and Country Planning (Local Planning, Development Management Pro
 id: uksi/2020/1398
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2020-12-01'
-text_date: null
-extent: null
+text_date: '2020-12-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2020/1398
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2020/1398/pdfs/uksiem_20201398_en.pdf
 - http://www.legislation.gov.uk/uksi/2020/1398/pdfs/uksi_20201398_en.pdf
-- http://www.legislation.gov.uk/uksi/2020/1398/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2020/1398/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Town and Country Planning (Local Planning, Development Management Procedure, Listed Buildings etc.) (England) (Coronavirus) (Amendment) Regulations 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2020-12-24. See https://www.legislation.gov.uk/changes/affected/uksi/2020/1398
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2020 No. 1398
 
@@ -46,7 +50,7 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 
 ## PART 1 — Introduction
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-e18ce3be48dcecbdeeb73973cf55b293]
 
 (1) These Regulations may be cited as the Town and Country Planning (Local Planning, Development Management Procedure, Listed Buildings etc.) (England) (Coronavirus) (Amendment) Regulations 2020.
 
@@ -54,11 +58,11 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 
 ## PART 2 — Amendments relating to local planning and spatial development strategies
 
-### 2. Amendment to the Town and Country Planning (London Spatial Development Strategy) Regulations 2000
+### 2. Amendment to the Town and Country Planning (London Spatial Development Strategy) Regulations 2000[^c-f6949af862b41befbb63d233d4285164]
 
 In regulation 14(2) of the Town and Country Planning (London Spatial Development Strategy) Regulations 2000[^f00007] (definition of “the relevant period”), for “31st December 2020” substitute “31st December 2021”.
 
-### 3. Amendments to the Town and Country Planning (Local Planning) (England) Regulations 2012
+### 3. Amendments to the Town and Country Planning (Local Planning) (England) Regulations 2012[^c-73167905d1b4c67c4cc88b928da46a45]
 
 (1) The Town and Country Planning (Local Planning) (England) Regulations 2012[^f00008] are amended as follows.
 
@@ -66,13 +70,13 @@ In regulation 14(2) of the Town and Country Planning (London Spatial Development
 
 (3) In Schedule 2, in paragraph 1(2) (definition of “the relevant authority”), for “or (c)” substitute “, (c) or (d)”.
 
-### 4. Amendment to the Combined Authorities (Spatial Development Strategy) Regulations 2018
+### 4. Amendment to the Combined Authorities (Spatial Development Strategy) Regulations 2018[^c-f2494b5a94bb624d5138717446b6cf6a]
 
 In regulation 13(2) of the Combined Authorities (Spatial Development Strategy) Regulations 2018[^f00009] (definition of “the relevant period”), for “31st December 2020” substitute “31st December 2021”.
 
 ## PART 3 — Amendments to the Town and Country Planning (Development Management Procedure, Listed Buildings and Environmental Impact Assessment) (England) (Coronavirus) (Amendment) Regulations 2020
 
-### 5. Amendment to the Town and Country Planning (Development Management Procedure, Listed Buildings and Environmental Impact Assessment) (England) (Coronavirus) (Amendment) Regulations 2020
+### 5. Amendment to the Town and Country Planning (Development Management Procedure, Listed Buildings and Environmental Impact Assessment) (England) (Coronavirus) (Amendment) Regulations 2020[^c-72e213809fd2c6f7f818bfa37a16a0a1]
 
 For Part 5 of the Town and Country Planning (Development Management Procedure, Listed Buildings and Environmental Impact Assessment) (England) (Coronavirus) (Amendment) Regulations 2020[^f00010] (expiry), substitute—
 
@@ -150,17 +154,17 @@ For Part 5 of the Town and Country Planning (Development Management Procedure, L
 
 ## PART 4 — Amendments to the Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
-### 6. Amendments to the Town and Country Planning (Environmental Impact Assessment) Regulations 2017
+### 6. Amendments to the Town and Country Planning (Environmental Impact Assessment) Regulations 2017[^c-1383fab0c98ec3ab63319f160c3a3717]
 
 The Town and Country Planning (Environmental Impact Assessment) Regulations 2017[^f00011] are amended in accordance with regulations 7 to 12.
 
-**7.** In regulation 2(1), after the definition of “the consultation bodies” insert—
+**7.**[^c-24dd896a248cbeb5dec522878601af45] In regulation 2(1), after the definition of “the consultation bodies” insert—
 
 > - “coronavirus” means severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2);
 
 .
 
-**8.** In regulation 19 (procedure where an environmental statement is submitted to a local planning authority), after paragraph (6) insert—
+**8.**[^c-65b4bdf552f95bd37cb839c4ff024e06] In regulation 19 (procedure where an environmental statement is submitted to a local planning authority), after paragraph (6) insert—
 
 > (7) For the purpose of this regulation references (however expressed) to—
 >
@@ -169,7 +173,7 @@ The Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
 .
 
-**9.** After regulation 19, insert—
+**9.**[^c-c58f601c54991d51b2093602e7737d21] After regulation 19, insert—
 
 > **19A. Exceptions to requirements in relation to publication of notice, inspection of copies and availability of copies for the period from 24th December 2020 to 31st December 2021**
 >
@@ -210,7 +214,7 @@ The Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
 .
 
-**10.** In regulation 20, after paragraph (10) insert—
+**10.**[^c-a40100355d90c172c6f7fb4225593888] In regulation 20, after paragraph (10) insert—
 
 > (11) Paragraph (12) applies if—
 >
@@ -265,7 +269,7 @@ The Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
 .
 
-**11.** After regulation 23, insert—
+**11.**[^c-4bb05d89363b3c9844db1d5a6f0684c0] After regulation 23, insert—
 
 > **23A. Exception to requirement to ensure availability of copies of environmental statements**
 >
@@ -293,7 +297,7 @@ The Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
 .
 
-**12.** (1) In regulation 25 (further information and evidence respecting environmental statements), in paragraph (2), at the beginning insert “Subject to regulations 25A and 25B,”.
+**12.**[^c-5863bd89fa664580e8f66fd6aedb0a10] (1) In regulation 25 (further information and evidence respecting environmental statements), in paragraph (2), at the beginning insert “Subject to regulations 25A and 25B,”.
 
 (2) After regulation 25, insert—
 
@@ -395,26 +399,26 @@ The Town and Country Planning (Environmental Impact Assessment) Regulations 2017
 
 .
 
-### 13. Expiry and savings
+### 13. Expiry and savings[^c-03863c0c4f2e59aefc4b424340cc2688]
 
 Regulations 7, 8, 9, 11 and 12 expire at the end of 31st December 2021, except as provided for in regulation 15, 17, 18 and 19.
 
-**14.** Regulation 10 expires at the end of 30th June 2021 except as provided for in regulation 16.
+**14.**[^c-d77d10d4ccce2f122600386416e063d5] Regulation 10 expires at the end of 30th June 2021 except as provided for in regulation 16.
 
-**15.** Where, in relation to an application to which regulation 19 of the 2017 Regulations applies, a relevant planning authority has sent a notice under regulation 19A(2) of those Regulations before the end of 31st December 2021, regulation 9 of these Regulations continues to have effect in relation to that notice as if it had not expired.
+**15.**[^c-a98525feb212ad067c61976606229b69] Where, in relation to an application to which regulation 19 of the 2017 Regulations applies, a relevant planning authority has sent a notice under regulation 19A(2) of those Regulations before the end of 31st December 2021, regulation 9 of these Regulations continues to have effect in relation to that notice as if it had not expired.
 
-**16.** Where an applicant for planning permission or a subsequent application has commenced the publicity of an environmental statement to be submitted after the application under regulation 20(12) of the 2017 Regulations before the end of 30th June 2021, regulation 10 of these Regulations continues to have effect in relation to that environmental statement as if it had not expired.
+**16.**[^c-66d8cd0c2e5854a2a5d20f498b2b1727] Where an applicant for planning permission or a subsequent application has commenced the publicity of an environmental statement to be submitted after the application under regulation 20(12) of the 2017 Regulations before the end of 30th June 2021, regulation 10 of these Regulations continues to have effect in relation to that environmental statement as if it had not expired.
 
-**17.** Where an applicant for planning permission or a subsequent application has commenced the publicity of an environmental statement to be submitted after the application under regulations 20(2) or 23A of the 2017 Regulations before the end of 31st December 2021, regulation 11 of these Regulations continues to have effect in relation to that environmental statement as if it had not expired.
+**17.**[^c-2104d75374c3b3c303b57327a73e3d80] Where an applicant for planning permission or a subsequent application has commenced the publicity of an environmental statement to be submitted after the application under regulations 20(2) or 23A of the 2017 Regulations before the end of 31st December 2021, regulation 11 of these Regulations continues to have effect in relation to that environmental statement as if it had not expired.
 
-**18.** Where the recipient of information has commenced publicity of that information under regulation 25A(2) of the 2017 Regulations before the end of 30th June 2021, regulation 25A of the 2017 Regulations continues to have effect in relation to that information as if the period specified in regulation 25A(1) of those Regulations ended instead on the last day of the period mentioned in regulation 25A(2)(g) of those Regulations.
+**18.**[^c-d95f798bb477e8747ae3a9ce390b107d] Where the recipient of information has commenced publicity of that information under regulation 25A(2) of the 2017 Regulations before the end of 30th June 2021, regulation 25A of the 2017 Regulations continues to have effect in relation to that information as if the period specified in regulation 25A(1) of those Regulations ended instead on the last day of the period mentioned in regulation 25A(2)(g) of those Regulations.
 
-**19.** Where the recipient of information has commenced publicity of that information under regulation 25(3) of the 2017 Regulations before the end of 31st December 2021—
+**19.**[^c-8d7e4715e09f928fc46aa926b2e36e09] Where the recipient of information has commenced publicity of that information under regulation 25(3) of the 2017 Regulations before the end of 31st December 2021—
 
 - (a) a notice which does not contain an address under regulation 25(3)(g) or (i) remains valid notwithstanding the expiry of regulation 25B of the 2017 Regulations; and
 - (b) the applicant or appellant who provided the information is discharged from the obligation in regulation 25(8)(a) of the 2017 Regulations in relation to that information.
 
-**20.** In regulations 15 to 19 “the 2017 Regulations” means the Town and Country Planning (Environmental Impact Assessment) Regulations 2017.
+**20.**[^c-0e3d19e3a8f9bf5baffc3bcc93fc5a48] In regulations 15 to 19 “the 2017 Regulations” means the Town and Country Planning (Environmental Impact Assessment) Regulations 2017.
 
 Signed by authority of the Secretary of State for Housing, Communities and Local Government
 
@@ -484,12 +488,52 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^f00006]: Footnote: [2004 c. 5](https://www.legislation.gov.uk/ukpga/2004/5); section 36 was amended by section 11(1) to (3) of the Neighbourhood Planning Act [2017 (c. 20)](https://www.legislation.gov.uk/ukpga/2017/20).
 
+[^c-e18ce3be48dcecbdeeb73973cf55b293]: Commencement: Reg. 1 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-f6949af862b41befbb63d233d4285164]: Commencement: Reg. 2 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
 [^f00007]: Footnote: [S.I. 2000/1491](https://www.legislation.gov.uk/uksi/2000/1491), amended by [S.I. 2020/765](https://www.legislation.gov.uk/uksi/2020/765); there are other amending instruments but none are relevant.
+
+[^c-73167905d1b4c67c4cc88b928da46a45]: Commencement: Reg. 3 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
 
 [^f00008]: Footnote: [S.I. 2012/767](https://www.legislation.gov.uk/uksi/2012/767), relevant amending instruments are [S.I. 2016/871](https://www.legislation.gov.uk/uksi/2016/871), [S.I. 2017/1244](https://www.legislation.gov.uk/uksi/2017/1244) and [S.I. 2020/731](https://www.legislation.gov.uk/uksi/2020/731).
 
+[^c-f2494b5a94bb624d5138717446b6cf6a]: Commencement: Reg. 4 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
 [^f00009]: Footnote: [S.I. 2018/827](https://www.legislation.gov.uk/uksi/2018/827), amended by [S.I. 2020/765](https://www.legislation.gov.uk/uksi/2020/765); there are other amending instruments but none are relevant.
+
+[^c-72e213809fd2c6f7f818bfa37a16a0a1]: Commencement: Reg. 5 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
 
 [^f00010]: Footnote: [S.I.2020/505](https://www.legislation.gov.uk/uksi/2020/505).
 
+[^c-1383fab0c98ec3ab63319f160c3a3717]: Commencement: Reg. 6 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
 [^f00011]: Footnote: [S.I. 2017/571](https://www.legislation.gov.uk/uksi/2017/571).
+
+[^c-24dd896a248cbeb5dec522878601af45]: Commencement: Reg. 7 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-65b4bdf552f95bd37cb839c4ff024e06]: Commencement: Reg. 8 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-c58f601c54991d51b2093602e7737d21]: Commencement: Reg. 9 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-a40100355d90c172c6f7fb4225593888]: Commencement: Reg. 10 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-4bb05d89363b3c9844db1d5a6f0684c0]: Commencement: Reg. 11 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-5863bd89fa664580e8f66fd6aedb0a10]: Commencement: Reg. 12 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-03863c0c4f2e59aefc4b424340cc2688]: Commencement: Reg. 13 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-d77d10d4ccce2f122600386416e063d5]: Commencement: Reg. 14 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-a98525feb212ad067c61976606229b69]: Commencement: Reg. 15 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-66d8cd0c2e5854a2a5d20f498b2b1727]: Commencement: Reg. 16 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-2104d75374c3b3c303b57327a73e3d80]: Commencement: Reg. 17 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-d95f798bb477e8747ae3a9ce390b107d]: Commencement: Reg. 18 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-8d7e4715e09f928fc46aa926b2e36e09]: Commencement: Reg. 19 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)
+
+[^c-0e3d19e3a8f9bf5baffc3bcc93fc5a48]: Commencement: Reg. 20 in force at 24.12.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2)

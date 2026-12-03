@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2005-04-07'
-text_date: '2025-07-22'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2005/19
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2005/19/pdfs/ukpgaen_20050019_en.pdf
 - http://www.legislation.gov.uk/ukpga/2005/19/pdfs/ukpga_20050019_en.pdf
 - http://www.legislation.gov.uk/ukpga/2005/19/data.pdf
-pending_changes: 6
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Gambling Act 2005
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2025-07-22. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -302,6 +302,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 #### Licensing authorities' functions
 
 - [Section 153 — Principles to be applied](part-8/section-153.md)
+- [Section 153A — Gambling impact assessments](part-8/section-153a.md)
 - [Section 154 — Delegation of licensing authority functions: England and Wales](part-8/section-154.md)
 - [Section 155 — Delegation of functions under Part 8: Scotland](part-8/section-155.md)
 - [Section 156 — Register](part-8/section-156.md)
@@ -323,6 +324,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 - [Section 163 — Determination of application](part-8/section-163.md)
 - [Section 164 — Grant of application](part-8/section-164.md)
 - [Section 165 — Rejection of application](part-8/section-165.md)
+- [Section 165A — Rejection of application: gambling impact assessment](part-8/section-165a.md)
 - [Section 166 — Resolution not to issue casino licences](part-8/section-166.md)
 
 #### Conditions

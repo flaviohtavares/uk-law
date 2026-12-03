@@ -2,7 +2,7 @@
 title: The Value Added Tax Regulations 1995, section 41
 act: The Value Added Tax Regulations 1995
 section: '41'
-status: revised
+status: revised-with-pending-changes
 text_date: '2026-07-29'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1995/2518/section/41
@@ -12,7 +12,7 @@ summary: ''
 
 # The Value Added Tax Regulations 1995, section 41
 
-> Text as at 2026-07-29.
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-07-29. See https://www.legislation.gov.uk/changes/affected/uksi/1995/2518
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

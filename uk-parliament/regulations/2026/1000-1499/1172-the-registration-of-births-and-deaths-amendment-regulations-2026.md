@@ -86,7 +86,7 @@ In regulation 5(a) (signature by mark or in foreign characters)[^f00009] omit �
 - (a) for “write”, substitute “enter”;
 - (b) after “original” insert “, as applicable,”.
 
-(3) In paragraph (3), substitute—
+(3) For paragraph (3), substitute—
 
 > - (3) Where a birth or death is re-registered on the authority of the Registrar General—
 > - (a) the registrar making the new entry, and
@@ -334,7 +334,7 @@ In regulation 35(1) (registration on coroner’s notification where no inquest i
 - (a) for “write”, substitute “enter”;
 - (b) after “the words”, insert “, as applicable”;
 
-(6) In paragraph (d) substitute “if the previous entry is in a still-birth register kept by the Registrar General, he shall provide the details of the new entry together with particulars of the previous entry to the Registrar General.”.
+(6) For paragraph (d) substitute “if the previous entry is in a still-birth register kept by the Registrar General, he shall provide the details of the new entry together with particulars of the previous entry to the Registrar General.”.
 
 ## 32. Amendment to regulation 42
 
@@ -346,7 +346,7 @@ In regulation 35(1) (registration on coroner’s notification where no inquest i
 
 (4) In paragraph (7)—
 
-- (a) in sub-paragraph (a), substitute “enter the informant’s name and surname in space 8”;
+- (a) for sub-paragraph (a), substitute “enter the informant’s name and surname in space 8”;
 - (b) in sub-paragraph (c), for “sign the entry”, substitute “enter his name and surname”.
 
 ## 33. Amendment to regulation 42A
@@ -599,7 +599,7 @@ Omit regulation 70 (draft of particulars to be sent to the Registrar General)[^f
 
 ## 51. Amendment to regulation 70A
 
-In regulation 70A (transmission of draft particulars)[^f00043] substitute “The draft particulars referred to in regulations 3 and 69 may be transmitted electronically.”.
+For regulation 70A (transmission of draft particulars)[^f00043] substitute “The draft particulars referred to in regulations 3 and 69 may be transmitted electronically.”.
 
 ## 52. Omission to regulation 71
 
@@ -708,7 +708,7 @@ In regulation 8A(1) of the Welsh Language Regulations (short certificate of deat
 - (a) for Form 1, substitute Form 1 as set out in Schedule 2 to these Regulations;
 - (b) for Form 2, substitute Form 2 as set out in that Schedule;
 - (c) after Form 2, insert Forms 2A and 2B as set out in that Schedule;
-- (d) for Form 6A, substitute Form 6 as set out in that Schedule;
+- (d) for Form 6A, substitute Form 6A as set out in that Schedule;
 - (e) for Form 6B, substitute Form 6B as set out in that Schedule;
 - (f) for Form 7, substitute Form 7 as set out in that Schedule;
 - (g) for Form 9, substitute Form 9 as set out in that Schedule;

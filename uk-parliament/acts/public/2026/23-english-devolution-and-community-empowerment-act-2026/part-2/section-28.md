@@ -3,7 +3,7 @@ title: English Devolution and Community Empowerment Act 2026, section 28
 act: English Devolution and Community Empowerment Act 2026
 section: '28'
 status: revised
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, section 28
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 

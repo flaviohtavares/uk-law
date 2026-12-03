@@ -3,17 +3,17 @@ title: The Requirement to Assist with Certain Plan Making (Prescribed Public Bod
 id: uksi/2026/188
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-03-03'
-text_date: null
-extent: null
+text_date: '2026-03-25'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/188
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/188/pdfs/uksiem_20260188_en_002.pdf
 - http://www.legislation.gov.uk/uksi/2026/188/pdfs/uksiem_20260188_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/188/pdfs/uksi_20260188_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/188/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/188/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -21,7 +21,11 @@ summary: ''
 
 # The Requirement to Assist with Certain Plan Making (Prescribed Public Bodies) (England) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-03-25. See https://www.legislation.gov.uk/changes/affected/uksi/2026/188
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2026 No. 188
 
@@ -45,7 +49,7 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by section 39A(6) of the Planning and Compulsory Purchase Act 2004[^f00001].
 
-## 1. Citation, commencement, extent and application
+## 1. Citation, commencement, extent and application[^c-8301323434c76121c4b5d19eb1d4502e]
 
 (1) These Regulations may be cited as the Requirement to Assist with Certain Plan Making (Prescribed Public Bodies) (England) Regulations 2026.
 
@@ -53,7 +57,7 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 
 (3) These Regulations extend to England and Wales and apply in relation to England only.
 
-## 2. Prescribed public bodies
+## 2. Prescribed public bodies[^c-5322893639bd7f90925cb07c13a23550]
 
 (1) The public bodies prescribed for the purposes of section 39A of the Planning and Compulsory Purchase Act 2004 are—
 
@@ -146,6 +150,10 @@ A Regulatory Impact Assessment under the Better Regulation Framework has not bee
 ## Annotations
 
 [^f00001]: Footnote: [2004 c. 5](https://www.legislation.gov.uk/ukpga/2004/5). Section 39A was inserted by section 100 of the Levelling-up and Regeneration Act [2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55). Section 122(1) of the Planning and Compulsory Purchase Act [2004 (c. 5)](https://www.legislation.gov.uk/ukpga/2004/5) provides that a power to prescribe is a power to prescribe by regulations, exercisable by the Secretary of State in relation to England or the Welsh Ministers in relation to Wales.
+
+[^c-8301323434c76121c4b5d19eb1d4502e]: Commencement: Reg. 1 in force at 25.3.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/188/regulation/1/2)
+
+[^c-5322893639bd7f90925cb07c13a23550]: Commencement: Reg. 2 in force at 25.3.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/188/regulation/1/2)
 
 [^f00002]: Footnote: Active Travel England is an executive agency of the Department for Transport.
 

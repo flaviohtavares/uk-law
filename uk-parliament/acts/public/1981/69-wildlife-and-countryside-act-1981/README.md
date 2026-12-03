@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1981/69
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1981/69/pdfs/ukpga_19810069_en.pdf
 - http://www.legislation.gov.uk/ukpga/1981/69/data.pdf
-pending_changes: 48
+pending_changes: 51
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Wildlife and Countryside Act 1981
 
-> **Warning: changes not yet applied to this text (48).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/69
+> **Warning: changes not yet applied to this text (51).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/69
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

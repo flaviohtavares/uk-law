@@ -4,7 +4,7 @@ Laws in force under the legislation.gov.uk subject heading **HARBOURS, DOCKS, ET
 
 ## Regulations
 
-3 in force.
+2 in force.
 
 **2018**
 
@@ -13,9 +13,5 @@ Laws in force under the legislation.gov.uk subject heading **HARBOURS, DOCKS, ET
 **1997**
 
 - [The Ports (Levy on Disposals of Land, etc.) Order (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/12-the-ports-levy-on-disposals-of-land-etc-order-northern-ireland-1997.md) *(changes pending)*
-
-**1996**
-
-- [The Harbour Works (Assessment of Environmental Effects) (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/369-the-harbour-works-assessment-of-environmental-effects-amendment-regulations-nort.md) *(changes pending)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

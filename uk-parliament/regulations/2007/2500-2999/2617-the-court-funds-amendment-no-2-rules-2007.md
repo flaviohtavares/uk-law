@@ -3,15 +3,15 @@ title: The Court Funds (Amendment No 2) Rules 2007
 id: uksi/2007/2617
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-07'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2617
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2617/pdfs/uksiem_20072617_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2617/pdfs/uksi_20072617_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2617/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2617/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Court Funds (Amendment No 2) Rules 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2617
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2617
 
@@ -44,13 +48,13 @@ Coming into force
 
 The Lord Chancellor, in exercise of the powers conferred on him by section 38(7) of the Administration of Justice Act 1982[^f00001], and with the concurrence of the Treasury, makes the following Rules:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-d46339121395a109186776c6a52f85c3]
 
 These Rules may be cited as the Court Funds (Amendment No 2) Rules 2007 and come into force on 1st October 2007.
 
-**2.** In these Rules, a reference to a rule by number alone means the rule so numbered in the Court Funds Rules 1987[^f00002].
+**2.**[^c-2021d8778250399fb155b56072a1d010] In these Rules, a reference to a rule by number alone means the rule so numbered in the Court Funds Rules 1987[^f00002].
 
-## 3. Amendments to the Court Funds Rules 1987
+## 3. Amendments to the Court Funds Rules 1987[^c-86551cebb5a9fbb21a0c65298696f821]
 
 Rule 2(2) is amended as follows—
 
@@ -87,7 +91,7 @@ Rule 2(2) is amended as follows—
 
   .
 
-**4.** Before rule 2(3), insert—
+**4.**[^c-6184aa26af099b4c65521435d97faafe] Before rule 2(3), insert—
 
 > (2A) Where two or more deputies are appointed in relation to a person who lacks capacity, in these Rules—
 >
@@ -98,7 +102,7 @@ Rule 2(2) is amended as follows—
 >
 >   a deputy includes a power, where more than one deputy has been appointed, to refuse to do so on the grounds that while the terms of appointment require the deputies to act jointly, the direction or request was not jointly made.
 
-**5.** Rule 6 is amended as follows—
+**5.**[^c-edaeca5df7612c365730878e1f7acba4] Rule 6 is amended as follows—
 
 - (a) at the end of the heading, add “or other authority to lodge”;
 - (b) at the beginning of paragraph (1), add “Subject to paragraph (1A),”;
@@ -116,9 +120,9 @@ Rule 2(2) is amended as follows—
 
   .
 
-**6.** Omit rule 9.
+**6.**[^c-9e596bbb5476c38139ca52db9be1bd63] Omit rule 9.
 
-**7.** Rule 14 is amended as follows—
+**7.**[^c-b8fea7fe9f1ddfdf81407e72fdcffbe5] Rule 14 is amended as follows—
 
 - (a) at the end of the heading, add “or other authority to lodge”;
 - (b) in paragraph (1)(i), omit “in the Court of Protection and”; and
@@ -133,9 +137,9 @@ Rule 2(2) is amended as follows—
 
   .
 
-**8.** In rule 28(1), for the words “Courts Fund” substitute “Court Funds”.
+**8.**[^c-db215ae125402aaaab51c6c7a09202e4] In rule 28(1), for the words “Courts Fund” substitute “Court Funds”.
 
-**9.** Rule 34 is amended as follows—
+**9.**[^c-05b41e75ac36fbfad9c44225beb334ea] Rule 34 is amended as follows—
 
 - (a) in paragraph (1), for the words “paragraph (3)”, substitute “paragraph (5)”;
 - (b) in paragraph (2), omit the words “by him”; and
@@ -169,7 +173,7 @@ Rule 2(2) is amended as follows—
 
   .
 
-**10.** Rule 40 is amended as follows—
+**10.**[^c-80ae89db72ab10ebce1bf4490b79614f] Rule 40 is amended as follows—
 
 - (a) for paragraph (2), substitute–
 
@@ -214,16 +218,16 @@ Rule 2(2) is amended as follows—
   ; and
 - (d) in paragraph (9)(ii), after the words “Bankers’ Automated Clearing System”, insert “or international money transfer”.
 
-**11.** In rule 41, for the words “Receiver under Part VII of the Mental Health Act 1983” substitute “deputy”.
+**11.**[^c-b9d8bd109f989cef979a2b9f0328ab4f] In rule 41, for the words “Receiver under Part VII of the Mental Health Act 1983” substitute “deputy”.
 
-**12.** For rule 42, substitute—
+**12.**[^c-52dc6cb3981caa083308c22547cc39a6] For rule 42, substitute—
 
 > **42.** Where a person who lacks capacity is entitled to a fund in court (other than pursuant to an order made under Part VII of the Mental Health Act 1983 as that Act was in force immediately prior to 1st October 2007, or under Part I of the 2005 Act) the Accountant General shall, on receipt of a direction from the Court of Protection, either—
 >
 > - (a) pay the money to the person’s deputy; or
 > - (b) carry it over to such account as that court may direct.
 
-**13.** After rule 43(3), insert—
+**13.**[^c-481986aeb1201d3c6390c0bad142368e] After rule 43(3), insert—
 
 > **43A. Payment of funeral expenses out of funds in court**
 >
@@ -269,7 +273,7 @@ Rule 2(2) is amended as follows—
 
 .
 
-**14.** Rule 44 is amended as follows—
+**14.**[^c-71dbe81f09a8029fb9fe9ecc84767f6a] Rule 44 is amended as follows—
 
 - (a) in paragraph (2)(i), omit the word “or”;
 - (b) at the end of paragraph (2)(ii), insert the word “or”;
@@ -289,7 +293,7 @@ Rule 2(2) is amended as follows—
 - (f) in paragraph (2C), after the words “Bankers Automated Clearing System”, insert “or international money transfer”; and
 - (g) in paragraph (4)(iii), for the words “child or patient” substitute “person under a disability”.
 
-**15.** Rule 57 is amended as follows—
+**15.**[^c-c3a853b627fd9528a6a952c039ef672a] Rule 57 is amended as follows—
 
 - (a) in paragraph (1), omit the words “when ten years have elapsed since an account was opened for the fund”;
 - (b) in paragraph (2)(ii), omit the words “subject to paragraph (4),”; and
@@ -333,6 +337,36 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1982 c. 53](https://www.legislation.gov.uk/ukpga/1982/53).
 
+[^c-d46339121395a109186776c6a52f85c3]: Commencement: Rule 1 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-2021d8778250399fb155b56072a1d010]: Commencement: Rule 2 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
 [^f00002]: Footnote: [S.I. 1987/821](https://www.legislation.gov.uk/uksi/1987/821); relevant amending instruments are [S.I. 1988/817](https://www.legislation.gov.uk/uksi/1988/817), [1991/1227](https://www.legislation.gov.uk/uksi/1991/1227), [1997/177](https://www.legislation.gov.uk/uksi/1997/177), [2000/2918](https://www.legislation.gov.uk/uksi/2000/2918), [2001/703](https://www.legislation.gov.uk/uksi/2001/703), [2003/375](https://www.legislation.gov.uk/uksi/2003/375), [2003/720](https://www.legislation.gov.uk/uksi/2003/720) and [2007/729](https://www.legislation.gov.uk/uksi/2007/729).
 
+[^c-86551cebb5a9fbb21a0c65298696f821]: Commencement: Rule 3 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
 [^f00003]: Footnote: [1996 c. 17](https://www.legislation.gov.uk/ukpga/1996/17).
+
+[^c-6184aa26af099b4c65521435d97faafe]: Commencement: Rule 4 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-edaeca5df7612c365730878e1f7acba4]: Commencement: Rule 5 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-9e596bbb5476c38139ca52db9be1bd63]: Commencement: Rule 6 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-b8fea7fe9f1ddfdf81407e72fdcffbe5]: Commencement: Rule 7 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-db215ae125402aaaab51c6c7a09202e4]: Commencement: Rule 8 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-05b41e75ac36fbfad9c44225beb334ea]: Commencement: Rule 9 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-80ae89db72ab10ebce1bf4490b79614f]: Commencement: Rule 10 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-b9d8bd109f989cef979a2b9f0328ab4f]: Commencement: Rule 11 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-52dc6cb3981caa083308c22547cc39a6]: Commencement: Rule 12 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-481986aeb1201d3c6390c0bad142368e]: Commencement: Rule 13 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-71dbe81f09a8029fb9fe9ecc84767f6a]: Commencement: Rule 14 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)
+
+[^c-c3a853b627fd9528a6a952c039ef672a]: Commencement: Rule 15 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/2617/rule/1)

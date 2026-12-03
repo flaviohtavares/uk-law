@@ -66,7 +66,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2002**
 
 - [The Child Support (Temporary Compensation Payment Scheme) (Modification and Amendment) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/247-the-child-support-temporary-compensation-payment-scheme-modification-and-amendme.md) *(as originally made)*
-- [The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/189-the-social-security-and-child-support-decisions-and-appeals-miscellaneous-amendm.md) *(changes pending)*
+- [The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/189-the-social-security-and-child-support-decisions-and-appeals-miscellaneous-amendm.md)
 - [The Social Security and Child Support (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/164-the-social-security-and-child-support-miscellaneous-amendments-regulations-north.md)
 
 **2001**

@@ -3,7 +3,7 @@ title: English Devolution and Community Empowerment Act 2026, Schedule 35
 act: English Devolution and Community Empowerment Act 2026
 section: schedule-35
 status: revised
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/schedule/35
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,17 +12,17 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, Schedule 35
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
-## Schedule 35 — Local audit: registration bodies, registered providers and qualifications[^c-a4ca7905f84f96dddd2e0e377312f17f]
+## Schedule 35 — Local audit: registration bodies, registered providers and qualifications[^c-a4ca7905f84f96dddd2e0e377312f17f][^c-b8c826219b053491c999d4ad33e87ef8]
 
 *Extent: E+W*
 
 Section 90(2)
 
-[^c-a4ca7905f84f96dddd2e0e377312f17f]
+[^c-a4ca7905f84f96dddd2e0e377312f17f][^c-b8c826219b053491c999d4ad33e87ef8]
 
 In the Local Audit and Accountability Act 2014, after Schedule 1A (inserted by Schedule 34 to this Act) insert—
 
@@ -534,3 +534,5 @@ In the Local Audit and Accountability Act 2014, after Schedule 1A (inserted by S
 ## Annotations
 
 [^c-a4ca7905f84f96dddd2e0e377312f17f]: Commencement: Sch. 35 in force at Royal Assent for specified purposes, see [s. 108(1)(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1/6)
+
+[^c-b8c826219b053491c999d4ad33e87ef8]: Commencement: [Sch. 35](https://www.legislation.gov.uk/ukpga/2026/23/schedule/35) in force at 27.11.2026 in so far as not already in force by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(g)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/g) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

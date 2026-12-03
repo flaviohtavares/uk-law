@@ -6,13 +6,14 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Acts of the Northern Ireland Assembly (since 2000)
 
-213 in force.
+214 in force.
 
 **2026**
 
 - [Administrative and Financial Provisions Act (Northern Ireland) 2026](../northern-ireland/acts/2026/10-administrative-and-financial-provisions-act-northern-ireland-2026.md)
 - [Budget Act (Northern Ireland) 2026](../northern-ireland/acts/2026/3-budget-act-northern-ireland-2026.md)
 - [Deaths, Still-Births and Baby Loss Act (Northern Ireland) 2026](../northern-ireland/acts/2026/2-deaths-still-births-and-baby-loss-act-northern-ireland-2026.md)
+- [Dilapidation Act (Northern Ireland) 2026](../northern-ireland/acts/2026/11-dilapidation-act-northern-ireland-2026.md) *(as originally made)*
 - [Hospital Parking Charges Act (Northern Ireland) 2026](../northern-ireland/acts/2026/4-hospital-parking-charges-act-northern-ireland-2026.md)
 - [Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026](../northern-ireland/acts/2026/9-inquiry-mother-and-baby-institutions-magdalene-laundries-and-workhouses-and-redr.md)
 - [Insolvency (Amendment) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/6-insolvency-amendment-act-northern-ireland-2026/README.md)
@@ -1356,7 +1357,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Northern Ireland Statutory Rules
 
-7299 in force, by year:
+7290 in force, by year:
 
 | year | in force |
 |---|---|
@@ -1364,7 +1365,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2025](../northern-ireland/regulations/2025/) | 116 |
 | [2024](../northern-ireland/regulations/2024/) | 120 |
 | [2023](../northern-ireland/regulations/2023/) | 127 |
-| [2022](../northern-ireland/regulations/2022/) | 188 |
+| [2022](../northern-ireland/regulations/2022/) | 187 |
 | [2021](../northern-ireland/regulations/2021/) | 195 |
 | [2020](../northern-ireland/regulations/2020/) | 209 |
 | [2019](../northern-ireland/regulations/2019/) | 137 |
@@ -1387,10 +1388,10 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2002](../northern-ireland/regulations/2002/) | 220 |
 | [2001](../northern-ireland/regulations/2001/) | 212 |
 | [2000](../northern-ireland/regulations/2000/) | 179 |
-| [1999](../northern-ireland/regulations/1999/) | 232 |
+| [1999](../northern-ireland/regulations/1999/) | 229 |
 | [1998](../northern-ireland/regulations/1998/) | 192 |
 | [1997](../northern-ireland/regulations/1997/) | 324 |
-| [1996](../northern-ireland/regulations/1996/) | 445 |
+| [1996](../northern-ireland/regulations/1996/) | 440 |
 | [1995](../northern-ireland/regulations/1995/) | 44 |
 | [1994](../northern-ireland/regulations/1994/) | 37 |
 | [1993](../northern-ireland/regulations/1993/) | 40 |

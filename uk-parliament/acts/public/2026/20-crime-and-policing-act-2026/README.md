@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2026-04-29'
-text_date: '2026-11-26'
+text_date: '2026-11-30'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/20
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpgaen_20260020_en.pdf
 - http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpga_20260020_en.pdf
 - http://www.legislation.gov.uk/ukpga/2026/20/data.pdf
-pending_changes: 30
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Crime and Policing Act 2026
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
+> **Warning: changes not yet applied to this text (8).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -479,8 +479,6 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 #### Power to suspend IP addresses etc
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 - [Section 170 — Suspension of internet protocol addresses and internet domain names](part-11/section-170.md)
 

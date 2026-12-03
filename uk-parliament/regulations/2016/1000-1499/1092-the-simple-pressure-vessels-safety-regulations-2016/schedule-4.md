@@ -2,8 +2,8 @@
 title: The Simple Pressure Vessels (Safety) Regulations 2016, SCHEDULE 4
 act: The Simple Pressure Vessels (Safety) Regulations 2016
 section: schedule-4
-status: revised-with-pending-changes
-text_date: '2024-10-01'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1092/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Simple Pressure Vessels (Safety) Regulations 2016, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1092
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -26,8 +26,9 @@ Regulations 46(4) and 52(2)
 
 **1.**[^c-40d68362e64b5f2a3dd09e0877a1cc79] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; [^c-6909d83aaeb9274bd444697d3d2a5d8d]...
+- (b) the territory of a party to the CPTPP ; or[^c-257aabe1954f3e3bcf47bad94c898c8c]
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -314,6 +315,10 @@ A notified body must participate in the work of any notified body coordination g
 ## Annotations
 
 [^c-40d68362e64b5f2a3dd09e0877a1cc79]: Textual amendment: [Sch. 4 para. 1](https://www.legislation.gov.uk/uksi/2016/1092/schedule/4/paragraph/1) substituted (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 8](https://www.legislation.gov.uk/uksi/2024/504/regulation/8)
+
+[^c-6909d83aaeb9274bd444697d3d2a5d8d]: Textual amendment: Word in [Sch. 4 para. 1(1)](https://www.legislation.gov.uk/uksi/2016/1092/schedule/4/paragraph/1/1) omitted (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [4(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/4/a)
+
+[^c-257aabe1954f3e3bcf47bad94c898c8c]: Textual amendment: [Sch. 4 para. 1(1)(c)](https://www.legislation.gov.uk/uksi/2016/1092/schedule/4/paragraph/1/1/c) and word inserted (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [4(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/4/b)
 
 [^M_E_36e2592a-65e9-484b-b38f-a5dcd523ecc1]: Extent: This version of this provision extends to England and Wales and Scotland only; a separate version has been created for Northern Ireland only
 

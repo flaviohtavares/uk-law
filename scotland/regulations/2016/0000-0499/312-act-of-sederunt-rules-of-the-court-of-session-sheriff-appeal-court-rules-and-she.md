@@ -3,15 +3,15 @@ title: Act of Sederunt (Rules of the Court of Session, Sheriff Appeal Court Rule
 id: ssi/2016/312
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2016-10-06'
-text_date: '2016-10-06'
+text_date: '2016-11-30'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2016/312
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2016/312/pdfs/ssi_20160312_en.pdf
 - http://www.legislation.gov.uk/ssi/2016/312/data.pdf
-pending_changes: 10
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # Act of Sederunt (Rules of the Court of Session, Sheriff Appeal Court Rules and Sheriff Court Rules Amendment) (Bankruptcy (Scotland) Act 2016) 2016
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2016-10-06. See https://www.legislation.gov.uk/changes/affected/ssi/2016/312
+> Text as at 2016-11-30.
 >
 > Extent: Scotland.
 
 *Extent: S*
-
-**Not yet in force.**
 
 2016 No. 312
 
@@ -149,7 +147,10 @@ The Act of Sederunt (Sheriff Court Bankruptcy Rules) 2008[^f00015] is revoked.
 
 ## 8. Saving[^c-7bbd8026df32466f1e745fc66ae804ec]
 
-(1) In this paragraph “the 1985 Act” means the Bankruptcy (Scotland) Act 1985.
+(1)[^c-9b881c5e4d24bac81f12aa59961ed2a3] In this paragraph—
+
+- “the 1985 Act” means the Bankruptcy (Scotland) Act 1985;
+- “trust deed” has the meaning given by section 228(1) of the Bankruptcy (Scotland) Act 2016.
 
 (2) Paragraph 2(4) has no effect as regards—
 
@@ -159,7 +160,16 @@ The Act of Sederunt (Sheriff Court Bankruptcy Rules) 2008[^f00015] is revoked.
 
 (3) Paragraph 3(2) has no effect as regards a petition for sequestration under section 5 or 6 of the 1985 Act.
 
-(4) Paragraph 6 has no effect in relation to sequestrations as regards which the petition is presented, or the debtor application is made, before 30th November 2016.
+(4)[^c-3504d4c1f6e6e755ac627ea50fb320e9] Paragraph 6 has no effect in relation to—
+
+- (a) sequestrations as regards to which the petition is presented, or the debtor application is made before 30th November 2016; or
+- (b) the application of the provisions mentioned in subparagraph (5) to trust deeds executed before 30th November 2016.
+
+(5) The provisions are, in the schedule of the Act of Sederunt (Sheriff Court Bankruptcy Rules) 2008—
+
+- (a) rule 1(3), so far as relating to Forms 8 and 9 in appendix 1 of the schedule;
+- (b) rule 9(2) and (3); and
+- (c) Forms 8 and 9 in appendix 1 of the schedule.
 
 CJM SUTHERLAND
 
@@ -193,9 +203,9 @@ Paragraph 8 preserves the effect of existing rules for the purpose of proceeding
 
 [^f00003]: Footnote: [2014 asp 18](https://www.legislation.gov.uk/asp/2014/18).
 
-[^c-7475d5f1b3aa9ede0f89b6623ea7e373]: Commencement: Para. 1 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-7475d5f1b3aa9ede0f89b6623ea7e373]: Commencement: [Para. 1](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
-[^c-99bb97413a6282abc43928e503ac6307]: Commencement: Para. 2 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-99bb97413a6282abc43928e503ac6307]: Commencement: [Para. 2](https://www.legislation.gov.uk/ssi/2016/312/paragraph/2) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00004]: Footnote: The Rules of the Court of Session 1994 are in schedule 2 of the Act of Sederunt (Rules of the Court of Session 1994) 1994 ([S.I. 1994/1443](https://www.legislation.gov.uk/uksi/1994/1443), last amended by [S.S.I. 2016/242](https://www.legislation.gov.uk/ssi/2016/242)).
 
@@ -211,28 +221,32 @@ Paragraph 8 preserves the effect of existing rules for the purpose of proceeding
 
 [^f00010]: Footnote: Form 72.4 was inserted by [S.S.I. 2008/122](https://www.legislation.gov.uk/ssi/2008/122).
 
-[^c-d62617f808000f134cf998435a8424e7]: Commencement: Para. 3 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-d62617f808000f134cf998435a8424e7]: Commencement: [Para. 3](https://www.legislation.gov.uk/ssi/2016/312/paragraph/3) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00011]: Footnote: [S.I. 1991/145](https://www.legislation.gov.uk/uksi/1991/145).
 
-[^c-aeb62d757fc762d32144d132dd056d87]: Commencement: Para. 4 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-aeb62d757fc762d32144d132dd056d87]: Commencement: [Para. 4](https://www.legislation.gov.uk/ssi/2016/312/paragraph/4) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00012]: Footnote: [S.I. 1992/272](https://www.legislation.gov.uk/uksi/1992/272), last amended by [S.S.I. 2008/223](https://www.legislation.gov.uk/ssi/2008/223).
 
-[^c-bce593676acb55e6e19f175e5b47955e]: Commencement: Para. 5 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-bce593676acb55e6e19f175e5b47955e]: Commencement: [Para. 5](https://www.legislation.gov.uk/ssi/2016/312/paragraph/5) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00013]: Footnote: The Ordinary Cause Rules 1993 are in schedule 1 of the Sheriff Courts (Scotland) Act [1907 (c. 51)](https://www.legislation.gov.uk/ukpga/1907/51). Schedule 1 was last amended by [S.S.I. 2016/242](https://www.legislation.gov.uk/ssi/2016/242).
 
 [^f00014]: Footnote: Rule 27.8 was amended by [S.S.I. 2009/294](https://www.legislation.gov.uk/ssi/2009/294).
 
-[^c-a86050f04e57a9ac29e7f92cfb39f37b]: Commencement: Para. 6 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-a86050f04e57a9ac29e7f92cfb39f37b]: Commencement: [Para. 6](https://www.legislation.gov.uk/ssi/2016/312/paragraph/6) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00015]: Footnote: [S.S.I. 2008/119](https://www.legislation.gov.uk/ssi/2008/119), last amended by [S.S.I. 2015/419](https://www.legislation.gov.uk/ssi/2015/419).
 
-[^c-c33d7d49b66786a82c322053e394d518]: Commencement: Para. 7 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-c33d7d49b66786a82c322053e394d518]: Commencement: [Para. 7](https://www.legislation.gov.uk/ssi/2016/312/paragraph/7) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
 
 [^f00016]: Footnote: [S.S.I. 2015/356](https://www.legislation.gov.uk/ssi/2015/356), amended by [S.S.I. 2016/194](https://www.legislation.gov.uk/ssi/2016/194).
 
-[^c-7bbd8026df32466f1e745fc66ae804ec]: Commencement: Para. 8 in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+[^c-7bbd8026df32466f1e745fc66ae804ec]: Commencement: [Para. 8](https://www.legislation.gov.uk/ssi/2016/312/paragraph/8) in force at 30.11.2016, see [para. 1(2)](https://www.legislation.gov.uk/ssi/2016/312/paragraph/1/2)
+
+[^c-9b881c5e4d24bac81f12aa59961ed2a3]: Textual amendment: Para. 8(1) substituted (28.11.2016) by [Act of Sederunt (Sheriff Court Rules Amendment) (Miscellaneous) 2016 (S.S.I. 2016/367)](https://www.legislation.gov.uk/ssi/2016/367), [paras. 1(2)](https://www.legislation.gov.uk/ssi/2016/367/paragraph/1/2), [6(2)(a)](https://www.legislation.gov.uk/ssi/2016/367/paragraph/6/2/a)
 
 [^f00017]: Footnote: Section 28B was substituted by the Bankruptcy and Debt Advice (Scotland) Act [2011 (asp 11)](https://www.legislation.gov.uk/asp/2011/11), section 29.
+
+[^c-3504d4c1f6e6e755ac627ea50fb320e9]: Textual amendment: Para. 8(4)(5) substituted for para. 8(4) (28.11.2016) by [Act of Sederunt (Sheriff Court Rules Amendment) (Miscellaneous) 2016 (S.S.I. 2016/367)](https://www.legislation.gov.uk/ssi/2016/367), [paras. 1(2)](https://www.legislation.gov.uk/ssi/2016/367/paragraph/1/2), [6(2)(b)](https://www.legislation.gov.uk/ssi/2016/367/paragraph/6/2/b)

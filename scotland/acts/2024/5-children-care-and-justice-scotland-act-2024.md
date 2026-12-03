@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised
 made_date: '2024-06-04'
-text_date: '2026-03-30'
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2024/5
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Children (Care and Justice) (Scotland) Act 2024
 
-> Text as at 2026-03-30.
+> Text as at 2026-12-01.
 >
 > Extent: Scotland.
 
@@ -49,8 +49,6 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ### 2. Children’s hearing: duty to have due regard to effects of trauma on child[^c-295bc2a65bc0c89aa5db85dfd866b5ad]
 
-**Not yet in force.**
-
 (1) The 2011 Act is amended as follows.
 
 (2) After section 7 insert—
@@ -75,7 +73,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 .
 
-(3) In section 177 (children’s hearings: procedural rules), in subsection (2), after paragraph (h) insert—
+(3)[^c-0a3bac3b639bfe25d611375cbbb7ce2b] In section 177 (children’s hearings: procedural rules), in subsection (2), after paragraph (h) insert—
 
 > - (ha) treating the child to whom a children’s hearing relates in a way that—
 >   - (i) takes account of the effects of trauma which the child may have experienced, and
@@ -96,9 +94,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ### 3. Child assessment and child protection measures: secure accommodation[^c-2754e994c1e830729e596b45da33f4e6]
 
-**Not yet in force.**
-
-(1) The 2011 Act is amended as follows.
+(1)[^c-d410154da8748c393cf3862323680dae] The 2011 Act is amended as follows.
 
 (2) In section 35 (child assessment orders), in subsection (3), at the end of paragraph (b) insert “(but see section 57A(2)),”.
 
@@ -110,7 +106,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 (6) In section 57 (sections 55 and 56: regulations), in subsection (1), after “safety” insert “(other than secure accommodation)”.
 
-(7) After section 57 insert—
+(7)[^c-d410154da8748c393cf3862323680dae] After section 57 insert—
 
 > **Emergency placement of child in secure accommodation**
 >
@@ -208,8 +204,6 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ### 6. Compulsory supervision orders: movement restriction conditions[^c-e73fce45465e64fd0ba83ed21512f15e]
 
-**Not yet in force.**
-
 (1) The 2011 Act is amended as follows.
 
 (2) In section 83 (meaning of “**compulsory supervision order**”)—
@@ -226,7 +220,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
   .
 
-(3) In section 150 (movement restriction conditions: regulations etc.), in subsection (2)—
+(3)[^c-5847bd26d7584581fc6c35445d214c6c] In section 150 (movement restriction conditions: regulations etc.), in subsection (2)—
 
 - (a) in paragraph (b), after “of” insert “monitoring a child’s movements or whereabouts (including whether a child is at, or is not at, a particular place) for the purpose of”,
 - (b) in paragraph (c), after “devices” insert “(including any apparatus to be linked to a device)”,
@@ -1096,11 +1090,9 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ### 27. Secure accommodation services[^c-94d0acca4372ccbc60ab38f25d9ba535]
 
-**Not yet in force.**
+(1)[^c-42e043671c7a7032713249fc0f97e118] The Public Services Reform (Scotland) Act 2010 (“**the 2010 Act**”) is amended as follows.
 
-(1) The Public Services Reform (Scotland) Act 2010 (“**the 2010 Act**”) is amended as follows.
-
-(2) After section 78 insert—
+(2)[^c-42e043671c7a7032713249fc0f97e118] After section 78 insert—
 
 > **78A. Regulations: approval of secure accommodation services**
 >
@@ -1138,9 +1130,9 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 .
 
-(3) In section 104 (orders and regulations: procedure), in subsection (2), for “or 78” substitute “, 78 or 78A”.
+(3)[^c-42e043671c7a7032713249fc0f97e118] In section 104 (orders and regulations: procedure), in subsection (2), for “or 78” substitute “, 78 or 78A”.
 
-(4) In schedule 12 (care services: definitions), for paragraph 6 substitute—
+(4)[^c-42e043671c7a7032713249fc0f97e118] In schedule 12 (care services: definitions), for paragraph 6 substitute—
 
 > **6.** A “secure accommodation service” is a service which—
 >
@@ -1788,13 +1780,19 @@ The Public Bodies (Joint Working) (Prescribed Health Board Functions) (Scotland)
 
 [^c-295bc2a65bc0c89aa5db85dfd866b5ad]: Commencement: S. 2 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 
+[^c-0a3bac3b639bfe25d611375cbbb7ce2b]: Commencement: [S. 2(3)](https://www.legislation.gov.uk/asp/2024/5/section/2/3) in force at 1.12.2026 by [S.S.I. 2026/335](https://www.legislation.gov.uk/ssi/2026/335), [reg. 2(a)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/a)
+
 [^c-2754e994c1e830729e596b45da33f4e6]: Commencement: S. 3 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
+
+[^c-d410154da8748c393cf3862323680dae]: Commencement: [S. 3(1)](https://www.legislation.gov.uk/asp/2024/5/section/3/1)[(7)](https://www.legislation.gov.uk/asp/2024/5/section/3/7) in force at 1.12.2026 for specified purposes by [S.S.I. 2026/335](https://www.legislation.gov.uk/ssi/2026/335), [reg. 2(b)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/b)[(c)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/c)
 
 [^c-b0568e92a693f5a5c39dd20adea30963]: Commencement: S. 4 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 
 [^c-74fc6f677617fe1ad709ddbff19886d6]: Commencement: S. 5 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 
 [^c-e73fce45465e64fd0ba83ed21512f15e]: Commencement: S. 6 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
+
+[^c-5847bd26d7584581fc6c35445d214c6c]: Commencement: [S. 6(3)](https://www.legislation.gov.uk/asp/2024/5/section/6/3) in force at 1.12.2026 by [S.S.I. 2026/335](https://www.legislation.gov.uk/ssi/2026/335), [reg. 2(d)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/d)
 
 [^c-487b2f64f8caea9cd818a76daef2b24b]: Commencement: S. 7 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 
@@ -1863,6 +1861,8 @@ The Public Bodies (Joint Working) (Prescribed Health Board Functions) (Scotland)
 [^c-6df31c969710645f17d7cad1eb67819e]: Commencement: S. 26 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 
 [^c-94d0acca4372ccbc60ab38f25d9ba535]: Commencement: S. 27 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
+
+[^c-42e043671c7a7032713249fc0f97e118]: Commencement: [S. 27(1)-(4)](https://www.legislation.gov.uk/asp/2024/5/section/27/1) in force at 1.12.2026 for specified purposes by [S.S.I. 2026/335](https://www.legislation.gov.uk/ssi/2026/335), [reg. 2(e)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/e)[(f)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/f)
 
 [^c-a2fd016bf946f207146d610ec4a5410d]: Commencement: S. 28 not in force at Royal Assent, see [s. 38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3)
 

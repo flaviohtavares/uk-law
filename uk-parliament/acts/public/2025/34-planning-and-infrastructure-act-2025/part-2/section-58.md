@@ -3,7 +3,7 @@ title: Planning and Infrastructure Act 2025, section 58
 act: Planning and Infrastructure Act 2025
 section: '58'
 status: revised-with-pending-changes
-text_date: '2026-11-20'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/34/section/58
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Planning and Infrastructure Act 2025, section 58
 
-> **Warning: changes not yet applied to this text (24).** Text as at 2026-11-20. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/34
+> **Warning: changes not yet applied to this text (9).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/34
 >
 > Extent: England, Wales.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c-a533845c8e97b2ba9b8c10f8a48f3926] Before section 13 of the Planning and Compulsory Purchase Act 2004 insert—
+(1)[^c-a533845c8e97b2ba9b8c10f8a48f3926][^c-1a195a3574154b4ad4f87649295aa500] Before section 13 of the Planning and Compulsory Purchase Act 2004 insert—
 
 > **Part 1A — Strategic plan-making**
 >
@@ -654,12 +654,12 @@ summary: ''
 > - (a) “**local planning authority**” has the same meaning as in Part 2 (see section 15LF);
 > - (b) references to a local planning authority’s area are to the area for which they are the local planning authority in accordance with that Part.
 
-(2) In section 334 of the Greater London Authority Act 1999—
+(2)[^c-bb1cb040030d12e6c9eaea8d4f9a5c1b] In section 334 of the Greater London Authority Act 1999—
 
 - (a) in subsection (2A) (as inserted by section 95(2) of the Levelling-up and Regeneration Act 2023) omit paragraph (b) (and the “and” at the end of paragraph (a));
 - (b) in subsection (2D) (also inserted by section 95(2) of that Act) omit paragraph (b) (and the “but” at the end of paragraph (a)).
 
-(3)[^c-706c536b75fec9c28884bd30751d38d8] Schedule 2 makes minor and consequential amendments in connection with subsection (1).
+(3)[^c-706c536b75fec9c28884bd30751d38d8][^c-2f36ad913ff0f2b74a0ad89a7250f058] Schedule 2 makes minor and consequential amendments in connection with subsection (1).
 
 (4) The Secretary of State may by regulations by statutory instrument make provision that is consequential on subsection (1).
 
@@ -677,4 +677,10 @@ summary: ''
 
 [^c-674c5166e9851f589c7c99099d506303]: Commencement: [S. 58(4)-(8)](https://www.legislation.gov.uk/ukpga/2025/34/section/58/4) in force at 18.2.2026, see [s. 118(2)(h)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/h)
 
+[^c-1a195a3574154b4ad4f87649295aa500]: Commencement: [S. 58(1)](https://www.legislation.gov.uk/ukpga/2025/34/section/58/1) in force at 26.11.2026 in so far as not already in force by [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(a)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/a)
+
+[^c-bb1cb040030d12e6c9eaea8d4f9a5c1b]: Commencement: [S. 58(2)](https://www.legislation.gov.uk/ukpga/2025/34/section/58/2) in force at 26.11.2026 by [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(a)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/a)
+
 [^c-706c536b75fec9c28884bd30751d38d8]: Commencement: [S. 58(3)](https://www.legislation.gov.uk/ukpga/2025/34/section/58/3) in force at 4.11.2026 for specified purposes by [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/2/a)
+
+[^c-2f36ad913ff0f2b74a0ad89a7250f058]: Commencement: [S. 58(3)](https://www.legislation.gov.uk/ukpga/2025/34/section/58/3) in force at 26.11.2026 in so far as not already in force by [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(a)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/a)

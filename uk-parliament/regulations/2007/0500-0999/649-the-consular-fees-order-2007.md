@@ -3,14 +3,14 @@ title: The Consular Fees Order 2007
 id: uksi/2007/649
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/649
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/649/pdfs/uksi_20070649_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/649/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/649/data.pdf
 pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Consular Fees Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/649
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 649
 
@@ -43,9 +47,9 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred on Her by section 1(1) of the Consular Fees Act 1980[^f00001] is pleased, by and with the advice of Her Privy Council, to order, and it is hereby ordered, as follows:
 
-**1.** This Order may be cited as the Consular Fees Order 2007 and shall come into force on 1 April 2007.
+**1.**[^c-34579e6c78d0149f6dd0c926a3dff1bf] This Order may be cited as the Consular Fees Order 2007 and shall come into force on 1 April 2007.
 
-**2.** In this Order—
+**2.**[^c-41e941e5079b7074f4442c7165638682] In this Order—
 
 - “biometric passport” means a passport which contains unique biological data specific to the holder;
 - “British overseas territory” means a territory as defined in section 50(1) of the British Nationality Act 1981[^f00002] and includes the territories listed in Schedule 6 to that Act;
@@ -58,9 +62,9 @@ Her Majesty, in exercise of the powers conferred on Her by section 1(1) of the C
 - “fast-track collect service” means an application made in person, either by the applicant or by another person acting on behalf of the applicant, which is to be processed within seven days of that application having been made, and which permits the applicant or another person acting on behalf of the applicant to collect the passport in person;
 - “premium service” means an application made in person, either by the applicant or another person acting on behalf of the applicant, which is to be processed within twenty-four hours of that application having been made.
 
-**3.** The fees set forth in the table in Schedule 1 to this Order are prescribed to be levied by consular officers and by marriage officers under the Foreign Marriage Act 1892 [^f00003] and the Marriage with Foreigners Act 1906 [^f00004] in the execution of their duties, and the said table shall be construed as part of this Order.
+**3.**[^c-0e60b4fead490977a00387bef439b7e2] The fees set forth in the table in Schedule 1 to this Order are prescribed to be levied by consular officers and by marriage officers under the Foreign Marriage Act 1892 [^f00003] and the Marriage with Foreigners Act 1906 [^f00004] in the execution of their duties, and the said table shall be construed as part of this Order.
 
-**4.** The statutory instruments listed in Schedule 2 to this Order are hereby revoked.
+**4.**[^c-9014b40b845256f16be244407d160371] The statutory instruments listed in Schedule 2 to this Order are hereby revoked.
 
 Christine Cook
 
@@ -68,7 +72,7 @@ Deputy Clerk of the Privy Council
 
 ## SCHEDULE 1 — TABLE OF CONSULAR FEES
 
-### PART 1 — NOTARIAL AND KINDRED MATTERS
+### PART 1 — NOTARIAL AND KINDRED MATTERS[^c-d7c9c4e0c1b9f2c537bd77eadacc747a]
 
 <table>
 <thead>
@@ -124,7 +128,7 @@ Deputy Clerk of the Privy Council
 
 [^f01000][^f01001][^f01002]
 
-### PART II — PASSPORTS, VISAS AND KINDRED MATTERS
+### PART II — PASSPORTS, VISAS AND KINDRED MATTERS[^c-6884cc7e63ffc7161fa5a3b66ac4a14c]
 
 |  |  |
 | --- | --- |
@@ -202,7 +206,7 @@ Deputy Clerk of the Privy Council
 |  |  |
 | **21.** Revalidating or renewing a Seaman’s Certificate of Nationality and Identity or a Seaman’s Identity Book<br>in addition to fee 16 where applicable | 59.00 |
 
-### PART III — BIRTHS, DEATHS, MARRIAGES AND CIVIL PARTNERSHIPS
+### PART III — BIRTHS, DEATHS, MARRIAGES AND CIVIL PARTNERSHIPS[^c-a96645bef2eb231b7150c91da08d469a]
 
 <table>
 <tfoot>
@@ -237,7 +241,7 @@ Deputy Clerk of the Privy Council
 
 [^f01003][^f01004][^f01005][^f01006][^f01007]
 
-### PART IV — SEARCHES
+### PART IV — SEARCHES[^c-04ddd8dc7ff4e90ad5554e07ae997f8e]
 
 |  |  |
 | --- | --- |
@@ -253,7 +257,7 @@ Deputy Clerk of the Privy Council
 |  |  |
 | **31.** Having a search made for, or obtaining copies of, or both, entries in the local registers or records not kept by a consular officer—<br>- for an entry in a local register of births, deaths, marriages or overseas relationships or for any other document<br>- in addition to costs exceeding £5.00 | 121.00 |
 
-### PART V — ESTATES
+### PART V — ESTATES[^c-16eacf364daf042f7ec86cb6a14b148b]
 
 |  |  |
 | --- | --- |
@@ -261,7 +265,7 @@ Deputy Clerk of the Privy Council
 |  |  |
 | but with a fee, where a local lawyer is employed and the matters or things to be done by the consular officer are nominal, of | 76.00 |
 
-### PART VI — ATTENDANCES
+### PART VI — ATTENDANCES[^c-9e40a0aa22a5809fd79ae2de62f98457]
 
 |  |  |
 | --- | --- |
@@ -273,7 +277,7 @@ Deputy Clerk of the Privy Council
 |  |  |
 | with a maximum in any one period of 24 hours for each consular officer of | 870.00 |
 
-### PART VII — MATTERS RELATING TO LEGAL PROCEEDINGS
+### PART VII — MATTERS RELATING TO LEGAL PROCEEDINGS[^c-ed6ab0ec24c8cfddee96854d44ef00b8]
 
 |  |  |
 | --- | --- |
@@ -300,7 +304,7 @@ Deputy Clerk of the Privy Council
 | **37.** Forwarding a request to a local authority for the taking of evidence or the service of a document, where necessary, certifying the accuracy of a translation accompanying the document | 121.00 |
 |  |  |
 
-### PART VIII — REPATRIATION AND FINANCIAL ASSISTANCE
+### PART VIII — REPATRIATION AND FINANCIAL ASSISTANCE[^c-dd3554e6727d290eb9d9bf3b4eb69cb7]
 
 |  |  |
 | --- | --- |
@@ -308,7 +312,7 @@ Deputy Clerk of the Privy Council
 |  |  |
 | **39.** Arranging for currency to be made available against the payment of a sterling cheque or against the deposit elsewhere of funds with or to the order of Her Majesty’s Government in the United Kingdom<br>in addition to fee 33 where applicable | 61.00 |
 
-### PART IX — SHIPPING, SEAMEN AND KINDRED MATTERS
+### PART IX — SHIPPING, SEAMEN AND KINDRED MATTERS[^c-2c3fb362c4047a6b3251cdd326a5ef3e]
 
 <table>
 <tfoot>
@@ -351,7 +355,7 @@ Deputy Clerk of the Privy Council
 
 [^f01008]
 
-## SCHEDULE 2
+## SCHEDULE 2[^c-1152a838342bcf7c22397d65c694468b]
 
 | Statutory Instruments revoked | References |
 | --- | --- |
@@ -393,11 +397,21 @@ Fees for visas other than for the United Kingdom or for the Crown Dependencies a
 
 [^f00001]: Footnote: [1980 c.23](https://www.legislation.gov.uk/ukpga/1980/23).
 
+[^c-34579e6c78d0149f6dd0c926a3dff1bf]: Commencement: Art. 1 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-41e941e5079b7074f4442c7165638682]: Commencement: Art. 2 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
 [^f00002]: Footnote: [1981 c.61](https://www.legislation.gov.uk/ukpga/1981/61).
+
+[^c-0e60b4fead490977a00387bef439b7e2]: Commencement: Art. 3 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
 
 [^f00003]: Footnote: [1892 c.23](https://www.legislation.gov.uk/ukpga/1892/23).
 
 [^f00004]: Footnote: [1906 c.40](https://www.legislation.gov.uk/ukpga/1906/40).
+
+[^c-9014b40b845256f16be244407d160371]: Commencement: Art. 4 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-d7c9c4e0c1b9f2c537bd77eadacc747a]: Commencement: Sch. 1 Pt. 1 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
 
 [^f01000]: Footnote: (a)
 
@@ -410,6 +424,10 @@ Fees for visas other than for the United Kingdom or for the Crown Dependencies a
 [^f01002]: Footnote: (c)
 
     [1913 c.16](https://www.legislation.gov.uk/ukpga/1913/16).
+
+[^c-6884cc7e63ffc7161fa5a3b66ac4a14c]: Commencement: Sch. 1 Pt. II in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-a96645bef2eb231b7150c91da08d469a]: Commencement: Sch. 1 Pt. III in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
 
 [^f01003]: Footnote: (d)
 
@@ -431,6 +449,20 @@ Fees for visas other than for the United Kingdom or for the Crown Dependencies a
 
     [S.I. 2005/2761](https://www.legislation.gov.uk/uksi/2005/2761).
 
+[^c-04ddd8dc7ff4e90ad5554e07ae997f8e]: Commencement: Sch. 1 Pt. IV in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-16eacf364daf042f7ec86cb6a14b148b]: Commencement: Sch. 1 Pt. V in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-9e40a0aa22a5809fd79ae2de62f98457]: Commencement: Sch. 1 Pt. VI in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-ed6ab0ec24c8cfddee96854d44ef00b8]: Commencement: Sch. 1 Pt. VII in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-dd3554e6727d290eb9d9bf3b4eb69cb7]: Commencement: Sch. 1 Pt. VIII in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
+[^c-2c3fb362c4047a6b3251cdd326a5ef3e]: Commencement: Sch. 1 Pt. IX in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)
+
 [^f01008]: Footnote: (i)
 
     [1995 c. 21](https://www.legislation.gov.uk/ukpga/1995/21).
+
+[^c-1152a838342bcf7c22397d65c694468b]: Commencement: Sch. 2 in force at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/649/article/1)

@@ -3,16 +3,16 @@ title: The Family Proceedings Fees (Amendment) (No.2) Order 2007
 id: uksi/2007/2175
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-24'
-text_date: null
-extent: null
+text_date: '2007-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2175
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2175/pdfs/uksiem_20072175_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2175/pdfs/uksi_20072175_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2175/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2007/2175/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Family Proceedings Fees (Amendment) (No.2) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2175
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 2175 (L. 15)
 
@@ -48,15 +54,15 @@ The Lord Chancellor, with the consent of the Treasury, makes the following Order
 
 In accordance with section 92(5) and (6) of that Act the Lord Chancellor has consulted the Lord Chief Justice, the Master of the Rolls, the President of the Queen’s Bench Division, the President of the Family Division, the Chancellor of the High Court, the Head of Civil Justice, the Deputy Head of Civil Justice and the Civil Justice Council.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-0139f2e6176c2fe4dd9f16a72b7e5eb4]
 
 This Order may be cited as the Family Proceedings Fees (Amendment) (No.2) Order 2007 and shall come into force on 1st October 2007.
 
-## 2. Amendment to the Family Proceedings Fees Order 2004
+## 2. Amendment to the Family Proceedings Fees Order 2004[^c-f0190e60dba674572e801d48b74a9670]
 
 The Family Proceedings Fees Order 2004[^f00003] is amended in accordance with the following articles.
 
-**3.** For article 3 substitute—
+**3.**[^c-a89a5f61866a88587c9561f7936cb1c2] For article 3 substitute—
 
 > **3. Remissions and part remissions**
 >
@@ -64,7 +70,7 @@ The Family Proceedings Fees Order 2004[^f00003] is amended in accordance with th
 
 .
 
-**4.** For Schedule 1 substitute Schedule 1 and Schedule 1A as set out in the Schedule to this Order.
+**4.**[^c-309da2c804fe81a29b2d8d44003a34e6] For Schedule 1 substitute Schedule 1 and Schedule 1A as set out in the Schedule to this Order.
 
 Jack Straw
 
@@ -82,7 +88,7 @@ Two of the Lords Commissioners of Her Majesty’s Treasury
 
 24th July 2007
 
-## SCHEDULE
+## SCHEDULE[^c-d1ea2b2ca830da378540a957fd90f00d]
 
 Article 4
 
@@ -400,7 +406,17 @@ Schedule 1A is inserted and sets out when a party is entitled to a remission or 
 
 [^f00002]: Footnote: [1990 c.29](https://www.legislation.gov.uk/ukpga/1990/29).
 
+[^c-0139f2e6176c2fe4dd9f16a72b7e5eb4]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2175/article/1)
+
+[^c-f0190e60dba674572e801d48b74a9670]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2175/article/1)
+
 [^f00003]: Footnote: [S.I. 2004/3114](https://www.legislation.gov.uk/uksi/2004/3114); as amended by [S.I 2005/3443](https://www.legislation.gov.uk/uksi/2005/3443), [2006/379](https://www.legislation.gov.uk/uksi/2006/379) and [2007/682](https://www.legislation.gov.uk/uksi/2007/682).
+
+[^c-a89a5f61866a88587c9561f7936cb1c2]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2175/article/1)
+
+[^c-309da2c804fe81a29b2d8d44003a34e6]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2175/article/1)
+
+[^c-d1ea2b2ca830da378540a957fd90f00d]: Commencement: Sch. in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2175/article/1)
 
 [^f00004]: Footnote: [1996 c.27](https://www.legislation.gov.uk/ukpga/1996/27).
 

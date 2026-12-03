@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2006-11-08'
-text_date: '2026-11-03'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2006/52
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Armed Forces Act 2006
 
-> **Warning: changes not yet applied to this text (189).** Text as at 2026-11-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/52
+> **Warning: changes not yet applied to this text (189).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/2006/52
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -3,15 +3,15 @@ title: The Official Controls (Plant Protection Products) Regulations (Northern I
 id: nisr/2020/360
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2020-12-31'
-text_date: null
-extent: null
+text_date: '2020-12-31'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2020/360
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2020/360/pdfs/nisrem_20200360_en.pdf
 - http://www.legislation.gov.uk/nisr/2020/360/pdfs/nisr_20200360_en.pdf
-- http://www.legislation.gov.uk/nisr/2020/360/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2020/360/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Official Controls (Plant Protection Products) Regulations (Northern Ireland) 2020.
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2020-12-31. See https://www.legislation.gov.uk/changes/affected/nisr/2020/360
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2020 No. 360
 
@@ -42,13 +46,13 @@ The Department of Agriculture, Environment and Rural Affairs is a Northern Irela
 
 ## PART 1 — General
 
-### 1. Citation, commencement and application
+### 1. Citation, commencement and application[^c-c33a0dd43c6b575ae111c7825477d296]
 
 (1) These Regulations may be cited as the Official Controls (Plant Protection Products) Regulations (Northern Ireland) 2020 and come into operation on 31st December 2020.
 
 (2) These Regulations do not apply to non-professional users of plant protection products.
 
-### 2. Interpretation
+### 2. Interpretation[^c-c2a1537f3a0ea1495c4d6a52ef0af311]
 
 (1) In these Regulations—
 
@@ -76,17 +80,17 @@ The Department of Agriculture, Environment and Rural Affairs is a Northern Irela
 
 (5) The Interpretation Act (Northern Ireland) 1954[^f00006] applies to these Regulations as it applies to an Act of the Assembly.
 
-### 3. Designation of competent authority
+### 3. Designation of competent authority[^c-784e8f410b442d438cfdbaaa30c22a8b]
 
 The Department is designated the competent authority responsible for the organisation and the performance of official controls and other official activities in Northern Ireland in so far as they relate to the areas governed by the relevant legislation.
 
-### 4. Exchange of information
+### 4. Exchange of information[^c-88705d09cd8c7152b2c866b447aa0c66]
 
 The Department may disclose information to other competent authorities in the United Kingdom or in a member State for the purposes of these Regulations or the Official Controls Regulations.
 
 ## PART 2 — List of operators
 
-### 5. List of operators
+### 5. List of operators[^c-d4862a4cc7c23d04050cfb7a18f8e586]
 
 (1) Each operator must notify the Department of—
 
@@ -109,7 +113,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 ## PART 3 — Assistance and co-operation under Title IV and recovery of expenses incurred
 
-### 6. Facilitating assistance and co-operation
+### 6. Facilitating assistance and co-operation[^c-f88f7fc6ff010c144324b5d50f5942a9]
 
 (1) For the purposes of assisting a competent authority of a member State as provided for in Article 104, or enabling the Department to do so, an authorised person exercising powers to enter premises under regulation 9 or 10 or to inspect documents under regulation 12(1)(g) may—
 
@@ -125,7 +129,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 (3) An operator, or the person in charge of the operator’s premises may be required to provide an authorised person with such assistance, information or facilities as the authorised person may reasonably require for the purpose of the enforcement of these Regulations or the Official Controls Regulation.
 
-### 7. Expenses
+### 7. Expenses[^c-f1b3409f813847db5b399548d1075757]
 
 (1) Any expenses incurred by the Department in carrying out measures under Articles 66, 67, 69 or 138 may be recovered from the relevant operator and such expenses must be paid on written demand.
 
@@ -133,7 +137,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 ## PART 4 — Enforcement, penalties and appeal
 
-### 8. Enforcement
+### 8. Enforcement[^c-f0fdb50431ace7a5971fc97007182607]
 
 (1) Enforcement of these Regulations and the Official Controls Regulation is the responsibility of the Department.
 
@@ -159,7 +163,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 (10) In this regulation, “enforcement powers” means the powers conferred on an authorised person by these Regulations.
 
-### 9. Powers of entry
+### 9. Powers of entry[^c-7d98ed80d725831197ce7d30581d9065]
 
 (1) An authorised person may enter any premises if the authorised person has reason to believe that it is necessary for the purpose of enforcement of these Regulations or the Official Controls Regulation.
 
@@ -169,7 +173,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 (4) An authorised person who enters any unoccupied premises under this regulation or regulation 10 must leave them as effectively secured against unauthorised entry as they were before the authorised person’s entry.
 
-### 10. Powers of entry: with warrants
+### 10. Powers of entry: with warrants[^c-c71dafe11a327a5ed0c807777384ddd5]
 
 (1) A lay magistrate may by signed warrant authorise an authorised person to enter any premises for the purposes of the enforcement of these Regulations or the Official Controls Regulation if the lay magistrate is satisfied, on a sworn complaint made in writing, that—
 
@@ -193,7 +197,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 - (d) the address of the premises to be entered; and
 - (e) the purpose for which entry is required.
 
-### 11. Execution of warrants
+### 11. Execution of warrants[^c-8c9f0d1881799252da2b21ae65ed3eb4]
 
 (1) Where the occupier of the premises to be entered is present at the time when an authorised person seeks to execute a warrant, the authorised person must—
 
@@ -205,7 +209,7 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 (3) If there is no person present who appears to the authorised person to be in charge of the premises, the authorised person must leave a certified copy of the warrant in a prominent place on the premises.
 
-### 12. General powers
+### 12. General powers[^c-e458f78f993dad360535692a962bbefb]
 
 (1) An authorised person entering premises under regulation 9 or under a warrant issued under regulation 10 may—
 
@@ -227,11 +231,11 @@ including producers, manufacturers, processers, importers, distributers and reta
 
 (5) An authorised person may require any person to give the authorised person information as to the formulation, effects or use of any substance.
 
-### 13. Protection of authorised person
+### 13. Protection of authorised person[^c-e845e952a8fe839a21e24c7e5db74f8f]
 
 An authorised person is not liable in any civil or criminal proceedings for anything done in the purported performance of their functions as an authorised person if the court is satisfied that the act was done in good faith and that there were reasonable grounds for doing it.
 
-### 14. Enforcement notices
+### 14. Enforcement notices[^c-d6aeaf020e52590711741f2f22414460]
 
 (1) If an authorised person has reason to believe that an operator is in breach of the requirements of these Regulations or the Official Controls Regulation, the authorised person may serve on the operator a notice, specifying the breach the authorised person believes has occurred, and directing the operator to take either or both of the steps set out in paragraph (2).
 
@@ -246,7 +250,7 @@ An authorised person is not liable in any civil or criminal proceedings for anyt
 
 (5) An authorised person may serve an operator with a notice under paragraph (1) even if a previous notice served on the operator has been withdrawn.
 
-### 15. Offences and penalties
+### 15. Offences and penalties[^c-1ec57052585fc606abfec1fd00a047ff]
 
 (1) A person is guilty of an offence if without reasonable excuse that person fails to provide the information required by regulation 5(1) to the Department within the time period specified in regulation 5(2) or (3), as appropriate.
 
@@ -263,7 +267,7 @@ An authorised person is not liable in any civil or criminal proceedings for anyt
 
 (6) A person guilty of an offence under this regulation is liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
-### 16. Offences by bodies corporate
+### 16. Offences by bodies corporate[^c-b76d1094dea81752ab9ff7795faadcc6]
 
 (1) For the purposes of these Regulations section 20(2) of the Interpretation Act (Northern Ireland) 1954 applies with the omission of the words “the liability of whose members are limited” and where the affairs of a body corporate are managed by its members, applies in relation to the acts or defaults of a member in connection with the member’s functions of management as if the member were a director of the body corporate.
 
@@ -281,7 +285,7 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 the officer or member as well as the association is guilty of the offence and liable to be proceeded against and punished accordingly.
 
-### 17. Time limits for prosecution
+### 17. Time limits for prosecution[^c-3098442cc3d84e1924b6f9a99d3a1bff]
 
 A prosecution for an offence under this Part shall not begin after the expiry of—
 
@@ -318,6 +322,10 @@ A full impact assessment has not been produced for these Regulations as no, or n
 
 [^f00002]: Footnote: [S.I. 2000/2812](https://www.legislation.gov.uk/uksi/2000/2812) and [S.I. 1999/2027](https://www.legislation.gov.uk/uksi/1999/2027). By virtue of section 2(5) of the European Communities Act 1972, references in section 2(2) to a government department include a department of the Government of Northern Ireland.
 
+[^c-c33a0dd43c6b575ae111c7825477d296]: Commencement: Reg. 1 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-c2a1537f3a0ea1495c4d6a52ef0af311]: Commencement: Reg. 2 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
 [^f00003]: Footnote: OJ No. L 95, 7.4.2017, p.1, as last amended by Commission Delegated Regulation (EU) 2019/2127.
 
 [^f00004]: Footnote: OJ No. L 309, 21.11.2009, p.1, as last amended by Regulation (EU) 2019/1009 (OJ No, L 170, 25.6.2019, p.1.
@@ -325,3 +333,33 @@ A full impact assessment has not been produced for these Regulations as no, or n
 [^f00005]: Footnote: [S.I. 2012/1657](https://www.legislation.gov.uk/uksi/2012/1657).
 
 [^f00006]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33).
+
+[^c-784e8f410b442d438cfdbaaa30c22a8b]: Commencement: Reg. 3 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-88705d09cd8c7152b2c866b447aa0c66]: Commencement: Reg. 4 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-d4862a4cc7c23d04050cfb7a18f8e586]: Commencement: Reg. 5 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-f88f7fc6ff010c144324b5d50f5942a9]: Commencement: Reg. 6 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-f1b3409f813847db5b399548d1075757]: Commencement: Reg. 7 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-f0fdb50431ace7a5971fc97007182607]: Commencement: Reg. 8 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-7d98ed80d725831197ce7d30581d9065]: Commencement: Reg. 9 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-c71dafe11a327a5ed0c807777384ddd5]: Commencement: Reg. 10 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-8c9f0d1881799252da2b21ae65ed3eb4]: Commencement: Reg. 11 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-e458f78f993dad360535692a962bbefb]: Commencement: Reg. 12 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-e845e952a8fe839a21e24c7e5db74f8f]: Commencement: Reg. 13 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-d6aeaf020e52590711741f2f22414460]: Commencement: Reg. 14 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-1ec57052585fc606abfec1fd00a047ff]: Commencement: Reg. 15 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-b76d1094dea81752ab9ff7795faadcc6]: Commencement: Reg. 16 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)
+
+[^c-3098442cc3d84e1924b6f9a99d3a1bff]: Commencement: Reg. 17 in operation at 31.12.2020, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2020/360/regulation/1/1)

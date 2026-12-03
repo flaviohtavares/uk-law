@@ -3,34 +3,36 @@ title: The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 
 id: uksi/2007/2138
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-07-25'
-text_date: '2007-07-27'
+text_date: '2015-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2138
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2138/pdfs/uksiem_20072138_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2138/pdfs/uksi_20072138_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2138/data.pdf
-pending_changes: 1
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2138
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
 
+**No longer in force.**
+
 2007 No. 2138
 
 overseas territories
 
-The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007
+The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007 (revoked)[^c-24673d22b65adf25b04ce5010fe70867]
 
 Made
 
@@ -50,99 +52,34 @@ Present,
 
 The Queen’s Most Excellent Majesty in Council
 
-Her Majesty, in exercise of the powers conferred upon Her by section 112 of the Saint Helena Act 1833[^f00001], the British Settlements Acts 1887 and 1945[^f00002], and in exercise of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order, as follows:—
+[^c-24673d22b65adf25b04ce5010fe70867]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation, commencement and extent[^c-99423cb78ebef099a413c72a643e3828]
+**No longer in force.**
 
-(1) This Order may be cited as the Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007 and shall come into force on 27th July 2007.
+## 1. Citation, commencement and extent[^c-24673d22b65adf25b04ce5010fe70867]
 
-(2) In this Order “the Order” means the Liberia (Restrictive Measures) (Overseas Territories) Order 2004[^f00003].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) This Order shall extend to the territories listed in Schedule 1 to the Order.
+## 2. Amendment of the Order[^c-24673d22b65adf25b04ce5010fe70867]
 
-## 2. Amendment of the Order[^c-83e4076201ac5fcb8b659fb2f09d5822]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Order, is amended as follows:—
+**3.**[^c-24673d22b65adf25b04ce5010fe70867] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-d89a1d191460a5a48630db278281433e] In Article 1(2) a new sub-paragraph shall be added as follows:—
+**4.**[^c-24673d22b65adf25b04ce5010fe70867] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> - (d) Article 17 shall apply to the Falkland Islands and South Georgia and the South Sandwich Islands subject to the Modification set out in Schedule 4.
+**5.**[^c-24673d22b65adf25b04ce5010fe70867] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.**[^c-ac81eb72bb2a53fbf4abb1da1f526068] Article 6 of the Order shall be deleted.
+**6.**[^c-24673d22b65adf25b04ce5010fe70867] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.**[^c-a8db2aa0c2a9c74e27093c3f3efc0be9] In Article 17(1) of the Order for the words “article 3(1), 4(3), 5, 6(2), 8(3), 8A, 8B(9) or 8C” there shall be substituted “article 3(1), 4(3), 5, 8(3), 8A, 8B(9) or 8C”.
+**7.**[^c-24673d22b65adf25b04ce5010fe70867] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-06d3d2e8b22f2f371d25b5d40b1c6f43] For Schedule 2 of the Order there shall be substituted the following:—
+[^c-24673d22b65adf25b04ce5010fe70867]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> **SCHEDULE 2 — APPLICATION OF ARTICLE 17 TO THE SOVEREIGN BASE AREAS OF AKROTIRI AND DHEKELIA IN THE ISLAND OF CYPRUS**
->
-> Article 1(2)(b)
->
-> **1.** A person guilty of an offence under article 3(1), 4(3), 5, 8(3), 8A, 8B(9) or 8C is liable on conviction to imprisonment for a term not exceeding seven years or to a fine not exceeding £5,000 or its equivalent, or to both.
->
-> **2.** A person guilty of an offence under article 8B(10), 8D, 10(1) or (2), 11(4), or 15(3)(b)(ii) is liable on conviction to imprisonment for a term not exceeding two years, or to a fine, or to both.
->
-> **3.** A person guilty of an offence under article 15(3)(a), (b)(i) or (c), or paragraph 5(a) or (c) of Schedule 3, is liable on conviction to imprisonment for a term not exceeding six months, or to a fine not exceeding £5,000 or its equivalent, or to both.
->
-> **4.** A person guilty of an offence under article 9 or 11(3) is liable on conviction to a fine not exceeding £5,000 or its equivalent.
->
-> **5.** Where a body corporate is guilty of an offence under this Order and that offence is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of an officer, he, as well as the body corporate, is guilty of that offence and is liable to be proceeded against and punished accordingly.
->
-> **6.** Proceedings against any person for an offence under this Order may be taken before the appropriate court in the Territory having jurisdiction in the place where that person is for the time being.
->
-> **7.** No proceedings for an offence under this Order shall be instituted in the Territory except by or with the consent of the Attorney General and Legal Adviser.
->
-> **8.** Irrespective of whether consent under paragraph 7 has been obtained, paragraph 7 does not prevent —
->
-> - (a) the arrest, or the issue or execution of a warrant for the arrest, of any person in respect of such an offence;
-> - (b) remand in custody or on bail of any person charged with such an offence.
+**May not be in force at this date. Check the source.**
 
-**7.**[^c-5dd31b4b77d08f298fd17a39fe402501] A new Schedule shall be added as follows:—
-
-> **SCHEDULE 4 — APPLICATION OF ARTICLE 17 TO THE FALKLAND ISLANDS AND TO SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS**
->
-> Article 1(2)(d)
->
-> When the Magistrate’s Court is sentencing a person following summary conviction for an offence under this Order, alternatively to the penalties applicable under article 17 to the relevant offence upon summary conviction, there shall be available to the Magistrate’s Court any penalties which would be applicable under article 17 upon conviction for that offence on indictment.
-
-Judith Simpson
-
-Clerk of the Privy Council
-
-EXPLANATORY NOTE
-
-(This note is not part of the Order)
-
-This Order amends the Liberia (Restrictive Measures) (Overseas Territories) Order 2004 (“the 2004 Order”) by removing the prohibition in Article 6 on the importation of rough diamonds from Liberia and making the necessary consequential changes to the provisions on penalties and proceedings in Article 17.
-
-Following the decision dated 27 April 2007 of the UN Security Council under Resolution 1753(2007) not to renew the prohibition against imports of rough diamonds originating in Liberia, which had been imposed by paragraph 6 of UNSCR 1521(2003) and implemented in the European Union by Article 3 of Council Common Position 2004/137/CFSP of 10 February 2004 and Article 6(1) of Council Regulation [(EC) No. 234/2004](https://www.legislation.gov.uk/european/regulation/2004/0234), the European Community under Article 1 of Council Regulation [(EC) No. 719/2007](https://www.legislation.gov.uk/european/regulation/2007/0719) of 25 June 2007 removed its prohibition on imports of rough diamonds from Liberia. This Order reflects the European Community’s decision by removing the prohibition in the Overseas Territories listed in Schedule 1 of the 2004 Order.
-
-Schedule 2 of the 2004 Order is replaced to reflect the present court structure and procedure in the Sovereign Base Areas of Akrotiri and Dhekelia in the Island of Cyprus.
-
-Schedule 4 is added to the 2004 Order to modify the application of article 17 insofar as it applies to the Falkland Islands (including South Georgia and the South Sandwich Islands).
-
-The 2004 Order has been amended twice previously by [S.I. 2004 No. 1112](https://www.legislation.gov.uk/uksi/2004/1112) The Liberia (Restrictive Measures) (Overseas Territories) (Amendment) Order 2004 and [S.I. 2007 No. 284](https://www.legislation.gov.uk/uksi/2007/284) The Liberia (Restrictive Measures) (Overseas Territories) (Amendment) Order 2007.
-
-A full regulatory impact assessment has not been produced for this instrument as no impact on the private or voluntary sectors is foreseen.
+[^c-24673d22b65adf25b04ce5010fe70867]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1833 c.85](https://www.legislation.gov.uk/ukpga/1833/85).
-
-[^f00002]: Footnote: [1887 c.54](https://www.legislation.gov.uk/ukpga/1887/54) and [1945 c.7](https://www.legislation.gov.uk/ukpga/1945/7).
-
-[^c-99423cb78ebef099a413c72a643e3828]: Commencement: Art. 1 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^f00003]: Footnote: [S.I. 2004/347](https://www.legislation.gov.uk/uksi/2004/347) as previously amended by [S.I. 2004/1112](https://www.legislation.gov.uk/uksi/2004/1112) and [S.I. 2007/284](https://www.legislation.gov.uk/uksi/2007/284).
-
-[^c-83e4076201ac5fcb8b659fb2f09d5822]: Commencement: Art. 2 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^c-d89a1d191460a5a48630db278281433e]: Commencement: Art. 3 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^c-ac81eb72bb2a53fbf4abb1da1f526068]: Commencement: Art. 4 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^c-a8db2aa0c2a9c74e27093c3f3efc0be9]: Commencement: Art. 5 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^c-06d3d2e8b22f2f371d25b5d40b1c6f43]: Commencement: Art. 6 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
-
-[^c-5dd31b4b77d08f298fd17a39fe402501]: Commencement: Art. 7 in force at 27.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2138/article/1/1)
+[^c-24673d22b65adf25b04ce5010fe70867]: Textual amendment: Order revoked (10.12.2015) by [The Liberia (Sanctions) (Overseas Territories) Order 2015 (S.I. 2015/1899)](https://www.legislation.gov.uk/uksi/2015/1899), [art. 1(2)(4)](https://www.legislation.gov.uk/uksi/2015/1899/article/1/2015-12-10)

@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **DIPLOMATIC SERVICE*
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Consular Fees Act 1980](../uk-parliament/acts/public/1980/23-consular-fees-act-1980.md) — 43 regulations on this topic made under it
+- [Consular Fees Act 1980](../uk-parliament/acts/public/1980/23-consular-fees-act-1980.md) — 41 regulations on this topic made under it
 
 ## Regulations
 
-43 in force.
+41 in force.
 
 **2025**
 
@@ -45,9 +45,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Consular Fees (Amendment) (No. 2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2124-the-consular-fees-amendment-no-2-order-2007.md) *(changes pending)*
-- [The Consular Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/1500-1999/1680-the-consular-fees-amendment-order-2007.md) *(changes pending)*
-- [The Consular Fees Order 2007](../uk-parliament/regulations/2007/0500-0999/649-the-consular-fees-order-2007.md) *(as originally made)*
+- [The Consular Fees Order 2007](../uk-parliament/regulations/2007/0500-0999/649-the-consular-fees-order-2007.md) *(changes pending)*
 
 **2006**
 

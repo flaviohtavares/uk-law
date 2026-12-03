@@ -6,13 +6,13 @@ Laws in force under the legislation.gov.uk subject heading **VALUE ADDED TAX**. 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Value Added Tax Act 1994](../uk-parliament/acts/public/1994/23-value-added-tax-act-1994/README.md) *(changes pending)* — 402 regulations on this topic made under it
+- [Value Added Tax Act 1994](../uk-parliament/acts/public/1994/23-value-added-tax-act-1994/README.md) *(changes pending)* — 401 regulations on this topic made under it
 - [Finance Act 1985](../uk-parliament/acts/public/1985/54-finance-act-1985/README.md) — 17 regulations on this topic made under it
 - [Finance (No. 2) Act 2017](../uk-parliament/acts/public/2017/32-finance-no-2-act-2017/README.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-672 in force.
+671 in force.
 
 **2026**
 
@@ -308,7 +308,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Value Added Tax (Amendment) (No.3) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1418-the-value-added-tax-amendment-no-3-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) (No.4) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1599-the-value-added-tax-amendment-no-4-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/313-the-value-added-tax-amendment-regulations-2007.md) *(as originally made)*
-- [The Value Added Tax (Betting, Gaming and Lotteries) Order 2007](../uk-parliament/regulations/2007/2000-2499/2163-the-value-added-tax-betting-gaming-and-lotteries-order-2007.md) *(changes pending)*
 - [The Value Added Tax (Consideration for Fuel Provided for Private Use) Order 2007](../uk-parliament/regulations/2007/0500-0999/966-the-value-added-tax-consideration-for-fuel-provided-for-private-use-order-2007.md) *(as originally made)*
 - [The Value Added Tax (Health and Welfare) Order 2007](../uk-parliament/regulations/2007/0000-0499/206-the-value-added-tax-health-and-welfare-order-2007.md) *(as originally made)*
 - [The Value Added Tax (Increase of Registration Limits) Order 2007](../uk-parliament/regulations/2007/0500-0999/941-the-value-added-tax-increase-of-registration-limits-order-2007.md) *(as originally made)*
@@ -590,7 +589,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Value Added Tax (Treatment of Transactions) (Trading Stamps) Order 1995](../uk-parliament/regulations/1995/3000-3499/3042-the-value-added-tax-treatment-of-transactions-trading-stamps-order-1995.md) *(as originally made)*
 - [The Value Added Tax (Treatment of Transactions) Order 1995](../uk-parliament/regulations/1995/0500-0999/958-the-value-added-tax-treatment-of-transactions-order-1995.md)
 - [The Value Added Tax Act 1994 (Interest on Tax) (Prescribed Rate) Order 1995](../uk-parliament/regulations/1995/0500-0999/521-the-value-added-tax-act-1994-interest-on-tax-prescribed-rate-order-1995.md) *(as originally made)*
-- [The Value Added Tax Regulations 1995](../uk-parliament/regulations/1995/2500-2999/2518-the-value-added-tax-regulations-1995/README.md)
+- [The Value Added Tax Regulations 1995](../uk-parliament/regulations/1995/2500-2999/2518-the-value-added-tax-regulations-1995/README.md) *(changes pending)*
 
 **1994**
 

@@ -41,7 +41,7 @@ Laws in force under the legislation.gov.uk subject heading **ELECTROMAGNETIC COM
 
 **2016**
 
-- [The Electromagnetic Compatibility Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1091-the-electromagnetic-compatibility-regulations-2016/README.md) *(changes pending)*
+- [The Electromagnetic Compatibility Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1091-the-electromagnetic-compatibility-regulations-2016/README.md)
 
 **2005**
 

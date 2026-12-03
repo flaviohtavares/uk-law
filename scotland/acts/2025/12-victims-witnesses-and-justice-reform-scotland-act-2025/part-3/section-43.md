@@ -2,8 +2,8 @@
 title: Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 43
 act: Victims, Witnesses, and Justice Reform (Scotland) Act 2025
 section: '43'
-status: not-yet-in-force
-text_date: '2026-11-16'
+status: revised-with-pending-changes
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2025/12/section/43
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Victims, Witnesses, and Justice Reform (Scotland) Act 2025, section 43
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2025/12
 >
 > Extent: Scotland.
 
@@ -20,9 +20,7 @@ summary: ''
 
 *Extent: S*
 
-**Not yet in force.**
-
-(1) The Criminal Justice (Scotland) Act 2003 is amended as follows.
+(1)[^c-b0458a096fead7d1454b21c8c17da633] The Criminal Justice (Scotland) Act 2003 is amended as follows.
 
 (2) After section 17DA insert—
 
@@ -48,9 +46,13 @@ summary: ''
 
 (3) In section 88(2)—
 
-- (a) in the opening words, after “order” insert “or regulations”,
-- (b) in paragraph (a), after “17B(7)” (as inserted by section 42(6)) insert “, 17DB(2)”.
+- (a)[^c-525fc2eb2c81611eaa5caea6172eae96] in the opening words, after “order” insert “or regulations”,
+- (b)[^c-b0458a096fead7d1454b21c8c17da633] in paragraph (a), after “17B(7)” (as inserted by section 42(6)) insert “, 17DB(2)”.
 
 ## Annotations
 
 [^c-2024eae94af8ef6232a4cabdb6d27ee8]: Commencement: S. 43 not in force at Royal Assent, see [s. 116(2)](https://www.legislation.gov.uk/asp/2025/12/section/116/2)
+
+[^c-b0458a096fead7d1454b21c8c17da633]: Commencement: [S. 43(1)](https://www.legislation.gov.uk/asp/2025/12/section/43/1)[(3)(b)](https://www.legislation.gov.uk/asp/2025/12/section/43/3/b) in force at 1.12.2026 for specified purposes by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)
+
+[^c-525fc2eb2c81611eaa5caea6172eae96]: Commencement: [S. 43(3)(a)](https://www.legislation.gov.uk/asp/2025/12/section/43/3/a) in force at 1.12.2026 by [S.S.I. 2026/334](https://www.legislation.gov.uk/ssi/2026/334), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/334/regulation/2/2), [sch.](https://www.legislation.gov.uk/ssi/2026/334/schedule)

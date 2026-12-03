@@ -3,7 +3,7 @@ title: Police and Fire Reform (Scotland) Act 2012, SCHEDULE 3
 act: Police and Fire Reform (Scotland) Act 2012
 section: schedule-3
 status: repealed
-text_date: '2025-12-29'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2012/8/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

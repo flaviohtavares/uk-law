@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised
 made_date: '2026-04-29'
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
@@ -309,8 +309,6 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 #### Chapter 7 — Licensing of gambling premises
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 - [Section 87 — Licensing of gambling premises: impact assessments](part-3/section-87.md)
 

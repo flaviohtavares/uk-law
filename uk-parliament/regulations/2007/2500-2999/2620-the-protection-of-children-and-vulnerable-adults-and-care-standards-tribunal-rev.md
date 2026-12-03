@@ -3,15 +3,15 @@ title: The Protection of Children and Vulnerable Adults and Care Standards Tribu
 id: uksi/2007/2620
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-05'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2620
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2620/pdfs/uksiem_20072620_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2620/pdfs/uksi_20072620_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2620/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2620/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Protection of Children and Vulnerable Adults and Care Standards Tribunal (Review of Inclusion in the PoCA List and Review of Section 142 Directions) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2620
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2620
 
@@ -44,11 +48,11 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 In accordance with section 8 of the Tribunals and Inquiries Act 1992[^f00002] he has consulted the Council on Tribunals.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-0528d888608dc5cde74ea3b35a70c36b]
 
 These Regulations may be cited as the Protection of Children and Vulnerable Adults and Care Standards Tribunal (Review of Inclusion in the PoCA List and Review of Section 142 Directions) Regulations 2007 and come into force on 1st October 2007.
 
-## 2. Review of inclusion in the PoCA List
+## 2. Review of inclusion in the PoCA List[^c-4f0274ac80b936aa59e1ab97c89acd35]
 
 (1) The Protection of Children and Vulnerable Adults and Care Standards Tribunal (Review of Disqualification Orders) Regulations 2006[^f00003] apply in relation to applications to the Tribunal under sections 4A and 4B of the Protection of Children Act 1999[^f00004] with the following modifications.
 
@@ -99,7 +103,7 @@ These Regulations may be cited as the Protection of Children and Vulnerable Adul
 
 (6) In regulation 20(2) (powers of Tribunal on review), after “the applicant” insert “and the Secretary of State for Children, Schools and Families”.
 
-## 3. Review of section 142 directions
+## 3. Review of section 142 directions[^c-d5470b3f5546fe0a63b0a1533c15b102]
 
 (1) The Protection of Children and Vulnerable Adults and Care Standards Tribunal (Review of Disqualification Orders) Regulations 2006 apply in relation to applications to the Tribunal under regulations 10, 10A and 11 of the Education (Prohibition from Teaching or Working with Children) Regulations 2003[^f00005] with the following modifications.
 
@@ -197,9 +201,15 @@ These Regulations apply The Protection of Children and Vulnerable Adults and Car
 
 [^f00002]: Footnote: [1992 c. 53](https://www.legislation.gov.uk/ukpga/1992/53) (“the 1992 Act”). Paragraph 36B of Schedule 1 to the 1992 Act was inserted by paragraph 8 of Schedule 1 to the 1999 Act, as renumbered and amended by paragraph 21 of Schedule 4 to the CSA 2000.
 
+[^c-0528d888608dc5cde74ea3b35a70c36b]: Commencement: Reg. 1 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2620/regulation/1)
+
+[^c-4f0274ac80b936aa59e1ab97c89acd35]: Commencement: Reg. 2 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2620/regulation/1)
+
 [^f00003]: Footnote: [S.I. 2006/1929](https://www.legislation.gov.uk/uksi/2006/1929).
 
 [^f00004]: Footnote: Sections 4A and 4B were inserted by paragraph 155 of Schedule 7 to the CJCSA 2000.
+
+[^c-d5470b3f5546fe0a63b0a1533c15b102]: Commencement: Reg. 3 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2620/regulation/1)
 
 [^f00005]: Footnote: [S.I. 2003/1184](https://www.legislation.gov.uk/uksi/2003/1184). Regulation 10A was inserted by, and regulations 10 and 11 amended by, regulations 6, 7 and 8 of [S.I. 2007/195](https://www.legislation.gov.uk/uksi/2007/195). There are other amendments not relevant to these Regulations.
 

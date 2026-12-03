@@ -3,7 +3,7 @@ title: Gambling Act 2005, section 349
 act: Gambling Act 2005
 section: '349'
 status: revised-with-pending-changes
-text_date: '2025-07-22'
+text_date: '2026-11-27'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/2005/19/section/349
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Gambling Act 2005, section 349
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2025-07-22. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/19
 >
 > Extent: England, Wales, Scotland.
 
@@ -39,6 +39,13 @@ summary: ''
 - (b) one or more persons who appear to the authority to represent the interests of persons carrying on gambling businesses in the authority's area, and
 - (c) one or more persons who appear to the authority to represent the interests of persons who are likely to be affected by the exercise of the authority's functions under this Act.
 
+(3A)[^c-4e714589f4c9626858cf1f524ca23860] Subsection (3) does not require consultation in relation to a—
+
+- (a) gambling impact assessment (within the meaning of section 153A) of which a summary is included in the statement being prepared or revised, or
+- (b) a presumption of the kind referred to in section 165A(1)(b) included in that statement;
+
+and, instead, see section 153A(6).
+
 (4) The Secretary of State may make regulations about—
 
 - (a) the form of statements under this section;
@@ -55,4 +62,6 @@ summary: ''
 
 [^c-7485fd219725541d30d8fc202278b205]: Commencement: S. 349 in force at 31.3.2006 by [S.I. 2006/631](https://www.legislation.gov.uk/uksi/2006/631), [art. 2(1)(b)](https://www.legislation.gov.uk/uksi/2006/631/article/2/1/b)
 
-[^c-468fa1e62bd5a5b67659dfa403e7772c]: Modification: S. 349(6): 31.1.2007 appointed for the purposes of s. 349 by S.I. 2006/637, art. 2
+[^c-4e714589f4c9626858cf1f524ca23860]: Textual amendment: [S. 349(3A)](https://www.legislation.gov.uk/ukpga/2005/19/section/349/3A) inserted (27.11.2026) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 87(5)](https://www.legislation.gov.uk/ukpga/2026/23/section/87/5), [108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/a) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
+[^c-468fa1e62bd5a5b67659dfa403e7772c]: Modification: S. 349(6): 31.1.2007 appointed for the purposes of s. 349 by [S.I. 2006/637](https://www.legislation.gov.uk/uksi/2006/637), art. 2

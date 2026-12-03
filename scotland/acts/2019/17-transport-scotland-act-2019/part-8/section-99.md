@@ -3,7 +3,7 @@ title: Transport (Scotland) Act 2019, section 99
 act: Transport (Scotland) Act 2019
 section: '99'
 status: not-yet-in-force
-text_date: '2024-12-26'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2019/17/section/99
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

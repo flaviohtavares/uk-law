@@ -161,7 +161,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Digital Economy Act 2017 (Commencement No. 1) Regulations 2017](../uk-parliament/regulations/2017/0500-0999/765-the-digital-economy-act-2017-commencement-no-1-regulations-2017.md) *(as originally made)*
 - [The Medical Devices (Fees Amendment) Regulations 2017](../uk-parliament/regulations/2017/0000-0499/207-the-medical-devices-fees-amendment-regulations-2017.md) *(as originally made)*
-- [The Recreational Craft Regulations 2017](../uk-parliament/regulations/2017/0500-0999/737-the-recreational-craft-regulations-2017/README.md) *(changes pending)*
+- [The Recreational Craft Regulations 2017](../uk-parliament/regulations/2017/0500-0999/737-the-recreational-craft-regulations-2017/README.md)
 - [The Tobacco Products and Herbal Products for Smoking (Fees) Regulations 2017](../uk-parliament/regulations/2017/0000-0499/409-the-tobacco-products-and-herbal-products-for-smoking-fees-regulations-2017.md)
 
 **2016**
@@ -173,9 +173,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electrical Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1101-the-electrical-equipment-safety-regulations-2016/README.md)
 - [The Electronic Cigarettes etc. (Fees) Regulations 2016](../uk-parliament/regulations/2016/0500-0999/521-the-electronic-cigarettes-etc-fees-regulations-2016.md)
 - [The Lifts (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1186-the-lifts-amendment-regulations-2016.md)
-- [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md) *(changes pending)*
+- [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md)
 - [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md)
-- [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md) *(changes pending)*
+- [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md)
 - [The Tobacco and Related Products (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1127-the-tobacco-and-related-products-amendment-regulations-2016.md) *(as originally made)*
 - [The Tobacco and Related Products Regulations 2016](../uk-parliament/regulations/2016/0500-0999/507-the-tobacco-and-related-products-regulations-2016.md) *(changes pending)*
 

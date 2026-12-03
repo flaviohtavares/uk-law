@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised
 made_date: '2026-05-13'
-text_date: '2026-05-14'
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2026/14
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Building Safety Levy (Scotland) Act 2026
 
-> Text as at 2026-05-14.
+> Text as at 2026-12-01.
 >
 > Extent: Scotland.
 
@@ -73,9 +73,9 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ## Part 2 — Key Concepts
 
-**Not yet in force.**
-
 ### Building control events
+
+**Not yet in force.**
 
 #### 3. Meaning of “building control event”[^c-0ffdeaa19ac1c95a882bd4366735389c]
 
@@ -96,6 +96,8 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 ### Types of new buildings which may be taxable
 
 #### 4. Meaning of “new residential unit”[^c-92b3cc4da9fbd037741235691b82b208]
+
+**Not yet in force.**
 
 (1) A “**new residential unit**” means a unit—
 
@@ -133,6 +135,8 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 #### 5. Exempt new residential units[^c-aec403c5c47191748a8776da34fc0901]
 
+**Not yet in force.**
+
 An “exempt new residential unit” is a building or part of a building which, on the building completion date, is—
 
 - (a) a pre-existing residence, that is a building or part of a building which—
@@ -146,7 +150,7 @@ An “exempt new residential unit” is a building or part of a building which, 
   - (ii) section 92 of the Housing (Scotland) Act 2001 (local authority assistance for housing purposes),
 - (d) situated on an island (within the meaning given by section 1 of the Islands (Scotland) Act 2018).
 
-#### 6. Power to modify types of buildings which may be taxable[^c-3a0ea15a31813c844a8ac1743bebf4d1]
+#### 6. Power to modify types of buildings which may be taxable[^c-3a0ea15a31813c844a8ac1743bebf4d1][^c-a57d4929376415be30f942be7cbf8931]
 
 (1) The Scottish Ministers may by regulations modify—
 
@@ -171,7 +175,7 @@ An “exempt new residential unit” is a building or part of a building which, 
 - (b) persons whom the Scottish Ministers consider represent the interests of the residential property development sector, and
 - (c) such other persons as the Scottish Ministers consider appropriate.
 
-#### 7. Amendment of the Building (Scotland) Act 2003[^c-45016a827d7f5614c7121dc0cd4a238f]
+#### 7. Amendment of the Building (Scotland) Act 2003[^c-45016a827d7f5614c7121dc0cd4a238f][^c-7f2c0561f58bea2db194e01039135418]
 
 In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) insert—
 
@@ -180,6 +184,8 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 .
 
 ### Liability to pay levy
+
+**Not yet in force.**
 
 #### 8. Person liable to pay levy[^c-7863502cebb104c1fca13237fd22ed77]
 
@@ -194,11 +200,9 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 
 ## Part 3 — Calculation and use of Levy
 
-**Not yet in force.**
-
 ### Amount of levy
 
-#### 9. Charging and rate of levy[^c-5d2c409499008ba013fe9d88f25aed77]
+#### 9. Charging and rate of levy[^c-5d2c409499008ba013fe9d88f25aed77][^c-ee502cbd8faef1413b4d288bc89e78fe]
 
 (1) The levy is to be charged only on a taxable building control event (see Step 4 of section 10(1)).
 
@@ -259,12 +263,12 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 - (a) if the result of the calculation after Step 2 or Step 3 is zero or fewer, no levy is payable in that accounting period,
 - (b) an amount of levy-free allowance is taken to have been used for the purposes of paragraph (a) of Step 3 if it has been deducted under that Step to reduce, to zero or more, the amount of events in an earlier accounting period in the same financial year.
 
-(3) In this Act, “**financial year**” means a period of—
+(3)[^c-51787d0700b3edad17ff17ec76bc173b] In this Act, “**financial year**” means a period of—
 
 - (a) 12 months beginning on 1 April and ending on the following 31 March, or
 - (b) such other period of 12 months as the Scottish Ministers may by regulations specify.
 
-(4) Before making regulations under subsection (3)(b), the Scottish Ministers must consult—
+(4)[^c-51787d0700b3edad17ff17ec76bc173b] Before making regulations under subsection (3)(b), the Scottish Ministers must consult—
 
 - (a) Revenue Scotland,
 - (b) persons whom the Scottish Ministers consider represent the interests of the residential property development sector, and
@@ -272,7 +276,7 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 
 ### Reliefs and allowances
 
-#### 11. Reliefs[^c-d07a0779688add2919fd2a5b67dc9900]
+#### 11. Reliefs[^c-d07a0779688add2919fd2a5b67dc9900][^c-35256e614393f3c0cfe9749611523892]
 
 (1) The Scottish Ministers may, by regulations, make provision for and in connection with reliefs from the levy in relation to certain building control events, which may be deducted under Step 2 of section 10(1).
 
@@ -298,9 +302,9 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 
 (1) In each financial year, a taxpayer is entitled to deduct 29 building control events (a “levy-free allowance”) under Step 3 of section 10(1).
 
-(2) The Scottish Ministers may, by regulations, make further provision for and in connection with the levy-free allowance.
+(2)[^c-b3e7c2e804cbee22ef2707168e2f9a3b] The Scottish Ministers may, by regulations, make further provision for and in connection with the levy-free allowance.
 
-(3) Regulations under subsection (2) may, in particular, include provision—
+(3)[^c-b3e7c2e804cbee22ef2707168e2f9a3b] Regulations under subsection (2) may, in particular, include provision—
 
 - (a) setting the number of building control events which constitute a levy-free allowance,
 - (b) setting different numbers of building control events constituting levy-free allowances for different purposes,
@@ -313,12 +317,14 @@ In section 36 of the Building (Scotland) Act 2003 (forms), after subsection (2) 
 - (i) specifying the accounting period or financial year in which the first levy-free allowance period commences, and
 - (j) for carrying forward unused levy-free allowance from the two accounting periods or financial years preceding the accounting period or financial year.
 
-(4) Before making regulations under subsection (2), the Scottish Ministers must consult—
+(4)[^c-b3e7c2e804cbee22ef2707168e2f9a3b] Before making regulations under subsection (2), the Scottish Ministers must consult—
 
 - (a) persons whom they consider represent the interests of the residential property development sector, and
 - (b) such other persons as the Scottish Ministers consider appropriate.
 
 ### Proceeds of levy
+
+**Not yet in force.**
 
 #### 13. Use of proceeds of levy[^c-12c811cf2cd94a73e1ee170035ab37d3]
 
@@ -326,11 +332,11 @@ The proceeds of the levy must be used by the Scottish Ministers for the purposes
 
 ## Part 4 — Administration of Levy
 
-**Not yet in force.**
-
 ### Registration
 
 #### 14. Scottish building safety levy register[^c-304bf3eb36862ead639e740a895ff51b]
+
+**Not yet in force.**
 
 (1) Revenue Scotland must keep a register (to be known as the Scottish building safety levy register) containing such information as Revenue Scotland considers is required for the purposes of the collection and management of the levy.
 
@@ -381,12 +387,12 @@ if, in either case, any subsequent building control event for that unit would be
 
 (5) Where any two or more bodies corporate are treated as members of the same group by virtue of section 26 they must be registered together as one person in the name of the representative member.
 
-(6) The Scottish Ministers may by regulations make provision for and in connection with—
+(6)[^c-fefc6feaaabd8d71c6d255444fd19176] The Scottish Ministers may by regulations make provision for and in connection with—
 
 - (a) exemptions from the requirement to be registered under this section, and
 - (b) exemptions from other requirements imposed by or under this Act on registrable persons.
 
-(7) Regulations under subsection (6) may, in particular, include provision—
+(7)[^c-fefc6feaaabd8d71c6d255444fd19176] Regulations under subsection (6) may, in particular, include provision—
 
 - (a) specifying any conditions or restrictions on exemptions,
 - (b) specifying what records or documents an exempt person is required to keep,
@@ -399,12 +405,16 @@ if, in either case, any subsequent building control event for that unit would be
 
 #### 16. Voluntary registration for levy[^c-c070866555413cf61f2de939efec5014]
 
+**Not yet in force.**
+
 Where a person intends to or is carrying out the construction or conversion of a new residential unit which may result in a registrable event—
 
 - (a) the person may notify Revenue Scotland of those activities, and
 - (b) Revenue Scotland may register the person with effect from the time of the notification.
 
 #### 17. Cancellation of registration for levy[^c-26755fd871c5c1f71de285ffcd14ddfa]
+
+**Not yet in force.**
 
 (1) A registered person who ceases to carry out any activities that will result in a registrable event must notify Revenue Scotland.
 
@@ -429,7 +439,7 @@ Where a person intends to or is carrying out the construction or conversion of a
 - (a) a person notifies Revenue Scotland under subsection (1), and
 - (b) Revenue Scotland is satisfied that the person has not carried out, is not carrying out, and will not carry out, any activities that will result in a registrable event.
 
-#### 18. Registration: notification and compliance[^c-bf62a225605347e82b4a80ac9be96844]
+#### 18. Registration: notification and compliance[^c-bf62a225605347e82b4a80ac9be96844][^c-5f4ea4898576bed3763e123b005f635c]
 
 The Scottish Ministers may by regulations make provision for and in connection with—
 
@@ -442,7 +452,7 @@ The Scottish Ministers may by regulations make provision for and in connection w
 
 ### Accounting for levy and record-keeping
 
-#### 19. Accounting for levy by return and time for payment[^c-5a20f2e4dbb5902b3a247af8e87fb603]
+#### 19. Accounting for levy by return and time for payment[^c-5a20f2e4dbb5902b3a247af8e87fb603][^c-18e5193cadda888926dc699e9fafdb47]
 
 The Scottish Ministers may, by regulations—
 
@@ -453,6 +463,8 @@ The Scottish Ministers may, by regulations—
 - (b) specify the circumstances in which a registrable person is not required to make returns.
 
 #### 20. Form and content of returns[^c-4e015fe096aa0b622e67d98bf4dc148b]
+
+**Not yet in force.**
 
 (1) A return under this Act must—
 
@@ -466,6 +478,8 @@ The Scottish Ministers may, by regulations—
 
 #### 21. Communications from taxpayers to Revenue Scotland[^c-7a4fd72a7338c289b5848721d920d023]
 
+**Not yet in force.**
+
 (1) Any notice, application or other thing that a person is required or permitted by provision made in or under this Act to give to Revenue Scotland must comply with the requirements set out in subsection (2).
 
 (2) The requirements are that the notice, application or other thing—
@@ -478,7 +492,7 @@ The Scottish Ministers may, by regulations—
 
 ### Information sharing
 
-#### 22. Information sharing[^c-36617f385ce31c7aca740a58c4d11381]
+#### 22. Information sharing[^c-36617f385ce31c7aca740a58c4d11381][^c-86a6d5229720073bbf241308eeb9623a]
 
 (1) The Scottish Ministers may by regulations make provision for or in connection with a requirement for information relating to the levy to be disclosed between a relevant entity and Revenue Scotland for the purposes of administering the levy.
 
@@ -511,7 +525,7 @@ The Scottish Ministers may, by regulations—
 
 ### Non-resident taxpayers
 
-#### 23. Appointment of tax representatives[^c-6898bfef27fcfe6e965c3ebc0ec25d91]
+#### 23. Appointment of tax representatives[^c-6898bfef27fcfe6e965c3ebc0ec25d91][^c-8504cf820f335509328af2dbb2deab7f]
 
 (1) The Scottish Ministers may by regulations make provision for securing that every non-resident taxpayer, for the purposes of paying the levy, appoints a person resident in the United Kingdom to act as the taxpayer’s tax representative.
 
@@ -537,7 +551,7 @@ The Scottish Ministers may, by regulations—
 
 (1) The tax representative of a non-resident taxpayer is entitled to act on the non-resident taxpayer’s behalf for the purposes of any provision made by or under this Act.
 
-(2) The tax representative of a non-resident taxpayer must, except to such extent as the Scottish Ministers by regulations provide otherwise, secure the non-resident taxpayer’s compliance with any requirements (including any requirements arising before that person became the non-resident taxpayer’s tax representative) in relation to the levy imposed under—
+(2)[^c-ad757a0530ef15c520a29c8132a79570] The tax representative of a non-resident taxpayer must, except to such extent as the Scottish Ministers by regulations provide otherwise, secure the non-resident taxpayer’s compliance with any requirements (including any requirements arising before that person became the non-resident taxpayer’s tax representative) in relation to the levy imposed under—
 
 - (a) this Act or any regulations made under this Act, or
 - (b) the Revenue Scotland and Tax Powers Act 2014 or any orders or regulations made under that Act.
@@ -553,6 +567,8 @@ The Scottish Ministers may, by regulations—
 
 #### 25. Definition of “business premises” to exclude premises of tax representatives[^c-e3ba87737025890b60b614e57f0f6fdf]
 
+**Not yet in force.**
+
 (1) The Revenue Scotland and Tax Powers Act 2014 is modified as follows.
 
 (2) In section 141 (power to inspect business premises), in subsection (3A)(b)—
@@ -563,6 +579,8 @@ The Scottish Ministers may, by regulations—
 ### Special cases
 
 #### 26. Groups of companies[^c-439eade75782e04f23e45ae3b97a8f59]
+
+**Not yet in force.**
 
 (1) Where any bodies corporate are treated as members of a group by virtue of this section, for the purposes of this Act—
 
@@ -617,11 +635,15 @@ The Scottish Ministers may, by regulations—
 
 #### 27. Notification of cessation of eligibility for group treatment or of having a place of business in UK[^c-0b967abf245877e01abd2fb6239a0293]
 
+**Not yet in force.**
+
 (1) A body corporate which is treated as a member of a group for the purposes of this Act and ceases to be eligible to be treated as a member of a group must notify Revenue Scotland immediately of that fact.
 
 (2) A body corporate which is designated as representative member in relation to any other bodies corporate must not cease to have an established place of business in the United Kingdom without first notifying Revenue Scotland of that fact.
 
 #### 28. Group treatment: change to application or notification[^c-3d1e2e0449e74da78ac91b1dcd1dad26]
+
+**Not yet in force.**
 
 A body corporate which has made—
 
@@ -631,6 +653,8 @@ A body corporate which has made—
 must notify Revenue Scotland immediately if any information contained in or provided in connection with that application or notification becomes inaccurate.
 
 #### 29. Group treatment: substitution and termination[^c-02b49b7834f0c26b6efd464ee13a811a]
+
+**Not yet in force.**
 
 (1) Subsection (2) applies where—
 
@@ -654,7 +678,7 @@ Revenue Scotland must, by notice given to that person, terminate that treatment 
 
 #### 30. Partnerships and unincorporated bodies etc.[^c-a8a9bd202d937d1e5774a3fbb224e7cb]
 
-(1) The Scottish Ministers may by regulations make provision applying the requirements of this Act to cases where a business is carried on—
+(1)[^c-9b93b120dde2230502ba6b107abda5d7] The Scottish Ministers may by regulations make provision applying the requirements of this Act to cases where a business is carried on—
 
 - (a) in partnership, or
 - (b) by an unincorporated body.
@@ -668,7 +692,7 @@ Revenue Scotland must, by notice given to that person, terminate that treatment 
 - (a) the body corporate requests it, and
 - (b) Revenue Scotland considers it appropriate.
 
-#### 31. Bankruptcy etc.[^c-e1cf936f5c4428d170faac1a892da521]
+#### 31. Bankruptcy etc.[^c-e1cf936f5c4428d170faac1a892da521][^c-c005f9e5f26fac4f854b7444464f29f3]
 
 (1) The Scottish Ministers may by regulations, in relation to a person carrying on a business of a registrable person in a manner described in subsection (2), make provision—
 
@@ -685,7 +709,7 @@ Revenue Scotland must, by notice given to that person, terminate that treatment 
 - (b) a person carrying on the business of a registrable person whose estate has been sequestrated,
 - (c) a person carrying on the business of a registrable person which is in liquidation, receivership or administration.
 
-#### 32. Transfer of business as a going concern[^c-92c7732ff607ba193a9012eb1ab67a0d]
+#### 32. Transfer of business as a going concern[^c-92c7732ff607ba193a9012eb1ab67a0d][^c-3b89e4fb11ef317646ba7b366ae18582]
 
 (1) The Scottish Ministers may by regulations make provision for securing continuity in the application of this Act in cases where a business carried on by a person is transferred to another person as a going concern.
 
@@ -697,6 +721,8 @@ Revenue Scotland must, by notice given to that person, terminate that treatment 
 - (d) providing that no such provision as is mentioned in paragraph (b) or (c) is to have effect in relation to any transferor and transferee unless an application to that effect has been made by them under the regulations.
 
 ### Provision of security
+
+**Not yet in force.**
 
 #### 33. Security required by individual direction[^c-d77d0cec8e02158aa41b5ef192a34f6a]
 
@@ -743,6 +769,8 @@ Revenue Scotland must, by notice given to that person, terminate that treatment 
 (4) The person must provide the security or additional security to Revenue Scotland by the date specified by Revenue Scotland.
 
 ### Delegation of functions
+
+**Not yet in force.**
 
 #### 35. Delegation of functions by Revenue Scotland[^c-26463470505b20a4353add2c4f542c66]
 
@@ -1156,17 +1184,29 @@ The short title of this Act is the Building Safety Levy (Scotland) Act 2026.
 
 [^c-3a0ea15a31813c844a8ac1743bebf4d1]: Commencement: S. 6 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-a57d4929376415be30f942be7cbf8931]: Commencement: [S. 6](https://www.legislation.gov.uk/asp/2026/14/section/6) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(a)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/a)
+
 [^c-45016a827d7f5614c7121dc0cd4a238f]: Commencement: S. 7 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-7f2c0561f58bea2db194e01039135418]: Commencement: [S. 7](https://www.legislation.gov.uk/asp/2026/14/section/7) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(b)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/b)
 
 [^c-7863502cebb104c1fca13237fd22ed77]: Commencement: S. 8 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
 [^c-5d2c409499008ba013fe9d88f25aed77]: Commencement: S. 9 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-ee502cbd8faef1413b4d288bc89e78fe]: Commencement: [S. 9](https://www.legislation.gov.uk/asp/2026/14/section/9) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(c)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/c)
+
 [^c-989671eb60f0f6c4d3276e4572549439]: Commencement: S. 10 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-51787d0700b3edad17ff17ec76bc173b]: Commencement: [S. 10(3)](https://www.legislation.gov.uk/asp/2026/14/section/10/3)[(4)](https://www.legislation.gov.uk/asp/2026/14/section/10/4) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(d)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/d)
 
 [^c-d07a0779688add2919fd2a5b67dc9900]: Commencement: S. 11 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-35256e614393f3c0cfe9749611523892]: Commencement: [S. 11](https://www.legislation.gov.uk/asp/2026/14/section/11) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(e)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/e)
+
 [^c-5fec232781526f6a6f845c223d324a73]: Commencement: S. 12 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-b3e7c2e804cbee22ef2707168e2f9a3b]: Commencement: [S. 12(2)-(4)](https://www.legislation.gov.uk/asp/2026/14/section/12/2) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(f)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/f)
 
 [^c-12c811cf2cd94a73e1ee170035ab37d3]: Commencement: S. 13 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
@@ -1174,13 +1214,19 @@ The short title of this Act is the Building Safety Levy (Scotland) Act 2026.
 
 [^c-273dbfef1e5ce53b0c4e09aed97c9b62]: Commencement: S. 15 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-fefc6feaaabd8d71c6d255444fd19176]: Commencement: [S. 15(6)](https://www.legislation.gov.uk/asp/2026/14/section/15/6)[(7)](https://www.legislation.gov.uk/asp/2026/14/section/15/7) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(g)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/g)
+
 [^c-c070866555413cf61f2de939efec5014]: Commencement: S. 16 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
 [^c-26755fd871c5c1f71de285ffcd14ddfa]: Commencement: S. 17 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
 [^c-bf62a225605347e82b4a80ac9be96844]: Commencement: S. 18 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-5f4ea4898576bed3763e123b005f635c]: Commencement: [S. 18](https://www.legislation.gov.uk/asp/2026/14/section/18) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(h)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/h)
+
 [^c-5a20f2e4dbb5902b3a247af8e87fb603]: Commencement: S. 19 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-18e5193cadda888926dc699e9fafdb47]: Commencement: [S. 19](https://www.legislation.gov.uk/asp/2026/14/section/19) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(i)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/i)
 
 [^c-4e015fe096aa0b622e67d98bf4dc148b]: Commencement: S. 20 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
@@ -1188,9 +1234,15 @@ The short title of this Act is the Building Safety Levy (Scotland) Act 2026.
 
 [^c-36617f385ce31c7aca740a58c4d11381]: Commencement: S. 22 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-86a6d5229720073bbf241308eeb9623a]: Commencement: [S. 22](https://www.legislation.gov.uk/asp/2026/14/section/22) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(j)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/j)
+
 [^c-6898bfef27fcfe6e965c3ebc0ec25d91]: Commencement: S. 23 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-8504cf820f335509328af2dbb2deab7f]: Commencement: [S. 23](https://www.legislation.gov.uk/asp/2026/14/section/23) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(k)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/k)
+
 [^c-9caf6d91e83e835e00e68f46ebdd2092]: Commencement: S. 24 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-ad757a0530ef15c520a29c8132a79570]: Commencement: [S. 24(2)](https://www.legislation.gov.uk/asp/2026/14/section/24/2) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(l)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/l)
 
 [^c-e3ba87737025890b60b614e57f0f6fdf]: Commencement: S. 25 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
@@ -1204,9 +1256,15 @@ The short title of this Act is the Building Safety Levy (Scotland) Act 2026.
 
 [^c-a8a9bd202d937d1e5774a3fbb224e7cb]: Commencement: S. 30 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-9b93b120dde2230502ba6b107abda5d7]: Commencement: [S. 30(1)](https://www.legislation.gov.uk/asp/2026/14/section/30/1) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(m)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/m)
+
 [^c-e1cf936f5c4428d170faac1a892da521]: Commencement: S. 31 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 
+[^c-c005f9e5f26fac4f854b7444464f29f3]: Commencement: [S. 31](https://www.legislation.gov.uk/asp/2026/14/section/31) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(n)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/n)
+
 [^c-92c7732ff607ba193a9012eb1ab67a0d]: Commencement: S. 32 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
+
+[^c-3b89e4fb11ef317646ba7b366ae18582]: Commencement: [S. 32](https://www.legislation.gov.uk/asp/2026/14/section/32) in force at 1.12.2026 by [S.S.I. 2026/324](https://www.legislation.gov.uk/ssi/2026/324), [reg. 2(o)](https://www.legislation.gov.uk/ssi/2026/324/regulation/2/o)
 
 [^c-d77d0cec8e02158aa41b5ef192a34f6a]: Commencement: S. 33 not in force at Royal Assent, see [s. 52(2)](https://www.legislation.gov.uk/asp/2026/14/section/52/2)
 

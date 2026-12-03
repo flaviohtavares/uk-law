@@ -6,13 +6,13 @@ Laws in force under the legislation.gov.uk subject heading **OVERSEAS TERRITORIE
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Saint Helena Act 1833](../uk-parliament/acts/public/will4-3-4/85-saint-helena-act-1833.md) — 33 regulations on this topic made under it
+- [Saint Helena Act 1833](../uk-parliament/acts/public/will4-3-4/85-saint-helena-act-1833.md) — 32 regulations on this topic made under it
 - [Administration of Justice Act 1956](../uk-parliament/acts/public/eliz2-4-5/46-administration-of-justice-act-1956.md) — 6 regulations on this topic made under it
 - [Colonial Courts of Admiralty Act 1890](../uk-parliament/acts/public/vict-53-54/27-colonial-courts-of-admiralty-act-1890.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-114 in force.
+113 in force.
 
 **2026**
 
@@ -137,7 +137,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Liberia (Restrictive Measures) (Overseas Territories) (Amendment No. 2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2138-the-liberia-restrictive-measures-overseas-territories-amendment-no-2-order-2007.md) *(changes pending)*
 - [The Liberia (Restrictive Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/0000-0499/284-the-liberia-restrictive-measures-overseas-territories-amendment-order-2007.md) *(changes pending)*
 
 **2006**

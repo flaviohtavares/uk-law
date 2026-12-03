@@ -12,7 +12,7 @@ summary: ''
 
 # Wildlife and Countryside Act 1981, section 28D
 
-> **Warning: changes not yet applied to this text (48).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/69
+> **Warning: changes not yet applied to this text (51).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/69
 >
 > Extent: England, Wales.
 

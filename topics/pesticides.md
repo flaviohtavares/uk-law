@@ -22,7 +22,7 @@ Laws in force under the legislation.gov.uk subject heading **PESTICIDES**. Repea
 
 - [The Chemicals (Health and Safety) and Genetically Modified Organisms (Contained Use) (Amendment etc.) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1500-1999/1567-the-chemicals-health-and-safety-and-genetically-modified-organisms-contained-use/README.md) *(as originally made)*
 - [The Genetically Modified Organisms and Pesticides (EU Exit) (Scotland) (Amendment etc.) Regulations 2020](../scotland/regulations/2020/0000-0499/381-the-genetically-modified-organisms-and-pesticides-eu-exit-scotland-amendment-etc.md) *(as originally made)*
-- [The Official Controls (Plant Protection Products) Regulations (Northern Ireland) 2020.](../northern-ireland/regulations/2020/0000-0499/360-the-official-controls-plant-protection-products-regulations-northern-ireland-202.md) *(as originally made)*
+- [The Official Controls (Plant Protection Products) Regulations (Northern Ireland) 2020.](../northern-ireland/regulations/2020/0000-0499/360-the-official-controls-plant-protection-products-regulations-northern-ireland-202.md) *(changes pending)*
 - [The Official Controls (Plant Protection Products) Regulations 2020](../uk-parliament/regulations/2020/0500-0999/552-the-official-controls-plant-protection-products-regulations-2020.md)
 - [The Pesticides (Amendment) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1376-the-pesticides-amendment-eu-exit-regulations-2020.md) *(as originally made)*
 

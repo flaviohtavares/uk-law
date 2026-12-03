@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **HIGHWAYS**. Repeale
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Highways Act 1980](../../uk-parliament/acts/public/1980/66-highways-act-1980/README.md) *(changes pending)* — 1411 regulations on this topic made under it
+- [Highways Act 1980](../../uk-parliament/acts/public/1980/66-highways-act-1980/README.md) *(changes pending)* — 1410 regulations on this topic made under it
 - [Traffic Management Act 2004](../../uk-parliament/acts/public/2004/18-traffic-management-act-2004/README.md) *(changes pending)* — 108 regulations on this topic made under it
 - [New Roads and Street Works Act 1991](../../uk-parliament/acts/public/1991/22-new-roads-and-street-works-act-1991/README.md) *(changes pending)* — 68 regulations on this topic made under it
 - [Severn Bridges Act 1992](../../uk-parliament/acts/public/1992/3-severn-bridges-act-1992.md) — 28 regulations on this topic made under it
@@ -18,7 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1717 in force, by year:
+1716 in force, by year:
 
 | year | in force |
 |---|---|
@@ -41,7 +41,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 12 |
 | [2009](2009.md) | 46 |
 | [2008](2008.md) | 34 |
-| [2007](2007.md) | 38 |
+| [2007](2007.md) | 37 |
 | [2006](2006.md) | 52 |
 | [2005](2005.md) | 34 |
 | [2004](2004.md) | 45 |

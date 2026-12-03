@@ -3,16 +3,16 @@ title: 'The Mental Health (England and Wales Cross-border transfer: patients sub
 id: ssi/2008/356
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-11-02'
-text_date: '2008-11-03'
+text_date: '2017-06-30'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/356
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/356/pdfs/ssien_20080356_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/356/pdfs/ssi_20080356_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/356/data.pdf
-pending_changes: 24
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008
 
-> **Warning: changes not yet applied to this text (24).** Text as at 2008-11-03. See https://www.legislation.gov.uk/changes/affected/ssi/2008/356
+> Text as at 2017-06-30.
 >
 > Extent: Scotland.
 
@@ -50,17 +50,26 @@ In accordance with section 326(4) of that Act a draft of this instrument has bee
 
 (1) These Regulations may be cited as the Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008 and shall come into force on 3rd November 2008.
 
+(1A)[^c-30a044df6a3f9faddcb8e92fa44f9255] These Regulations may also be cited as the Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008.
+
 (2) In these Regulations–
 
 - “the 1995 Act” means the Criminal Procedure (Scotland) Act 1995[^f00002];
 - “the 2003 Act” means the Mental Health (Care and Treatment) (Scotland) Act 2003;
-- “the appropriate national authority” means the appropriate national authority as mentioned in section 80ZA of the Mental Health Act 1983[^f00003];
+- [^c-3c4e9d869c0337abef9c213b803024bf]...
 - “corresponding requirement” means a corresponding requirement as mentioned in section 289(4) of the 2003 Act[^f00004];
 - “patient’s order” means the relevant requirement to which the patient is subject;
 - “receiving hospital” means the hospital in Scotland which it is proposed will supervise the patient;
 - “reception in Scotland” means the arrival of the patient at the place in Scotland at which the patient is to reside and “received” shall be interpreted accordingly;
 - “relevant local authority” means if the patient was not resident in Scotland before being admitted to hospital the local authority for the area in which the hospital is situated;
 - “relevant requirement” means a relevant requirement as mentioned in section 289(3) of the 2003 Act;
+- “relevant territory” means—[^c-9d1513b46dba38463e78da5caa83f163]
+  - (a) England;
+  - (b) Wales;
+  - (c) Northern Ireland;
+  - (d) any of the Channel Islands;
+  - (e) the Isle of Man; or
+  - (f) a member State of the European Union (apart from the United Kingdom);
 - “responsible clinician” means the responsible clinician within the meaning of section 34(1) of the Mental Health Act 1983[^f00005];
 - “responsible hospital” means the responsible hospital within the meaning of section 80C(4) of the Mental Health Act 1983[^f00006];
 - “warrant for removal” means a warrant issued under regulation 7; and
@@ -75,14 +84,14 @@ In accordance with section 326(4) of that Act a draft of this instrument has bee
 
 (2) Part II applies to the removal of a patient subject to a relevant requirement from Scotland to England or Wales.
 
-(3) Part III applies to the reception in Scotland of a person subject to corresponding requirements in England or Wales.
+(3) Part III applies to the reception in Scotland of a person subject to corresponding requirements in a relevant territory[^c-bf340a986a0bab3506e2e95d54d79856].
 
 (4) Nothing in these Regulations authorises the removal from Scotland of a patient subject to:
 
 - (a) an interim compulsory treatment order or interim compulsion order;
 - (b) sections 113 to 115 or 176 and 177 of the 2003 Act;
 
-or the reception in Scotland of a person subject to measures corresponding or similar to those referred to in this paragraph in England or Wales.
+or the reception in Scotland of a person subject to measures corresponding or similar to those referred to in this paragraph in a relevant territory[^c-7448e217fea898c13dea165dcb33b937].
 
 ## PART II — REMOVAL OF PATIENTS FROM SCOTLAND
 
@@ -136,6 +145,7 @@ The responsible medical officer shall, as soon as practicable after making a dec
 - (b) the patient’s named person;
 - (c) any guardian of the patient;
 - (d) any welfare attorney of the patient;
+- (da)[^c-c58d9b962869c9ae517576aba44b1cba] the patient’s primary carer;
 - (e) the Commission;
 - (f) the managers of the hospital specified in the patient’s order;
 - (g) the mental health officer;
@@ -179,6 +189,26 @@ The responsible medical officer shall, as soon as practicable after making a dec
 
 (4) The responsible medical officer shall, if so directed by the Tribunal under paragraph (3)(b), issue a warrant for removal, in accordance with regulation 7, which shall authorise that patient’s removal from Scotland, and that as soon as practicable after the direction is made.
 
+### 8A. Ability to initiate appeal if no named person[^c-b2bf3d35a40308ad337ace457f67f456]
+
+(1) An appeal under regulation 8 may be initiated by one of the persons mentioned in paragraph (2) if—
+
+- (a) the patient does not have a named person;
+- (b) the patient has attained the age of 16 years; and
+- (c) the patient is incapable in relation to a decision as to whether to initiate an appeal.
+
+(2) The persons who may initiate an appeal by virtue of paragraph (1) are—
+
+- (a) any guardian of the patient;
+- (b) any welfare attorney of the patient;
+- (c) unless the patient has made a written declaration precluding the person (or all persons) from initiating the appeal—
+  - (i) the patient’s primary carer; and
+  - (ii) the patient’s nearest relative.
+
+(3) In paragraph (1)(c), “incapable” has the same meaning as in section 250 of the 2003 Act.
+
+(4) Subsections (2), (3) to (5) and (7) of section 250 of the 2003 Act apply to a declaration mentioned in paragraph (2)(c) as they apply to a nomination to which subsection (1) of that section relates (with that section to be read accordingly).
+
 ### 9. Appeal from Tribunal[^c-97cb682852359aadd81b38de61a0c25e]
 
 (1) Subject to the modifications in paragraphs (2) and (3), sections 320 and 321 of the 2003 Act apply to decisions of the Tribunal to make or refuse to make an order under regulation 8(2).
@@ -186,6 +216,8 @@ The responsible medical officer shall, as soon as practicable after making a dec
 (2) In section 320(5) omit paragraphs (c) and (d).
 
 (3) In section 321(2) after the words “this Act”, add “as modified by the Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008[^f00008]”.
+
+(4)[^c-b23699587e183468fa7bd1fd01925f8b] In relation to a case in which section 320 or 321 of the 2003 Act applies by virtue of this regulation, subsection (5) of section 257A of the 2003 Act (ability to act if no named person) is to be ignored.
 
 ### 10. Notification requirements: post removal[^c-753f8471f0611fc23a45e7601219ce5e]
 
@@ -238,19 +270,21 @@ Where a patient who is subject to a relevant requirement by virtue of the 2003 A
 
 ### 14. Reception in Scotland: consent[^c-9fdbc8ecd7754dc5c742e768ef478995]
 
-(1) This regulation applies where it is proposed that a person (referred to in this Part as a “patient”) who is subject to corresponding requirements in England and Wales and removed from there will be received in Scotland.
+(1) This regulation applies where it is proposed that a person (referred to in this Part as a “patient”) who is subject to corresponding requirements in a relevant territory[^c-e2a98fd1f3b8cef2aa22e52b584deb5c] and removed from there will be received in Scotland.
 
 (2) No such patient will be received in Scotland without the consent of the managers of the receiving hospital.
 
 (3) The managers of the receiving hospital will consider a request for consent to the reception of such a patient where–
 
-- (a) the request is made in pursuance of provisions having effect in England and Wales; and
+- (a) the request is made in pursuance of provisions having effect in the territory from which the request is made[^c-3976143a02a3e2600293f0c742f6a08c]; and
 - (b) the request contains the information set out in paragraph (4).
 
 (4) The information referred to in paragraph (3) is–
 
 - (a) the name and address of the patient;
 - (b) the name and address of the patient’s nearest relative or primary carer, if any;
+- (ba)[^c-0f7b26dbd703e1463dd6908046fd987f] the name and address of any guardian of the patient;
+- (bb) the name and address of any welfare attorney of the patient;
 - (c) the type (or types) of mental disorder that the patient has (by reference to the appropriate paragraph (or paragraphs) of the definition of “mental disorder” in section 328(1) of the 2003 Act (meaning of “mental disorder”));
 - (d) details of the corresponding requirements to which the patient is currently subject;
 - (e) the date on which it is proposed that the transfer will take place; and
@@ -259,11 +293,11 @@ Where a patient who is subject to a relevant requirement by virtue of the 2003 A
 (5) The managers of the receiving hospital shall as soon as reasonably practicable–
 
 - (a) consider the request; and
-- (b) give notice to the appropriate national authority informing them whether they consent to the reception in Scotland of the patient.
+- (b) give notice to the person who made the request stating[^c-4b2d41c82474f736d45186c80ad742ce] whether they consent to the reception in Scotland of the patient.
 
 ### 15. Directions[^c-ee2d0d2f4b5b3ec9e18bce2e1496bf57]
 
-Where the managers of the receiving hospital consent to the reception in Scotland of a patient in accordance with regulation 14, they shall consider whether any directions for the patient’s conveyance to that patient’s destination in Scotland have been given by the appropriate national authority, and may–
+Where the managers of the receiving hospital consent to the reception in Scotland of a patient in accordance with regulation 14, they shall consider whether any directions for the patient’s conveyance to that patient’s destination in Scotland have been given by anyone[^c-0c36b3f9dd26c5f0ccef7d49ba5937d5], and may–
 
 - (a) give any directions or further directions as they think fit;
 - (b) arrange for the patient’s responsible medical officer, appointed by virtue of regulation 18, to give such directions; or
@@ -304,15 +338,19 @@ Section 230 of the 2003 Act shall apply in relation to any patient in respect of
 
 ### 19. Reception in Scotland: general[^c-632b3c4d7c7c588f3a4fa9d45dae7b90]
 
-(1) A patient who is subject to a relevant requirement in England and Wales and who is received in Scotland shall be treated once so received as if that patient’s treatment had been authorised by virtue of a measure under the 2003 Act or the 1995 Act which most closely corresponds or is most similar to the measure to which the patient was subject immediately before the transfer took place.
+(1) Once a patient has been received in Scotland, the patient is to be treated as if the[^c-11efadc8116aac4e659854407f6193d2] patient’s treatment had been authorised by virtue of a measure under the 2003 Act or the 1995 Act which most closely corresponds or is most similar to the measure to which the patient was subject immediately before the transfer took place.
 
-(2) Subject to paragraph (3), the measure to which a patient is treated as having become subject by virtue of paragraph (1) shall have effect including for the purpose of calculation of time limits imposed by the 2003 Act or the 1995 Act, as if that measure had been made or given on the date on which the relevant measure to which the patient was subject, immediately before their transfer from the relevant territory, first had effect.
+(2) Subject to paragraph (3), the measure to which a patient is treated as having become subject by virtue of paragraph (1) shall have effect including for the purpose of calculation of time limits imposed by the 2003 Act or the 1995 Act, as if that measure had been made or given on the date on which the corresponding requirement[^c-6fcdffc956cd3c81aaca9e08f7a209b6] to which the patient was subject, immediately before their transfer from the relevant territory, first had effect.
 
 (3) Paragraph (2) does not apply to time limits which are specifically provided for or otherwise amended by these regulations.
 
 ### 20. Patients subject to compulsory treatment order[^c-3b7dd9eff4cc8dc565044149e9649772]
 
-Where by virtue of regulation 19 a patient is treated as if that patient is subject to a compulsory treatment order, the measures thereby authorised are the measures in section 66(1)(b) to (h) of the 2003 Act which most closely correspond or are most similar to the measures to which the patient was subject immediately before the transfer took place.
+(1)[^c-37a7f4c28f7e50eaf0fdb4cc10aefdcd] Where by virtue of regulation 19 a patient is treated as if that patient is subject to a compulsory treatment order, the measures thereby authorised are the measures in section 66(1)(b) to (h) of the 2003 Act which most closely correspond or are most similar to the measures to which the patient was subject immediately before the transfer took place.
+
+(2)[^c-2748c8924c9eb998d258d9f57de0ad75] Where a patient is being treated as if subject to a compulsory treatment order by virtue of regulation 19, an application may be made in respect of that order under section 100 of the 2003 Act (application by patient etc. for revocation or variation of order) before the end of the 3 month period specified in subsection (4) of that section.
+
+(3) But an application may not be made by virtue of paragraph (2) until the patient’s responsible medical officer has decided not to make a determination under regulation 26 revoking the order.
 
 ### 21. Patients subject to compulsion order[^c-5512342c8f54c1215f619bc7bc5e7e6e]
 
@@ -324,7 +362,7 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
 
 (2) Those powers are–
 
-- (a) where the patient is being escorted to the patient’s destination in Scotland by escorts authorised in England and Wales under the law of that territory, the same powers in respect of the patient as they had in England and Wales;
+- (a) where the patient is being escorted to the patient’s destination in Scotland by escorts authorised in the territory from which the request for consent to the patient’s reception in Scotland was made[^c-d1ab25cf780bffcf3830b24dadf40ee7], the same powers in respect of the patient as they had in that territory[^c-c263a5570f4c0518e9ad901fe0743086];
 - (b) where the patient is being escorted to that patient’s destination in Scotland by escorts authorised under or by virtue of the 2003 Act, the same powers to escort the patient as they would have if the patient was subject to the measure under the 2003 Act or the 1995 Act to which they will be treated as if they are subject by virtue of regulation 19;
 - (c) without prejudice to sub paragraph (a), where the patient absconds from the custody of escorts mentioned in that sub-paragraph, to immediately pursue and resume the custody of that person; and
 - (d) without prejudice to sub-paragraph (a), to restrain the patient if the patient has absconded or attempted to abscond while being so escorted.
@@ -397,7 +435,15 @@ Where by virtue of regulation 19 a patient is treated as if that patient is subj
     - (aa) to the health, safety and welfare of the patient; or
     - (bb) to the safety of any other person.
 
-(5) For the purposes of this regulation, the circumstances where there is to be taken to be a conflict of interest are those circumstances specified in the Mental Health (Conflict of Interest) (Scotland) (No. 2) Regulations 2005[^f00010].
+(5)[^c-3946fba9bcc1a0cd38eb03ad96909c1d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+### 25A. Interpretation of regulation 25(3): conflict of interest[^c-c5cb27ff753055d9d2e75b2be33e41d4]
+
+(1) For the purposes of regulation 25(3), there is to be taken to be a conflict of interest in relation to the medical examination of a patient if the medical practitioner who carries out the examination is related to the patient in any degree specified in the schedule of the Conflict of Interest Regulations.
+
+(2) Any enactment which governs the interpretation of the schedule of the Conflict of Interest Regulations for those Regulations’ own purposes also governs the interpretation of the schedule for the purposes of regulation 25(3).
+
+(3) In this regulation, “the Conflict of Interest Regulations” means the Mental Health (Conflict of Interest) (Scotland) Regulations 2017.
 
 ### 26. Responsible medical officer’s duty to revoke: compulsory treatment order[^c-e3a868fd7f5876ec32af02983298d6b2]
 
@@ -448,9 +494,18 @@ the responsible medical officer shall make a determination revoking the order.
 
 - (a) the patient;
 - (b) the patient’s named person;
+- (ba)[^c-e57135ce866ed24734840bdd68ef11b9] any guardian of the patient;
+- (bb) any welfare attorney of the patient;
+- (bc) any person named in the request for consent to the patient’s reception in Scotland as the patient’s nearest relative or primary carer (but see paragraphs (3A) to (3C));
 - (c) the Commission;
 - (d) the Tribunal;
 - (e) the patient’s mental health officer.
+
+(3A)[^c-de21e1d5dd1aadfd2e08240bd1ab882e] Before giving notification under paragraph (2) to a person named as the patient’s nearest relative or primary carer, the managers of the receiving hospital must establish whether the patient objects to notification being given to that person.
+
+(3B) If the patient objects to the person mentioned in paragraph (3A) being notified, the person is not to be notified under paragraph (2).
+
+(3C) Paragraphs (3A) and (3B) do not apply where the person mentioned in paragraph (3A) is the patient’s named person, guardian or welfare attorney.
 
 (4) For the purposes of this regulation–
 
@@ -484,9 +539,9 @@ Section 261 of the 2003 Act shall have effect with respect to patients received 
 
 .
 
-### 32. Visits to patients: duty on Commission[^c-baeea2f5d267eb76a0a4533d4f749cc1]
+### 32. Visits to patients: duty on Commission[^c-a79dd9f80ec099821310ddc5942af107][^c-baeea2f5d267eb76a0a4533d4f749cc1]
 
-The Commission shall secure that an authorised person (within the meaning of section 14 of the 2003 Act) visits each patient received in Scotland within 6 months from the date on which the patient is so received.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 33. Future treatment of patient[^c-9aaf3c61ca9eed05d8f9f03010dca06b]
 
@@ -591,11 +646,15 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-609657841c6df2085a28fcef07871b59]: Commencement: Reg. 1 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-30a044df6a3f9faddcb8e92fa44f9255]: Textual amendment: Reg. 1(1A) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [5(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/5/2)
+
 [^f00002]: Footnote: [1995 c. 46](https://www.legislation.gov.uk/ukpga/1995/46).
 
-[^f00003]: Footnote: [1983 c. 20](https://www.legislation.gov.uk/ukpga/1983/20); section 80ZA, inserted by the Mental Health Act [2007 (c. 12)](https://www.legislation.gov.uk/ukpga/2007/12) (“the 2007 Act”), section 39(2) and Schedule 5, Part 1, paragraphs 1 and 3.
+[^c-3c4e9d869c0337abef9c213b803024bf]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/2) omitted (30.6.2017) by virtue of [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [5(3)(a)](https://www.legislation.gov.uk/ssi/2017/232/regulation/5/3/a)
 
 [^f00004]: Footnote: Subsection (4) of section 289 was inserted by ASP 2007, section 71(1)(e).
+
+[^c-9d1513b46dba38463e78da5caa83f163]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/2) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [5(3)(b)](https://www.legislation.gov.uk/ssi/2017/232/regulation/5/3/b)
 
 [^f00005]: Footnote: The definition of “responsible clinician” was inserted into section 34(1) by the 2007 Act, section 9(10).
 
@@ -605,6 +664,10 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-b18cce4bd1a0920ba35def64d210b07d]: Commencement: Reg. 2 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-bf340a986a0bab3506e2e95d54d79856]: Textual amendment: Words in [reg. 2(3)](https://www.legislation.gov.uk/ssi/2008/356/regulation/2/3) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [6(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/6/2)
+
+[^c-7448e217fea898c13dea165dcb33b937]: Textual amendment: Words in [reg. 2(4)](https://www.legislation.gov.uk/ssi/2008/356/regulation/2/4) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [6(3)](https://www.legislation.gov.uk/ssi/2017/232/regulation/6/3)
+
 [^c-5d37e02ea67163129ec9d6bd6429fc69]: Commencement: Reg. 3 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-a0780319db0efb71a298f56ab46a6394]: Commencement: Reg. 4 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
@@ -613,13 +676,19 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-d4da862c153fbbfbb4248d62c3ca1b43]: Commencement: Reg. 6 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-c58d9b962869c9ae517576aba44b1cba]: Textual amendment: Reg. 6(da) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [7](https://www.legislation.gov.uk/ssi/2017/232/regulation/7)
+
 [^c-ae54acc0541c6b350d411e394b5c84cc]: Commencement: Reg. 7 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-738236d6156945f3123a91c6e1506e29]: Commencement: Reg. 8 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-b2bf3d35a40308ad337ace457f67f456]: Textual amendment: Reg. 8A inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [8](https://www.legislation.gov.uk/ssi/2017/232/regulation/8)
+
 [^c-97cb682852359aadd81b38de61a0c25e]: Commencement: Reg. 9 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^f00008]: Footnote: [S.S.I. 2008/ 356](https://www.legislation.gov.uk/ssi/2008/356).
+
+[^c-b23699587e183468fa7bd1fd01925f8b]: Textual amendment: Reg. 9(4) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [9(1)](https://www.legislation.gov.uk/ssi/2017/232/regulation/9/1)
 
 [^c-753f8471f0611fc23a45e7601219ce5e]: Commencement: Reg. 10 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
@@ -631,7 +700,17 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-9fdbc8ecd7754dc5c742e768ef478995]: Commencement: Reg. 14 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-e2a98fd1f3b8cef2aa22e52b584deb5c]: Textual amendment: Words in [reg. 14(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/14/1) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [10(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/10/2)
+
+[^c-3976143a02a3e2600293f0c742f6a08c]: Textual amendment: Words in [reg. 14(3)(a)](https://www.legislation.gov.uk/ssi/2008/356/regulation/14/3/a) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [10(3)](https://www.legislation.gov.uk/ssi/2017/232/regulation/10/3)
+
+[^c-0f7b26dbd703e1463dd6908046fd987f]: Textual amendment: Reg. 14(4)(ba)(bb) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [10(4)](https://www.legislation.gov.uk/ssi/2017/232/regulation/10/4) (with [reg. 4](https://www.legislation.gov.uk/ssi/2017/232/regulation/4))
+
+[^c-4b2d41c82474f736d45186c80ad742ce]: Textual amendment: Words in [reg. 14(5)(b)](https://www.legislation.gov.uk/ssi/2008/356/regulation/14/5/b) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [10(5)](https://www.legislation.gov.uk/ssi/2017/232/regulation/10/5)
+
 [^c-ee2d0d2f4b5b3ec9e18bce2e1496bf57]: Commencement: Reg. 15 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-0c36b3f9dd26c5f0ccef7d49ba5937d5]: Textual amendment: Word in [reg. 15](https://www.legislation.gov.uk/ssi/2008/356/regulation/15) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [11](https://www.legislation.gov.uk/ssi/2017/232/regulation/11)
 
 [^c-c6cd0944be39d629048a0c1494d6fd41]: Commencement: Reg. 16 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
@@ -641,7 +720,15 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-632b3c4d7c7c588f3a4fa9d45dae7b90]: Commencement: Reg. 19 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-11efadc8116aac4e659854407f6193d2]: Textual amendment: Words in [reg. 19(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/19/1) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [12(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/12/2)
+
+[^c-6fcdffc956cd3c81aaca9e08f7a209b6]: Textual amendment: Words in [reg. 19(2)](https://www.legislation.gov.uk/ssi/2008/356/regulation/19/2) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [12(3)](https://www.legislation.gov.uk/ssi/2017/232/regulation/12/3)
+
 [^c-3b7dd9eff4cc8dc565044149e9649772]: Commencement: Reg. 20 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-37a7f4c28f7e50eaf0fdb4cc10aefdcd]: Textual amendment: Reg. 20 renumbered as reg. 20(1) (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [13(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/13/2)
+
+[^c-2748c8924c9eb998d258d9f57de0ad75]: Textual amendment: Reg. 20(2)(3) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [13(3)](https://www.legislation.gov.uk/ssi/2017/232/regulation/13/3)
 
 [^c-5512342c8f54c1215f619bc7bc5e7e6e]: Commencement: Reg. 21 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
@@ -649,13 +736,19 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-7f511f9fe23c78dbbb646ca839855a73]: Commencement: Reg. 22 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-d1ab25cf780bffcf3830b24dadf40ee7]: Textual amendment: Words in [reg. 22(2)(a)](https://www.legislation.gov.uk/ssi/2008/356/regulation/22/2/a) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [14(a)](https://www.legislation.gov.uk/ssi/2017/232/regulation/14/a)
+
+[^c-c263a5570f4c0518e9ad901fe0743086]: Textual amendment: Words in [reg. 22(2)(a)](https://www.legislation.gov.uk/ssi/2008/356/regulation/22/2/a) substituted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [14(b)](https://www.legislation.gov.uk/ssi/2017/232/regulation/14/b)
+
 [^c-794b414022733e312701c1ada97a7da1]: Commencement: Reg. 23 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-da0b64084441c368cd771a6084a36c38]: Commencement: Reg. 24 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-01213da7a833258788b246ffdc560d9d]: Commencement: Reg. 25 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
-[^f00010]: Footnote: [S.S.I. 2005/380](https://www.legislation.gov.uk/ssi/2005/380).
+[^c-3946fba9bcc1a0cd38eb03ad96909c1d]: Textual amendment: [Reg. 25(5)](https://www.legislation.gov.uk/ssi/2008/356/regulation/25/5) omitted (30.6.2017) by virtue of [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [15](https://www.legislation.gov.uk/ssi/2017/232/regulation/15)
+
+[^c-c5cb27ff753055d9d2e75b2be33e41d4]: Textual amendment: Reg. 25A inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [16](https://www.legislation.gov.uk/ssi/2017/232/regulation/16)
 
 [^c-e3a868fd7f5876ec32af02983298d6b2]: Commencement: Reg. 26 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
@@ -663,11 +756,17 @@ A Regulatory Impact Assessment has not been prepared for this instrument as it h
 
 [^c-4fe2de6b860461afc5786e45d211034e]: Commencement: Reg. 28 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
+[^c-e57135ce866ed24734840bdd68ef11b9]: Textual amendment: Reg. 28(3)(ba)-(bc) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [17(2)](https://www.legislation.gov.uk/ssi/2017/232/regulation/17/2)
+
+[^c-de21e1d5dd1aadfd2e08240bd1ab882e]: Textual amendment: Reg. 28(3A)-(3C) inserted (30.6.2017) by [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [17(3)](https://www.legislation.gov.uk/ssi/2017/232/regulation/17/3)
+
 [^c-298e6e5f5a268f3684406cc66e4286d4]: Commencement: Reg. 29 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-2427b0659cab835eefb9c6f625c89c83]: Commencement: Reg. 30 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 
 [^c-c74a757572571b2314787d16cc4369a0]: Commencement: Reg. 31 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
+
+[^c-a79dd9f80ec099821310ddc5942af107]: Textual amendment: [Reg. 32](https://www.legislation.gov.uk/ssi/2008/356/regulation/32) omitted (30.6.2017) by virtue of [The Mental Health (Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2017 (S.S.I. 2017/232)](https://www.legislation.gov.uk/ssi/2017/232), [regs. 2](https://www.legislation.gov.uk/ssi/2017/232/regulation/2), [18](https://www.legislation.gov.uk/ssi/2017/232/regulation/18)
 
 [^c-baeea2f5d267eb76a0a4533d4f749cc1]: Commencement: Reg. 32 in force at 3.11.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/356/regulation/1/1)
 

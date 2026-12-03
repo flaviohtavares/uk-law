@@ -3,15 +3,15 @@ title: The Lifts Regulations 2016
 id: uksi/2016/1093
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2016-11-15'
-text_date: '2025-02-27'
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1093
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2016/1093/pdfs/uksi_20161093_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1093/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Lifts Regulations 2016
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2025-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1093
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

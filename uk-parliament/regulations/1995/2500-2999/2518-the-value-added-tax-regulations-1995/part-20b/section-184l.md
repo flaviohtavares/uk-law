@@ -2,7 +2,7 @@
 title: The Value Added Tax Regulations 1995, section 184L
 act: The Value Added Tax Regulations 1995
 section: 184L
-status: revised
+status: revised-with-pending-changes
 text_date: '2026-07-29'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1995/2518/section/184L
@@ -12,13 +12,15 @@ summary: ''
 
 # The Value Added Tax Regulations 1995, section 184L
 
-> Text as at 2026-07-29.
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-07-29. See https://www.legislation.gov.uk/changes/affected/uksi/1995/2518
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
+## 184L.[^c-0e2cde0bd0268b865a33a339b46b649e]
+
 *Extent: E+W+S+N.I.*
 
-**184L.**[^c-0e2cde0bd0268b865a33a339b46b649e] The Commissioners must make arrangements for dealing with applications made to them by taxable persons for the forwarding, in accordance with the obligations of the United Kingdom under the EU withdrawal agreement, to the tax authorities of a member State of claims for refunds of VAT on—
+The Commissioners must make arrangements for dealing with applications made to them by taxable persons for the forwarding, in accordance with the obligations of the United Kingdom under the EU withdrawal agreement, to the tax authorities of a member State of claims for refunds of VAT on—
 
 - (a) supplies to them in that member State, or
 - (b) the importation of goods by them into that member State from places outside the member States and Northern Ireland.

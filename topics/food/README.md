@@ -6,8 +6,8 @@ Laws in force under the legislation.gov.uk subject heading **FOOD**. Repealed la
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Food Safety Act 1990](../../uk-parliament/acts/public/1990/16-food-safety-act-1990/README.md) *(changes pending)* — 601 regulations on this topic made under it
-- [The Food Safety (Northern Ireland) Order 1991](../../northern-ireland/orders-in-council/1991/762-the-food-safety-northern-ireland-order-1991.md) — 106 regulations on this topic made under it
+- [Food Safety Act 1990](../../uk-parliament/acts/public/1990/16-food-safety-act-1990/README.md) *(changes pending)* — 600 regulations on this topic made under it
+- [The Food Safety (Northern Ireland) Order 1991](../../northern-ireland/orders-in-council/1991/762-the-food-safety-northern-ireland-order-1991.md) — 104 regulations on this topic made under it
 - [Social Security Act 1988](../../uk-parliament/acts/public/1988/7-social-security-act-1988.md) — 48 regulations on this topic made under it
 - [Food Act 1984](../../uk-parliament/acts/public/1984/30-food-act-1984/README.md) — 31 regulations on this topic made under it
 - [The Social Security (Northern Ireland) Order 1988](../../northern-ireland/orders-in-council/1988/594-the-social-security-northern-ireland-order-1988.md) — 11 regulations on this topic made under it
@@ -22,7 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1261 in force, by year:
+1258 in force, by year:
 
 | year | in force |
 |---|---|
@@ -45,7 +45,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 36 |
 | [2009](2009.md) | 36 |
 | [2008](2008.md) | 25 |
-| [2007](2007.md) | 63 |
+| [2007](2007.md) | 62 |
 | [2006](2006.md) | 37 |
 | [2005](2005.md) | 52 |
 | [2004](2004.md) | 38 |
@@ -53,10 +53,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2002](2002.md) | 38 |
 | [2001](2001.md) | 29 |
 | [2000](2000.md) | 47 |
-| [1999](1999.md) | 38 |
+| [1999](1999.md) | 37 |
 | [1998](1998.md) | 18 |
 | [1997](1997.md) | 32 |
-| [1996](1996.md) | 36 |
+| [1996](1996.md) | 35 |
 | [1995](1995.md) | 32 |
 | [1994](1994.md) | 19 |
 | [1993](1993.md) | 16 |

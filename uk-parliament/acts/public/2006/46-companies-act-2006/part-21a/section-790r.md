@@ -3,7 +3,7 @@ title: Companies Act 2006, section 790R
 act: Companies Act 2006
 section: 790R
 status: repealed
-text_date: '2026-07-16'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2006/46/section/790R
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

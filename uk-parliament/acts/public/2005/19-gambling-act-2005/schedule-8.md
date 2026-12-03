@@ -3,7 +3,7 @@ title: Gambling Act 2005, SCHEDULE 8
 act: Gambling Act 2005
 section: schedule-8
 status: repealed
-text_date: '2025-07-22'
+text_date: '2026-11-27'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/2005/19/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

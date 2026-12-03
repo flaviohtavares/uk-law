@@ -3,16 +3,16 @@ title: The Civil Proceedings Fees (Amendment) (No.2) Order 2007
 id: uksi/2007/2176
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-24'
-text_date: null
-extent: null
+text_date: '2007-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2176
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2176/pdfs/uksiem_20072176_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2176/pdfs/uksi_20072176_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2176/made/data.pdf
-pending_changes: 10
+- http://www.legislation.gov.uk/uksi/2007/2176/data.pdf
+pending_changes: 16
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Civil Proceedings Fees (Amendment) (No.2) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (16).** Text as at 2007-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2176
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 2176 (L. 16)
 
@@ -48,17 +54,17 @@ In accordance with section 92(1) of the Courts Act 2003 he has obtained the cons
 
 In accordance with section 92(5) and (6) of the Courts Act 2003 he has consulted the Lord Chief Justice, the Master of the Rolls, the President of the Queen’s Bench Division, the President of the Family Division, the Chancellor of the High Court, the Head of Civil Justice, the Deputy Head of Civil Justice and the Civil Justice Council.
 
-## 1. Citation and Commencement
+## 1. Citation and Commencement[^c-ac2219e302e2fc9d5dc2f44f5d442bee]
 
 This Order may be cited as the Civil Proceedings Fees (Amendment) (No.2) Order 2007 and shall come into force on 1st October 2007.
 
-## 2. Amendments to the Civil Proceedings Fees Order 2004
+## 2. Amendments to the Civil Proceedings Fees Order 2004[^c-3813df004a8289f62b7e2fcc1daef92e]
 
 The Civil Proceedings Fees Order 2004[^f00004] is amended in accordance with the following articles.
 
-**3.** Omit paragraph (b) of article 3.
+**3.**[^c-6bc94e1bd49d6925f8277c1910e81c5b] Omit paragraph (b) of article 3.
 
-**4.** For article 4 substitute—
+**4.**[^c-2a98cc4abc5ca1db1381fd8573c15961] For article 4 substitute—
 
 > **4. Remissions and part remissions**
 >
@@ -66,7 +72,7 @@ The Civil Proceedings Fees Order 2004[^f00004] is amended in accordance with the
 
 .
 
-**5.** For Schedule 1 substitute Schedule 1 and Schedule 1A as set out in the Schedule to this Order.
+**5.**[^c-58d0f4cec4396e562baccc6ff9602330] For Schedule 1 substitute Schedule 1 and Schedule 1A as set out in the Schedule to this Order.
 
 Jack Straw
 
@@ -84,7 +90,7 @@ Two of the Lords Commissioners of Her Majesty’s Treasury
 
 24th July 2007
 
-## SCHEDULE
+## SCHEDULE[^c-5aa1fc7bf5376e892da8232710ea6010]
 
 Article 5
 
@@ -545,7 +551,19 @@ The remaining changes are set out in the table below.
 
 [^f00003]: Footnote: [1990 c.29](https://www.legislation.gov.uk/ukpga/1990/29).
 
+[^c-ac2219e302e2fc9d5dc2f44f5d442bee]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
+
+[^c-3813df004a8289f62b7e2fcc1daef92e]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
+
 [^f00004]: Footnote: [S.I. 2004/3121](https://www.legislation.gov.uk/uksi/2004/3121); as amended by [S.I 2005/473](https://www.legislation.gov.uk/uksi/2005/473) and [3445](https://www.legislation.gov.uk/uksi/2005/3445), [2006/719](https://www.legislation.gov.uk/uksi/2006/719) and [2007/680](https://www.legislation.gov.uk/uksi/2007/680).
+
+[^c-6bc94e1bd49d6925f8277c1910e81c5b]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
+
+[^c-2a98cc4abc5ca1db1381fd8573c15961]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
+
+[^c-58d0f4cec4396e562baccc6ff9602330]: Commencement: Art. 5 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
+
+[^c-5aa1fc7bf5376e892da8232710ea6010]: Commencement: Sch. in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2176/article/1)
 
 [^f00005]: Footnote: [1974 c.47](https://www.legislation.gov.uk/ukpga/1974/47).
 

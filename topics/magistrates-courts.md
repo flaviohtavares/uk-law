@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **MAGISTRATES’ COUR
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Magistrates’ Courts Act 1980](../uk-parliament/acts/public/1980/43-magistrates-courts-act-1980/README.md) *(changes pending)* — 49 regulations on this topic made under it
+- [Magistrates’ Courts Act 1980](../uk-parliament/acts/public/1980/43-magistrates-courts-act-1980/README.md) *(changes pending)* — 48 regulations on this topic made under it
 
 ## Regulations
 
-188 in force.
+186 in force.
 
 **2026**
 
@@ -241,15 +241,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Assistants to Justices’ Clerks (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1448-the-assistants-to-justices-clerks-amendment-regulations-2007.md) *(as originally made)*
 - [The Courts Act 2003 (Commencement No. 13) Order 2007](../uk-parliament/regulations/2007/2500-2999/2706-the-courts-act-2003-commencement-no-13-order-2007.md) *(as originally made)*
 - [The Courts Boards Areas (Amendment) Order 2007](../uk-parliament/regulations/2007/1000-1499/1022-the-courts-boards-areas-amendment-order-2007.md) *(changes pending)*
-- [The Family Proceedings Courts (Constitution of Committees and Right to Preside) (Amendment) Rules 2007](../uk-parliament/regulations/2007/2500-2999/2621-the-family-proceedings-courts-constitution-of-committees-and-right-to-preside-am.md) *(as originally made)*
-- [The Family Proceedings Courts (Constitution of Committees and Right to Preside) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1610-the-family-proceedings-courts-constitution-of-committees-and-right-to-preside-ru.md) *(changes pending)*
-- [The Family Proceedings Courts (Matrimonial Proceedings etc.) (Amendment) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1628-the-family-proceedings-courts-matrimonial-proceedings-etc-amendment-rules-2007.md) *(changes pending)*
+- [The Family Proceedings Courts (Constitution of Committees and Right to Preside) (Amendment) Rules 2007](../uk-parliament/regulations/2007/2500-2999/2621-the-family-proceedings-courts-constitution-of-committees-and-right-to-preside-am.md) *(changes pending)*
 - [The Family Proceedings Courts (Miscellaneous Amendments) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2188-the-family-proceedings-courts-miscellaneous-amendments-rules-2007.md) *(as originally made)*
 - [The Magistrates’ Courts (Children (Northern Ireland) Order 1995) (Amendment) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/397-the-magistrates-courts-children-northern-ireland-order-1995-amendment-rules-nort.md) *(as originally made)*
 - [The Magistrates’ Courts (Domestic Proceedings) (Amendment) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/398-the-magistrates-courts-domestic-proceedings-amendment-rules-northern-ireland-200.md) *(as originally made)*
 - [The Magistrates’ Courts (Parenting Orders) (Amendment) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2222-the-magistrates-courts-parenting-orders-amendment-rules-2007.md) *(as originally made)*
 - [The Magistrates’ Courts Fees (Amendment) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/379-the-magistrates-courts-fees-amendment-order-northern-ireland-2007.md) *(as originally made)*
-- [The Magistrates’ Courts Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2619-the-magistrates-courts-fees-amendment-order-2007.md) *(as originally made)*
+- [The Magistrates’ Courts Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2619-the-magistrates-courts-fees-amendment-order-2007.md) *(changes pending)*
 - [The Magistrates’ Courts Warrants (Specifications of Provisions) (Amendment) Order 2007](../uk-parliament/regulations/2007/3000-3499/3011-the-magistrates-courts-warrants-specifications-of-provisions-amendment-order-200.md) *(as originally made)*
 - [The Youth Courts (Constitution of Committees and Right to Preside) (Amendment) Rules 2007](../uk-parliament/regulations/2007/2500-2999/2622-the-youth-courts-constitution-of-committees-and-right-to-preside-amendment-rules.md) *(as originally made)*
 - [The Youth Courts (Constitution of Committees and Right to Preside) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1611-the-youth-courts-constitution-of-committees-and-right-to-preside-rules-2007.md) *(as originally made)*

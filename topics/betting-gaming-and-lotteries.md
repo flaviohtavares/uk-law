@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **BETTING, GAMING AND
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Gambling Act 2005](../uk-parliament/acts/public/2005/19-gambling-act-2005/README.md) *(changes pending)* — 107 regulations on this topic made under it
+- [Gambling Act 2005](../uk-parliament/acts/public/2005/19-gambling-act-2005/README.md) *(changes pending)* — 105 regulations on this topic made under it
 - [The Betting, Gaming, Lotteries and Amusements (Northern Ireland) Order 1985](../northern-ireland/orders-in-council/1985/1204-the-betting-gaming-lotteries-and-amusements-northern-ireland-order-1985/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Horserace Betting and Olympic Lottery Act 2004](../uk-parliament/acts/public/2004/25-horserace-betting-and-olympic-lottery-act-2004/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Gambling (Licensing and Advertising) Act 2014](../uk-parliament/acts/public/2014/17-gambling-licensing-and-advertising-act-2014.md) — 7 regulations on this topic made under it
@@ -14,7 +14,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-362 in force.
+360 in force.
 
 **2026**
 
@@ -159,10 +159,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Gambling Act 2005 (Gaming in Clubs) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1942-the-gambling-act-2005-gaming-in-clubs-regulations-2007.md) *(as originally made)*
 - [The Gambling Act 2005 (Horserace Betting Levy) Order 2007](../uk-parliament/regulations/2007/2000-2499/2159-the-gambling-act-2005-horserace-betting-levy-order-2007.md)
 - [The Gambling Act 2005 (Horserace Totalisator Board) Order 2007](../uk-parliament/regulations/2007/2000-2499/2102-the-gambling-act-2005-horserace-totalisator-board-order-2007.md)
-- [The Gambling Act 2005 (Incidental Non-Commercial Lotteries) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2040-the-gambling-act-2005-incidental-non-commercial-lotteries-regulations-2007.md) *(changes pending)*
 - [The Gambling Act 2005 (Inspection) (Provision of Information) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/319-the-gambling-act-2005-inspection-provision-of-information-regulations-2007.md) *(as originally made)*
 - [The Gambling Act 2005 (Licensed Premises Gaming Machine Permits) (England and Wales) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1833-the-gambling-act-2005-licensed-premises-gaming-machine-permits-england-and-wales.md) *(as originally made)*
-- [The Gambling Act 2005 (Limits on Prize Gaming) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1777-the-gambling-act-2005-limits-on-prize-gaming-regulations-2007.md) *(changes pending)*
 - [The Gambling Act 2005 (Mandatory and Default Conditions) (England and Wales) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1409-the-gambling-act-2005-mandatory-and-default-conditions-england-and-wales-regulat.md)
 - [The Gambling Act 2005 (Mandatory and Default Conditions) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/266-the-gambling-act-2005-mandatory-and-default-conditions-scotland-regulations-2007.md) *(as originally made)*
 - [The Gambling Act 2005 (Non-Commercial Equal-Chance Gaming) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2041-the-gambling-act-2005-non-commercial-equal-chance-gaming-regulations-2007.md) *(as originally made)*

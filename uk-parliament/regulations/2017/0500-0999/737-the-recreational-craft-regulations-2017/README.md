@@ -3,9 +3,9 @@ title: The Recreational Craft Regulations 2017
 id: uksi/2017/737
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2017-07-11'
-text_date: '2024-10-01'
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2017/737
 pdf_urls:
@@ -13,7 +13,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2017/737/pdfs/uksiem_20170737_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/737/pdfs/uksi_20170737_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/737/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -21,7 +21,7 @@ summary: ''
 
 # The Recreational Craft Regulations 2017
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2017/737
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -3,15 +3,15 @@ title: The Armed Forces (Gurkha Compensation) Order 2007
 id: uksi/2007/2609
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-06'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2609
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2609/pdfs/uksiem_20072609_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2609/pdfs/uksi_20072609_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2609/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2609/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Armed Forces (Gurkha Compensation) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2609
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2609
 
@@ -42,13 +46,13 @@ Coming into force
 
 The Secretary of State for Defence, in exercise of the powers conferred on him by sections 1(2) and 10(2), (3) and (4) of the Armed Forces (Pensions and Compensation) Act 2004[^f00001], makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-e6edb9edaf2d77a3bf2ab4572ae8a3da]
 
 (1) This Order may be cited as the Armed Forces (Gurkha Compensation) Order 2007.
 
 (2) This Order comes into force on 1st October 2007.
 
-## 2. Amendments of the Armed Forces and Reserve Forces (Compensation Scheme) Order 2005
+## 2. Amendments of the Armed Forces and Reserve Forces (Compensation Scheme) Order 2005[^c-c11d706b59fdcad731ecc16f005d516d]
 
 (1) The Armed Forces and Reserve Forces (Compensation Scheme) Order 2005[^f00002] is amended as follows.
 
@@ -194,6 +198,10 @@ A full regulatory impact assessment has not been produced on this instrument as 
 ## Annotations
 
 [^f00001]: Footnote: [2004 c. 32](https://www.legislation.gov.uk/ukpga/2004/32).
+
+[^c-e6edb9edaf2d77a3bf2ab4572ae8a3da]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2609/article/1/2)
+
+[^c-c11d706b59fdcad731ecc16f005d516d]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2609/article/1/2)
 
 [^f00002]: Footnote: [S.I. 2005/439](https://www.legislation.gov.uk/uksi/2005/439), to which there are amendments which are not relevant to this Order.
 

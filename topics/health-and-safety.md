@@ -174,12 +174,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1107-the-equipment-and-protective-systems-intended-for-use-in-potentially-explosive-a/README.md) *(changes pending)*
 - [The Explosives Regulations 2014 (Amendment) Regulations 2016](../uk-parliament/regulations/2016/0000-0499/315-the-explosives-regulations-2014-amendment-regulations-2016/README.md) *(as originally made)*
 - [The Lifts (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1186-the-lifts-amendment-regulations-2016.md)
-- [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md) *(changes pending)*
+- [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md)
 - [The Making Available on the Market and Supervision of Transfers of Explosives Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/366-the-making-available-on-the-market-and-supervision-of-transfers-of-explosives-re/README.md)
 - [The Mines Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/427-the-mines-regulations-northern-ireland-2016/README.md)
 - [The Offshore Installations (Offshore Safety Directive) (Safety Case etc.) Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/406-the-offshore-installations-offshore-safety-directive-safety-case-etc-regulations/README.md)
 - [The Pressure Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1105-the-pressure-equipment-safety-regulations-2016/README.md)
-- [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md) *(changes pending)*
+- [The Simple Pressure Vessels (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1092-the-simple-pressure-vessels-safety-regulations-2016/README.md)
 
 **2015**
 
@@ -243,7 +243,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Advisory Committee on Hazardous Substances (Abolition) Order 2012](../uk-parliament/regulations/2012/1500-1999/1923-the-advisory-committee-on-hazardous-substances-abolition-order-2012.md) *(as originally made)*
 - [The Carriage of Explosives (Amendment) Regulations (Northern Ireland) 2012](../northern-ireland/regulations/2012/0000-0499/177-the-carriage-of-explosives-amendment-regulations-northern-ireland-2012.md) *(as originally made)*
 - [The Control of Asbestos Regulations (Northern Ireland) 2012](../northern-ireland/regulations/2012/0000-0499/179-the-control-of-asbestos-regulations-northern-ireland-2012.md)
-- [The Control of Asbestos Regulations 2012](../uk-parliament/regulations/2012/0500-0999/632-the-control-of-asbestos-regulations-2012.md)
+- [The Control of Asbestos Regulations 2012](../uk-parliament/regulations/2012/0500-0999/632-the-control-of-asbestos-regulations-2012.md) *(changes pending)*
 - [The Customs Disclosure of Information and Miscellaneous Amendments Regulations 2012](../uk-parliament/regulations/2012/1500-1999/1848-the-customs-disclosure-of-information-and-miscellaneous-amendments-regulations-2.md)
 - [The Health and Safety (Fees) Regulations (Northern Ireland) 2012](../northern-ireland/regulations/2012/0000-0499/255-the-health-and-safety-fees-regulations-northern-ireland-2012.md)
 - [The Health and Safety (Miscellaneous Revocations) Regulations (Northern Ireland) 2012](../northern-ireland/regulations/2012/0000-0499/450-the-health-and-safety-miscellaneous-revocations-regulations-northern-ireland-201.md) *(as originally made)*

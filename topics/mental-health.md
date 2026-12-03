@@ -18,7 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-214 in force.
+213 in force.
 
 **2026**
 
@@ -162,7 +162,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Mental Health (Conflicts of Interest) (England) Regulations 2008](../uk-parliament/regulations/2008/1000-1499/1205-the-mental-health-conflicts-of-interest-england-regulations-2008.md) *(as originally made)*
 - [The Mental Health (Conflicts of Interest) (Wales) Regulations 2008](../wales/regulations/2008/2000-2499/2440-the-mental-health-conflicts-of-interest-wales-regulations-2008.md) *(as originally made)*
 - [The Mental Health (Cross-border Visits) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/181-the-mental-health-cross-border-visits-scotland-regulations-2008.md)
-- [The Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/356-the-mental-health-england-and-wales-cross-border-transfer-patients-subject-to-re.md) *(changes pending)*
+- [The Mental Health (England and Wales Cross-border transfer: patients subject to requirements other than detention) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/356-the-mental-health-england-and-wales-cross-border-transfer-patients-subject-to-re.md)
 - [The Mental Health (Hospital, Guardianship and Treatment) (England) (Amendment) Regulations 2008](../uk-parliament/regulations/2008/2500-2999/2560-the-mental-health-hospital-guardianship-and-treatment-england-amendment-regulati.md) *(as originally made)*
 - [The Mental Health (Hospital, Guardianship and Treatment) (England) Regulations 2008](../uk-parliament/regulations/2008/1000-1499/1184-the-mental-health-hospital-guardianship-and-treatment-england-regulations-2008.md) *(changes pending)*
 - [The Mental Health (Hospital, Guardianship, Community Treatment and Consent to Treatment) (Wales) Regulations 2008](../wales/regulations/2008/2000-2499/2439-the-mental-health-hospital-guardianship-community-treatment-and-consent-to-treat.md)
@@ -188,7 +188,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Mental Health Act 2007 (Commencement No. 1) Order 2007](../uk-parliament/regulations/2007/2000-2499/2156-the-mental-health-act-2007-commencement-no-1-order-2007.md) *(as originally made)*
 - [The Mental Health Act 2007 (Commencement No. 2) Order 2007](../uk-parliament/regulations/2007/2500-2999/2635-the-mental-health-act-2007-commencement-no-2-order-2007.md) *(as originally made)*
 - [The Mental Health Act 2007 (Commencement No. 3) Order 2007](../uk-parliament/regulations/2007/2500-2999/2798-the-mental-health-act-2007-commencement-no-3-order-2007.md) *(as originally made)*
-- [The Public Guardian Board Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1770-the-public-guardian-board-regulations-2007.md) *(as originally made)*
 
 **2006**
 

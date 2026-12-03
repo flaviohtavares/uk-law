@@ -3,16 +3,16 @@ title: The Town and Country Planning (Spatial Development Strategy) (Coronavirus
 id: uksi/2020/765
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2020-07-20'
-text_date: null
-extent: null
+text_date: '2020-08-12'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2020/765
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2020/765/pdfs/uksiem_20200765_en.pdf
 - http://www.legislation.gov.uk/uksi/2020/765/pdfs/uksi_20200765_en.pdf
-- http://www.legislation.gov.uk/uksi/2020/765/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2020/765/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Town and Country Planning (Spatial Development Strategy) (Coronavirus) (Amendment) Regulations 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2020-08-12. See https://www.legislation.gov.uk/changes/affected/uksi/2020/765
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2020 No. 765
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by sections 335(2)(b) and (d) and (7)(a), 343(1)(c) and 420(1)(b) of the Greater London Authority Act 1999[^f00001], makes the following Regulations.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-848c66d0be9851b2d32d4f8edac0b8b0]
 
 These Regulations may be cited as the Town and Country Planning (Spatial Development Strategy) (Coronavirus) (Amendment) Regulations 2020 and come into force on 12th August 2020.
 
-## 2. Amendment of the Town and Country (London Spatial Development Strategy) Regulations 2000
+## 2. Amendment of the Town and Country (London Spatial Development Strategy) Regulations 2000[^c-4db4af0956dc10b3f036d56f73eca81e]
 
 In the Town and Country Planning (London Spatial Development Strategy) Regulations 2000[^f00002], after Part 4, insert—
 
@@ -103,7 +107,7 @@ In the Town and Country Planning (London Spatial Development Strategy) Regulatio
 
 .
 
-## 3. Amendment of the Combined Authorities (Spatial Development Strategy) Regulations 2018
+## 3. Amendment of the Combined Authorities (Spatial Development Strategy) Regulations 2018[^c-2426a5c181e40bed9c6ef3398d5fa229]
 
 In the Combined Authorities (Spatial Development Strategy) Regulations 2018[^f00003], after Part 3, insert—
 
@@ -225,6 +229,12 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^f00001]: Footnote: [1999 c. 29](https://www.legislation.gov.uk/ukpga/1999/29). Part 8 of the Greater London Authority Act [1999 (c. 29)](https://www.legislation.gov.uk/ukpga/1999/29) (“the 1999 Act”) applies (with certain modifications) in relation to the preparation and publication of a spatial development strategy by the Greater Manchester Combined Authority, the Liverpool City Region Combined Authority and the West of England Combined Authority (“the relevant Mayoral combined authorities”) as it applies in relation to the preparation and publication of such a strategy by the Mayor of London. Sections 343 and 420 of the 1999 Act also apply in relation to the functions of the Secretary of State to make regulations under section 343(1) with respect to the procedure to be followed by the relevant Mayoral combined authorities in connection with the preparation and publication of a spatial development strategy as they apply in relation to the functions of the Secretary of State to make such regulations in relation to the spatial development strategy published by the Mayor of London (see articles 3 and 4 of the Greater Manchester Combined Authority (Functions and Amendment) Order 2016 ([S.I. 2016/1267](https://www.legislation.gov.uk/uksi/2016/1267)), articles 3 and 4 of the Liverpool City Region Combined Authority (Functions and Amendment) Order 2017 ([S.I. 2017/430](https://www.legislation.gov.uk/uksi/2017/430)) and articles 10 and 11 of the West of England Combined Authority Order 2017 ([S.I. 2017/126](https://www.legislation.gov.uk/uksi/2017/126))).
 
+[^c-848c66d0be9851b2d32d4f8edac0b8b0]: Commencement: Reg. 1 in force at 12.8.2020, see [reg. 1](https://www.legislation.gov.uk/uksi/2020/765/regulation/1)
+
+[^c-4db4af0956dc10b3f036d56f73eca81e]: Commencement: Reg. 2 in force at 12.8.2020, see [reg. 1](https://www.legislation.gov.uk/uksi/2020/765/regulation/1)
+
 [^f00002]: Footnote: [S.I. 2000/1491](https://www.legislation.gov.uk/uksi/2000/1491), to which there are amendments not relevant to this instrument.
+
+[^c-2426a5c181e40bed9c6ef3398d5fa229]: Commencement: Reg. 3 in force at 12.8.2020, see [reg. 1](https://www.legislation.gov.uk/uksi/2020/765/regulation/1)
 
 [^f00003]: Footnote: [S.I. 2018/827](https://www.legislation.gov.uk/uksi/2018/827), to which there are amendments not relevant to this instrument.

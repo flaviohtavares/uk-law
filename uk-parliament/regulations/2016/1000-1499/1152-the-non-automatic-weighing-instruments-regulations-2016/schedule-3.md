@@ -2,8 +2,8 @@
 title: The Non-automatic Weighing Instruments Regulations 2016, SCHEDULE 3
 act: The Non-automatic Weighing Instruments Regulations 2016
 section: schedule-3
-status: revised-with-pending-changes
-text_date: '2025-02-27'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2016/1152/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Non-automatic Weighing Instruments Regulations 2016, SCHEDULE 3
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2025-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1152
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -26,8 +26,9 @@ Regulation 49(4)
 
 **1.**[^M_E_c5dbdfdd-e10d-4214-e254-3d06023c1bf5][^c-08cff39ca64be897810898e2aabf71cd] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; [^c-a199edeeeba15c80f5e98b0f700b13c8]...
+- (b) the territory of a party to the CPTPP ; or[^c-e205ebf8ea3dc953878e04803dfe6887]
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -124,6 +125,10 @@ Regulation 49(4)
 [^M_E_c5dbdfdd-e10d-4214-e254-3d06023c1bf5]: Extent: This version of this provision extends to England and Wales and Scotland only; a separate version has been created for Northern Ireland only
 
 [^c-08cff39ca64be897810898e2aabf71cd]: Textual amendment: Sch. 3 para. 1 substituted (E.W.S.) (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 12](https://www.legislation.gov.uk/uksi/2024/504/regulation/12)
+
+[^c-a199edeeeba15c80f5e98b0f700b13c8]: Textual amendment: Word in Sch. 3 para. 1(1) omitted (E.W.S.) (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [8(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/8/a)
+
+[^c-e205ebf8ea3dc953878e04803dfe6887]: Textual amendment: Sch. 3 para. 1(1)(c) and word inserted (E.W.S.) (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [8(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/8/b)
 
 [^M_E_a9392dc1-4415-44e3-bb03-c213ac5718dc]: Extent: This version of this provision extends to Northern Ireland only; a separate version has been created for England and Wales and Scotland only
 

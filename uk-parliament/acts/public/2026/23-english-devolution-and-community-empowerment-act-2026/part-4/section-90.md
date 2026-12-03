@@ -3,7 +3,7 @@ title: English Devolution and Community Empowerment Act 2026, section 90
 act: English Devolution and Community Empowerment Act 2026
 section: '90'
 status: revised
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/section/90
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, section 90
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
-## 90. Local audit providers: registration and public provision[^c-c36904b5f9ca99410418c07ef0520787]
+## 90. Local audit providers: registration and public provision[^c-c36904b5f9ca99410418c07ef0520787][^c-59363aa4032e031e65d6450fc194ca2d]
 
 *Extent: E+W*
 
@@ -114,3 +114,5 @@ summary: ''
 ## Annotations
 
 [^c-c36904b5f9ca99410418c07ef0520787]: Commencement: S. 90 in force at Royal Assent for specified purposes, see [s. 108(1)(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1/6)
+
+[^c-59363aa4032e031e65d6450fc194ca2d]: Commencement: [S. 90](https://www.legislation.gov.uk/ukpga/2026/23/section/90) in force at 27.11.2026 in so far as not already in force by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(b)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/b) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

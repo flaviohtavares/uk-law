@@ -3,34 +3,36 @@ title: The School Organisation (Transitional Provisions) (England) Regulations 2
 id: uksi/2007/1355
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-04-26'
-text_date: '2007-05-25'
+text_date: '2014-01-28'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1355
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1355/pdfs/uksiem_20071355_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1355/pdfs/uksi_20071355_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1355/data.pdf
-pending_changes: 40
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The School Organisation (Transitional Provisions) (England) Regulations 2007
 
-> **Warning: changes not yet applied to this text (40).** Text as at 2007-05-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1355
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
 
+**No longer in force.**
+
 2007 No. 1355
 
 EDUCATION, ENGLAND
 
-The School Organisation (Transitional Provisions) (England) Regulations 2007
+The School Organisation (Transitional Provisions) (England) Regulations 2007 (revoked)[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 Made
 
@@ -44,20 +46,24 @@ Coming into force
 
 25th May 2007
 
-In exercise of the powers conferred upon the Secretary of State by sections 31 and 183 of the Education and Inspections Act 2006[^f00001], the Secretary of State for Education and Skills makes the following Regulations:
+[^c-e85e45df9e01b8fdfafe66c697f8050f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Contents
 
-### PART 1 — General
+### PART 1 — General[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 *Extent: E+W*
+
+**No longer in force.**
 
 - [Section 1 — Citation, commencement and application](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 
-### PART 2 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published under SSFA 1998 or EA 2005 and undetermined
+### PART 2 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published under SSFA 1998 or EA 2005 and undetermined[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 *Extent: E+W*
+
+**No longer in force.**
 
 - [Section 3 — Undetermined Proposals published under SSFA 1998 and EA 2005: general](part-2/section-3.md)
 - [Section 4 — Objections and comments](part-2/section-4.md)
@@ -77,27 +83,31 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 - [Section 18 — Requirement to implement proposals, revocation and modification](part-2/section-18.md)
 - [Section 19 — Proposals not falling to be implemented](part-2/section-19.md)
 
-### PART 3 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published and determined under SSFA 1998 or EA 2005
+### PART 3 — Savings and transitional provisions relating to proposals for the establishment and discontinuance of maintained schools published and determined under SSFA 1998 or EA 2005[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 *Extent: E+W*
+
+**No longer in force.**
 
 - [Section 20 — Requirement to Implement Proposals](part-3/section-20.md)
 - [Section 21 — Modification post determination](part-3/section-21.md)
 - [Section 22 — Revocation of proposals](part-3/section-22.md)
 - [Section 23 — Proposals not falling to be implemented](part-3/section-23.md)
 
-### PART 4 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published under SSFA 1998 and are undetermined
+### PART 4 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published under SSFA 1998 and are undetermined[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 *Extent: E+W*
+
+**No longer in force.**
 
 - [Section 24 — Undetermined Proposals published under SSFA 1998 Act: general](part-4/section-24.md)
 - [Section 25 — Consideration of proposals published under SSFA 1998: general](part-4/section-25.md)
 - [Section 26 — Objections and Comments](part-4/section-26.md)
-- [Section 27 — Consideration and determination of proposals by the local education authority or the adjudicator](part-4/section-27.md)
+- [Section 27 — Consideration and determination of proposals by the local authority or the adjudicator](part-4/section-27.md)
 - [Section 28 — Provision for notification of decisions](part-4/section-28.md)
 - [Section 29 — Appeals to adjudicator](part-4/section-29.md)
 - [Section 30 — Related Proposals](part-4/section-30.md)
-- [Section 31 — Determination of proposals where the school is transferring to a different local education authority](part-4/section-31.md)
+- [Section 31 — Determination of proposals where the school is transferring to a different local authority](part-4/section-31.md)
 - [Section 32 — Transitional exemption orders under the Sex Discrimination Act 1975](part-4/section-32.md)
 - [Section 33 — Conditional approvals](part-4/section-33.md)
 - [Section 34 — Withdrawal of Proposals](part-4/section-34.md)
@@ -108,9 +118,11 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 - [Section 39 — Unimplemented statutory proposals](part-4/section-39.md)
 - [Section 40 — Provisions applicable to proposals relating to change of category only](part-4/section-40.md)
 
-### PART 5 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published and determined under SSFA 1998
+### PART 5 — Savings and transitional provisions relating to proposals for the making of prescribed alterations to maintained schools and to changes of category where the proposals have been published and determined under SSFA 1998[^c-e85e45df9e01b8fdfafe66c697f8050f]
 
 *Extent: E+W*
+
+**No longer in force.**
 
 - [Section 41 — Requirement to Implement Proposals](part-5/section-41.md)
 - [Section 42 — Modification post determination](part-5/section-42.md)
@@ -126,36 +138,16 @@ In exercise of the powers conferred upon the Secretary of State by sections 31 a
 
 *Extent: E+W*
 
-Jim Knight
+**No longer in force.**
 
-Minister of State
-
-Department for Education and Skills
-
-26th April 2007
+[^c-e85e45df9e01b8fdfafe66c697f8050f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 *Extent: E+W*
 
-EXPLANATORY NOTE
+**May not be in force at this date. Check the source.**
 
-(This note is not part of the Regulations)
-
-These Regulations set transitional provisions relating to the coming into force of Part 2 of the Act.
-
-Part 1 contains provisions of general application.
-
-Part 2 and Part 3 relate to establishment and discontinuance proposals published before 25th May 2007 under previous enactments but not determined on or before that date.
-
-Regulations 3 to 5 set out general saving provisions in relation to the process to be followed in respect of proposals published before 25th May 2007 but not yet determined. Regulations 6 to 19 with Schedule 1 provide for the determination of such proposals.
-
-Regulations 20 to 23 with Schedule 2 provide for the determination and implementation of establishment or discontinuance proposals published and determined under previous enactments before 25th May 2007.
-
-Part 4 and Part 5 relate to proposals to make prescribed alterations or to change the category of a maintained school published before 25th May 2007 under previous enactments but not determined on or before that date.
-
-Regulations 24 to 26 set out general saving provisions in relation to the process to be followed in respect of proposals to make prescribed alterations published before 25th May 2007 but not yet determined. Regulations 27 to 40 with Schedules 3 and 4 provide for the determination and implementation of such proposals.
-
-Regulations 41 to 46 with Schedules 3 and 4 provide for the determination and implementation of proposals to make prescribed alterations or to change the category of a maintained school published and determined under previous enactments before 25th May 2007.
+[^c-e85e45df9e01b8fdfafe66c697f8050f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40). See section 32 for definition of “regulations”.
+[^c-e85e45df9e01b8fdfafe66c697f8050f]: Textual amendment: Regulations revoked (28.1.2014) by [The School Organisation (Establishment and Discontinuance of Schools) Regulations 2013 (S.I. 2013/3109)](https://www.legislation.gov.uk/uksi/2013/3109), [regs. 1](https://www.legislation.gov.uk/uksi/2013/3109/regulation/1), [3(1)(b)](https://www.legislation.gov.uk/uksi/2013/3109/regulation/3/1/b) (with [reg. 3(2)](https://www.legislation.gov.uk/uksi/2013/3109/regulation/3/2))

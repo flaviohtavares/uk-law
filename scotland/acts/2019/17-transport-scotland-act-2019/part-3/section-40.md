@@ -2,8 +2,8 @@
 title: Transport (Scotland) Act 2019, section 40
 act: Transport (Scotland) Act 2019
 section: '40'
-status: not-yet-in-force
-text_date: '2024-12-26'
+status: revised
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2019/17/section/40
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Transport (Scotland) Act 2019, section 40
 
-> This provision is not yet in force.
+> Text as at 2026-11-27.
 >
 > Extent: Scotland.
 
-## 40. Provision of information about bus services
+## 40. Provision of information about bus services[^c-b0cef768b0a8f428c58ab6e8ca7729a5]
 
 *Extent: S*
-
-**Not yet in force.**
 
 (1) The Transport (Scotland) Act 2001 is amended as follows.
 
@@ -89,5 +87,7 @@ summary: ''
 (4)[^c-914d952f01e708301196634571cf0858] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
+
+[^c-b0cef768b0a8f428c58ab6e8ca7729a5]: Commencement: [S. 40](https://www.legislation.gov.uk/asp/2019/17/section/40) in force at 27.11.2026 by [S.S.I. 2026/326](https://www.legislation.gov.uk/ssi/2026/326), [reg. 2](https://www.legislation.gov.uk/ssi/2026/326/regulation/2)
 
 [^c-914d952f01e708301196634571cf0858]: Textual amendment: [S. 40(4)](https://www.legislation.gov.uk/asp/2019/17/section/40/4) omitted (27.11.2023) by virtue of [The Transport (Scotland) Act 2019 Amendment Regulations 2023 (S.S.I. 2023/347)](https://www.legislation.gov.uk/ssi/2023/347), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2023/347/regulation/1/1), [2(3)](https://www.legislation.gov.uk/ssi/2023/347/regulation/2/3)

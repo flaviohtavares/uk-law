@@ -281,7 +281,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Child Support, Pensions and Social Security (2000 Act) (Commencement No. 8) Order (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/118-the-child-support-pensions-and-social-security-2000-act-commencement-no-8-order.md) *(as originally made)*
 - [The Children and Family Court Advisory and Support Service (Miscellaneous Amendments) Order 2002](../uk-parliament/regulations/2002/3000-3499/3220-the-children-and-family-court-advisory-and-support-service-miscellaneous-amendme.md) *(as originally made)*
 - [The Family Law (2001 Act) (Commencement) Order (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/138-the-family-law-2001-act-commencement-order-northern-ireland-2002.md) *(as originally made)*
-- [The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/189-the-social-security-and-child-support-decisions-and-appeals-miscellaneous-amendm.md) *(changes pending)*
+- [The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/189-the-social-security-and-child-support-decisions-and-appeals-miscellaneous-amendm.md)
 - [The Social Security and Child Support (Decisions and Appeals) (Miscellaneous Amendments) Regulations 2002](../uk-parliament/regulations/2002/1000-1499/1379-the-social-security-and-child-support-decisions-and-appeals-miscellaneous-amendm.md)
 - [The Social Security and Child Support (Miscellaneous Amendments) Regulations (Northern Ireland) 2002](../northern-ireland/regulations/2002/0000-0499/164-the-social-security-and-child-support-miscellaneous-amendments-regulations-north.md)
 
@@ -316,7 +316,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The European Communities (Matrimonial Jurisdiction and Judgments) (Scotland) Regulations 2001](../scotland/regulations/2001/0000-0499/36-the-european-communities-matrimonial-jurisdiction-and-judgments-scotland-regulat.md) *(as originally made)*
 - [The Family Law Reform Act 1987 (Commencement No. 3) Order 2001](../uk-parliament/regulations/2001/0500-0999/777-the-family-law-reform-act-1987-commencement-no-3-order-2001.md) *(as originally made)*
 - [The Social Security (Claims and Information) Regulations (Northern Ireland) 2001](../northern-ireland/regulations/2001/0000-0499/175-the-social-security-claims-and-information-regulations-northern-ireland-2001.md)
-- [The Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2001](../northern-ireland/regulations/2001/0000-0499/176-the-social-security-work-focused-interviews-regulations-northern-ireland-2001.md) *(changes pending)*
+- [The Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2001](../northern-ireland/regulations/2001/0000-0499/176-the-social-security-work-focused-interviews-regulations-northern-ireland-2001.md)
 - [The Social Security and Child Support (Decisions and Appeals) (Amendment) Regulations (Northern Ireland) 2001](../northern-ireland/regulations/2001/0000-0499/23-the-social-security-and-child-support-decisions-and-appeals-amendment-regulation.md)
 
 **2000**

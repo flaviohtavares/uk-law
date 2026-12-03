@@ -3,7 +3,7 @@ title: English Devolution and Community Empowerment Act 2026, Schedule 36
 act: English Devolution and Community Empowerment Act 2026
 section: schedule-36
 status: revised
-text_date: '2026-11-13'
+text_date: '2026-11-27'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/23/schedule/36
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # English Devolution and Community Empowerment Act 2026, Schedule 36
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-27.
 >
 > Extent: England, Wales.
 
@@ -24,9 +24,7 @@ Section 99
 
 ### Part 1 — Amendments of the Local Audit and Accountability Act 2014
 
-**Not yet in force.**
-
-**1.**[^c-aee09f70682f6173b1776ec478342383] The Local Audit and Accountability Act 2014 is amended as follows.
+**1.**[^c-aee09f70682f6173b1776ec478342383][^c-d1fecfd2a546e3f5e08f887d225367a0] The Local Audit and Accountability Act 2014 is amended as follows.
 
 **Not yet in force.**
 
@@ -218,9 +216,7 @@ Section 99
 
 (7) In subsection (9), for “relevant authority” substitute “health service body”.
 
-**Not yet in force.**
-
-**13.**[^c-aef6bcbf3bd817abf7fe94a0649a1142] Omit Part 4 (eligibility and regulation of local auditors).
+**13.**[^c-aef6bcbf3bd817abf7fe94a0649a1142][^c-1cb1e630dfed98ee0494c95a89aaf83b] Omit Part 4 (eligibility and regulation of local auditors).
 
 **Not yet in force.**
 
@@ -242,9 +238,7 @@ Section 99
 
 **18.**[^c-442138cebe4e1ad91568f275eb18d522] In section 31(6) (recovery of costs in considering application for judicial review), for “from the relevant authority” substitute “under section 32A”.
 
-**Not yet in force.**
-
-**19.**[^c-8ea141f9117cc35a246629c503b22438] In section 32(3) (consultation about proposed accounts and audit regulations)—
+**19.**[^c-8ea141f9117cc35a246629c503b22438][^c-de298e3daa86320e09a3ddb9e9179e30] In section 32(3) (consultation about proposed accounts and audit regulations)—
 
 - (a) for paragraph (a) substitute—
 
@@ -273,7 +267,7 @@ Section 99
 >
 > (5) If, by virtue of any provision of this Part, costs or expenses are recoverable by the local auditor under this section, the local auditor may recover the amount of those costs or expenses from the health service body as a debt.
 
-**21.**[^c-eeb620f482a2e980a7d99ad4d3e94fbd] After Part 5 insert—
+**21.**[^c-eeb620f482a2e980a7d99ad4d3e94fbd][^c-f6d299c932f5e791cf164cdc64a6fc0a] After Part 5 insert—
 
 > **Part 5A — Local audit: further provision**
 >
@@ -464,32 +458,32 @@ Section 99
 
 **22.**[^c-df8895f8571fa6bf2e3a8a7065866404] In section 43(4) (orders and regulations subject to affirmative procedure)—
 
-- (a) in paragraphs (d) and (e), for “smaller” substitute “category 2”;
+- (a)[^c-1305b3e942e5aecc52b80bc17328e8d0] in paragraphs (d) and (e), for “smaller” substitute “category 2”;
 - (b) after paragraph (f) insert—
 
   > - (fa) regulations under section 7(8) (power to make provision about appointment arrangements for health service bodies),
 
   ;
-- (c) after paragraph (h) insert—
+- (c)[^c-1305b3e942e5aecc52b80bc17328e8d0] after paragraph (h) insert—
 
   > - (ha) regulations under section 33A(4) (power to apply enactments to certain audit committees),
 
   ;
-- (d) after paragraph (i) insert—
+- (d)[^c-1305b3e942e5aecc52b80bc17328e8d0] after paragraph (i) insert—
 
   > - (ia) regulations under section 43A(3) (power to amend definition of “connected entity”),
 
   ;
-- (e) after paragraph (j) insert—
+- (e)[^c-1305b3e942e5aecc52b80bc17328e8d0] after paragraph (j) insert—
 
   > - (ja) regulations under paragraph 9(1) of Schedule 1D (delegation of powers in respect of recognised qualifying bodies);
 
   ;
 - (f) omit paragraph (k);
 - (g) in paragraph (l), for “that Schedule” substitute “Schedule 4”;
-- (h) omit paragraph (m) (but not the “and” at the end).
+- (h)[^c-1305b3e942e5aecc52b80bc17328e8d0] omit paragraph (m) (but not the “and” at the end).
 
-**23.**[^c-705f8d915ddf78647327caa4d12f88a2] After section 43 insert—
+**23.**[^c-705f8d915ddf78647327caa4d12f88a2][^c-f594cbaa2d328377e05d029de00d02d9] After section 43 insert—
 
 > **43A. Connected entities**
 >
@@ -505,11 +499,9 @@ Section 99
 >
 > (4) In subsection (1) as it applies in relation to a health service body, the reference to the relevant authority’s statement of accounts is to be read as a reference to the body’s accounts.
 
-**Not yet in force.**
+**24.**[^c-3c54523ad4e9123ad1259b8126f60c16] (1)[^c-d06b881710a35998d2cb551576fb2a3b] Section 44 (interpretation) is amended as follows.
 
-**24.**[^c-3c54523ad4e9123ad1259b8126f60c16] (1) Section 44 (interpretation) is amended as follows.
-
-(2) In subsection (1)—
+(2)[^c-d06b881710a35998d2cb551576fb2a3b] In subsection (1)—
 
 - (a) at the appropriate places insert—
 
@@ -544,15 +536,13 @@ Section 99
   ;
 - (c) omit the definition of “recognised supervisory body”.
 
-(3) Omit subsection (3).
+(3)[^c-3112950ce0a13294a655f91a0f8cb3ca] Omit subsection (3).
 
-(4) In subsection (4), for “paragraph 8 of Schedule 4” substitute “section 43A”.
+(4)[^c-d06b881710a35998d2cb551576fb2a3b] In subsection (4), for “paragraph 8 of Schedule 4” substitute “section 43A”.
 
 **Not yet in force.**
 
 **25.**[^c-db8e35ef560a43a4ff66c8848e4f8b0a] Omit Schedule 3 (further provision about appointment of local auditors).
-
-**Not yet in force.**
 
 **26.**[^c-2c4a6b503c2598d512d112ee7d587d97] (1) Schedule 4 (auditor panels) is amended as follows.
 
@@ -597,11 +587,9 @@ Section 99
 
 (7) In paragraph 7, for “relevant authority” substitute “health service body”.
 
-(8) Omit paragraph 8 and the preceding italic heading.
+(8)[^c-a9a0d9ce0564441fd1ca74e6d25adf24] Omit paragraph 8 and the preceding italic heading.
 
-**Not yet in force.**
-
-**27.**[^c-b47df2bfa963e1ae69a377811eb0a3b0] Omit Schedule 5 (eligibility and regulation of local auditors).
+**27.**[^c-b47df2bfa963e1ae69a377811eb0a3b0][^c-25b2dae044c2570d772a4859a093d6b6] Omit Schedule 5 (eligibility and regulation of local auditors).
 
 **Not yet in force.**
 
@@ -640,8 +628,6 @@ Section 99
 - (a) in sub-paragraph (1), for “Comptroller and Auditor General” substitute “Local Audit Office”;
 - (b) in sub-paragraph (4), for “Comptroller and Auditor General”, in each place it occurs, substitute “Office”.
 
-**Not yet in force.**
-
 **29.**[^c-859533a59d06b76923eaaedd60654da8] (1) Schedule 7 (reports and recommendations) is amended as follows.
 
 (2) In paragraph 1, for sub-paragraphs (5) and (6) substitute—
@@ -653,7 +639,7 @@ Section 99
 
 (3) In paragraph 2—
 
-- (a) in sub-paragraph (3), after paragraph (a) insert—
+- (a)[^c-29ee867839374f8e61ea556ce98cb1b4] in sub-paragraph (3), after paragraph (a) insert—
 
   > - (aa) to the Local Audit Office,
 
@@ -665,7 +651,7 @@ Section 99
   > - (a) determining whether to make a recommendation (regardless of whether it is in fact made), and
   > - (b) making a recommendation.
 
-(4) In paragraph 3(2), after paragraph (a) insert—
+(4)[^c-29ee867839374f8e61ea556ce98cb1b4] In paragraph 3(2), after paragraph (a) insert—
 
 > - (aa) to the Local Audit Office,
 
@@ -680,9 +666,7 @@ Section 99
 > - (a) determining whether to issue an advisory notice (regardless of whether it is in fact made), and
 > - (b) issuing an advisory notice.
 
-**Not yet in force.**
-
-**31.**[^c-676e316a6c774a488258051c9337cc58] In Schedule 11 (disclosure of information), in paragraph 1, for sub-paragraph (3) substitute—
+**31.**[^c-676e316a6c774a488258051c9337cc58][^c-6dca49e8a1d2e3b6258756acdc55ef8e] In Schedule 11 (disclosure of information), in paragraph 1, for sub-paragraph (3) substitute—
 
 > (3) Those authorities are—
 >
@@ -690,23 +674,17 @@ Section 99
 > - (b) an external registration body, or
 > - (c) any person given functions by rules or arrangements made for the purposes of Schedule 1C.
 
-**Not yet in force.**
+**32.**[^c-6a05c03aa8b86a45c7424a93f0707436][^c-25109a2b92bd9ad8905100aab5e199db] In Schedule 12 (related amendments), omit paragraph 78 and the preceding italic heading.
 
-**32.**[^c-6a05c03aa8b86a45c7424a93f0707436] In Schedule 12 (related amendments), omit paragraph 78 and the preceding italic heading.
-
-**Not yet in force.**
-
-**33.**[^c-6178b01faedc083119a815137172e831] Omit Schedule 13 (transitional provision concerning NHS bodies).
+**33.**[^c-6178b01faedc083119a815137172e831][^c-d1713e7b01254caee8ce728f0ae0cc6e] Omit Schedule 13 (transitional provision concerning NHS bodies).
 
 ### Part 2 — Other amendments
 
-**Not yet in force.**
-
-#### 34. [Local Government, Planning and Land Act 1980 (c. 65)](https://www.legislation.gov.uk/ukpga/1980/65)[^c-10bc7cb7de18b24e7a3fe5524d43ca99]
+#### 34. [Local Government, Planning and Land Act 1980 (c. 65)](https://www.legislation.gov.uk/ukpga/1980/65)[^c-10bc7cb7de18b24e7a3fe5524d43ca99][^c-d1f7dbf31de3af33d92876d562e5e50d]
 
 In section 2(1A) of the Local Government, Planning and Land Act 1980 (application of duty to publish information to smaller authorities), in paragraph (c), for “smaller” substitute “category 2”.
 
-#### 35. [Companies Act 2006 (c. 46)](https://www.legislation.gov.uk/ukpga/2006/46)[^c-d0ea9aea01af494e334f56040f638e4d]
+#### 35. [Companies Act 2006 (c. 46)](https://www.legislation.gov.uk/ukpga/2006/46)[^c-d0ea9aea01af494e334f56040f638e4d][^c-c1ab626cc300ff6acabefdca847a976a]
 
 In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-related information may be disclosed free from the restriction in section 1224A of that Act), for paragraphs 17A to 17D substitute—
 
@@ -717,6 +695,8 @@ In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-relat
 > **17G.** Any person given functions by rules or arrangements made for the purposes of Schedule 1C of that Act (eligibility and regulation of registered local audit providers).
 
 #### 36. [Local Democracy, Economic Development and Construction Act 2009 (c. 20)](https://www.legislation.gov.uk/ukpga/2009/20)[^c-25b55ba912cd6a2ce540d054aafc2778]
+
+**Not yet in force.**
 
 (1) LDEDCA 2009 is amended as follows.
 
@@ -735,6 +715,8 @@ In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-relat
 - (b) omit paragraph 9 and the preceding italic heading.
 
 #### 37. [Levelling-up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55)[^c-64ec0fd2cdcda5cc3f8f9f68dd433dfb]
+
+**Not yet in force.**
 
 (1) LURA 2023 is amended as follows.
 
@@ -757,6 +739,8 @@ In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-relat
 ## Annotations
 
 [^c-aee09f70682f6173b1776ec478342383]: Commencement: Sch. 36 para. 1 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-d1fecfd2a546e3f5e08f887d225367a0]: Commencement: [Sch. 36 para. 1](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/1) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(i)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/i) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-a6398ca7478f2a9ddf568eaac4f24ea1]: Commencement: Sch. 36 para. 2 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
@@ -782,6 +766,8 @@ In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-relat
 
 [^c-aef6bcbf3bd817abf7fe94a0649a1142]: Commencement: Sch. 36 para. 13 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-1cb1e630dfed98ee0494c95a89aaf83b]: Commencement: [Sch. 36 para. 13](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/13) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(ii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/ii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-05c5b0f93251845dddbad8d5bc4f2749]: Commencement: Sch. 36 para. 14 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-f4d34806d904bc6ac2463bd9d94679b2]: Commencement: Sch. 36 para. 15 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
@@ -794,37 +780,65 @@ In Part 1 of Schedule 11A to the Companies Act 2006 (persons to whom audit-relat
 
 [^c-8ea141f9117cc35a246629c503b22438]: Commencement: Sch. 36 para. 19 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-de298e3daa86320e09a3ddb9e9179e30]: Commencement: [Sch. 36 para. 19](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/19) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(iii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/iii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-ac5d6ae0fc6f217aa1b7b3d437164a28]: Commencement: Sch. 36 para. 20 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-eeb620f482a2e980a7d99ad4d3e94fbd]: Commencement: Sch. 36 para. 21 in force at Royal Assent for specified purposes, see [s. 108(1)(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1/6)
 
+[^c-f6d299c932f5e791cf164cdc64a6fc0a]: Commencement: [Sch. 36 para. 21](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/21) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(iv)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/iv) (with [regs. 4-6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/4))
+
 [^c-df8895f8571fa6bf2e3a8a7065866404]: Commencement: Sch. 36 para. 22 in force at Royal Assent for specified purposes, see [s. 108(1)(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1/6)
+
+[^c-1305b3e942e5aecc52b80bc17328e8d0]: Commencement: [Sch. 36 para. 22(a)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/22/a)[(c)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/22/c)[(d)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/22/d)[(e)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/22/e)[(h)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/22/h) in force at 27.11.2026 in so far as not already in force by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(v)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/v) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-705f8d915ddf78647327caa4d12f88a2]: Commencement: Sch. 36 para. 23 in force at Royal Assent for specified purposes, see [s. 108(1)(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1/6)
 
+[^c-f594cbaa2d328377e05d029de00d02d9]: Commencement: [Sch. 36 para. 23](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/23) in force at 27.11.2026 in so far as not already in force by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(vi)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/vi) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-3c54523ad4e9123ad1259b8126f60c16]: Commencement: Sch. 36 para. 24 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-d06b881710a35998d2cb551576fb2a3b]: Commencement: [Sch. 36 para. 24(1)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/24/1)[(2)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/24/2)[(4)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/24/4) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(vii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/vii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
+[^c-3112950ce0a13294a655f91a0f8cb3ca]: Commencement: [Sch. 36 para. 24(3)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/24/3) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(viii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/viii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-db8e35ef560a43a4ff66c8848e4f8b0a]: Commencement: Sch. 36 para. 25 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-2c4a6b503c2598d512d112ee7d587d97]: Commencement: Sch. 36 para. 26 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-a9a0d9ce0564441fd1ca74e6d25adf24]: Commencement: [Sch. 36 para. 26(8)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/26/8) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(ix)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/ix) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-b47df2bfa963e1ae69a377811eb0a3b0]: Commencement: Sch. 36 para. 27 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-25b2dae044c2570d772a4859a093d6b6]: Commencement: [Sch. 36 para. 27](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/27) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(x)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/x) (with [regs. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6), [7](https://www.legislation.gov.uk/uksi/2026/1242/regulation/7))
 
 [^c-00cc24f026eba6f55d10cd08f295a040]: Commencement: Sch. 36 para. 28 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-859533a59d06b76923eaaedd60654da8]: Commencement: Sch. 36 para. 29 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-29ee867839374f8e61ea556ce98cb1b4]: Commencement: [Sch. 36 para. 29(3)(a)(4)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/29/3/a/4) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xi)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xi) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-acde01a07331747475d4ab941cf902a8]: Commencement: Sch. 36 para. 30 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
 [^c-676e316a6c774a488258051c9337cc58]: Commencement: Sch. 36 para. 31 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-6dca49e8a1d2e3b6258756acdc55ef8e]: Commencement: [Sch. 36 para. 31](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/31) in force at 27.11.2026 for specified purposes by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-6a05c03aa8b86a45c7424a93f0707436]: Commencement: Sch. 36 para. 32 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-25109a2b92bd9ad8905100aab5e199db]: Commencement: [Sch. 36 para. 32](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/32) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-6178b01faedc083119a815137172e831]: Commencement: Sch. 36 para. 33 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-d1713e7b01254caee8ce728f0ae0cc6e]: Commencement: [Sch. 36 para. 33](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/33) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-10bc7cb7de18b24e7a3fe5524d43ca99]: Commencement: Sch. 36 para. 34 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 
+[^c-d1f7dbf31de3af33d92876d562e5e50d]: Commencement: [Sch. 36 para. 34](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/34) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
 [^c-d0ea9aea01af494e334f56040f638e4d]: Commencement: Sch. 36 para. 35 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+
+[^c-c1ab626cc300ff6acabefdca847a976a]: Commencement: [Sch. 36 para. 35](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/35) in force at 27.11.2026 by [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-25b55ba912cd6a2ce540d054aafc2778]: Commencement: Sch. 36 para. 36 not in force at Royal Assent, see [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
 

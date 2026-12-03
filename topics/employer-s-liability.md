@@ -4,15 +4,11 @@ Laws in force under the legislation.gov.uk subject heading **EMPLOYER’S LIABIL
 
 ## Regulations
 
-3 in force.
+2 in force.
 
 **2026**
 
 - [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/183-the-employers-liability-compulsory-insurance-amendment-regulations-northern-irel.md)
-
-**2022**
-
-- [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2022](../northern-ireland/regulations/2022/0000-0499/101-the-employers-liability-compulsory-insurance-amendment-regulations-northern-irel.md) *(as originally made)*
 
 **2009**
 

@@ -5,14 +5,14 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2012-08-07'
-text_date: '2025-12-29'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2012/8
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2012/8/pdfs/aspen_20120008_en.pdf
 - http://www.legislation.gov.uk/asp/2012/8/pdfs/asp_20120008_en.pdf
 - http://www.legislation.gov.uk/asp/2012/8/data.pdf
-pending_changes: 13
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Police and Fire Reform (Scotland) Act 2012
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2025-12-29. See https://www.legislation.gov.uk/changes/affected/asp/2012/8
+> **Warning: changes not yet applied to this text (8).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/asp/2012/8
 >
 > Extent: Scotland.
 

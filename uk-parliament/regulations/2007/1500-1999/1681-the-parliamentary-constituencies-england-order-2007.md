@@ -3,15 +3,15 @@ title: The Parliamentary Constituencies (England) Order 2007
 id: uksi/2007/1681
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-13'
-text_date: null
-extent: null
+text_date: '2007-06-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1681
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1681/pdfs/uksiem_20071681_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1681/pdfs/uksi_20071681_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1681/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1681/data.pdf
 pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Parliamentary Constituencies (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (4).** Text as at 2007-06-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1681
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No.1681
 
@@ -48,13 +52,13 @@ A draft of this Order in Council together with a copy of the Boundary Commission
 
 Therefore, Her Majesty, is pleased, by and with the advice of Her Privy Council, to make the following Order under section 4 of the Parliamentary Constituencies Act 1986:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-7bd9ef30eb5822ee9e402d12aa3f5a5c]
 
 (1) This Order may be cited as the Parliamentary Constituencies (England) Order 2007.
 
 (2) This Order shall come into force on the fourteenth day after the day on which it is made.
 
-## 2. Parliamentary constituencies in England
+## 2. Parliamentary constituencies in England[^c-1862ef4a3333c25a3a869110eec58ad8]
 
 (1) England shall be divided into the parliamentary constituencies—
 
@@ -64,11 +68,11 @@ Therefore, Her Majesty, is pleased, by and with the advice of Her Privy Council,
 
 (2) The areas set out in column 2 of the Table in the Schedule to this Order are local government areas as they existed on 12<sup>th</sup> April 2005.
 
-## 3. Electoral registers
+## 3. Electoral registers[^c-fb82261f5cba26e713bb898bbab00941]
 
 (1) Each electoral registration officer for the constituencies referred to in article 2 shall make such re-arrangement or adaptation of the registers of parliamentary electors as may be necessary to give effect to this Order.
 
-## 4. Revocation
+## 4. Revocation[^c-24510c1636a8621996a5933020421a21]
 
 The following Orders are revoked—
 
@@ -80,7 +84,7 @@ Meriel McCullagh
 
 Deputy Clerk of the Privy Council
 
-## SCHEDULE — NAME, DESIGNATION AND COMPOSITION OF CONSTITUENCIES IN ENGLAND
+## SCHEDULE — NAME, DESIGNATION AND COMPOSITION OF CONSTITUENCIES IN ENGLAND[^c-54bddbb6db3e2ebd3742a0dcab06a179]
 
 Article 2
 
@@ -1008,8 +1012,18 @@ Article 2 of, and the Schedule to, this Order give effect to those proposals. Th
 
 [^f00001]: Footnote: [1986 c.56](https://www.legislation.gov.uk/ukpga/1986/56). Amendments made to the Parliamentary Constituencies Act 1986 by the Political Parties, Elections and Referendums Act [2000 (c.41)](https://www.legislation.gov.uk/ukpga/2000/41) are not yet in force.
 
+[^c-7bd9ef30eb5822ee9e402d12aa3f5a5c]: Commencement: Art. 1 in force at 27.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1681/article/1/2)
+
+[^c-1862ef4a3333c25a3a869110eec58ad8]: Commencement: Art. 2 in force at 27.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1681/article/1/2)
+
+[^c-fb82261f5cba26e713bb898bbab00941]: Commencement: Art. 3 in force at 27.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1681/article/1/2)
+
+[^c-24510c1636a8621996a5933020421a21]: Commencement: Art. 4 in force at 27.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1681/article/1/2)
+
 [^f00002]: Footnote: [S.I 1995/1626](https://www.legislation.gov.uk/uksi/1995/1626)
 
 [^f00003]: Footnote: [S.I 1996/1922](https://www.legislation.gov.uk/uksi/1996/1922)
 
 [^f00004]: Footnote: [S.I 1998/3152](https://www.legislation.gov.uk/uksi/1998/3152)
+
+[^c-54bddbb6db3e2ebd3742a0dcab06a179]: Commencement: Sch. in force at 27.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1681/article/1/2)
