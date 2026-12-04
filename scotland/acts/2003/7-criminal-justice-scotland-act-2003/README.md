@@ -5,14 +5,14 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2003-03-26'
-text_date: '2026-11-16'
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/7
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2003/7/pdfs/aspen_20030007_en.pdf
 - http://www.legislation.gov.uk/asp/2003/7/pdfs/asp_20030007_en.pdf
 - http://www.legislation.gov.uk/asp/2003/7/data.pdf
-pending_changes: 166
+pending_changes: 160
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Criminal Justice (Scotland) Act 2003
 
-> **Warning: changes not yet applied to this text (166).** Text as at 2026-11-16. See https://www.legislation.gov.uk/changes/affected/asp/2003/7
+> **Warning: changes not yet applied to this text (160).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2003/7
 >
 > Extent: Scotland.
 
@@ -82,6 +82,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 - [Section 17DA — Section 17B decision: provision of information to person supporting victim](part-2/section-17da.md)
 - [Section 17E — Information sharing in respect of mentally-disordered offenders](part-2/section-17e.md)
 - [Section 18 — Disclosure of certain information relating to victims of crime](part-2/section-18.md)
+- [Section 18ZA — Code of practice in relation to designated persons and determinations made under sections 16 and 16B](part-2/section-18za.md)
 - [Section 18A — Interpretation of Part](part-2/section-18a.md)
 - [Section 18B — Power to modify Part](part-2/section-18b.md)
 

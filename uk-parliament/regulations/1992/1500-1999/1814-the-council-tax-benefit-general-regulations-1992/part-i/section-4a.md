@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 4A
 act: The Council Tax Benefit (General) Regulations 1992
 section: 4A
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/4A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 4A
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -46,26 +46,35 @@ during that limited leave.
   - (iii) a person who has been granted exceptional leave to remain in the United Kingdom by the Secretary of State; or
   - (iv) a person to whom paragraph (4A) applies; or
   - (v) the subject of a deportation order, being an order under section 5(1) of the 1971 Act (deportation) requiring him to leave and prohibiting him from entering the United Kingdom, and whose removal from the United Kingdom has been deferred in writing by the Secretary of State; or
-  - (vi) adjudged by the immigration authorities to be an illegal entrant (as defined in section 33(1) of the 1971 Act), has not subsequently been given leave under that Act to enter or remain in the United Kingdom but has been allowed to remain in the United Kingdom with the consent in writing of the Secretary of State.
+  - (vi) adjudged by the immigration authorities to be an illegal entrant (as defined in section 33(1) of the 1971 Act), has not subsequently been given leave under that Act to enter or remain in the United Kingdom but has been allowed to remain in the United Kingdom with the consent in writing of the Secretary of State ; or[^c-b0138e2908ee38d9219975ba0104ace3]
+- (f) has been given leave to enter, or remain in, the United Kingdom by the Secretary of State upon an undertaking given by another person or persons in writing in pursuance of immigration rules within the meaning of the 1971 Act, to be responsible for his maintenance and accommodation; and he has not been resident in the United Kingdom for a period of at least 5 years beginning from the date of entry or the date on which the undertaking was given in respect of him, whichever date is the later; or
+- (g) while he is a person to whom any of the definitions in paragraph (2) or sub-paragraphs (a) to (d) and (f) of this paragraph applies, submits a claim to the Secretary of State, which is not finally determined, for asylum under the Convention relating to the Status of Refugees.;
 
 (4A)[^c-891e443af64a016f5bbc9f779dbe33df] Subject to paragraph (6) this paragraph applies to a person who, having, during any one period of limited leave (including any such period as extended), supported himself without recourse to public funds other than any such recourse by reason of the previous application of this sub-paragraph, is temporarily without funds during that period of leave because remittances to him from abroad have been disrupted, provided that there is a reasonable expectation that his supply of funds will be resumed.
 
-(5) This paragraph applies to a person who—
+(5)[^c-5947034749c8da32f76f2973c6bb3e24] This paragraph applies to a person who—
 
-- (a) is an asylum seeker, and for this purpose a person—
-  - (i) becomes an asylum seeker when he has submitted a claim for asylum to the Secretary of State that it would be contrary to the United Kingdom’s obligations under the Convention relating to the Status of Refugees done at Geneva on 28th July 1951, and the protocol to that convention, for him to be removed from, or required to leave, the United Kingdom and that claim is recorded by the Secretary of State as having been made; and
-  - (ii) ceases to be an asylum seeker when his claim is recorded by the Secretary of State as having been finally determined or abandoned; or
-- (b) is awaiting the outcome of an appeal under Part II of the 1971 Act (including any period for which the appeal is treated as pending under section 33(4) of that Act); or
-- (c) has no or no further right of appeal under the 1971 Act but has been allowed to remain in the United Kingdom while an application so to remain is, or representations on his behalf are, being considered by the Secretary of State; or
-- (d) except where he is a person to whom paragraph (4)(b) applies, has been granted permission to remain in the United Kingdom pending the removal from the United Kingdom of a person who is the subject of a deportation order but whose deportation has been deferred in writing by the Secretary of State; or
-- (e) is subject to a direction for his removal from the United Kingdom but whose removal has been deferred in writing by the Secretary of State; or
-- (f) is in receipt of income support.
+- (a) is an asylum seeker and for this purpose a person is an asylum seeker when he submits on his arrival (other than on his re-entry) in the United Kingdom from a country outside the Common Travel Area a claim for asylum to the Secretary of State that it would be contrary to the United Kingdom’s obligations under the Convention relating to the Status of Refugees for him to be removed from, or required to leave, the United Kingdom and that claim is recorded by the Secretary of State as having been made; or
+- (b) becomes, while present in Great Britain, an asylum seeker and for this purpose a person is an asylum seeker when—
+  - (i) the Secretary of State makes a declaration to the effect that the country of which he is a national is subject to such a fundamental change in circumstances that he would not normally order the return of a person to that country, and
+  - (ii) he submits, within a period of 3 months from the day that declaration was made, a claim for asylum to the Secretary of State under the Convention relating to the Status of Refugees, and
+  - (iii) his claim for asylum under that Convention is recorded by the Secretary of State as having been made; or
+- (c) is a person to whom paragraph (4)(f) (sponsored immigrant) applies and the person or persons who gave the undertaking to provide for his maintenance and accommodation has, or as the case may be have, died; or
+- (d) is in receipt of income support.; or[^c-2897e25981fe5513a933152dc9ae38d7]
+- (f) is in Great Britain and who left the territory of Montserrat after 1st November 1995 because of the effect on that territory of a volcanic eruption.
+
+(5A)[^c-6e31a2891c889582e9063bb49c6fe7bf] For the purposes of paragraph (5)(a) and (b), a person ceases to be an asylum seeker—
+
+- (a) in the case of a claim for asylum which, on or after 5th February 1996, is recorded by the Secretary of State as having been determined (other than on appeal) or abandoned, on the date on which it is so recorded, or
+- (b) in the case of a claim for asylum which is recorded as determined before 5th February 1996 and in respect of which there is either an appeal pending on 5th February 1996 or an appeal is made within the time limits specified in rule 5 of the Asylum Appeals (Procedure) Rules 1993 on the date on which that appeal is determined.; and
 
 (6) Paragraphs (3)(b) and (4A)[^c-5f21421a2f582ee5ea7c22b10975c3e8] shall not apply to a person who has been temporarily without funds for any period, or the aggregate of any periods, exceeding 42 days during any one period of limited leave (including any such period as extended).
 
 (7) In this regulation—
 
 - “the 1971 Act” means the Immigration Act 1971; and
+- “the Common Travel Area” means the United Kingdom, the Channel Islands, the Isle of Man and the Republic of Ireland collectively;[^c-4584e49e9bbff3e68b7b7bf73d0285d1]
+- “the Convention relating to the Status of Refugees” means the Convention relating to the Status of Refugees done at Geneva on 28th July 1951, as extended by Article 1(2) of the Protocol relating to the Status of Refugees done at New York on 31st January 1967;;.
 - a “European Economic Area State” means a Member State, or Norway, Sweden, Iceland, Austria or Finland.
 
 ## Annotations
@@ -74,6 +83,16 @@ during that limited leave.
 
 [^c-7aa4e46af37b82ce07370156cb57eb2e]: Textual amendment: [Reg. 4A(4)(d)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/4/d)[(e)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/4/e) added (1.8.1994) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No. 3) Regulations 1994 (S.I. 1994/1807)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/made), [regs. 1](https://www.legislation.gov.uk/uksi/1994/1807/regulation/1/made), [2(1)(a)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/1/a/made) (with [reg. 2(2)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/2/made))
 
+[^c-b0138e2908ee38d9219975ba0104ace3]: Textual amendment: [Reg. 4A(4)(f)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/4)[(g)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/4) and word added (5.2.1996) by [The Social Security (Persons From Abroad) Miscellaneous Amendments Regulations 1996 (S.I. 1996/30)](https://www.legislation.gov.uk/uksi/1996/30), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/30/regulation/1/1), [3(a)](https://www.legislation.gov.uk/uksi/1996/30/regulation/3/a/made) (with [reg. 12](https://www.legislation.gov.uk/uksi/1996/30/regulation/12))
+
 [^c-891e443af64a016f5bbc9f779dbe33df]: Textual amendment: [Reg. 4A(4A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/4A) inserted (1.8.1994) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No. 3) Regulations 1994 (S.I. 1994/1807)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/made), [regs. 1](https://www.legislation.gov.uk/uksi/1994/1807/regulation/1/made), [2(1)(b)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/1/b/made) (with [reg. 2(2)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/2/made))
 
+[^c-5947034749c8da32f76f2973c6bb3e24]: Textual amendment: [Reg. 4A(5)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/5) substituted (5.2.1996) by [The Social Security (Persons From Abroad) Miscellaneous Amendments Regulations 1996 (S.I. 1996/30)](https://www.legislation.gov.uk/uksi/1996/30), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/30/regulation/1/1), [3(b)](https://www.legislation.gov.uk/uksi/1996/30/regulation/3/b/made) (with [reg. 12](https://www.legislation.gov.uk/uksi/1996/30/regulation/12))
+
+[^c-2897e25981fe5513a933152dc9ae38d7]: Textual amendment: [Reg. 4A(5)(f)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4a/5/f) and word added (28.8.1996) by [The Income-related Benefits (Montserrat) Regulations 1996 (S.I. 1996/2006)](https://www.legislation.gov.uk/uksi/1996/2006), [regs. 1](https://www.legislation.gov.uk/uksi/1996/2006/regulation/1), [3](https://www.legislation.gov.uk/uksi/1996/2006/regulation/3)
+
+[^c-6e31a2891c889582e9063bb49c6fe7bf]: Textual amendment: [Reg. 4A(5A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A) inserted (5.2.1996) by [The Social Security (Persons From Abroad) Miscellaneous Amendments Regulations 1996 (S.I. 1996/30)](https://www.legislation.gov.uk/uksi/1996/30), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/30/regulation/1/1), [3(c)](https://www.legislation.gov.uk/uksi/1996/30/regulation/3/c/made) (with [reg. 12](https://www.legislation.gov.uk/uksi/1996/30/regulation/12))
+
 [^c-5f21421a2f582ee5ea7c22b10975c3e8]: Textual amendment: Words in [reg. 4A(6)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/6) substituted (1.8.1994) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No. 3) Regulations 1994 (S.I. 1994/1807)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/made), [regs. 1](https://www.legislation.gov.uk/uksi/1994/1807/regulation/1/made), [2(1)(c)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/1/c/made) (with [reg. 2(2)](https://www.legislation.gov.uk/uksi/1994/1807/regulation/2/2/made))
+
+[^c-4584e49e9bbff3e68b7b7bf73d0285d1]: Textual amendment: Words in [reg. 4A(7)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4A/7) inserted (5.2.1996) by [The Social Security (Persons From Abroad) Miscellaneous Amendments Regulations 1996 (S.I. 1996/30)](https://www.legislation.gov.uk/uksi/1996/30), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/30/regulation/1/1), [3(d)](https://www.legislation.gov.uk/uksi/1996/30/regulation/3/d/made) (with [reg. 12](https://www.legislation.gov.uk/uksi/1996/30/regulation/12))

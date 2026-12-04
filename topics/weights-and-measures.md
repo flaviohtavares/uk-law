@@ -61,7 +61,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2016**
 
-- [The Measuring Instruments Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1153-the-measuring-instruments-regulations-2016/README.md) *(changes pending)*
+- [The Measuring Instruments Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1153-the-measuring-instruments-regulations-2016/README.md)
 - [The Non-automatic Weighing Instruments Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1152-the-non-automatic-weighing-instruments-regulations-2016/README.md)
 - [The Weights and Measures (Food) (Amendment) Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/187-the-weights-and-measures-food-amendment-regulations-northern-ireland-2016.md) *(as originally made)*
 

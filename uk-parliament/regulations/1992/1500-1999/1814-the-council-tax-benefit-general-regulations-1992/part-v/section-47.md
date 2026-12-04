@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 47
 act: The Council Tax Benefit (General) Regulations 1992
 section: '47'
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/47
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 47
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -29,7 +29,7 @@ summary: ''
 
 and from the weekly amount so apportioned there shall be disregarded £10.
 
-(3) Any loan for which a student is eligible in respect of an academic year under the arrangements mentioned in paragraph (1) but which has not been acquired by him shall be treated as possessed by him and paragraphs (1) and (2) shall apply accordingly; and for the purposes of this paragraph the loan for which a student is eligible is the maximum amount payable to him under those arrangements.
+(3)[^c-449ca884816aa54c31b33f2fe9219392] For the purposes of this regulation a student shall be treated as possessing the maximum amount of any loan referred to in paragraph (1) which he will be able to acquire in respect of an academic year by taking reasonable steps to do so.
 
 ## Annotations
 
@@ -38,3 +38,5 @@ and from the weekly amount so apportioned there shall be disregarded £10.
 [^f00065]: Footnote: [1990 c. 6](https://www.legislation.gov.uk/ukpga/1990/6).
 
 [^f00066]: Footnote: S.I. [1990/1506 (N.I. 11)](https://www.legislation.gov.uk/nisi/1990/1506).
+
+[^c-449ca884816aa54c31b33f2fe9219392]: Textual amendment: [Reg. 47(3)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/47/3) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4), [9(1)](https://www.legislation.gov.uk/uksi/1996/462/regulation/9/1)[(2)(c)](https://www.legislation.gov.uk/uksi/1996/462/regulation/9/2/c)

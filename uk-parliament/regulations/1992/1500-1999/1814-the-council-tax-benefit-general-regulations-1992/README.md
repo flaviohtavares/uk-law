@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1992-07-20'
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1992/1814/data.pdf
-pending_changes: 1809
+pending_changes: 1762
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -174,6 +174,7 @@ Now, therefore, the Secretary of State for Social Security in exercise of powers
 - [Section 51 — Maximum council tax benefit](part-vi/section-51.md)
 - [Section 52 — Non-dependant deductions](part-vi/section-52.md)
 - [Section 53 — Council tax benefit taper](part-vi/section-53.md)
+- [Section 53A — Extended payments](part-vi/section-53a.md)
 - [Section 54 — Alternative maximum council tax benefit](part-vi/section-54.md)
 - [Section 55 — Residents of a dwelling to whom section 131(6) of the Contributions and Benefits Act 1992 does not apply](part-vi/section-55.md)
 
@@ -245,12 +246,14 @@ Now, therefore, the Secretary of State for Social Security in exercise of powers
 - [Section 92 — Information to be supplied by the Secretary of State to an appropriate authority](part-xii/section-92.md)
 - [Section 93 — Information to be supplied by an appropriate authority to the Secretary of State](part-xii/section-93.md)
 - [Section 94 — Further information to be supplied by an appropriate authority to the Secretary of State](part-xii/section-94.md)
+- [Section 95 — Information to be supplied by an authority to another authority](part-xii/section-95.md)
 
 - [SCHEDULE 1](schedule-1.md)
 - [SCHEDULE 2](schedule-2.md)
 - [SCHEDULE 3](schedule-3.md)
 - [SCHEDULE 4](schedule-4.md)
 - [SCHEDULE 5](schedule-5.md)
+- [SCHEDULE 5A](schedule-5a.md)
 - [SCHEDULE 6](schedule-6.md)
 - [SCHEDULE 7](schedule-7.md)
 

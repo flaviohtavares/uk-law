@@ -3,30 +3,30 @@ title: The Tonnage Tax (Training Requirement) (Amendment) Regulations 2007
 id: uksi/2007/2482
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-08-24'
-text_date: '2007-08-24'
+text_date: '2009-10-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2482
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2482/pdfs/uksiem_20072482_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2482/pdfs/uksi_20072482_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2482/data.pdf
-pending_changes: 4
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Tonnage Tax (Training Requirement) (Amendment) Regulations 2007
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2007-08-24. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2482
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 2007 No. 2482
 
@@ -34,7 +34,7 @@ TAXES
 
 TONNAGE TAX
 
-The Tonnage Tax (Training Requirement) (Amendment) Regulations 2007
+The Tonnage Tax (Training Requirement) (Amendment) Regulations 2007 (revoked)[^c-2fa31e13a2dc04995fb27be6b2cd4552]
 
 Made
 
@@ -48,52 +48,28 @@ Coming into force
 
 1st October 2007
 
-The Secretary of State, in exercise of the powers conferred by paragraphs 29, 31 and 36 of Schedule 22 to the Finance Act 2000[^f00001], makes the following Regulations:
+[^c-2fa31e13a2dc04995fb27be6b2cd4552]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement[^c-a0e4c8edd3a1c1d271dbd3a4c0a05efb]
+**No longer in force.**
 
-These Regulations may be cited as the Tonnage Tax (Training Requirement) (Amendment) Regulations 2007 and shall come into force on 1st October 2007.
+## 1. Citation and commencement[^c-2fa31e13a2dc04995fb27be6b2cd4552]
 
-## 2. Application[^c-436ff9cf141fab212d51f748d43fe368]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) These Regulations apply for the purpose of calculating the payments in lieu of training for the purposes of the Tonnage Tax (Training Requirement) Regulations 2000[^f00002] (“the 2000 Regulations”) in respect of a relevant four month period falling after 30th September 2007.
+## 2. Application[^c-2fa31e13a2dc04995fb27be6b2cd4552]
 
-(2) In paragraph (1), “a relevant four month period” means a period of four months commencing on 1st October, 1st February or 1st June in any year.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 3. Payments in lieu of training[^c-496393b11b5b6a8706f1709e0d176358]
+## 3. Payments in lieu of training[^c-2fa31e13a2dc04995fb27be6b2cd4552]
 
-(1) The 2000 Regulations are amended as follows.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In regulation 15(1)(b) (payments in lieu of training), for “£634” substitute “£652”.
+[^c-2fa31e13a2dc04995fb27be6b2cd4552]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) In regulation 21(4) (higher rate of payment in case of failure to meet training requirement), for “£577” substitute “£593”.
+**May not be in force at this date. Check the source.**
 
-Signed by authority of the Secretary of State
-
-Rosie Winterton
-
-Minister of State
-
-Department for Transport
-
-24th August 2007
-
-EXPLANATORY NOTE
-
-(This note is not part of the Regulations)
-
-These Regulations further amend the Tonnage Tax (Training Requirement) Regulations 2000 by increasing the amount of the payments which fall to be made in lieu of training. In respect of each eligible officer trainee for whom training is required to be provided under those Regulations, there is to be an increase from £634 to £652, in the amount payable for each month during a relevant four month period commencing on or after 1st October 2007 in which the training commitment of a company or group provides for payment in lieu of training or the company or group does not provide training in accordance with its training commitment. Where a company or group is treated as having failed to meet its training commitment and the higher rate of payment applies, the basic rate to be used in the calculation is increased from £577 to £593.
-
-A full impact assessment has not been prepared for this instrument as it only provides for increases in line with the rate of inflation before being rounded up to the nearest pound.
+[^c-2fa31e13a2dc04995fb27be6b2cd4552]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [2000 c. 17](https://www.legislation.gov.uk/ukpga/2000/17).
-
-[^c-a0e4c8edd3a1c1d271dbd3a4c0a05efb]: Commencement: Reg. 1 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2482/regulation/1)
-
-[^c-436ff9cf141fab212d51f748d43fe368]: Commencement: Reg. 2 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2482/regulation/1)
-
-[^f00002]: Footnote: [S.I. 2000/2129](https://www.legislation.gov.uk/uksi/2000/2129), most recently amended by [S.I. 2006/2229](https://www.legislation.gov.uk/uksi/2006/2229).
-
-[^c-496393b11b5b6a8706f1709e0d176358]: Commencement: Reg. 3 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2482/regulation/1)
+[^c-2fa31e13a2dc04995fb27be6b2cd4552]: Textual amendment: [Regulations](https://www.legislation.gov.uk/uksi/2007/2482) revoked (1.10.2009) by [The Tonnage Tax (Training Requirement) (Amendment) Regulations 2009 (S.I. 2009/2304)](https://www.legislation.gov.uk/uksi/2009/2304), [reg. 1](https://www.legislation.gov.uk/uksi/2009/2304/regulation/1), [Sch.](https://www.legislation.gov.uk/uksi/2009/2304/schedule)

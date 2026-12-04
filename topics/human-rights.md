@@ -12,11 +12,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-34 in force.
+35 in force.
 
 **2026**
 
 - [The Human Rights Act 1998 (Remedial) Order 2026](../uk-parliament/regulations/2026/1000-1499/1205-the-human-rights-act-1998-remedial-order-2026.md) *(as originally made)*
+- [The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026](../scotland/regulations/2026/0000-0499/361-the-qualifications-scotland-and-his-majestys-chief-inspector-of-education-in-sco.md) *(as originally made)*
 
 **2024**
 

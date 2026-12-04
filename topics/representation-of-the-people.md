@@ -11,7 +11,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Representation of the People Act 1985](../uk-parliament/acts/public/1985/50-representation-of-the-people-act-1985/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Recall of MPs Act 2015](../uk-parliament/acts/public/2015/25-recall-of-mps-act-2015/README.md) — 22 regulations on this topic made under it
 - [Electoral Administration Act 2006](../uk-parliament/acts/public/2006/22-electoral-administration-act-2006/README.md) — 21 regulations on this topic made under it
-- [Parliamentary Constituencies Act 1986](../uk-parliament/acts/public/1986/56-parliamentary-constituencies-act-1986.md) — 21 regulations on this topic made under it
+- [Parliamentary Constituencies Act 1986](../uk-parliament/acts/public/1986/56-parliamentary-constituencies-act-1986.md) — 20 regulations on this topic made under it
 - [Electoral Registration and Administration Act 2013](../uk-parliament/acts/public/2013/6-electoral-registration-and-administration-act-2013/README.md) — 17 regulations on this topic made under it
 - [Local Electoral Administration and Registration Services (Scotland) Act 2006](../scotland/acts/2006/14-local-electoral-administration-and-registration-services-scotland-act-2006/README.md) — 16 regulations on this topic made under it
 - [Local Governance (Scotland) Act 2004](../scotland/acts/2004/9-local-governance-scotland-act-2004.md) — 14 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-575 in force.
+574 in force.
 
 **2026**
 
@@ -413,7 +413,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Local Elections (Communities) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1013-the-local-elections-communities-welsh-forms-order-2007.md) *(changes pending)*
 - [The Local Elections (Principal Areas) (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1015-the-local-elections-principal-areas-welsh-forms-order-2007.md) *(changes pending)*
 - [The Local Electoral Administration and Registration Services (Scotland) Act 2006 (Commencement No. 2 and Transitional Provisions) Order 2007](../scotland/regulations/2007/0000-0499/26-the-local-electoral-administration-and-registration-services-scotland-act-2006-c.md) *(as originally made)*
-- [The Parliamentary Constituencies (England) Order 2007](../uk-parliament/regulations/2007/1500-1999/1681-the-parliamentary-constituencies-england-order-2007.md) *(changes pending)*
 - [The Parliamentary Elections (Welsh Forms) Order 2007](../uk-parliament/regulations/2007/1000-1499/1014-the-parliamentary-elections-welsh-forms-order-2007.md) *(as originally made)*
 - [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/170-the-representation-of-the-people-absent-voting-at-local-government-elections-sco.md) *(changes pending)*
 - [The Representation of the People (England and Wales) and the Representation of the People (Combination of Polls) (England and Wales) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1025-the-representation-of-the-people-england-and-wales-and-the-representation-of-the.md) *(as originally made)*

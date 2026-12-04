@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 1
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -22,7 +22,7 @@ summary: ''
 
 Regulations 8 and 9
 
-### PART I — PERSONAL ALLOWANCES[^c-641716cf76edcc8d7bd7d9a2115ca5fb]
+### PART I — PERSONAL ALLOWANCES[^c-d0eb391c97018f34346125379f732eb0]
 
 **1.**[^c-0e25cfbbb77408d1393cf0857cd476ba] The amounts specified in column (2) below in respect of each person or couple specified in column (1) shall be the amounts specified for the purposes of regulations 8(a) and 9(a) and (b)—
 
@@ -32,10 +32,10 @@ Regulations 8 and 9
 <tr><th><em>Person or Couple</em></th><th><em>Amount</em></th></tr>
 </thead>
 <tbody>
-<tr><td>(1) Single claimant aged—<br>(a) not less than 18 but less than 25;</td><td>(1) (a) £36.80</td></tr>
-<tr><td>(b) not less than 25.</td><td>(b) £46.50</td></tr>
-<tr><td>(2) Lone parent</td><td>(2) £46.50</td></tr>
-<tr><td>(3) Couple</td><td>(3) £73.00</td></tr>
+<tr><td>(1) Single claimant aged—<br>(a) not less than 18 but less than 25;</td><td>(1) (a) £37.90</td></tr>
+<tr><td>(b) not less than 25.</td><td>(b) £47.90</td></tr>
+<tr><td>(2) Lone parent</td><td>(2) £47.90</td></tr>
+<tr><td>(3) Couple</td><td>(3) £75.20</td></tr>
 </tbody>
 </table>
 
@@ -47,17 +47,17 @@ Regulations 8 and 9
 <tr><th><em>Child or Young Person</em></th><th><em>Amount</em></th><th></th></tr>
 </thead>
 <tbody>
-<tr><td>Person aged—<br>(a) less than 11;</td><td>(a) £15.95</td></tr>
-<tr><td>(b) not less than 11 but less than 16;</td><td>(b) £23.40</td></tr>
-<tr><td>(c) not less than 16 but less than 18;</td><td>(c) £28.00</td></tr>
-<tr><td>(d) not less than 18.</td><td>(d) £36.80</td></tr>
+<tr><td>Person aged—<br>(a) less than 11;</td><td>(a) £16.45</td></tr>
+<tr><td>(b) not less than 11 but less than 16;</td><td>(b) £24.10</td></tr>
+<tr><td>(c) not less than 16 but less than 18;</td><td>(c) £28.85</td></tr>
+<tr><td>(d) not less than 18.</td><td>(d) £37.90</td></tr>
 <tr><td></td><td></td></tr>
 </tbody>
 </table>
 
 ### PART II — FAMILY PREMIUM
 
-**3.**[^c-01fe79b4648859a83f7d9e63f3150281] The amount for the purposes of regulations 8(c) and 9(d) in respect of a family of which at least one member is a child or young person shall be £10.25[^c-2579ac0f55ed7494786355bbf9745016].
+**3.**[^c-01fe79b4648859a83f7d9e63f3150281] The amount for the purposes of regulations 8(c) and 9(d) in respect of a family of which at least one member is a child or young person shall be £10.55[^c-3fa3ed1718c8e9055b2b330169258736].
 
 ### PART III — PREMIUMS
 
@@ -184,13 +184,18 @@ The condition is that—
 - (b)[^c-b0b56eda800fdf208a483275e59d85ad] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (c)[^c-17f005d6a15dfe6c1caa05ae5acd69be] a person who is blind or is treated as blind within the meaning of paragraph 13(1)(a)(v) and (2).
 
+(3A)[^c-03f62293b086ac732ae70c46c19ab7b9] For the purposes of sub-paragraph (2)(b) a person shall be treated as being in receipt of—
+
+- (a) attendance allowance, or the care component of disability living allowance at the highest or middle rate prescribed in accordance with section 72(3) of the Contributions and Benefits Act, if he would, but for his being a patient for a period exceeding 28 days, be so in receipt;
+- (b) invalid care allowance if he would, but for the person for whom he was caring being a patient for a period exceeding 28 days, be so in receipt.
+
 (4)[^c-3430d261fa7a47486f37ef0137c03ef9] For the purposes of sub-paragraph (2)(a)(iii) and (2)(b), no account shall be taken of an award of invalid care allowance to the extent that payment of such an award is back-dated for a period before the date on which the award is made.
 
 #### 15. Disabled Child Premium[^c-3314ae629cdb4800d4808eb849d4648c]
 
 The condition is that a child or young person for whom the claimant or partner of his is responsible and who is a member of the claimant’s household—
 
-- (a)[^c-d21f81cc4fab329cfe8f870b327f3806] has no capital or capital which, if calculated in accordance with Chapter VI of Part IV in like manner as for the claimant , except as provided in regulation 27(5) (modifications in respect of child or young person),[^c-bdc03f114e94457b6d59fc9146dde70e] would not exceed £3,000; and
+- (a)[^c-13ef6cebf3dbbe8e5ede9db8fa474687] has no capital or capital which, if calculated in accordance with Chapter VI of Part IV in like manner as for the claimant , except as provided in regulation 27(5) (modifications in respect of child or young person),[^c-bdc03f114e94457b6d59fc9146dde70e] would not exceed £3,000; and
 - (b) is in receipt of disability living allowance or is no longer in receipt of such allowance because he is a patient, provided that the child or young person continues to be a member of the family; or
 - (c) is blind or treated as blind within the meaning of paragraph 13.
 
@@ -217,32 +222,32 @@ For the purpose of determining whether a premium is applicable to a person under
 
 For the purposes of this Part of this Schedule, a person shall be regarded as being in receipt of any benefit if, and only if, it is paid in respect of him and shall be so regarded only for any period in respect of which that benefit is paid.
 
-### PART IV — AMOUNTS OF PREMIUMS SPECIFIED IN PART III[^c-73ff5b9eba22e1dd12a2b8065afde581][^c-0e1582f5e541a7843b9f76bd33237102]
+### PART IV — AMOUNTS OF PREMIUMS SPECIFIED IN PART III[^c-73ff5b9eba22e1dd12a2b8065afde581][^c-19a4fd141c94f8dcc402d7049d527b67]
 
 | *Premium* | *Amount* |
 | --- | --- |
 | *Extent: E+W+S+N.I.*<br>**19.** —<br>(1) Lone Parent Premium | (1) £11.50 |
-| (2) Pensioner Premium for persons under 75–<br>- (a) where the claimant satisfies the condition in paragraph 9(a); | (2)<br>- (a) £18.60 |
-| - (b) where the claimant satisfies the condition in paragraph 9(b). | - (b) £28.05 |
-| (3) Pensioner Premium for persons 75 or over–<br>- (a) where the claimant satisfies the condition in paragraph 10(a); | (3)<br>- (a) £20.70 |
-| - (b) where the claimant satisfies the condition in paragraph 10(b). | - (b) £30.95 |
-| (4) Higher Pensioner Premium–<br>- (a) where the claimant satisfies the condition in paragraph 11(1)(a) or (b); | (4)<br>- (a) £25.15 |
-| - (b) where the claimant satisfies the condition in paragraph 11(2)(a) or (b). | - (b) £35.95 |
+| (2) Pensioner Premium for persons under 75–<br>- (a) where the claimant satisfies the condition in paragraph 9(a); | (2)<br>- (a) £19.15 |
+| - (b) where the claimant satisfies the condition in paragraph 9(b). | - (b) £28.90 |
+| (3) Pensioner Premium for persons 75 or over–<br>- (a) where the claimant satisfies the condition in paragraph 10(a); | (3)<br>- (a) £21.30 |
+| - (b) where the claimant satisfies the condition in paragraph 10(b). | - (b) £31.90 |
+| (4) Higher Pensioner Premium–<br>- (a) where the claimant satisfies the condition in paragraph 11(1)(a) or (b); | (4)<br>- (a) £25.90 |
+| - (b) where the claimant satisfies the condition in paragraph 11(2)(a) or (b). | - (b) £37.05 |
 | (5) Disability Premium— |  |
-| - (a) where the claimant satisfies the condition in paragraph 12(a); | (5)<br>- (a) £19.80 |
-| - (b) where the claimant satisfies the condition in paragraph 12(b). | - (b) £28.30 |
+| - (a) where the claimant satisfies the condition in paragraph 12(a); | (5)<br>- (a) £20.40 |
+| - (b) where the claimant satisfies the condition in paragraph 12(b). | - (b) £29.15 |
 | (6) Severe Disability Premium— |  |
-| - (a) where the claimant satisfies the condition in paragraph 14(2)(a); | (6)<br>- (a) £35.05 |
-| - (b) where the claimant satisfies the condition in paragraph 14(2)(b)—<br>  - (i) in a case where there is someone in receipt of an invalid care allowance; | - (b)<br>  - (i) £35.05 |
-| - (ii) in a case where there is no-one in receipt of such an allowance. | - (ii) £70.10 |
-| (7) Disabled Child Premium | (7) £19.80 in respect of each child or young person in respect of whom the condition specified in paragraph 15 of Part III of this Schedule is satisfied. |
-| (8) Carer Premium | (8) £12.60 in respect of each person who satisfies the condition specified in paragraph 16. |
+| - (a) where the claimant satisfies the condition in paragraph 14(2)(a); | (6)<br>- (a) £36.40 |
+| - (b) where the claimant satisfies the condition in paragraph 14(2)(b)—<br>  - (i) in a case where there is someone in receipt of an invalid care allowance or if he or any partner satisfies that condition only by virtue of paragraph 14(3A)[^c-f419ee5679ca162c150803c79dc734bf]; | - (b)<br>  - (i) £36.40 |
+| - (ii) in a case where there is no-one in receipt of such an allowance. | - (ii) £72.80 |
+| (7) Disabled Child Premium | (7) £20.40 in respect of each child or young person in respect of whom the condition specified in paragraph 15 of Part III of this Schedule is satisfied. |
+| (8) Carer Premium | (8) £13.00 in respect of each person who satisfies the condition specified in paragraph 16. |
 
 ## Annotations
 
 [^c-0910b5bd399c40d250b0e2001ac98d46]: Textual amendment: [Sch. 1 Pt. I](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/I) substituted (1.4.1993) by [The Social Security Benefits Up-rating Order 1993 (S.I. 1993/349)](https://www.legislation.gov.uk/uksi/1993/349), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1993/349/article/1/2/a), [20(5)](https://www.legislation.gov.uk/uksi/1993/349/article/20/5), [Sch. 11](https://www.legislation.gov.uk/uksi/1993/349/schedule/11)
 
-[^c-641716cf76edcc8d7bd7d9a2115ca5fb]: Textual amendment: Sums in [Sch. 1 Pt. I](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/I) substituted (1.4.1995) by [The Social Security Benefits Up-rating Order 1995 (S.I. 1995/559)](https://www.legislation.gov.uk/uksi/1995/559), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1995/559/article/1/2/a), [22(5)](https://www.legislation.gov.uk/uksi/1995/559/article/22/5), [Sch. 11](https://www.legislation.gov.uk/uksi/1995/559/schedule/11)
+[^c-d0eb391c97018f34346125379f732eb0]: Textual amendment: Sums in [Sch. 1 Pt. I](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/I) substituted (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(6)](https://www.legislation.gov.uk/uksi/1996/599/article/22/6), [Sch. 11](https://www.legislation.gov.uk/uksi/1996/599/schedule/11)
 
 [^c-0e25cfbbb77408d1393cf0857cd476ba]: Commencement: [Sch. 1 Pt. I para. 1](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/I/paragraph/1) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -250,7 +255,7 @@ For the purposes of this Part of this Schedule, a person shall be regarded as be
 
 [^c-01fe79b4648859a83f7d9e63f3150281]: Commencement: [Sch. 1 Pt. II para. 3](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/II/paragraph/3) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
-[^c-2579ac0f55ed7494786355bbf9745016]: Textual amendment: Sum in [Sch. 1 Pt. II para. 3](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/II/paragraph/3) substituted (1.4.1995) by [The Social Security Benefits Up-rating Order 1995 (S.I. 1995/559)](https://www.legislation.gov.uk/uksi/1995/559), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1995/559/article/1/2/a), [22(6)](https://www.legislation.gov.uk/uksi/1995/559/article/22/6)
+[^c-3fa3ed1718c8e9055b2b330169258736]: Textual amendment: Sum in [Sch. 1 Pt. II para. 3](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/II/paragraph/3) substituted (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(7)](https://www.legislation.gov.uk/uksi/1996/599/article/22/7)
 
 [^c-261672a0a0401dbddec984fe7709195f]: Commencement: [Sch. 1 Pt. III para. 4](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/III/paragraph/4) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -326,11 +331,13 @@ For the purposes of this Part of this Schedule, a person shall be regarded as be
 
 [^c-17f005d6a15dfe6c1caa05ae5acd69be]: Textual amendment: [Sch. 1 para. 14(3)(c)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/paragraph/14/3/c) and word added (25.5.1993) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No. 2) Regulations 1993 (S.I. 1993/1150)](https://www.legislation.gov.uk/uksi/1993/1150), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/1150/regulation/1/1), [5(3)(c)](https://www.legislation.gov.uk/uksi/1993/1150/regulation/5/3/c/made)
 
+[^c-03f62293b086ac732ae70c46c19ab7b9]: Textual amendment: [Sch. 1 para. 14(3A)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/paragraph/14/3A) inserted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4), [3(1)](https://www.legislation.gov.uk/uksi/1996/462/regulation/3/1/made)
+
 [^c-3430d261fa7a47486f37ef0137c03ef9]: Textual amendment: [Sch. 1 para. 14(4)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/paragraph/14/4) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [27(4)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/27/4)
 
 [^c-3314ae629cdb4800d4808eb849d4648c]: Commencement: [Sch. 1 Pt. III para. 15](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/III/paragraph/15) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
-[^c-d21f81cc4fab329cfe8f870b327f3806]: Modification: [Sch. 1 Pt. III para. 15(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/III/paragraph/15/a): sum confirmed (1.4.1995) by [The Social Security Benefits Up-rating Order 1995 (S.I. 1995/559)](https://www.legislation.gov.uk/uksi/1995/559), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1995/559/article/1/2/a), [22(2)](https://www.legislation.gov.uk/uksi/1995/559/article/22/2)
+[^c-13ef6cebf3dbbe8e5ede9db8fa474687]: Modification: [Sch. 1 Pt. III para. 15(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/III/paragraph/15/a): sum confirmed (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(2)](https://www.legislation.gov.uk/uksi/1996/599/article/22/2)
 
 [^c-bdc03f114e94457b6d59fc9146dde70e]: Textual amendment: Words in [Sch. 1 para. 15(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/paragraph/15/a) inserted (4.10.1993) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1993 (S.I. 1993/2118)](https://www.legislation.gov.uk/uksi/1993/2118), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/2118/regulation/1/1), [25(3)](https://www.legislation.gov.uk/uksi/1993/2118/regulation/25/3)
 
@@ -342,4 +349,6 @@ For the purposes of this Part of this Schedule, a person shall be regarded as be
 
 [^c-73ff5b9eba22e1dd12a2b8065afde581]: Commencement: [Sch. 1 Pt. IV](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/IV) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
-[^c-0e1582f5e541a7843b9f76bd33237102]: Textual amendment: Sums in [Sch. 1 Pt. IV](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/IV) substituted (1.4.1995) by [The Social Security Benefits Up-rating Order 1995 (S.I. 1995/559)](https://www.legislation.gov.uk/uksi/1995/559), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1995/559/article/1/2/a), [22(7)](https://www.legislation.gov.uk/uksi/1995/559/article/22/7), [Sch. 12](https://www.legislation.gov.uk/uksi/1995/559/schedule/12)
+[^c-19a4fd141c94f8dcc402d7049d527b67]: Textual amendment: Sums in [Sch. 1 Pt. IV](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/IV) substituted (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(8)](https://www.legislation.gov.uk/uksi/1996/599/article/22/8), [Sch. 12](https://www.legislation.gov.uk/uksi/1996/599/schedule/12)
+
+[^c-f419ee5679ca162c150803c79dc734bf]: Textual amendment: Words in [Sch. 1 para. 19(6)(b)(i)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/1/part/IV) added (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [3(3)](https://www.legislation.gov.uk/uksi/1996/462/regulation/3/3/made)

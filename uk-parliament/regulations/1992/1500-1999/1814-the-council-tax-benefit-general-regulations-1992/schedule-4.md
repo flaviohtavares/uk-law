@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 4
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-4
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -61,7 +61,7 @@ but this paragraph, except in so far as it relates to a payment under sub-paragr
 
 **12.**[^c-0b40a2eb42cba74b92e9a801451ee305] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**13.**[^c-1363cf7789c5d856227864de6d80836d] (1) Except where sub-paragraph (2) applies and subject to sub-paragraph (3) and paragraphs 34 and 35, £10 of any charitable payment or of any voluntary payment made or due to be made at regular intervals.
+**13.**[^c-1363cf7789c5d856227864de6d80836d] (1) Except where sub-paragraph (2) applies and subject to sub-paragraph (3) and paragraphs 34 and 35, £20[^c-1552eed6ee5fedb2921ae6a7b9fb898a] of any charitable payment or of any voluntary payment made or due to be made at regular intervals.
 
 (2) Subject to sub-paragraph (3) and paragraph 35, any charitable payment or voluntary payment made or due to be made at regular intervals which is intended and used for an item other than food, ordinary clothing or footwear, household fuel, rent[^c-8d85031bbd267f12a3c0640084188ac9], council tax or water charges of a single claimant or, as the case may be, of the claimant or any other member of his family or is used for any council tax or water charges for which that claimant or member is liable.
 
@@ -132,7 +132,7 @@ whichever is less.
 **20.**[^c-432a0a7322fec6aee91a6f15f7788ede][^c-377951cae25c4fa64db2cabaffa4532c] Where the claimant occupies a dwelling as his home and the dwelling is also occupied by a person other than one to whom paragraph 19 or 21 refers and there is a contractual liability to make payments to the claimant in respect of the occupation of the dwelling by that person or a member of his family—
 
 - (a) £4 of the aggregate of any payments made in respect of any one week in respect of the occupation of the dwelling by that person or a member of his family, or by that person and a member of his family; and
-- (b) a further £9.20[^c-4db2681920501ba9f48aef1fc6bc6c20], where the aggregate of any such payments is inclusive of an amount for heating.
+- (b) a further £9.25[^c-3127dc444a6a50e2c7c2da96e1b622a2], where the aggregate of any such payments is inclusive of an amount for heating.
 
 **21.**[^c-6a6ecc43400b2d7e7c60d9c0e3d2cac7][^c-ac0fd7c3eee9bc955edd63c19e36a083] (1) Where the claimant occupies a dwelling as his home and he provides in that dwelling board and lodging accommodation, an amount, in respect of each person for whom such accommodation is provided for the whole or any part of a week, equal to—
 
@@ -175,7 +175,7 @@ to the extent specified in sub-paragraph (2).
 
 **33.**[^c-3ffdb2010355b4d26a0cce919ed2bedc] Where a payment of income is made in a currency other than sterling, any banking charge or commission payable in converting that payment into sterling.
 
-**34.**[^c-99cb7bb3f99be1647782f7cd73b8c769] The total of claimant’s income or, if he is a member of a family, the family’s income and the income of any person which he is treated as possessing under regulation 11(3) (calculation of income and capital of members of claimant’s family and of a polygamous marriage) to be disregarded under regulation 43(2)(b) and regulation 44(1)(e) (calculation of covenant income where a contribution is assessed, covenant income where no grant income or no contribution is assessed), regulation 47(2) (treatment of student loans) and paragraphs 13 and 14 shall in no case exceed £10 per week.
+**34.**[^c-99cb7bb3f99be1647782f7cd73b8c769] The total of claimant’s income or, if he is a member of a family, the family’s income and the income of any person which he is treated as possessing under regulation 11(3) (calculation of income and capital of members of claimant’s family and of a polygamous marriage) to be disregarded under regulation 43(2)(b) and regulation 44(1)(e) (calculation of covenant income where a contribution is assessed, covenant income where no grant income or no contribution is assessed), regulation 47(2) (treatment of student loans) and paragraphs 13 and 14 shall in no case exceed £20[^c-ce3090c607de244b727f566abd8bd89b] per week.
 
 **35.**[^c-cce11ff313561423484163b178790561] (1) Any payment made under the Trusts, the Fund , the Eileen Trust[^c-c3ada7ecd37192bd90e77de8732060ce] or the Independent Living Funds[^M_F_049827d4-e62a-4253-9704-36eccba7d5a7].
 
@@ -278,9 +278,9 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 **55.**[^c-a6585b7a0566e6f255044c00bf56b1c4] Where a claimant, to whom regulation 26(4)(A) applies, is in receipt of sickness benefit or invalidity pension up to and including 12th April 1995, and incapacity benefit on 13th April 1995, that sickness benefit or invalidity pension, as the case may be, to the extent that it is payable in respect of the period between 1st or 3rd April 1995, as the case may be, and 12th April 1995.
 
-**56.**[^c-7e2174c5dbafe8e3dbb8f5758ca60ef7] Any amount of disability working allowance up to a maximum of £10 per week where the claimant is entitled to the allowance under regulation 51(1)(bb) of the Disability Working Allowance (General) Regulations 1991.
+**56.**[^c-03808b0ddac5cf4fec5d901f93df5ac3] Where the claimant is entitled to the allowance under regulation 51(1)(bb) of the Disability Working Allowance (General) Regulations 1991 (which applies in respect of a person who works for not less than 30 hours a week), any amount of disability working allowance up to the amount specified in Column (2) against paragraph 2A of Schedule 5 to those Regulations.
 
-**57.** Any amount of family credit up to a maximum of £10 per week where the claimant is entitled to the credit under regulation 46(1)(aa) of the Family Credit (General) Regulations 1987.
+**57.**[^M_F_e0d82ddc-aef2-4e17-9fef-0d1a34fed4a9] Where the claimant is entitled to the credit under regulation 46(1)(aa) of the Family Credit (General) Regulations 1987 (which applies in respect of a person who works for not less than 30 hours a week), any amount of family credit up to the amount specified in Column (2) against paragraph 1A of Schedule 4 to those Regulations.
 
 ## Annotations
 
@@ -326,6 +326,8 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-1363cf7789c5d856227864de6d80836d]: Commencement: [Sch. 4 para. 13](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/13) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-1552eed6ee5fedb2921ae6a7b9fb898a]: Textual amendment: Sum in [Sch. 4 para. 13(1)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/13/1) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [8(c)](https://www.legislation.gov.uk/uksi/1996/462/regulation/8/c/made)
+
 [^c-8d85031bbd267f12a3c0640084188ac9]: Textual amendment: Word in [Sch. 4 para. 13(2)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/13/2) substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [25(a)](https://www.legislation.gov.uk/uksi/1993/688/regulation/25/a)
 
 [^c-06127873dad94a23dfa49a990a56594a]: Commencement: [Sch. 4 para. 14](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/14) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -358,7 +360,7 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-377951cae25c4fa64db2cabaffa4532c]: Textual amendment: [Sch. 4 para. 20](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/20) substituted (1.4.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1994 (S.I. 1994/578)](https://www.legislation.gov.uk/uksi/1994/578), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1994/578/regulation/1/1/a), [25(2)](https://www.legislation.gov.uk/uksi/1994/578/regulation/25/2)
 
-[^c-4db2681920501ba9f48aef1fc6bc6c20]: Textual amendment: Sum in [Sch. 4 para. 20(b)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/20/b) substituted (1.4.1995) by [The Social Security Benefits Up-rating Order 1995 (S.I. 1995/559)](https://www.legislation.gov.uk/uksi/1995/559), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1995/559/article/1/2/a), [22(9)](https://www.legislation.gov.uk/uksi/1995/559/article/22/9)
+[^c-3127dc444a6a50e2c7c2da96e1b622a2]: Textual amendment: Sum in [Sch. 4 para. 20(b)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/20/b) substituted (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(10)](https://www.legislation.gov.uk/uksi/1996/599/article/22/10)
 
 [^c-6a6ecc43400b2d7e7c60d9c0e3d2cac7]: Commencement: [Sch. 4 para. 21](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/21) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -403,6 +405,8 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 [^c-3ffdb2010355b4d26a0cce919ed2bedc]: Commencement: [Sch. 4 para. 33](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/33) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-99cb7bb3f99be1647782f7cd73b8c769]: Commencement: [Sch. 4 para. 34](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/34) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-ce3090c607de244b727f566abd8bd89b]: Textual amendment: Sum in [Sch. 4 para. 34](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/34) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [8(c)](https://www.legislation.gov.uk/uksi/1996/462/regulation/8/c)
 
 [^c-cce11ff313561423484163b178790561]: Commencement: [Sch. 4 para. 35](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/35) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -476,4 +480,6 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-a6585b7a0566e6f255044c00bf56b1c4]: Textual amendment: [Sch. 4 para. 55](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/55) added (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulation 1995 (S.I. 1995/626)](https://www.legislation.gov.uk/uksi/1995/626), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/626/regulation/1/1/a), [18](https://www.legislation.gov.uk/uksi/1995/626/regulation/18) (with [regs. 19](https://www.legislation.gov.uk/uksi/1995/626/regulation/19), [20](https://www.legislation.gov.uk/uksi/1995/626/regulation/20))
 
-[^c-7e2174c5dbafe8e3dbb8f5758ca60ef7]: Textual amendment: [Sch. 4 paras. 56](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/56), [57](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/57) added (17.7.1995) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No. 2) Regulations 1995 (S.I. 1995/1339)](https://www.legislation.gov.uk/uksi/1995/1339), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/1339/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/1339/regulation/2)
+[^c-03808b0ddac5cf4fec5d901f93df5ac3]: Textual amendment: [Sch. 4 paras. 56](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/56), [57](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/57) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [4(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/4/2/made)
+
+[^M_F_e0d82ddc-aef2-4e17-9fef-0d1a34fed4a9]: Textual amendment: [Sch. 4 paras. 56](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/56), [57](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/57) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [4(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/4/2made)

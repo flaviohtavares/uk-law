@@ -4,7 +4,7 @@ Laws in force under the legislation.gov.uk subject heading **EUROPEAN COMMUNITIE
 
 ## Regulations
 
-148 in force.
+147 in force.
 
 **2019**
 
@@ -89,7 +89,6 @@ Laws in force under the legislation.gov.uk subject heading **EUROPEAN COMMUNITIE
 
 - [The Conservation (Natural Habitats, etc.) (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/345-the-conservation-natural-habitats-etc-amendment-regulations-northern-ireland-200.md) *(as originally made)*
 - [The EC Competition Law (Articles 84 and 85) Enforcement (Revocation) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1846-the-ec-competition-law-articles-84-and-85-enforcement-revocation-regulations-200.md) *(as originally made)*
-- [The Iran (United Nations Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2132-the-iran-united-nations-measures-overseas-territories-amendment-order-2007.md) *(changes pending)*
 - [The Roads (Environmental Impact Assessment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/346-the-roads-environmental-impact-assessment-regulations-northern-ireland-2007.md) *(as originally made)*
 
 **2006**

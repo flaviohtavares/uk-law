@@ -26,6 +26,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2026**
 
 - [The Air Navigation (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/99-the-air-navigation-amendment-order-2026.md) *(as originally made)*
+- [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1260-the-air-navigation-dangerous-goods-amendment-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Edinburgh) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1223-the-air-navigation-restriction-of-flying-edinburgh-no-3-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1253-the-air-navigation-restriction-of-flying-helicopter-flight-no-12-regulations-202.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1229-the-air-navigation-restriction-of-flying-portmoak-perth-and-kinross-emergency-re.md) *(as originally made)*
@@ -270,7 +271,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/28-the-air-navigation-dangerous-goods-amendment-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Isle of Man) Order 2007](../uk-parliament/regulations/2007/1000-1499/1115-the-air-navigation-isle-of-man-order-2007/README.md) *(changes pending)*
 - [The Air Navigation (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/3000-3499/3468-the-air-navigation-overseas-territories-order-2007/README.md) *(as originally made)*
-- [The Air Navigation (Restriction of Flying) (Nuclear Installations) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1929-the-air-navigation-restriction-of-flying-nuclear-installations-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Prisons) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2377-the-air-navigation-restriction-of-flying-prisons-amendment-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Security Establishments in Northern Ireland) (Revocation) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2376-the-air-navigation-restriction-of-flying-security-establishments-in-northern-ire.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (South Armagh) (Revocation) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2374-the-air-navigation-restriction-of-flying-south-armagh-revocation-regulations-200.md) *(as originally made)*

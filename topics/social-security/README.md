@@ -7,9 +7,9 @@ Laws in force under the legislation.gov.uk subject heading **SOCIAL SECURITY**. 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Social Security Contributions and Benefits Act 1992](../../uk-parliament/acts/public/1992/4-social-security-contributions-and-benefits-act-1992/README.md) *(changes pending)* — 1137 regulations on this topic made under it
-- [Social Security Administration Act 1992](../../uk-parliament/acts/public/1992/5-social-security-administration-act-1992/README.md) *(changes pending)* — 1042 regulations on this topic made under it
-- [Social Security Contributions and Benefits (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/7-social-security-contributions-and-benefits-northern-ireland-act-1992/README.md) *(changes pending)* — 625 regulations on this topic made under it
-- [Social Security Administration (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/8-social-security-administration-northern-ireland-act-1992/README.md) *(changes pending)* — 446 regulations on this topic made under it
+- [Social Security Administration Act 1992](../../uk-parliament/acts/public/1992/5-social-security-administration-act-1992/README.md) *(changes pending)* — 1044 regulations on this topic made under it
+- [Social Security Contributions and Benefits (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/7-social-security-contributions-and-benefits-northern-ireland-act-1992/README.md) *(changes pending)* — 624 regulations on this topic made under it
+- [Social Security Administration (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/8-social-security-administration-northern-ireland-act-1992/README.md) *(changes pending)* — 448 regulations on this topic made under it
 - [Social Security Act 1975](../../uk-parliament/acts/public/1975/14-social-security-act-1975/README.md) *(as originally made)* — 320 regulations on this topic made under it
 - [Jobseekers Act 1995](../../uk-parliament/acts/public/1995/18-jobseekers-act-1995/README.md) *(changes pending)* — 316 regulations on this topic made under it
 - [Welfare Reform Act 2012](../../uk-parliament/acts/public/2012/5-welfare-reform-act-2012/README.md) *(changes pending)* — 227 regulations on this topic made under it
@@ -79,11 +79,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3778 in force, by year:
+3779 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 75 |
+| [2026](2026.md) | 77 |
 | [2025](2025.md) | 67 |
 | [2024](2024.md) | 59 |
 | [2023](2023.md) | 74 |
@@ -111,7 +111,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2001](2001.md) | 139 |
 | [2000](2000.md) | 151 |
 | [1999](1999.md) | 146 |
-| [1998](1998.md) | 70 |
+| [1998](1998.md) | 69 |
 | [1997](1997.md) | 105 |
 | [1996](1996.md) | 149 |
 | [1995](1995.md) | 73 |

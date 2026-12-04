@@ -302,7 +302,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Value Added Tax (Administration, Collection and Enforcement) Order 2007](../uk-parliament/regulations/2007/1000-1499/1421-the-value-added-tax-administration-collection-and-enforcement-order-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment of section 77A of the Value Added Tax Act 1994) Order 2007](../uk-parliament/regulations/2007/0500-0999/939-the-value-added-tax-amendment-of-section-77a-of-the-value-added-tax-act-1994-ord.md) *(as originally made)*
 - [The Value Added Tax (Amendment) (No. 5) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2085-the-value-added-tax-amendment-no-5-regulations-2007.md) *(as originally made)*
-- [The Value Added Tax (Amendment) (No. 6) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2922-the-value-added-tax-amendment-no-6-regulations-2007.md) *(as originally made)*
+- [The Value Added Tax (Amendment) (No. 6) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2922-the-value-added-tax-amendment-no-6-regulations-2007.md) *(changes pending)*
 - [The Value Added Tax (Amendment) (No. 7) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3099-the-value-added-tax-amendment-no-7-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) (No.2) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/768-the-value-added-tax-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Value Added Tax (Amendment) (No.3) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1418-the-value-added-tax-amendment-no-3-regulations-2007.md) *(as originally made)*

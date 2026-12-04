@@ -5,12 +5,12 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised-with-pending-changes
 made_date: '1994-11-02'
-text_date: '2015-01-14'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1994/2795
 pdf_urls:
 - http://www.legislation.gov.uk/nisi/1994/2795/data.pdf
-pending_changes: 4
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Criminal Justice (Northern Ireland) Order 1994
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2015-01-14. See https://www.legislation.gov.uk/changes/affected/nisi/1994/2795
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nisi/1994/2795
 >
 > Extent: Northern Ireland.
 

@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 2
 act: The Council Tax Benefit (General) Regulations 1992
 section: '2'
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 2
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -58,6 +58,7 @@ summary: ''
 - “earnings” has the meaning prescribed in regulation 19 or, as the case may be, 21;
 - [^c-4bb2e60c23985d7b4a13a9847462b28b]...
 - “employed earner” is to be construed in accordance with section 2(1)(a) of the Contributions and Benefits Act 1992 and also includes a person who is in receipt of a payment which is payable under any enactment having effect in Northern Ireland and which corresponds to statutory sick pay or statutory maternity pay[^c-f0a36c92c1f980ee49e6909fe3c2ab3a];
+- “extended payment” means council tax benefit allowed pursuant to regulation 53A;[^c-194a8dc8c787c83fd20e8d3d9df059a8]
 - “family” has the meaning assigned to it by section 137(1) of the Contributions and Benefits Act 1992;
 - “housing benefit” means housing benefit under Part VII of the Contributions and Benefits Act 1992;
 - “invalid carriage or other vehicle” means a vehicle propelled by a petrol engine or by electric power supplied for use on the road and to be controlled by the occupant;
@@ -157,6 +158,8 @@ summary: ''
 [^c-4bb2e60c23985d7b4a13a9847462b28b]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2) omitted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by virtue of [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [2(1)(b)](https://www.legislation.gov.uk/uksi/1993/688/regulation/2/1/b)
 
 [^c-f0a36c92c1f980ee49e6909fe3c2ab3a]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [15(a)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/15/a)
+
+[^c-194a8dc8c787c83fd20e8d3d9df059a8]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (1.4.1996) by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1996/194/regulation/8)
 
 [^c-629b55544f7a3a4ac8c93f2e3a737830]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2) inserted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [2(1)(c)](https://www.legislation.gov.uk/uksi/1993/688/regulation/2/1/c)
 

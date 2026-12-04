@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **GAS**. Repealed law
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Gas Act 1986](../uk-parliament/acts/public/1986/44-gas-act-1986/README.md) *(changes pending)* — 92 regulations on this topic made under it
+- [Gas Act 1986](../uk-parliament/acts/public/1986/44-gas-act-1986/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Utilities Act 2000](../uk-parliament/acts/public/2000/27-utilities-act-2000/README.md) *(changes pending)* — 25 regulations on this topic made under it
 - [Energy Act 2010](../uk-parliament/acts/public/2010/27-energy-act-2010.md) — 14 regulations on this topic made under it
 - [Gas Act 1995](../uk-parliament/acts/public/1995/45-gas-act-1995/README.md) *(changes pending)* — 14 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-208 in force.
+207 in force.
 
 **2026**
 
@@ -180,7 +180,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Energy (2003 Order ) (Commencement No. 4) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/283-the-energy-2003-order-commencement-no-4-order-northern-ireland-2007.md) *(as originally made)*
-- [The Gas (Applications for Licences and Extensions and Restrictions of Licences) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1971-the-gas-applications-for-licences-and-extensions-and-restrictions-of-licences-re.md) *(as originally made)*
 - [The Gas (Designation of Pipelines) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/406-the-gas-designation-of-pipelines-order-northern-ireland-2007.md) *(as originally made)*
 - [The Gas Transporter Pipe-line Works (Environmental Impact Assessment) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1996-the-gas-transporter-pipe-line-works-environmental-impact-assessment-amendment-re.md) *(as originally made)*
 - [The Pipe-line Works (Environmental Impact Assessment) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1992-the-pipe-line-works-environmental-impact-assessment-amendment-regulations-2007.md)

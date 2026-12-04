@@ -12,7 +12,7 @@ summary: ''
 
 # Land Drainage Act 1991, section 15
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/59
+> **Warning: changes not yet applied to this text (13).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/59
 >
 > Extent: England, Wales.
 

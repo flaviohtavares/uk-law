@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 54
 act: The Court of Protection Rules 2007
 section: '54'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/54
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,22 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 54
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 54. Application for permission[^c-a559c5e796cb7a8b99131a7fbf830c81]
+## 54. Application for permission[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-The applicant must apply for permission by filing a permission form and must file with it—
-
-- (a) any information or documents specified in the relevant practice direction;
-- (b) a draft of the application form which he seeks permission to have issued; and
-- (c) an assessment of capacity form, where this is required by the relevant practice direction.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-a559c5e796cb7a8b99131a7fbf830c81]: Commencement: Rule 54 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

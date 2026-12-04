@@ -3,7 +3,7 @@ title: The Education and Libraries (Northern Ireland) Order 1986, section 66
 act: The Education and Libraries (Northern Ireland) Order 1986
 section: '66'
 status: revised-with-pending-changes
-text_date: '2026-02-20'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1986/594/section/66
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Education and Libraries (Northern Ireland) Order 1986, section 66
 
-> **Warning: changes not yet applied to this text (7).** Text as at 2026-02-20. See https://www.legislation.gov.uk/changes/affected/nisi/1986/594
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/nisi/1986/594
 >
 > Extent: Northern Ireland.
 
@@ -25,7 +25,9 @@ summary: ''
 (2)[^c19592511] The Department of Education may—
 
 - (a)[^c17008331] pay grants at such rate or of such amount and subject to such conditions as it may determine in respect of expenditure incurred or to be incurred by any persons in connection with the initial or further training of teachers, other than expenditure in respect of which a grant may be paid under paragraph (3);
-- (b) pay to teachers undergoing further training travelling and other allowances at such rate or of such amount and subject to such conditions as the Department may determine.
+- (b)[^c-b39a2295f6c1c04e7d7bcdbd4b35d155] provide financial support (at such rate or for such amount and subject to such conditions as it may determine)—
+  - (i) to students on a course of initial training of teachers,
+  - (ii) to teachers on a course of education which is being undertaken for the purpose of further training.
 
 (2A) The Department for Employment and Learning may pay grants at such rate or of such amount and subject to such conditions as it may determine in respect of expenditure incurred or to be incurred by any person in connection with the initial or further training of teachers, other than expenditure in respect of which a grant may be paid under paragraph (3).
 
@@ -53,5 +55,7 @@ summary: ''
 [^c19592511]: Modification: Art. 66(2) modified (13.2.2006) by [Higher Education (Northern Ireland) Order 2005 (S.I. 2005/1116 (N.I. 5))](https://www.legislation.gov.uk/nisi/2005/1116), [arts. 1(3)](https://www.legislation.gov.uk/nisi/2005/1116/article/1/3), [4(1)(a)](https://www.legislation.gov.uk/nisi/2005/1116/article/4/1/a); [S.R. 2006/30](https://www.legislation.gov.uk/nisr/2006/30), [art. 2](https://www.legislation.gov.uk/nisr/2006/30/article/2)
 
 [^c17008331]: Textual amendment: certain functions transf. by SR 1999/481
+
+[^c-b39a2295f6c1c04e7d7bcdbd4b35d155]: Textual amendment: [Art. 66(2)(b)](https://www.legislation.gov.uk/nisi/1986/594/article/66/2/b) substituted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 11(2)](https://www.legislation.gov.uk/nia/2026/10/section/11/2), [22(2)(3)](https://www.legislation.gov.uk/nia/2026/10/section/22); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c17008371]: Textual amendment: [1993 NI 12](https://www.legislation.gov.uk/nisi/1993)

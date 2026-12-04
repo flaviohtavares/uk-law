@@ -5,7 +5,7 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised
 made_date: '1998-03-18'
-text_date: '2006-01-01'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1998/749
 pdf_urls:
@@ -18,7 +18,7 @@ summary: ''
 
 # Financial Provisions (Northern Ireland) Order 1998
 
-> Text as at 2006-01-01.
+> Text as at 2026-11-25.
 >
 > Extent: Northern Ireland.
 
@@ -77,7 +77,7 @@ In section 2 of the Act of 1950 (annual accounts of public income and expenditur
 - (b) in anticipation of the realisation of receipts in connection with any services for which provision is so made or to be made; or
 - (c) to any department of the Government of Northern Ireland for the provision of working cash balances in connection with any services.
 
-(2) The sums issued out of the Consolidated Fund under paragraph (1) and remaining unrepaid to the Consolidated Fund at any time shall not exceed an amount equal to 2 per cent. of the authorised supply expenditure for the previous financial year.
+(2) The sums issued out of the Consolidated Fund under paragraph (1) and remaining unrepaid to the Consolidated Fund at any time shall not exceed an amount equal to 4[^c-b900dc8b24066bf858886f89f2a1f5c3] per cent. of the authorised supply expenditure for the previous financial year.
 
 (3) In paragraph (2) “authorised supply expenditure” means, in relation to any financial year, the total of the sums which Measures enacted before the end of that year have authorised the Department to issue out of the Consolidated Fund and apply towards making good the supply granted to Her Majesty for the service of that year.
 
@@ -96,3 +96,5 @@ Nothing in this Order applies in relation to accounts for the financial year end
 [^m00001]: Marginal citation: 1954 c. 33 (N.I.).
 
 [^m00002]: Marginal citation: 1950 c. 3 (N.I.).
+
+[^c-b900dc8b24066bf858886f89f2a1f5c3]: Textual amendment: Word in [art. 6(2)](https://www.legislation.gov.uk/nisi/1998/749/article/6/2) substituted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 19(2)](https://www.legislation.gov.uk/nia/2026/10/section/19/2), [22(2)(3)](https://www.legislation.gov.uk/nia/2026/10/section/22); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)

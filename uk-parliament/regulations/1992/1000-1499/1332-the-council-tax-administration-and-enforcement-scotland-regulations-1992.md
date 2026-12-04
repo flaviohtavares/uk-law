@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1992-06-02'
-text_date: '2010-04-01'
+text_date: '2013-01-28'
 extent: S
 source_url: https://www.legislation.gov.uk/uksi/1992/1332
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1992/1332/data.pdf
-pending_changes: 48
+pending_changes: 39
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992
 
-> **Warning: changes not yet applied to this text (48).** Text as at 2010-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1332
+> **Warning: changes not yet applied to this text (39).** Text as at 2013-01-28. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1332
 >
 > Extent: Scotland.
 
@@ -59,6 +59,7 @@ The Secretary of State, in exercise of the powers conferred on him by sections 1
 - “the 1994 Act” means the Local Government etc. (Scotland) Act 1994;[^c-ab8ac481656c790f02f3f4bc1c91e42f]
 - “the 2002 Act” means the Water Industry (Scotland) Act 2002;[^c-2334c546f4ad7c9c4f7b9dcd8498e06f]
 - “chargeable amount” means an amount which, in respect of a particular dwelling, a person is liable to pay (whether solely or jointly and severally with another person or persons) to a levying authority in respect of council tax [^c-68a3676fa95e207891d6f5e734a34158]... for a financial year and includes, unless the context otherwise requires, an amount which in the opinion of the authority a person will be so liable to pay;
+- “[^c-4ecd2891b07a8c14c8bb6cdcbad4881b]**council tax reduction**” means council tax reduction under the Council Tax Reduction (Scotland) Regulations 2012 or the Council Tax Reduction (State Pension Credit) (Scotland) Regulations 2012;
 - “demand notice” means a notice served under regulation 17;
 - “electronic communication” has the meaning given by section 15(1) of the Electronic Communications Act 2000;[^c-aa28179ebe54d093578f5daae4da2a91]
 - “levying authority” means a council constituted under section 2 of the 1994 Act;[^c-8e8be658f60019f76811dc03d9595997]
@@ -353,7 +354,7 @@ and for these purposes “working day” means a day which is not a Saturday, Su
 
 (10) Where a person has agreed to receive notices or information by a method specified in paragraph (5) or (6), that person may at any time withdraw from that agreement by giving notice to the levying authority and such a notice shall take effect from the date specified in it, being a date not less than seven working days after the date on which the notice is given.
 
-### 20. Demand notices: payments required[^c-0bcd1d120a1fafb1582e3fdb9bf272a5][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 20. Demand notices: payments required[^c-0bcd1d120a1fafb1582e3fdb9bf272a5][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) Subject to paragraph (4), if a demand notice is issued before or during the relevant year, it shall require the making of payments on account of the amount referred to in paragraph (2).
 
@@ -384,7 +385,7 @@ and for these purposes “working day” means a day which is not a Saturday, Su
 - (a) the chargeable amount; or
 - (b) where an amount falls to be credited by the levying authority against the chargeable amount, an amount equal to the amount (if any) by which the chargeable amount exceeds the amount falling to be so credited.
 
-### 21. Council tax and the council water charge: payments[^c-9b5dda8f0c346220ce7fbf8b29239c92][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 21. Council tax and the council water charge: payments[^c-9b5dda8f0c346220ce7fbf8b29239c92][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) Unless an agreement under paragraph (4) in relation to the relevant year has been reached between the levying authority and the liable person before a demand notice is issued, a demand notice to which paragraph (1) of regulation 20 applies shall require the amount mentioned in paragraph (2) of that regulation to be paid by instalments in accordance with Part I of Schedule 1.
 
@@ -403,7 +404,7 @@ and for these purposes “working day” means a day which is not a Saturday, Su
 
 (7) Where, under paragraph (5) of regulation 17, a demand notice is not served in respect of a dwelling and a period in a financial year, any sum that would have been payable to a levying authority had such a notice been served shall instead be payable to them in terms of any agreement entered into between them and the liable person.
 
-### 22. Failure to pay instalments[^c-93b6dc7c1ec7756447b6419860c89fce][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 22. Failure to pay instalments[^c-93b6dc7c1ec7756447b6419860c89fce][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) [^c-0b2510e1a9113e34ceb76ea0808b21a2]... Where—
 
@@ -423,7 +424,7 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 
 (4) If, after making a payment in accordance with a reminder notice which is the second such notice as regards the relevant year, the liable person fails to pay any subsequent instalment as regards that year on or before the day on which it falls due, the unpaid balance of the estimated amount specified in the notice referred to in sub-paragraph (a) of paragraph (1) shall become payable by him on the day following the day of the failure.
 
-### 23. Payments: adjustments[^c-78e0509157c7dccebfb362c7af14243c][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 23. Payments: adjustments[^c-78e0509157c7dccebfb362c7af14243c][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) This regulation applies for the purpose of adjusting amounts payable under this Part, but shall not apply in the circumstances specified in paragraph 5(1) or 6(1) of Schedule 1.
 
@@ -438,7 +439,7 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 
 (5) In this regulation, “the estimated amount” means the amount last estimated under paragraph (2) of regulation 20 for the purposes of a demand notice or any subsequent notice served under paragraph 6(3)(b) of Schedule 1.
 
-### 24. Lump sum payments[^c-931871e63f410d1087b0aef582af0cdd][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 24. Lump sum payments[^c-931871e63f410d1087b0aef582af0cdd][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) A levying authority may, subject to the conditions set out in paragraph (2), accept an amount payable in a single lump sum in such cases as they may determine and in satisfaction of any liability of a liable person under a demand notice to which paragraph (1) of regulation 20 applies to pay the estimated amount, being a lump sum which is of an amount determined by the authority and less than the estimated amount.
 
@@ -473,7 +474,7 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 - “the appropriate amount” has the meaning given in paragraph (7); and
 - “the estimated amount” means the amount last estimated under paragraph (2) of regulation 20 for the purposes of a demand notice or any subsequent notice given under paragraph 6(3)(b) of Schedule 1 prior to the payment of the single lump sum mentioned in paragraph (1) above; save that if in any case an interim adjustment has been made under paragraph (6), in relation to the next payment, repayment or interim adjustment in that case under this regulation (if any) it means (except in paragraph (9)) the appropriate amount by reference to which the previous interim adjustment was so made.
 
-### 25. Non-cash payments[^c-6204d24a4573c95dfa892d122d5058d8][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3]
+### 25. Non-cash payments[^c-6204d24a4573c95dfa892d122d5058d8][^c-9ba767fdc0f22464a587d20248e5bf1e][^c-e6d3d3c66b514ea864a1b251b6056471][^c-5251007c53616b0f9bded0ee78fc8c9c][^c-e365a8cd1784d9a78247e99aefe9a4b3][^c-6e46f6550d4af78e1ab5b425a4f7560e]
 
 (1) A levying authority may, subject to the conditions set out in paragraph (2), accept an amount ( “discounted amount”) in such cases as they may determine and in satisfaction of any liability of a person to pay to them any instalment or other payment on account due under a notice given under this Part, being an amount determined by the authority and less than the amount of the instalment or other payment due.
 
@@ -503,7 +504,7 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 
 (5) Where an amount has been paid by a person in respect of a penalty which is quashed under paragraph 2(6) of Schedule 3 to the Act or pursuant to the order of a valuation appeal committee or the Court of Session, the levying authority which imposed the penalty may allow the amount to him by way of deduction against any other sum which has become due from him under this Part (whether in respect of another penalty or otherwise); and any balance shall be repaid to him.
 
-### 27. Final adjustment of sums payable[^c-d53c3ecdb4ee952b8db83c467a296748][^c-335f65e4db59f7db3a5c0dd2fc244991][^c-9a782150be29f733ec64fde3dc759c67][^c-0f3153a1c2b7f83b537828ffa9e95e98][^c-b4894c07d7af8a94afb2327f2ebf5f4c]
+### 27. Final adjustment of sums payable[^c-d53c3ecdb4ee952b8db83c467a296748][^c-335f65e4db59f7db3a5c0dd2fc244991][^c-9a782150be29f733ec64fde3dc759c67][^c-0f3153a1c2b7f83b537828ffa9e95e98][^c-b4894c07d7af8a94afb2327f2ebf5f4c][^c-5a753bf422b7e618cd5c6a18c7f8b4e8]
 
 (1) This regulation applies where—
 
@@ -537,8 +538,8 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 No demand notice shall contain, or refer to, arrangements for any payment other than—
 
 - (a) the payment of any council tax;
-- (b) the payment of any council tax benefit in pursuance of Part VII of the Social Security Contributions and Benefits Act 1992; or
-- (c) the payment of any charges due to the levying authority by virtue of section 79 of the 1994 Act or section 37 of the 2002 Act.[^c-4d091aaaebb0e258096a3cd35de03394].
+- (b)[^c-1de344b2ccd439a98dd6f14c3c4e683b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (c) the payment of any charges due to the levying authority by virtue of section 79 of the 1994 Act or section 37 of the 2002 Act[^c-4d091aaaebb0e258096a3cd35de03394].
 
 ### 29. Invalid notices[^c-19eb526f0d5f05660229a1e2fb6f4eeb]
 
@@ -608,7 +609,7 @@ Edinburgh
 
 2nd June 1992
 
-## SCHEDULE 1 — COUNCIL TAX AND COUNCIL WATER CHARGE INSTALMENTS[^c-6ee0384643ca39d007d8814ce454cf24][^c-5a2039a7911133c8e3f782cec18a1a0a][^c-106eb7af9dda52b0c40a73b6df57e479][^c-e9744aef30fa320d671b84e41e587241]
+## SCHEDULE 1 — COUNCIL TAX AND COUNCIL WATER CHARGE INSTALMENTS[^c-6ee0384643ca39d007d8814ce454cf24][^c-5a2039a7911133c8e3f782cec18a1a0a][^c-106eb7af9dda52b0c40a73b6df57e479][^c-e9744aef30fa320d671b84e41e587241][^c-9269180f8e535fd4106fc605cbc80167]
 
 Regulation 21
 
@@ -747,10 +748,11 @@ showing itemised separately in each case the amount of any reductions or additio
 
 - (i)[^c-792a93a1f78a82a979d2a366e24ac337] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (ii) discounts under section 79 of the Act [^c-03086826676d034e516e98194220c4e2]...;
-- (iii) council tax benefit;
+- (iii)[^c-7aa5334cbf037c7c2db0ea32bc1e56c4] council tax reduction;
 - (iv) credits in respect of previous overpayments;
 - (v) penalties under Schedule 3 to the Act; and
-- (vi) any excess council tax benefit being recovered otherwise than by allowing, for the purposes of calculating the total amount payable under the notice, a smaller reduction in respect of council tax benefit than would have been applicable but for the previous over-allowance of such benefit.
+- (vi) any excess council tax benefit being recovered otherwise than by allowing, for the purposes of calculating the total amount payable under the notice, a smaller reduction in respect of council tax reduction[^c-4f9bcffe223495302fa5b94b40152b5e] than would have been applicable but for the previous over-allowance of such benefit;
+- (vii)[^c-5b0901547d0fc32a826dc288f6352675] any excess council tax reduction being recovered otherwise than by allowing, for the purpose of calculating the total amount payable under the notice, a smaller amount of council tax reduction than would have been applicable but for the excess council tax reduction;
 
 **6.**[^c-7c9f5ae2e1f92e3c08195231523220e7] A statement of the instalments or other payments required to be paid under the notice and of the dates on which, and the manner in which, those payments are to be made.
 
@@ -762,7 +764,7 @@ showing itemised separately in each case the amount of any reductions or additio
   - (i) a dwelling may be an exempt dwelling for the purposes of Part II of the Act;
   - (ii) a person may be an eligible person for the purposes of the Council Tax (Reductions for Disabilities) (Scotland) Regulations 1992 [^c-758ef6d3dbf282aabe0a4e38bf8e6043]...;
   - (iii) an amount may be subject to a discount under section 79 of the Act; and
-  - (iv) a person may be entitled to council tax benefit;
+  - (iv)[^c-02f4879c6f300acdc3a7f3bb22d799a4] a person may be entitled to council tax reduction;
 - (b) a statement as to the procedures to be followed by a person who wishes to establish whether any matter referred to in sub-paragraph (a) is applicable in his case;
 - (c) a statement as to the effect of paragraph (2) of regulation 18;
 - (d) a general indication of the principles and assumptions relevant to the compilation of the authority’s valuation list; [^c-6e36683666482898e314dd9a84400352]...
@@ -811,6 +813,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-2334c546f4ad7c9c4f7b9dcd8498e06f]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/2) inserted (1.4.2002) by [The Water Industry (Scotland) Act 2002 (Consequential and Savings Provisions) Order 2002 (S.S.I. 2002/166)](https://www.legislation.gov.uk/ssi/2002/166), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2002/166/article/1/1), [8(2)](https://www.legislation.gov.uk/ssi/2002/166/article/8/2) (with [art. 3](https://www.legislation.gov.uk/ssi/2002/166/article/3))
 
 [^c-68a3676fa95e207891d6f5e734a34158]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/2) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [3(a)(ii)](https://www.legislation.gov.uk/uksi/1996/430/regulation/3/a/ii) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
+
+[^c-4ecd2891b07a8c14c8bb6cdcbad4881b]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/2) inserted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(2)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/2) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
 
 [^c-aa28179ebe54d093578f5daae4da2a91]: Textual amendment: Words in [reg. 1(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/2) inserted (1.4.2006) by [The Council Tax (Electronic Communications) (Scotland) Order 2006 (S.S.I. 2006/67)](https://www.legislation.gov.uk/ssi/2006/67), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2006/67/article/1/1), [3(b)](https://www.legislation.gov.uk/ssi/2006/67/article/3/b)
 
@@ -924,6 +928,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-e365a8cd1784d9a78247e99aefe9a4b3]: Modification: [Regs. 20-25](https://www.legislation.gov.uk/uksi/1992/1332/regulation/20) applied (1.4.2010) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2010 (S.S.I. 2010/10)](https://www.legislation.gov.uk/ssi/2010/10), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2010/10/article/1/1), [8](https://www.legislation.gov.uk/ssi/2010/10/article/8)
 
+[^c-6e46f6550d4af78e1ab5b425a4f7560e]: Modification: [Regs. 20-25](https://www.legislation.gov.uk/uksi/1992/1332/regulation/20) applied (1.4.2012) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2012 (S.S.I. 2012/53)](https://www.legislation.gov.uk/ssi/2012/53), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2012/53/article/1/1), [10](https://www.legislation.gov.uk/ssi/2012/53/article/10)
+
 [^c-563ebc9cd1d080f2aeb5f53ca1256272]: Textual amendment: Words in reg. 20(3)(a) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [11(a)](https://www.legislation.gov.uk/uksi/1996/430/regulation/11/a) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
 [^f00009]: Footnote: [1992 c. 5](https://www.legislation.gov.uk/ukpga/1992/5); section 138 is amended by paragraph 19 of Schedule 9 to the Act.
@@ -976,6 +982,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-b4894c07d7af8a94afb2327f2ebf5f4c]: Modification: [Reg. 27](https://www.legislation.gov.uk/uksi/1992/1332/regulation/27) applied (1.4.2010) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2010 (S.S.I. 2010/10)](https://www.legislation.gov.uk/ssi/2010/10), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2010/10/article/1/1), [8](https://www.legislation.gov.uk/ssi/2010/10/article/8)
 
+[^c-5a753bf422b7e618cd5c6a18c7f8b4e8]: Modification: [Reg. 27](https://www.legislation.gov.uk/uksi/1992/1332/regulation/27) applied (1.4.2012) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2012 (S.S.I. 2012/53)](https://www.legislation.gov.uk/ssi/2012/53), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2012/53/article/1/1), [10](https://www.legislation.gov.uk/ssi/2012/53/article/10)
+
 [^c-f106bd887971b5ded4246829d8c2ed28]: Textual amendment: Words in [reg. 27(1)(a)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/27/1/a) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [16](https://www.legislation.gov.uk/uksi/1996/430/regulation/16) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
 [^c-e9b8776ba12abdba8bb4ef368887c696]: Textual amendment: Words in [reg. 27(4)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/27/4) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [16](https://www.legislation.gov.uk/uksi/1996/430/regulation/16) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
@@ -991,6 +999,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-27b46d7112830f9b10a715c0bafb44c3]: Textual amendment: Words in [reg. 28(4)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28/4) inserted (1.4.2002) by [The Water Industry (Scotland) Act 2002 (Consequential and Savings Provisions) Order 2002 (S.S.I. 2002/166)](https://www.legislation.gov.uk/ssi/2002/166), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2002/166/article/1/1), [8(3)](https://www.legislation.gov.uk/ssi/2002/166/article/8/3) (with [art. 3](https://www.legislation.gov.uk/ssi/2002/166/article/3))
 
 [^c-222c11caa59548de5953529acf7cb805]: Textual amendment: [Reg. 28A](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28A) inserted (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [18](https://www.legislation.gov.uk/uksi/1996/430/regulation/18) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
+
+[^c-1de344b2ccd439a98dd6f14c3c4e683b]: Textual amendment: [Reg. 28A(b)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28A/b) omitted (28.1.2013) by virtue of [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(3)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/3) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
 
 [^c-4d091aaaebb0e258096a3cd35de03394]: Textual amendment: Words in [reg. 28A(c)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28A/c) inserted (1.4.2002) by [The Water Industry (Scotland) Act 2002 (Consequential and Savings Provisions) Order 2002 (S.S.I. 2002/166)](https://www.legislation.gov.uk/ssi/2002/166), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2002/166/article/1/1), [8(3)](https://www.legislation.gov.uk/ssi/2002/166/article/8/3) (with [art. 3](https://www.legislation.gov.uk/ssi/2002/166/article/3))
 
@@ -1033,6 +1043,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-106eb7af9dda52b0c40a73b6df57e479]: Modification: [Sch. 1](https://www.legislation.gov.uk/uksi/1992/1332/schedule/1) applied (1.4.2006) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2006 (S.S.I. 2006/71)](https://www.legislation.gov.uk/ssi/2006/71), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2006/71/article/1/1), [8](https://www.legislation.gov.uk/ssi/2006/71/article/8)
 
 [^c-e9744aef30fa320d671b84e41e587241]: Modification: [Sch. 1](https://www.legislation.gov.uk/uksi/1992/1332/schedule/1) applied (1.4.2010) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2010 (S.S.I. 2010/10)](https://www.legislation.gov.uk/ssi/2010/10), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2010/10/article/1/1), [8](https://www.legislation.gov.uk/ssi/2010/10/article/8)
+
+[^c-9269180f8e535fd4106fc605cbc80167]: Modification: [Sch. 1](https://www.legislation.gov.uk/uksi/1992/1332/schedule/1) applied (1.4.2012) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2012 (S.S.I. 2012/53)](https://www.legislation.gov.uk/ssi/2012/53), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2012/53/article/1/1), [10](https://www.legislation.gov.uk/ssi/2012/53/article/10)
 
 [^c-a68adf186c5332a1145ef689e7e0ce4a]: Commencement: Sch. 1 para. 1 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
@@ -1094,6 +1106,12 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-03086826676d034e516e98194220c4e2]: Textual amendment: Words in [Sch. 2 para. 5(ii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/ii) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [21(b)(ii)](https://www.legislation.gov.uk/uksi/1996/430/regulation/21/b/ii) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
+[^c-7aa5334cbf037c7c2db0ea32bc1e56c4]: Textual amendment: [Sch. 2 para. 5(iii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/iii) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(4)(a)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/4/a) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
+
+[^c-4f9bcffe223495302fa5b94b40152b5e]: Textual amendment: Word in [Sch. 2 para. 5(vi)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/vi) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(4)(b)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/4/b) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
+
+[^c-5b0901547d0fc32a826dc288f6352675]: Textual amendment: [Sch. 2 para. 5(vii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/vii) inserted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(4)(c)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/4/c) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
+
 [^c-7c9f5ae2e1f92e3c08195231523220e7]: Commencement: Sch. 2 para. 6 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
 [^c-3deab617b13173c5accdf20e263ececb]: Commencement: Sch. 2 para. 7 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
@@ -1101,6 +1119,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-ecfd1b59b9e8a22f1f591c125becf894]: Commencement: Sch. 2 para. 8 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
 [^c-758ef6d3dbf282aabe0a4e38bf8e6043]: Textual amendment: Words in [Sch. 2 para. 8(a)(ii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a/ii) revoked (1.4.1996) by [The Council Tax (Reduction of Liability) (Scotland) Regulations 1996 (S.I. 1996/746)](https://www.legislation.gov.uk/uksi/1996/746), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/746/regulation/1/1), [5(3)(a)](https://www.legislation.gov.uk/uksi/1996/746/regulation/5/3/a) (with [reg. 2](https://www.legislation.gov.uk/uksi/1996/746/regulation/2))
+
+[^c-02f4879c6f300acdc3a7f3bb22d799a4]: Textual amendment: [Sch. 2 para. 8(a)(iv)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a/iv) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(5)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/5) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
 
 [^c-6e36683666482898e314dd9a84400352]: Textual amendment: Word in [Sch. 2 para. 8](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a) revoked (1.4.1996) by [The Council Tax (Reduction of Liability) (Scotland) Regulations 1996 (S.I. 1996/746)](https://www.legislation.gov.uk/uksi/1996/746), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/746/regulation/1/1), [5(3)(b)](https://www.legislation.gov.uk/uksi/1996/746/regulation/5/3/b) (with [reg. 2](https://www.legislation.gov.uk/uksi/1996/746/regulation/2))
 

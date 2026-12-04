@@ -3,16 +3,16 @@ title: The Administrative Justice and Tribunals Council (Listed Tribunals) Order
 id: uksi/2007/2951
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-09'
-text_date: null
-extent: null
+text_date: '2007-11-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2951
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2951/pdfs/uksiem_20072951_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2951/pdfs/uksi_20072951_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2951/made/data.pdf
-pending_changes: 32
+- http://www.legislation.gov.uk/uksi/2007/2951/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Administrative Justice and Tribunals Council (Listed Tribunals) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2951
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2951
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Lord Chancellor makes the following Order in exercise of the powers conferred by paragraph 25(2) of Schedule 7 to the Tribunals, Courts and Enforcement Act 2007[^f00001].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-36016ad57ef39324fd1e7b90b1c1ce2d]
 
 This Order may be cited as the Administrative Justice and Tribunals Council (Listed Tribunals) Order 2007 and shall come into force on 1st November 2007.
 
-## 2. List of tribunals
+## 2. List of tribunals[^c-6a51cb40409b2320ef4937d764c76d6b]
 
 The following are listed tribunals for the purposes of Schedule 7 to the Tribunals, Courts and Enforcement Act 2007—
 
@@ -155,3 +159,7 @@ An impact assessment has been prepared and was included in the Public Sector Imp
 ## Annotations
 
 [^f00001]: Footnote: [2007 c.15](https://www.legislation.gov.uk/ukpga/2007/15).
+
+[^c-36016ad57ef39324fd1e7b90b1c1ce2d]: Commencement: Art. 1 in force at 1.11.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2951/article/1)
+
+[^c-6a51cb40409b2320ef4937d764c76d6b]: Commencement: Art. 2 in force at 1.11.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2951/article/1)

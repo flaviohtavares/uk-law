@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2017-02-08'
-text_date: '2026-11-13'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2017/126
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The West of England Combined Authority Order 2017
 
-> Text as at 2026-11-13.
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales.
 
@@ -164,56 +164,13 @@ Schedule 1 (which makes provision about the constitution of the Combined Authori
 
 ## PART 4 — Planning
 
-### 10. Spatial development strategy[^c-f28524062e3110091844d3cdaa46f681]
+### 10. Spatial development strategy[^c-ab325af723ea6d1609ae4fb29bb9f128]
 
-(1) The Combined Authority has, in relation to the Area, functions corresponding to the functions in the 1999 Act, specified in paragraph (2), that the Mayor of London has in relation to Greater London.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) The functions in the 1999 Act are—
+### 11. Adaptation of enactments in consequence of article 10[^c-0c6a346aa95969a1f9cc01c35fd3e584]
 
-- (a) section 334 (the spatial development strategy);
-- (b) section 335 (public participation)[^f00026];
-- (c) section 336 (withdrawal);
-- (d) section 337 (publication)[^f00027];
-- (e) section 338 (examination in public)[^f00028];
-- (f) section 339 (review of matters affecting the strategy);
-- (g) section 340 (reviews of the strategy);
-- (h) section 341 (alteration or replacement)[^f00029];
-- (i) section 342 (matters to which the Mayor is to have regard);
-- (j) section 346 (monitoring and data collection)[^f00030]; and
-- (k) section 348 (Mayor’s functions as to planning around Greater London).
-
-(3) The exercise of any of the functions corresponding to the functions in sections 335 (public participation), 336 (withdrawal), 337 (publication) and 341 (alteration or replacement) of the 1999 Act by the Combined Authority requires a unanimous vote in favour by all members of the Combined Authority, or substitute members acting in place of those members, to be carried at a meeting of the Combined Authority.
-
-### 11. Adaptation of enactments in consequence of article 10[^c-631546e3e26d5634dec5fb5c018d0817]
-
-(1) This article has effect in consequence of article 10(1).
-
-(2) Part 8 of the 1999 Act applies in relation to the preparation and publication of a spatial development strategy by the Combined Authority as it applies in relation to the preparation and publication of a spatial development strategy by the Mayor of London, with the modifications made by Part 1 of Schedule 2.
-
-(3) Sections 343 (regulations) and 420 (orders and regulations) of the 1999 Act apply in relation to the functions of the Secretary of State to make regulations by statutory instrument with respect to all or any of the following—
-
-- (a) the form and content of the spatial development strategy published by the Combined Authority;
-- (b) the documents (if any) the Secretary of State requires to accompany the spatial development strategy published by the Combined Authority;
-- (c) the procedure to be followed by the Combined Authority in connection with the preparation, withdrawal, publication, making, review, alteration or replacement of the spatial development strategy, or in connection with any review under section 339 as modified by Part 1 of Schedule 2; and
-- (d) the procedure to be followed at an examination in public examining matters affecting the consideration of the spatial development strategy,
-
-as they apply in relation to the functions of the Secretary of State to make such regulations in relation to the spatial development strategy published by the Mayor of London.
-
-(4) Subject to paragraph (6) and to Schedule 2, in any enactment (whenever passed or made)—
-
-- (a) any reference to a spatial development strategy; or
-- (b) any reference which falls to be read as a reference to a spatial development strategy,
-
-is to be treated as including a reference to a strategy prepared and published in accordance with the function conferred by article 10(1).
-
-(5)[^c-98171481e026e15858f6b4b16a5b1f86] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-(6) Paragraph (4) does not apply to—
-
-- (a) section 41 of the 1999 Act (general duties of the Mayor in relation to his strategies)[^f00032];
-- (b) section 356A of the 1999 Act (London Waste and Recycling Board)[^f00033];
-- (c) section 10 of the London Olympic Games and Paralympic Games Act 2006[^f00034]; and
-- (d) the Town and Country Planning (London Spatial Development Strategy) Regulations 2000[^f00035].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 12. Planning applications of potential strategic importance[^c-f9eab19ea00b60d5bac6ad682b95e9e7]
 
@@ -339,7 +296,7 @@ is to be treated as including a reference to a strategy prepared and published i
 - (a)[^c-11835acbf64a109d0d6177ca40bbda97] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (b) the functions of the Combined Authority corresponding to—
   - (i)[^c-c02498aa0d8a2511141a6b4492bb4a87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-  - (ii) sections 334 to 342 and 346 of the 1999 Act;
+  - (ii)[^c-8ac6448774005403bf2d197ae1f9479c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   - (iii) sections 2A to 2C, 2E and 2F of the 1990 Act; and
   - (iv)[^c-ecec6813d87f2c6eae12cc5eb4acbbc1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -466,10 +423,7 @@ Article 4
 
 (6)[^c-d62f16f919f71e65e4bbbfc15cb29bd0] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(7) A decision on a question relating to the following matters requires a unanimous vote in favour by the Mayor and all members of the Combined Authority appointed by the constituent councils, or substitute members acting in place of those members, present and voting on that question at a meeting of the Combined Authority at which all members of the Combined Authority are present to be carried—
-
-- (a)[^c-d09fd6bff5d46b3f919e45d49c099ce6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- (b) adoption of a spatial development strategy.
+(7)[^c-c65b321d59ed7c5064260601cda7d2fe] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (8)[^c-0bf444f3304ae47a78d60a45254faa3d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -535,115 +489,21 @@ in accordance with any recommendations made by its independent remuneration pane
 - (a) an allowance payable under sub-paragraphs (2) or (3) to any person referred to in those sub-paragraphs, which is not an allowance for travel and subsistence;
 - (b) an allowance payable in accordance with a scheme made under section 113E of the 2009 Act.
 
-## SCHEDULE 2 — Spatial development strategy
+## SCHEDULE 2 — Spatial development strategy[^c-9dcd697f8df3dc71733311e7c19c67d5]
+
+**No longer in force.**
 
 Article 11
 
-### PART 1
+### PART 1[^c-9dcd697f8df3dc71733311e7c19c67d5]
 
-#### Modification of the application of Part 8 of the 1999 Act
+#### Modification of the application of Part 8 of the 1999 Act[^c-9dcd697f8df3dc71733311e7c19c67d5]
 
-**1.**[^c-db309c09b1094d7c7e4bf1efb4ef8c0c] (1) Part 8 of the 1999 Act (planning) is modified in accordance with the following provisions.
+**1.**[^c-9dcd697f8df3dc71733311e7c19c67d5] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) Part 8 of the 1999 Act has effect as if—
+### PART 2[^c-9dcd697f8df3dc71733311e7c19c67d5]
 
-- (a) sections 344 (amendments of the Town and Country Planning Act 1990), 345 (Town and Country Planning Act 1990: costs of appeals) and 349 (abolition of joint planning committee for Greater London) were omitted;
-- (b) for every reference to—
-  - (i) “Greater London” there were a reference to “the West of England”;
-  - (ii) “the Mayor” there were a reference to “the Combined Authority”;
-  - (iii) “he” there were a reference to “the Combined Authority”, save for section 337(6) (publication);
-  - (iv) “under section 343” there were substituted “relating to the Combined Authority under section 343”.
-
-(3) Section 334 of the 1999 Act (the spatial development strategy) has effect as if—
-
-- (a) in subsection (3) for “his” there were substituted “its”;
-- (b) for subsection (4) there were substituted—
-
-  > (4) The spatial development strategy must include statements dealing with the general spatial development aspects of such of the Combined Authority’s other policies or proposals as involve considerations of spatial development.
-
-  .
-
-(4) Section 335 of the 1999 Act (public participation) has effect as if—
-
-- (a) in subsection (2)(a) for “his” there were substituted “its”;
-- (b) subsection (3)(aa) were omitted;
-- (c) in subsection (3)(b), for “London borough council” there were substituted “constituent council”;
-- (d) in subsection (4), for the words after “include” to the end there were substituted—
-
-  > —
-  >
-  > - (a) voluntary bodies some or all of whose activities benefit the whole or part of the West of England;
-  > - (b) bodies which represent the interests of different racial, ethnic or national groups in the West of England;
-  > - (c) bodies which represent the interests of different religious groups in the West of England; and
-  > - (d) bodies which represent the interests of different persons carrying on business in the West of England.
-
-  ;
-- (e) for subsection (8) there were substituted—
-
-  > (8) In this section “the prescribed period” means such period as may be prescribed by, or determined in accordance with, regulations relating to the Combined Authority made under section 343 below.
-
-  .
-
-(5) Section 336 of the 1999 Act (withdrawal) has effect as if —
-
-- (a) in subsection (3)—
-  - (i) paragraph (a) were omitted; and
-  - (ii) paragraph (b) were omitted.
-
-(6) Section 338 of the 1999 Act (examination in public) has effect as if for “Authority” there were substituted “the Mayor of the West of England”.
-
-(7) Section 339 (review of matters affecting the strategy) has effect as if in subsection (2) for “his” there were substituted “its”.
-
-(8) Section 342 of the 1999 Act (matters to which the Mayor is to have regard) has effect as if—
-
-- (a) for subsection (1) there were substituted—
-
-  > (1) In exercising its functions under the preceding provisions of this Part, the Combined Authority shall have regard to—
-  >
-  > - (a) the National Planning Policy Framework;
-  > - (b) the effect that the proposed spatial development strategy or revision would have on—
-  >   - (i) the health of persons in the West of England;
-  >   - (ii) health inequalities between persons living in the West of England;
-  >   - (iii) the achievement of sustainable development in the United Kingdom;
-  >   - (iv) climate change and the consequences of climate change;
-  >   - (v) the need to ensure that the strategy is consistent with national policies and the EU obligations of the United Kingdom; and
-  > - (c) such other matters as the Secretary of State may prescribe.
-
-  ; and
-- (b) subsection (2) were omitted.
-
-(9) Section 347 of the 1999 Act (functional bodies to have regard to the strategy), has effect as if there were substituted—
-
-> **347. Constituent councils to have regard to the strategy**
->
-> In exercising any function, each of the constituent councils and the Combined Authority shall have regard to the spatial development strategy, but this is without prejudice to section 24 of the Planning and Compulsory Purchase Act 2004 as modified by Part 2 of Schedule 1 to the West of England Combined Authority Order 2017 (which requires certain documents of a constituent council to be in general conformity with the strategy).
-
-.
-
-(10) Section 348 of the 1999 Act (Mayor’s functions as to planning around Greater London) has effect as if—
-
-- (a) in subsections (1), (2) and (3) for “his” there were substituted “its”;
-- (b) in subsection (3), for “London borough councils” there were substituted “constituent councils”; and
-- (c) in subsection (4), for “the Authority” there were substituted “the Combined Authority”.
-
-(11) Section 350 of the 1999 Act (interpretation of Part VIII) has effect as if —
-
-- (a) the following definitions were inserted, in the appropriate places—
-
-  > - “constituent councils” means the district councils for the local government areas of Bath and North East Somerset, Bristol City and South Gloucestershire;
-
-  > - “the Combined Authority” means the West of England Combined Authority established by the West of England Combined Authority Order 2017;
-
-  > - “Mayor of the West of England” is the person elected to the position established by article 5 of the West of England Combined Authority Order 2017;
-
-  > - “the West of England” means the area of the Combined Authority as specified in article 2 of the West of England Combined Authority Order 2017;
-
-  ; and
-- (b) subsection (2) were omitted.
-
-### PART 2
-
-**2.**[^c-f85b378626cdfeebdf158b831f2a8b0c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+**2.**[^c-9dcd697f8df3dc71733311e7c19c67d5] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## SCHEDULE 3 — Modification of the application of Part 8 of the 2011 Act[^c-bf8abd72ae58aca7a6729ee50b0eb801]
 
@@ -769,29 +629,9 @@ A full regulatory impact assessment has not been prepared as this instrument wil
 
 [^c-79b3a42de6e37f1da5efd5a5530381f8]: Textual amendment: [Pt. 3](https://www.legislation.gov.uk/uksi/2017/126/part/3) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(4)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/4)
 
-[^c-f28524062e3110091844d3cdaa46f681]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2017/126/article/10) in force at 8.5.2018, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2017/126/article/1/5)
+[^c-ab325af723ea6d1609ae4fb29bb9f128]: Textual amendment: [Art. 10](https://www.legislation.gov.uk/uksi/2017/126/article/10) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [7(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/7/2)
 
-[^f00026]: Footnote: Section 335 was amended by section 29(1) and (2) of the Greater London Authority Act [2007 (c. 24)](https://www.legislation.gov.uk/ukpga/2007/24) and section 228(2)(a), (b) and (c) and 237 of, and Part 33 of Schedule 25 to the 2011 Act.
-
-[^f00027]: Footnote: Section 337 was amended by section 118(2) of, and paragraph 22(1), and (2)(b) and (c) of Schedule 7 to, the 2004 Act and sections 109(7) and 237 of, and paragraphs 3 and 4 of Schedule 8 and Part 16 of Schedule 25 to, the 2011 Act.
-
-[^f00028]: Footnote: Section 338 was amended by section 48(1) of, and paragraph 52 of Schedule 8 to, the Tribunals, Courts and Enforcement Act [2007 (c. 15)](https://www.legislation.gov.uk/ukpga/2007/15) and article 2(2) of, and paragraph 19 of the Schedule to, [S.I. 2013/2042](https://www.legislation.gov.uk/uksi/2013/2042).
-
-[^f00029]: Footnote: Section 341 was amended by section 118(2) of and, paragraph 22(1) and (3) of Schedule 7 to, the 2004 Act, section 85(1) of, and paragraphs 9 and 10 of Schedule 5 to, the 2009 Act (c. 20) and sections 109(7) and 237 of, and paragraphs 3 and 5(a) and (b) of Schedule 8 and Part 16 of Schedule 25 to, the 2011 Act.
-
-[^f00030]: Footnote: Section 346 was amended by section 118(2) of, and paragraph 23(1) and (4) of Schedule 27 to, the 2004 Act.
-
-[^c-631546e3e26d5634dec5fb5c018d0817]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2017/126/article/11) in force at 8.5.2018, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2017/126/article/1/5)
-
-[^c-98171481e026e15858f6b4b16a5b1f86]: Textual amendment: [Art. 11(5)](https://www.legislation.gov.uk/uksi/2017/126/article/11/5) omitted (25.3.2026) by virtue of [The Planning and Compulsory Purchase Act 2004 (Local Planning) (Modification and Consequential Amendments) (England) Regulations 2026 (S.I. 2026/170)](https://www.legislation.gov.uk/uksi/2026/170), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/170/regulation/1/2), [17(2)](https://www.legislation.gov.uk/uksi/2026/170/regulation/17/2)
-
-[^f00032]: Footnote: Section 41 was amended by sections 24, 28 and 41 of the Greater London Authority Act 2007; and sections 192, 225, 227 and 237 of and paragraph 2 of Schedule 23 and paragraph 1 of Schedule 25 to the 2011 Act.
-
-[^f00033]: Footnote: Section 356A was inserted by section 38 of the Greater London Authority Act 2007 and amended by sections 225 of, and paragraph 6 of Schedule 23 to, the 2011 Act.
-
-[^f00034]: Footnote: [2006 c. 12](https://www.legislation.gov.uk/ukpga/2006/12). Section 10 was amended by section 195 of, and paragraph 9 of Schedule 20 to, the 2011 Act.
-
-[^f00035]: Footnote: [S.I. 2000/1491](https://www.legislation.gov.uk/uksi/2000/1491).
+[^c-0c6a346aa95969a1f9cc01c35fd3e584]: Textual amendment: [Art. 11](https://www.legislation.gov.uk/uksi/2017/126/article/11) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [7(3)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/7/3)
 
 [^c-f9eab19ea00b60d5bac6ad682b95e9e7]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/2017/126/article/12) in force at 8.5.2018, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2017/126/article/1/5)
 
@@ -837,6 +677,8 @@ A full regulatory impact assessment has not been prepared as this instrument wil
 
 [^c-c02498aa0d8a2511141a6b4492bb4a87]: Textual amendment: [Art. 22(1)(b)(i)](https://www.legislation.gov.uk/uksi/2017/126/article/22/1/b/i) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(7)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/7/a/ii)
 
+[^c-8ac6448774005403bf2d197ae1f9479c]: Textual amendment: [Art. 22(1)(b)(ii)](https://www.legislation.gov.uk/uksi/2017/126/article/22/1/b/ii) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [7(4)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/7/4)
+
 [^c-ecec6813d87f2c6eae12cc5eb4acbbc1]: Textual amendment: [Art. 22(1)(b)(iv)](https://www.legislation.gov.uk/uksi/2017/126/article/22/1/b/iv) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(7)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/7/a/ii)
 
 [^c-609cee1efdcd3af8a6accf8d1286d3df]: Textual amendment: [Art. 22(2)](https://www.legislation.gov.uk/uksi/2017/126/article/22/2) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(7)(b)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/7/b)
@@ -881,7 +723,7 @@ A full regulatory impact assessment has not been prepared as this instrument wil
 
 [^c-d62f16f919f71e65e4bbbfc15cb29bd0]: Textual amendment: [Sch. 1 para. 4(4)-(6)](https://www.legislation.gov.uk/uksi/2017/126/schedule/1/paragraph/4/4) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(9)(b)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/9/b)
 
-[^c-d09fd6bff5d46b3f919e45d49c099ce6]: Textual amendment: [Sch. 1 para. 4(7)(a)](https://www.legislation.gov.uk/uksi/2017/126/schedule/1/paragraph/4/7/a) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(9)(c)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/9/c)
+[^c-c65b321d59ed7c5064260601cda7d2fe]: Textual amendment: [Sch. 1 para. 4(7)](https://www.legislation.gov.uk/uksi/2017/126/schedule/1/paragraph/4/7) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [7(5)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/7/5)
 
 [^c-0bf444f3304ae47a78d60a45254faa3d]: Textual amendment: [Sch. 1 para. 4(8)-(10)](https://www.legislation.gov.uk/uksi/2017/126/schedule/1/paragraph/4/8) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(9)(d)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/9/d)
 
@@ -907,9 +749,7 @@ A full regulatory impact assessment has not been prepared as this instrument wil
 
 [^c-c42cd968466a7fef6d6416fb48f7598f]: Textual amendment: [Sch. 1 para. 8(5)](https://www.legislation.gov.uk/uksi/2017/126/schedule/1/paragraph/8/5) substituted (22.7.2026) by [The Combined Authorities and Combined County Authorities (Remuneration Panels for Member Allowances and Consequential Amendments) Order 2026 (S.I. 2026/719)](https://www.legislation.gov.uk/uksi/2026/719), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/719/article/1/2), [9(3)(c)](https://www.legislation.gov.uk/uksi/2026/719/article/9/3/c)
 
-[^c-db309c09b1094d7c7e4bf1efb4ef8c0c]: Commencement: [Sch. 2 para. 1](https://www.legislation.gov.uk/uksi/2017/126/schedule/2/paragraph/1) in force at 8.5.2018, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2017/126/article/1/5)
-
-[^c-f85b378626cdfeebdf158b831f2a8b0c]: Textual amendment: [Sch. 2 Pt. 2](https://www.legislation.gov.uk/uksi/2017/126/schedule/2/part/2) omitted (25.3.2026) by virtue of [The Planning and Compulsory Purchase Act 2004 (Local Planning) (Modification and Consequential Amendments) (England) Regulations 2026 (S.I. 2026/170)](https://www.legislation.gov.uk/uksi/2026/170), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/170/regulation/1/2), [17(4)](https://www.legislation.gov.uk/uksi/2026/170/regulation/17/4)
+[^c-9dcd697f8df3dc71733311e7c19c67d5]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/2017/126/schedule/2) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [7(6)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/7/6)
 
 [^c-bf8abd72ae58aca7a6729ee50b0eb801]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2017/126/schedule/3) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [29(10)](https://www.legislation.gov.uk/uksi/2026/519/regulation/29/10)
 

@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND SAFETY**
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Health and Safety at Work etc. Act 1974](../uk-parliament/acts/public/1974/37-health-and-safety-at-work-etc-act-1974/README.md) *(changes pending)* — 272 regulations on this topic made under it
+- [Health and Safety at Work etc. Act 1974](../uk-parliament/acts/public/1974/37-health-and-safety-at-work-etc-act-1974/README.md) *(changes pending)* — 271 regulations on this topic made under it
 - [Health and Safety at Work (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1039-health-and-safety-at-work-northern-ireland-order-1978/README.md) — 134 regulations on this topic made under it
 - [The Offshore, and Pipelines, Safety (Northern Ireland) Order 1992](../northern-ireland/orders-in-council/1992/1728-the-offshore-and-pipelines-safety-northern-ireland-order-1992.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Offshore Safety Act 1992](../uk-parliament/acts/public/1992/15-offshore-safety-act-1992.md) — 6 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-614 in force.
+613 in force.
 
 **2026**
 
@@ -171,7 +171,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Control of Electromagnetic Fields at Work Regulations 2016](../uk-parliament/regulations/2016/0500-0999/588-the-control-of-electromagnetic-fields-at-work-regulations-2016.md)
 - [The Dangerous Goods in Harbour Areas Regulations 2016](../uk-parliament/regulations/2016/0500-0999/721-the-dangerous-goods-in-harbour-areas-regulations-2016.md)
 - [The Electrical Equipment (Safety) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1101-the-electrical-equipment-safety-regulations-2016/README.md)
-- [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1107-the-equipment-and-protective-systems-intended-for-use-in-potentially-explosive-a/README.md) *(changes pending)*
+- [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1107-the-equipment-and-protective-systems-intended-for-use-in-potentially-explosive-a/README.md)
 - [The Explosives Regulations 2014 (Amendment) Regulations 2016](../uk-parliament/regulations/2016/0000-0499/315-the-explosives-regulations-2014-amendment-regulations-2016/README.md) *(as originally made)*
 - [The Lifts (Amendment) Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1186-the-lifts-amendment-regulations-2016.md)
 - [The Lifts Regulations 2016](../uk-parliament/regulations/2016/1000-1499/1093-the-lifts-regulations-2016/README.md)
@@ -317,7 +317,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Health and Safety (Fees) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/813-the-health-and-safety-fees-regulations-2007.md)
 - [The Health and Safety at Work Order (Application to Environmentally Hazardous Substances) (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/403-the-health-and-safety-at-work-order-application-to-environmentally-hazardous-sub.md) *(as originally made)*
 - [The Health and Safety at Work etc. Act 1974 (Application to Environmentally Hazardous Substances) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1332-the-health-and-safety-at-work-etc-act-1974-application-to-environmentally-hazard.md) *(as originally made)*
-- [The Manufacture and Storage of Explosives and the Health and Safety (Enforcing Authority) (Amendment and Supplementary Provisions) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2598-the-manufacture-and-storage-of-explosives-and-the-health-and-safety-enforcing-au.md) *(changes pending)*
 - [The Offshore Installations (Safety Case) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/247-the-offshore-installations-safety-case-regulations-northern-ireland-2007/README.md)
 - [The Offshore Installations (Safety Zones) Order 2007](../uk-parliament/regulations/2007/0000-0499/41-the-offshore-installations-safety-zones-order-2007.md)
 - [The Offshore Safety (Miscellaneous Amendments) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/165-the-offshore-safety-miscellaneous-amendments-regulations-northern-ireland-2007.md) *(as originally made)*

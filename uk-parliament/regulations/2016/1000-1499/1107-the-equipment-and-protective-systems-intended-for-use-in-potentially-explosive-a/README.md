@@ -3,16 +3,16 @@ title: The Equipment and Protective Systems Intended for Use in Potentially Expl
 id: uksi/2016/1107
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2016-11-15'
-text_date: '2025-02-27'
+text_date: '2026-07-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2016/1107
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2016/1107/pdfs/uksiem_20161107_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1107/pdfs/uksi_20161107_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/1107/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2025-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1107
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland.
 

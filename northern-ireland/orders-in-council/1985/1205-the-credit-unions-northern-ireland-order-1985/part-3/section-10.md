@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 10. Amendment or registered rules
+## 10. Amendment of registered rules
 
 *Extent: N.I.*
 

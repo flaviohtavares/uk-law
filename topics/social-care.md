@@ -10,7 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Social Services and Well-being (Wales) Act 2014](../wales/acts/2014/4-social-services-and-well-being-wales-act-2014/README.md) *(changes pending)* — 82 regulations on this topic made under it
 - [Regulation of Care (Scotland) Act 2001](../scotland/acts/2001/8-regulation-of-care-scotland-act-2001/README.md) *(changes pending)* — 57 regulations on this topic made under it
 - [Regulation and Inspection of Social Care (Wales) Act 2016](../wales/acts/2016/2-regulation-and-inspection-of-social-care-wales-act-2016/README.md) *(changes pending)* — 54 regulations on this topic made under it
-- [Care Act 2014](../uk-parliament/acts/public/2014/23-care-act-2014/README.md) *(changes pending)* — 46 regulations on this topic made under it
+- [Care Act 2014](../uk-parliament/acts/public/2014/23-care-act-2014/README.md) *(changes pending)* — 47 regulations on this topic made under it
 - [Adoption and Children Act 2002](../uk-parliament/acts/public/2002/38-adoption-and-children-act-2002/README.md) *(changes pending)* — 41 regulations on this topic made under it
 - [Health and Social Care Act 2008](../uk-parliament/acts/public/2008/14-health-and-social-care-act-2008/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Public Bodies (Joint Working) (Scotland) Act 2014](../scotland/acts/2014/9-public-bodies-joint-working-scotland-act-2014.md) *(changes pending)* — 28 regulations on this topic made under it
@@ -20,8 +20,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Adoption Act 1976](../uk-parliament/acts/public/1976/36-adoption-act-1976/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Carers (Scotland) Act 2016](../scotland/acts/2016/9-carers-scotland-act-2016.md) *(changes pending)* — 10 regulations on this topic made under it
 - [Health and Social Care (Quality and Engagement) (Wales) Act 2020](../wales/acts/2020/1-health-and-social-care-quality-and-engagement-wales-act-2020.md) — 6 regulations on this topic made under it
-- [Protection of Children Act 1999](../uk-parliament/acts/public/1999/14-protection-of-children-act-1999.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Social Care (Self-directed Support) (Scotland) Act 2013](../scotland/acts/2013/1-social-care-self-directed-support-scotland-act-2013.md) *(changes pending)* — 6 regulations on this topic made under it
+- [Protection of Children Act 1999](../uk-parliament/acts/public/1999/14-protection-of-children-act-1999.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Health and Social Care (Wales) Act 2025](../wales/acts/2025/1-health-and-social-care-wales-act-2025.md) — 4 regulations on this topic made under it
 - [Health and Care (Staffing) (Scotland) Act 2019](../scotland/acts/2019/6-health-and-care-staffing-scotland-act-2019.md) — 3 regulations on this topic made under it
 
@@ -35,6 +35,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Annual Returns (Miscellaneous Amendments) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/74-the-annual-returns-miscellaneous-amendments-wales-regulations-2026.md) *(as originally made)*
 - [The Care Home Services (Visits to and by Care Home Residents) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/166-the-care-home-services-visits-to-and-by-care-home-residents-scotland-regulations.md) *(as originally made)*
 - [The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1028-the-care-and-support-charging-and-assessment-of-resources-amendment-no-2-regulat.md) *(as originally made)*
+- [The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1268-the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulat.md) *(as originally made)*
 - [The Care and Support (Charging and Assessment of Resources) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/213-the-care-and-support-charging-and-assessment-of-resources-amendment-regulations.md) *(as originally made)*
 - [The Care and Support (Charging) and (Financial Assessment) (Wales) (Miscellaneous Amendments) Regulations 2026](../wales/regulations/2026/0000-0499/22-the-care-and-support-charging-and-financial-assessment-wales-miscellaneous-amend.md) *(as originally made)*
 - [The Child Minding and Day Care Exceptions (Revocation and Transitional Provision) (Wales) (Amendment) Order 2026](../wales/regulations/2026/0000-0499/122-the-child-minding-and-day-care-exceptions-revocation-and-transitional-provision.md) *(as originally made)*
@@ -496,7 +497,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Commission for Social Care Inspection (Fees and Frequency of Inspections) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/556-the-commission-for-social-care-inspection-fees-and-frequency-of-inspections-regu.md) *(changes pending)*
 - [The Local Authority Adoption Service (Wales) Regulations 2007](../wales/regulations/2007/1000-1499/1357-the-local-authority-adoption-service-wales-regulations-2007.md) *(as originally made)*
 - [The Office for Standards in Education, Children’s Services and Skills (Children’s Rights Director) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/460-the-office-for-standards-in-education-childrens-services-and-skills-childrens-ri.md) *(as originally made)*
-- [The Protection of Children and Vulnerable Adults and Care Standards Tribunal (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1684-the-protection-of-children-and-vulnerable-adults-and-care-standards-tribunal-ame.md) *(as originally made)*
 - [The Protection of Vulnerable Groups (Scotland) Act 2007 (Commencement No. 1) Order 2007](../scotland/regulations/2007/0000-0499/385-the-protection-of-vulnerable-groups-scotland-act-2007-commencement-no-1-order-20.md) *(as originally made)*
 - [The Regulation of Care (Scotland) Act 2001 (Commencement No. 7 and Transitional Provisions) Amendment Order 2007](../scotland/regulations/2007/0000-0499/67-the-regulation-of-care-scotland-act-2001-commencement-no-7-and-transitional-prov.md) *(as originally made)*
 - [The Regulation of Care (Scotland) Act 2001 (Minimum Frequency of Inspections) Order 2007](../scotland/regulations/2007/0000-0499/231-the-regulation-of-care-scotland-act-2001-minimum-frequency-of-inspections-order.md) *(as originally made)*

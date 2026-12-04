@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1990-11-01'
-text_date: '2026-10-31'
+text_date: '2026-12-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1990/43
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Environmental Protection Act 1990
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -3,15 +3,15 @@ title: The Insolvency (Amendment) Rules 2007
 id: uksi/2007/1974
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-11'
-text_date: null
-extent: null
+text_date: '2007-08-06'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1974
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1974/pdfs/uksiem_20071974_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1974/pdfs/uksi_20071974_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1974/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1974/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Insolvency (Amendment) Rules 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-08-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1974
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1974
 
@@ -44,15 +48,15 @@ Coming into force
 
 The Lord Chancellor, in exercise of the powers conferred by section 411 of the Insolvency Act 1986[^f00001], with the concurrence of the Secretary of State and after consulting the Committee existing for that purpose under section 413 of that Act, makes the following Rules:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-ee7c4f6bea8a37d4bb88511ec69416e8]
 
 These Rules may be cited as the Insolvency (Amendment) Rules 2007 and shall come into force on 6th August 2007 (“**the commencement date**”).
 
-## 2. Transitional provision
+## 2. Transitional provision[^c-a69c6039bfe5fc20804e08016f288e45]
 
 Rule 4.228 of the Insolvency Rules 1986[^f00002] as it stands before the commencement date shall, in relation to any arrangements referred to in paragraph (1) of that Rule which have been completed before that date, continue to apply to a person who was the director or shadow director of the insolvent company the whole, or substantially the whole, of whose business is acquired.
 
-## 3. Substitution of Rule 4.228
+## 3. Substitution of Rule 4.228[^c-466c73ba79134f03b079309dcaa81e9b]
 
 (1) The Insolvency Rules 1986 are amended as follows.
 
@@ -115,7 +119,7 @@ Department for Business, Enterprise and Regulatory Reform
 
 11th July 2007
 
-## SCHEDULE — FORM 4.73
+## SCHEDULE — FORM 4.73[^c-4a852081b51705967295105bb75e522c]
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1974/images/uksi_20071974_en_001) [image: see source](https://www.legislation.gov.uk/uksi/2007/1974/images/uksi_20071974_en_002)
 
@@ -146,4 +150,12 @@ No Regulatory Impact Assessment has been prepared in relation to these Rules, as
 
 [^f00001]: Footnote: [1986 c.45](https://www.legislation.gov.uk/ukpga/1986/45). Sections 411 and 412 were amended by the Insolvency Act 1986 (Amendment) Regulations 2002 ([S.I. 2002/1037](https://www.legislation.gov.uk/uksi/2002/1037)).
 
+[^c-ee7c4f6bea8a37d4bb88511ec69416e8]: Commencement: Rule 1 in force at 6.8.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1974/rule/1)
+
+[^c-a69c6039bfe5fc20804e08016f288e45]: Commencement: Rule 2 in force at 6.8.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1974/rule/1)
+
 [^f00002]: Footnote: [S.I. 1986/1925](https://www.legislation.gov.uk/uksi/1986/1925). The Insolvency Rules 1986 have been amended on a number of occasions but none of those amendments are relevant for the purposes of these Rules.
+
+[^c-466c73ba79134f03b079309dcaa81e9b]: Commencement: Rule 3 in force at 6.8.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1974/rule/1)
+
+[^c-4a852081b51705967295105bb75e522c]: Commencement: Sch. in force at 6.8.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1974/rule/1)

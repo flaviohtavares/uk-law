@@ -3,15 +3,15 @@ title: The Education (Local Education Authority Performance Targets) (England) (
 id: uksi/2007/2972
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-14'
-text_date: null
-extent: null
+text_date: '2007-11-12'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2972
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2972/pdfs/uksiem_20072972_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2972/pdfs/uksi_20072972_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2972/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2972/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Education (Local Education Authority Performance Targets) (England) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-12. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2972
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2972
 
@@ -42,17 +46,17 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by sections 102 and 120 of the Education Act 2005[^f00001], makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-67b26ab759d55e2a5b7446ff676dac82]
 
 (1) These Regulations may be cited as the Education (Local Education Authority Performance Targets) (England) (Amendment) Regulations 2007 and come into force on 12th November 2007.
 
 (2) These regulations apply in relation to England.
 
-## 2. Amendment of Regulations
+## 2. Amendment of Regulations[^c-e8e96d32caa2577db3fbd792442bf6bf]
 
 The Education (Local Education Authority Performance Targets) (England) Regulations 2005[^f00002] are amended as follows.
 
-**3.** In regulation 2(1) (Interpretation)—
+**3.**[^c-897598cc98df938d231b1814f09f6ea9] In regulation 2(1) (Interpretation)—
 
 - (a) before “GCE AS level” insert—
 
@@ -77,7 +81,7 @@ The Education (Local Education Authority Performance Targets) (England) Regulati
 - (e) omit the definition of “teacher assessment”;
 - (f) omit the definitions of “level 4” and “level 5”.
 
-**4.** In paragraph 1 of the Schedule (Second key stage targets), for sub-paragraph (1), substitute—
+**4.**[^c-b7ee64fe9ebb7343e40e4b6a7e1d5294] In paragraph 1 of the Schedule (Second key stage targets), for sub-paragraph (1), substitute—
 
 > (1) The following targets—
 >
@@ -87,7 +91,7 @@ The Education (Local Education Authority Performance Targets) (England) Regulati
 
 .
 
-**5.** In paragraph 2 of the Schedule (Third key stage targets), for sub-paragraph (1), substitute—
+**5.**[^c-6bef84e0d753a6ae7812c00c5398332c] In paragraph 2 of the Schedule (Third key stage targets), for sub-paragraph (1), substitute—
 
 > (1) The following targets—
 >
@@ -98,7 +102,7 @@ The Education (Local Education Authority Performance Targets) (England) Regulati
 
 .
 
-**6.** In paragraph 3 of the Schedule (Approved qualifications targets)—
+**6.**[^c-0ac579f9a2586d7cc75bddb49da46e3a] In paragraph 3 of the Schedule (Approved qualifications targets)—
 
 - (a) in the title of the paragraph for “Approved qualifications targets”, substitute “Fourth key stage targets”.
 - (b) for sub-paragraphs (1) to (3) substitute—
@@ -127,15 +131,15 @@ The Education (Local Education Authority Performance Targets) (England) Regulati
   > - (a) registered pupils at a maintained school, and
   > - (b) in the final year of the fourth key stage.
 
-**7.** In paragraph 4 of the Schedule (Ethnic minority targets), between “Irish” and “Any other white background”, insert “Traveller of Irish heritage” and “Gypsy/Roma”.
+**7.**[^c-1f5f88640f657b718254482fd260c987] In paragraph 4 of the Schedule (Ethnic minority targets), between “Irish” and “Any other white background”, insert “Traveller of Irish heritage” and “Gypsy/Roma”.
 
-**8.** For paragraph 5 of the Schedule (Absence targets), substitute—
+**8.**[^c-602f92fb34560a4b67a730416d9946cc] For paragraph 5 of the Schedule (Absence targets), substitute—
 
 > **5.** In respect of absences from maintained schools, a target for the total number of pupils in secondary schools who are persistently absent expressed as a percentage of the total number of pupils for those schools.
 
 .
 
-**9.** For paragraph 7 of the Schedule (GCSE and approved qualifications targets for looked after children), substitute—
+**9.**[^c-83f1e09d532f0fe64bf4f83712afda44] For paragraph 7 of the Schedule (GCSE and approved qualifications targets for looked after children), substitute—
 
 > **7.** (1) In connection with the performance of the relevant group of pupils in the fourth key stage who will have been looked after by the local authority for a continual period of 12 months or more by the end of the school year, the target is the percentage of such persons who are expected to achieve the level 2 threshold in approved qualifications including grades A\*-C in English and Mathematics GCSE qualifications.
 >
@@ -161,8 +165,26 @@ These Regulations amend the Education (Local Education Authority Performance Tar
 
 [^f00001]: Footnote: [2005 c. 18](https://www.legislation.gov.uk/ukpga/2005/18); for the meaning of “prescribed” and “regulations”, section 122(2) and (3)(c) applies to section 102 the definitions in section 579(1) of [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56).
 
+[^c-67b26ab759d55e2a5b7446ff676dac82]: Commencement: Reg. 1 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-e8e96d32caa2577db3fbd792442bf6bf]: Commencement: Reg. 2 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2005/2450](https://www.legislation.gov.uk/uksi/2005/2450) as amended by [S.I. 2006/3150](https://www.legislation.gov.uk/uksi/2006/3150).
+
+[^c-897598cc98df938d231b1814f09f6ea9]: Commencement: Reg. 3 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
 
 [^f00003]: Footnote: The Education Act [2002 (c. 32)](https://www.legislation.gov.uk/ukpga/2002/32).
 
 [^f00004]: Footnote: Some extant orders were made under section 356 of the Education Act [1996 (c. 56)](https://www.legislation.gov.uk/ukpga/1996/56) which has subsequently been repealed and these Orders have effect as if they were made under the 2002 Act.
+
+[^c-b7ee64fe9ebb7343e40e4b6a7e1d5294]: Commencement: Reg. 4 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-6bef84e0d753a6ae7812c00c5398332c]: Commencement: Reg. 5 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-0ac579f9a2586d7cc75bddb49da46e3a]: Commencement: Reg. 6 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-1f5f88640f657b718254482fd260c987]: Commencement: Reg. 7 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-602f92fb34560a4b67a730416d9946cc]: Commencement: Reg. 8 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)
+
+[^c-83f1e09d532f0fe64bf4f83712afda44]: Commencement: Reg. 9 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2972/regulation/1/1)

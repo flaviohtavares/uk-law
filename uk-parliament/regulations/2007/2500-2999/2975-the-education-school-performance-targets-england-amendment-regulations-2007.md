@@ -3,15 +3,15 @@ title: The Education (School Performance Targets) (England) (Amendment) Regulati
 id: uksi/2007/2975
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-14'
-text_date: null
-extent: null
+text_date: '2007-11-12'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2975
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2975/pdfs/uksiem_20072975_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2975/pdfs/uksi_20072975_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2975/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2975/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Education (School Performance Targets) (England) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-12. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2975
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2975
 
@@ -42,17 +46,17 @@ Coming into force
 
 The Secretary of State for Children, Schools and Families, in exercise of the powers conferred by sections 19 and 54 of the Education Act 1997[^f00001], makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-af57eeb2eacf058ed91d217ab421819b]
 
 (1) These Regulations may be cited as the Education (School Performance Targets) (England) (Amendment) Regulations 2007 and come into force on 12th November 2007.
 
 (2) These regulations apply only in relation to schools in England.
 
-## 2. Amendment of Regulations
+## 2. Amendment of Regulations[^c-d8f34fa1b5c8fa1c80ba492c8d306660]
 
 The Education (School Performance Targets) (England) Regulations 2004[^f00002] are amended as follows.
 
-**3.** In regulation 2 (Interpretation)—
+**3.**[^c-ce3551a25f8c0f9402d9e1bcb8b2bb54] In regulation 2 (Interpretation)—
 
 - (a) in the definition of “approved qualification”, omit the words “entry level, level 1 or”;
 - (b) before the definition of “GCE AS level” insert—
@@ -71,7 +75,7 @@ The Education (School Performance Targets) (England) Regulations 2004[^f00002] a
 
   .
 
-**4.** In regulation 3 (Targets for pupils in the second key stage), for paragraph (3) substitute—
+**4.**[^c-d9231874b298858fddb0216258269c66] In regulation 3 (Targets for pupils in the second key stage), for paragraph (3) substitute—
 
 > (3) The targets referred to in paragraph (2) are—
 >
@@ -81,7 +85,7 @@ The Education (School Performance Targets) (England) Regulations 2004[^f00002] a
 
 .
 
-**5.** In regulation 4 (Targets for pupils in the third key stage), for paragraph (3) substitute—
+**5.**[^c-6f7b9dca2a67eba2919a1de38453b735] In regulation 4 (Targets for pupils in the third key stage), for paragraph (3) substitute—
 
 > (3) The targets referred to in paragraph (2) are—
 >
@@ -92,7 +96,7 @@ The Education (School Performance Targets) (England) Regulations 2004[^f00002] a
 
 .
 
-**6.** In regulation 5 (Targets for pupils aged 15)—
+**6.**[^c-a625eacaa13b27420be9ddbdf292c83a] In regulation 5 (Targets for pupils aged 15)—
 
 - (a) in the title of the regulation and in paragraph (2), for “pupils aged 15” substitute, “pupils in the fourth key stage”;
 - (b) in paragraph (1), for “have attained the age of 15”, substitute “are in the fourth key stage”;
@@ -119,7 +123,7 @@ The Education (School Performance Targets) (England) Regulations 2004[^f00002] a
 
   .
 
-**7.** Before Schedule 2, insert—
+**7.**[^c-257d78934f8a3683b40df0e07864a55a] Before Schedule 2, insert—
 
 > **SCHEDULE 1A**
 >
@@ -154,6 +158,20 @@ These Regulations make two principal amendments to the Education (School Perform
 
 [^f00001]: Footnote: [1997 c. 44](https://www.legislation.gov.uk/ukpga/1997/44); section 19(3) was substituted by paragraph 213 of Schedule 30 to the School Standards and Framework Act [1998 (c. 31)](https://www.legislation.gov.uk/ukpga/1998/31). For the meaning of “regulations”, *see* section 56(1).
 
+[^c-af57eeb2eacf058ed91d217ab421819b]: Commencement: Reg. 1 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
+[^c-d8f34fa1b5c8fa1c80ba492c8d306660]: Commencement: Reg. 2 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2004/2858](https://www.legislation.gov.uk/uksi/2004/2858) as amended by [S.I. 2004/3323](https://www.legislation.gov.uk/uksi/2004/3323), [2005/2449](https://www.legislation.gov.uk/uksi/2005/2449) and. [2006/3151](https://www.legislation.gov.uk/uksi/2006/3151).
 
+[^c-ce3551a25f8c0f9402d9e1bcb8b2bb54]: Commencement: Reg. 3 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
 [^f00003]: Footnote: Some extant Orders were made under section 356 of the Education Act [1996 (c. 56)](https://www.legislation.gov.uk/ukpga/1996/56) which has subsequently been repealed, and these Orders have effect as if they were made under the 2002 Act.
+
+[^c-d9231874b298858fddb0216258269c66]: Commencement: Reg. 4 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
+[^c-6f7b9dca2a67eba2919a1de38453b735]: Commencement: Reg. 5 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
+[^c-a625eacaa13b27420be9ddbdf292c83a]: Commencement: Reg. 6 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)
+
+[^c-257d78934f8a3683b40df0e07864a55a]: Commencement: Reg. 7 in force at 12.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2975/regulation/1/1)

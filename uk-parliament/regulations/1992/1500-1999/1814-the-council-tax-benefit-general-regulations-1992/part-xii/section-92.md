@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 92
 act: The Council Tax Benefit (General) Regulations 1992
 section: '92'
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/92
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 92
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -58,6 +58,7 @@ summary: ''
   - (iii) a person’s applicable amount under paragraph 12 of Schedule 1 (disability premium),
 
   where that person is incapable, or treated as incapable, of work in accordance with the provisions of, and regulations made under, Part XIIA of the Contributions and Benefits Act 1992.
+- (s)[^c-2a185ac1f82edee10e5ed560e87edb2e] any information needed for, incidental to or consequential upon the Secretary of State’s certification to an authority pursuant to paragraph 2 of Schedule 5A (extended payments).
 
 (2)[^c-6b38bca03801d59dfd67a3d577477439] Except in the case of a non-dependant to whom paragraph (1)(j) refers, in this regulation and in regulation 93[^c-e85a35c4c051b4e3e1a2d324ce088957] “person” means a person by whom or in respect of whom a claim for council tax benefit has been made.
 
@@ -78,6 +79,8 @@ summary: ''
 [^c-21e3f668c170e3d77070143137a0c146]: Textual amendment: [Reg. 92(1)(l)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/92/1/l)[(m)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/92/1/m) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [25(2)(b)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/25/2/b)
 
 [^c-f5a676cdbb9818d7a40c82d0e8d6d8cd]: Textual amendment: [Reg. 92(1)(n)-(r)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/92/1/n) added (13.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulation 1995 (S.I. 1995/626)](https://www.legislation.gov.uk/uksi/1995/626), [regs. 1(1)(c)](https://www.legislation.gov.uk/uksi/1995/626/regulation/1/1/c), [15(b)](https://www.legislation.gov.uk/uksi/1995/626/regulation/15/b) (with [regs. 19](https://www.legislation.gov.uk/uksi/1995/626/regulation/19), [20](https://www.legislation.gov.uk/uksi/1995/626/regulation/20))
+
+[^c-2a185ac1f82edee10e5ed560e87edb2e]: Textual amendment: [Reg. 92(1)(s)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/92/1/s) added (1.4.1996) by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [12](https://www.legislation.gov.uk/uksi/1996/194/regulation/12)
 
 [^c-6b38bca03801d59dfd67a3d577477439]: Textual amendment: [Reg. 92(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/92/2) added (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [21](https://www.legislation.gov.uk/uksi/1993/688/regulation/21)
 

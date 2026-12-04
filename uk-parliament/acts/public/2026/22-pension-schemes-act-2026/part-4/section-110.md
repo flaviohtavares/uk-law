@@ -4,7 +4,7 @@ act: Pension Schemes Act 2026
 section: '110'
 status: not-yet-in-force
 text_date: '2026-06-29'
-extent: E+W+S
+extent: N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/22/section/110
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -14,11 +14,11 @@ summary: ''
 
 > This provision is not yet in force.
 >
-> Extent: England, Wales, Scotland.
+> Extent: Northern Ireland.
 
 ## 110. Indexation of periodic compensation for pre-1997 service: Northern Ireland[^c-a178bbdd344c6d486a8362656e531c1e]
 
-*Extent: E+W+S*
+*Extent: N.I.*
 
 **Not yet in force.**
 

@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 178
 act: The Court of Protection Rules 2007
 section: '178'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/178
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,27 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 178
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 178. Power of appeal judge on appeal[^c-17607455e4da97113779a3428fbcdf78]
+## 178. Power of appeal judge on appeal[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) In relation to an appeal, an appeal judge has all the powers of the first instance judge whose decision is being appealed.
-
-(2) In particular, the appeal judge has the power to—
-
-- (a) affirm, set aside or vary any order made by the first instance judge;
-- (b) refer any claim or issue to that judge for determination;
-- (c) order a new hearing;
-- (d) make a costs order.
-
-(3) The appeal judge may exercise his powers in relation to the whole or part of an order made by the first instance judge.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-17607455e4da97113779a3428fbcdf78]: Commencement: Rule 178 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

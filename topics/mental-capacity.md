@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **MENTAL CAPACITY**. 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Mental Capacity Act 2005](../uk-parliament/acts/public/2005/9-mental-capacity-act-2005/README.md) *(changes pending)* — 56 regulations on this topic made under it
+- [Mental Capacity Act 2005](../uk-parliament/acts/public/2005/9-mental-capacity-act-2005/README.md) *(changes pending)* — 55 regulations on this topic made under it
 
 ## Regulations
 
-70 in force.
+69 in force.
 
 **2026**
 
@@ -116,7 +116,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Mental Capacity Act 2005 (Commencement) (Wales) Order 2007](../wales/regulations/2007/0500-0999/856-mental-capacity-act-2005-commencement-wales-order-2007.md) *(as originally made)*
 - [The Court of Protection Fees Order 2007](../uk-parliament/regulations/2007/1500-1999/1745-the-court-of-protection-fees-order-2007.md)
-- [The Court of Protection Rules 2007](../uk-parliament/regulations/2007/1500-1999/1744-the-court-of-protection-rules-2007/README.md) *(changes pending)*
 - [The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2161-the-lasting-powers-of-attorney-enduring-powers-of-attorney-and-public-guardian-a.md) *(as originally made)*
 - [The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1253-the-lasting-powers-of-attorney-enduring-powers-of-attorney-and-public-guardian-r.md)
 - [The Mental Capacity Act 2005 (Appropriate Body) (Wales) Regulations 2007](../wales/regulations/2007/0500-0999/833-the-mental-capacity-act-2005-appropriate-body-wales-regulations-2007.md) *(as originally made)*

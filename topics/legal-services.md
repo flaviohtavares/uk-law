@@ -12,11 +12,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-131 in force.
+132 in force.
 
 **2026**
 
 - [The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 1) Regulations 2026](../scotland/regulations/2026/0000-0499/96-the-regulation-of-legal-services-scotland-act-2025-commencement-no-1-regulations.md) *(as originally made)*
+- [The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026](../scotland/regulations/2026/0000-0499/357-the-regulation-of-legal-services-scotland-act-2025-commencement-no-2-and-transit.md) *(as originally made)*
 
 **2025**
 

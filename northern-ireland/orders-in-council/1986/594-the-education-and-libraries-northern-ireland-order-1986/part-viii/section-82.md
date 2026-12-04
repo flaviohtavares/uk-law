@@ -3,7 +3,7 @@ title: The Education and Libraries (Northern Ireland) Order 1986, section 82
 act: The Education and Libraries (Northern Ireland) Order 1986
 section: '82'
 status: repealed
-text_date: '2026-02-20'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1986/594/section/82
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

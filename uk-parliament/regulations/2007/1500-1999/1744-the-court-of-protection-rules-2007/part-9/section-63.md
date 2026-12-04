@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 63
 act: The Court of Protection Rules 2007
 section: '63'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,27 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 63
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 63. Contents of the application form[^c-3d5a55076c70cb7280034f3955d31d57]
+## 63. Contents of the application form[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-The application form must—
-
-- (a) state the matter which the applicant wants the court to decide;
-- (b) state the order which the applicant is seeking;
-- (c) name—
-  - (i) the applicant;
-  - (ii) P;
-  - (iii) as a respondent, any person (other than P) whom the applicant reasonably believes to have an interest which means that he ought to be heard in relation to the application (as opposed to being notified of it in accordance with rule 70); and
-  - (iv) any person whom the applicant intends to notify in accordance with rule 70; and
-- (d) if the applicant is applying in a representative capacity, state what that capacity is.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-3d5a55076c70cb7280034f3955d31d57]: Commencement: Rule 63 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

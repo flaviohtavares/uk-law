@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **TOWN AND COUNTRY PL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Town and Country Planning Act 1990](../uk-parliament/acts/public/1990/8-town-and-country-planning-act-1990/README.md) *(changes pending)* — 330 regulations on this topic made under it
+- [Town and Country Planning Act 1990](../uk-parliament/acts/public/1990/8-town-and-country-planning-act-1990/README.md) *(changes pending)* — 329 regulations on this topic made under it
 - [Town and Country Planning (Scotland) Act 1997](../uk-parliament/acts/public/1997/8-town-and-country-planning-scotland-act-1997/README.md) *(changes pending)* — 127 regulations on this topic made under it
 - [Planning and Compulsory Purchase Act 2004](../uk-parliament/acts/public/2004/5-planning-and-compulsory-purchase-act-2004/README.md) *(changes pending)* — 101 regulations on this topic made under it
 - [Planning (Listed Buildings and Conservation Areas) Act 1990](../uk-parliament/acts/public/1990/9-planning-listed-buildings-and-conservation-areas-act-1990/README.md) *(changes pending)* — 44 regulations on this topic made under it
@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-904 in force.
+903 in force.
 
 **2026**
 
@@ -613,12 +613,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Planning etc. (Scotland) Act 2006 (Commencement No. 1) Order 2007](../scotland/regulations/2007/0000-0499/49-the-planning-etc-scotland-act-2006-commencement-no-1-order-2007.md) *(as originally made)*
 - [The Planning etc. (Scotland) Act 2006 (Commencement No. 2) Order 2007](../scotland/regulations/2007/0000-0499/130-the-planning-etc-scotland-act-2006-commencement-no-2-order-2007.md) *(as originally made)*
 - [The Planning etc. (Scotland) Act 2006 (Consequential Provisions) Order 2007](../scotland/regulations/2007/0000-0499/176-the-planning-etc-scotland-act-2006-consequential-provisions-order-2007.md) *(as originally made)*
-- [The Town and Country Planning (Amendment of Appeals Procedures) (Wales) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2285-the-town-and-country-planning-amendment-of-appeals-procedures-wales-rules-2007.md) *(as originally made)*
+- [The Town and Country Planning (Amendment of Appeals Procedures) (Wales) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2285-the-town-and-country-planning-amendment-of-appeals-procedures-wales-rules-2007.md) *(changes pending)*
 - [The Town and Country Planning (Application of Subordinate Legislation to the Crown) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/221-the-town-and-country-planning-application-of-subordinate-legislation-to-the-crow.md) *(as originally made)*
 - [The Town and Country Planning (Control of Advertisements) (England) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1739-the-town-and-country-planning-control-of-advertisements-england-amendment-regula.md) *(as originally made)*
 - [The Town and Country Planning (Control of Advertisements) (England) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/783-the-town-and-country-planning-control-of-advertisements-england-regulations-2007/README.md)
 - [The Town and Country Planning (Fees for Applications and Deemed Applications) (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/253-the-town-and-country-planning-fees-for-applications-and-deemed-applications-scot.md) *(changes pending)*
-- [The Town and Country Planning (General Development Procedure) (Amendment) (England) Order 2007](../uk-parliament/regulations/2007/1500-1999/1844-the-town-and-country-planning-general-development-procedure-amendment-england-or.md) *(as originally made)*
 - [The Town and Country Planning (General Development Procedure) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/177-the-town-and-country-planning-general-development-procedure-scotland-amendment-o.md) *(as originally made)*
 - [The Town and Country Planning (General Permitted Development) (Amendment) (England) Order 2007](../uk-parliament/regulations/2007/0000-0499/406-the-town-and-country-planning-general-permitted-development-amendment-england-or.md) *(changes pending)*
 - [The Town and Country Planning (General Permitted Development) (Amendment) (Wales) Order 2007](../wales/regulations/2007/0500-0999/952-the-town-and-country-planning-general-permitted-development-amendment-wales-orde.md) *(as originally made)*

@@ -3,15 +3,15 @@ title: The Agricultural Holdings (Units of Production) (England) Order 2007
 id: uksi/2007/2968
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-10'
-text_date: null
-extent: null
+text_date: '2007-11-07'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2968
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2968/pdfs/uksiem_20072968_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2968/pdfs/uksi_20072968_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2968/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2968/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Agricultural Holdings (Units of Production) (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2968
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2968
 
@@ -42,7 +46,7 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by paragraph 4 of Schedule 6 to the Agricultural Holdings Act 1986[^f00001], and now vested in him[^f00002], makes the following Order:
 
-## 1. Title, commencement and interpretation
+## 1. Title, commencement and interpretation[^c-4448dfabfc01b26198d55083b5732ae9]
 
 (1) This Order may be cited as the Agricultural Holdings (Units of Production) (England) Order 2007 and shall come into force on 7th November 2007.
 
@@ -57,7 +61,7 @@ The Secretary of State, in exercise of the powers conferred by paragraph 4 of Sc
   - (b) shown coloured pink in the three volumes of maps entitled “Moorland Map of England 2006” each volume being marked with the number of the volume, dated 7th October 2007, signed on behalf of the Secretary of State for Environment, Food and Rural Affairs and deposited at the offices of the Department for Environment, Food and Rural Affairs, Ergon House, Horseferry Road, London SW1P 2AL;
 - “**severely disadvantaged land**” means any area of land shown coloured pink on the England LFA maps.
 
-## 2. Assessment of productive capacity of land
+## 2. Assessment of productive capacity of land[^c-efebb713d005609e71bff52147d73407]
 
 (1) Paragraphs (2) and (3) of this article have effect for the purpose of the assessment of the productive capacity of a unit of agricultural land situated in England, in order to determine whether that unit is a commercial unit of agricultural land within the meaning of paragraph 3(1) of Schedule 6 to the Agricultural Holdings Act 1986.
 
@@ -71,7 +75,7 @@ The Secretary of State, in exercise of the powers conferred by paragraph 4 of Sc
 - (a) the unit of production prescribed in relation to that use of the land shall be the unit in the entry in column 2 of that Schedule opposite to that entry, and
 - (b) the amount determined, for the period of 12 months beginning with 7th November 2007, as the net annual income from that unit of production in that period shall be the amount in the entry in column 3 of that Schedule opposite to that entry.
 
-## 3. Revocation
+## 3. Revocation[^c-6eaac3ae9a8091fc99371452b1e9ab10]
 
 The Agricultural Holdings (Units of Production) (England) Order 2006[^f00004] is revoked.
 
@@ -83,7 +87,7 @@ Department for Environment, Food and Rural Affairs
 
 10th October 2007
 
-## SCHEDULE — PRESCRIBED UNITS OF PRODUCTION AND DETERMINATION OF NET ANNUAL INCOME
+## SCHEDULE — PRESCRIBED UNITS OF PRODUCTION AND DETERMINATION OF NET ANNUAL INCOME[^c-0d55356d8673e17cd257e963af4c478c]
 
 Article 2
 
@@ -178,9 +182,17 @@ A full impact assessment has not been produced for this instrument as no impact 
 
 [^f00002]: Footnote: In relation to England, the functions previously vested in the Minister of Agriculture, Fisheries and Food are vested in the Secretary of State - see article 5(1) of, and paragraph 27 of Schedule 1 to, the Ministry of Agriculture, Fisheries and Food (Dissolution) Order 2002 ([SI 2002/794](https://www.legislation.gov.uk/uksi/2002/794)).
 
+[^c-4448dfabfc01b26198d55083b5732ae9]: Commencement: Art. 1 in force at 7.11.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2968/article/1/1)
+
 [^f00003]: Footnote: OJ No. L270, 21.10.2003, p.1, as last amended by [Commission Regulation (EC) No. 552/2007](https://www.legislation.gov.uk/european/regulation/2007/0552) (OJ No. L131, 23.5.2007, p. 10).
 
+[^c-efebb713d005609e71bff52147d73407]: Commencement: Art. 2 in force at 7.11.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2968/article/1/1)
+
+[^c-6eaac3ae9a8091fc99371452b1e9ab10]: Commencement: Art. 3 in force at 7.11.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2968/article/1/1)
+
 [^f00004]: Footnote: [SI 2006/2628](https://www.legislation.gov.uk/uksi/2006/2628).
+
+[^c-0d55356d8673e17cd257e963af4c478c]: Commencement: Sch. in force at 7.11.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2968/article/1/1)
 
 [^f00005]: Footnote: [S.I. 2007/619](https://www.legislation.gov.uk/uksi/2007/619).
 

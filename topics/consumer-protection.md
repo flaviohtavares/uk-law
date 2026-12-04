@@ -20,7 +20,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-364 in force.
+365 in force.
 
 **2026**
 
@@ -36,6 +36,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Enterprise Act 2002 (Bodies Designated to make Super-complaints) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/257-the-enterprise-act-2002-bodies-designated-to-make-super-complaints-amendment-ord.md) *(as originally made)*
 - [The Package Travel and Linked Travel Arrangements (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/455-the-package-travel-and-linked-travel-arrangements-amendment-regulations-2026.md) *(as originally made)*
 - [The Plugs and Sockets etc. (Safety) Regulations 1994 and Electricity Safety, Quality and Continuity Regulations 2002 (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/848-the-plugs-and-sockets-etc-safety-regulations-1994-and-electricity-safety-quality.md) *(as originally made)*
+- [The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026](../scotland/regulations/2026/0000-0499/361-the-qualifications-scotland-and-his-majestys-chief-inspector-of-education-in-sco.md) *(as originally made)*
 - [The REACH (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/849-the-reach-amendment-no-2-regulations-2026.md) *(as originally made)*
 - [The REACH (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/195-the-reach-amendment-regulations-2026.md) *(as originally made)*
 - [The Toys (Safety) (Permitted Uses for Cobalt) (England and Wales and Scotland) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/986-the-toys-safety-permitted-uses-for-cobalt-england-and-wales-and-scotland-regulat.md) *(as originally made)*

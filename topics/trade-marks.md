@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **TRADE MARKS**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Trade Marks Act 1994](../uk-parliament/acts/public/1994/26-trade-marks-act-1994/README.md) — 56 regulations on this topic made under it
+- [Trade Marks Act 1994](../uk-parliament/acts/public/1994/26-trade-marks-act-1994/README.md) — 54 regulations on this topic made under it
 - [Olympic Symbol etc. (Protection) Act 1995](../uk-parliament/acts/public/1995/32-olympic-symbol-etc-protection-act-1995.md) — 6 regulations on this topic made under it
 
 ## Regulations
 
-105 in force.
+103 in force.
 
 **2026**
 
@@ -81,8 +81,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Trade Marks (Amendment) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2076-the-trade-marks-amendment-rules-2007.md) *(as originally made)*
-- [The Trade Marks (Fees) (Amendment) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2077-the-trade-marks-fees-amendment-rules-2007.md) *(as originally made)*
 - [The Trade Marks (Relative Grounds) Order 2007](../uk-parliament/regulations/2007/1500-1999/1976-the-trade-marks-relative-grounds-order-2007.md) *(as originally made)*
 
 **2006**

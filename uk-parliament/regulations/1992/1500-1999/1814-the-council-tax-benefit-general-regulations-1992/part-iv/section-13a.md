@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 13A
 act: The Council Tax Benefit (General) Regulations 1992
 section: 13A
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/13A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 13A
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -28,7 +28,7 @@ summary: ''
 
 (2) In this regulation–
 
-- “local authority” means, in relation to England and Wales, the council of a county or district, a metropolitan district, a London Borough, the Common Council of the City of London or the Council of the Isles of Scilly or, in relation to Scotland, a regional, islands or district council;
+- “local authority” means, in relation to England [^c-dbc7e5ab00a028c88899e9927da413f4]..., the council of a county or district, a metropolitan district, a London Borough, the Common Council of the City of London or the Council of the Isles of Scilly , in relation to Wales, the council of a county or county borough[^c-1734258aa1d75c0403fad57ce0863fb1] or, in relation to Scotland, a regional, islands or district council;
 - “relevant child care charges” means the charges paid by the claimant for care provided for any child of the claimant’s family who is under the age of 11 years, other than charges paid in respect of the child’s compulsory education or charges paid by a claimant to a partner or by a partner to a claimant in respect of any child for whom either or any of them is responsible in accordance with regulation 6 (circumstances in which a person is to be treated as responsible or not responsible for another)[^c-76d37df742a1c060fa843f7f80dd89fb], where the care is provided–
   - (a) by persons registered under section 71 of the Children Act 1989 (registration of child minders and persons providing day care for young children);
   - (b) for children aged 8 and over but under 11, out of school hours, by a school on school premises or by a local authority; or
@@ -64,6 +64,10 @@ summary: ''
 ## Annotations
 
 [^c-d370d9ab800f0dc33e9f6ea5d47a3d5e]: Textual amendment: [Reg. 13A](https://www.legislation.gov.uk/uksi/1992/1814/regulation/13A) inserted (3.10.1994) by [The Income-related Benefits Schemes (Miscellaneous Amendments) (No.4) Regulations 1994 (S.I. 1994/1924)](https://www.legislation.gov.uk/uksi/1994/1924), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1924/regulation/1/1), [2(4)](https://www.legislation.gov.uk/uksi/1994/1924/regulation/2/4/made)
+
+[^c-dbc7e5ab00a028c88899e9927da413f4]: Textual amendment: Words in [reg. 13A(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/13A/2) omitted (29.4.1996) by virtue of [The Local Government Reorganisation (Wales) (Consequential Amendments No. 2) Order 1996 (S.I. 1996/1008)](https://www.legislation.gov.uk/uksi/1996/1008), [art. 1](https://www.legislation.gov.uk/uksi/1996/1008/article/1), [Sch. para. 11](https://www.legislation.gov.uk/uksi/1996/1008/schedule/paragraph/11)
+
+[^c-1734258aa1d75c0403fad57ce0863fb1]: Textual amendment: Words in [reg. 13A(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/13A/2) inserted (29.4.1996) by [The Local Government Reorganisation (Wales) (Consequential Amendments No. 2) Order 1996 (S.I. 1996/1008)](https://www.legislation.gov.uk/uksi/1996/1008), [art. 1](https://www.legislation.gov.uk/uksi/1996/1008/article/1), [Sch. para. 11](https://www.legislation.gov.uk/uksi/1996/1008/schedule/paragraph/11)
 
 [^c-76d37df742a1c060fa843f7f80dd89fb]: Textual amendment: Words in [reg. 13A(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/13A/2) inserted (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1995 (S.I. 1995/560)](https://www.legislation.gov.uk/uksi/1995/560), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/560/regulation/1/1/a), [18(a)](https://www.legislation.gov.uk/uksi/1995/560/regulation/18/a)
 

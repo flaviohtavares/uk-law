@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2020-10-22'
-text_date: '2026-10-26'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/17
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2020/17/pdfs/ukpga_20200017_en.pdf
 - http://www.legislation.gov.uk/ukpga/2020/17/data.pdf
-pending_changes: 303
+pending_changes: 300
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Sentencing Act 2020
 
-> **Warning: changes not yet applied to this text (303).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/17
+> **Warning: changes not yet applied to this text (300).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/17
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -974,6 +974,17 @@ Further powers relating to sentencing
 - [Section 363 — Offence of breaching restraining order](part-11/section-363.md)
 - [Section 364 — Restraining orders: meaning of “conduct” and “harassment”](part-11/section-364.md)
 
+##### Chapter 3A — Stalking protection orders[^c-6fdc264d97a1d2839fc8d93a5050dd74]
+
+- [Section 364A — Stalking protection order](part-11/section-364a.md)
+- [Section 364B — Power to make stalking protection order](part-11/section-364b.md)
+- [Section 364C — Prohibitions and requirements included in orders](part-11/section-364c.md)
+- [Section 364D — Variations, renewal or discharges of stalking protection order](part-11/section-364d.md)
+- [Section 364E — Content of orders](part-11/section-364e.md)
+- [Section 364F — Appeals](part-11/section-364f.md)
+- [Section 364G — Offence of breaching stalking protection order](part-11/section-364g.md)
+- [Section 364H — Notification requirements](part-11/section-364h.md)
+
 ##### CHAPTER 4 — Parenting orders
 
 *Extent: E+W*
@@ -1182,3 +1193,5 @@ SCHEDULES
 [^c-7ac4c78adf7b24e1b4a45e3ffa7234b4]: Textual amendment: Pt. 11 Ch. 2A inserted (21.9.2026 for the insertion of s. 358I(2)(4), otherwise prosp.) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [s. 255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1), [Sch. 6 para. 1](https://www.legislation.gov.uk/ukpga/2026/20/schedule/6/paragraph/1); [S.I. 2026/960](https://www.legislation.gov.uk/uksi/2026/960), [reg. 2(i)](https://www.legislation.gov.uk/uksi/2026/960/regulation/2/i)
 
 [^c-75355af88db2d59231120480eef79884]: Modification: Pt. 11 Ch. 3 modified by S.I. 2014/3300, reg.13(2) (as substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 425](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/425) (with [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2))
+
+[^c-6fdc264d97a1d2839fc8d93a5050dd74]: Textual amendment: [Pt. 11 Ch. 3A](https://www.legislation.gov.uk/ukpga/2020/17/part/11/chapter/3A) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 129(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/129/1), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/b)

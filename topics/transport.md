@@ -19,10 +19,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Transport (Scotland) Act 2019](../scotland/acts/2019/17-transport-scotland-act-2019/README.md) — 16 regulations on this topic made under it
 - [Local Transport Act 2008](../uk-parliament/acts/public/2008/26-local-transport-act-2008/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Railways and Transport Safety Act 2003](../uk-parliament/acts/public/2003/20-railways-and-transport-safety-act-2003/README.md) *(changes pending)* — 11 regulations on this topic made under it
-- [Channel Tunnel Rail Link Act 1996](../uk-parliament/acts/public/1996/61-channel-tunnel-rail-link-act-1996/README.md) — 10 regulations on this topic made under it
 - [Light Railways Act 1912](../uk-parliament/acts/public/geo5-2-3/19-light-railways-act-1912.md) — 10 regulations on this topic made under it
 - [Railways Act 1921](../uk-parliament/acts/public/geo5-11-12/55-railways-act-1921.md) — 10 regulations on this topic made under it
 - [Transport Act 1980](../uk-parliament/acts/public/1980/34-transport-act-1980.md) *(changes pending)* — 10 regulations on this topic made under it
+- [Channel Tunnel Rail Link Act 1996](../uk-parliament/acts/public/1996/61-channel-tunnel-rail-link-act-1996/README.md) — 9 regulations on this topic made under it
 - [Transport (London) Act 1969](../uk-parliament/acts/public/1969/35-transport-london-act-1969.md) — 8 regulations on this topic made under it
 - [Transport and Works (Scotland) Act 2007](../scotland/acts/2007/8-transport-and-works-scotland-act-2007.md) — 8 regulations on this topic made under it
 - [Crossrail Act 2008](../uk-parliament/acts/public/2008/18-crossrail-act-2008/README.md) *(changes pending)* — 4 regulations on this topic made under it
@@ -33,7 +33,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-845 in force.
+844 in force.
 
 **2026**
 
@@ -427,7 +427,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Channel Tunnel Rail Link (Nomination) (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2920-the-channel-tunnel-rail-link-nomination-amendment-order-2007.md) *(as originally made)*
 - [The Docklands Light Railway (Capacity Enhancement and 2012 Games Preparation) Order 2007](../uk-parliament/regulations/2007/2000-2499/2297-the-docklands-light-railway-capacity-enhancement-and-2012-games-preparation-orde/README.md) *(as originally made)*
 - [The East Kent Railway Order 2007](../uk-parliament/regulations/2007/3000-3499/3234-the-east-kent-railway-order-2007.md) *(as originally made)*
 - [The Felixstowe Dock and Railway Company (Land Acquisition) Order 2007](../uk-parliament/regulations/2007/3000-3499/3345-the-felixstowe-dock-and-railway-company-land-acquisition-order-2007.md) *(as originally made)*

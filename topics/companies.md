@@ -10,8 +10,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Companies Act 1985](../uk-parliament/acts/public/1985/6-companies-act-1985/README.md) *(changes pending)* — 112 regulations on this topic made under it
 - [Companies Act 1989](../uk-parliament/acts/public/1989/40-companies-act-1989/README.md) *(changes pending)* — 37 regulations on this topic made under it
 - [Limited Liability Partnerships Act 2000](../uk-parliament/acts/public/2000/12-limited-liability-partnerships-act-2000.md) — 22 regulations on this topic made under it
-- [Companies (Audit, Investigations and Community Enterprise) Act 2004](../uk-parliament/acts/public/2004/27-companies-audit-investigations-and-community-enterprise-act-2004/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Economic Crime (Transparency and Enforcement) Act 2022](../uk-parliament/acts/public/2022/10-economic-crime-transparency-and-enforcement-act-2022/README.md) — 14 regulations on this topic made under it
+- [Companies (Audit, Investigations and Community Enterprise) Act 2004](../uk-parliament/acts/public/2004/27-companies-audit-investigations-and-community-enterprise-act-2004/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Economic Crime and Corporate Transparency Act 2023](../uk-parliament/acts/public/2023/56-economic-crime-and-corporate-transparency-act-2023/README.md) — 12 regulations on this topic made under it
 - [Company Directors Disqualification Act 1986](../uk-parliament/acts/public/1986/46-company-directors-disqualification-act-1986.md) *(changes pending)* — 9 regulations on this topic made under it
 - [The Companies (No. 2) (Northern Ireland) Order 1990](../northern-ireland/orders-in-council/1990/1504-the-companies-no-2-northern-ireland-order-1990/README.md) *(changes pending)* — 6 regulations on this topic made under it
@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-479 in force.
+478 in force.
 
 **2026**
 
@@ -311,7 +311,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Markets in Financial Instruments Directive (Consequential Amendments) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2932-the-markets-in-financial-instruments-directive-consequential-amendments-regulati.md) *(as originally made)*
 - [The PPP Administration Order Rules 2007](../uk-parliament/regulations/2007/3000-3499/3141-the-ppp-administration-order-rules-2007/README.md)
 - [The Statutory Auditors and Third Country Auditors Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3494-the-statutory-auditors-and-third-country-auditors-regulations-2007/README.md)
-- [The Supervision of Accounts and Reports (Prescribed Body) Order 2007](../uk-parliament/regulations/2007/2500-2999/2583-the-supervision-of-accounts-and-reports-prescribed-body-order-2007.md) *(as originally made)*
 - [The Uncertificated Securities (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/124-the-uncertificated-securities-amendment-regulations-2007.md) *(as originally made)*
 
 **2006**

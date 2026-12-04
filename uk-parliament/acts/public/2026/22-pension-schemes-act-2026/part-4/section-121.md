@@ -82,4 +82,4 @@ summary: ''
 
 ## Annotations
 
-[^c-3ec92405e173179b05ef466ac547ff22]: Commencement: [S. 121](https://www.legislation.gov.uk/ukpga/2026/22/section/121) in force at 29.6.2026, see [s. 133(11)(a)](https://www.legislation.gov.uk/ukpga/2026/22/section/133/11/a)
+[^c-3ec92405e173179b05ef466ac547ff22]: Commencement: S. 121 in force at 29.6.2026, see [s. 133(11)(a)](https://www.legislation.gov.uk/ukpga/2026/22/section/133/11/a)

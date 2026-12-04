@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 184
 act: The Court of Protection Rules 2007
 section: '184'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/184
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,23 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 184
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 184. Application of the Civil Procedure Rules 1998 and RSC Orders[^c-b078a439ea42cdfac94614965268e5ef]
+## 184. Application of the Civil Procedure Rules 1998 and RSC Orders[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-The following provisions apply, as far as they are relevant and with such modifications as may be necessary, to the enforcement of orders made in proceedings under these Rules—
-
-- (a) Parts 70 (General Rules about Enforcement of Judgments and Orders), 71 (Orders to Obtain Information from Judgment Debtors), 72 (Third Party Debt Orders) and 73 (Charging Orders, Stop Orders and Stop Notices) of the Civil Procedure Rules 1998; and
-- (b) Orders 45 (Enforcement of Judgments and Orders: General), 46 (Writs of Execution: General) and 47 (Writs of Fieri Facias) of the Rules of the Supreme Court[^f00018].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-b078a439ea42cdfac94614965268e5ef]: Commencement: Rule 184 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
 
-[^f00018]: Footnote: Schedule 1 to the Civil Procedure Rules 1998.
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

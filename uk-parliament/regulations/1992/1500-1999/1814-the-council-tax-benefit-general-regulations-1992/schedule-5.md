@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-5
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -196,6 +196,8 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 - (a) an award of damages for a personal injury to that person; or
 - (b) compensation for the death of one or both parents.
 
+**48.**[^c-9bb718cc76490420bfdc120386db2cb1] Any payment to the claimant as holder of the Victoria Cross or George Cross.
+
 ## Annotations
 
 [^c-6c9b0ae0daff2feb34070c78b594c0db]: Commencement: [Sch. 5 para. 1](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/1) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -335,3 +337,5 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 [^c-2393ffe1cc8325c11476d5e902d8ce43]: Textual amendment: [Sch. 5 paras. 44](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/44), [45](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/45) added (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [26(b)](https://www.legislation.gov.uk/uksi/1993/688/regulation/26/b)
 
 [^c-b215719b931b1bd668aaf96991ab8ba5]: Textual amendment: [Sch. 5 paras. 46-47](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/46) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [29(b)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/29/b)
+
+[^c-9bb718cc76490420bfdc120386db2cb1]: Textual amendment: [Sch. 5 para. 48](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/48) added (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [11(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/11/2/made)

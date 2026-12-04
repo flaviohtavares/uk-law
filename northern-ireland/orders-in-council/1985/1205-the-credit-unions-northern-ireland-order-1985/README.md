@@ -54,7 +54,7 @@ The Credit Unions (Northern Ireland) Order 1985
 
 - [Section 8 — Rules](part-3/section-8.md)
 - [Section 9 — Supplementary provisions as to rules](part-3/section-9.md)
-- [Section 10 — Amendment or registered rules](part-3/section-10.md)
+- [Section 10 — Amendment of registered rules](part-3/section-10.md)
 - [Section 11 — Rules to bind members](part-3/section-11.md)
 - [Section 12 — Provision of copies of rules](part-3/section-12.md)
 

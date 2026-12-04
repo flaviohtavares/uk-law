@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2009-11-12'
-text_date: '2026-10-20'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2009/23
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Marine and Coastal Access Act 2009
 
-> **Warning: changes not yet applied to this text (14).** Text as at 2026-10-20. See https://www.legislation.gov.uk/changes/affected/ukpga/2009/23
+> **Warning: changes not yet applied to this text (14).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/2009/23
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -185,12 +185,13 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 - [Section 66 — Licensable marine activities](part-4/section-66.md)
 - [Section 67 — Applications](part-4/section-67.md)
 - [Section 67A — Advice and other assistance from the Welsh Ministers](part-4/section-67a.md)
+- [Section 67B — Advice and other assistance from Northern Ireland department](part-4/section-67b.md)
 - [Section 68 — Notice of applications](part-4/section-68.md)
 - [Section 69 — Determination of applications](part-4/section-69.md)
 - [Section 70 — Inquiries](part-4/section-70.md)
 - [Section 71 — Licences](part-4/section-71.md)
 - [Section 72 — Variation, suspension, revocation and transfer](part-4/section-72.md)
-- [Section 72A — Further fees chargeable where the appropriate licensing authority is the Secretary of State, the Scottish Ministers or the Welsh Ministers](part-4/section-72a.md)
+- [Section 72A — Further fees chargeable where the appropriate licensing authority is the Secretary of State, the Scottish Ministers or the Welsh Ministers or the Northern Ireland department](part-4/section-72a.md)
 - [Section 73 — Appeals against licensing decisions](part-4/section-73.md)
 - [Section 73A — Proceedings for questioning certain decisions under sections 70 and 71](part-4/section-73a.md)
 - [Section 73B — Applications under section 73A: requirement for permission](part-4/section-73b.md)
@@ -268,8 +269,8 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 - [Section 106 — Power to take remedial action](part-4/section-106.md)
 - [Section 107 — Power to test, and charge for testing, certain substances](part-4/section-107.md)
-- [Section 107A — Deposits on account of fees payable to the Secretary of State, the Scottish Ministers or the Welsh Ministers](part-4/section-107a.md)
-- [Section 107B — Supplementary provision about fees payable to the Secretary of State, the Scottish Ministers or the Welsh Ministers](part-4/section-107b.md)
+- [Section 107A — Deposits on account of fees payable to the Secretary of State, the Scottish Ministers or the Welsh Ministers or the Northern Ireland department](part-4/section-107a.md)
+- [Section 107B — Supplementary provision about fees payable to the Secretary of State, the Scottish Ministers or the Welsh Ministers or the Northern Ireland department](part-4/section-107b.md)
 
 ##### Appeals against notices under this Part
 

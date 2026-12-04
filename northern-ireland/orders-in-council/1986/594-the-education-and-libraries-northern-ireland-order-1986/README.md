@@ -5,7 +5,7 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised-with-pending-changes
 made_date: '1986-03-26'
-text_date: '2026-02-20'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1986/594
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Education and Libraries (Northern Ireland) Order 1986
 
-> **Warning: changes not yet applied to this text (7).** Text as at 2026-02-20. See https://www.legislation.gov.uk/changes/affected/nisi/1986/594
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/nisi/1986/594
 >
 > Extent: Northern Ireland.
 

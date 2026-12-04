@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, SCHEDULE 9
 act: Environmental Protection Act 1990
 section: schedule-9
 status: repealed
-text_date: '2026-10-31'
+text_date: '2026-12-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/schedule/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

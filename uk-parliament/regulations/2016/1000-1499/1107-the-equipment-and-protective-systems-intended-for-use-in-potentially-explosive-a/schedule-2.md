@@ -2,8 +2,8 @@
 title: The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016, SCHEDULE 2
 act: The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016
 section: schedule-2
-status: revised-with-pending-changes
-text_date: '2025-02-27'
+status: revised
+text_date: '2026-07-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2016/1107/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations 2016, SCHEDULE 2
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2025-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2016/1107
+> Text as at 2026-07-15.
 >
 > Extent: England, Wales, Scotland.
 
@@ -24,8 +24,9 @@ Regulation 2(1)
 
 **1.**[^c-9bc5139a34c7702159503dba32892170] (1) A conformity assessment body must have legal personality and must be established in—
 
-- (a) the United Kingdom; or
-- (b) the territory of a party to the CPTPP.
+- (a) the United Kingdom; [^c-b68767085ff102ea20575376700cb443]...
+- (b) the territory of a party to the CPTPP; or[^c-d5e2a38dac924313bb75d1ad8bf9c4eb]
+- (c) the territory of the Republic of India.
 
 (2) In sub-paragraph (1) “**the CPTPP**” has the meaning set out in section 1 of the Trade (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Act 2024.
 
@@ -82,6 +83,10 @@ Regulation 2(1)
 [^c-6b5350bd70dccc8291093a83f3fdf8be]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2016/1107/schedule/2) heading substituted (31.12.2020) by [The Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/696)](https://www.legislation.gov.uk/uksi/2019/696), [reg. 1](https://www.legislation.gov.uk/uksi/2019/696/regulation/1), [Sch. 25 para. 38(a)](https://www.legislation.gov.uk/uksi/2019/696/schedule/25/paragraph/38/a) (with [Sch. 25 para. 34](https://www.legislation.gov.uk/uksi/2019/696/schedule/25/paragraph/34)) (as amended by [S.I. 2020/676](https://www.legislation.gov.uk/uksi/2020/676), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/676/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2020/676/regulation/2)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-9bc5139a34c7702159503dba32892170]: Textual amendment: [Sch. 2 para. 1](https://www.legislation.gov.uk/uksi/2016/1107/schedule/2/paragraph/1) substituted (coming into force in accordance with reg. 1(2) of the amending S.I.) by [The Treatment of Conformity Assessment Bodies (Comprehensive and Progressive Agreement for Trans-Pacific Partnership) Regulations 2024 (S.I. 2024/504)](https://www.legislation.gov.uk/uksi/2024/504), [reg. 11](https://www.legislation.gov.uk/uksi/2024/504/regulation/11)
+
+[^c-b68767085ff102ea20575376700cb443]: Textual amendment: Word in [Sch. 2 para. 1(1)](https://www.legislation.gov.uk/uksi/2016/1107/schedule/2/paragraph/1/1) omitted (15.7.2026) by virtue of [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [7(a)](https://www.legislation.gov.uk/uksi/2026/40/regulation/7/a)
+
+[^c-d5e2a38dac924313bb75d1ad8bf9c4eb]: Textual amendment: [Sch. 2 para. 1(1)(c)](https://www.legislation.gov.uk/uksi/2016/1107/schedule/2/paragraph/1/1/c) and word inserted (15.7.2026) by [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026 (S.I. 2026/40)](https://www.legislation.gov.uk/uksi/2026/40), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/40/regulation/1/2), [7(b)](https://www.legislation.gov.uk/uksi/2026/40/regulation/7/b)
 
 [^c-fbcebbd7ba15c8dca3aabbd0fa0640d0]: Commencement: Sch. 2 para. 2 in force at 8.12.2016, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2016/1107/regulation/1/1)
 

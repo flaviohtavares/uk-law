@@ -4,7 +4,7 @@ Laws in force under the legislation.gov.uk subject heading **COMPENSATION**. Rep
 
 ## Regulations
 
-8 in force.
+7 in force.
 
 **2025**
 
@@ -21,10 +21,6 @@ Laws in force under the legislation.gov.uk subject heading **COMPENSATION**. Rep
 **2020**
 
 - [The Surrender of Offensive Weapons (Compensation) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1321-the-surrender-of-offensive-weapons-compensation-regulations-2020.md) *(as originally made)*
-
-**2007**
-
-- [The Home Loss Payments (Prescribed Amounts) (England) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1750-the-home-loss-payments-prescribed-amounts-england-regulations-2007.md) *(as originally made)*
 
 **2006**
 

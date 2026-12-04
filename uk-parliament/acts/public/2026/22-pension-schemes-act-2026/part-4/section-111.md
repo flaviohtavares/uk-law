@@ -4,7 +4,7 @@ act: Pension Schemes Act 2026
 section: '111'
 status: not-yet-in-force
 text_date: '2026-06-29'
-extent: E+W+S
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/22/section/111
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -14,11 +14,11 @@ summary: ''
 
 > This provision is not yet in force.
 >
-> Extent: England, Wales, Scotland.
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## 111. Financial Assistance Scheme: indexation of payments for pre-1997 service[^c-9ba3beec5bb654f082df422367130ea2]
 
-*Extent: E+W+S*
+*Extent: E+W+S+N.I.*
 
 **Not yet in force.**
 

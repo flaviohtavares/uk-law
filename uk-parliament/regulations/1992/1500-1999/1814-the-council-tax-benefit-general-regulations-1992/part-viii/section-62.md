@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 62
 act: The Council Tax Benefit (General) Regulations 1992
 section: '62'
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/62
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 62
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
-## 62. Time and manner in which claims are to be made[^c-0cdf42d73f46d95485fe0151a8855b13]
+## 62. Time and manner in which claims are to be made[^c-0cdf42d73f46d95485fe0151a8855b13][^c-d5c73580bbcb5cf9a82764c0a4164f8a]
 
 *Extent: E+W+S*
 
@@ -76,8 +76,17 @@ the appropriate authority may, in a case to which sub-paragraph (a) applies, ref
 
 and any claim received following that invitation, if made within 4 weeks of the end of the current benefit period, shall be treated as made for a period beginning immediately after the end of that benefit period in accordance with paragraph (13) or, as the case may be, paragraph (14).
 
-(16) Where the claimant makes a claim in respect of any period before the date on which that claim was, or was treated as, made and he proves that there was good cause for his failure to make that claim throughout the period between any date in that earlier period and the date on which the claim was or was treated as made, his claim shall, subject to section 1(2) of the Administration Act 1992 (12 months limit on entitlement before the date of claim), be treated as made on the first day of that earlier period from which he can prove good cause.
+(16) Where the claimant makes a claim in respect of a past period (a “claim for backdating”) and, from a day in that period up to the date of the claim for backdating, he had continuous good cause for his failure to make a claim, his claim in respect of that period shall be treated as made on—[^M_F_fb901dc5-db5d-4a66-d4f7-af452acf885d]
+
+- (a) the first day from which he had continuous good cause; or
+- (b) the day 52 weeks before the date of the claim for backdating,
+
+whichever fell later.
 
 ## Annotations
 
 [^c-0cdf42d73f46d95485fe0151a8855b13]: Commencement: Reg. 62 in force at 17.8.1992, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/a)
+
+[^c-d5c73580bbcb5cf9a82764c0a4164f8a]: Modification: [Regs. 61-63](https://www.legislation.gov.uk/uksi/1992/1814/regulation/61) excluded (1.4.1996) by 1992/1814 reg. 53A(4) (as inserted by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [10](https://www.legislation.gov.uk/uksi/1996/194/regulation/10))
+
+[^M_F_fb901dc5-db5d-4a66-d4f7-af452acf885d]: Textual amendment: Words in [reg. 62(16)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/62/16/made) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [5](https://www.legislation.gov.uk/uksi/1996/462/regulation/5/made)

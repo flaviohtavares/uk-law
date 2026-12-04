@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1996-07-04'
-text_date: '2026-03-25'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1996/27
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Family Law Act 1996
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-03-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1996/27
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1996/27
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -6,18 +6,19 @@ Laws in force under the legislation.gov.uk subject heading **EQUALITY**. Repeale
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Equality Act 2010](../uk-parliament/acts/public/2010/15-equality-act-2010/README.md) *(changes pending)* — 61 regulations on this topic made under it
+- [Equality Act 2010](../uk-parliament/acts/public/2010/15-equality-act-2010/README.md) *(changes pending)* — 62 regulations on this topic made under it
 - [Equality Act 2006](../uk-parliament/acts/public/2006/3-equality-act-2006/README.md) — 6 regulations on this topic made under it
 - [Gender Representation on Public Boards (Scotland) Act 2018](../scotland/acts/2018/4-gender-representation-on-public-boards-scotland-act-2018.md) — 4 regulations on this topic made under it
 
 ## Regulations
 
-81 in force.
+82 in force.
 
 **2026**
 
 - [The Equality Act 2010 (Code of Practice on Services, Public Functions and Associations) (Commencement) Order 2026](../uk-parliament/regulations/2026/0500-0999/788-the-equality-act-2010-code-of-practice-on-services-public-functions-and-associat.md) *(as originally made)*
 - [The Equality Act 2010 (Code of Practice on Services, Public Functions and Associations) (Revocation) Order 2026](../uk-parliament/regulations/2026/0500-0999/787-the-equality-act-2010-code-of-practice-on-services-public-functions-and-associat.md) *(as originally made)*
+- [The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026](../scotland/regulations/2026/0000-0499/361-the-qualifications-scotland-and-his-majestys-chief-inspector-of-education-in-sco.md) *(as originally made)*
 
 **2024**
 

@@ -3,14 +3,14 @@ title: The Feed (Specified Undesirable Substances) (Wales) Regulations 2007
 id: wsi/2007/3171
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-07'
-text_date: null
-extent: null
+text_date: '2007-11-30'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3171
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3171/pdfs/wsi_20073171_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3171/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3171/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Feed (Specified Undesirable Substances) (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-30. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3171
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3171 (W.277)
 
@@ -43,13 +47,13 @@ The Welsh Ministers make the following Regulations in exercise of the powers con
 
 There has been consultation during the preparation of these Regulations in accordance with the requirements of section 84(1) of the Agriculture Act 1970 or as appropriate of Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council[^f00002] laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety.
 
-## 1. Title, commencement and application
+## 1. Title, commencement and application[^c-faa2849fa770455baae7c96fd8b13a88]
 
 (1) The title of these Regulations is the Feed (Specified Undesirable Substances) (Wales) Regulations 2007 and they come into force on 30 November 2007.
 
 (2) These Regulations apply in relation to Wales.
 
-## 2. Amendments to the Feeding Stuffs (Wales) Regulations 2006
+## 2. Amendments to the Feeding Stuffs (Wales) Regulations 2006[^c-4d7258011d14d28da8942e6e3932afbd]
 
 (1) The Feeding Stuffs (Wales) Regulations[^f00003] are amended in accordance with paragraphs (2) to (5).
 
@@ -67,7 +71,7 @@ Under authority of the Minister for Health and Social Services, one of the Welsh
 
 7 November 2007
 
-## SCHEDULE 1 — Entries to comprise Chapter D of Schedule 5 to the Feeding Stuffs (Wales) Regulations 2006
+## SCHEDULE 1 — Entries to comprise Chapter D of Schedule 5 to the Feeding Stuffs (Wales) Regulations 2006[^c-d4d58e7284b96b2b10f5b529df0ec591]
 
 Regulation 2(3)
 
@@ -129,7 +133,7 @@ Regulation 2(3)
 >
 > [^f01000][^f01001][^f01000][^f01001][^f01001][^f01002]
 
-## SCHEDULE 2 — Entries to be added to Schedule 6 to the Feeding Stuffs (Wales) Regulations 2006
+## SCHEDULE 2 — Entries to be added to Schedule 6 to the Feeding Stuffs (Wales) Regulations 2006[^c-75cc16ec65b1271c305ad7911f0f0ef3]
 
 Regulation 2(4)
 
@@ -161,7 +165,13 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00002]: Footnote: O.J No. L31, 1.2.2002, p.1, as last amended by Regulation [(EC) No. 575/2006](https://www.legislation.gov.uk/european/regulation/2006/0575) (O.J. No. L100, 8.4.2006, p.3).
 
+[^c-faa2849fa770455baae7c96fd8b13a88]: Commencement: Reg. 1 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3171/regulation/1/1)
+
+[^c-4d7258011d14d28da8942e6e3932afbd]: Commencement: Reg. 2 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3171/regulation/1/1)
+
 [^f00003]: Footnote: [S.I.2006/116 (W.14)](https://www.legislation.gov.uk/wsi/2006/116), as amended by [S.I.2006/617 (W.69)](https://www.legislation.gov.uk/wsi/2006/617), [S.I.2006/2928 (W.263)](https://www.legislation.gov.uk/wsi/2006/2928) and [S.I.2006/3256 (W.296)](https://www.legislation.gov.uk/wsi/2006/3256).
+
+[^c-d4d58e7284b96b2b10f5b529df0ec591]: Commencement: Sch. 1 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3171/regulation/1/1)
 
 [^f01000]: Footnote: (1)
 
@@ -180,3 +190,5 @@ A full regulatory impact assessment of the effect that this instrument will have
     - CHB 50: 2-endo,3-exo,5-endo,6-exo,8,8,9,10,10-nonachlorobornane,
 
     - CHB 62: 2,2,5,5,8,9,9,10,10-nonachlorobornane.
+
+[^c-75cc16ec65b1271c305ad7911f0f0ef3]: Commencement: Sch. 2 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3171/regulation/1/1)

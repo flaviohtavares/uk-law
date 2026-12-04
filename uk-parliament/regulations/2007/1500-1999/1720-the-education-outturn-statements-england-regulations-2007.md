@@ -3,16 +3,16 @@ title: The Education (Outturn Statements) (England) Regulations 2007
 id: uksi/2007/1720
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-13'
-text_date: null
-extent: null
+text_date: '2007-06-13'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1720
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1720/pdfs/uksiem_20071720_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1720/pdfs/uksi_20071720_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1720/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1720/data.pdf
+pending_changes: 11
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Outturn Statements) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (11).** Text as at 2007-06-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1720
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1720
 
@@ -42,13 +48,13 @@ Coming into force
 
 In exercise of the powers conferred upon the Secretary of State by sections 52(2), (2B) and (3) and 138(7) of the School Standards and Framework Act 1998[^f00001], the Secretary of State for Education and Skills makes the following Regulations.
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-a7a5bc20b632f4327d37d4bb72377769]
 
 (1) The Regulations may be cited as the Education (Outturn Statements) (England) Regulations 2007 and come into force on 16th July 2007.
 
 (2) These Regulations apply only in relation to England, and only in relation to outturn statements prepared for the period prescribed in regulation 4.
 
-## 2. Interpretation
+## 2. Interpretation[^c-68a56cfe6756ac0b401554ed7e51c4ad]
 
 (1) In these Regulations—
 
@@ -119,17 +125,17 @@ In exercise of the powers conferred upon the Secretary of State by sections 52(2
 
 (2) In these Regulations, unless the context otherwise requires, references to primary or secondary schools do not include special schools.
 
-## 3. Revocation and saving
+## 3. Revocation and saving[^c-6736258e566a0bb0c5787be6bd2ee919]
 
 (1) The 2006 Outturn Regulations are revoked.
 
 (2) Notwithstanding paragraph (1) above, the 2006 Outturn Regulations continue to apply in relation to the financial year beginning on 1st April 2005.
 
-## 4. Period to which an outturn statement must relate
+## 4. Period to which an outturn statement must relate[^c-a1b5fb2b9df47ba1e007fa027c338163]
 
 For the purposes of section 52(2) of the 1998 Act, the period prescribed in accordance with section 52(2B) is funding period 1.
 
-## 5. Prescribed form of, and information to be contained in, outturn statements
+## 5. Prescribed form of, and information to be contained in, outturn statements[^c-f6969772e2389933e9b9cffa6e7baadf]
 
 For the purposes of section 52(3)(a) of the 1998 Act, an outturn statement is prepared in three parts and contains the information prescribed for the purposes of section 52(2) as follows—
 
@@ -149,7 +155,7 @@ For the purposes of section 52(3)(a) of the 1998 Act, an outturn statement is pr
   - (iii) other resources allocated by the LEA to that school, and
   - (iv) accountable resources held and expended by that school during funding period 1.
 
-## 6. Prescribed manner and time of publication of outturn statements
+## 6. Prescribed manner and time of publication of outturn statements[^c-6865bcba22801bf5c97b0f644d971356]
 
 (1) For the purposes of section 52(3)(b) of the 1998 Act, every outturn statement is published by—
 
@@ -172,15 +178,15 @@ Department for Education and Skills
 
 13th June 2007
 
-## SCHEDULE 1 — FORM OF PART 1 OF AN OUTTURN STATEMENT
+## SCHEDULE 1 — FORM OF PART 1 OF AN OUTTURN STATEMENT[^c-278ba1d6b381741b307ba738ecf50460]
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_001) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_002) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_003)
 
-## SCHEDULE 2 — FORM OF PART 2 OF AN OUTTURN STATEMENT
+## SCHEDULE 2 — FORM OF PART 2 OF AN OUTTURN STATEMENT[^c-0ae84eefc7d0a2015b87a707c045fad6]
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_004) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_005) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_006) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_007) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_008) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_009) [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_010)
 
-## SCHEDULE 3 — FORM OF PART 3 OF AN OUTTURN STATEMENT
+## SCHEDULE 3 — FORM OF PART 3 OF AN OUTTURN STATEMENT[^c-1be84679a5bdf0621a49dd71799e36e2]
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/1720/images/uksi_20071720_en_011)
 
@@ -191,6 +197,10 @@ These Regulations prescribe the form and content of, and the publication require
 ## Annotations
 
 [^f00001]: Footnote: [1998 c. 31](https://www.legislation.gov.uk/ukpga/1998/31). Section 52 has been amended by section 45 of the 2002 Act and section 117 of, and paragraph 10 of Schedule 18 to, the Education Act [2005 (c. 18)](https://www.legislation.gov.uk/ukpga/2005/18). By virtue of the National Assembly for Wales (Transfer of Functions) Order 1999 (S.I. [1999/672](https://www.legislation.gov.uk/uksi/1999/672)) the powers conferred by these provisions are exercisable by the Secretary of State only in relation to England. For the meaning of “prescribed” and “regulations” see section 142 of the 1998 Act.
+
+[^c-a7a5bc20b632f4327d37d4bb72377769]: Commencement: Reg. 1 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-68a56cfe6756ac0b401554ed7e51c4ad]: Commencement: Reg. 2 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
 
 [^f00002]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56).
 
@@ -248,4 +258,18 @@ These Regulations prescribe the form and content of, and the publication require
 
 [^f00029]: Footnote: Sections 507A and 507B were inserted by section 6(1) of the Education and Inspections Act [2006 (c. 40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
+[^c-6736258e566a0bb0c5787be6bd2ee919]: Commencement: Reg. 3 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-a1b5fb2b9df47ba1e007fa027c338163]: Commencement: Reg. 4 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-f6969772e2389933e9b9cffa6e7baadf]: Commencement: Reg. 5 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
 [^f00030]: Footnote: The Budget Statements Regulations set out requirements as to the form of, information to be contained in, and manner and time of publication of, the budget statement prepared for relevant funding period 1.
+
+[^c-6865bcba22801bf5c97b0f644d971356]: Commencement: Reg. 6 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-278ba1d6b381741b307ba738ecf50460]: Commencement: Sch. 1 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-0ae84eefc7d0a2015b87a707c045fad6]: Commencement: Sch. 2 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)
+
+[^c-1be84679a5bdf0621a49dd71799e36e2]: Commencement: Sch. 3 in force at 16.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1720/regulation/1/1)

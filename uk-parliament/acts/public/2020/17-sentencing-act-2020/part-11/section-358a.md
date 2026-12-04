@@ -3,7 +3,7 @@ title: Sentencing Act 2020, section 358A
 act: Sentencing Act 2020
 section: 358A
 status: not-yet-in-force
-text_date: '2026-10-26'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/17/section/358A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

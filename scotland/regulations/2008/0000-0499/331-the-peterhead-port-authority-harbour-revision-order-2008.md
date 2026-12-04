@@ -3,15 +3,15 @@ title: The Peterhead Port Authority Harbour Revision Order 2008
 id: ssi/2008/331
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-10-02'
-text_date: '2008-10-03'
+text_date: '2017-04-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/331
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/331/pdfs/ssi_20080331_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/331/data.pdf
-pending_changes: 3
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Peterhead Port Authority Harbour Revision Order 2008
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2008-10-03. See https://www.legislation.gov.uk/changes/affected/ssi/2008/331
+> Text as at 2017-04-01.
 >
 > Extent: Scotland.
 
@@ -188,8 +188,10 @@ Nothing in this Order shall prejudice or derogate from any of the rights, duties
 
 (1) Nothing in this Order affects prejudicially any estate, right, power, privilege, authority or exemption of the Crown and in particular and without prejudice to the generality of the foregoing, nothing in this Order authorises the Authority or any licensee to take, use, enter upon or in any manner interfere with any land or interests in land or any rights of whatsoever description (including any portion of the shore or bed of the sea or any river, channel, creek, bay or estuary)–
 
-- (a) belonging to Her Majesty in right of Her Crown and under the management of the Crown Estate Commissioners, without the consent in writing of those Commissioners; or
+- (a) belonging to Her Majesty in right of Her Crown and under the management of the Crown Estate Commissioners or a relevant person[^c-1f09b80ba214c16d9d79c4ce88b5a995], without the consent in writing of those Commissioners or (as the case may be) that person[^c-12f1b59a93a2441a41faad4449ddca6d]; or
 - (b) belonging to a government department or held in trust for Her Majesty for the purposes of a government department without the consent in writing of that government department.
+
+(1A)[^c-b8fde4416d34f64b407d1ce92c50afc2] In paragraph (1), “relevant person”, in relation to any property, rights or interests to which section 90B(5) of the Scotland Act 1998 applies, means the person who manages that property or those rights or interests.
 
 (2) A consent under paragraph (1) may be given unconditionally or subject to terms and conditions.
 
@@ -268,5 +270,11 @@ This Order empowers Peterhead Port Authority to construct and maintain works and
 [^c-363d196414e4d053e3d2ddb1e75afe6b]: Commencement: Art. 18 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
 
 [^c-3b25465da6539672a44ce825ea10d997]: Commencement: Art. 19 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)
+
+[^c-1f09b80ba214c16d9d79c4ce88b5a995]: Textual amendment: Words in [art. 19(1)(a)](https://www.legislation.gov.uk/ssi/2008/331/article/19/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [art. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 112(a)(i)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/112/a/i)
+
+[^c-12f1b59a93a2441a41faad4449ddca6d]: Textual amendment: Words in [art. 19(1)(a)](https://www.legislation.gov.uk/ssi/2008/331/article/19/1/a) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [art. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 112(a)(ii)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/112/a/ii)
+
+[^c-b8fde4416d34f64b407d1ce92c50afc2]: Textual amendment: Art. 19(1A) inserted (1.4.2017) by [The Crown Estate Transfer Scheme 2017 (S.I. 2017/524)](https://www.legislation.gov.uk/uksi/2017/524), [art. 1(2)](https://www.legislation.gov.uk/uksi/2017/524/article/1/2), [Sch. 5 para. 112(b)](https://www.legislation.gov.uk/uksi/2017/524/schedule/5/paragraph/112/b)
 
 [^c-ae5156bff8535bd70226e03280972b1d]: Commencement: Art. 20 in force at 3.10.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/331/article/1)

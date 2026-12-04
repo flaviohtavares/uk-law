@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 179
 act: The Court of Protection Rules 2007
 section: '179'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/179
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,35 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 179
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 179. Determination of appeals[^c-6709141ca75f0c786efe2dcf601cc6dd]
+## 179. Determination of appeals[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) An appeal will be limited to a review of the decision of the first instance judge unless—
-
-- (a) a practice direction makes different provision for a particular category of appeal; or
-- (b) the appeal judge considers that in the circumstances of the appeal it would be in the interests of justice to hold a re-hearing.
-
-(2) Unless he orders otherwise, the appeal judge will not receive—
-
-- (a) oral evidence; or
-- (b) evidence that was not before the first instance judge.
-
-(3) The appeal judge will allow an appeal where the decision of the first instance judge was—
-
-- (a) wrong; or
-- (b) unjust, because of a serious procedural or other irregularity in the proceedings before the first instance judge.
-
-(4) The appeal judge may draw any inference of fact that he considers justified on the evidence.
-
-(5) At the hearing of the appeal a party may not rely upon a matter not contained in his appellant’s or respondent’s notice unless the appeal judge gives permission.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-6709141ca75f0c786efe2dcf601cc6dd]: Commencement: Rule 179 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
+
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

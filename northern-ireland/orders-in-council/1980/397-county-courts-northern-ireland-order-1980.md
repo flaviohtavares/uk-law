@@ -5,7 +5,7 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised-with-pending-changes
 made_date: '1980-03-19'
-text_date: '2022-10-03'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/1980/397
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # County Courts (Northern Ireland) Order 1980
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2022-10-03. See https://www.legislation.gov.uk/changes/affected/nisi/1980/397
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/nisi/1980/397
 >
 > Extent: Northern Ireland.
 
@@ -152,13 +152,13 @@ Subject to county court rules, the order in which proceedings are to be heard sh
 
 #### 10. General civil jurisdiction
 
-(1) Subject to the provisions of this Part, a county court shall have jurisdiction to hear and determine any action in which the amount claimed, or the value of specific chattels claimed, does not exceed £30,000[^c-6258d5335aef82c3db18fc73a30f0628] , including (but without prejudice to the generality of the foregoing provisions of this paragraph) any action in which a balance not exceeding £30,000 is claimed—
+(1) Subject to the provisions of this Part, a county court shall have jurisdiction to hear and determine any action in which the amount claimed, or the value of specific chattels claimed, does not exceed £60,000[^c-c7693fe6f68ebb9f73304e5a6a6c4054], including (but without prejudice to the generality of the foregoing provisions of this paragraph) any action in which a balance not exceeding £60,000 is claimed—
 
 - (a) on foot of an account (including a partnership account);
 - (b) after allowances made for any amount admitted by the plaintiff to be due by him to the defendant (whether by way of set-off or on foot of a counterclaim or otherwise); or
-- (c) after the abandonment by the plaintiff of any sum by which the amount alleged to be due to him by the defendant exceeds £30,000 , so, however, that a decree in respect of any cause of action to which this sub-paragraph applies shall be, and be expressed to be, in full discharge of all demands in respect of that cause of action.
+- (c) after the abandonment by the plaintiff of any sum by which the amount alleged to be due to him by the defendant exceeds £60,000, so, however, that a decree in respect of any cause of action to which this sub-paragraph applies shall be, and be expressed to be, in full discharge of all demands in respect of that cause of action.
 
-(2) A county court shall not have jurisdiction to hear any action claiming damages exceeding £3,000[^c16842131] in respect of libel or slander.
+(2) A county court shall not have jurisdiction to hear any action claiming damages exceeding £10,000[^c-2dadb00e029bc2b93db54c49a3f99a0f] in respect of libel or slander.
 
 (3)[^c-c1181da96f80afa4d118e8f67d7e7f99] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -168,7 +168,7 @@ Subject to county court rules, the order in which proceedings are to be heard sh
 
 (5) A county court shall not have jurisdiction to hear any action in which the title to any toll, fair, market or franchise is in question.
 
-(6) A claim for the recovery of any rent or other sum not exceeding £15,000 due in respect of the use and occupation of any land may be joined with, and heard and determined together with, a claim under this Part for the recovery of that land.
+(6) A claim for the recovery of any rent or other sum not exceeding £15,000[^c16842131] due in respect of the use and occupation of any land may be joined with, and heard and determined together with, a claim under this Part for the recovery of that land.
 
 ### Recovery of Legacies, Annuities, etc.
 
@@ -410,7 +410,7 @@ Subject to Articles 30 to 33, the jurisdiction and powers conferred on a county 
 
 ##### 30. Civil jurisdiction exercisable by circuit registrars
 
-(1) Subject to paragraph (3), any action in which the amount claimed, or the value of specific chattels claimed, does not exceed £10,000[^c-fc8181b513d62b71240db07834485e63] shall, save as otherwise provided by county court rules, be heard and determined by a circuit registrar in accordance with those rules.
+(1) Subject to paragraph (3), any action in which the amount claimed, or the value of specific chattels claimed, does not exceed £20,000[^c-51fb0a97d68149ceba7cceac8020d291] shall, save as otherwise provided by county court rules, be heard and determined by a circuit registrar in accordance with those rules.
 
 (2)[^c16843251] Any order, decision or determination made by a district judge under this Article (other than one made in dealing with a claim by way of arbitration under paragraph (3)) shall be embodied in a decree which for all purposes (including the right of appeal under Part VI) shall have the like effect as a decree pronounced by a county court judge.
 
@@ -1056,11 +1056,13 @@ Article 69(1).
 
 [^c-13e007dc816f6d6100b026842e2477b2]: Modification: [Pt. III](https://www.legislation.gov.uk/nisi/1980/397/part/III) applied by 2003 c. 31, Sch. 2 para. 27(1)(2) (as inserted (17.7.2015) by [Serious Crime Act 2015 (c. 9)](https://www.legislation.gov.uk/ukpga/2015/9), [ss. 73(2)](https://www.legislation.gov.uk/ukpga/2015/9/section/73/2), [88(1)](https://www.legislation.gov.uk/ukpga/2015/9/section/88/1) (with [s. 86(14)](https://www.legislation.gov.uk/ukpga/2015/9/section/86/14)[(15)](https://www.legislation.gov.uk/ukpga/2015/9/section/86/15)); [S.I. 2015/1428](https://www.legislation.gov.uk/uksi/2015/1428), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2015/1428/regulation/2/a))
 
-[^c-6258d5335aef82c3db18fc73a30f0628]: Textual amendment: Word in art. 10(1) substituted (25.2.2013) by [The County Courts (Financial Limits) Order (Northern Ireland) 2013 (S.R. 2013/18)](https://www.legislation.gov.uk/nisr/2013/18), [arts. 1](https://www.legislation.gov.uk/nisr/2013/18/article/1), [2(a)](https://www.legislation.gov.uk/nisr/2013/18/article/2/a) (with [art. 5](https://www.legislation.gov.uk/nisr/2013/18/article/5))
+[^c-c7693fe6f68ebb9f73304e5a6a6c4054]: Textual amendment: Sum in [art. 10(1)](https://www.legislation.gov.uk/nisi/1980/397/article/10/1) substituted (30.11.2026) by [The County Courts (Financial Limits) Order (Northern Ireland) 2026 (S.R. 2026/187)](https://www.legislation.gov.uk/nisr/2026/187), [arts. 1](https://www.legislation.gov.uk/nisr/2026/187/article/1), [2(2)(a)](https://www.legislation.gov.uk/nisr/2026/187/article/2/2/a) (with [art. 5](https://www.legislation.gov.uk/nisr/2026/187/article/5))
 
-[^c16842131]: Textual amendment: SR 1993/282
+[^c-2dadb00e029bc2b93db54c49a3f99a0f]: Textual amendment: Sum in [art. 10(2)](https://www.legislation.gov.uk/nisi/1980/397/article/10/2) substituted (30.11.2026) by [The County Courts (Financial Limits) Order (Northern Ireland) 2026 (S.R. 2026/187)](https://www.legislation.gov.uk/nisr/2026/187), [arts. 1](https://www.legislation.gov.uk/nisr/2026/187/article/1), [2(2)(b)](https://www.legislation.gov.uk/nisr/2026/187/article/2/2/b) (with [art. 5](https://www.legislation.gov.uk/nisr/2026/187/article/5))
 
 [^c-c1181da96f80afa4d118e8f67d7e7f99]: Textual amendment: [Art. 10(3)](https://www.legislation.gov.uk/nisi/1980/397/article/10/3)[(3A)](https://www.legislation.gov.uk/nisi/1980/397/article/10/3A) repealed (31.10.2016) by [Justice Act (Northern Ireland) 2015 (c. 9)](https://www.legislation.gov.uk/nia/2015/9), [s. 106(2)](https://www.legislation.gov.uk/nia/2015/9/section/106/2), [Sch. 1 para. 80(6)](https://www.legislation.gov.uk/nia/2015/9/schedule/1/paragraph/80/6), [Sch. 9 Pt. 1](https://www.legislation.gov.uk/nia/2015/9/schedule/9/part/1) (with [Sch. 8 para. 1](https://www.legislation.gov.uk/nia/2015/9/schedule/8/paragraph/1)); [S.R. 2016/387](https://www.legislation.gov.uk/nisr/2016/387), [art. 2(k)(m)](https://www.legislation.gov.uk/nisr/2016/387/article/2/k/l) (with [art. 3](https://www.legislation.gov.uk/nisr/2016/387/article/3))
+
+[^c16842131]: Textual amendment: SR 1993/282
 
 [^c16842261]: Textual amendment: SR 1993/282
 
@@ -1128,7 +1130,7 @@ Article 69(1).
 
 [^c16843191]: Textual amendment: [1986 NI 4](https://www.legislation.gov.uk/1986/ni4)
 
-[^c-fc8181b513d62b71240db07834485e63]: Textual amendment: Word in [art. 30(1)](https://www.legislation.gov.uk/nisi/1980/397/article/30/1) substituted (25.2.2013) by [The County Courts (Financial Limits) Order (Northern Ireland) 2013 (S.R. 2013/18)](https://www.legislation.gov.uk/nisr/2013/18), [arts. 1](https://www.legislation.gov.uk/nisr/2013/18/article/1), [2(b)](https://www.legislation.gov.uk/nisr/2013/18/article/2/b) (with [art. 5](https://www.legislation.gov.uk/nisr/2013/18/article/5))
+[^c-51fb0a97d68149ceba7cceac8020d291]: Textual amendment: Sum in [art. 30(1)](https://www.legislation.gov.uk/nisi/1980/397/article/30/1) substituted (30.11.2026) by [The County Courts (Financial Limits) Order (Northern Ireland) 2026 (S.R. 2026/187)](https://www.legislation.gov.uk/nisr/2026/187), [arts. 1](https://www.legislation.gov.uk/nisr/2026/187/article/1), [2(3)](https://www.legislation.gov.uk/nisr/2026/187/article/2/3) (with [art. 5](https://www.legislation.gov.uk/nisr/2026/187/article/5))
 
 [^c16843251]: Textual amendment: [1996 c. 23](https://www.legislation.gov.uk/ukpga/1996/23)
 

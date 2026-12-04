@@ -3,14 +3,14 @@ title: The Water Supply (Water Quality) Regulations 2001 (Amendment) Regulations
 id: wsi/2007/3374
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-28'
-text_date: null
-extent: null
+text_date: '2007-12-22'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3374
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3374/pdfs/wsi_20073374_en.pdf
-- http://www.legislation.gov.uk/wsi/2007/3374/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3374/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Water Supply (Water Quality) Regulations 2001 (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-12-22. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3374
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3374 (W.299)
 
@@ -49,7 +53,7 @@ These Regulations make provision for a purpose mentioned in that section and it 
 
 The Welsh Ministers make regulation 2(20)(a) and (b) and (21) in exercise of the powers conferred by section 2(2) of the European Communities Act 1972 (as read with paragraph 1A of Schedule 2 to that Act[^f00005]), regulation 5 in exercise of the powers conferred by section 39 of the National Health Service Reform and Health Care Professions Act 2002[^f00006], regulation 6 in exercise of the powers conferred by section 103 of the Water Act 2003[^f00007], and all other provisions in these Regulations in exercise of the powers conferred by sections 67, 69, 77(3) and (4) and 213(2) of the Water Industry Act 1991[^f00008]:
 
-## 1. Title, commencement, application and interpretation
+## 1. Title, commencement, application and interpretation[^c-5e2d00462c67f6a0930bdd2a35361cf6]
 
 (1) The title of these Regulations is the Water Supply (Water Quality) Regulations 2001 (Amendment) Regulations 2007.
 
@@ -59,7 +63,7 @@ The Welsh Ministers make regulation 2(20)(a) and (b) and (21) in exercise of the
 
 (4) In these Regulations, “the Principal Regulations” means the Water Supply (Water Quality) Regulations 2001[^f00009].
 
-## 2. Amendments to the Principal Regulations
+## 2. Amendments to the Principal Regulations[^c-467b9ff16d6a3af273cb1e290829d8ba]
 
 (1) The Principal Regulations are amended as follows.
 
@@ -411,11 +415,11 @@ The Welsh Ministers make regulation 2(20)(a) and (b) and (21) in exercise of the
 
 .
 
-## 3. Further amendments to the Principal Regulations
+## 3. Further amendments to the Principal Regulations[^c-986ace1e2eda82b2163fe4cefb0004d7]
 
 The Schedule has effect.
 
-## 4. Transitional provisions
+## 4. Transitional provisions[^c-d6f945c87dbe3eab2b1c5d705dd414aa]
 
 (1) Where, immediately before these Regulations come into force, any water undertaker or combined licensee is—
 
@@ -438,13 +442,13 @@ The Schedule has effect.
 - (c) “regulation 29 requirements” has the meaning given in Part VII of the Principal Regulations immediately before these Regulations come into force; and
 - (d) “the relevant period” means the period beginning on the day these Regulations come into force and ending on 1 January 2009.
 
-## 5. Revocation of spent provisions in the National Health Service Reform and Health Care Professions Act 2002 (Supplementary, Consequential etc Provisions) Regulations 2002
+## 5. Revocation of spent provisions in the National Health Service Reform and Health Care Professions Act 2002 (Supplementary, Consequential etc Provisions) Regulations 2002[^c-f705a9c0596509d6f044d2758d5f753b]
 
 (1) The National Health Service Reform and Health Care Professions Act 2002 (Supplementary, Consequential etc Provisions) Regulations 2002[^f00015] are amended as follows.
 
 (2) In Schedule 1 (amendments consequential on Part 1 of the National Health Service Reform and Health Care Professions Act 2002), omit paragraph 47 (Water Supply (Water Quality) Regulations 1989).
 
-## 6. Revocation of spent provisions in the Water Act 2003 (Consequential and Supplementary Provisions) Regulations 2005
+## 6. Revocation of spent provisions in the Water Act 2003 (Consequential and Supplementary Provisions) Regulations 2005[^c-f6d694b075c21171684d40957e138170]
 
 (1) The Water Act 2003 (Consequential and Supplementary Provisions) Regulations 2005[^f00016] are amended as follows.
 
@@ -465,9 +469,9 @@ Minister for Environment, Sustainability and Housing, one of the Welsh Ministers
 
 Regulation 3
 
-**1.** The Principal Regulations are amended as follows.
+**1.**[^c-c9a42e10fa4af2f9472507f58aa5466b] The Principal Regulations are amended as follows.
 
-**2.** In Schedule 1 (prescribed concentrations and values), in Table B (chemical parameters), in Part II (national requirements)—
+**2.**[^c-dccb0be71eaed3c1e7145a4729858991] In Schedule 1 (prescribed concentrations and values), in Table B (chemical parameters), in Part II (national requirements)—
 
 - (a) omit the line containing item 3 (hydrogen ion);
 - (b) omit the following line beginning “6.5 (minimum)”;
@@ -475,14 +479,14 @@ Regulation 3
   - (i) for “3 at 25°C” substitute “Acceptable to consumers and no abnormal change”, and
   - (ii) omit “Dilution number”.
 
-**3.** In Schedule 2 (indicator parameters)—
+**3.**[^c-f9cb0d1b6f66659a80bac5d2b8ae3678] In Schedule 2 (indicator parameters)—
 
 - (a) in the heading to the third column, after “maximum” insert “unless otherwise stated”; and
 - (b) under the line containing item 7 (hydrogen ion), in a new line insert—
   - (i) in the third column “6.5 (minimum)”, and
   - (ii) in the corresponding fourth column “pH value”.
 
-**4.** In Schedule 3 (monitoring)—
+**4.**[^c-f71f39e67de11fd1daecdc73903075e3] In Schedule 3 (monitoring)—
 
 - (a) in Table 2 (annual sampling frequencies: water supply zones), under the heading “parameters subject to audit monitoring”, in its appropriate place in the first column insert “*Clostridium perfringens* (including spores)”; and
 - (b) in Table 3 (annual sampling frequencies: treatment works or supply points) under the heading “subject to audit monitoring”, insert—
@@ -531,7 +535,11 @@ A full regulatory impact assessment of the effect that this Instrument will have
 
 [^f00008]: Footnote: [1991 c. 56](https://www.legislation.gov.uk/ukpga/1991/56); the functions of the Secretary of State under section 67 were transferred to the National Assembly for Wales (“the Assembly”) — (a) for the making of regulations concerning water supplied using the supply system of a water undertaker, in relation to the supply system of any water undertaker whose area is wholly or mainly in Wales and (b) for the making of regulations concerning water supplied other than using the supply system of a water undertaker, in relation to Wales, by article 2 of, and Schedule 1 to, the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)) (“the Order”); the functions of the Secretary of State under section 69 of that Act were, in relation to any water undertaker whose area is wholly or mainly in Wales and any licensed water supplier so far as relating to licensed activities using the supply system of any such water undertaker, transferred to the Assembly by the same provisions of the Order; the functions of the Secretary of State under section 77 of that Act were transferred to the Assembly in relation to Wales by the same provisions of the Order; the functions of the Secretary of State under section 213 of that Act were exercisable by the Assembly to the same extent as the powers to which that section applies were exercisable by the Assembly by virtue of the same provisions of the Order : see the entry in Schedule 1 to the Order for the Water Industry Act 1991 as substituted by paragraph (e) of Schedule 3 to the National Assembly for Wales (Transfer of Functions) Order 2000 ([S.I. 2000/253](https://www.legislation.gov.uk/uksi/2000/253)) and amended by section 100(2) of the Water Act [2003 (c. 37)](https://www.legislation.gov.uk/ukpga/2003/37); there are other amending instruments but none is relevant. Sections 69 and 213 of that Act were amended by sections 58 and 101(1) of, paragraph 39 of Schedule 7 to, and paragraphs 2, 19 and 49 of Schedule 8 to, the Water Act 2003. References in Schedule 1 to the Order to specific sections of the Water Industry Act 1991 are treated by section 100(6) of the Water Act 2003 as referring to those sections as amended by the Water Act 2003. See section 219(4A) of the Water Industry Act 1991 as inserted by section 101(1) of, and paragraphs 2 and 50 of Schedule 8 to, the Water Act 2003 for the definition of “supply system”. See section 219(1) of the Water Industry Act 1991 as amended by section 101(1) of, and paragraphs 2 and 50 of Schedule 8 to, the Water Act 2003 for the definition of “licensed water supplier”. By virtue of section 162 of, and paragraph 30 of Schedule 11 to, the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32), the functions conferred on the Assembly are now exercisable by the Welsh Ministers.
 
+[^c-5e2d00462c67f6a0930bdd2a35361cf6]: Commencement: Reg. 1 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
 [^f00009]: Footnote: [S.I. 2001/3911 (W.323)](https://www.legislation.gov.uk/wsi/2001/3911), as amended by [S.I. 2005/2035](https://www.legislation.gov.uk/uksi/2005/2035).
+
+[^c-467b9ff16d6a3af273cb1e290829d8ba]: Commencement: Reg. 2 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
 
 [^f00010]: Footnote: [2004 c. 17](https://www.legislation.gov.uk/ukpga/2004/17).
 
@@ -543,6 +551,22 @@ A full regulatory impact assessment of the effect that this Instrument will have
 
 [^f00014]: Footnote: OJ No L204, 21.7.1998, p.37, as amended.
 
+[^c-986ace1e2eda82b2163fe4cefb0004d7]: Commencement: Reg. 3 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
+[^c-d6f945c87dbe3eab2b1c5d705dd414aa]: Commencement: Reg. 4 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
+[^c-f705a9c0596509d6f044d2758d5f753b]: Commencement: Reg. 5 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
 [^f00015]: Footnote: [S.I. 2002/2469](https://www.legislation.gov.uk/uksi/2002/2469), to which there are amendments not relevant to these Regulations.
 
+[^c-f6d694b075c21171684d40957e138170]: Commencement: Reg. 6 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
 [^f00016]: Footnote: [S.I. 2005/2035](https://www.legislation.gov.uk/uksi/2005/2035).
+
+[^c-c9a42e10fa4af2f9472507f58aa5466b]: Commencement: Sch. para. 1 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
+[^c-dccb0be71eaed3c1e7145a4729858991]: Commencement: Sch. para. 2 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
+[^c-f9cb0d1b6f66659a80bac5d2b8ae3678]: Commencement: Sch. para. 3 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)
+
+[^c-f71f39e67de11fd1daecdc73903075e3]: Commencement: Sch. para. 4 in force at 22.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/3374/regulation/1/2)

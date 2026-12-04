@@ -305,7 +305,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Bankruptcy Fees (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/220-the-bankruptcy-fees-scotland-amendment-regulations-2007.md) *(as originally made)*
 - [The Cross-Border Insolvency Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/115-the-cross-border-insolvency-regulations-northern-ireland-2007/README.md)
-- [The Insolvency (Amendment) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1974-the-insolvency-amendment-rules-2007.md) *(as originally made)*
+- [The Insolvency (Amendment) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1974-the-insolvency-amendment-rules-2007.md) *(changes pending)*
 - [The Insolvency (Scotland) Amendment Rules 2007](../uk-parliament/regulations/2007/2500-2999/2537-the-insolvency-scotland-amendment-rules-2007.md) *(as originally made)*
 - [The Insolvency Practitioners and Insolvency Services Account (Fees) (Amendment) Order 2007](../uk-parliament/regulations/2007/0000-0499/133-the-insolvency-practitioners-and-insolvency-services-account-fees-amendment-orde.md) *(as originally made)*
 - [The Insolvency Proceedings (Fees) (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/521-the-insolvency-proceedings-fees-amendment-order-2007.md) *(changes pending)*
@@ -395,7 +395,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Insolvent Companies (Reports on Conduct of Directors) Rules (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/357-the-insolvent-companies-reports-on-conduct-of-directors-rules-northern-ireland-2.md) *(changes pending)*
 - [The Insolvent Partnerships (Amendment No. 2) Order (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/359-the-insolvent-partnerships-amendment-no-2-order-northern-ireland-2003.md) *(as originally made)*
 - [The Insolvent Partnerships (Amendment No. 3) Order (Northern Ireland) 2003](../northern-ireland/regulations/2003/0500-0999/550-the-insolvent-partnerships-amendment-no-3-order-northern-ireland-2003.md) *(as originally made)*
-- [The Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/144-the-insolvent-partnerships-amendment-order-northern-ireland-2003.md) *(as originally made)*
+- [The Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/144-the-insolvent-partnerships-amendment-order-northern-ireland-2003.md) *(changes pending)*
 - [The Insurers (Reorganisation and Winding Up) Regulations 2003](../uk-parliament/regulations/2003/1000-1499/1102-the-insurers-reorganisation-and-winding-up-regulations-2003.md) *(as originally made)*
 
 **2002**

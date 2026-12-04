@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 3
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-3
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 3
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -46,7 +46,7 @@ any earnings in respect of that employment except—
 - (i) where that employment has been terminated, earnings to which regulation 19(1)(e) applies;
 - (ii) where that employment has not been terminated, earnings to which regulation 19(1)(e), (i) and (j) applies.
 
-**3.**[^c-b5851bb049762e87473608461afc9862] (1) In a case to which this paragraph applies and paragraph 4[^c-be44aaaa690d522a1097c19dbc435aa4] does not apply, £15; but notwithstanding regulation 11 (calculation of income and capital of members of a claimant’s family and of a polygamous marriage) if this paragraph applies to a claimant it shall not apply to his partner except where, and to the extent that, the earnings of the claimant which are to be disregarded under this paragraph are less than £15.
+**3.**[^c-b5851bb049762e87473608461afc9862] (1) In a case to which this paragraph applies and paragraph 4 does not apply[^c-be44aaaa690d522a1097c19dbc435aa4], £15; but notwithstanding regulation 11 (calculation of income and capital of members of a claimant’s family and of a polygamous marriage) if this paragraph applies to a claimant it shall not apply to his partner except where, and to the extent that, the earnings of the claimant which are to be disregarded under this paragraph are less than £15.
 
 (2) This paragraph applies where the claimant’s applicable amount includes the amount by way of the disability premium or severe disability premium under Schedule 1 (applicable amounts).
 

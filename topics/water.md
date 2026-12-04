@@ -167,7 +167,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Water Environment and Water Services (Scotland) Act 2003 (Commencement No. 5) Order 2007](../scotland/regulations/2007/0000-0499/50-the-water-environment-and-water-services-scotland-act-2003-commencement-no-5-ord.md) *(as originally made)*
 - [The Water Environment and Water Services (Scotland) Act 2003 (Commencement No. 6) Order 2007](../scotland/regulations/2007/0500-0999/512-the-water-environment-and-water-services-scotland-act-2003-commencement-no-6-ord.md) *(as originally made)*
 - [The Water Resources Management Plan Regulations 2007](../uk-parliament/regulations/2007/0500-0999/727-the-water-resources-management-plan-regulations-2007.md) *(changes pending)*
-- [The Water Supply (Water Quality) Regulations 2001 (Amendment) Regulations 2007](../wales/regulations/2007/3000-3499/3374-the-water-supply-water-quality-regulations-2001-amendment-regulations-2007.md) *(as originally made)*
+- [The Water Supply (Water Quality) Regulations 2001 (Amendment) Regulations 2007](../wales/regulations/2007/3000-3499/3374-the-water-supply-water-quality-regulations-2001-amendment-regulations-2007.md) *(changes pending)*
 
 **2006**
 

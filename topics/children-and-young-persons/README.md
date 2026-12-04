@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Children Act 1989](../../uk-parliament/acts/public/1989/41-children-act-1989/README.md) *(changes pending)* — 174 regulations on this topic made under it
 - [Education and Inspections Act 2006](../../uk-parliament/acts/public/2006/40-education-and-inspections-act-2006/README.md) *(changes pending)* — 104 regulations on this topic made under it
-- [Childcare Act 2006](../../uk-parliament/acts/public/2006/21-childcare-act-2006/README.md) *(changes pending)* — 88 regulations on this topic made under it
+- [Childcare Act 2006](../../uk-parliament/acts/public/2006/21-childcare-act-2006/README.md) *(changes pending)* — 87 regulations on this topic made under it
 - [Care Standards Act 2000](../../uk-parliament/acts/public/2000/14-care-standards-act-2000/README.md) *(changes pending)* — 86 regulations on this topic made under it
 - [Adoption and Children Act 2002](../../uk-parliament/acts/public/2002/38-adoption-and-children-act-2002/README.md) *(changes pending)* — 70 regulations on this topic made under it
 - [Child Abduction and Custody Act 1985](../../uk-parliament/acts/public/1985/60-child-abduction-and-custody-act-1985.md) *(changes pending)* — 57 regulations on this topic made under it
@@ -23,7 +23,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Adoption (Intercountry Aspects) Act 1999](../../uk-parliament/acts/public/1999/18-adoption-intercountry-aspects-act-1999.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Children and Young Persons Act 2008](../../uk-parliament/acts/public/2008/23-children-and-young-persons-act-2008/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Children and Families (Wales) Measure 2010](../../wales/measures/2010/1-children-and-families-wales-measure-2010/README.md) — 18 regulations on this topic made under it
-- [Protection of Children Act 1999](../../uk-parliament/acts/public/1999/14-protection-of-children-act-1999.md) *(changes pending)* — 15 regulations on this topic made under it
+- [Protection of Children Act 1999](../../uk-parliament/acts/public/1999/14-protection-of-children-act-1999.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Age of Criminal Responsibility (Scotland) Act 2019](../../scotland/acts/2019/7-age-of-criminal-responsibility-scotland-act-2019.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Children and Adoption Act 2006](../../uk-parliament/acts/public/2006/20-children-and-adoption-act-2006.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Children and Young Persons Act 1963](../../uk-parliament/acts/public/1963/37-children-and-young-persons-act-1963/README.md) *(changes pending)* — 8 regulations on this topic made under it
@@ -40,7 +40,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1032 in force, by year:
+1029 in force, by year:
 
 | year | in force |
 |---|---|
@@ -63,7 +63,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 62 |
 | [2009](2009.md) | 54 |
 | [2008](2008.md) | 51 |
-| [2007](2007.md) | 46 |
+| [2007](2007.md) | 43 |
 | [2006](2006.md) | 25 |
 | [2005](2005.md) | 66 |
 | [2004](2004.md) | 26 |

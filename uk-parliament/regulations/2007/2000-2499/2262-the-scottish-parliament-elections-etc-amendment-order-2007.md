@@ -3,15 +3,15 @@ title: The Scottish Parliament (Elections etc.) (Amendment) Order 2007
 id: uksi/2007/2262
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-26'
-text_date: null
-extent: null
+text_date: '2007-07-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2262
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2262/pdfs/uksiem_20072262_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2262/pdfs/uksi_20072262_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2262/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2262/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Scottish Parliament (Elections etc.) (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2262
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2262
 
@@ -44,11 +48,11 @@ A draft of this Order has been laid before Parliament in accordance with section
 
 Accordingly the Secretary of State for Scotland makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-5387825ea8906416e274012c6e868d8e]
 
 This Order may be cited as the Scottish Parliament (Elections etc.) (Amendment) Order 2007 and shall come into force on the day after the day on which it is made.
 
-## 2. Amendment of the Scottish Parliament (Elections etc.) Order 2007
+## 2. Amendment of the Scottish Parliament (Elections etc.) Order 2007[^c-00665942967d27bd83aac8eda3135331]
 
 In rule 70 of Schedule 2 to the Scottish Parliament (Elections etc.) Order 2007[^f00003] (orders for production of documents and records) after paragraph (7) insert–
 
@@ -84,5 +88,9 @@ The Electoral Commission have been consulted on the draft of this Order, as requ
 [^f00001]: Footnote: [1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46). Section 12 was amended by the Political Parties, Elections and Referendums Act [2000 (c. 41)](https://www.legislation.gov.uk/ukpga/2000/41) (“the 2000 Political Parties Act”), Schedule 21, paragraph 13 and by the European Parliamentary Elections Act [2002 (c. 24)](https://www.legislation.gov.uk/ukpga/2002/24), Schedule 3, paragraph 7.
 
 [^f00002]: Footnote: [2000 c. 41](https://www.legislation.gov.uk/ukpga/2000/41).
+
+[^c-5387825ea8906416e274012c6e868d8e]: Commencement: Art. 1 in force at 27.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2262/article/1)
+
+[^c-00665942967d27bd83aac8eda3135331]: Commencement: Art. 2 in force at 27.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2262/article/1)
 
 [^f00003]: Footnote: [S.I. 2007/937](https://www.legislation.gov.uk/uksi/2007/937).

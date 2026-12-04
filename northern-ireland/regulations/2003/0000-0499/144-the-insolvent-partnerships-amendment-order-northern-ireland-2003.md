@@ -3,14 +3,14 @@ title: The Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003
 id: nisr/2003/144
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2003-03-03'
-text_date: null
-extent: null
+text_date: '2003-04-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2003/144
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2003/144/pdfs/nisr_20030144_en.pdf
-- http://www.legislation.gov.uk/nisr/2003/144/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2003/144/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2003-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2003/144
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2003 No. 144
 
@@ -39,7 +43,7 @@ Coming into operation
 
 The Lord Chancellor, in exercise of the powers conferred upon him by Article 364(1) of the Insolvency (Northern Ireland) Order 1989[^f00001], and of all other powers enabling him in that behalf, with the concurrence of the Department of Enterprise, Trade and Investment[^f00002], hereby makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-4e071dd95adb856d3b615e190d66e1b7]
 
 (1) This Order may be cited as the Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003 and shall come into operation 1st April 2003.
 
@@ -50,13 +54,13 @@ The Lord Chancellor, in exercise of the powers conferred upon him by Article 364
 
 (3) In this Order a reference to a “modified Article” means an Article of the Order as modified by, and set out in, the 1995 Order.
 
-## 2. Amendments to the Insolvent Partnerships Order (Northern Ireland) 1995
+## 2. Amendments to the Insolvent Partnerships Order (Northern Ireland) 1995[^c-dfe210b77872c5c3622c7103de9594d4]
 
 (1) The 1995 Order is amended as provided in this Order.
 
 (2) Anything done before 1st April 2003 under or for the purposes of any provision of the 1995 Order is not invalidated by the amendment of that provision by this Order, but it has effect as if done under or for the purposes of the provision as amended.
 
-## 3. Amendment to Article 7 of the Insolvent Partnerships Order (Northern Ireland) 1995
+## 3. Amendment to Article 7 of the Insolvent Partnerships Order (Northern Ireland) 1995[^c-905a544c6fd050f28714b4a8a4e37f31]
 
 In Article 7(1) of the 1995 Order (winding up of insolvent partnership as unregistered company (no concurrent petition)) after “petition of a creditor,” insert –
 
@@ -64,7 +68,7 @@ In Article 7(1) of the 1995 Order (winding up of insolvent partnership as unregi
 
 .
 
-## 4. Amendment to Article 8 of the Insolvent Partnerships Order (Northern Ireland) 1995
+## 4. Amendment to Article 8 of the Insolvent Partnerships Order (Northern Ireland) 1995[^c-e6b8e11228f9cd8e1b2e6952dd047862]
 
 (1) In Article 8(1) of the 1995 Order (winding up of insolvent partnership as unregistered company (concurrent petition)) for a “creditor’s petition” substitute –
 
@@ -78,7 +82,7 @@ In Article 7(1) of the 1995 Order (winding up of insolvent partnership as unregi
 
 .
 
-## 5. Amendments to Schedules 3, 4, 5 and 6 to the Insolvent Partnerships Order (Northern Ireland) 1995
+## 5. Amendments to Schedules 3, 4, 5 and 6 to the Insolvent Partnerships Order (Northern Ireland) 1995[^c-d7fb23caf294238d4a88d5cdb1719ba2]
 
 (1) In paragraph 3 of Schedule 3 to the 1995 Order (Article 185: Winding up of unregistered companies), paragraph 3 of Schedule 4 to the 1995 Order. Schedule 5 to the 1995 Order and paragraph 3 of Schedule 6 to the 1995 Order, in each case, after modified Article 185(3) and before Article 185(4) insert –
 
@@ -92,7 +96,7 @@ In Article 7(1) of the 1995 Order (winding up of insolvent partnership as unregi
 
 .
 
-## 6. Amendments to Schedule 9 to the Insolvent Partnerships Order (Northern Ireland) 1995
+## 6. Amendments to Schedule 9 to the Insolvent Partnerships Order (Northern Ireland) 1995[^c-8067646846be405c212d932b4d24a8fc]
 
 The forms contained in the Schedule to this Order are substituted for the forms identically numbered in Schedule 9 to the 1995 Order.
 
@@ -110,7 +114,7 @@ Senior Officer of the
 
 Department of Enterprise, Trade and Investment
 
-## SCHEDULE — AMENDED FORMS
+## SCHEDULE — AMENDED FORMS[^c-99b2c3f8c9c1c8f3132234505ad12198]
 
 **Article 6**
 
@@ -232,6 +236,20 @@ The amendments made by this Order are –
 
 [^f00002]: Footnote: Formerly the Department of Economic Development; *see* [S.I. 1999/283 (N.I. 1)](https://www.legislation.gov.uk/nisi/1999/283)
 
+[^c-4e071dd95adb856d3b615e190d66e1b7]: Commencement: Art. 1 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
 [^f00003]: Footnote: [S.R. 1995 No. 225](https://www.legislation.gov.uk/nisr/1995/225) as amended by [S.R. 1996 No. 472](https://www.legislation.gov.uk/nisr/1996/472)
 
+[^c-dfe210b77872c5c3622c7103de9594d4]: Commencement: Art. 2 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
+[^c-905a544c6fd050f28714b4a8a4e37f31]: Commencement: Art. 3 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
 [^f00004]: Footnote: Council Regulation (EC) 1346/2000, (O.J. No. L160, 30.06.00. p. 1)
+
+[^c-e6b8e11228f9cd8e1b2e6952dd047862]: Commencement: Art. 4 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
+[^c-d7fb23caf294238d4a88d5cdb1719ba2]: Commencement: Art. 5 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
+[^c-8067646846be405c212d932b4d24a8fc]: Commencement: Art. 6 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
+[^c-99b2c3f8c9c1c8f3132234505ad12198]: Commencement: Sch. in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)

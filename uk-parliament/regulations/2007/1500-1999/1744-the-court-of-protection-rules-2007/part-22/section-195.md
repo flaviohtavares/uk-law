@@ -2,8 +2,8 @@
 title: The Court of Protection Rules 2007, section 195
 act: The Court of Protection Rules 2007
 section: '195'
-status: not-yet-in-force
-text_date: '2007-06-25'
+status: repealed
+text_date: '2017-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1744/section/195
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,36 +12,20 @@ summary: ''
 
 # The Court of Protection Rules 2007, section 195
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales.
 
-## 195. Transitory provision: applications by former receivers[^c-8c5bdf5baf81d12a824d588af889375d]
+## 195. Transitory provision: applications by former receivers[^c-ce0ab87eb94c836e8eec512f48cdd995]
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) This rule and rule 196—
-
-- (a) apply in any case where a person becomes a deputy by virtue of paragraph 1(2) of Schedule 5 to the Act; but
-- (b) shall cease to have effect at the end of the period specified in the relevant practice direction.
-
-(2) The deputy may make an application to the court in connection with—
-
-- (a) any decision in connection with the day-to-day management of P’s property and affairs; or
-- (b) any supplementary decision which is necessary to give full effect to any order made, or directions given, before 1st October 2007 under Part 7 of the Mental Health Act 1983[^f00019].
-
-(3) Decisions within paragraph (2) include those that may be specified in the relevant practice direction.
-
-(4) An application—
-
-- (a) may relate only to a particular decision or decisions to be made on P’s behalf;
-- (b) must specify details of the decision or decisions to be made; and
-- (c) must be made using the application form set out in the relevant practice direction.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-8c5bdf5baf81d12a824d588af889375d]: Commencement: Rule 195 in force at 1.10.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/1744/rule/1)
+[^c-ce0ab87eb94c836e8eec512f48cdd995]: Textual amendment: Rules revoked (1.12.2017) by [The Court of Protection Rules 2017 (S.I. 2017/1744)](https://www.legislation.gov.uk/uksi/2017/1744), [rule 24.6(1)](https://www.legislation.gov.uk/uksi/2017/1035/part/24/rule/24.6), [Sch.](https://www.legislation.gov.uk/uksi/2017/1035/schedule)
 
-[^f00019]: Footnote: [1983, c. 20](https://www.legislation.gov.uk/ukpga/1983/20).
+    \[**Editorial note**: No historical revised versions have been created for amendments to this S.I. made prior to its final revocation. A revised version of how the S.I. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the ‘Original (As Made)’ version. For further details of the amendments see the List of All Changes available in ‘More Resources’\]

@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 63
 act: The Council Tax Benefit (General) Regulations 1992
 section: '63'
 status: revised-with-pending-changes
-text_date: '1995-12-20'
+text_date: '1996-09-02'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 63
 
-> **Warning: changes not yet applied to this text (1809).** Text as at 1995-12-20. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
-## 63. Evidence and information[^c-574dc918b34c906de2e84d3b0972d4cd]
+## 63. Evidence and information[^c-574dc918b34c906de2e84d3b0972d4cd][^c-d5c73580bbcb5cf9a82764c0a4164f8a]
 
 *Extent: E+W+S*
 
@@ -54,6 +54,8 @@ summary: ''
 ## Annotations
 
 [^c-574dc918b34c906de2e84d3b0972d4cd]: Commencement: Reg. 63 in force at 17.8.1992, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/a)
+
+[^c-d5c73580bbcb5cf9a82764c0a4164f8a]: Modification: [Regs. 61-63](https://www.legislation.gov.uk/uksi/1992/1814/regulation/61) excluded (1.4.1996) by 1992/1814 reg. 53A(4) (as inserted by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [10](https://www.legislation.gov.uk/uksi/1996/194/regulation/10))
 
 [^c-a47d9de451f3080ab11e8e5879dd63e2]: Textual amendment: Words in [reg. 63(3)(a)(ii)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/63/3/a/ii) substituted (14.5.1993) by [The Income-related Benefits Schemes and Social Security (Recoupment) Amendment Regulations 1993 (S.I. 1993/1249)](https://www.legislation.gov.uk/uksi/1993/1249), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1993/1249/regulation/1/1/a), [6(4)](https://www.legislation.gov.uk/uksi/1993/1249/regulation/6/4/made)
 

@@ -298,7 +298,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 #### Chapter 2 — Pension compensation: indexation
 
-*Extent: E+W+S*
+*Extent: E+W+S+N.I.*
 
 - [Section 109 — Indexation of periodic compensation for pre-1997 service: Great Britain](part-4/section-109.md)
 - [Section 110 — Indexation of periodic compensation for pre-1997 service: Northern Ireland](part-4/section-110.md)
