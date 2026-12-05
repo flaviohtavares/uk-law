@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 19
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '19'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 19
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 19. Market manipulation
+## 19. Market manipulation[^c-9b1938f6932c56f6b688ee9d01cca62e]
+
+*Extent: E+W+S+N.I.*
 
 (1) For the purposes of this Chapter, “**market manipulation**” means any of the following activities—
 
@@ -39,3 +43,7 @@ summary: ''
 - (c) taking advantage of occasional or regular access to the traditional or electronic media by voicing an opinion about a relevant qualifying cryptoasset or related instrument, while having previously taken positions on that relevant qualifying cryptoasset or related instrument, and profiting subsequently from the impact of the opinions voiced on the price of that relevant qualifying cryptoasset or related instrument, without having simultaneously disclosed that conflict of interest to the public in a proper and effective way.
 
 (3) For the purposes of this Chapter, it is immaterial where the activities specified by this regulation are carried out.
+
+## Annotations
+
+[^c-9b1938f6932c56f6b688ee9d01cca62e]: Commencement: Reg. 19 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)

@@ -2,8 +2,8 @@
 title: Small Business, Enterprise and Employment Act 2015, SCHEDULE 8
 act: Small Business, Enterprise and Employment Act 2015
 section: schedule-8
-status: revised-with-pending-changes
-text_date: '2026-05-18'
+status: revised
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2015/26/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Small Business, Enterprise and Employment Act 2015, SCHEDULE 8
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-05-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2015/26
+> Text as at 2026-10-16.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -452,7 +452,7 @@ Section 112
 (15) In Article 24 (interaction with the Insolvency (Northern Ireland) Order 1989), in paragraphs (1) and (2)—
 
 - (a) for “9 to 14” substitute “ 8A to 14, 17A ”, and
-- (b) after “or 19” insert “ to 19C ”.
+- (b)[^c-3eb7664465b30fb0909a036077e25044] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (16) In Article 24D (application of Order to building societies), omit paragraph (4).
 
@@ -498,5 +498,7 @@ Section 112
 [^c-e9e639fbe6d86b2627d9c8790ce9efc6]: Commencement: [Sch. 8 para. 8](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/8) in force at 1.10.2015 by [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h) (with [Sch. para. 10](https://www.legislation.gov.uk/uksi/2015/1689/schedule/paragraph/10))
 
 [^c-948b889090a713d2b70d8a5b25c27c0b]: Commencement: [Sch. 8 para. 9](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/9) in force at 1.10.2015 by [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h)
+
+[^c-3eb7664465b30fb0909a036077e25044]: Textual amendment: [Sch. 8 para. 9(15)(b)](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/9/15/b) omitted (N.I.) (16.10.2026) by virtue of [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 9(2)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/9/2); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/iv)[(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/v)
 
 [^c-498e1a483e243e4f474fc63731ed0d5f]: Commencement: [Sch. 8 para. 10](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/10) in force at 1.10.2015 by [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h)

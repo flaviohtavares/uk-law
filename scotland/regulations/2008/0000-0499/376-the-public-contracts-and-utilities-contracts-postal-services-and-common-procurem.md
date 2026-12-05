@@ -46,7 +46,7 @@ Coming into force
 
 12th December 2008
 
-[^c-50e1d709bb783752b3fe2257e7bed236][^c-3512e080b0ea94df4048fe27a87857bf]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+[^c-3512e080b0ea94df4048fe27a87857bf]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 **No longer in force.**
 
@@ -84,6 +84,6 @@ Regulation 3(3)
 
 ## Annotations
 
-[^c-3512e080b0ea94df4048fe27a87857bf]: Textual amendment: Regulations revoked in part (1.5.2012) by [The Public Contracts (Scotland) Regulations 2012 (S.S.I. 2012/88)](https://www.legislation.gov.uk/ssi/2012/88), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2012/88/regulation/1/1), [sch. 7 Pt. A](https://www.legislation.gov.uk/ssi/2012/88/schedule/7/part/A) (with [regs. 4-6](https://www.legislation.gov.uk/ssi/2012/88/regulation/4), [8](https://www.legislation.gov.uk/ssi/2012/88/regulation/8), [52](https://www.legislation.gov.uk/ssi/2012/88/regulation/52))
+[^c-3512e080b0ea94df4048fe27a87857bf]: Textual amendment: Regulations revoked (1.5.2012) by [The Public Contracts (Scotland) Regulations 2012 (S.S.I. 2012/88)](https://www.legislation.gov.uk/ssi/2012/88), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2012/88/regulation/1/1), [sch. 7](https://www.legislation.gov.uk/ssi/2012/88/schedule/7) Pt. A (with regs. 4-6, 8, 52); and [The Utilities Contracts (Scotland) Regulations 2012 (S.S.I. 2012/89)](https://www.legislation.gov.uk/ssi/2012/89), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2012/89/regulation/1/1), [sch. 5](https://www.legislation.gov.uk/ssi/2012/89/schedule/5) Pt. A (with regs. 3-7, 9, 11, 49) (as amended by [S.S.I. 2012/108](https://www.legislation.gov.uk/ssi/2012/108), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2012/108/regulation/1/1), [3(2)(a)](https://www.legislation.gov.uk/ssi/2012/108/regulation/3/2/a))
 
 [^c-50e1d709bb783752b3fe2257e7bed236]: Textual amendment: Regulations revoked in part (1.5.2012) by [The Utilities Contracts (Scotland) Regulations 2012 (S.S.I. 2012/89)](https://www.legislation.gov.uk/ssi/2012/89), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2012/89/regulation/1/1), [sch. 5 Pt. A](https://www.legislation.gov.uk/ssi/2012/89/schedule/5/part/A) (with [regs. 3-7](https://www.legislation.gov.uk/ssi/2012/89/regulation/3), [9](https://www.legislation.gov.uk/ssi/2012/89/regulation/9), [11](https://www.legislation.gov.uk/ssi/2012/89/regulation/11), [49](https://www.legislation.gov.uk/ssi/2012/89/regulation/49)) (as amended by S.S.I. 2012/108, regs. 1(1), 3(2)(a))

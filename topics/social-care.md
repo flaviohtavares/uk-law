@@ -479,7 +479,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Adult Support and Protection (Scotland) Act 2007 (Restriction on the Authorisation of Council Officers) Order 2008](../scotland/regulations/2008/0000-0499/306-the-adult-support-and-protection-scotland-act-2007-restriction-on-the-authorisat.md)
 - [The Appointments Commission (Amendment) Regulations 2008](../uk-parliament/regulations/2008/2500-2999/2792-the-appointments-commission-amendment-regulations-2008.md) *(as originally made)*
-- [The Community Care (Personal Care and Nursing Care) (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/78-the-community-care-personal-care-and-nursing-care-scotland-amendment-regulations.md) *(as originally made)*
+- [The Community Care (Personal Care and Nursing Care) (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/78-the-community-care-personal-care-and-nursing-care-scotland-amendment-regulations.md) *(changes pending)*
 - [The Disqualification from Caring for Children (Wales) (Amendment) Regulations 2008](../wales/regulations/2008/2500-2999/2691-the-disqualification-from-caring-for-children-wales-amendment-regulations-2008.md) *(as originally made)*
 - [The Fostering Services (Amendment) Regulations 2008](../uk-parliament/regulations/2008/0500-0999/640-the-fostering-services-amendment-regulations-2008.md) *(as originally made)*
 - [The Health Act 2006 (Commencement No. 4) Order 2008](../uk-parliament/regulations/2008/1000-1499/1147-the-health-act-2006-commencement-no-4-order-2008.md) *(as originally made)*

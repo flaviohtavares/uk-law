@@ -13,7 +13,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-84 in force.
+83 in force.
 
 **2026**
 
@@ -138,7 +138,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2008**
 
 - [The Public Contracts and Utilities Contracts (Common Procurement Vocabulary Codes) Amendment (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/291-the-public-contracts-and-utilities-contracts-common-procurement-vocabulary-codes.md) *(as originally made)*
-- [The Public Contracts and Utilities Contracts (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/94-the-public-contracts-and-utilities-contracts-scotland-amendment-regulations-2008.md)
 
 **2006**
 

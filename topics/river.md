@@ -7,13 +7,17 @@ Laws in force under the legislation.gov.uk subject heading **RIVER**. Repealed l
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Salmon Act 1986](../uk-parliament/acts/public/1986/62-salmon-act-1986.md) — 55 regulations on this topic made under it
-- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 25 regulations on this topic made under it
+- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 26 regulations on this topic made under it
 - [Import of Live Fish (England and Wales) Act 1980](../uk-parliament/acts/public/1980/27-import-of-live-fish-england-and-wales-act-1980.md) — 7 regulations on this topic made under it
 - [Salmon and Freshwater Fisheries Act 1975](../uk-parliament/acts/public/1975/51-salmon-and-freshwater-fisheries-act-1975/README.md) — 6 regulations on this topic made under it
 
 ## Regulations
 
-157 in force.
+158 in force.
+
+**2026**
+
+- [The Conservation of Salmon (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/365-the-conservation-of-salmon-scotland-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**
 

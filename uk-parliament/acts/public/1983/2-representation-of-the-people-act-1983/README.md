@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1983-02-08'
-text_date: '2026-11-05'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1983/2
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1983/2/pdfs/ukpga_19830002_en.pdf
 - http://www.legislation.gov.uk/ukpga/1983/2/data.pdf
-pending_changes: 43
+pending_changes: 41
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Representation of the People Act 1983
 
-> **Warning: changes not yet applied to this text (43).** Text as at 2026-11-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
+> **Warning: changes not yet applied to this text (41).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

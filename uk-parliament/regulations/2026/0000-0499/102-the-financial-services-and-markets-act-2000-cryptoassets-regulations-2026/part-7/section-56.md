@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 56
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '56'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/56
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 56
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 56. Temporary exemption relating to pre-existing contracts
+## 56. Temporary exemption relating to pre-existing contracts[^c-2438232fdb819a65bd727042db1ded33]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to paragraph (2), a person to whom this regulation applies is an exempt person for the purposes of section 19(1)(b) of the Act (the general prohibition).
 
@@ -36,3 +40,7 @@ summary: ''
     - (i) the full commencement day, or
     - (ii) if the day on which the condition in regulation 55(1), (2) or (4) (as applicable) is met is after the full commencement day, that day, or
   - (b) where this regulation applies as a result of regulation 55(3), the day on which the FCA specifies that the direction given under that provision takes effect.
+
+## Annotations
+
+[^c-2438232fdb819a65bd727042db1ded33]: Commencement: Reg. 56 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)

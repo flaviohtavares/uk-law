@@ -6,11 +6,15 @@ Laws in force under the legislation.gov.uk subject heading **FISHERIES**. Repeal
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 14 regulations on this topic made under it
+- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 15 regulations on this topic made under it
 
 ## Regulations
 
-126 in force.
+127 in force.
+
+**2026**
+
+- [The Conservation of Salmon (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/365-the-conservation-of-salmon-scotland-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**
 

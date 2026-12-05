@@ -3,24 +3,30 @@ title: The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Par
 id: ssi/2007/38
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: repealed
 made_date: '2007-02-01'
-text_date: null
-extent: null
+text_date: '2012-10-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/38
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/38/pdfs/ssien_20070038_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/38/pdfs/ssi_20070038_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/38/made/data.pdf
-pending_changes: 1
-repealed_on: null
+- http://www.legislation.gov.uk/ssi/2007/38/data.pdf
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Partial Revocation (Scotland) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This law has been repealed or revoked.
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**No longer in force.**
 
 2007 No. 38
 
@@ -28,7 +34,7 @@ PUBLIC HEALTH
 
 CONTAMINATION OF FOOD
 
-The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Partial Revocation (Scotland) Order 2007
+The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Partial Revocation (Scotland) Order 2007 (revoked)[^c-ecd3b8e2857aa2a368b66eff14e88c09]
 
 Made
 
@@ -42,31 +48,27 @@ Coming into force
 
 5th February 2007
 
-The Scottish Ministers, in exercise of the powers conferred by sections 1(1) and (2) and 24(3) of the Food and Environment Protection Act 1985[^f00001] and of all other powers enabling them in that behalf, hereby make the following Order:
+[^c-ecd3b8e2857aa2a368b66eff14e88c09]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement
+**No longer in force.**
 
-This Order may be cited as the Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Partial Revocation (Scotland) Order 2007 and shall come into force on 5th February 2007.
+## 1. Citation and commencement[^c-ecd3b8e2857aa2a368b66eff14e88c09]
 
-## 2. Partial Revocation
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Order 1991[^f00002] is revoked in so far as it designates any part of the areas set out in the Schedule to this Order.
+## 2. Partial Revocation[^c-ecd3b8e2857aa2a368b66eff14e88c09]
 
-LEWIS MACDONALD
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Authorised to sign by the Scottish Ministers
+[^c-ecd3b8e2857aa2a368b66eff14e88c09]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-St Andrew’s House,
+**No longer in force.**
 
-Edinburgh
-
-1st February 2007
-
-## SCHEDULE
+## SCHEDULE[^c-ecd3b8e2857aa2a368b66eff14e88c09]
 
 Article 2
 
-### Strathclyde Region
+### Strathclyde Region[^c-ecd3b8e2857aa2a368b66eff14e88c09]
 
 The area of land within Cumnock and Doon Valley District comprising that part of the Parish of Dalmellington bounded as follows:–
 
@@ -80,16 +82,10 @@ The area of land within Kilmarnock and Loudoun District comprising that part of 
 
 - On the north from the point national grid reference NS515471 and continuing in a north easterly direction to the boundary between Kilmarnock and Loudoun District and Eastwood District; then in a north easterly and south easterly direction by said boundary until it meets the Rough Hill Plantation and continuing generally in a westerly direction by the northern boundary of said Plantation to the point national grid reference NS531459; then in a westerly direction to the boundary of the Flow Moss Plantation at the point national grid reference NS525459; then generally in a northerly direction by the eastern boundary of said Plantation to the point national grid reference NS515471.
 
-(This note is not part of the Order)
+**May not be in force at this date. Check the source.**
 
-This Order, which forms part of Scots law only, is a partial revocation of the Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) Order 1991 (S.I. [1991/20](https://www.legislation.gov.uk/uksi/1991/20)).
-
-That Order contains emergency prohibitions restricting various activities in order to prevent human consumption of food which has been, or which may have been, rendered unsuitable for that purpose in consequence of the escape of radioactive substances from a nuclear reactor situated at Chernobyl in the Ukraine.
-
-The effect of this Order is to reduce the area which is subject to restriction.
+[^c-ecd3b8e2857aa2a368b66eff14e88c09]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1985 c. 48](https://www.legislation.gov.uk/ukpga/1985/48); section 1(1) and (2) was amended by section 51(2)(a) and (b) of the Food Safety Act [1990 (c. 16)](https://www.legislation.gov.uk/ukpga/1990/16); section 1(2) defines “designating authority”; section 1(2) was further amended by the Scotland Act 1998 (Modification of Functions) Order 1999 (S.I. [1999/1756](https://www.legislation.gov.uk/uksi/1999/1756)), Schedule, paragraph 10(2) and (3), the Food Standards Act [1999 (c. 28)](https://www.legislation.gov.uk/ukpga/1999/28), Schedule 5, paragraph 6 and the Scotland Act 1998 (Consequential Modifications) Order 2000 (S.I. [2000/2040](https://www.legislation.gov.uk/uksi/2000/2040)), Schedule, Part I, paragraph 12.
-
-[^f00002]: Footnote: S.I. [1991/20](https://www.legislation.gov.uk/uksi/1991/20), partially revoked by S.I. [1991/2766](https://www.legislation.gov.uk/uksi/1991/2766), [1993/13](https://www.legislation.gov.uk/uksi/1993/13), [1994/50](https://www.legislation.gov.uk/uksi/1994/50), [1995/48](https://www.legislation.gov.uk/uksi/1995/48), [1996/31](https://www.legislation.gov.uk/uksi/1996/31), [1997/62](https://www.legislation.gov.uk/uksi/1997/62), [1998/82](https://www.legislation.gov.uk/uksi/1998/82), [1999/80](https://www.legislation.gov.uk/uksi/1999/80) and [S.S.I. 2001/313](https://www.legislation.gov.uk/ssi/2001/313), [2003/375](https://www.legislation.gov.uk/ssi/2003/375), [2004/48](https://www.legislation.gov.uk/ssi/2004/48), [2005/71](https://www.legislation.gov.uk/ssi/2005/71) and [2006/52](https://www.legislation.gov.uk/ssi/2006/52).
+[^c-ecd3b8e2857aa2a368b66eff14e88c09]: Textual amendment: [Order](https://www.legislation.gov.uk/ssi/2007/38) revoked (1.10.2012) by [The Food Protection (Emergency Prohibitions) (Radioactivity in Sheep) and the Export of Sheep (Prohibition) Revocation (Scotland) Order 2012 (S.S.I. 2012/263)](https://www.legislation.gov.uk/ssi/2012/263), [art. 1](https://www.legislation.gov.uk/ssi/2012/263/article/1), [sch.](https://www.legislation.gov.uk/ssi/2012/263/schedule)

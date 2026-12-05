@@ -3,14 +3,14 @@ title: The Local Government Finance (Scotland) Order 2008
 id: ssi/2008/33
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-01-23'
-text_date: null
-extent: null
+text_date: '2008-02-08'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/33
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/33/pdfs/ssi_20080033_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/33/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/33/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Local Government Finance (Scotland) Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2008-02-08. See https://www.legislation.gov.uk/changes/affected/ssi/2008/33
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 33
 
@@ -45,17 +49,17 @@ The Scottish Ministers make the following Order in exercise of powers conferred 
 
 In accordance with paragraph 2(2) of that Schedule they have consulted with such associations of local authorities as appear to them to be appropriate.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-bfd7d1de18429574aa3ce831d72819e4]
 
 This Order may be cited as the Local Government Finance (Scotland) Order 2008 and comes into force on the day after the day on which it is approved by a resolution of the Scottish Parliament.
 
-## 2. Revenue support grant for 2008–2009
+## 2. Revenue support grant for 2008–2009[^c-9c52952098d97554b92b12b46ad68e57]
 
 (1) The local authorities to which revenue support grant is payable in respect of the financial year 2008–2009 are specified in column 1 of Schedule 1.
 
 (2) The amount of the revenue support grant payable to each local authority specified in column 1 of Schedule 1 in respect of the financial year 2008–2009 shall be the amount determined in relation to that local authority set out in column 2 of that Schedule opposite the name of that local authority.
 
-## 3. Distribution of non-domestic rate income for 2008–2009
+## 3. Distribution of non-domestic rate income for 2008–2009[^c-1002115cf7f4d84ba3a382be2d83a28b]
 
 (1) The distributable amount of non-domestic rate income arrived at under paragraph 9 of Schedule 12 to the Local Government Finance Act 1992 in respect of the financial year 2008-2009 is £1,962,800,000.
 
@@ -63,13 +67,13 @@ This Order may be cited as the Local Government Finance (Scotland) Order 2008 an
 
 (3) The amount of non-domestic rate income distributed to each local authority specified in column 1 of Schedule 1 in respect of the financial year 2008–2009 shall be that part of the distributable amount for that year determined in relation to that local authority set out in column 3 of that Schedule opposite the name of that local authority.
 
-## 4. Revenue support grant for 2007–2008
+## 4. Revenue support grant for 2007–2008[^c-ec6de4ecfd14fe5d10c376ff74ee0a95]
 
 (1) The local authorities to which revenue support grant is payable in respect of the financial year 2007–2008 are specified in column 1 of Schedule 2.
 
 (2) The amount of the revenue support grant payable to each local authority specified in column 1 of Schedule 2 in respect of the financial year 2007–2008 shall be the amount redetermined in relation to that local authority set out in column 2 of that Schedule opposite the name of that local authority.
 
-## 5. Revocations
+## 5. Revocations[^c-dff21d73b063a8b9c553e2b3736b7f78]
 
 Article 2 of, and column 2 of Schedule 1 to the Local Government Finance (Scotland) Order 2007[^f00002] (which previously determined the amount of revenue support grant payable to each local authority in respect of financial years 2007–2008) are revoked.
 
@@ -83,7 +87,7 @@ Edinburgh
 
 23rd January 2008
 
-## SCHEDULE 1 — REVENUE SUPPORT GRANT AND DISTRIBUTION OF NON DOMESTIC RATE INCOME 2008–2009
+## SCHEDULE 1 — REVENUE SUPPORT GRANT AND DISTRIBUTION OF NON DOMESTIC RATE INCOME 2008–2009[^c-5ff2363fda1e90ab117c4648dbdd677f]
 
 Articles 2 and 3
 
@@ -129,7 +133,7 @@ Articles 2 and 3
 </tbody>
 </table>
 
-## SCHEDULE 2 — REVENUE SUPPORT GRANT 2007–2008
+## SCHEDULE 2 — REVENUE SUPPORT GRANT 2007–2008[^c-ab5b166215cd4327086da045cd9ebf22]
 
 Article 4
 
@@ -188,4 +192,18 @@ This Order–
 
 [^f00001]: Footnote: [1992 c. 14](https://www.legislation.gov.uk/ukpga/1992/14). The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46). The requirement to obtain Treasury consent was removed by section 55 of that Act.
 
+[^c-bfd7d1de18429574aa3ce831d72819e4]: Commencement: Art. 1 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
+[^c-9c52952098d97554b92b12b46ad68e57]: Commencement: Art. 2 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
+[^c-1002115cf7f4d84ba3a382be2d83a28b]: Commencement: Art. 3 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
+[^c-ec6de4ecfd14fe5d10c376ff74ee0a95]: Commencement: Art. 4 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
+[^c-dff21d73b063a8b9c553e2b3736b7f78]: Commencement: Art. 5 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
 [^f00002]: Footnote: [S.S.I. 2007/65](https://www.legislation.gov.uk/ssi/2007/65).
+
+[^c-5ff2363fda1e90ab117c4648dbdd677f]: Commencement: Sch. 1 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)
+
+[^c-ab5b166215cd4327086da045cd9ebf22]: Commencement: Sch. 2 in force at 8.2.2008, see [art. 1](https://www.legislation.gov.uk/ssi/2008/33/article/1)

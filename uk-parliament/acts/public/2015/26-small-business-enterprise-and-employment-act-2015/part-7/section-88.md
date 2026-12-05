@@ -3,7 +3,7 @@ title: Small Business, Enterprise and Employment Act 2015, section 88
 act: Small Business, Enterprise and Employment Act 2015
 section: '88'
 status: not-yet-in-force
-text_date: '2026-05-18'
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2015/26/section/88
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

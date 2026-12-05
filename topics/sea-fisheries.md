@@ -7,26 +7,30 @@ Laws in force under the legislation.gov.uk subject heading **SEA FISHERIES**. Re
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Sea Fish (Conservation) Act 1967](../uk-parliament/acts/public/1967/84-sea-fish-conservation-act-1967.md) — 210 regulations on this topic made under it
-- [Fisheries Act 1981](../uk-parliament/acts/public/1981/29-fisheries-act-1981/README.md) *(changes pending)* — 144 regulations on this topic made under it
+- [Fisheries Act 1981](../uk-parliament/acts/public/1981/29-fisheries-act-1981/README.md) *(changes pending)* — 143 regulations on this topic made under it
 - [Sea Fisheries (Shellfish) Act 1967](../uk-parliament/acts/public/1967/83-sea-fisheries-shellfish-act-1967.md) *(changes pending)* — 65 regulations on this topic made under it
 - [Inshore Fishing (Scotland) Act 1984](../uk-parliament/acts/public/1984/26-inshore-fishing-scotland-act-1984.md) — 30 regulations on this topic made under it
 - [Sea Fisheries Act 1968](../uk-parliament/acts/public/1968/77-sea-fisheries-act-1968.md) — 20 regulations on this topic made under it
+- [Fisheries Act 2020](../uk-parliament/acts/public/2020/22-fisheries-act-2020/README.md) — 14 regulations on this topic made under it
 - [Conservation of Seals Act 1970](../uk-parliament/acts/public/1970/30-conservation-of-seals-act-1970.md) — 13 regulations on this topic made under it
-- [Fisheries Act 2020](../uk-parliament/acts/public/2020/22-fisheries-act-2020/README.md) — 13 regulations on this topic made under it
+- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Crown Estate Act 1961](../uk-parliament/acts/public/eliz2-9-10/55-crown-estate-act-1961.md) — 11 regulations on this topic made under it
-- [Salmon and Freshwater Fisheries (Consolidation) (Scotland) Act 2003](../scotland/acts/2003/15-salmon-and-freshwater-fisheries-consolidation-scotland-act-2003/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Fishery Limits Act 1976](../uk-parliament/acts/public/1976/86-fishery-limits-act-1976.md) — 9 regulations on this topic made under it
 
 ## Regulations
 
-609 in force.
+611 in force.
 
 **2026**
 
+- [The Conservation of Salmon (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/365-the-conservation-of-salmon-scotland-amendment-regulations-2026.md) *(as originally made)*
+- [The Razor Clams (Prohibition on Fishing and Landing) (Scotland) Revocation Order 2026](../scotland/regulations/2026/0000-0499/363-the-razor-clams-prohibition-on-fishing-and-landing-scotland-revocation-order-202.md) *(as originally made)*
 - [The Scallop (Amendment of Minimum Conservation Reference Sizes) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/120-the-scallop-amendment-of-minimum-conservation-reference-sizes-wales-regulations.md) *(as originally made)*
 - [The Sea Fish (Prohibition on Fishing) (Firth of Clyde) Revocation Order 2026](../scotland/regulations/2026/0000-0499/95-the-sea-fish-prohibition-on-fishing-firth-of-clyde-revocation-order-2026.md) *(as originally made)*
 - [The Sea Fisheries (Amendment and Transitional Provision) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1142-the-sea-fisheries-amendment-and-transitional-provision-regulations-2026.md) *(as originally made)*
 - [The Sea Fisheries (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/105-the-sea-fisheries-amendment-regulations-2026.md) *(as originally made)*
+- [The Sea Fishing (Technical Measures) (Amendment) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/362-the-sea-fishing-technical-measures-amendment-scotland-regulations-2026.md) *(as originally made)*
+- [The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/207-the-shellfish-gathering-conservation-no-2-regulations-northern-ireland-2026.md) *(as originally made)*
 - [The Shellfish Gathering (Conservation) (Revocation) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/15-the-shellfish-gathering-conservation-revocation-regulations-northern-ireland-202.md)
 
 **2025**
@@ -263,11 +267,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Order 2007](../scotland/regulations/2007/0000-0499/186-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-order-2007.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Revocation Order 2007](../scotland/regulations/2007/0000-0499/239-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-revocation-order.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Loch Creran) Order 2007](../scotland/regulations/2007/0000-0499/185-the-inshore-fishing-prohibited-methods-of-fishing-loch-creran-order-2007.md) *(as originally made)*
-- [The Prohibition of Fishing with Multiple Trawls (No. 2) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/13-the-prohibition-of-fishing-with-multiple-trawls-no-2-scotland-amendment-order-20.md) *(as originally made)*
 - [The Sea Fish (Prohibited Methods of Fishing) (Firth of Clyde) Order 2007](../scotland/regulations/2007/0000-0499/63-the-sea-fish-prohibited-methods-of-fishing-firth-of-clyde-order-2007.md) *(as originally made)*
 - [The Sea Fishing (Enforcement of Community Quota and Third Country Fishing Measures) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/127-the-sea-fishing-enforcement-of-community-quota-and-third-country-fishing-measure.md) *(as originally made)*
 - [The Sea Fishing (Prohibition on the Removal of Shark Fins) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/39-the-sea-fishing-prohibition-on-the-removal-of-shark-fins-scotland-order-2007.md)
-- [The Sea Fishing (Restriction on Days at Sea) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/40-the-sea-fishing-restriction-on-days-at-sea-scotland-order-2007.md) *(as originally made)*
 - [The Undersized Bass (Revocation) Order 2007](../uk-parliament/regulations/2007/0500-0999/857-the-undersized-bass-revocation-order-2007.md) *(changes pending)*
 - [The Undersized Bass Order 2007](../uk-parliament/regulations/2007/0500-0999/809-the-undersized-bass-order-2007.md) *(changes pending)*
 

@@ -3,14 +3,14 @@ title: The Contaminants in Food (Wales) (Amendment) Regulations 2007
 id: wsi/2007/3368
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-24'
-text_date: null
-extent: null
+text_date: '2007-12-19'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3368
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3368/pdfs/wsi_20073368_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3368/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3368/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Contaminants in Food (Wales) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-12-19. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3368
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3368 (W.297)
 
@@ -45,11 +49,11 @@ In accordance with section 48(4A) of that Act, the Welsh Ministers have had rega
 
 As required by Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00002], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
 
-## 1. Title, application and commencement
+## 1. Title, application and commencement[^c-1d78ded612ad7e1b3719260127aa4dde]
 
 The title of these Regulations is the Contaminants in Food (Wales) (Amendment) Regulations 2007, apply in relation to Wales and they come into force on 19 December 2007.
 
-## 2. Amendment of the Contaminants in Food (Wales) Regulations 2007
+## 2. Amendment of the Contaminants in Food (Wales) Regulations 2007[^c-5b082bb1d92ae1eae6343ce812a56b8b]
 
 (1) The Contaminants in Food (Wales) Regulations 2007[^f00003] are amended in accordance with paragraph (2).
 
@@ -80,6 +84,10 @@ Under authority of the Minister for Health and Social Services, one of the Welsh
     Functions so far as exercisable in relation to Wales, were transferred to the National Assembly for Wales by the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)) as read with section 40(3) of the 1999 Act. Functions of the National Assembly for Wales are now exercisable by the Welsh Ministers by virtue of paragraph 30 of Schedule 11 to the Government of Wales Act 2006 ([2006 c. 32)](https://www.legislation.gov.uk/ukpga/2006/32).
 
 [^f00002]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended by Commission Regulation [(EC) No. 575/2006](https://www.legislation.gov.uk/european/regulation/2006/0575) (OJ No. L100, 8.4.2006, p.3).
+
+[^c-1d78ded612ad7e1b3719260127aa4dde]: Commencement: Reg. 1 in force at 19.12.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/3368/regulation/1)
+
+[^c-5b082bb1d92ae1eae6343ce812a56b8b]: Commencement: Reg. 2 in force at 19.12.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/3368/regulation/1)
 
 [^f00003]: Footnote: [S.I. 2007/840](https://www.legislation.gov.uk/uksi/2007/840) W. 73
 

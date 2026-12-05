@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **INFRASTRUCTURE PLAN
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 413 regulations on this topic made under it
+- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 414 regulations on this topic made under it
 - [Infrastructure (Wales) Act 2024](../wales/acts/2024/3-infrastructure-wales-act-2024/README.md) *(changes pending)* — 14 regulations on this topic made under it
 
 ## Regulations
 
-444 in force.
+445 in force.
 
 **2026**
 
@@ -42,6 +42,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The London Luton Airport Expansion Development Consent (Correction) Order 2026](../uk-parliament/regulations/2026/0000-0499/328-the-london-luton-airport-expansion-development-consent-correction-order-2026.md) *(as originally made)*
 - [The Longfield Solar Farm (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/397-the-longfield-solar-farm-amendment-order-2026.md) *(as originally made)*
 - [The M25 Junction 10/A3 Wisley Interchange Development Consent (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1057-the-m25-junction-10-a3-wisley-interchange-development-consent-amendment-order-20.md) *(as originally made)*
+- [The Manston Airport Development Consent (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1273-the-manston-airport-development-consent-amendment-order-2026.md) *(as originally made)*
 - [The Morecambe Offshore Windfarm Generation Assets (Correction) Order 2026](../uk-parliament/regulations/2026/0500-0999/608-the-morecambe-offshore-windfarm-generation-assets-correction-order-2026.md) *(as originally made)*
 - [The Morgan Offshore Wind Project Generation Assets (Correction) Order 2026](../uk-parliament/regulations/2026/0000-0499/441-the-morgan-offshore-wind-project-generation-assets-correction-order-2026.md) *(as originally made)*
 - [The Morgan Offshore Wind Project and Morecambe Offshore Windfarm Transmission Assets Order 2026](../uk-parliament/regulations/2026/1000-1499/1254-the-morgan-offshore-wind-project-and-morecambe-offshore-windfarm-transmission-as/README.md) *(as originally made)*

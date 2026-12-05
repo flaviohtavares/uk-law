@@ -2,8 +2,8 @@
 title: The Insolvency (Northern Ireland) Order 2005, section 26
 act: The Insolvency (Northern Ireland) Order 2005
 section: '26'
-status: revised-with-pending-changes
-text_date: '2020-06-26'
+status: revised
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/2005/1455/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency (Northern Ireland) Order 2005, section 26
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2020-06-26. See https://www.legislation.gov.uk/changes/affected/nisi/2005/1455
+> Text as at 2026-10-16.
 >
 > Extent: Northern Ireland.
 

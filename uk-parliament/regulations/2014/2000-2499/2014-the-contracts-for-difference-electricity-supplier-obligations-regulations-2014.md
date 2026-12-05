@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2014-07-31'
-text_date: '2026-04-01'
+text_date: '2026-11-24'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2014/2014
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Contracts for Difference (Electricity Supplier Obligations) Regulations 2014
 
-> Text as at 2026-04-01.
+> Text as at 2026-11-24.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -104,7 +104,7 @@ These Regulations may be cited as the Contracts for Difference (Electricity Supp
 - “**Reconciliation Volume Allocation Run**” has the meaning given in the Balancing and Settlement Code (see section U of that code);
 - “**reserve payment**” means a payment an electricity supplier is required to make under regulation 11(1);
 - “reserve period” means a period beginning with the 13th working day of a quarterly obligation period and ending with the 13th working day of the subsequent quarterly obligation period;
-- “SoS funds” means any financial assistance provided by the Secretary of State to the CFD counterparty (under section 154(2)(b) of the Act) for the purposes of making CFD counterparty payments and adjusting payments due from electricity suppliers in accordance with these Regulations;[^c-0ccce372c410689fe293c33390f3b3a8]
+- “SoS funds” means any financial assistance provided by the Secretary of State to the CFD counterparty[^c-0ccce372c410689fe293c33390f3b3a8] [^c-572e7dcf299e74fe28c3f4bb47e11656]... for the purposes of making CFD counterparty payments and adjusting payments due from electricity suppliers in accordance with these Regulations;
 - “[^c-cc37776f949137d1f9967cbbde1852ed]**sustainable industry reward**” has the meaning given in regulation 2(1) of the Contracts for Difference (Allocation) Regulations 2014 as amended from time to time;
 - “**total reserve amount**” is to be construed in accordance with regulation 10;
 - “[^c-31b40f4a4b3358034e270a838aed4a40]**transport and storage provider**” means a person who holds a licence under section 7 of the Energy Act 2023.
@@ -241,7 +241,7 @@ NDS is the sum of—[^c-87877f72e1cb058f841befdf4129d096]
 - (a) the total amount of CFD counterparty payments which are not generation counterparty payments which the CFD counterparty was required to make during that period; and
 - (b) the total amount of generation counterparty payments which were made during that period but which had not been determined by the time of the final reconciliation determination in respect of the quarterly obligation period to which the payment relates;
 
-SoS repayment is the total amount of any SoS funds that the Secretary of State had specified were to be used when calculating the CFD quarterly contribution in respect of the quarterly obligation period that ended three whole quarterly obligation periods before the quarterly obligation period for which this calculation is made;[^c-71d49c52a7c1123ace532097604980b0]
+SoS repayment is the total amount of SoS funds that the CFD counterparty was required to repay during that period;[^c-2ae5ce1e47ee49895e3c2a2e7dd0a1bf]
 
 NGS is the sum of—[^c-92e7c72da79d57d5fb5935a5a2efa0fd]
 
@@ -289,10 +289,11 @@ EOS is the estimated quarterly obligation period electricity supply, estimated i
 
 #### 7. Estimated cost, income & electricity supply
 
-(1)[^c-8a3b7e7ff6b5b8f09c4c8bf7cf03c859] The estimated quarterly obligation period payment cost in respect of a quarterly obligation period (“the rate period”) is the sum of any SoS repayment and[^c-0d3ea47777644896409cef3714c4cd28] the CFD counterparty’s estimates of TGPR and NDSR in respect of that period, estimated by the CFD counterparty having regard to the matters set out in paragraph (2).
+(1)[^c-8a3b7e7ff6b5b8f09c4c8bf7cf03c859] The estimated quarterly obligation period payment cost in respect of a quarterly obligation period (“the rate period”) is the sum of the CFD counterparty’s estimates of any SoS repayment, TGPR and NDSR[^c-414bb43f1492e2b67fd40c8033ed5205] in respect of that period, estimated by the CFD counterparty having regard to the matters set out in paragraph (2).
 
 (2)[^c-1aa3e178a7f22687cd25f1542ea0d1ef] The matters referred to in paragraph (1) are—
 
+- (za)[^c-a0619f5ae183af7820374d92c5b34be2] the terms on which any SoS funds have been or are expected to be provided to the CFD counterparty;
 - (a) the strike prices which, in the opinion of the CFD counterparty, will apply to CFDs during the rate period;
 - (b) the availability payments related to the amount of low carbon electricity generation capacity availability which, in the opinion of the CFD counterparty, will apply to CFDs during the rate period;
 - (c) the CFD counterparty’s estimate of—
@@ -1478,6 +1479,8 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^c-0ccce372c410689fe293c33390f3b3a8]: Textual amendment: Words in reg. 2(1) inserted (8.7.2020) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) (Coronavirus) Regulations 2020 (S.I. 2020/709)](https://www.legislation.gov.uk/uksi/2020/709), [regs. 1](https://www.legislation.gov.uk/uksi/2020/709/regulation/1), [2(2)](https://www.legislation.gov.uk/uksi/2020/709/regulation/2/2)
 
+[^c-572e7dcf299e74fe28c3f4bb47e11656]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/2/1) omitted (24.11.2026) by virtue of [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026 (S.I. 2026/1151)](https://www.legislation.gov.uk/uksi/2026/1151), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/2026/1151/regulation/3)
+
 [^c-cc37776f949137d1f9967cbbde1852ed]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/2/1) inserted (22.7.2025) by [The Contracts for Difference (Miscellaneous Amendments) (No. 3) Regulations 2025 (S.I. 2025/903)](https://www.legislation.gov.uk/uksi/2025/903), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/903/regulation/1/2), [13](https://www.legislation.gov.uk/uksi/2025/903/regulation/13)
 
 [^c-31b40f4a4b3358034e270a838aed4a40]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/2/1) inserted (12.11.2024) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2024 (S.I. 2024/1159)](https://www.legislation.gov.uk/uksi/2024/1159), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/1159/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2024/1159/regulation/3)
@@ -1522,7 +1525,7 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^c-87877f72e1cb058f841befdf4129d096]: Textual amendment: Words in reg. 5 substituted (1.7.2017) by [The Electricity Supplier Payments (Amendment) Regulations 2017 (S.I. 2017/502)](https://www.legislation.gov.uk/uksi/2017/502), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2017/502/regulation/1/2), [6(a)](https://www.legislation.gov.uk/uksi/2017/502/regulation/6/a)
 
-[^c-71d49c52a7c1123ace532097604980b0]: Textual amendment: Words in reg. 5 inserted (8.7.2020) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) (Coronavirus) Regulations 2020 (S.I. 2020/709)](https://www.legislation.gov.uk/uksi/2020/709), [regs. 1](https://www.legislation.gov.uk/uksi/2020/709/regulation/1), [2(3)(b)](https://www.legislation.gov.uk/uksi/2020/709/regulation/2/3/b)
+[^c-2ae5ce1e47ee49895e3c2a2e7dd0a1bf]: Textual amendment: Words in [reg. 5](https://www.legislation.gov.uk/uksi/2014/2014/regulation/5) substituted (24.11.2026) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026 (S.I. 2026/1151)](https://www.legislation.gov.uk/uksi/2026/1151), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/1/1), [4](https://www.legislation.gov.uk/uksi/2026/1151/regulation/4)
 
 [^c-92e7c72da79d57d5fb5935a5a2efa0fd]: Textual amendment: Words in reg. 5 substituted (1.7.2017) by [The Electricity Supplier Payments (Amendment) Regulations 2017 (S.I. 2017/502)](https://www.legislation.gov.uk/uksi/2017/502), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2017/502/regulation/1/2), [6(b)](https://www.legislation.gov.uk/uksi/2017/502/regulation/6/b)
 
@@ -1536,9 +1539,11 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^c-8a3b7e7ff6b5b8f09c4c8bf7cf03c859]: Textual amendment: Reg. 7(1) substituted (1.4.2016) by [The Electricity Supplier Payments (Amendment) Regulations 2016 (S.I. 2016/363)](https://www.legislation.gov.uk/uksi/2016/363), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2016/363/regulation/1/3), [5(2)](https://www.legislation.gov.uk/uksi/2016/363/regulation/5/2)
 
-[^c-0d3ea47777644896409cef3714c4cd28]: Textual amendment: Words in [reg. 7(1)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/7/1) inserted (8.7.2020) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) (Coronavirus) Regulations 2020 (S.I. 2020/709)](https://www.legislation.gov.uk/uksi/2020/709), [regs. 1](https://www.legislation.gov.uk/uksi/2020/709/regulation/1), [2(4)(a)](https://www.legislation.gov.uk/uksi/2020/709/regulation/2/4/a)
+[^c-414bb43f1492e2b67fd40c8033ed5205]: Textual amendment: Words in [reg. 7(1)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/7/1) substituted (24.11.2026) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026 (S.I. 2026/1151)](https://www.legislation.gov.uk/uksi/2026/1151), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/1/1), [5(a)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/5/a)
 
 [^c-1aa3e178a7f22687cd25f1542ea0d1ef]: Textual amendment: [Reg. 7(2)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/7/2) substituted (12.11.2024) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2024 (S.I. 2024/1159)](https://www.legislation.gov.uk/uksi/2024/1159), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/1159/regulation/1/2), [5(a)](https://www.legislation.gov.uk/uksi/2024/1159/regulation/5/a)
+
+[^c-a0619f5ae183af7820374d92c5b34be2]: Textual amendment: [Reg. 7(2)(za)](https://www.legislation.gov.uk/uksi/2014/2014/regulation/7/2/za) inserted (24.11.2026) by [The Contracts for Difference (Electricity Supplier Obligations) (Amendment) Regulations 2026 (S.I. 2026/1151)](https://www.legislation.gov.uk/uksi/2026/1151), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/1/1), [5(b)](https://www.legislation.gov.uk/uksi/2026/1151/regulation/5/b)
 
 [^c-23e6fb42f0c904342c9298c4d0e9e394]: Textual amendment: Words in reg. 7(3) substituted (1.4.2016) by [The Electricity Supplier Payments (Amendment) Regulations 2016 (S.I. 2016/363)](https://www.legislation.gov.uk/uksi/2016/363), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2016/363/regulation/1/3), [5(4)(a)](https://www.legislation.gov.uk/uksi/2016/363/regulation/5/4/a)
 

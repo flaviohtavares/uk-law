@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2026-10-15'
-text_date: '2026-10-15'
+text_date: '2026-11-19'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/180
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) Order (Northern Ireland) 2026
 
-> Text as at 2026-10-15.
+> Text as at 2026-11-19.
 >
 > Extent: Northern Ireland.
 
@@ -100,7 +100,7 @@ The Department for the Economy[^f00001] makes the following order in exercise of
   - (xvi) paragraph 35, insofar is it inserts paragraph 8E into Schedule 3 to the 1995 Order;
   - (xvii) paragraph 36;
   - (xviii) paragraph 37 insofar as it relates to paragraphs 38, 39, 41, 42, 52, 56 to 58, 60, 62 and 63 of Schedule 4;
-  - (xix) paragraph 38;
+  - (xix) paragraph 38 (1) and (2)[^c-ea08e58d3d5b505dd389b7d0bbba1280];
   - (xx) paragraph 39;
   - (xxi) paragraph 41;
   - (xxii) paragraph 42;
@@ -139,7 +139,7 @@ The Department for the Economy[^f00001] makes the following order in exercise of
 
 (1) The day appointed for the coming into operation of the provisions of the Act mentioned in paragraph (2) for the purpose only of enabling the exercise of any power to make provision by regulations, rules or order made by statutory rule or to prepare and issue guidance is 16th October 2026.
 
-(2) The provisions to which paragraph (1) applies are—
+(2)[^c-2db51e4a20b74f645d7d8671489587f7] The provisions to which paragraph (1) applies are—
 
 - (a) section 7 (abolition of requirements to hold meetings: company insolvency);
 - (b) section 8 (abolition of requirements to hold meetings: individual insolvency);
@@ -167,13 +167,13 @@ The Department for the Economy[^f00001] makes the following order in exercise of
 - (x) section 61 (representation of corporations at meetings);
 - (y) section 67 (report of decisions to High Court);
 - (z) section 70 (challenge of meeting’s decision);
-  - (aa) section 78 (trustee’s vacation of office);
-  - (bb) section 79 (release of trustee);
-  - (cc) section 80 (vacancy in office of trustee);
-  - (dd) section 81 (creditors’ committee);
-  - (ee) section 117 (amendments to the Schedules to the 1995 Order) insofar as it relates to the paragraphs in Schedule 4 to the Act which are brought into operation by sub-paragraph (gg):
-  - (ff) in Schedule 1, paragraph 22 (amendments to Schedule B1 to the 1989 Order);
-  - (gg) in Schedule 4 (insolvent partnerships: amendments to Schedules in the 1995 Order).
+- (z1) section 78 (trustee’s vacation of office);
+- (z2) section 79 (release of trustee);
+- (z3) section 80 (vacancy in office of trustee);
+- (z4) section 81 (creditors’ committee);
+- (z5) section 117 (amendments to the Schedules to the 1995 Order) insofar as it relates to the paragraphs in Schedule 4 to the Act which are brought into operation by sub-paragraph (z7):
+- (z6) in Schedule 1, paragraph 22 (amendments to Schedule B1 to the 1989 Order);
+- (z7) in Schedule 4 (insolvent partnerships: amendments to Schedules in the 1995 Order).
   - (i) paragraph 1 insofar as it relates to paragraphs (6), 7(1) and (2), 8(3) and (4) and 9(4) of Schedule 4;
   - (ii) paragraph 6;
   - (iii) paragraph 7(1) insofar as it relates to paragraph 7(2);
@@ -182,7 +182,7 @@ The Department for the Economy[^f00001] makes the following order in exercise of
   - (vi) paragraph 9(4);
   - (vii) paragraph 11 insofar as it relates to paragraph 21(1) and (3) of Schedule 4;
   - (viii) paragraph 21(1) insofar as it relates to sub-paragraph (3) of that paragraph;
-  - (ix) paragraph 21(3);
+  - (xi) paragraph 21(3);
   - (x) paragraph 32 insofar as it relates to paragraph 35 of Schedule 4;
   - (xi) paragraph 35 of Schedule 4;
   - (xii) paragraph 37 insofar as it relates to paragraphs 43, 49 and 61 of Schedule 4;
@@ -204,7 +204,7 @@ The Department for the Economy[^f00001] makes the following order in exercise of
 - (b) an overseas company that has become insolvent (within the meaning of Article 9(2A) of the 2002 Order);
 - (c) a company or overseas company which has been dissolved without becoming insolvent
 
-before 16th October 2026, and in such a case paragraphs (5) and (5A) of Article 10 as they had effect immediately before 16th October 2026 shall continue to have effect.
+before 24th December 2026[^c-7b399911afbf8e148bcb5a2eab09cad1], and in such a case paragraphs (5) and (5A) of Article 10 as they had effect immediately before 24th December 2026 shall continue to have effect.
 
 (5) The amendment made by paragraph 41 of Schedule 4 to the Act to modified Article 241(3) set out in paragraph 6(3) of Schedule 4 to the 1995 Order—
 
@@ -225,7 +225,7 @@ before 16th October 2026, and in such a case the modified version of Article 9 o
 - (b) an order was made for the business of a partnership to be wound up (without the partnership being wound up as an unregistered company) or;
 - (c) a partnership entered administration
 
-before 16th October 2026, and in such a case the modified version of Article 10 of the 2002 Order in Schedule 8 to the 1995 Order, which had effect before 16th October 2026, shall continue to have effect.
+before 24th December 2026[^c-1a09fb0b8adf937f39c189a37d553a02], and in such a case paragraphs (1) to (3) and (5) and (6) in[^c-8d5ea6eb6d8b819f3c6c7bf17cd42ab4] the modified version of Article 10 of the 2002 Order in Schedule 8 to the 1995 Order, which had effect before 24th December 2026, shall continue to have effect.
 
 (8) Paragraph 87 of Schedule 4 to the Act does not apply in relation to a case in which—
 
@@ -233,7 +233,7 @@ before 16th October 2026, and in such a case the modified version of Article 10 
 - (b) an order was made for the business of a partnership to be wound up (without the partnership being wound up as an unregistered company) or;
 - (c) a partnership entered administration
 
-before 16th October 2026, and in such a case the modified version of Article 10A of the 2002 Order in Schedule 8 to the 1995 Order, which had effect before 16th October 2026 shall continue to have effect.
+before 16th October 2026, and in such a case paragraph (4) in the modified version of Article 10[^c-ee77603454cb30535de7f9c3c1231a2d] of the 2002 Order in Schedule 8 to the 1995 Order, which had effect before 16th October 2026 shall continue to have effect.
 
 (9) Paragraph 89 of Schedule 4 to the Act does not apply in relation to a case in which—
 
@@ -319,8 +319,20 @@ Article 5 contain transitional provisions.
 
 [^c-c25a283ae0a11fb84741e31013f9e811]: Commencement: Art. 2 in operation at made date
 
+[^c-ea08e58d3d5b505dd389b7d0bbba1280]: Textual amendment: Words in [art. 2(2)(w)(xix)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xix) inserted (19.11.2026 with effect from 16.10.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [2(2)](https://www.legislation.gov.uk/nisr/2026/194/article/2/2), [3](https://www.legislation.gov.uk/nisr/2026/194/article/3)
+
 [^c-5c25c4ef99112ed68eb2698e037c10b3]: Commencement: Art. 3 in operation at made date
 
 [^c-659787bcaf8693e834f4943a7905600e]: Commencement: Art. 4 in operation at made date
 
+[^c-2db51e4a20b74f645d7d8671489587f7]: Textual amendment: [Art. 4(2)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2) substituted (19.11.2026 with effect from 16.10.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule)
+
 [^c-0d64e48c65b9690a0e8462a85542f0f4]: Commencement: Art. 5 in operation at made date
+
+[^c-7b399911afbf8e148bcb5a2eab09cad1]: Textual amendment: Words in [art. 5(4)](https://www.legislation.gov.uk/nisr/2026/180/article/5/4) substituted (19.11.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [2(4)(a)](https://www.legislation.gov.uk/nisr/2026/194/article/2/4/a)
+
+[^c-1a09fb0b8adf937f39c189a37d553a02]: Textual amendment: Words in [art. 5(7)](https://www.legislation.gov.uk/nisr/2026/180/article/5/7) substituted (19.11.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [2(4)(b)](https://www.legislation.gov.uk/nisr/2026/194/article/2/4/b)
+
+[^c-8d5ea6eb6d8b819f3c6c7bf17cd42ab4]: Textual amendment: Words in [art. 5(7)](https://www.legislation.gov.uk/nisr/2026/180/article/5/7) inserted (19.11.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [2(4)(b)](https://www.legislation.gov.uk/nisr/2026/194/article/2/4/b)
+
+[^c-ee77603454cb30535de7f9c3c1231a2d]: Textual amendment: Words in [art. 5(8)](https://www.legislation.gov.uk/nisr/2026/180/article/5/8) substituted (19.11.2026 with effect from 16.10.2026) by [The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/194)](https://www.legislation.gov.uk/nisr/2026/194), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2), [2(4)(c)](https://www.legislation.gov.uk/nisr/2026/194/article/2/4/c), [3](https://www.legislation.gov.uk/nisr/2026/194/article/3)

@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **PUBLIC HEALTH**. Re
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Food and Environment Protection Act 1985](../../uk-parliament/acts/public/1985/48-food-and-environment-protection-act-1985.md) — 571 regulations on this topic made under it
+- [Food and Environment Protection Act 1985](../../uk-parliament/acts/public/1985/48-food-and-environment-protection-act-1985.md) — 570 regulations on this topic made under it
 - [Public Health (Control of Disease) Act 1984](../../uk-parliament/acts/public/1984/22-public-health-control-of-disease-act-1984/README.md) *(changes pending)* — 212 regulations on this topic made under it
 - [Coronavirus Act 2020](../../uk-parliament/acts/public/2020/7-coronavirus-act-2020/README.md) *(changes pending)* — 73 regulations on this topic made under it
 - [Caravan Sites Act 1968](../../uk-parliament/acts/public/1968/52-caravan-sites-act-1968.md) — 42 regulations on this topic made under it
@@ -32,7 +32,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1432 in force, by year:
+1431 in force, by year:
 
 | year | in force |
 |---|---|
@@ -55,7 +55,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 27 |
 | [2009](2009.md) | 12 |
 | [2008](2008.md) | 11 |
-| [2007](2007.md) | 26 |
+| [2007](2007.md) | 25 |
 | [2006](2006.md) | 32 |
 | [2005](2005.md) | 61 |
 | [2004](2004.md) | 74 |

@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 46
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '46'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/46
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 46
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 46. Amendment of the Electronic Money Regulations 2011
+## 46. Amendment of the Electronic Money Regulations 2011[^c-74a8d2089e048d477527f3ef0a7843f6]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Electronic Money Regulations 2011[^f00051] are amended as follows.
 
@@ -76,6 +80,8 @@ summary: ''
 .
 
 ## Annotations
+
+[^c-74a8d2089e048d477527f3ef0a7843f6]: Commencement: [Reg. 46](https://www.legislation.gov.uk/uksi/2026/102/regulation/46) in force at 25.2.2026 for specified purposes and at 10.12.2026 in so far as not already in force, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)[(2A)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2A)
 
 [^f00051]: Footnote: [S.I. 2011/99](https://www.legislation.gov.uk/uksi/2011/99), to which there are amendments not relevant to this instrument.
 

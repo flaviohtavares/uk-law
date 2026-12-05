@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 55
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '55'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/55
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 55
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 55. Application of the cryptoasset transitional provision
+## 55. Application of the cryptoasset transitional provision[^c-a9dcae70930a4c247a3e5a831896081a]
+
+*Extent: E+W+S+N.I.*
 
 (1) Regulation 56 applies to a person where the following conditions are satisfied—
 
@@ -59,5 +63,7 @@ summary: ''
 (9) This Chapter ceases to have effect at the end of the period of 2 years beginning with the full commencement day.
 
 ## Annotations
+
+[^c-a9dcae70930a4c247a3e5a831896081a]: Commencement: Reg. 55 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00059]: Footnote: Part 1A was inserted by section 6 of the Financial Services Act 2012.

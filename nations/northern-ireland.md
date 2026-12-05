@@ -349,7 +349,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 - [The Employment (Miscellaneous Provisions) (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/3424-the-employment-miscellaneous-provisions-northern-ireland-order-2005.md)
 - [The Firearms (Amendment) (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1966-the-firearms-amendment-northern-ireland-order-2005.md)
 - [The Higher Education (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1116-the-higher-education-northern-ireland-order-2005.md)
-- [The Insolvency (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1455-the-insolvency-northern-ireland-order-2005/README.md) *(changes pending)*
+- [The Insolvency (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1455-the-insolvency-northern-ireland-order-2005/README.md)
 - [The Law Reform (Miscellaneous Provisions) (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1452-the-law-reform-miscellaneous-provisions-northern-ireland-order-2005.md)
 - [The Local Government (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1968-the-local-government-northern-ireland-order-2005.md)
 - [The Pensions (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/255-the-pensions-northern-ireland-order-2005/README.md) *(changes pending)*
@@ -1357,11 +1357,11 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Northern Ireland Statutory Rules
 
-7291 in force, by year:
+7293 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](../northern-ireland/regulations/2026/) | 133 |
+| [2026](../northern-ireland/regulations/2026/) | 135 |
 | [2025](../northern-ireland/regulations/2025/) | 116 |
 | [2024](../northern-ireland/regulations/2024/) | 120 |
 | [2023](../northern-ireland/regulations/2023/) | 127 |

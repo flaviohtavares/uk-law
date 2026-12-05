@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 17
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '17'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 17
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 17. Interpretation: market abuse in qualifying cryptoassets and related instruments
+## 17. Interpretation: market abuse in qualifying cryptoassets and related instruments[^c-7a5e39eab3766ef2dd00451b47b06c79]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this Chapter—
 
@@ -61,9 +65,11 @@ summary: ''
   - (ii) subject to an application seeking admission to trading, or
 - (d) a relevant dealer in principal.
 
-(5) For the purposes of this Chapter, the person responsible for the offer of a related instrument is the person who is for the purposes of the market abuse regulation the offeror of that instrument.
+(5) For the purposes of this Chapter, the person responsible for the offer of a related instrument is the person who is [^c-6f3ac97ea1b8f5f54587df5704ed17f5]... the offeror of that instrument.
 
 ## Annotations
+
+[^c-7a5e39eab3766ef2dd00451b47b06c79]: Commencement: Reg. 17 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00015]: Footnote: Chapter 2B is inserted by regulation 40(5) of this instrument.
 
@@ -72,3 +78,5 @@ summary: ''
 [^f00017]: Footnote: [EUR 2014/596](https://www.legislation.gov.uk/european/regulation/2014/0596); “market abuse regulation” is defined by section 417(1) of the Financial Services and Markets Act 2000. Article 2 was amended by [S.I. 2019/310](https://www.legislation.gov.uk/uksi/2019/310) and [2021/494](https://www.legislation.gov.uk/uksi/2021/494).
 
 [^f00018]: Footnote: Article 9T is inserted by regulation 40(5) of this instrument.
+
+[^c-6f3ac97ea1b8f5f54587df5704ed17f5]: Textual amendment: Words in [reg. 17(5)](https://www.legislation.gov.uk/uksi/2026/102/regulation/17/5) omitted (19.11.2026) by virtue of [The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1219)](https://www.legislation.gov.uk/uksi/2026/1219), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1219/regulation/1/2), [4(3)](https://www.legislation.gov.uk/uksi/2026/1219/regulation/4/3)

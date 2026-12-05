@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Income and Corporation Taxes Act 1988](../../uk-parliament/acts/public/1988/1-income-and-corporation-taxes-act-1988/README.md) *(changes pending)* — 509 regulations on this topic made under it
 - [Finance Act 2004](../../uk-parliament/acts/public/2004/12-finance-act-2004/README.md) *(changes pending)* — 174 regulations on this topic made under it
-- [Income Tax (Earnings and Pensions) Act 2003](../../uk-parliament/acts/public/2003/1-income-tax-earnings-and-pensions-act-2003/README.md) *(changes pending)* — 142 regulations on this topic made under it
+- [Income Tax (Earnings and Pensions) Act 2003](../../uk-parliament/acts/public/2003/1-income-tax-earnings-and-pensions-act-2003/README.md) *(changes pending)* — 141 regulations on this topic made under it
 - [Finance Act 2006](../../uk-parliament/acts/public/2006/25-finance-act-2006/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Taxation (International and Other Provisions) Act 2010](../../uk-parliament/acts/public/2010/8-taxation-international-and-other-provisions-act-2010/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Taxation of Chargeable Gains Act 1992](../../uk-parliament/acts/public/1992/12-taxation-of-chargeable-gains-act-1992/README.md) *(changes pending)* — 77 regulations on this topic made under it
@@ -53,7 +53,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1669 in force, by year:
+1668 in force, by year:
 
 | year | in force |
 |---|---|
@@ -76,7 +76,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 45 |
 | [2009](2009.md) | 46 |
 | [2008](2008.md) | 39 |
-| [2007](2007.md) | 50 |
+| [2007](2007.md) | 49 |
 | [2006](2006.md) | 69 |
 | [2005](2005.md) | 51 |
 | [2004](2004.md) | 38 |

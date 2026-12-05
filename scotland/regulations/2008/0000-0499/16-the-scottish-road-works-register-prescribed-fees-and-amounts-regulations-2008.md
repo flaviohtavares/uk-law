@@ -3,16 +3,16 @@ title: The Scottish Road Works Register (Prescribed Fees and Amounts) Regulation
 id: ssi/2008/16
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-01-22'
-text_date: null
-extent: null
+text_date: '2008-01-22'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/16
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/16/pdfs/ssien_20080016_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/16/pdfs/ssi_20080016_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/16/made/data.pdf
-pending_changes: 4
+- http://www.legislation.gov.uk/ssi/2008/16/data.pdf
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Scottish Road Works Register (Prescribed Fees and Amounts) Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (10).** Text as at 2008-01-22. See https://www.legislation.gov.uk/changes/affected/ssi/2008/16
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2008 No. 16
 
@@ -44,11 +50,11 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 In accordance with section 163A of that Act[^f00002] they have consulted with such persons and road works authorities as they think appropriate.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-0d25eee6945ab54f1acf8a3dc80a041c]
 
 These Regulations may be cited as the Scottish Road Works Register (Prescribed Fees and Amounts) Regulations 2008 and come into force on 29th February 2008.
 
-## 2. Interpretation
+## 2. Interpretation[^c-3c842360a2acadd5116f9efa04de21b2]
 
 In these Regulations–
 
@@ -59,7 +65,7 @@ In these Regulations–
 - “**relevant undertaker**” means an undertaker who has entered a notice in the register kept by roads authorities[^f00005] prior to the establishment of the SRWR[^f00006] in the 3 year period ending on 31st December 2007; and
 - “**undertaker**” has the same meaning as in section 107(4) of the Act but excludes those persons granted permission under section 109 of the Act to execute road works.
 
-## 3. Prescribed persons and amounts
+## 3. Prescribed persons and amounts[^c-3fe2f30a52ba14688a6737175255fbc0]
 
 (1) For the purposes of section 112A(4)(b) of the Act, prescribed[^f00007] persons are–
 
@@ -76,7 +82,7 @@ In these Regulations–
 
 (4) Payments due to the Commissioner under this regulation shall be made within 90 days of receipt of the invoice from the Commissioner.
 
-## 4. Prescribed fees
+## 4. Prescribed fees[^c-779d4acb6792e50addd45767caa955be]
 
 (1) For the financial year commencing on 1st April 2008, payment to the Commissioner of the prescribed fee, calculated in accordance with paragraphs (3) and (4), by roads authorities and relevant undertakers is a condition of access to the SRWR as mentioned in section 112A(3) of the Act.
 
@@ -111,7 +117,7 @@ Edinburgh
 
 22nd January 2008
 
-## SCHEDULE 1 — PRESCRIBED AMOUNTS PAYABLE TO THE COMMISSIONER BY ROADS AUTHORITIES
+## SCHEDULE 1 — PRESCRIBED AMOUNTS PAYABLE TO THE COMMISSIONER BY ROADS AUTHORITIES[^c-3b4a0a227f840d2f14360be942757a29]
 
 Regulation 3(2)
 
@@ -158,7 +164,7 @@ Regulation 3(2)
 </tbody>
 </table>
 
-## SCHEDULE 2 — FIGURE FOR ROADS AUTHORITIES IN RELATION TO FORMULA AT REGULATION 4(3)
+## SCHEDULE 2 — FIGURE FOR ROADS AUTHORITIES IN RELATION TO FORMULA AT REGULATION 4(3)[^c-dd3e87303ab1fb978b70348284180f88]
 
 Regulation 4(3)
 
@@ -224,6 +230,10 @@ Regulations 4(3) and (4) and Schedule 2 provide formulas for the calculation of 
 
 [^f00002]: Footnote: Section 163A was inserted by section 39 of the 2005 Act.
 
+[^c-0d25eee6945ab54f1acf8a3dc80a041c]: Commencement: Reg. 1 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)
+
+[^c-3c842360a2acadd5116f9efa04de21b2]: Commencement: Reg. 2 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)
+
 [^f00003]: Footnote: [1994 c. 39](https://www.legislation.gov.uk/ukpga/1994/39).
 
 [^f00004]: Footnote: See section 164(1) of the Act for the definition of “**apparatus**” (which is expanded by section 148(2) of the Act).
@@ -232,6 +242,14 @@ Regulations 4(3) and (4) and Schedule 2 provide formulas for the calculation of 
 
 [^f00006]: Footnote: The Scottish Road Works Register to be kept in terms of section 112A(1) of the Act.
 
+[^c-3fe2f30a52ba14688a6737175255fbc0]: Commencement: Reg. 3 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)
+
 [^f00007]: Footnote: See section 163(1) of the Act for the definition of “prescribed”.
 
 [^f00008]: Footnote: The Scottish Road Works Commissioner created by section 16(1) of the 2005 Act and defined in section 112A(1) of the Act.
+
+[^c-779d4acb6792e50addd45767caa955be]: Commencement: Reg. 4 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)
+
+[^c-3b4a0a227f840d2f14360be942757a29]: Commencement: Sch. 1 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)
+
+[^c-dd3e87303ab1fb978b70348284180f88]: Commencement: Sch. 2 in force at 29.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/16/regulation/1)

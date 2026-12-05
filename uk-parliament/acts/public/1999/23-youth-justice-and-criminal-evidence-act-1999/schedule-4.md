@@ -12,7 +12,7 @@ summary: ''
 
 # Youth Justice and Criminal Evidence Act 1999, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (14).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1999/23
+> **Warning: changes not yet applied to this text (13).** Text as at 2026-10-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1999/23
 >
 > Extent: England, Wales.
 
@@ -159,9 +159,7 @@ Section 67.
 
 ### Insolvency (Northern Ireland) Order 1989 (N.I.19)
 
-**Not yet in force.**
-
-**19.** In Article 2(2) of the [^c9547921]Insolvency (Northern Ireland) Order 1989 (interpretation), in the definition of “regulations” for “Article 359(5)” substitute “ Articles 359(5) and 375(3)(b)(ii) ”.
+**19.**[^M_F_7f57ec2f-c4a1-4ac7-ab6a-b23619f4fcdc] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### Criminal Justice Act 1991 (c.53)
 
@@ -264,7 +262,7 @@ Section 67.
 
 [^c-c74b4edc8ee095fa166417aec87297e5]: Textual amendment: Sch. 4 para. 18 repealed (1.10.2009) by [The Companies Act 2006 (Consequential Amendments, Transitional Provisions and Savings) Order 2009 (S.I. 2009/1941)](https://www.legislation.gov.uk/uksi/2009/1941), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/1941/article/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2009/1941/schedule/2) (with [art. 10](https://www.legislation.gov.uk/uksi/2009/1941/article/10)) and Sch. 4 para. 18 repealed (1.10.2009) by [Companies Act 2006 (c. 46)](https://www.legislation.gov.uk/ukpga/2006/46), [s. 1300(2)](https://www.legislation.gov.uk/ukpga/2006/46/section/1300/2), [Sch. 16](https://www.legislation.gov.uk/ukpga/2006/46/schedule/16); [S.I. 2008/2860](https://www.legislation.gov.uk/uksi/2008/2860), [art. 4](https://www.legislation.gov.uk/uksi/2008/2860/article/4), [Sch. 1 Pt. 2](https://www.legislation.gov.uk/uksi/2008/2860/schedule/1/part/2) (with [arts. 7](https://www.legislation.gov.uk/uksi/2008/2860/article/7), [8](https://www.legislation.gov.uk/uksi/2008/2860/article/8), [Sch. 2](https://www.legislation.gov.uk/uksi/2008/2860/schedule/2)) (which transitional provisions in Sch. 2 are amended (1.10.2009) by [S.I. 2009/2476](https://www.legislation.gov.uk/uksi/2009/2476), arts. 1(3), 2(3)(4) and by [S.I. 2009/1802](https://www.legislation.gov.uk/uksi/2009/1802), arts. 1, 18, Sch.)
 
-[^c9547921]: Marginal citation: [S.I. 1989/2405](https://www.legislation.gov.uk/uksi/1989/2405).
+[^M_F_7f57ec2f-c4a1-4ac7-ab6a-b23619f4fcdc]: Textual amendment: Sch. 4 para. 19 omitted (16.10.2026) by virtue of [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 14(4)(a)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/14/4/a); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)(2)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/v)
 
 [^c9547931]: Textual amendment: Sch. 4 para. 20 repealed (25.8.2000) by [2000 c. 6](https://www.legislation.gov.uk/ukpga/2000/6), [ss. 165(4)](https://www.legislation.gov.uk/ukpga/2000/6/section/165/4), [168(1)](https://www.legislation.gov.uk/ukpga/2000/6/section/168/1), [Sch. 12 Pt. I](https://www.legislation.gov.uk/ukpga/2000/6/schedule/12/part/I) (with [Sch. 11 paras. 1](https://www.legislation.gov.uk/ukpga/2000/6/schedule/11/paragraph/1), [2](https://www.legislation.gov.uk/ukpga/2000/6/schedule/11/paragraph/2))
 

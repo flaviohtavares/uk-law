@@ -3,15 +3,15 @@ title: The Individual Learning Account (Scotland) Amendment Regulations 2008
 id: ssi/2008/1
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-01-08'
-text_date: null
-extent: null
+text_date: '2008-01-31'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/1
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/1/pdfs/ssien_20080001_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/1/pdfs/ssi_20080001_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/1/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/1/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Individual Learning Account (Scotland) Amendment Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2008-01-31. See https://www.legislation.gov.uk/changes/affected/ssi/2008/1
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 1
 
@@ -42,15 +46,15 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by sections 1 and 3(2) of the Education and Training (Scotland) Act 2000[^f00001] and all other powers enabling them to do so.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-2989165c97b93c4e36585e7514c2cbb6]
 
 These Regulations may be cited as the Individual Learning Account (Scotland) Amendment Regulations 2008 and shall come into force on 31st January 2008.
 
-## 2. Amendment of the Individual Learning Account (Scotland) Regulations 2004
+## 2. Amendment of the Individual Learning Account (Scotland) Regulations 2004[^c-2fd5b328a75f64af25a18be74e899b46]
 
 The Individual Learning Account (Scotland) Regulations 2004[^f00002] are amended in accordance with regulation 3.
 
-**3.** In regulation 11 (amount of grant), for paragraph (2) substitute–
+**3.**[^c-f987361993f192973479e54120278a8a] In regulation 11 (amount of grant), for paragraph (2) substitute–
 
 > (2) The Scottish Ministers may determine that the amount of grant for which a learning account holder shall be eligible in an account holder’s year may be either the same or differing amounts, such amounts to be from time to time determined by the Scottish Ministers, depending upon–
 >
@@ -80,4 +84,10 @@ Regulation 11 of the principal regulations provides that the Scottish Ministers 
 
 [^f00001]: Footnote: [2000 asp 8](https://www.legislation.gov.uk/asp/2000/8). Section 1 was amended by [S.S.I. 2000/292](https://www.legislation.gov.uk/ssi/2000/292).
 
+[^c-2989165c97b93c4e36585e7514c2cbb6]: Commencement: Reg. 1 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)
+
+[^c-2fd5b328a75f64af25a18be74e899b46]: Commencement: Reg. 2 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)
+
 [^f00002]: Footnote: [S.S.I. 2004/83](https://www.legislation.gov.uk/ssi/2004/83) as amended by [S.S.I. 2004/270](https://www.legislation.gov.uk/ssi/2004/270) and [469](https://www.legislation.gov.uk/ssi/2004/469) and [2007/164](https://www.legislation.gov.uk/ssi/2007/164).
+
+[^c-f987361993f192973479e54120278a8a]: Commencement: Reg. 3 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)

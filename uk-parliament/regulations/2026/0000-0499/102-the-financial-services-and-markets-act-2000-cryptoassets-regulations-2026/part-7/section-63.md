@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 63
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '63'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 63
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 63. Public censure
+## 63. Public censure[^c-0033d5546be519c1cce52980a7248736]
+
+*Extent: E+W+S+N.I.*
 
 (1) Where the FCA consider that—
 
@@ -40,5 +44,7 @@ summary: ''
 (8) Part 9 of the Act (hearings and appeals) applies to a reference to the Tribunal under paragraph (7) as it applies to a reference under the Act.
 
 ## Annotations
+
+[^c-0033d5546be519c1cce52980a7248736]: Commencement: Reg. 63 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00064]: Footnote: Section 393 was amended by Schedule 9 to the Financial Services Act 2012.

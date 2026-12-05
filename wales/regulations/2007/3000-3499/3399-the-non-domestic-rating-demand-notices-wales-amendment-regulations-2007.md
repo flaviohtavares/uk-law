@@ -3,15 +3,15 @@ title: The Non-Domestic Rating (Demand Notices) (Wales) (Amendment) Regulations 
 id: wsi/2007/3399
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-12-01'
-text_date: null
-extent: null
+text_date: '2007-12-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3399
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3399/pdfs/wsi_20073399_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3399/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/wsi/2007/3399/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # The Non-Domestic Rating (Demand Notices) (Wales) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-12-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3399
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 3399 (W.303)
 
@@ -41,13 +47,13 @@ Coming into force
 
 The Welsh Ministers make the following Regulations in exercise of the powers conferred on the Secretary of State by sections 62, 143(3) and (4A) and 146(6) of, and paragraphs 1 and 2(2) of Schedule 9 to, the Local Government Finance Act 1988[^f00001] and section 26(3) of the Welsh Language Act 1993[^f00002] and now vested in the Welsh Ministers[^f00003].
 
-## 1. Title, application and commencement
+## 1. Title, application and commencement[^c-8fba7392a455ca159708c9be0ee0f191]
 
 (1) The title of these Regulations is the Non-Domestic Rating (Demand Notices) (Wales) (Amendment) Regulations 2007 and they come into force on 15 January 2008.
 
 (2) These Regulations apply in relation to Wales.
 
-## 2. Amendments to the Non-Domestic Rating (Demand Notices) (Wales) Regulations 1993
+## 2. Amendments to the Non-Domestic Rating (Demand Notices) (Wales) Regulations 1993[^c-f6fee08cc7dd222c9709dd24cf8f4934]
 
 (1) The Non-Domestic Rating (Demand Notices) (Wales) Regulations 1993[^f00004] are amended as follows.
 
@@ -168,5 +174,9 @@ These Regulations only apply in relation to rates payable after 31 March 2008.
 [^f00002]: Footnote: [1993 c. 38](https://www.legislation.gov.uk/ukpga/1993/38).
 
 [^f00003]: Footnote: The powers of the Secretary of State were transferred, in relation to Wales, to the National Assembly for Wales by the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)), *see* the reference to the Local Government Finance Act 1988 in Schedule 1. The functions of the National Assembly for Wales were transferred to the Welsh Ministers under section 162 of, and paragraph 30 of Schedule 11 to, the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32).
+
+[^c-8fba7392a455ca159708c9be0ee0f191]: Commencement: Reg. 1 in force at 15.1.2008, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3399/regulation/1/1)
+
+[^c-f6fee08cc7dd222c9709dd24cf8f4934]: Commencement: Reg. 2 in force at 15.1.2008, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3399/regulation/1/1)
 
 [^f00004]: Footnote: [S.I. 1993/252](https://www.legislation.gov.uk/uksi/1993/252), amended by [S.I. 1995/284](https://www.legislation.gov.uk/uksi/1995/284), [1996/311](https://www.legislation.gov.uk/uksi/1996/311), [1996/1880](https://www.legislation.gov.uk/uksi/1996/1880), [1997/356](https://www.legislation.gov.uk/uksi/1997/356), [1998/155](https://www.legislation.gov.uk/uksi/1998/155), [2000/793 (W.30)](https://www.legislation.gov.uk/wsi/2000/793), [2003/414 (W.59)](https://www.legislation.gov.uk/wsi/2003/414), [2005/256 (W.22)](https://www.legislation.gov.uk/wsi/2005/256) and [2006/3392 (W.311)](https://www.legislation.gov.uk/wsi/2006/3392).

@@ -3,7 +3,7 @@ title: Corporate Insolvency and Governance Act 2020, section 33
 act: Corporate Insolvency and Governance Act 2020
 section: '33'
 status: revised-with-pending-changes
-text_date: '2022-02-14'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/12/section/33
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Corporate Insolvency and Governance Act 2020, section 33
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2022-02-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
 >
 > Extent: Northern Ireland.
 

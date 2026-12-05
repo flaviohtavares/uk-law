@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 3
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 3. Interpretation: qualifying cryptoasset public offers and admissions to trading
+## 3. Interpretation: qualifying cryptoasset public offers and admissions to trading[^c-374097d6b5e9a9b35f7d8413224dc337]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this Chapter and Schedule 2 (compensation: exemptions)—
 
@@ -46,5 +50,7 @@ summary: ''
   - (ii) where, of their own motion, a relevant authorised operator admits a qualifying cryptoasset to trading on a qualifying cryptoasset trading platform operated by them, that relevant authorised operator.
 
 ## Annotations
+
+[^c-374097d6b5e9a9b35f7d8413224dc337]: Commencement: Reg. 3 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00011]: Footnote: Article 9S is inserted by regulation 40(5) of this instrument.

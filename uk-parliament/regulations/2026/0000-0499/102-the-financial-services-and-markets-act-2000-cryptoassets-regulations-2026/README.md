@@ -3,15 +3,15 @@ title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 20
 id: uksi/2026/102
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-02-04'
-text_date: null
-extent: null
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/102/pdfs/uksiem_20260102_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/102/pdfs/uksi_20260102_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/102/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2026/102/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 102
 
@@ -44,14 +48,22 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 ### Part 1 — General
 
+*Extent: E+W+S+N.I.*
+
 - [Section 1 — Citation, commencement and extent](part-1/section-1.md)
 - [Section 2 — Interpretation: general](part-1/section-2.md)
 
 ### Part 2 — Markets in cryptoassets: designated activities
 
+*Extent: E+W+S+N.I.*
+
 #### Chapter 1 — Qualifying cryptoasset public offers and admissions to trading
 
+*Extent: E+W+S+N.I.*
+
 ##### Interpretation
+
+*Extent: E+W+S+N.I.*
 
 - [Section 3 — Interpretation: qualifying cryptoasset public offers and admissions to trading](part-2/section-3.md)
 - [Section 4 — “Issuing qualifying stablecoin” and the “issuer” of that qualifying stablecoin](part-2/section-4.md)
@@ -60,22 +72,32 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 ##### Designated activities: qualifying cryptoasset public offers and admissions to trading
 
+*Extent: E+W+S+N.I.*
+
 - [Section 7 — Designated activities: public offers of qualifying cryptoassets](part-2/section-7.md)
 - [Section 8 — Designated activities: admissions to trading on a qualifying cryptoasset trading platform](part-2/section-8.md)
 
 ##### Designated activity rules: qualifying cryptoasset public offers and admissions to trading
 
+*Extent: E+W+S+N.I.*
+
 - [Section 9 — Designated activity rules: qualifying cryptoasset public offers and admissions to trading](part-2/section-9.md)
 
 ##### Prohibition of public offers of qualifying cryptoassets
+
+*Extent: E+W+S+N.I.*
 
 - [Section 10 — Prohibition of public offers of qualifying cryptoassets](part-2/section-10.md)
 
 ##### Disclosure of information
 
+*Extent: E+W+S+N.I.*
+
 - [Section 11 — Disclosure of information](part-2/section-11.md)
 
 ##### Qualifying cryptoasset disclosure document and supplementary disclosure document
+
+*Extent: E+W+S+N.I.*
 
 - [Section 12 — Responsibility for disclosure documents](part-2/section-12.md)
 - [Section 13 — General requirements to be met by a qualifying cryptoasset disclosure document or supplementary disclosure document](part-2/section-13.md)
@@ -85,7 +107,11 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 #### Chapter 2 — Market abuse in qualifying cryptoassets and related instruments
 
+*Extent: E+W+S+N.I.*
+
 ##### Interpretation: market abuse in qualifying cryptoassets and related instruments
+
+*Extent: E+W+S+N.I.*
 
 - [Section 17 — Interpretation: market abuse in qualifying cryptoassets and related instruments](part-2/section-17.md)
 - [Section 18 — Inside information](part-2/section-18.md)
@@ -93,18 +119,26 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 ##### Designated activities: use and disclosure of inside information and market manipulation
 
+*Extent: E+W+S+N.I.*
+
 - [Section 20 — Designated activities: use and disclosure of inside information and market manipulation](part-2/section-20.md)
 
 ##### FCA powers: designated activity rules
+
+*Extent: E+W+S+N.I.*
 
 - [Section 21 — Designated activity rules: market abuse in qualifying cryptoassets and related instruments](part-2/section-21.md)
 
 ##### Prohibited use of inside information (insider dealing)
 
+*Extent: E+W+S+N.I.*
+
 - [Section 22 — Prohibited use of inside information (insider dealing)](part-2/section-22.md)
 - [Section 23 — Exclusions: insider dealing](part-2/section-23.md)
 
 ##### Unlawful disclosure of inside information
+
+*Extent: E+W+S+N.I.*
 
 - [Section 24 — Prohibition on the disclosure of inside information](part-2/section-24.md)
 - [Section 25 — Exclusions: prohibition on the disclosure of inside information](part-2/section-25.md)
@@ -113,58 +147,86 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 ##### Market manipulation
 
+*Extent: E+W+S+N.I.*
+
 - [Section 28 — Prohibition of market manipulation](part-2/section-28.md)
 - [Section 29 — Exclusions: market manipulation](part-2/section-29.md)
 
 ##### Systems and procedures to prevent, detect and disrupt market abuse of relevant qualifying cryptoassets and related instruments
 
+*Extent: E+W+S+N.I.*
+
 - [Section 30 — Systems and procedures for trading relevant qualifying cryptoassets and related instruments](part-2/section-30.md)
 
 ##### Insider lists for relevant qualifying cryptoassets and related instruments
 
+*Extent: E+W+S+N.I.*
+
 - [Section 31 — Insider lists for relevant qualifying cryptoassets and related instruments](part-2/section-31.md)
 
 ##### Information sharing
+
+*Extent: E+W+S+N.I.*
 
 - [Section 32 — Cases in which sharing of information authorised or required](part-2/section-32.md)
 - [Section 33 — Protected disclosures](part-2/section-33.md)
 
 ##### Legitimate cryptoasset market practice
 
+*Extent: E+W+S+N.I.*
+
 - [Section 34 — Legitimate cryptoasset market practice](part-2/section-34.md)
 
 #### Chapter 3 — General provisions relating to cryptoasset designated activities
 
+*Extent: E+W+S+N.I.*
+
 ##### Reporting of infringements
+
+*Extent: E+W+S+N.I.*
 
 - [Section 35 — Reporting of infringements](part-2/section-35.md)
 
 ##### Rule-making powers of the FCA
 
+*Extent: E+W+S+N.I.*
+
 - [Section 36 — Disapplication or modification of rules](part-2/section-36.md)
 
 ##### Power of the FCA to give directions
 
+*Extent: E+W+S+N.I.*
+
 - [Section 37 — Power of the FCA to give directions](part-2/section-37.md)
 
 ##### Designated activity enforcement by the FCA: cryptoasset designated activities
+
+*Extent: E+W+S+N.I.*
 
 - [Section 38 — FCA’s power to require information from persons not subject to a requirement imposed by virtue of any other provision of this Part: cryptoasset designated activities](part-2/section-38.md)
 - [Section 39 — Liability for contravention of a prohibition in regulation 22, 24 or 28](part-2/section-39.md)
 
 ### Part 3 — Amendment of the Regulated Activities Order
 
+*Extent: E+W+S+N.I.*
+
 - [Section 40 — Amendment of the Regulated Activities Order](part-3/section-40.md)
 
 ### Part 4 — Amendment of the Act
+
+*Extent: E+W+S+N.I.*
 
 - [Section 41 — Amendment of the Act](part-4/section-41.md)
 
 ### Part 5 — Amendment of the Financial Promotion Order
 
+*Extent: E+W+S+N.I.*
+
 - [Section 42 — Amendment of the Financial Promotion Order](part-5/section-42.md)
 
 ### Part 6 — Consequential amendment of other secondary legislation
+
+*Extent: E+W+S+N.I.*
 
 - [Section 43 — Amendment of the Financial Services and Markets Act 2000 (Collective Investment Schemes) Order 2001](part-6/section-43.md)
 - [Section 44 — Amendment of the Financial Services and Markets Act 2000 (Carrying on Regulated Activities by Way of Business) Order 2001](part-6/section-44.md)
@@ -177,17 +239,25 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 ### Part 7 — Savings and transitional provision
 
+*Extent: E+W+S+N.I.*
+
 #### Chapter 1 — Interpretation and relevant application period
+
+*Extent: E+W+S+N.I.*
 
 - [Section 51 — Interpretation](part-7/section-51.md)
 - [Section 52 — Relevant application period](part-7/section-52.md)
 
 #### Chapter 2 — Cryptoasset saving provision
 
+*Extent: E+W+S+N.I.*
+
 - [Section 53 — Saving provision for decisions not fully determined](part-7/section-53.md)
 - [Section 54 — Notification by a person to whom regulation 53 applies](part-7/section-54.md)
 
 #### Chapter 3 — Cryptoasset transitional provision
+
+*Extent: E+W+S+N.I.*
 
 - [Section 55 — Application of the cryptoasset transitional provision](part-7/section-55.md)
 - [Section 56 — Temporary exemption relating to pre-existing contracts](part-7/section-56.md)
@@ -201,16 +271,24 @@ In accordance with sections 71S(2) and 429(2A) and (3) of, and paragraph 26(2)(a
 
 #### Chapter 4 — Consultation relating to rules and guidance by the FCA
 
+*Extent: E+W+S+N.I.*
+
 - [Section 64 — Consultation relating to rules and guidance by the FCA](part-7/section-64.md)
 
 ### Part 8 — Review
 
+*Extent: E+W+S+N.I.*
+
 - [Section 65 — Review](part-8/section-65.md)
+
+*Extent: E+W+S+N.I.*
 
 Schedules
 
 - [Schedule 1](schedule-1.md)
 - [Schedule 2](schedule-2.md)
+
+*Extent: E+W+S+N.I.*
 
 Stephen Morgan
 
@@ -219,6 +297,8 @@ Christian Wakeford
 Two of the Lords Commissioners of His Majesty's Treasury
 
 4th February 2026
+
+*Extent: E+W+S+N.I.*
 
 Explanatory Note
 

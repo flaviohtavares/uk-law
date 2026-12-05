@@ -3,7 +3,7 @@ title: Corporate Insolvency and Governance Act 2020, section 9
 act: Corporate Insolvency and Governance Act 2020
 section: '9'
 status: revised-with-pending-changes
-text_date: '2022-02-14'
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/12/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Corporate Insolvency and Governance Act 2020, section 9
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2022-02-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -70,4 +70,8 @@ summary: ''
 >
 > (9) This paragraph expires at the end of June 2021 unless the power conferred by it is exercised before then.
 
-(6) In Article 2(2), in the definition of “regulations”, after the words “and paragraph 16 of Schedule A1” (which are repealed by paragraph 3(b) of Schedule 7 to this Act) insert “ and paragraph 61A of Schedule B1 ”.
+(6)[^c-396a770913c402a0baba3c3d410c3d6f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+## Annotations
+
+[^c-396a770913c402a0baba3c3d410c3d6f]: Textual amendment: [S. 9(6)](https://www.legislation.gov.uk/ukpga/2020/12/section/9/6) omitted (N.I.) (16.10.2026) by virtue of [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 14(4)(b)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/14/4/b); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/v)

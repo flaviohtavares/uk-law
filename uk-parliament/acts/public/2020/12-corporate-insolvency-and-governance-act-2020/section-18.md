@@ -3,7 +3,7 @@ title: Corporate Insolvency and Governance Act 2020, section 18
 act: Corporate Insolvency and Governance Act 2020
 section: '18'
 status: revised-with-pending-changes
-text_date: '2022-02-14'
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/12/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Corporate Insolvency and Governance Act 2020, section 18
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2022-02-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -103,7 +103,7 @@ summary: ''
 >
 > (7) Regulations may not be made under this Article unless a draft of the regulations has been laid before, and approved by a resolution of, the Assembly.
 
-(2) In the Insolvency (Northern Ireland) Order 1989, in Article 2(2), in the definition of “regulations”, before “Article 359(2)” insert “ Article 197C and ”.
+(2)[^c-14fdb6abadfd1f87541ab902c3c09a4b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (3) Schedule 13—
 
@@ -111,3 +111,7 @@ summary: ''
 - (b) contains consequential amendments.
 
 (4) The amendments made by this section and Schedule 13 have effect in relation to a company which becomes subject to a relevant insolvency procedure on or after the day on which this section comes into force (but in respect of contracts entered into before, as well as those entered into on or after, that day).
+
+## Annotations
+
+[^c-14fdb6abadfd1f87541ab902c3c09a4b]: Textual amendment: [S. 18(2)](https://www.legislation.gov.uk/ukpga/2020/12/section/18/2) omitted (N.I.) (16.10.2026) by virtue of [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 14(4)(b)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/14/4/b); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/v)

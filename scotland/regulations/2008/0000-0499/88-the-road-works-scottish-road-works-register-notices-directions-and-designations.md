@@ -3,15 +3,15 @@ title: The Road Works (Scottish Road Works Register, Notices, Directions and Des
 id: ssi/2008/88
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-03-05'
-text_date: null
-extent: null
+text_date: '2008-04-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/88
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/88/pdfs/ssien_20080088_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/88/pdfs/ssi_20080088_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/88/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/88/data.pdf
 pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Road Works (Scottish Road Works Register, Notices, Directions and Designations) (Scotland) Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2008-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2008/88
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 88
 
@@ -50,11 +54,11 @@ In accordance with section 163A of that Act[^f00002] they have consulted with su
 
 as they think appropriate.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-bf99300a2539a182c767367a14acdfb9]
 
 These Regulations may be cited as the Road Works (Scottish Road Works Register, Notices, Directions and Designations) (Scotland) Regulations 2008 and come into force on 1st April 2008.
 
-## 2. Interpretation
+## 2. Interpretation[^c-46ba210992a20dda82dedcb140bee1c5]
 
 (1) In these Regulations–
 
@@ -106,7 +110,7 @@ These Regulations may be cited as the Road Works (Scottish Road Works Register, 
 
 operate as references to those documents as revised or re issued from time to time.
 
-## 3. The Scottish Road Works Register
+## 3. The Scottish Road Works Register[^c-6b435ee15be941785b7b470f1696f0fe]
 
 (1) For the purposes of section 112A(2) (the Scottish Road Works Register), the SRWR[^f00008] shall be kept in such form and manner so as to enable the information referred to in paragraphs (2) to (7) relating to a particular road to be traced and shall be indexed and be in a form which complies with the system of street referencing specified in Part I of the publication issued by the British Standards Institution on 15th June 1993 entitled “Spatial data – sets for geographic referencing” under reference No. BS 7666.
 
@@ -164,7 +168,7 @@ operate as references to those documents as revised or re issued from time to ti
 
 (8) For the purposes of section 112B(8), information to be entered in the SRWR under section 112B shall be entered in a form and manner consistent with paragraph 3(1).
 
-## 4. Prescribed notice
+## 4. Prescribed notice[^c-a76ec3303e5c0f1f71fb4cf5130459fb]
 
 (1) Subject to paragraphs (2) and (3), any notice for the purposes of sections 113 (advance notice of certain works), 114 (notice of starting date of works) and 116 (notice of emergency works) shall contain the following information–
 
@@ -186,7 +190,7 @@ operate as references to those documents as revised or re issued from time to ti
 
 (4) Any notice required or authorised to be given for the purposes of any provision of Part 4 of the Act, other than section 154A[^f00010] and Schedule 6B[^f00011] to the Act (which both relate to fixed penalties for certain offences under Part 4), shall be in writing (which may be in the form of an electronic communication where that may be used to serve a notice pursuant to regulation 5), and shall refer to the provision of the Act pursuant to which it is given and may be in any form.
 
-## 5. Prescribed manner of service of notices
+## 5. Prescribed manner of service of notices[^c-0e2e61b72e0dc168436f2cbbd184915e]
 
 (1) Subject to paragraphs (2) and (4), where under the Act or these Regulations an undertaker is under an obligation to give notice within a specified period of works beginning, such notice, at the option of the person giving it, shall be given by–
 
@@ -231,7 +235,7 @@ and for this purpose “legible in all material respects” means that the infor
 
 (10) In this regulation “address”, in relation to an electronic communication, means any number or address used for the purposes of such communication.
 
-## 6. Advance notice of works
+## 6. Advance notice of works[^c-17ac2e3fddcfbe9dfe14cc1e6e5d192f]
 
 For the purposes of section 113, an undertaker, in addition to giving notice in accordance with regulation 7, shall, for each of the categories of work specified in column (1) of the table below, give a period of advance notice in relation to that category not less than that shown in column (2) of that table.
 
@@ -249,7 +253,7 @@ For the purposes of section 113, an undertaker, in addition to giving notice in 
 </tbody>
 </table>
 
-## 7. Notice of starting date of works
+## 7. Notice of starting date of works[^c-360bdf4477751b469b339446e6c4a7fc]
 
 (1) Subject to regulation 5(2) and to paragraphs (4) and (5), for the purposes of section 114, an undertaker proposing to execute road works in a traffic sensitive road shall, for each of the categories of work specified in column (1) of the table below, give a period of notice in relation to that category not less than that shown in column (2) of that table[^f00012].
 
@@ -307,7 +311,7 @@ then for each of the periods of notice shown in column (2) of the table in parag
 
 (8) For the purposes of section 114(7) the period at the end of which a notice shall cease to have effect in relation to any road works to which it relates shall be the same as the period of notice specified for that category of works in the appropriate table in paragraph (1) or paragraph (2) as the case may be.
 
-## 8. Procedure for giving directions
+## 8. Procedure for giving directions[^c-4774d0b2be83138250dd0042c01cd949]
 
 (1) Every direction under section 115(1), section 115(1A) (power to give directions as to timing of works) and section 115A(1) (power to give directions as to placing of apparatus) shall be given by the road works authority serving upon the undertaker a copy of the notice relating to the works given by the undertaker for the purposes of section 113, 114 or 116, as the case may be, and the notice shall be endorsed with the terms of the direction.
 
@@ -322,7 +326,7 @@ then for each of the periods of notice shown in column (2) of the table in parag
 - (c) later than 1 day after receipt where the period of notice is 3 days; and
 - (d) later than 3 days after receipt where the period of notice is 7 days pursuant to section 114.
 
-## 9. Substantial works
+## 9. Substantial works[^c-e2b516ba19541333219a4e4c046ca2e7]
 
 (1) For the purposes of section 117(1), substantial works means works for road purposes which comprise a reconstruction, widening, alteration in the level, resurfacing or specialist non skid surface dressing of the part of the road concerned and–
 
@@ -347,7 +351,7 @@ then for each of the periods of notice shown in column (2) of the table in parag
   - (v) pole testing; and
   - (vi) works of a similar nature.
 
-## 10. Designation of protected roads
+## 10. Designation of protected roads[^c-0ff587cdf556529a2fbc582f162d27a4]
 
 (1) A road works authority shall not designate a road as a protected road pursuant to section 120 (protected roads) unless–
 
@@ -364,7 +368,7 @@ then for each of the periods of notice shown in column (2) of the table in parag
 - (c) details of the road which is the subject of designation in sufficient detail to enable it to be identified; and
 - (d) particulars of all consents to the placing of apparatus in the road.
 
-## 11. Designation of roads with special engineering difficulties
+## 11. Designation of roads with special engineering difficulties[^c-f94cbc9e4e7468c00e676b6c5edb6857]
 
 (1) The criteria for designating a road as having special engineering difficulties pursuant to section 122 (roads with special engineering difficulties) are–
 
@@ -382,7 +386,7 @@ then for each of the periods of notice shown in column (2) of the table in parag
 - (e) the features which justify the designation; and
 - (f) particulars of the authority or undertaker with an interest in the road.
 
-## 12. Designation of roads as traffic-sensitive
+## 12. Designation of roads as traffic-sensitive[^c-6eb8bab8610280cb54ba6f4eed7b8095]
 
 (1) In any case where a road works authority have not by agreement with a majority of statutory undertakers having apparatus in the road, or a reasonable likelihood of having apparatus in the road, designated the road as a traffic sensitive road, the road works authority shall not designate the road as a traffic sensitive road unless one or more of the following criteria apply–
 
@@ -425,22 +429,22 @@ then for each of the periods of notice shown in column (2) of the table in parag
 - “major arm” of a critical gyratory or roundabout system means an arm which is used by no less than 20 per cent of the vehicles using that system and “minor arm” of such a system shall be construed accordingly; and
 - “peak hour” means between 7.30 am and 9.30 am and between 3.30 pm and 7.00 pm on the relevant day.
 
-## 13. Prescribed information for a notice of completion of reinstatement
+## 13. Prescribed information for a notice of completion of reinstatement[^c-0dc69a113add82d1043d56cb147d7a72]
 
 A notice given by an undertaker for the purposes of section 129(3) or (4) (duty of undertaker to reinstate) shall contain information on–
 
 - (a) when the reinstatement in question was completed; and
 - (b) the number of units of inspection which have arisen in relation to the works to which the reinstatement relates.
 
-## 14. Prescribed minimum periods for notices requiring remedial works
+## 14. Prescribed minimum periods for notices requiring remedial works[^c-ff0743c32196c054f1a73c1faff37abf]
 
 For the purposes of sections 131(3) (powers of road works authority in relation to reinstatement) and 149(2) (provisions as to reinstatement of sewers, drains or tunnels), the prescribed period is 7 days for all descriptions of remedial works unless the defect is considered by the road works authority or responsible authority, as the case may be, to be hazardous to the travelling public in which case the prescribed period is 24 hours.
 
-## 15. Exemptions
+## 15. Exemptions[^c-ec58790054853cfc44b1f121122a6f1c]
 
 Road managers are exempted from the provisions of sections 112B(1), (2) and (3) (duty to enter certain information in the Scottish Road Works Register), 117(2) (restriction on works following substantial works carried out for road purposes) and 118(2A) and (2B) (general duty of road works authority to co-ordinate works).
 
-## 16. Revocations
+## 16. Revocations[^c-f6c98ae47a1919998b0d9e633004f61d]
 
 The following Regulations are revoked–
 
@@ -458,7 +462,7 @@ Edinburgh
 
 5th March 2008
 
-## SCHEDULE 1 — INFORMATION TO BE ENTERED IN THE SRWR FOR THE PURPOSES OF SECTION 112B(7)
+## SCHEDULE 1 — INFORMATION TO BE ENTERED IN THE SRWR FOR THE PURPOSES OF SECTION 112B(7)[^c-4c55b781c0a6ecdf99086efb2e1d323f]
 
 Regulation 3(7)
 
@@ -490,49 +494,49 @@ Regulations 10(2), 11(2) and 12(3)
 
 ### PART I — Designations of protected roads
 
-**1.** Before making a designation of a protected road the road works authority shall publish a notice of their intention to make the designation specifying a time, not less than one month, within which objections may be made, in one or more newspapers circulating in the locality in which the road to which the proposed designation relates is situated.
+**1.**[^c-8aae89695dc1cdf45e252eb70cb310ac] Before making a designation of a protected road the road works authority shall publish a notice of their intention to make the designation specifying a time, not less than one month, within which objections may be made, in one or more newspapers circulating in the locality in which the road to which the proposed designation relates is situated.
 
-**2.** The road works authority shall not later than the date on which the publication required by paragraph 1 is made serve a copy of that notice on–
+**2.**[^c-818cd3627871fe3195f9576d3862f7cd] The road works authority shall not later than the date on which the publication required by paragraph 1 is made serve a copy of that notice on–
 
 - (a) every undertaker which the authority know to have apparatus in any road to which the proposed designation refers or which has given notice under section 113 of their intention to execute road works in the road;
 - (b) every local authority (other than the road works authority) in whose area any road to which the proposed designation relates is situated;
 - (c) the owners or reputed owners, and the occupiers or reputed occupiers of any land which is adjacent to the road; and
 - (d) any person who has requested the road works authority in writing to be given notice of a proposed designation.
 
-**3.** If within the specified period no objection is received by the road works authority, or if all objections have been withdrawn, that authority may make the designation.
+**3.**[^c-b1b81598f313da290cb52dd9543ca316] If within the specified period no objection is received by the road works authority, or if all objections have been withdrawn, that authority may make the designation.
 
-**4.** If within that period an objection is received by the road works authority from any person on whom a copy of a notice is required to be served under paragraph 2 or from any other person appearing to the road works authority to be affected by the proposed designation and the objection is not withdrawn the road works authority shall before making the designation cause a local inquiry to be held.
+**4.**[^c-6c20bfe4ac25904f0e58e74a7570361a] If within that period an objection is received by the road works authority from any person on whom a copy of a notice is required to be served under paragraph 2 or from any other person appearing to the road works authority to be affected by the proposed designation and the objection is not withdrawn the road works authority shall before making the designation cause a local inquiry to be held.
 
-**5.** Where a local inquiry has been held the road works authority shall consider the objections and the report of the person who held the inquiry and may make the designation, with or without modifications, or may decide not to make the designation, as they think fit.
+**5.**[^c-253fd894c26167a51301d2046016c9de] Where a local inquiry has been held the road works authority shall consider the objections and the report of the person who held the inquiry and may make the designation, with or without modifications, or may decide not to make the designation, as they think fit.
 
 ### PART II — Designation of roads with special engineering difficulties and traffic sensitive roads
 
-**6.** Before making a designation of a road either as a road with special engineering difficulties or as a traffic sensitive road the road works authority shall give notice of its proposal specifying a time, not less than one month, within which objections may be made, to–
+**6.**[^c-417fffb77269e15fb9900778d4e04e42] Before making a designation of a road either as a road with special engineering difficulties or as a traffic sensitive road the road works authority shall give notice of its proposal specifying a time, not less than one month, within which objections may be made, to–
 
 - (a) every undertaker which the authority know to have apparatus in any road to which the proposed designation refers or which has given notice under section 113 of their intention to execute road works in the road;
 - (b) every local authority (other than the road works authority) in whose area any road to which the proposed designation relates is situated; and
 - (c) any person who has requested the road works authority in writing to be given notice of a proposed designation.
 
-**7.** If within the specified period no objection is received by the road works authority, or if all objections have been withdrawn, that authority may make the designation.
+**7.**[^c-063b840caab397526b387ccad6bda713] If within the specified period no objection is received by the road works authority, or if all objections have been withdrawn, that authority may make the designation.
 
-**8.** If within that period an objection is received by the road works authority from any person on whom notice is required to be served under paragraph 6 or from any other person appearing to the road works authority to be affected by the proposed designation and the objection is not withdrawn the road works authority shall before making the designation consider the objection and may make the designation, with or without modifications, or may decide not to make the designation, as they think fit.
+**8.**[^c-55b057a1a36044c3d4ae3ad4fac02e92] If within that period an objection is received by the road works authority from any person on whom notice is required to be served under paragraph 6 or from any other person appearing to the road works authority to be affected by the proposed designation and the objection is not withdrawn the road works authority shall before making the designation consider the objection and may make the designation, with or without modifications, or may decide not to make the designation, as they think fit.
 
 ### PART III — Withdrawal of designations
 
-**9.** A road works authority may at any time withdraw–
+**9.**[^c-659cc398162eb99a26dcd4aaca575faa] A road works authority may at any time withdraw–
 
 - (a) the designation of a road as a protected road; and
 - (b) the designation of a road as traffic sensitive.
 
-**10.** Subject to the provisions of paragraph 11, a road works authority may at any time withdraw the designation of a road as a road with special engineering difficulties.
+**10.**[^c-5731801baf4da56ba50c1c63581bafd4] Subject to the provisions of paragraph 11, a road works authority may at any time withdraw the designation of a road as a road with special engineering difficulties.
 
-**11.** No withdrawal as mentioned in paragraph 10 shall occur without prior consultation with the transport authority or undertaker at whose request the designation was made, or without the consent of the Scottish Ministers where the designation was made in pursuance of a direction by them.
+**11.**[^c-92f9952ee3c7720af4718aa40d4cee2a] No withdrawal as mentioned in paragraph 10 shall occur without prior consultation with the transport authority or undertaker at whose request the designation was made, or without the consent of the Scottish Ministers where the designation was made in pursuance of a direction by them.
 
-**12.** If a road works authority withdraws a designation of a road as a protected road they shall publish a notice in one or more newspapers circulating in the locality in which the road to which the withdrawn designation related.
+**12.**[^c-2ea52d082872e26a200e70fa30e3b8bd] If a road works authority withdraws a designation of a road as a protected road they shall publish a notice in one or more newspapers circulating in the locality in which the road to which the withdrawn designation related.
 
 ### PART IV — Interpretation
 
-**13.** In this Schedule “designation” means a designation of a road as a protected road within section 120, as a road having special engineering difficulties within section 122, or as a traffic sensitive road.
+**13.**[^c-6eec2b8c91a5e235cf0570977e3cb00d] In this Schedule “designation” means a designation of a road as a protected road within section 120, as a road having special engineering difficulties within section 122, or as a traffic sensitive road.
 
 (This note is not part of the Regulations)
 
@@ -580,6 +584,10 @@ A regulatory impact assessment has been prepared in respect of these Regulations
 
 [^f00002]: Footnote: Section 163A was inserted by section 39 of the 2005 Act.
 
+[^c-bf99300a2539a182c767367a14acdfb9]: Commencement: Reg. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-46ba210992a20dda82dedcb140bee1c5]: Commencement: Reg. 2 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
 [^f00003]: Footnote: [2000 c. 7](https://www.legislation.gov.uk/ukpga/2000/7). Section 15(1) was amended by the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21), section 406(1) and Schedule 17, paragraph 158.
 
 [^f00004]: Footnote: [1984 c. 27](https://www.legislation.gov.uk/ukpga/1984/27).
@@ -590,7 +598,11 @@ A regulatory impact assessment has been prepared in respect of these Regulations
 
 [^f00007]: Footnote: ISBN: 07559 09739. Published by the Scottish Executive and is available in electronic form at http://www.scotland.gov.uk and in paper form from Blackwell’s Bookshop, 53 South Bridge, Edinburgh EH1 1YS.
 
+[^c-6b435ee15be941785b7b470f1696f0fe]: Commencement: Reg. 3 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
 [^f00008]: Footnote: The Scottish Road Works Register. See the definition in section 112A(1) of the Act. Section 112A was inserted by section 19 of the 2005 Act.
+
+[^c-a76ec3303e5c0f1f71fb4cf5130459fb]: Commencement: Reg. 4 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
 
 [^f00009]: Footnote: But see section 114(3A)(a)(i). Subsection (3A) was inserted by section 19(4)(b) of the 2005 Act.
 
@@ -598,15 +610,31 @@ A regulatory impact assessment has been prepared in respect of these Regulations
 
 [^f00011]: Footnote: Inserted by section 34(3) of, and Schedule 5 to, the 2005 Act.
 
+[^c-0e2e61b72e0dc168436f2cbbd184915e]: Commencement: Reg. 5 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-17ac2e3fddcfbe9dfe14cc1e6e5d192f]: Commencement: Reg. 6 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-360bdf4477751b469b339446e6c4a7fc]: Commencement: Reg. 7 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
 [^f00012]: Footnote: The period specified in section 114(1) (not less than 7 working days' notice) continues to apply to those other categories of work not specified in column (1) of the table.
 
 [^f00013]: Footnote: The period specified in section 114(1) (not less than 7 working days' notice) continues to apply to those other categories of work not specified in column (1) of the table unless regulation 7(3) applies.
 
 [^f00014]: Footnote: [1991 c. 56](https://www.legislation.gov.uk/ukpga/1991/56).
 
+[^c-4774d0b2be83138250dd0042c01cd949]: Commencement: Reg. 8 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-e2b516ba19541333219a4e4c046ca2e7]: Commencement: Reg. 9 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
 [^f00015]: Footnote: [1967 c. 86](https://www.legislation.gov.uk/ukpga/1967/86). Section 47 was relevantly amended by the [Land Reform (Scotland) Act 2003 (asp 2)](https://www.legislation.gov.uk/asp/2003/2), schedule 2, paragraph 5.
 
 [^f00016]: Footnote: [1984 c. 54](https://www.legislation.gov.uk/ukpga/1984/54).
+
+[^c-0ff587cdf556529a2fbc582f162d27a4]: Commencement: Reg. 10 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-f94cbc9e4e7468c00e676b6c5edb6857]: Commencement: Reg. 11 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-6eb8bab8610280cb54ba6f4eed7b8095]: Commencement: Reg. 12 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
 
 [^f00017]: Footnote: Section 1 was amended by the New Roads and Street Works Act [1991 (c. 22)](https://www.legislation.gov.uk/ukpga/1991/22), Schedule 8, paragraph 17 (and partially repealed by Schedule 9 of that Act), the Environment Act [1995 (c. 25)](https://www.legislation.gov.uk/ukpga/1995/25), Schedule 22, paragraph 36(1) and by the [Transport (Scotland) Act 2001 (asp 2)](https://www.legislation.gov.uk/asp/2001/2), schedule 2, paragraph 3. Section 9 was amended by the New Roads and Street Works Act 1991, Schedule 8, paragraph 23, and by the Road Traffic Act [1991 (c. 40)](https://www.legislation.gov.uk/ukpga/1991/40), Schedule 4, paragraph 24.
 
@@ -614,8 +642,44 @@ A regulatory impact assessment has been prepared in respect of these Regulations
 
 [^f00019]: Footnote: See section 11 for the classification of a road as a principal road. See section 151(1) for the definition of “trunk road”. The definition of “trunk road” was amended by the Planning (Consequential Provisions) (Scotland) Act [1997 (c. 11)](https://www.legislation.gov.uk/ukpga/1997/11), sections 4 and 6(2), Schedule 2, paragraph 38(15)(a).
 
+[^c-0dc69a113add82d1043d56cb147d7a72]: Commencement: Reg. 13 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-ff0743c32196c054f1a73c1faff37abf]: Commencement: Reg. 14 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-ec58790054853cfc44b1f121122a6f1c]: Commencement: Reg. 15 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-f6c98ae47a1919998b0d9e633004f61d]: Commencement: Reg. 16 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
 [^f00020]: Footnote: S.I. [1992/2991](https://www.legislation.gov.uk/uksi/1992/2991). Amended by S.I. [1997/1505](https://www.legislation.gov.uk/uksi/1997/1505) and S.I. [1998/2254](https://www.legislation.gov.uk/uksi/1998/2254).
 
 [^f00021]: Footnote: S.I. [1997/1505](https://www.legislation.gov.uk/uksi/1997/1505).
 
 [^f00022]: Footnote: S.I. [1998/2254](https://www.legislation.gov.uk/uksi/1998/2254).
+
+[^c-4c55b781c0a6ecdf99086efb2e1d323f]: Commencement: Sch. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-8aae89695dc1cdf45e252eb70cb310ac]: Commencement: Sch. 2 para. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-818cd3627871fe3195f9576d3862f7cd]: Commencement: Sch. 2 para. 2 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-b1b81598f313da290cb52dd9543ca316]: Commencement: Sch. 2 para. 3 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-6c20bfe4ac25904f0e58e74a7570361a]: Commencement: Sch. 2 para. 4 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-253fd894c26167a51301d2046016c9de]: Commencement: Sch. 2 para. 5 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-417fffb77269e15fb9900778d4e04e42]: Commencement: Sch. 2 para. 6 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-063b840caab397526b387ccad6bda713]: Commencement: Sch. 2 para. 7 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-55b057a1a36044c3d4ae3ad4fac02e92]: Commencement: Sch. 2 para. 8 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-659cc398162eb99a26dcd4aaca575faa]: Commencement: Sch. 2 para. 9 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-5731801baf4da56ba50c1c63581bafd4]: Commencement: Sch. 2 para. 10 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-92f9952ee3c7720af4718aa40d4cee2a]: Commencement: Sch. 2 para. 11 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-2ea52d082872e26a200e70fa30e3b8bd]: Commencement: Sch. 2 para. 12 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)
+
+[^c-6eec2b8c91a5e235cf0570977e3cb00d]: Commencement: Sch. 2 para. 13 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/88/regulation/1)

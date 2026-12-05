@@ -3,15 +3,15 @@ title: The National Health Service (Superannuation Scheme, Injury Benefits, Addi
 id: ssi/2008/92
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-03-04'
-text_date: null
-extent: null
+text_date: '2008-03-31'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/92
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/92/pdfs/ssien_20080092_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/92/pdfs/ssi_20080092_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/92/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/92/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The National Health Service (Superannuation Scheme, Injury Benefits, Additional Voluntary Contributions and Compensation for Premature Retirement) (Scotland) Amendment Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2008-03-31. See https://www.legislation.gov.uk/changes/affected/ssi/2008/92
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 92
 
@@ -44,7 +48,7 @@ The Scottish Ministers, with the consent of the Treasury[^f00001], make the foll
 
 In accordance with section 10(4) of that Act, they have consulted with such representatives of persons likely to be affected by these Regulations as appear to them to be appropriate.
 
-## 1. Citation, commencement and effect
+## 1. Citation, commencement and effect[^c-f1e3f29619ba2689f1388df83517ac3d]
 
 (1) These Regulations may be cited as the National Health Service (Superannuation Scheme, Injury Benefits, Additional Voluntary Contributions and Compensation for Premature Retirement) (Scotland) Amendment Regulations 2008.
 
@@ -55,7 +59,7 @@ In accordance with section 10(4) of that Act, they have consulted with such repr
 - (c) regulation 2(14)(a) and (b) have effect from 10th May 2000; and
 - (d) regulation 2(14)(c) has effect from 5th December 2005[^f00003].
 
-## 2. Amendment of the National Health Service Superannuation Scheme (Scotland) Regulations 1995
+## 2. Amendment of the National Health Service Superannuation Scheme (Scotland) Regulations 1995[^c-bbffbfc8c38d349a3e4f0c8b9a8142ce]
 
 (1) The National Health Service Superannuation Scheme (Scotland) Regulations 1995[^f00004] are amended as follows.
 
@@ -375,7 +379,7 @@ In accordance with section 10(4) of that Act, they have consulted with such repr
 
   .
 
-## 3. Amendment of the National Health Service (Scotland) (Injury Benefits) Regulations 1998
+## 3. Amendment of the National Health Service (Scotland) (Injury Benefits) Regulations 1998[^c-bc34145892190cbd28ee8378ca81163e]
 
 (1) The National Health Service (Scotland) (Injury Benefits) Regulations 1998[^f00007] are amended as follows.
 
@@ -415,7 +419,7 @@ In accordance with section 10(4) of that Act, they have consulted with such repr
 
 .
 
-## 4. Amendment of The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998
+## 4. Amendment of The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^c-6282d6976624b0bd7a318a3271452664]
 
 (1) The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^f00009] are amended as follows.
 
@@ -427,7 +431,7 @@ In accordance with section 10(4) of that Act, they have consulted with such repr
 
 .
 
-## 5. Amendment of the National Health Service (Compensation for Premature Retirement) (Scotland) Regulations 2003
+## 5. Amendment of the National Health Service (Compensation for Premature Retirement) (Scotland) Regulations 2003[^c-9a9f9d2e21334e62b419b2ac92ce1140]
 
 (1) The National Health Service (Compensation for Premature Retirement) (Scotland) Regulations 2003[^f00010] are amended as follows.
 
@@ -525,7 +529,11 @@ Regulation 5(2) amends regulation 15 of the Compensation Regulations to make cle
 
 [^f00002]: Footnote: [1972 c. 11](https://www.legislation.gov.uk/ukpga/1972/11); section 10 was amended by the National Health Service (Scotland) Act [1972 (c. 58)](https://www.legislation.gov.uk/ukpga/1972/58), Schedule 7 Part II; sections 10 and 12 were amended by the Pensions (Miscellaneous Provisions) Act [1990 (c. 7)](https://www.legislation.gov.uk/ukpga/1990/7) sections 4(2), 8(5) and 10; section 10(6) was amended by the Pension Schemes Act [1993 (c. 48)](https://www.legislation.gov.uk/ukpga/1993/48), Schedule 8, paragraph 7 and by the Financial Services and Markets Act 2000 (Consequential Amendments and Repeals) Order 2001 (S.I. [2001/3649](https://www.legislation.gov.uk/uksi/2001/3649)), article 108. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 1999 (S.I. [1999/1750](https://www.legislation.gov.uk/uksi/1999/1750)), article 2 and Schedule 1.
 
+[^c-f1e3f29619ba2689f1388df83517ac3d]: Commencement: Reg. 1 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
+
 [^f00003]: Footnote: Section 12(1) of the Superannuation Act 1972 provides that Regulations may be framed so as to have effect from a date earlier than that of their making.
+
+[^c-bbffbfc8c38d349a3e4f0c8b9a8142ce]: Commencement: Reg. 2 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
 
 [^f00004]: Footnote: S.I. [1995/365](https://www.legislation.gov.uk/uksi/1995/365), amended by S.I. [1997/1434](https://www.legislation.gov.uk/uksi/1997/1434) and [1916](https://www.legislation.gov.uk/uksi/1997/1916), [1998/1593](https://www.legislation.gov.uk/uksi/1998/1593), [1999/443](https://www.legislation.gov.uk/uksi/1999/443), [2001/3649](https://www.legislation.gov.uk/uksi/2001/3649) and [2005/2011](https://www.legislation.gov.uk/uksi/2005/2011) and [S.S.I. 2001/437](https://www.legislation.gov.uk/ssi/2001/437) and [465](https://www.legislation.gov.uk/ssi/2001/465), [2003/55](https://www.legislation.gov.uk/ssi/2003/55), [270](https://www.legislation.gov.uk/ssi/2003/270) and [517](https://www.legislation.gov.uk/ssi/2003/517), [2005/512](https://www.legislation.gov.uk/ssi/2005/512) and [544](https://www.legislation.gov.uk/ssi/2005/544) and [2006/307](https://www.legislation.gov.uk/ssi/2006/307) and [561](https://www.legislation.gov.uk/ssi/2006/561).
 
@@ -533,10 +541,16 @@ Regulation 5(2) amends regulation 15 of the Compensation Regulations to make cle
 
 [^f00006]: Footnote: [1995 c. 26](https://www.legislation.gov.uk/ukpga/1995/26).
 
+[^c-bc34145892190cbd28ee8378ca81163e]: Commencement: Reg. 3 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
+
 [^f00007]: Footnote: S.I. [1998/1594](https://www.legislation.gov.uk/uksi/1998/1594) as amended by S.I. [1999/195](https://www.legislation.gov.uk/uksi/1999/195) and [444](https://www.legislation.gov.uk/uksi/1999/444), [S.S.I. 2001/437](https://www.legislation.gov.uk/ssi/2001/437), [2004/212](https://www.legislation.gov.uk/ssi/2004/212) and [2005/512](https://www.legislation.gov.uk/ssi/2005/512).
 
 [^f00008]: Footnote: [1967 c. 28](https://www.legislation.gov.uk/ukpga/1967/28).
 
+[^c-6282d6976624b0bd7a318a3271452664]: Commencement: Reg. 4 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
+
 [^f00009]: Footnote: S.I. [1998/1451](https://www.legislation.gov.uk/uksi/1998/1451), amended by S.I. [2001/3649](https://www.legislation.gov.uk/uksi/2001/3649), [S.S.I. 2001/465](https://www.legislation.gov.uk/ssi/2001/465), [2004/62](https://www.legislation.gov.uk/ssi/2004/62), [2005/544](https://www.legislation.gov.uk/ssi/2005/544) and [2006/307](https://www.legislation.gov.uk/ssi/2006/307).
+
+[^c-9a9f9d2e21334e62b419b2ac92ce1140]: Commencement: Reg. 5 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
 
 [^f00010]: Footnote: [S.S.I. 2003/344](https://www.legislation.gov.uk/ssi/2003/344), amended by [S.S.I. 2005/445](https://www.legislation.gov.uk/ssi/2005/445), [512](https://www.legislation.gov.uk/ssi/2005/512) and [544](https://www.legislation.gov.uk/ssi/2005/544) and [2006/561](https://www.legislation.gov.uk/ssi/2006/561).

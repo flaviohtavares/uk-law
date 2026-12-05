@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 50
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '50'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/50
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 50
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 50. Amendment of the Financial Services and Markets Act 2000 (Prudential Regulation of FCA Investment Firms) (Definitions for the purposes of Part 9C) Regulations 2021
+## 50. Amendment of the Financial Services and Markets Act 2000 (Prudential Regulation of FCA Investment Firms) (Definitions for the purposes of Part 9C) Regulations 2021[^c-5dbf5477cb0866336a32178ef9584d89]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Financial Services and Markets Act 2000 (Prudential Regulation of FCA Investment Firms) (Definitions for the purposes of Part 9C) Regulations 2021[^f00058] are amended as follows.
 
@@ -30,5 +34,7 @@ summary: ''
   .
 
 ## Annotations
+
+[^c-5dbf5477cb0866336a32178ef9584d89]: Commencement: Reg. 50 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00058]: Footnote: [S.I. 2021/1046](https://www.legislation.gov.uk/uksi/2021/1046).

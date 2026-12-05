@@ -3,14 +3,14 @@ title: The Insolvency Regulations 1994
 id: uksi/1994/2507
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1994-09-26'
-text_date: null
-extent: null
+text_date: '1994-10-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1994/2507
 pdf_urls:
-- http://www.legislation.gov.uk/uksi/1994/2507/made/data.pdf
-pending_changes: 55
+- http://www.legislation.gov.uk/uksi/1994/2507/data.pdf
+pending_changes: 68
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,11 @@ summary: ''
 
 # The Insolvency Regulations 1994
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (68).** Text as at 1994-10-24. See https://www.legislation.gov.uk/changes/affected/uksi/1994/2507
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 1994 No. 2507
 
@@ -46,15 +50,15 @@ The Secretary of State, in exercise of the powers conferred on him by Rule 12.1 
 
 ## PART 1 — GENERAL
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-9ae909b4e3867ec373ec2af49fcf6db5]
 
 These Regulations may be cited as the Insolvency Regulations 1994 and shall come into force on 24th October 1994.
 
-### 2. Revocations
+### 2. Revocations[^c-db6c63806e1bdbfdcb03035dddcd3348]
 
 Subject to regulation 37 below, the Regulations listed in Schedule 1 to these Regulations are hereby revoked.
 
-### 3. Interpretation and application
+### 3. Interpretation and application[^c-14ca59972fa449de3f4bff20115f8979]
 
 (1) In these Regulations, except where the context otherwise requires—
 
@@ -85,7 +89,7 @@ and other expressions used in these Regulations and defined by the Rules have th
 
 ## PART 2 — WINDING UP
 
-### 4. Introductory
+### 4. Introductory[^c-7a84325e99c8f61d575aae7e0ead8000]
 
 This Part of these Regulations relates to—
 
@@ -96,7 +100,7 @@ of companies which the courts in England and Wales have jurisdiction to wind up.
 
 ## PAYMENTS INTO AND OUT OF THE INSOLVENCY SERVICES ACCOUNT
 
-### 5. Payments into the Insolvency Services Account
+### 5. Payments into the Insolvency Services Account[^c-b6b083d1b6700fe91b654ad88c92f240]
 
 (1) In the case of a winding up by the court, subject to regulation 6 below, the liquidator shall pay all money received by him in the course of carrying out his functions as such without any deduction into the Insolvency Services Account kept by the Secretary of State with the Bank of England to the credit of the company once every 14 days or forthwith if £5,000 or more has been received.
 
@@ -113,7 +117,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 (5) Where in a voluntary winding up a liquidator pays any unclaimed dividend into the Insolvency Services Account, he shall at the same time give notice to the Secretary of State, on a form obtainable from the Department or on one that is substantially similar, of the name and address of the person to whom the dividend is payable and the amount of the dividend.
 
-### 6. Local bank account and handling of funds not belonging to the company
+### 6. Local bank account and handling of funds not belonging to the company[^c-63c02f6572f5c9c90faaf09ccd8b28de]
 
 (1) This regulation does not apply in the case of a voluntary winding up.
 
@@ -131,7 +135,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 (8) As soon as the liquidator ceases to carry on the business of the company or vacates office or an authorisation given in pursuance of an application under paragraph (2) above is withdrawn, he shall close the account and pay any balance into the Insolvency Services Account in accordance with regulation 5 above as that regulation applies in the case of a winding up by the court.
 
-### 7. Payment of disbursements etc. out of the Insolvency Services Account
+### 7. Payment of disbursements etc. out of the Insolvency Services Account[^c-826613307c6582b562238dea0d69f32d]
 
 (1) In the case of a winding up by the court, on application to the Department, the liquidator shall be repaid all necessary disbursements made by him, and expenses properly incurred by him, in the course of his administration to the date of his vacation of office out of any money standing to the credit of the company in the Insolvency Services Account.
 
@@ -145,7 +149,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 ## DIVIDENDS TO CREDITORS AND RETURNS OF CAPITAL TO CONTRIBUTORIES OF A COMPANY
 
-### 8. Payment
+### 8. Payment[^c-d6dc1b8bc82d2c305c915001c14384f8]
 
 (1) In the case of a winding up by the court, the liquidator shall pay every dividend by payment instruments which shall be prepared by the Department on the application of the liquidator and transmitted to him for distribution amongst the creditors.
 
@@ -161,7 +165,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 ## INVESTMENT OR OTHERWISE HANDLING OF FUNDS IN WINDING UP OF COMPANIES AND PAYMENT OF INTEREST
 
-**9.** (1) When the cash balance standing to the credit of the company in the account in respect of that company kept by the Secretary of State is in excess of the amount which, in the opinion of the liquidator, is required for the immediate purposes of the winding up and should be invested, he may request the Secretary of State to invest the amount not so required in Government securities, to be placed to the credit of that account for the company’s benefit.
+**9.**[^c-4ef1fd9eeab4e1f53ff7233784fdd733] (1) When the cash balance standing to the credit of the company in the account in respect of that company kept by the Secretary of State is in excess of the amount which, in the opinion of the liquidator, is required for the immediate purposes of the winding up and should be invested, he may request the Secretary of State to invest the amount not so required in Government securities, to be placed to the credit of that account for the company’s benefit.
 
 (2) When any of the money so invested is, in the opinion of the liquidator, required for the immediate purposes of the winding up, he may request the Secretary of State to raise such sum as may be required by the sale of such of those securities as may be necessary.
 
@@ -185,7 +189,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 ## RECORDS TO BE MAINTAINED BY LIQUIDATORS AND THE PROVISION OF INFORMATION
 
-### 10. Financial records
+### 10. Financial records[^c-291e26735124a753610c01bafbf97237]
 
 (1) This regulation does not apply in the case of a members' voluntary winding up.
 
@@ -202,13 +206,13 @@ and shall, subject to regulation 12(2) below as to trading accounts, from day to
 
 (5) In the case of a winding up by the court, if the liquidation committee is not satisfied with the contents of the financial records submitted under paragraph (4) above it may so inform the Secretary of State, giving the reasons for its dissatisfaction, and the Secretary of State may take such action as he thinks fit.
 
-### 11. Provision of information by liquidator
+### 11. Provision of information by liquidator[^c-6b60ba8bff6102c6111be9a19a7300ea]
 
 (1) In the case of a winding up by the court, the liquidator shall, within 14 days of the receipt of a request for a statement of his receipts and payments as liquidator from any creditor, contributory or director of the company, supply free of charge to the person making the request, a statement of his receipts and payments as liquidator during the period of one year ending on the most recent anniversary of his becoming liquidator which preceded the request.
 
 (2) In the case of a voluntary winding up, the liquidator shall, on request from any creditor, contributory or director of the company for a copy of a statement for any period, including future periods, sent to the registrar of companies under section 192, send such copy free of charge to the person making the request and the copy of the statement shall be sent within 14 days of the liquidator sending the statement to the registrar or the receipt of the request whichever is the later.
 
-### 12. Liquidator carrying on business
+### 12. Liquidator carrying on business[^c-7a194955c90ddddc232fce0491dd7f6b]
 
 (1) This regulation does not apply in the case of a members' voluntary winding up.
 
@@ -217,7 +221,7 @@ and shall, subject to regulation 12(2) below as to trading accounts, from day to
 - (a) keep a separate and distinct account of the trading, including, where appropriate, in the case of a winding up by the court, particulars of all local bank account transactions; and
 - (b) incorporate in the financial records required to be kept under regulation 10 above the total weekly amounts of the receipts and payments made by him in relation to the account kept under sub-paragraph (a) above.
 
-### 13. Retention and delivery of records
+### 13. Retention and delivery of records[^c-0b8a724cdfe73d6a5729f1caf0700487]
 
 (1) All records kept by the liquidator under regulations 10 and 12(2) and any such records received by him from a predecessor in that office shall be retained by him for a period of 6 years following—
 
@@ -228,7 +232,7 @@ unless he delivers them to another liquidator who succeeds him in office.
 
 (2) Where the liquidator is succeeded in office by another liquidator, the records referred to in paragraph (1) above shall be delivered to that successor forthwith, unless, in the case of a winding up by the court, the winding up is for practical purposes complete and the successor is the official receiver, in which case the records are only to be delivered to the official receiver if the latter so requests.
 
-### 14. Provision of accounts by liquidator and audit of accounts
+### 14. Provision of accounts by liquidator and audit of accounts[^c-54caf7669ea563b18c7a5c34094bfdcb]
 
 (1) The liquidator shall, if required by the Secretary of State at any time, send to the Secretary of State an account in relation to the company of the liquidator’s receipts and payments covering such period as the Secretary of State may direct and such account shall, if so required by the Secretary of State, be certified by the liquidator.
 
@@ -247,7 +251,7 @@ the liquidator shall send to the Secretary of State, in case (a), within 14 days
 
 (6) Any account sent to the Secretary of State shall, if he so requires, be audited, but whether or not the Secretary of State requires the account to be audited, the liquidator shall send to the Secretary of State on demand any documents (including vouchers and bank statements) and any information relating to the account.
 
-### 15. Production and inspection of records
+### 15. Production and inspection of records[^c-3e7be24cc1d322e311a998a26854f9c8]
 
 (1) The liquidator shall produce on demand to the Secretary of State, and allow him to inspect, any accounts, books and other records kept by him (including any passed to him by a predecessor in office), and this duty to produce and allow inspection shall extend—
 
@@ -265,25 +269,25 @@ and any such demand may—
 
 (2) The liquidator shall allow the Secretary of State on demand to remove and take copies of any accounts, books and other records kept by the liquidator (including any passed to him by a predecessor in office), whether or not they are kept at the premises of the liquidator.
 
-### 16. Disposal of company’s books, papers and other records
+### 16. Disposal of company’s books, papers and other records[^c-71331e62f2085e244d5c1832d9f2f0ac]
 
 (1) The liquidator in a winding up by the court, on the authorisation of the official receiver, during his tenure of office or on vacating office, or the official receiver while acting as liquidator, may at any time sell, destroy or otherwise dispose of the books, papers and other records of the company.
 
 (2) In the case of a voluntary winding up, the person who was the last liquidator of a company which has been dissolved may, at any time after the expiration of a period of one year from the date of dissolution, destroy or otherwise dispose of the books, papers and other records of the company.
 
-### 17. Voluntary liquidator to provide information to Secretary of State
+### 17. Voluntary liquidator to provide information to Secretary of State[^c-338a09f390eccb13bb1112be2e621f96]
 
 (1) In the case of a voluntary winding up, a liquidator or former liquidator, whether the winding up has been concluded under Rule 4.223 or not, shall, within 14 days of a request by the Secretary of State, give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company and such other particulars as the Secretary of State may require for the purpose of ascertaining or getting in any money payable into the Insolvency Services Account.
 
 (2) The particulars referred to in paragraph (1) above shall, if the Secretary of State so requires, be certified by the liquidator, or former liquidator, as the case may be.
 
-### 18. Payment of unclaimed or undistributed assets, dividends or other money on dissolution of company
+### 18. Payment of unclaimed or undistributed assets, dividends or other money on dissolution of company[^c-6735f66c8d956e626fecaebfb7774956]
 
 In the case of a company which has been dissolved, notwithstanding anything in these Regulations, any money in the hands of any or any former liquidator at the date of dissolution of the company or his earlier vacation of office, representing unclaimed or undistributed assets of the company or dividends or held by the company in trust in respect of dividends or other sums due to any person as a member or former member of the company, shall forthwith be paid by him into the Insolvency Services Account.
 
 ## PART 3 — BANKRUPTCY
 
-### 19. Introductory
+### 19. Introductory[^c-c2c13c6b700e34bc732592943cfd9fa1]
 
 (1) This Part of these Regulations relates to bankruptcy and extends to England and Wales only.
 
@@ -291,7 +295,7 @@ In the case of a company which has been dissolved, notwithstanding anything in t
 
 ## PAYMENTS INTO AND OUT OF THE INSOLVENCY SERVICES ACCOUNT
 
-### 20. Payments into the Insolvency Services Account
+### 20. Payments into the Insolvency Services Account[^c-e04d9311c43f3ebb00d8b79e4415ac3e]
 
 (1) Subject to regulation 21 below, the trustee shall pay all money received by him in the course of carrying out his functions as such without any deduction into the Insolvency Services Account kept by the Secretary of State with the Bank of England to the credit of the bankrupt once every 14 days or forthwith if £5,000 or more has been received.
 
@@ -304,7 +308,7 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 (3) Every payment of money under paragraph (1) above shall be accompanied by a form obtainable from the Department for that purpose or by a form that is substantially similar.
 
-### 21. Local bank account and handling of funds not forming part of the bankrupt’s estate
+### 21. Local bank account and handling of funds not forming part of the bankrupt’s estate[^c-9f4a8b39772b14bc8e366c3966b4822b]
 
 (1) Where the trustee intends to exercise his power to carry on the business of the bankrupt, he may apply to the Secretary of State for authorisation to open a local bank account, and the Secretary of State may authorise him to make his payments into and out of a specified bank, subject to a limit, instead of into and out of the Insolvency Services Account if satisfied that an administrative advantage will be derived from having such an account.
 
@@ -320,7 +324,7 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 (7) As soon as the trustee ceases to carry on the business of the bankrupt or vacates office or an authorisation given in pursuance of an application under paragraph (1) above is withdrawn, he shall close the account and pay any balance into the Insolvency Services Account in accordance with regulation 20(1) above.
 
-### 22. Payment of disbursements etc. out of the Insolvency Services Account
+### 22. Payment of disbursements etc. out of the Insolvency Services Account[^c-672e7526840c9a09ffed656ee22f79e6]
 
 (1) On application to the Department, the trustee shall be repaid all necessary disbursements made by him, and expenses properly incurred by him, in the course of his administration to the date of his vacation of office out of any money standing to the credit of the bankrupt in the Insolvency Services Account.
 
@@ -332,7 +336,7 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 ## DIVIDENDS TO CREDITORS
 
-### 23. Payment
+### 23. Payment[^c-9f721a62af64a0113272a50c30526714]
 
 (1) The trustee shall pay every dividend by payment instruments which shall be prepared by the Department on the application of the trustee and transmitted to him for distribution amongst the creditors.
 
@@ -344,7 +348,7 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 ## RECORDS TO BE MAINTAINED BY TRUSTEES AND THE PROVISION OF INFORMATION
 
-### 24. Financial records
+### 24. Financial records[^c-e9704ae05b176fb788cbcc9964e523ba]
 
 (1) The trustee shall prepare and keep—
 
@@ -359,18 +363,18 @@ and shall, subject to regulation 26 below as to trading accounts, from day to da
 
 (4) If the creditors' committee is not satisfied with the contents of the financial records submitted under paragraph (3) above it may so inform the Secretary of State, giving the reasons for its dissatisfaction and the Secretary of State may take such action as he thinks fit.
 
-### 25. Provision of information by trustee
+### 25. Provision of information by trustee[^c-39fd97875e5171de87f7c89707e7b9f4]
 
 The trustee shall, within 14 days of the receipt of a request from any creditor or the bankrupt for a statement of his receipts and payments as trustee, supply free of charge to the person making the request, a statement of his receipts and payments as trustee during the period of one year ending on the most recent anniversary of his becoming trustee which preceded the request.
 
-### 26. Trustee carrying on business
+### 26. Trustee carrying on business[^c-ffac597caa4615caba543b1872025c01]
 
 Subject to paragraph (2) below, where the trustee carries on any business of the bankrupt, he shall—
 
 - (a) keep a separate and distinct account of the trading, including, where appropriate, particulars of all local bank account transactions; and
 - (b) incorporate in the financial records required to be kept under regulation 24 above the total weekly amounts of the receipts and payments made by him in relation to the account kept under paragraph (a) above.
 
-### 27. Retention and delivery of records
+### 27. Retention and delivery of records[^c-d4f78e151d2d18fba9dcd077591d589f]
 
 (1) All records kept by the trustee under regulations 24 and 26 and any such records received by him from a predecessor in that office shall be retained by him for a period of 6 years following—
 
@@ -381,7 +385,7 @@ unless he delivers them to another trustee who succeeds him in office.
 
 (2) Where the trustee is succeeded in office by another trustee, the records referred to in paragraph (1) above shall be delivered to that successor forthwith, unless the bankruptcy is for practical purposes complete and the successor is the official receiver, in which case the records are only to be delivered to the official receiver if the latter so requests.
 
-### 28. Provision of accounts by trustee and audit of accounts
+### 28. Provision of accounts by trustee and audit of accounts[^c-18b36d1fddee5eeb93a7bdf6e6bc6414]
 
 (1) The trustee shall, if required by the Secretary of State at any time, send to the Secretary of State an account of his receipts and payments as trustee of the bankrupt covering such period as the Secretary of State may direct and such account shall, if so required by the Secretary of State, be certified by the trustee.
 
@@ -400,7 +404,7 @@ the trustee shall send to the Secretary of State, in case (a), within 14 days of
 
 (6) Any account sent to the Secretary of State shall, if he so requires, be audited, but whether or not the Secretary of State requires the account to be audited, the trustee shall send to the Secretary of State on demand any documents (including vouchers and bank statements) and any information relating to the account.
 
-### 29. Production and inspection of records
+### 29. Production and inspection of records[^c-02f4bfda1fcd8ab42b01dbd6b630d961]
 
 (1) The trustee shall produce on demand to the Secretary of State, and allow him to inspect, any accounts, books and other records kept by him (including any passed to him by a predecessor in office), and this duty to produce and allow inspection shall extend—
 
@@ -418,11 +422,11 @@ and any such demand may—
 
 (2) The trustee shall allow the Secretary of State on demand to remove and take copies of any accounts, books and other records kept by the trustee (including any passed to him by a predecessor in office), whether or not they are kept at the premises of the trustee.
 
-### 30. Disposal of bankrupt’s books, papers and other records
+### 30. Disposal of bankrupt’s books, papers and other records[^c-c269ea788346526d3ba7fadaae3e2813]
 
 The trustee, on the authorisation of the official receiver, during his tenure of office or on vacating office, or the official receiver while acting as trustee, may at any time sell, destroy or otherwise dispose of the books, papers and other records of the bankrupt.
 
-### 31. Payment of unclaimed or undistributed assets, dividends or other money
+### 31. Payment of unclaimed or undistributed assets, dividends or other money[^c-aa0896dc38358c05b61e8f752cda7766]
 
 Notwithstanding anything in these Regulations, any money—
 
@@ -433,17 +437,17 @@ representing, in either case, unclaimed or undistributed assets of the bankrupt 
 
 ## PART 4 — CLAIMING MONEY PAID INTO THE INSOLVENCY SERVICES ACCOUNT
 
-**32.** (1) Any person claiming to be entitled to any money paid into the Insolvency Services Account may apply to the Secretary of State for payment and shall provide such evidence of his claim as the Secretary of State may require.
+**32.**[^c-11b9e63b9729bc113adf835eed988db8] (1) Any person claiming to be entitled to any money paid into the Insolvency Services Account may apply to the Secretary of State for payment and shall provide such evidence of his claim as the Secretary of State may require.
 
 (2) Any person dissatisfied with the decision of the Secretary of State in respect of his claim made under this regulation may appeal to the court.
 
 ## PART 5 — REMUNERATION OF OFFICIAL RECEIVER
 
-### 33. Official receiver’s remuneration while acting as liquidator or trustee calculated as a percentage of the value of assets realised or distributed
+### 33. Official receiver’s remuneration while acting as liquidator or trustee calculated as a percentage of the value of assets realised or distributed[^c-a4b03ee0710ad3e2fea589f11a59a851]
 
 Subject to regulations 34, 35 and 36 below, when he is the liquidator of a company or trustee, the official receiver’s remuneration for his services as such shall be calculated on the scales in Table 1 of Schedule 2 to these Regulations, as a percentage of the money received by him from the realisation of the assets of the company or the bankrupt, as the case may be, (including any Value Added Tax received on the realisation but after deducting any sums paid to secured creditors in respect of their securities and any sums spent out of money received in carrying on the business of the company or the bankrupt, as the case may be) and a percentage of the value of assets distributed to the creditors of the company or the bankrupt, as the case may be, (including payments made in respect of preferential debts) and, in the case of a company, to contributories.
 
-### 34. Limits on official receiver’s remuneration as trustee
+### 34. Limits on official receiver’s remuneration as trustee[^c-dffdb18ca0b6a230c25b5b9d98d748a4]
 
 (1) That part of the official receiver’s remuneration for his services as trustee which is calculated on the realisation scale set out in Table 1 of Schedule 2 to these Regulations shall not exceed such sum as is arrived at by:
 
@@ -458,13 +462,13 @@ Subject to regulations 34, 35 and 36 below, when he is the liquidator of a compa
 
 (2) For the purposes of this regulation the expression “bankruptcy debts” shall include any interest payable by virtue of section 328(4).
 
-### 35. Official receiver’s general remuneration while acting as interim receiver, provisional liquidator, liquidator or trustee
+### 35. Official receiver’s general remuneration while acting as interim receiver, provisional liquidator, liquidator or trustee[^c-d804a0e614da04e0b8f16529f1217029]
 
 (1) When he is an interim receiver appointed under section 286 or the provisional liquidator of a company being wound up or where as official receiver he performs any duty as liquidator or trustee for which remuneration is not provided in these Regulations or a fee is not provided under any order made under section 414 or 415, the official receiver’s remuneration for the services provided by himself and his officers in that capacity shall be calculated on the total hourly rate as specified in Table 2 or, as the case may be, Table 3 in Schedule 2 to these Regulations.
 
 (2) Table 2 shall be used when calculating the remuneration of the official receiver of the London insolvency district and Table 3 shall be used when calculating the remuneration of the official receiver of any other district.
 
-### 36. Official receiver’s remuneration while acting as liquidator or provisional liquidator in respect of the realisation of property charged
+### 36. Official receiver’s remuneration while acting as liquidator or provisional liquidator in respect of the realisation of property charged[^c-4d8107c26ce2c196befc079cb7e9daf7]
 
 When he is a liquidator or provisional liquidator, the official receiver’s remuneration in respect of the realisation of property of the company—
 
@@ -473,7 +477,7 @@ When he is a liquidator or provisional liquidator, the official receiver’s rem
 
 ## PART 6 — TRANSITIONAL AND SAVING PROVISIONS
 
-**37.** The Regulations shall have effect subject to the transitional and saving provisions set out in Schedule 3 to these Regulations.
+**37.**[^c-83d73b811bac881fd43a33d7718abb41] The Regulations shall have effect subject to the transitional and saving provisions set out in Schedule 3 to these Regulations.
 
 Neil Hamilton
 
@@ -483,16 +487,18 @@ Department of Trade and Industry
 
 26th September 1994
 
-## SCHEDULE 1
+## SCHEDULE 1[^c-527dca2ae58ed8d537bd4e58b47a1460]
 
 Regulation 2
+
+[^c-527dca2ae58ed8d537bd4e58b47a1460]
 
 - The Insolvency Regulations 1986[^f00006]
 - The Insolvency (Amendment) Regulations 1987[^f00007]
 - The Insolvency (Amendment) Regulations 1988[^f00008]
 - The Insolvency (Amendment) Regulations 1991[^f00009]
 
-## SCHEDULE 2
+## SCHEDULE 2[^c-d222578920496bb52f8c1a83c5d2a44d]
 
 Regulations 33 to 36
 
@@ -535,19 +541,19 @@ Regulations 33 to 36
 
 Regulation 37
 
-### 1. Interpretation
+### 1. Interpretation[^c-16d5eaec4aa3be2125a11e1b85de6fc4]
 
 In this Schedule the expression “the former Regulations” means the Insolvency Regulations 1986 as amended by the Insolvency (Amendment) Regulations 1987, the Insolvency (Amendment) Regulations 1988 and the Insolvency (Amendment) Regulations 1991.
 
-### 2. Requests pursuant to regulation 13(1) of the former Regulations
+### 2. Requests pursuant to regulation 13(1) of the former Regulations[^c-a2adc0203c01f83ad5ed8a3374c56a09]
 
 Any request made pursuant to regulation 13(1) of the former Regulations which has not been complied with prior to 24th October 1994 shall be treated, in the case of a company that is being wound up by the court, as a request made pursuant to regulation 11(1) of these Regulations and, in the case of a bankruptcy, as a request made pursuant to regulation 25 of these Regulations and in each case the request shall be treated as if it had been made on 24th October 1994.
 
-### 3. Things done under the provisions of the former Regulations
+### 3. Things done under the provisions of the former Regulations[^c-bab287e043455b18b57241b882a2e3c5]
 
 So far as anything done under, or for the purposes of, any provision of the former Regulations could have been done under, or for the purposes of, the corresponding provision of these Regulations, it is not invalidated by the revocation of that provision but has effect as if done under, or for the purposes of, the corresponding provision.
 
-### 4. Time periods
+### 4. Time periods[^c-ed985e1b5c057a12c129b75c42686c88]
 
 Where any period of time specified in a provision of the former Regulations is current immediately before 24th October 1994, these Regulations have effect as if the corresponding provision of these Regulations had been in force when the period began to run; and (without prejudice to the foregoing) any period of time so specified and current is deemed for the purposes of these Regulations—
 
@@ -556,15 +562,15 @@ Where any period of time specified in a provision of the former Regulations is c
 
 and any rights, obligations, requirements, powers or duties dependent on the beginning, duration or end of such period as above-mentioned shall be under these Regulations as they were or would have been under the former Regulations.
 
-### 5. References to other provisions
+### 5. References to other provisions[^c-1dee90613031a0f5f914ebef21b11c88]
 
 Where in any provision of these Regulations there is reference to another provision of these Regulations, and the first-mentioned provision operates, or is capable of operating, in relation to things done or omitted, or events occurring or not occurring, in the past (including in particular past acts of compliance with the former Regulations), the reference to that other provision is to be read as including a reference to the corresponding provision of the former Regulations.
 
-### 6. Provisions of Schedule to be without prejudice to the operation of sections 16 and 17 of the Interpretation Act 1978
+### 6. Provisions of Schedule to be without prejudice to the operation of sections 16 and 17 of the Interpretation Act 1978[^c-a94c2fc7db20c372657cfbbb003d6a0b]
 
 The provisions of this Schedule are to be without prejudice to the operation of sections 16 and 17 of the Interpretation Act 1978[^f00010] (saving from, and effect of, repeals) as they are applied by section 23 of that Act.
 
-### 7. Meaning of “corresponding provision”
+### 7. Meaning of “corresponding provision”[^c-b706ed635eea8c38e59c7d7ca864c926]
 
 —
 
@@ -647,11 +653,87 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^f00002]: Footnote: [1986 c. 45](https://www.legislation.gov.uk/ukpga/1986/45).
 
+[^c-9ae909b4e3867ec373ec2af49fcf6db5]: Commencement: Reg. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-db6c63806e1bdbfdcb03035dddcd3348]: Commencement: Reg. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-14ca59972fa449de3f4bff20115f8979]: Commencement: Reg. 3 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
 [^f00003]: Footnote: [1987 c. 22](https://www.legislation.gov.uk/ukpga/1987/22).
 
 [^f00004]: Footnote: S.I. [1992/3218](https://www.legislation.gov.uk/uksi/1992/3218) amended by S.I. [1993/3225](https://www.legislation.gov.uk/uksi/1993/3225).
 
+[^c-7a84325e99c8f61d575aae7e0ead8000]: Commencement: Reg. 4 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-b6b083d1b6700fe91b654ad88c92f240]: Commencement: Reg. 5 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-63c02f6572f5c9c90faaf09ccd8b28de]: Commencement: Reg. 6 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-826613307c6582b562238dea0d69f32d]: Commencement: Reg. 7 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-d6dc1b8bc82d2c305c915001c14384f8]: Commencement: Reg. 8 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-4ef1fd9eeab4e1f53ff7233784fdd733]: Commencement: Reg. 9 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-291e26735124a753610c01bafbf97237]: Commencement: Reg. 10 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-6b60ba8bff6102c6111be9a19a7300ea]: Commencement: Reg. 11 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-7a194955c90ddddc232fce0491dd7f6b]: Commencement: Reg. 12 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-0b8a724cdfe73d6a5729f1caf0700487]: Commencement: Reg. 13 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-54caf7669ea563b18c7a5c34094bfdcb]: Commencement: Reg. 14 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-3e7be24cc1d322e311a998a26854f9c8]: Commencement: Reg. 15 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-71331e62f2085e244d5c1832d9f2f0ac]: Commencement: Reg. 16 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-338a09f390eccb13bb1112be2e621f96]: Commencement: Reg. 17 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-6735f66c8d956e626fecaebfb7774956]: Commencement: Reg. 18 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-c2c13c6b700e34bc732592943cfd9fa1]: Commencement: Reg. 19 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-e04d9311c43f3ebb00d8b79e4415ac3e]: Commencement: Reg. 20 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-9f4a8b39772b14bc8e366c3966b4822b]: Commencement: Reg. 21 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-672e7526840c9a09ffed656ee22f79e6]: Commencement: Reg. 22 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-9f721a62af64a0113272a50c30526714]: Commencement: Reg. 23 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-e9704ae05b176fb788cbcc9964e523ba]: Commencement: Reg. 24 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-39fd97875e5171de87f7c89707e7b9f4]: Commencement: Reg. 25 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-ffac597caa4615caba543b1872025c01]: Commencement: Reg. 26 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-d4f78e151d2d18fba9dcd077591d589f]: Commencement: Reg. 27 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-18b36d1fddee5eeb93a7bdf6e6bc6414]: Commencement: Reg. 28 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-02f4bfda1fcd8ab42b01dbd6b630d961]: Commencement: Reg. 29 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-c269ea788346526d3ba7fadaae3e2813]: Commencement: Reg. 30 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-aa0896dc38358c05b61e8f752cda7766]: Commencement: Reg. 31 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-11b9e63b9729bc113adf835eed988db8]: Commencement: Reg. 32 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-a4b03ee0710ad3e2fea589f11a59a851]: Commencement: Reg. 33 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-dffdb18ca0b6a230c25b5b9d98d748a4]: Commencement: Reg. 34 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
 [^f00005]: Footnote: S.I. [1986/2030](https://www.legislation.gov.uk/uksi/1986/2030) as amended by S.I. [1988/95](https://www.legislation.gov.uk/uksi/1988/95), S.I. [1990/560](https://www.legislation.gov.uk/uksi/1990/560), S.I. [1991/496](https://www.legislation.gov.uk/uksi/1991/496) and S.I. [1992/34](https://www.legislation.gov.uk/uksi/1992/34).
+
+[^c-d804a0e614da04e0b8f16529f1217029]: Commencement: Reg. 35 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-4d8107c26ce2c196befc079cb7e9daf7]: Commencement: Reg. 36 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-83d73b811bac881fd43a33d7718abb41]: Commencement: Reg. 37 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-527dca2ae58ed8d537bd4e58b47a1460]: Commencement: Sch. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^f00006]: Footnote: S.I. [1986/1994](https://www.legislation.gov.uk/uksi/1986/1994).
 
@@ -661,4 +743,20 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^f00009]: Footnote: S.I. [1991/380](https://www.legislation.gov.uk/uksi/1991/380).
 
+[^c-d222578920496bb52f8c1a83c5d2a44d]: Commencement: Sch. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-16d5eaec4aa3be2125a11e1b85de6fc4]: Commencement: Sch. 3 para. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-a2adc0203c01f83ad5ed8a3374c56a09]: Commencement: Sch. 3 para. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-bab287e043455b18b57241b882a2e3c5]: Commencement: Sch. 3 para. 3 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-ed985e1b5c057a12c129b75c42686c88]: Commencement: Sch. 3 para. 4 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-1dee90613031a0f5f914ebef21b11c88]: Commencement: Sch. 3 para. 5 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-a94c2fc7db20c372657cfbbb003d6a0b]: Commencement: Sch. 3 para. 6 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
 [^f00010]: Footnote: [1978 c. 30](https://www.legislation.gov.uk/ukpga/1978/30).
+
+[^c-b706ed635eea8c38e59c7d7ca864c926]: Commencement: Sch. 3 para. 7 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)

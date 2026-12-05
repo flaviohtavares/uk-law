@@ -3,15 +3,15 @@ title: The Bankruptcy Fees (Scotland) Amendment Regulations 2008
 id: ssi/2008/5
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-01-10'
-text_date: null
-extent: null
+text_date: '2008-02-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/5
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/5/pdfs/ssien_20080005_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/5/pdfs/ssi_20080005_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/5/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/5/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Bankruptcy Fees (Scotland) Amendment Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2008-02-01. See https://www.legislation.gov.uk/changes/affected/ssi/2008/5
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 5
 
@@ -44,11 +48,11 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by sections 69A, 72 and 73(1) of the Bankruptcy (Scotland) Act 1985[^f00001] and all other powers enabling them to do so.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-edc21b48c047d062b44e49c6d30ffd75]
 
 These Regulations may be cited as the Bankruptcy Fees (Scotland) Amendment Regulations 2008 and come into force on 1st February 2008.
 
-## 2. Amendment of the Bankruptcy Fees (Scotland) Regulations 1993
+## 2. Amendment of the Bankruptcy Fees (Scotland) Regulations 1993[^c-13aea6f302a03955c677b957f868bece]
 
 In the Bankruptcy Fees (Scotland) Regulations 1993[^f00002]–
 
@@ -59,7 +63,7 @@ In the Bankruptcy Fees (Scotland) Regulations 1993[^f00002]–
   ; and
 - (b) for the Schedule to those Regulations (table of fees) substitute the Schedule set out in the Schedule to these Regulations.
 
-## 3. Revocations
+## 3. Revocations[^c-0b20d47f84b1fdd4e04536531ee8201b]
 
 Regulation 4 of the Bankruptcy Fees (Scotland) Amendment Regulations 1999[^f00003] and regulation 3 of the Bankruptcy Fees (Scotland) Amendment Regulations 2007[^f00004] are revoked.
 
@@ -73,7 +77,7 @@ Edinburgh
 
 10th January 2008
 
-## SCHEDULE
+## SCHEDULE[^c-2878c2874d13187d154f0a510348f351]
 
 Regulation 2
 
@@ -163,8 +167,16 @@ The Regulations also make a minor amendment to the definitions in the principal 
 
 [^f00001]: Footnote: [1985 c. 66](https://www.legislation.gov.uk/ukpga/1985/66); section 69A was inserted by section 8 of the Bankruptcy (Scotland) Act [1993 (c. 6)](https://www.legislation.gov.uk/ukpga/1993/6) and section 73(1) was amended by paragraph 29 of Schedule 1 to that Act, and contains a definition of “prescribed” that is relevant to the exercise of the statutory powers under which these Regulations are made. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-edc21b48c047d062b44e49c6d30ffd75]: Commencement: Reg. 1 in force at 1.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/5/regulation/1)
+
+[^c-13aea6f302a03955c677b957f868bece]: Commencement: Reg. 2 in force at 1.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/5/regulation/1)
+
 [^f00002]: Footnote: S.I. [1993/486](https://www.legislation.gov.uk/uksi/1993/486), as amended by S.I. [1999/752](https://www.legislation.gov.uk/uksi/1999/752) and [S.S.I. 2007/220](https://www.legislation.gov.uk/ssi/2007/220).
+
+[^c-0b20d47f84b1fdd4e04536531ee8201b]: Commencement: Reg. 3 in force at 1.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/5/regulation/1)
 
 [^f00003]: Footnote: S.I. [1999/752](https://www.legislation.gov.uk/uksi/1999/752).
 
 [^f00004]: Footnote: [S.S.I. 2007/220](https://www.legislation.gov.uk/ssi/2007/220).
+
+[^c-2878c2874d13187d154f0a510348f351]: Commencement: Sch. in force at 1.2.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/5/regulation/1)

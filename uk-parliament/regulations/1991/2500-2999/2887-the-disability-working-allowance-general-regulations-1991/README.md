@@ -3,7 +3,7 @@ title: The Disability Working Allowance (General) Regulations 1991
 id: uksi/1991/2887
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1991-12-18'
 text_date: '2018-04-11'
 extent: E+W+S
@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/uksi/1991/2887
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1991/2887/pdfs/uksi_19912887_301114_en.pdf
 - http://www.legislation.gov.uk/uksi/1991/2887/data.pdf
-pending_changes: 16
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Disability Working Allowance (General) Regulations 1991
 
-> **Warning: changes not yet applied to this text (16).** Text as at 2018-04-11. See https://www.legislation.gov.uk/changes/affected/uksi/1991/2887
+> Text as at 2018-04-11.
 >
 > Extent: England, Wales, Scotland.
 
@@ -168,7 +168,7 @@ Now, therefore, the Secretary of State for Social Security, in exercise of the p
 - [Section 51 — Determination of appropriate maximum disabled person’s tax credit](part-vi/section-51.md)
 - [Section 51A — Treatment of childcare charges](part-vi/section-51a.md)
 - [Section 52 — Applicable amount](part-vi/section-52.md)
-- [Section 53 — Entitlement to disability working allowance where income exceeds the applicable amount](part-vi/section-53.md)
+- [Section 53 — Entitlement to disabled person’s tax credit where income exceeds the applicable amount](part-vi/section-53.md)
 - [Section 53A — Entitlement to disabled person’s tax credit under section 129(2C) of the Contributions and Benefits Act](part-vi/section-53a.md)
 
 ### PART VII — CHANGES OF CIRCUMSTANCES

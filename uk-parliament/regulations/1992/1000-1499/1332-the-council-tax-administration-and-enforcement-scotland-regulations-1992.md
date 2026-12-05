@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1992-06-02'
-text_date: '2013-01-28'
+text_date: '2013-02-09'
 extent: S
 source_url: https://www.legislation.gov.uk/uksi/1992/1332
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1992/1332/data.pdf
-pending_changes: 39
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992
 
-> **Warning: changes not yet applied to this text (39).** Text as at 2013-01-28. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1332
+> **Warning: changes not yet applied to this text (15).** Text as at 2013-02-09. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1332
 >
 > Extent: Scotland.
 
@@ -94,6 +94,18 @@ The Secretary of State, in exercise of the powers conferred on him by sections 1
   - (ii) would be such a liable person if the dwelling were not or had not been an exempt dwelling.
 
 (2) Information shall be supplied within the period of 21 days beginning on the day on which the notice was served and, if the authority so require, in a form specified in the request.
+
+(3) In paragraph (1), the reference to a managing agent of a particular dwelling is to a person authorised to arrange lettings of the dwelling.
+
+### 2A. Information as to occupancy[^c-4a3f31a63d6d6cefb099e66d828f09f8]
+
+(1) Any person appearing to a levying authority to be a resident, owner or managing agent of a particular dwelling must supply to the authority in accordance with paragraph (2) such information as fulfils the following conditions—
+
+- (a) it is in the possession or control of the person concerned;
+- (b) the authority request the person to supply it, by serving a notice addressed as set out in regulation 2(1)(b); and
+- (c) it is requested by the authority for the purpose of ascertaining whether the chargeable amount is subject to any variation on the basis that, in respect of any period specified in the request, there is, was or will be no resident of the dwelling.
+
+(2) Information must be supplied within the period of 21 days beginning on the day on which the notice was served and, if the authority so require, in a form specified in the request.
 
 (3) In paragraph (1), the reference to a managing agent of a particular dwelling is to a person authorised to arrange lettings of the dwelling.
 
@@ -204,7 +216,7 @@ A levying authority shall, as regards each financial year commencing with the fi
   - (ii)[^c-a2a31be94744c62cb9c5636fb4738abe] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
   is nil, that, if the dwelling is a chargeable dwelling on any day of that year, no council tax will be payable for that year in respect of the dwelling; and
-- (f) summarising the contents of regulation 10 and advising the relevant person that a penalty of £50 may be imposed on him under paragraph 2(2) of Schedule 3 to the Act if he fails to comply with the obligation contained in that regulation.
+- (f) summarising the contents of regulation 10 and advising the relevant person that a penalty of £50 may be imposed on him under paragraph 2(2) of Schedule 3 to the Act , or where paragraph 2(2A) of that Schedule applies a penalty of up to £500,[^c-c4f5d233697f9e262b729297f8ed84e0] if he fails to comply with the obligation contained in that regulation.
 
 (3) Where, as regards a particular dwelling and period, there is more than one relevant person, nothing in paragraph (1) shall require a notice to be served, as regards that dwelling and period, on more than one of them.
 
@@ -230,30 +242,30 @@ he shall, within the period of 21 days beginning on the day on which he first ha
 
 (3) References in paragraphs (1) and (2) to the dwelling and period concerned are to the dwelling and period to which the relevant assumption relates.
 
-## PART IV — DISCOUNTS
+## PART IV — VARIATIONS[^c-79bdb9de4a54a752a50e745e10d525dd]
 
 ### 11. Interpretation of Part IV[^c-2760319f59f30719494c84376a451e90]
 
 In this Part, any reference to any calculation of the chargeable amount includes a reference to any estimate of the amount.
 
-### 12. Ascertainment of entitlement to discount[^c-e86ad3cfd3f3736bb895fc3e1248a18b]
+### 12. Ascertainment of entitlement to discount or liability to increase[^c-e86ad3cfd3f3736bb895fc3e1248a18b][^c-f3515dcd9f24dbbbe5245aabe1c3a17c]
 
-A levying authority shall, before making any calculation for the purposes of Part V of these Regulations of the chargeable amount in respect of any dwelling in their area, take reasonable steps to ascertain whether that amount is subject to any discount under section 79 of the Act [^c-02eea54c35cd5b1b553ba3c166ec23e5]... and, if so, the amount of that discount.
+A levying authority shall, before making any calculation for the purposes of Part V of these Regulations of the chargeable amount in respect of any dwelling in their area, take reasonable steps to ascertain whether that amount is subject to any discount under section 79 of the Act or variation under section 33 of the Local Government in Scotland Act 2003[^c-58b5685d9ce78d2b14b4a0648ea4afb4] [^c-02eea54c35cd5b1b553ba3c166ec23e5]... and, if so, the amount of that discount or variation[^c-cb4792bcbc3f8a0af4ba79a69195e227].
 
-### 13. Assumptions as to discount[^c-d75348f57d02af084d785377f1c0a998]
+### 13. Assumptions as to variation[^c-d75348f57d02af084d785377f1c0a998][^c-08d531568103de243a5beaab3b502204]
 
-(1) Where a levying authority, having taken such steps as are referred to in regulation 12, have no reason to believe that the chargeable amount for the financial year concerned is subject to a discount, they shall assume, in making any calculation of the chargeable amount for the purposes of Part V of these Regulations, that the chargeable amount is not subject to any discount.
+(1) Where a levying authority, having taken such steps as are referred to in regulation 12, have no reason to believe that the chargeable amount for the financial year concerned is subject to a variation[^c-1bb844bc0724baad76c536d80c655657], they shall assume, in making any calculation of the chargeable amount for the purposes of Part V of these Regulations, that the chargeable amount is not subject to any variation.
 
-(2) Where a levying authority, having taken such steps as are referred to in regulation 12, have reason to believe that the chargeable amount for the financial year concerned is subject to a discount of a particular amount, they shall assume, in making any such calculation as is mentioned in paragraph (1), that the chargeable amount is subject to a discount of that amount.
+(2) Where a levying authority, having taken such steps as are referred to in regulation 12, have reason to believe that the chargeable amount for the financial year concerned is subject to a variation[^c-c61b0322b90571282c07ff1263521bbe] of a particular amount, they shall assume, in making any such calculation as is mentioned in paragraph (1), that the chargeable amount is subject to a variation of that amount.
 
-### 14. Notification of discount assumptions[^c-b2ad4580c5d1664d6d93a32914cb4306]
+### 14. Notification of assumptions as to variation[^c-b2ad4580c5d1664d6d93a32914cb4306][^c-5e17866bcfdc74fb33f1f16148d46a53]
 
 (1) Subject to paragraphs (3) to (5), as soon as reasonably practicable after a levying authority have made such an assumption as is mentioned in regulation 13(2), they shall by notice inform the relevant person of the assumption made in his case.
 
 (2) Subject to paragraph (4), a levying authority shall supply with any such notice a statement—
 
-- (a) of the basis on which the authority assumed that the chargeable amount was or should be subject to a discount; and
-- (b) summarising the contents of regulation 15 and advising the relevant person that a penalty of £50 may be imposed on him under paragraph 2(2) of Schedule 3 to the Act if he fails to comply with the obligation contained in that regulation.
+- (a) of the basis on which the authority assumed that the chargeable amount was or should be subject to a variation[^c-4739d950776d7325241d3c1fe6a9f08d]; and
+- (b) summarising the contents of regulation 15 and advising the relevant person that a penalty of £50 may be imposed on him under paragraph 2(2) of Schedule 3 to the Act , or where paragraph 2(2A) of that Schedule applies a penalty of up to £500,[^c-57ce99ac0f40cf8a6175d32bb521bf4f] if he fails to comply with the obligation contained in that regulation.
 
 (3) Where there is more than one relevant person, nothing in paragraph (1) shall require a notice to be served on more than one of them.
 
@@ -263,12 +275,12 @@ A levying authority shall, before making any calculation for the purposes of Par
 
 (6) In this regulation, “relevant person” means a person who is liable (whether solely or jointly and severally with another person or persons) to pay to the authority the chargeable amount in respect of which the assumption in question is made, and includes a person who in the opinion of the authority will be so liable.
 
-### 15. Correction of discount assumptions[^c-2b23d622b996f64f38472a7d87a5d29d]
+### 15. Correction of assumptions as to variation[^c-2b23d622b996f64f38472a7d87a5d29d][^c-b656ddb9ee9947782b65f37a4df71929]
 
 (1) Subject to paragraph (3), where a person—
 
 - (a) has been informed of an assumption under regulation 13(2) made in his case; and
-- (b) at any time before the end of the financial year following the financial year in respect of which the assumption is made, has reason to believe that the chargeable amount is not in fact subject to any discount, or is subject to a discount of a smaller amount;
+- (b) at any time before the end of the financial year following the financial year in respect of which the assumption is made, has reason to believe that the chargeable amount understates that person’s liability to pay council tax;[^c-73ecf881fa17dc00172cb5b89533190f]
 
 he shall, within the period of 21 days beginning on the day on which he first has reason so to believe, notify the authority in writing of his belief.
 
@@ -369,8 +381,8 @@ and for these purposes “working day” means a day which is not a Saturday, Su
 - (b) that, as regards the dwelling concerned, the relevant valuation band on the day the notice is issued will remain the relevant valuation band for the dwelling as regards every day after the issue of the notice;
 - (c) if on the day the notice is issued the person satisfies conditions prescribed for the purposes of regulations under section 80 of the Act (and consequently the chargeable amount in his case is less than it would otherwise be), that he will continue to satisfy those conditions as regards every day after the issue of the notice;
 - (d) if, by virtue of regulation 8(1), the dwelling to which the notice relates is assumed to be a chargeable dwelling on the day the notice is issued, that it will continue to be a chargeable dwelling as regards every day after the issue of the notice;
-- (e) if, by virtue of regulation 13(1), the chargeable amount is assumed not to be subject to a discount on the day the notice is issued, that it will not be subject to a discount as regards any day after the issue of the notice;
-- (f) if, by virtue of regulation 13(2), the chargeable amount is assumed to be subject to a discount on the day the notice is issued, that it will continue to be subject to the same rate of discount as regards every day after the issue of the notice;
+- (e) if, by virtue of regulation 13(1), the chargeable amount is assumed not to be subject to a variation[^c-9654faac505ff75694306afeb5723d31] on the day the notice is issued, that it will not be subject to a variation as regards any day after the issue of the notice;
+- (f) if, by virtue of regulation 13(2), the chargeable amount is assumed to be subject to a variation[^c-b30442f01eb3d585fd652130893a706c] on the day the notice is issued, that it will continue to be subject to the same variation[^c-329209ebf944dfb3fdbca1c6a13fc96a] as regards every day after the issue of the notice;
 - (g) if on the day the notice is issued a determination as to council tax benefit to which the person is entitled is in effect, and by virtue of regulations under section 138(1) of the Social Security Administration Act 1992[^f00009] the benefit allowed as regards that day takes the form of a reduction in the amount the person is liable to pay in respect of council tax for the relevant year, that as regards every day after that day he will be allowed the same reduction in that amount;
 - (h)[^c-5d4aaee1b6e6d516e3ff668e76426b0b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (i)[^c-55476a8caa884a4bd098c8953baf4301] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -531,7 +543,7 @@ the levying authority shall serve a notice ( “reminder notice”) on the liabl
 
 (3) Nothing in this regulation requires a demand notice to be given on a single sheet of paper, but if more than one sheet is used, the sheets shall be issued together, whether or not attached, so as to comprise one notice.
 
-(4)[^c-e17af7f45d88084483ac9a633b0d5aa7] Where a demand notice also demands payment of charges due to the levying authority by virtue of section 79 of the 1994 Act or section 37 of the 2002 Act[^c-27b46d7112830f9b10a715c0bafb44c3], the notice need not show the amounts referred to in paragraph 5(a) and (ii) of Schedule 2 separately from amounts attributable to those charges or reductions thereof.
+(4)[^c-e17af7f45d88084483ac9a633b0d5aa7] Where a demand notice also demands payment of charges due to the levying authority by virtue of section 79 of the 1994 Act or section 37 of the 2002 Act[^c-27b46d7112830f9b10a715c0bafb44c3], the notice need not show the amounts referred to in paragraph 5(a) , (ii) or (iia)[^c-11a5b9117ea8d7eb11c0c49ae41fae37] of Schedule 2 separately from amounts attributable to those charges or reductions thereof.
 
 ### 28A. Matters not to be shown on demand notices[^c-222c11caa59548de5953529acf7cb805]
 
@@ -684,8 +696,8 @@ rounded up or down (as the levying authority shall determine) to a multiple of �
 - (a) the demand notice was served by reference to an amount set by the levying authority for the relevant year and, after the issue of the notice, the authority have set a different amount in substitution for that amount under section 94 of the Act, or have set, or are deemed to have set, a reduced amount under paragraph 3 of Schedule 7 to the Act;
 - (b) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the dwelling concerned would be or was a chargeable dwelling and the dwelling was not or has ceased to be a chargeable dwelling as regards any such day;
 - (c) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the dwelling concerned would be or was in a particular valuation band and the dwelling was not or has ceased to be in that band as regards any day in that period;
-- (d) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the person would be or was entitled to a discount and he was not or has ceased to be so entitled or was or is entitled to a discount of a smaller amount than had been assumed;
-- (e) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the person was not or would not be entitled to a discount and he was or is so entitled;
+- (d) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, there would be a variation in the person’s liability to pay council tax and that variation has understated the person’s liability;[^c-598ec971797800148f5969b238cce8bb]
+- (e) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, there would be a variation in the person’s liability to pay council tax and that variation has overstated the person’s liability;[^c-ca42b3b2ec8a26209391d0a73238d79b]
 - (f) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the person was or would be liable to pay an amount in respect of council tax [^c-06a4f1be8d566c897448e60d618299a9]... and he was or is, by virtue of regulations made under section 80 of the Act, liable to pay a greater or lesser amount than the amount stated in the notice;
 - (g) the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the person was or would be entitled to a reduction in the amount he is liable to pay in respect of council tax under regulations made under section 138(1) of the Social Security Administration Act 1992, and he was or is allowed a larger or smaller reduction than had been so assumed;
 - (gg)[^c-56a4b1658f26ef2a8328cce59bf1f539] the demand notice was served on the assumption that, as regards any day in the period to which the notice relates, the person was not or would not be entitled to such a reduction, and he was or is so entitled;
@@ -748,6 +760,7 @@ showing itemised separately in each case the amount of any reductions or additio
 
 - (i)[^c-792a93a1f78a82a979d2a366e24ac337] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (ii) discounts under section 79 of the Act [^c-03086826676d034e516e98194220c4e2]...;
+- (iia)[^c-57f1a3010f5689f7babf4c1f8bcd6c4b] variations under section 33 of the Local Government in Scotland Act 2003;
 - (iii)[^c-7aa5334cbf037c7c2db0ea32bc1e56c4] council tax reduction;
 - (iv) credits in respect of previous overpayments;
 - (v) penalties under Schedule 3 to the Act; and
@@ -764,6 +777,7 @@ showing itemised separately in each case the amount of any reductions or additio
   - (i) a dwelling may be an exempt dwelling for the purposes of Part II of the Act;
   - (ii) a person may be an eligible person for the purposes of the Council Tax (Reductions for Disabilities) (Scotland) Regulations 1992 [^c-758ef6d3dbf282aabe0a4e38bf8e6043]...;
   - (iii) an amount may be subject to a discount under section 79 of the Act; and
+  - (iiia)[^c-4f2fd220bc3ee00580c947caed74aa64] an amount may be subject to a variation under section 33 of the Local Government in Scotland Act 2003;
   - (iv)[^c-02f4879c6f300acdc3a7f3bb22d799a4] a person may be entitled to council tax reduction;
 - (b) a statement as to the procedures to be followed by a person who wishes to establish whether any matter referred to in sub-paragraph (a) is applicable in his case;
 - (c) a statement as to the effect of paragraph (2) of regulation 18;
@@ -776,7 +790,7 @@ showing itemised separately in each case the amount of any reductions or additio
 
 ### PART II — MATTERS TO BE CONTAINED IN DEMAND NOTICES SO FAR AS NOT ALREADY NOTIFIED
 
-**9.**[^c-759e85c03d88338e453d3e0e0da29516] A statement to the same effect as the statement mentioned in paragraph (2) of regulation 14 (if the demand notice shows a deduction attributable as specified in sub-paragraph (ii) of paragraph 5 above).
+**9.**[^c-759e85c03d88338e453d3e0e0da29516] A statement to the same effect as the statement mentioned in paragraph (2) of regulation 14 (if the demand notice shows a variation[^c-f2202022d7af6dcc4842e8b851c0f7a7] attributable as specified in sub-paragraph (ii) or (iia)[^c-8d960e7e23112a6613e762e7e70114c2] of paragraph 5 above).
 
 **10.**[^c-1eb019c4da1eb830ea7048f581c56186] A general explanation of how the amount of any reduction attributable to the Council Tax (Reductions for Disabilities) (Scotland) Regulations 1992 or to the matter[^c-90c8ed08e22af5cb676c1e70b7c8e52b] specified in sub-paragraph [^c-46b1e4c3a21e460d539711ef4721054d]... (iii) of paragraph 5 above has been determined.
 
@@ -828,6 +842,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-bef13a471f40b0292ce3f17568bbbd9a]: Commencement: Reg. 2 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
+[^c-4a3f31a63d6d6cefb099e66d828f09f8]: Textual amendment: [Reg. 2A](https://www.legislation.gov.uk/uksi/1992/1332/regulation/2A) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [3](https://www.legislation.gov.uk/ssi/2012/338/regulation/3)
+
 [^c-d82f6057079205d6bec2af2ee4880f6f]: Commencement: Reg. 3 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
 [^c-9b6adc01ff45ee46aeb5b4f5166224bc]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/3/1/a) renumbered as reg. 3(1)(a) (19.1.1993) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1992 (S.I. 1992/3290)](https://www.legislation.gov.uk/uksi/1992/3290), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/3290/regulation/1/1), [2(2)(a)](https://www.legislation.gov.uk/uksi/1992/3290/regulation/2/2/a)
@@ -870,6 +886,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-a2a31be94744c62cb9c5636fb4738abe]: Textual amendment: [Reg. 9(2)(e)(i)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/9/2/e/i)[(ii)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/9/2/e/ii) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [6(b)(ii)](https://www.legislation.gov.uk/uksi/1996/430/regulation/6/b/ii) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
+[^c-c4f5d233697f9e262b729297f8ed84e0]: Textual amendment: Words in [reg. 9(2)(f)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/9/2/f) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [4](https://www.legislation.gov.uk/ssi/2012/338/regulation/4)
+
 [^c-1af71a97813414f37c329d26b2e364b5]: Textual amendment: [Reg. 9(4)(b)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/9/4/b) substituted (19.1.1993) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1992 (S.I. 1992/3290)](https://www.legislation.gov.uk/uksi/1992/3290), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/3290/regulation/1/1), [4](https://www.legislation.gov.uk/uksi/1992/3290/regulation/4)
 
 [^c-d5f75728496e643d7c781ca1bc000fb3]: Textual amendment: Words in [reg. 9(4)(b)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/9/4/b) substituted (1.10.2006) by [The Council Tax (Exempt Dwellings) (Scotland) Amendment Order 2006 (S.S.I. 2006/402)](https://www.legislation.gov.uk/ssi/2006/402), [arts. 1](https://www.legislation.gov.uk/ssi/2006/402/article/1), [4](https://www.legislation.gov.uk/ssi/2006/402/article/4)
@@ -880,17 +898,41 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-1a52a325699773487d9b10793f9af18d]: Textual amendment: Words in [reg. 10(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/10/2) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [7](https://www.legislation.gov.uk/uksi/1996/430/regulation/7) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
+[^c-79bdb9de4a54a752a50e745e10d525dd]: Textual amendment: [Pt. 4](https://www.legislation.gov.uk/uksi/1992/1332/part/4) title substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [5](https://www.legislation.gov.uk/ssi/2012/338/regulation/5)
+
 [^c-2760319f59f30719494c84376a451e90]: Commencement: Reg. 11 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
 [^c-e86ad3cfd3f3736bb895fc3e1248a18b]: Commencement: Reg. 12 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
+[^c-f3515dcd9f24dbbbe5245aabe1c3a17c]: Textual amendment: Words in [reg. 12](https://www.legislation.gov.uk/uksi/1992/1332/regulation/12) heading inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [6(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/6/a)
+
+[^c-58b5685d9ce78d2b14b4a0648ea4afb4]: Textual amendment: Words in [reg. 12](https://www.legislation.gov.uk/uksi/1992/1332/regulation/12) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [6(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/6/b)
+
 [^c-02eea54c35cd5b1b553ba3c166ec23e5]: Textual amendment: Words in [reg. 12](https://www.legislation.gov.uk/uksi/1992/1332/regulation/12) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1996/430/regulation/8) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
+
+[^c-cb4792bcbc3f8a0af4ba79a69195e227]: Textual amendment: Words in [reg. 12](https://www.legislation.gov.uk/uksi/1992/1332/regulation/12) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [6(c)](https://www.legislation.gov.uk/ssi/2012/338/regulation/6/c)
 
 [^c-d75348f57d02af084d785377f1c0a998]: Commencement: Reg. 13 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
+[^c-08d531568103de243a5beaab3b502204]: Textual amendment: Word in [reg. 13](https://www.legislation.gov.uk/uksi/1992/1332/regulation/13) heading substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [7(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/7/a)
+
+[^c-1bb844bc0724baad76c536d80c655657]: Textual amendment: Word in [reg. 13(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/13/1) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [7(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/7/b)
+
+[^c-c61b0322b90571282c07ff1263521bbe]: Textual amendment: Word in [reg. 13(2)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/13/2) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [7(c)](https://www.legislation.gov.uk/ssi/2012/338/regulation/7/c)
+
 [^c-b2ad4580c5d1664d6d93a32914cb4306]: Commencement: Reg. 14 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
+[^c-5e17866bcfdc74fb33f1f16148d46a53]: Textual amendment: Words in [reg. 14](https://www.legislation.gov.uk/uksi/1992/1332/regulation/14) heading substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [8(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/8/a)
+
+[^c-4739d950776d7325241d3c1fe6a9f08d]: Textual amendment: Word in [reg. 14(2)(a)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/14/2/a) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [8(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/8/b)
+
+[^c-57ce99ac0f40cf8a6175d32bb521bf4f]: Textual amendment: Words in [reg. 14(2)(b)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/14/2/b) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [8(c)](https://www.legislation.gov.uk/ssi/2012/338/regulation/8/c)
+
 [^c-2b23d622b996f64f38472a7d87a5d29d]: Commencement: Reg. 15 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
+
+[^c-b656ddb9ee9947782b65f37a4df71929]: Textual amendment: Words in [reg. 15](https://www.legislation.gov.uk/uksi/1992/1332/regulation/15) heading substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [9(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/9/a)
+
+[^c-73ecf881fa17dc00172cb5b89533190f]: Textual amendment: Words in [reg. 15(1)(b)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/15/1/b) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [9(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/9/b)
 
 [^c-b7698524571549a79cdc3a4a356a34ee]: Commencement: Reg. 16 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
@@ -931,6 +973,12 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-6e46f6550d4af78e1ab5b425a4f7560e]: Modification: [Regs. 20-25](https://www.legislation.gov.uk/uksi/1992/1332/regulation/20) applied (1.4.2012) by [The Water Services Charges (Billing and Collection) (Scotland) Order 2012 (S.S.I. 2012/53)](https://www.legislation.gov.uk/ssi/2012/53), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2012/53/article/1/1), [10](https://www.legislation.gov.uk/ssi/2012/53/article/10)
 
 [^c-563ebc9cd1d080f2aeb5f53ca1256272]: Textual amendment: Words in reg. 20(3)(a) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [11(a)](https://www.legislation.gov.uk/uksi/1996/430/regulation/11/a) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
+
+[^c-9654faac505ff75694306afeb5723d31]: Textual amendment: Word in reg. 20(3)(e) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [10(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/10/a)
+
+[^c-b30442f01eb3d585fd652130893a706c]: Textual amendment: Word in reg. 20(3)(f) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [10(b)(i)](https://www.legislation.gov.uk/ssi/2012/338/regulation/10/b/i)
+
+[^c-329209ebf944dfb3fdbca1c6a13fc96a]: Textual amendment: Word in reg. 20(3)(f) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [10(b)(ii)](https://www.legislation.gov.uk/ssi/2012/338/regulation/10/b/ii)
 
 [^f00009]: Footnote: [1992 c. 5](https://www.legislation.gov.uk/ukpga/1992/5); section 138 is amended by paragraph 19 of Schedule 9 to the Act.
 
@@ -997,6 +1045,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-e17af7f45d88084483ac9a633b0d5aa7]: Textual amendment: [Reg. 28(4)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28/4) inserted (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [17(b)](https://www.legislation.gov.uk/uksi/1996/430/regulation/17/b) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
 [^c-27b46d7112830f9b10a715c0bafb44c3]: Textual amendment: Words in [reg. 28(4)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28/4) inserted (1.4.2002) by [The Water Industry (Scotland) Act 2002 (Consequential and Savings Provisions) Order 2002 (S.S.I. 2002/166)](https://www.legislation.gov.uk/ssi/2002/166), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2002/166/article/1/1), [8(3)](https://www.legislation.gov.uk/ssi/2002/166/article/8/3) (with [art. 3](https://www.legislation.gov.uk/ssi/2002/166/article/3))
+
+[^c-11a5b9117ea8d7eb11c0c49ae41fae37]: Textual amendment: Words in [reg. 28(4)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28/4) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [11](https://www.legislation.gov.uk/ssi/2012/338/regulation/11)
 
 [^c-222c11caa59548de5953529acf7cb805]: Textual amendment: [Reg. 28A](https://www.legislation.gov.uk/uksi/1992/1332/regulation/28A) inserted (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [18](https://www.legislation.gov.uk/uksi/1996/430/regulation/18) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
@@ -1070,6 +1120,10 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-c57b2b38b8724e47d1b9ea4d7193da37]: Commencement: Sch. 1 para. 6 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 
+[^c-598ec971797800148f5969b238cce8bb]: Textual amendment: Words in Sch. 1 para. 6(2)(d) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [12(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/12/a)
+
+[^c-ca42b3b2ec8a26209391d0a73238d79b]: Textual amendment: Words in Sch. 1 para. 6(2)(e) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [12(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/12/b)
+
 [^c-06a4f1be8d566c897448e60d618299a9]: Textual amendment: Words in Sch. 1 para. 6(2)(f) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [20(b)](https://www.legislation.gov.uk/uksi/1996/430/regulation/20/b) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
 [^c-56a4b1658f26ef2a8328cce59bf1f539]: Textual amendment: Sch. 1 para. 6(2)(gg) inserted (19.1.1993) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1992 (S.I. 1992/3290)](https://www.legislation.gov.uk/uksi/1992/3290), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/3290/regulation/1/1), [5](https://www.legislation.gov.uk/uksi/1992/3290/regulation/5)
@@ -1106,6 +1160,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-03086826676d034e516e98194220c4e2]: Textual amendment: Words in [Sch. 2 para. 5(ii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/ii) revoked (31.3.1996) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 1996 (S.I. 1996/430)](https://www.legislation.gov.uk/uksi/1996/430), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/1), [21(b)(ii)](https://www.legislation.gov.uk/uksi/1996/430/regulation/21/b/ii) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/1996/430/regulation/1/2))
 
+[^c-57f1a3010f5689f7babf4c1f8bcd6c4b]: Textual amendment: [Sch. 2 para. 5(iia)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/iia) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [13](https://www.legislation.gov.uk/ssi/2012/338/regulation/13)
+
 [^c-7aa5334cbf037c7c2db0ea32bc1e56c4]: Textual amendment: [Sch. 2 para. 5(iii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/iii) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(4)(a)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/4/a) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
 
 [^c-4f9bcffe223495302fa5b94b40152b5e]: Textual amendment: Word in [Sch. 2 para. 5(vi)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/5/vi) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(4)(b)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/4/b) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
@@ -1120,6 +1176,8 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 
 [^c-758ef6d3dbf282aabe0a4e38bf8e6043]: Textual amendment: Words in [Sch. 2 para. 8(a)(ii)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a/ii) revoked (1.4.1996) by [The Council Tax (Reduction of Liability) (Scotland) Regulations 1996 (S.I. 1996/746)](https://www.legislation.gov.uk/uksi/1996/746), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/746/regulation/1/1), [5(3)(a)](https://www.legislation.gov.uk/uksi/1996/746/regulation/5/3/a) (with [reg. 2](https://www.legislation.gov.uk/uksi/1996/746/regulation/2))
 
+[^c-4f2fd220bc3ee00580c947caed74aa64]: Textual amendment: [Sch. 2 para. 8(a)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a)[(iiia)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/iiia) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [14](https://www.legislation.gov.uk/ssi/2012/338/regulation/14)
+
 [^c-02f4879c6f300acdc3a7f3bb22d799a4]: Textual amendment: [Sch. 2 para. 8(a)(iv)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a/iv) substituted (28.1.2013) by [The Council Tax Reduction (Scotland) Regulations 2012 (S.S.I. 2012/303)](https://www.legislation.gov.uk/ssi/2012/303), [reg. 1](https://www.legislation.gov.uk/ssi/2012/303/regulation/1), [sch. 7 para. 1(5)](https://www.legislation.gov.uk/ssi/2012/303/schedule/7/paragraph/1/5) (with [regs. 12](https://www.legislation.gov.uk/ssi/2012/303/regulation/12), [13](https://www.legislation.gov.uk/ssi/2012/303/regulation/13))
 
 [^c-6e36683666482898e314dd9a84400352]: Textual amendment: Word in [Sch. 2 para. 8](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/a) revoked (1.4.1996) by [The Council Tax (Reduction of Liability) (Scotland) Regulations 1996 (S.I. 1996/746)](https://www.legislation.gov.uk/uksi/1996/746), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/746/regulation/1/1), [5(3)(b)](https://www.legislation.gov.uk/uksi/1996/746/regulation/5/3/b) (with [reg. 2](https://www.legislation.gov.uk/uksi/1996/746/regulation/2))
@@ -1129,6 +1187,10 @@ Part VII (regulations 30 and 31) is concerned with enforcement. Regulation 30 li
 [^c-dc4a6ede6670887882ecd9cf363f479a]: Textual amendment: [Sch. 2 para. 8(f)](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/8/f) and word added (1.4.1996) by [The Council Tax (Reduction of Liability) (Scotland) Regulations 1996 (S.I. 1996/746)](https://www.legislation.gov.uk/uksi/1996/746), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/746/regulation/1/1), [5(3)(c)](https://www.legislation.gov.uk/uksi/1996/746/regulation/5/3/c) (with [reg. 2](https://www.legislation.gov.uk/uksi/1996/746/regulation/2))
 
 [^c-759e85c03d88338e453d3e0e0da29516]: Commencement: Sch. 2 para. 9 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
+
+[^c-f2202022d7af6dcc4842e8b851c0f7a7]: Textual amendment: Word in [Sch. 2 para. 9](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/9) substituted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [15(a)](https://www.legislation.gov.uk/ssi/2012/338/regulation/15/a)
+
+[^c-8d960e7e23112a6613e762e7e70114c2]: Textual amendment: Words in [Sch. 2 para. 9](https://www.legislation.gov.uk/uksi/1992/1332/schedule/2/paragraph/9) inserted (9.2.2013) by [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2012 (S.S.I. 2012/338)](https://www.legislation.gov.uk/ssi/2012/338), [regs. 1](https://www.legislation.gov.uk/ssi/2012/338/regulation/1), [15(b)](https://www.legislation.gov.uk/ssi/2012/338/regulation/15/b)
 
 [^c-1eb019c4da1eb830ea7048f581c56186]: Commencement: Sch. 2 para. 10 in force at 1.7.1992, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1992/1332/regulation/1/1)
 

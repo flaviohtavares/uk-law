@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 44
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '44'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/44
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 44
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 44. Amendment of the Financial Services and Markets Act 2000 (Carrying on Regulated Activities by Way of Business) Order 2001
+## 44. Amendment of the Financial Services and Markets Act 2000 (Carrying on Regulated Activities by Way of Business) Order 2001[^c-bfe23cad30f45771d406ea0bfb1862b3]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Financial Services and Markets Act 2000 (Carrying on Regulated Activities by Way of Business) Order 2001[^f00048] is amended as follows.
 
@@ -31,5 +35,7 @@ summary: ''
 .
 
 ## Annotations
+
+[^c-bfe23cad30f45771d406ea0bfb1862b3]: Commencement: Reg. 44 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00048]: Footnote: [S.I. 2001/1177](https://www.legislation.gov.uk/uksi/2001/1177), to which there are amendments not relevant to this instrument.

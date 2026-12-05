@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised
 made_date: '2024-08-08'
-text_date: '2025-11-01'
+text_date: '2026-12-04'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2024/13
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Circular Economy (Scotland) Act 2024
 
-> Text as at 2025-11-01.
+> Text as at 2026-12-04.
 >
 > Extent: Scotland.
 
@@ -557,7 +557,7 @@ before the expiry of the representation period.
 
 .
 
-### 15. Household waste requirements[^c-62fac764ced1b8ac38e8cbd49bb5735a][^c-2bd276d57c6d688ed8c592bc40535957]
+### 15. Household waste requirements[^c-62fac764ced1b8ac38e8cbd49bb5735a][^c-2bd276d57c6d688ed8c592bc40535957][^c-62adc5e2d2215687f97316b02bdd1144]
 
 (1) The Environmental Protection Act 1990 is modified as follows.
 
@@ -724,9 +724,7 @@ before the expiry of the representation period.
 
 .
 
-### 16. Code of practice on household waste recycling[^c-483bd4effeeb307af6463d19ac304606]
-
-**Not yet in force.**
+### 16. Code of practice on household waste recycling[^c-483bd4effeeb307af6463d19ac304606][^c-56b939c52ad576d7a4c62a11e2f1d1ed]
 
 (1) The Environmental Protection Act 1990 is modified as follows.
 
@@ -785,9 +783,7 @@ before the expiry of the representation period.
   ,
 - (d) in paragraph (b), for “those” substitute “the authority’s waste management”.
 
-### 17. Targets for local authorities relating to household waste recycling[^c-0e0e21c7d3865c924e29414731600ec8]
-
-**Not yet in force.**
+### 17. Targets for local authorities relating to household waste recycling[^c-0e0e21c7d3865c924e29414731600ec8][^c-f3cc1b1bf685a8bb7ac80b453558419d]
 
 (1) The Environmental Protection Act 1990 is modified as follows.
 
@@ -1290,9 +1286,15 @@ The short title of this Act is the Circular Economy (Scotland) Act 2024.
 
 [^c-2bd276d57c6d688ed8c592bc40535957]: Commencement: [S. 15](https://www.legislation.gov.uk/asp/2024/13/section/15) in force at 1.8.2025 for specified purposes by [S.S.I. 2025/170](https://www.legislation.gov.uk/ssi/2025/170), [reg. 2](https://www.legislation.gov.uk/ssi/2025/170/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/170/schedule)
 
+[^c-62adc5e2d2215687f97316b02bdd1144]: Commencement: [S. 15](https://www.legislation.gov.uk/asp/2024/13/section/15) in force at 4.12.2026 for specified purposes by [S.S.I. 2026/344](https://www.legislation.gov.uk/ssi/2026/344), [reg. 2](https://www.legislation.gov.uk/ssi/2026/344/regulation/2)
+
 [^c-483bd4effeeb307af6463d19ac304606]: Commencement: S. 16 not in force at Royal Assent, see [s. 27](https://www.legislation.gov.uk/asp/2024/13/section/27)
 
+[^c-56b939c52ad576d7a4c62a11e2f1d1ed]: Commencement: [S. 16](https://www.legislation.gov.uk/asp/2024/13/section/16) in force at 4.12.2026 by [S.S.I. 2026/344](https://www.legislation.gov.uk/ssi/2026/344), [reg. 2(1)(b)](https://www.legislation.gov.uk/ssi/2026/344/regulation/2/1/b)
+
 [^c-0e0e21c7d3865c924e29414731600ec8]: Commencement: S. 17 not in force at Royal Assent, see [s. 27](https://www.legislation.gov.uk/asp/2024/13/section/27)
+
+[^c-f3cc1b1bf685a8bb7ac80b453558419d]: Commencement: [S. 17](https://www.legislation.gov.uk/asp/2024/13/section/17) in force at 4.12.2026 by [S.S.I. 2026/344](https://www.legislation.gov.uk/ssi/2026/344), [reg. 2(1)(c)](https://www.legislation.gov.uk/ssi/2026/344/regulation/2/1/c)
 
 [^c-bc10d1c6ea5dfb4fe1809550083362b5]: Commencement: S. 18 not in force at Royal Assent, see [s. 27](https://www.legislation.gov.uk/asp/2024/13/section/27)
 

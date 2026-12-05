@@ -6,9 +6,9 @@ Laws in force under the legislation.gov.uk subject heading **ROAD TRAFFIC**. Rep
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Road Traffic Regulation Act 1984](../../uk-parliament/acts/public/1984/27-road-traffic-regulation-act-1984/README.md) *(changes pending)* — 882 regulations on this topic made under it
+- [Road Traffic Regulation Act 1984](../../uk-parliament/acts/public/1984/27-road-traffic-regulation-act-1984/README.md) *(changes pending)* — 883 regulations on this topic made under it
 - [Road Traffic Act 1991](../../uk-parliament/acts/public/1991/40-road-traffic-act-1991/README.md) *(changes pending)* — 679 regulations on this topic made under it
-- [Road Traffic Act 1988](../../uk-parliament/acts/public/1988/52-road-traffic-act-1988/README.md) *(changes pending)* — 494 regulations on this topic made under it
+- [Road Traffic Act 1988](../../uk-parliament/acts/public/1988/52-road-traffic-act-1988/README.md) *(changes pending)* — 493 regulations on this topic made under it
 - [Tribunals and Inquiries Act 1992](../../uk-parliament/acts/public/1992/53-tribunals-and-inquiries-act-1992.md) *(changes pending)* — 175 regulations on this topic made under it
 - [Traffic Management Act 2004](../../uk-parliament/acts/public/2004/18-traffic-management-act-2004/README.md) *(changes pending)* — 90 regulations on this topic made under it
 - [Finance Act 1973](../../uk-parliament/acts/public/1973/51-finance-act-1973.md) — 89 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Transport Act 2000](../../uk-parliament/acts/public/2000/38-transport-act-2000/README.md) *(changes pending)* — 36 regulations on this topic made under it
 - [Road Traffic Offenders Act 1988](../../uk-parliament/acts/public/1988/53-road-traffic-offenders-act-1988/README.md) *(changes pending)* — 35 regulations on this topic made under it
 - [Goods Vehicles (Licensing of Operators) Act 1995](../../uk-parliament/acts/public/1995/23-goods-vehicles-licensing-of-operators-act-1995/README.md) *(changes pending)* — 23 regulations on this topic made under it
-- [Finance Act 1990](../../uk-parliament/acts/public/1990/29-finance-act-1990/README.md) *(changes pending)* — 19 regulations on this topic made under it
+- [Finance Act 1990](../../uk-parliament/acts/public/1990/29-finance-act-1990/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [Road Safety Act 2006](../../uk-parliament/acts/public/2006/49-road-safety-act-2006/README.md) *(changes pending)* — 16 regulations on this topic made under it
 - [International Carriage of Perishable Foodstuffs Act 1976](../../uk-parliament/acts/public/1976/58-international-carriage-of-perishable-foodstuffs-act-1976.md) — 15 regulations on this topic made under it
 - [Refuse Disposal (Amenity) Act 1978](../../uk-parliament/acts/public/1978/3-refuse-disposal-amenity-act-1978.md) *(changes pending)* — 14 regulations on this topic made under it
@@ -42,7 +42,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 17 |
+| [2026](2026.md) | 18 |
 | [2025](2025.md) | 24 |
 | [2024](2024.md) | 16 |
 | [2023](2023.md) | 18 |
@@ -61,7 +61,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 34 |
 | [2009](2009.md) | 50 |
 | [2008](2008.md) | 66 |
-| [2007](2007.md) | 73 |
+| [2007](2007.md) | 72 |
 | [2006](2006.md) | 53 |
 | [2005](2005.md) | 78 |
 | [2004](2004.md) | 60 |

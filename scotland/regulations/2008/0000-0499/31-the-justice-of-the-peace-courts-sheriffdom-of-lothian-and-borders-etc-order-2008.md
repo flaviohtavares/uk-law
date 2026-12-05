@@ -3,16 +3,16 @@ title: The Justice of the Peace Courts (Sheriffdom of Lothian and Borders) etc. 
 id: ssi/2008/31
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-02-07'
-text_date: null
-extent: null
+text_date: '2008-02-07'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/31
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/31/pdfs/ssien_20080031_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/31/pdfs/ssi_20080031_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/31/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/ssi/2008/31/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Justice of the Peace Courts (Sheriffdom of Lothian and Borders) etc. Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 2008-02-07. See https://www.legislation.gov.uk/changes/affected/ssi/2008/31
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2008 No. 31
 
@@ -44,7 +50,7 @@ The Scottish Ministers make the following Order in exercise of the powers confer
 
 In accordance with section 59(7) and 64(3) of that Act they have consulted with the Sheriff Principal for the Sheriffdom of Lothian and Borders, City of Edinburgh Council, Midlothian Council, West Lothian Council, East Lothian Council and Scottish Borders Council.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-960ed0f3b4d31a7808a836758e18632c]
 
 (1) This Order may be cited as the Justice of the Peace Courts (Sheriffdom of Lothian and Borders) etc. Order 2008 and comes into force on 10th March 2008.
 
@@ -57,21 +63,21 @@ In accordance with section 59(7) and 64(3) of that Act they have consulted with 
 - “the 2007 Act” means the Criminal Proceedings etc. (Reform) (Scotland) Act 2007;
 - “relevant date” means 10th March 2008.
 
-## 2. Establishment of justice of the peace courts
+## 2. Establishment of justice of the peace courts[^c-519757758b0470e6d6337919b81b17d2]
 
 (1) Justice of the peace courts are established, on the relevant date, in each of the sheriff court districts listed in column 1 of Schedule 1 to this Order.
 
 (2) Those justice of the peace courts shall take place at the locations specified in column 2 of Schedule 1 to this Order.
 
-## 3. Disestablishment of district courts
+## 3. Disestablishment of district courts[^c-2f18a552433914d003f80d313ab825e7]
 
 The district courts established for the commission areas listed in Schedule 2 to this Order are disestablished on the relevant date[^f00006].
 
-## 4. Transfer of staff
+## 4. Transfer of staff[^c-08ce885ad194d26ef23250400ff22446]
 
 The scheme to be made by the Scottish Ministers under section 65(2) of the 2007 Act shall contain such information as is sufficient to identify the staff, being staff of the district courts which are disestablished by this Order, to whom the scheme applies.
 
-## 5. Transfer of property, rights and liabilities
+## 5. Transfer of property, rights and liabilities[^c-6c30f433821a17dc54ff9cfc8cf898fb]
 
 (1) All of the property, rights and liabilities of the local authority specified in column 1 of Schedule 3 to this Order, in relation to the heritable property specified in column 2 of that Schedule, are transferred to and vest in the Scottish Ministers on the relevant date.
 
@@ -81,7 +87,7 @@ The scheme to be made by the Scottish Ministers under section 65(2) of the 2007 
 
 (4) Anything done (or having effect as if done) by or in relation to that local authority for the purposes of or in connection with any property, rights and liabilities transferred to the Scottish Ministers by virtue of this article shall, if in force on the relevant date, have effect as if done by or in relation to the Scottish Ministers in so far as that is required for continuing its effect after that date.
 
-## 6. Incidental, consequential and transitional provisions in relation to certain fixed penalties and conditional offers
+## 6. Incidental, consequential and transitional provisions in relation to certain fixed penalties and conditional offers[^c-3e7222163e82762fd3b006c3a0e1a822]
 
 (1) The clerk of a relevant district court must transfer to the clerk of the appointed JP court such records, productions and other documents relating to any conditional offer or fixed penalty notice.
 
@@ -111,7 +117,7 @@ The scheme to be made by the Scottish Ministers under section 65(2) of the 2007 
 - “a notice requesting a hearing” has the same meaning as in section 89(2) of the 1988 Act; and
 - “relevant district court” means a district court disestablished by this Order.
 
-## 7. Partial repeal of the 1975 Act
+## 7. Partial repeal of the 1975 Act[^c-8b723a6e7083728ccb70591f4b423e7c]
 
 (1) The provision of the 1975 Act listed in column 1 of Part 1 of Schedule 4 to this Order, the subject matter being specified in column 2, is repealed.
 
@@ -127,7 +133,7 @@ Edinburgh
 
 7th February 2008
 
-## SCHEDULE 1 — ESTABLISHMENT OF JUSTICE OF THE PEACE COURTS
+## SCHEDULE 1 — ESTABLISHMENT OF JUSTICE OF THE PEACE COURTS[^c-c8f652be445e3a453563cadc179edc06]
 
 Article 2
 
@@ -147,7 +153,7 @@ Article 2
 </tbody>
 </table>
 
-## SCHEDULE 2 — DISESTABLISHMENT OF DISTRICT COURTS: COMMISSION AREAS
+## SCHEDULE 2 — DISESTABLISHMENT OF DISTRICT COURTS: COMMISSION AREAS[^c-5eee3b3094bcb94cb2a1817d2bd88108]
 
 Article 3
 
@@ -157,7 +163,7 @@ Article 3
 - East Lothian Council
 - Scottish Borders Council
 
-## SCHEDULE 3 — TRANSFER OF PROPERTY, RIGHTS AND LIABILITIES
+## SCHEDULE 3 — TRANSFER OF PROPERTY, RIGHTS AND LIABILITIES[^c-ebd5729bf93d4f6ee95888eb4d811813]
 
 Article 5
 
@@ -169,13 +175,13 @@ Article 5
 
 Article 7
 
-### PART 1 — THE 1975 ACT: GENERAL REPEAL
+### PART 1 — THE 1975 ACT: GENERAL REPEAL[^c-90f47e01a6fe30930bd07ff73b9bbec3]
 
 | Column 1 (provision of the 1975 Act) | Column 2 (subject matter) |
 | --- | --- |
 | Section 5(7) | Stipendiary magistrates |
 
-### PART 2 — THE 1975 ACT: PROVISIONS WHICH CEASE TO HAVE EFFECT IN THE SHERIFFDOM OF LOTHIAN AND BORDERS
+### PART 2 — THE 1975 ACT: PROVISIONS WHICH CEASE TO HAVE EFFECT IN THE SHERIFFDOM OF LOTHIAN AND BORDERS[^c-2901a177df24ffb1915dfd2962b6cc8e]
 
 <table>
 <thead>
@@ -216,6 +222,8 @@ Article 7 and Schedule 4 make provision in relation to the repeal of various sec
 
 [^f00001]: Footnote: [2007 asp 6](https://www.legislation.gov.uk/asp/2007/6).
 
+[^c-960ed0f3b4d31a7808a836758e18632c]: Commencement: Art. 1 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
 [^f00002]: Footnote: [1975 c. 20](https://www.legislation.gov.uk/ukpga/1975/20).
 
 [^f00003]: Footnote: [1988 c. 53](https://www.legislation.gov.uk/ukpga/1988/53).
@@ -224,7 +232,29 @@ Article 7 and Schedule 4 make provision in relation to the repeal of various sec
 
 [^f00005]: Footnote: [2004 asp 8](https://www.legislation.gov.uk/asp/2004/8).
 
+[^c-519757758b0470e6d6337919b81b17d2]: Commencement: Art. 2 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-2f18a552433914d003f80d313ab825e7]: Commencement: Art. 3 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
 [^f00006]: Footnote: District courts were established for commission areas by virtue of section 1(1) of the 1975 Act. “Commission areas” is defined in section 26 of that Act as “the area of a local authority”. “Local authority” is defined as a “council constituted under section 2 of the [Local Government etc. (Scotland) Act 1994” (c.39)](https://www.legislation.gov.uk/ukpga/1994/39).
+
+[^c-08ce885ad194d26ef23250400ff22446]: Commencement: Art. 4 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-6c30f433821a17dc54ff9cfc8cf898fb]: Commencement: Art. 5 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-3e7222163e82762fd3b006c3a0e1a822]: Commencement: Art. 6 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-8b723a6e7083728ccb70591f4b423e7c]: Commencement: Art. 7 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-c8f652be445e3a453563cadc179edc06]: Commencement: Sch. 1 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-5eee3b3094bcb94cb2a1817d2bd88108]: Commencement: Sch. 2 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-ebd5729bf93d4f6ee95888eb4d811813]: Commencement: Sch. 3 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-90f47e01a6fe30930bd07ff73b9bbec3]: Commencement: Sch. 4 Pt. 1 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
+
+[^c-2901a177df24ffb1915dfd2962b6cc8e]: Commencement: Sch. 4 Pt. 2 in force at 10.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2008/31/article/1/1)
 
 [^f00007]: Footnote: Section 17(3) and (4) of the 1975 Act were repealed by article 3(d) of the District Courts and Justices of the Peace (Scotland) Order 2007 ([S.S.I. 2007/480](https://www.legislation.gov.uk/ssi/2007/480)).
 

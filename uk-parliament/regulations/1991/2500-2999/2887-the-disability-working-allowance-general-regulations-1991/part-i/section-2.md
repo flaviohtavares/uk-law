@@ -2,7 +2,7 @@
 title: The Disability Working Allowance (General) Regulations 1991, section 2
 act: The Disability Working Allowance (General) Regulations 1991
 section: '2'
-status: revised-with-pending-changes
+status: revised
 text_date: '2018-04-11'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1991/2887/section/2
@@ -12,7 +12,7 @@ summary: ''
 
 # The Disability Working Allowance (General) Regulations 1991, section 2
 
-> **Warning: changes not yet applied to this text (16).** Text as at 2018-04-11. See https://www.legislation.gov.uk/changes/affected/uksi/1991/2887
+> Text as at 2018-04-11.
 >
 > Extent: England, Wales, Scotland.
 

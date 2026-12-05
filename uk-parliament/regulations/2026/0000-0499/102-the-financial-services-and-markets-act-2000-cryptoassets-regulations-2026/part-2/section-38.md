@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 38
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '38'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/38
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 38
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 38. FCA’s power to require information from persons not subject to a requirement imposed by virtue of any other provision of this Part: cryptoasset designated activities
+## 38. FCA’s power to require information from persons not subject to a requirement imposed by virtue of any other provision of this Part: cryptoasset designated activities[^c-c458ccc5f34001f19a2bb6bb3c47553a]
+
+*Extent: E+W+S+N.I.*
 
 (1) This regulation applies—
 
@@ -51,3 +55,7 @@ in such manner as it may reasonably require.
 - “**specified**” means—
   - (a) in paragraphs (2) and (3), specified by the notice, and
   - (b) in paragraph (4), specified by the authorisation.
+
+## Annotations
+
+[^c-c458ccc5f34001f19a2bb6bb3c47553a]: Commencement: Reg. 38 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)

@@ -5,13 +5,13 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised-with-pending-changes
 made_date: '2002-12-17'
-text_date: '2020-06-26'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/2002/3152
 pdf_urls:
 - http://www.legislation.gov.uk/nisi/2002/3152/pdfs/uksi_20023152_en.pdf
 - http://www.legislation.gov.uk/nisi/2002/3152/data.pdf
-pending_changes: 3
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvency (Northern Ireland) Order 2002
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2020-06-26. See https://www.legislation.gov.uk/changes/affected/nisi/2002/3152
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nisi/2002/3152
 >
 > Extent: Northern Ireland.
 

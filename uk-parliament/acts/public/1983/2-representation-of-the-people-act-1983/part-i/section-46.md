@@ -3,7 +3,7 @@ title: Representation of the People Act 1983, section 46
 act: Representation of the People Act 1983
 section: '46'
 status: revised-with-pending-changes
-text_date: '2026-11-05'
+text_date: '2026-11-25'
 extent: W
 source_url: https://www.legislation.gov.uk/ukpga/1983/2/section/46
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Representation of the People Act 1983, section 46
 
-> **Warning: changes not yet applied to this text (43).** Text as at 2026-11-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
+> **Warning: changes not yet applied to this text (41).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
 >
 > Extent: Wales.
 

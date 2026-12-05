@@ -3,16 +3,16 @@ title: The Criminal Legal Aid (General) Regulations 2013
 id: uksi/2013/9
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2013-01-09'
-text_date: '2026-10-01'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2013/9
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2013/9/pdfs/uksiem_20130009_en.pdf
 - http://www.legislation.gov.uk/uksi/2013/9/pdfs/uksi_20130009_en.pdf
 - http://www.legislation.gov.uk/uksi/2013/9/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Criminal Legal Aid (General) Regulations 2013
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2013/9
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales.
 
@@ -155,7 +155,7 @@ The following proceedings are criminal proceedings for the purposes of section 1
 - (ua)[^c-d50dd54c1bcda0fe6a641901a300b3de] proceedings under sections 14(1)(b) and (c), 15 and 20 to 22 of the Modern Slavery Act 2015 in relation to slavery and trafficking prevention orders;
 - (ub) proceedings under sections 23 and 27 to 29 of the Modern Slavery Act 2015 in relation to slavery and trafficking risk orders, and
 - (uc)[^c-c9bb356710f494a4fa39d3bc5205a955] proceedings under Part 2 of the Offensive Weapons Act 2019 in relation to a knife crime prevention order or an interim knife crime prevention order;
-- (ud)[^c-a767132612884e617f421ffe1d013a08] proceedings under sections 1, 4, 5 and 7 of the Stalking Protection Act 2019 in relation to stalking protection orders and interim stalking protection orders, [^c-9937bd878ed9c51713e08437a167fe47]...
+- (ud)[^c-a767132612884e617f421ffe1d013a08] proceedings under sections 1, 2A,[^c-09785b900ac14d956f4b0fd6dad554c6] 4, 5 and 7 of the Stalking Protection Act 2019 in relation to stalking protection orders and interim stalking protection orders, [^c-9937bd878ed9c51713e08437a167fe47]...
 - (ue)[^c-212547b53a5a3eb981d3bbf54024b367] a hearing under section 26(2)[^c-9744921550379b0937a625b6d7f480a8]... of the Domestic Abuse Act 2021 in relation to breach of a domestic abuse protection notice;
 - (uf) proceedings under section 31(3), (5) and (6) of the Domestic Abuse Act 2021 in relation to domestic abuse protection orders, including an application to vary or discharge an order made under those sections and related appeals under section 46(3) or (4) of the Act[^c-69337db1c88a8c8e548c6347f206aa72];
 - (ufa)[^c-318dd28e478a72a07a35cd68cdfc4e55] proceedings under section 44(2)(b) of the Domestic Abuse Act 2021, in relation to the variation or discharge of a domestic abuse protection order in a case where that court could make a domestic abuse protection order under section 31(3), (5) or (6), and related appeals under section 46(4) of that Act;
@@ -654,6 +654,8 @@ Part 6 makes provision for the application of these Regulations to legal persons
 [^c-c9bb356710f494a4fa39d3bc5205a955]: Textual amendment: Reg. 9(uc) inserted (5.7.2021 in relation to the metropolitan police district for the specified period) by [Offensive Weapons Act 2019 (c. 17)](https://www.legislation.gov.uk/ukpga/2019/17), [ss. 32(2)](https://www.legislation.gov.uk/ukpga/2019/17/section/32/2), [70(1)](https://www.legislation.gov.uk/ukpga/2019/17/section/70/1) (with [s. 32(3)](https://www.legislation.gov.uk/ukpga/2019/17/section/32/3)); [S.I. 2021/762](https://www.legislation.gov.uk/uksi/2021/762), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/762/regulation/1/2), [2(1)](https://www.legislation.gov.uk/uksi/2021/762/regulation/2/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2021/762/regulation/4))
 
 [^c-a767132612884e617f421ffe1d013a08]: Textual amendment: Reg. 9(ud) inserted (20.1.2020) by [The Criminal Legal Aid (General) (Amendment) Regulations 2020 (S.I. 2020/8)](https://www.legislation.gov.uk/uksi/2020/8), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/8/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2020/8/regulation/2)
+
+[^c-09785b900ac14d956f4b0fd6dad554c6]: Textual amendment: Word in [reg. 9(ud)](https://www.legislation.gov.uk/uksi/2013/9/regulation/9/ud) inserted (26.11.2026) by [The Criminal Legal Aid (General) (Amendment) Regulations 2026 (S.I. 2026/955)](https://www.legislation.gov.uk/uksi/2026/955), [regs. 1(5)](https://www.legislation.gov.uk/uksi/2026/955/regulation/1/5), [2(5)](https://www.legislation.gov.uk/uksi/2026/955/regulation/2/5); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
 
 [^c-9937bd878ed9c51713e08437a167fe47]: Textual amendment: Word in reg. 9(ud) omitted (27.11.2024) by virtue of [The Legal Aid, Sentencing and Punishment of Offenders Act 2012 (Legal Aid: Family and Domestic Abuse) (Miscellaneous Amendments) Order 2023 (S.I. 2023/150)](https://www.legislation.gov.uk/uksi/2023/150), [arts. 3(3)](https://www.legislation.gov.uk/uksi/2023/150/article/3/3), [8(a)](https://www.legislation.gov.uk/uksi/2023/150/article/8/a)
 

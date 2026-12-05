@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 58
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '58'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/58
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 58
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 58. Information to be supplied to a party to a contract with a person to whom regulation 56 applies
+## 58. Information to be supplied to a party to a contract with a person to whom regulation 56 applies[^c-7048394b477711eace50963f991e8139]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person to whom regulation 56 (temporary exemption relating to pre-existing contracts) applies (“**A**”) must notify each party to a pre-existing contract with A—
 
@@ -34,3 +38,7 @@ of that material change.
 (4) Notifications under paragraph (3) must be made as soon as reasonably practicable after the material change referred to in that paragraph came to the notice to A.
 
 (5) Notifications under paragraphs (1) and (3) must be made in such manner and contain or be accompanied by such information as the FCA may require.
+
+## Annotations
+
+[^c-7048394b477711eace50963f991e8139]: Commencement: Reg. 58 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)

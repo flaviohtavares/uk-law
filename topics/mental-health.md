@@ -154,7 +154,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2008**
 
 - [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Amendment Order 2008](../scotland/regulations/2008/0000-0499/116-the-adult-support-and-protection-scotland-act-2007-commencement-no-2-and-transit.md) *(as originally made)*
-- [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008](../scotland/regulations/2008/0000-0499/49-the-adult-support-and-protection-scotland-act-2007-commencement-no-2-and-transit.md) *(as originally made)*
+- [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008](../scotland/regulations/2008/0000-0499/49-the-adult-support-and-protection-scotland-act-2007-commencement-no-2-and-transit.md) *(changes pending)*
 - [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 3 and Related Amendments) Order 2008](../scotland/regulations/2008/0000-0499/314-the-adult-support-and-protection-scotland-act-2007-commencement-no-3-and-related.md) *(as originally made)*
 - [The Mental Health (Absconding Patients from Other Jurisdictions) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/333-the-mental-health-absconding-patients-from-other-jurisdictions-scotland-regulati.md) *(as originally made)*
 - [The Mental Health (Approval of Persons to be Approved Mental Health Professionals) (Wales) Regulations 2008](../wales/regulations/2008/2000-2499/2436-the-mental-health-approval-of-persons-to-be-approved-mental-health-professionals.md)

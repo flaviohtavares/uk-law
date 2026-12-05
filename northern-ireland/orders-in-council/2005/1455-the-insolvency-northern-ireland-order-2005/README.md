@@ -3,15 +3,15 @@ title: The Insolvency (Northern Ireland) Order 2005
 id: nisi/2005/1455
 type: NorthernIrelandOrderInCouncil
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2005-06-07'
-text_date: '2020-06-26'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/2005/1455
 pdf_urls:
 - http://www.legislation.gov.uk/nisi/2005/1455/pdfs/uksi_20051455_en.pdf
 - http://www.legislation.gov.uk/nisi/2005/1455/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvency (Northern Ireland) Order 2005
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2020-06-26. See https://www.legislation.gov.uk/changes/affected/nisi/2005/1455
+> Text as at 2026-10-16.
 >
 > Extent: Northern Ireland.
 

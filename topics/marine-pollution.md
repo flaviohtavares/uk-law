@@ -10,7 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-120 in force.
+121 in force.
 
 **2026**
 
@@ -19,6 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Marine Licensing (Exempted Activities and Fees) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1110-the-marine-licensing-exempted-activities-and-fees-amendment-regulations-2026.md)
 - [The Marine Licensing (Exempted Activities) (Wales) (Amendment) Order 2026](../wales/regulations/2026/0000-0499/21-the-marine-licensing-exempted-activities-wales-amendment-order-2026.md) *(as originally made)*
 - [The Marine Licensing (Miscellaneous Provisions) (Amendment etc.) Order 2026](../uk-parliament/regulations/2026/0500-0999/676-the-marine-licensing-miscellaneous-provisions-amendment-etc-order-2026.md)
+- [The Marine Licensing (Notices Appeals) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1270-the-marine-licensing-notices-appeals-amendment-regulations-2026.md) *(as originally made)*
 - [The Merchant Shipping (Control and Management of Ships’ Ballast Water and Sediments) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/305-the-merchant-shipping-control-and-management-of-ships-ballast-water-and-sediment.md) *(as originally made)*
 
 **2024**

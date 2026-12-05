@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 13
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '13'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 13
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 13. General requirements to be met by a qualifying cryptoasset disclosure document or supplementary disclosure document
+## 13. General requirements to be met by a qualifying cryptoasset disclosure document or supplementary disclosure document[^c-73e63acf811090112b3726820bf74641]
+
+*Extent: E+W+S+N.I.*
 
 (1) A qualifying cryptoasset disclosure document must contain the information which is material to a person considering buying or subscribing for the qualifying cryptoasset to enable that person to make an informed assessment of—
 
@@ -48,3 +52,7 @@ summary: ''
 
 - (a) designated activity rules made by virtue of regulation 9, or
 - (b) rules made by the relevant authorised operator.
+
+## Annotations
+
+[^c-73e63acf811090112b3726820bf74641]: Commencement: Reg. 13 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)

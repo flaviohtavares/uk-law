@@ -3,14 +3,14 @@ title: The Community Care (Personal Care and Nursing Care) (Scotland) Amendment 
 id: ssi/2008/78
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-03-03'
-text_date: null
-extent: null
+text_date: '2008-04-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/78
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/78/pdfs/ssi_20080078_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/78/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/78/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Community Care (Personal Care and Nursing Care) (Scotland) Amendment Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2008-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2008/78
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 78
 
@@ -39,11 +43,11 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 In accordance with section 23(3)(a) of that Act, a draft of this instrument has been laid before and approved by resolution of the Scottish Parliament.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-46875ea90b40da8492c6bbf67277e669]
 
 These Regulations may be cited as the Community Care (Personal Care and Nursing Care) (Scotland) Amendment Regulations 2008 and come into force on 1st April 2008.
 
-## 2. Amendment of the Community Care (Personal Care and Nursing Care) (Scotland) Regulations 2002
+## 2. Amendment of the Community Care (Personal Care and Nursing Care) (Scotland) Regulations 2002[^c-f47a396151c6506405c5c9e729799774]
 
 (1) The Community Care (Personal Care and Nursing Care) (Scotland) Regulations 2002[^f00002] are amended in accordance with paragraph (2).
 
@@ -77,5 +81,9 @@ No Regulatory Impact Assessment has been prepared in respect of these Regulation
 ## Annotations
 
 [^f00001]: Footnote: [2002 asp 5](https://www.legislation.gov.uk/asp/2002/5).
+
+[^c-46875ea90b40da8492c6bbf67277e669]: Commencement: Reg. 1 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/78/regulation/1)
+
+[^c-f47a396151c6506405c5c9e729799774]: Commencement: Reg. 2 in force at 1.4.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/78/regulation/1)
 
 [^f00002]: Footnote: [S.S.I. 2002/303](https://www.legislation.gov.uk/ssi/2002/303) as amended by [S.S.I. 2005/445](https://www.legislation.gov.uk/ssi/2005/445).

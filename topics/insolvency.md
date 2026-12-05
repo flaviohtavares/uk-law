@@ -10,11 +10,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Insolvency (Northern Ireland) Order 1989](../northern-ireland/orders-in-council/1989/2405-the-insolvency-northern-ireland-order-1989/README.md) *(changes pending)* — 67 regulations on this topic made under it
 - [Corporate Insolvency and Governance Act 2020](../uk-parliament/acts/public/2020/12-corporate-insolvency-and-governance-act-2020/README.md) *(changes pending)* — 20 regulations on this topic made under it
 - [Company Directors Disqualification Act 1986](../uk-parliament/acts/public/1986/46-company-directors-disqualification-act-1986.md) *(changes pending)* — 17 regulations on this topic made under it
-- [Small Business, Enterprise and Employment Act 2015](../uk-parliament/acts/public/2015/26-small-business-enterprise-and-employment-act-2015/README.md) *(changes pending)* — 14 regulations on this topic made under it
+- [Small Business, Enterprise and Employment Act 2015](../uk-parliament/acts/public/2015/26-small-business-enterprise-and-employment-act-2015/README.md) — 14 regulations on this topic made under it
 - [Bankruptcy (Scotland) Act 2016](../scotland/acts/2016/21-bankruptcy-scotland-act-2016/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [The Company Directors Disqualification (Northern Ireland) Order 2002](../northern-ireland/orders-in-council/2002/3150-the-company-directors-disqualification-northern-ireland-order-2002.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Insolvency Act 2000](../uk-parliament/acts/public/2000/39-insolvency-act-2000/README.md) *(changes pending)* — 6 regulations on this topic made under it
-- [The Insolvency (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1455-the-insolvency-northern-ireland-order-2005/README.md) *(changes pending)* — 5 regulations on this topic made under it
+- [The Insolvency (Northern Ireland) Order 2005](../northern-ireland/orders-in-council/2005/1455-the-insolvency-northern-ireland-order-2005/README.md) — 5 regulations on this topic made under it
 - [Bankruptcy and Diligence (Scotland) Act 2024](../scotland/acts/2024/9-bankruptcy-and-diligence-scotland-act-2024.md) — 3 regulations on this topic made under it
 - [Social Housing (Regulation) Act 2023](../uk-parliament/acts/public/2023/36-social-housing-regulation-act-2023/README.md) — 3 regulations on this topic made under it
 - [Technical and Further Education Act 2017](../uk-parliament/acts/public/2017/19-technical-and-further-education-act-2017/README.md) — 3 regulations on this topic made under it
@@ -289,8 +289,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2008**
 
-- [The Bankruptcy Fees (Scotland) Amendment (No. 2) Regulations 2008](../scotland/regulations/2008/0000-0499/79-the-bankruptcy-fees-scotland-amendment-no-2-regulations-2008.md) *(as originally made)*
-- [The Bankruptcy Fees (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/5-the-bankruptcy-fees-scotland-amendment-regulations-2008.md) *(as originally made)*
+- [The Bankruptcy Fees (Scotland) Amendment (No. 2) Regulations 2008](../scotland/regulations/2008/0000-0499/79-the-bankruptcy-fees-scotland-amendment-no-2-regulations-2008.md) *(changes pending)*
+- [The Bankruptcy Fees (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/5-the-bankruptcy-fees-scotland-amendment-regulations-2008.md) *(changes pending)*
 - [The Bankruptcy and Diligence etc. (Scotland) Act 2007 (Commencement No. 2 and Saving) Order 2008](../scotland/regulations/2008/0000-0499/45-the-bankruptcy-and-diligence-etc-scotland-act-2007-commencement-no-2-and-saving.md) *(as originally made)*
 - [The Bankruptcy and Diligence etc. (Scotland) Act 2007 (Commencement No. 3, Savings and Transitionals) Order 2008](../scotland/regulations/2008/0000-0499/115-the-bankruptcy-and-diligence-etc-scotland-act-2007-commencement-no-3-savings-and.md)
 - [The Insolvency (Amendment) Regulations 2008](../uk-parliament/regulations/2008/0500-0999/670-the-insolvency-amendment-regulations-2008.md) *(as originally made)*
@@ -473,7 +473,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Civil Courts (Amendment No. 4) Order 1994](../uk-parliament/regulations/1994/2500-2999/2893-the-civil-courts-amendment-no-4-order-1994.md) *(as originally made)*
 - [The Insolvency Fees (Amendment) Order 1994](../uk-parliament/regulations/1994/2500-2999/2541-the-insolvency-fees-amendment-order-1994.md) *(as originally made)*
-- [The Insolvency Regulations 1994](../uk-parliament/regulations/1994/2500-2999/2507-the-insolvency-regulations-1994.md) *(as originally made)*
+- [The Insolvency Regulations 1994](../uk-parliament/regulations/1994/2500-2999/2507-the-insolvency-regulations-1994.md) *(changes pending)*
 - [The Insolvent Partnerships Order 1994](../uk-parliament/regulations/1994/2000-2499/2421-the-insolvent-partnerships-order-1994/README.md)
 
 **1993**

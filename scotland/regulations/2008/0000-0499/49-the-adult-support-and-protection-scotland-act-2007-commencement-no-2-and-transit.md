@@ -3,14 +3,14 @@ title: The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 
 id: ssi/2008/49
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-02-20'
-text_date: null
-extent: null
+text_date: '2008-02-20'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/49
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/49/pdfs/ssi_20080049_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/49/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/49/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2008-02-20. See https://www.legislation.gov.uk/changes/affected/ssi/2008/49
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 49 (C. 6)
 
@@ -37,7 +41,7 @@ Made
 
 The Scottish Ministers make the following Order in exercise of the powers conferred by section 79(3) and (4) of the Adult Support and Protection (Scotland) Act 2007[^f00001].
 
-## 1. Citation and interpretation
+## 1. Citation and interpretation[^c-81c75279d0a3815377563e2a40b58e30]
 
 (1) This Order may be cited as the Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008.
 
@@ -46,17 +50,17 @@ The Scottish Ministers make the following Order in exercise of the powers confer
 - (a) “the 2000 Act” means the Adults with Incapacity (Scotland) Act 2000[^f00002];
 - (b) references to sections, schedules and parts are, unless otherwise stated, references to sections and parts of, and schedules to, the Adult Support and Protection (Scotland) Act 2007.
 
-## 2. Commencement
+## 2. Commencement[^c-47bc12ad0364157bc5b04bf63d08f574]
 
 (1) Part 2, in so far as it is not already in force, shall come into force on 1st April 2008.
 
 (2) Section 74, section 77(2) and Schedule 2, in so far as they relate to section 146 of the Mental Health Act 1983[^f00003],come into force on 1st October 2008.
 
-## 3. Transitional provisions
+## 3. Transitional provisions[^c-028f6e4c4b20a034e65ff69dd0efc928]
 
 An application under section 26 of the 2000 Act for authority to intromit with funds made before the coming into force of the substitution of Part 3 of the 2000 Act by section 58, but not granted or refused before that date, shall be treated on or after that date as if it were an application under section 25 of the 2000 Act (as substituted by section 58).
 
-**4.** A certificate of authority issued under section 26(4)(b) of the 2000 Act before the coming into force of the substitution of Part 3 of the 2000 Act by section 58, shall be treated on or after that date as if it were a certificate issued under section 25(4)(b) of the 2000 Act (as substituted by section 58).
+**4.**[^c-dec5bffe7b0f7f9ad5f002dcf6e33778] A certificate of authority issued under section 26(4)(b) of the 2000 Act before the coming into force of the substitution of Part 3 of the 2000 Act by section 58, shall be treated on or after that date as if it were a certificate issued under section 25(4)(b) of the 2000 Act (as substituted by section 58).
 
 FERGUS EWING
 
@@ -112,9 +116,17 @@ The following provisions of the Act have been brought into force by the Adult Su
 
 [^f00001]: Footnote: [2007 asp 10](https://www.legislation.gov.uk/asp/2007/10).
 
+[^c-81c75279d0a3815377563e2a40b58e30]: Commencement: Art. 1 in force at made date
+
 [^f00002]: Footnote: [2000 asp 4](https://www.legislation.gov.uk/asp/2000/4).
 
+[^c-47bc12ad0364157bc5b04bf63d08f574]: Commencement: Art. 2 in force at made date
+
 [^f00003]: Footnote: [1983 c. 20](https://www.legislation.gov.uk/ukpga/1983/20).
+
+[^c-028f6e4c4b20a034e65ff69dd0efc928]: Commencement: Art. 3 in force at made date
+
+[^c-dec5bffe7b0f7f9ad5f002dcf6e33778]: Commencement: Art. 4 in force at made date
 
 [^f00004]: Footnote: [1948 c. 29](https://www.legislation.gov.uk/ukpga/1948/29).
 

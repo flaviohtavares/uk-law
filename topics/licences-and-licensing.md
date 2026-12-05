@@ -52,7 +52,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2021**
 
-- [The Alcohol Licensing (Coronavirus) (Regulatory Easements) (Amendment) Regulations 2021](../uk-parliament/regulations/2021/1000-1499/1049-the-alcohol-licensing-coronavirus-regulatory-easements-amendment-regulations-202.md) *(as originally made)*
+- [The Alcohol Licensing (Coronavirus) (Regulatory Easements) (Amendment) Regulations 2021](../uk-parliament/regulations/2021/1000-1499/1049-the-alcohol-licensing-coronavirus-regulatory-easements-amendment-regulations-202.md) *(changes pending)*
 - [The Immigration (Restrictions on Employment and Residential Accommodation) (Prescribed Requirements and Codes of Practice) and Licensing Act 2003 (Personal and Premises Licences) (Forms) Order 2021](../uk-parliament/regulations/2021/0500-0999/689-the-immigration-restrictions-on-employment-and-residential-accommodation-prescri.md) *(as originally made)*
 - [The Licensing Act 2003 (2020 UEFA European Championship Licensing Hours) Order 2021](../uk-parliament/regulations/2021/0500-0999/821-the-licensing-act-2003-2020-uefa-european-championship-licensing-hours-order-202.md) *(as originally made)*
 

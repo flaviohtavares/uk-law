@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2020-06-25'
-text_date: '2022-02-14'
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2020/12
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2020/12/pdfs/ukpgaen_20200012_en.pdf
 - http://www.legislation.gov.uk/ukpga/2020/12/pdfs/ukpga_20200012_en.pdf
 - http://www.legislation.gov.uk/ukpga/2020/12/data.pdf
-pending_changes: 4
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Corporate Insolvency and Governance Act 2020
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2022-02-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/ukpga/2020/12
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

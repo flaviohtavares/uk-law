@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **ROAD TRAFFIC AND VE
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Road Traffic (Northern Ireland) Order 1981](../northern-ireland/orders-in-council/1981/154-road-traffic-northern-ireland-order-1981/README.md) *(changes pending)* — 180 regulations on this topic made under it
-- [The Road Traffic (Northern Ireland) Order 1995](../northern-ireland/orders-in-council/1995/2994-the-road-traffic-northern-ireland-order-1995/README.md) *(changes pending)* — 113 regulations on this topic made under it
+- [The Road Traffic (Northern Ireland) Order 1995](../northern-ireland/orders-in-council/1995/2994-the-road-traffic-northern-ireland-order-1995/README.md) *(changes pending)* — 114 regulations on this topic made under it
 - [The Road Traffic Offenders (Northern Ireland) Order 1996](../northern-ireland/orders-in-council/1996/1320-the-road-traffic-offenders-northern-ireland-order-1996/README.md) *(changes pending)* — 40 regulations on this topic made under it
 - [The Road Traffic (Northern Ireland) Order 2007](../northern-ireland/orders-in-council/2007/916-the-road-traffic-northern-ireland-order-2007/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [The Road Traffic Regulation (Northern Ireland) Order 1997](../northern-ireland/orders-in-council/1997/276-the-road-traffic-regulation-northern-ireland-order-1997/README.md) *(changes pending)* — 17 regulations on this topic made under it
@@ -16,10 +16,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-469 in force.
+470 in force.
 
 **2026**
 
+- [The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/211-the-motor-vehicles-construction-and-use-amendment-regulations-northern-ireland-2.md) *(as originally made)*
 - [The Motor Vehicles (Driving Licences) (Amendment No. 2) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/119-the-motor-vehicles-driving-licences-amendment-no-2-regulations-northern-ireland.md)
 - [The Motor Vehicles (Driving Licences) (Amendment No. 3) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/129-the-motor-vehicles-driving-licences-amendment-no-3-regulations-northern-ireland.md)
 - [The Motor Vehicles (Driving Licences) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/118-the-motor-vehicles-driving-licences-amendment-regulations-northern-ireland-2026.md)

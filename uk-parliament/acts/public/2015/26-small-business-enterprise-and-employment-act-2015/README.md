@@ -3,16 +3,16 @@ title: Small Business, Enterprise and Employment Act 2015
 id: ukpga/2015/26
 type: UnitedKingdomPublicGeneralAct
 category: primary
-status: revised-with-pending-changes
+status: revised
 made_date: '2015-03-26'
-text_date: '2026-05-18'
+text_date: '2026-10-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2015/26
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2015/26/pdfs/ukpgaen_20150026_en.pdf
 - http://www.legislation.gov.uk/ukpga/2015/26/pdfs/ukpga_20150026_en.pdf
 - http://www.legislation.gov.uk/ukpga/2015/26/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Small Business, Enterprise and Employment Act 2015
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-05-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2015/26
+> Text as at 2026-10-16.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

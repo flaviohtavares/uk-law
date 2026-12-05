@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 61
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '61'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/61
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 61
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 61. Information gathering
+## 61. Information gathering[^c-f5221cd0e94cac8919581ad2446ce0a3]
+
+*Extent: E+W+S+N.I.*
 
 The following provisions of the Act apply to a person to whom regulation 56 (temporary exemption relating to pre-existing contracts) applies as if they were an authorised person under the Act in relation to the carrying on of that activity—
 
@@ -24,6 +28,8 @@ The following provisions of the Act apply to a person to whom regulation 56 (tem
 - (d) section 177 (offences)[^f00063].
 
 ## Annotations
+
+[^c-f5221cd0e94cac8919581ad2446ce0a3]: Commencement: Reg. 61 in force at 25.2.2026 for specified purposes and at 25.10.2027 in so far as not already in force, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)
 
 [^f00060]: Footnote: Section 165 was amended by Schedule 2 to the Financial Services Act 2010, Schedule 12 to the Financial Services Act 2012, Schedule 2 to the Bank of England and Financial Services Act 2016, section 9(3) of the Financial Services and Markets Act 2023, [S.I. 2015/575](https://www.legislation.gov.uk/uksi/2015/575), [2022/466](https://www.legislation.gov.uk/uksi/2022/466), [2024/1083](https://www.legislation.gov.uk/uksi/2024/1083), and [2025/22](https://www.legislation.gov.uk/uksi/2025/22).
 

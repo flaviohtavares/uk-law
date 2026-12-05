@@ -3,7 +3,7 @@ title: Representation of the People Act 1983, SCHEDULE 1
 act: Representation of the People Act 1983
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2026-11-05'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1983/2/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Representation of the People Act 1983, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (43).** Text as at 2026-11-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
+> **Warning: changes not yet applied to this text (41).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/2
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -926,7 +926,7 @@ In the case of an election held in England and Wales or Scotland, see rule 40ZB 
 
 *Extent: E+W+S*
 
-**37.**[^c14509671][^c14509681][^c14509692][^c-dfd9cf1a0133556fa49320142126135f][^c19541391] (1) Subject to rule 35(3) and to paragraphs[^c-16be164b3e6ea7ed190a870d48dbee32] (1A) to (1P), a ballot paper shall be delivered to a voter who applies for one, and immediately before delivery—
+**37.**[^c14509671][^c14509681][^c14509692][^c-dfd9cf1a0133556fa49320142126135f][^c19541391] (1) Subject to rule 35(3) and to paragraphs (1A) to (1P), a[^c-16be164b3e6ea7ed190a870d48dbee32] ballot paper shall be delivered to a voter who applies for one, and immediately before delivery—
 
 - (a)[^c-3aab02f22ddcd2c36594b2d747c34db2] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (b) the number of the elector shall be marked on the list mentioned in rule 29(3)(e) beside the number of the ballot paper to be issued to him;
@@ -1103,6 +1103,7 @@ See rule 40ZB (procedure where ballot paper is refused under this paragraph).
 
 - (a)[^c19541301] a [^M_F_6b531658-cba2-428a-9842-c6c634232f3e]... licence to drive a motor vehicle if the licence bears the photograph of the person to whom it is issued;
 - (b) a [^M_F_4b81fc18-3057-4e57-8e75-f23f81e3bba0]... passport issued by the Government of the United Kingdom or by the Government of the Republic of Ireland;
+- (ba)[^c-684829fedc0e1532e1b1369d9238cda1] a passport or passport card issued by a country listed in [Schedule 3](https://www.legislation.gov.uk/ukpga/1981/61/schedule/3) to the [British Nationality Act 1981](https://www.legislation.gov.uk/ukpga/1981/61/contents) (countries whose citizens are Commonwealth citizens);
 - (c) [^c19541321]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (d) [^c19541321]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (e) [^c19541321]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1114,7 +1115,10 @@ See rule 40ZB (procedure where ballot paper is refused under this paragraph).
 - (k) a War Disablement SmartPass or[^c-4a3edd635692b33b676af944e3d55ad2] War Disabled SmartPass, issued under the Northern Ireland Concessionary Fares Scheme for use from 1st May 2002;
 - (l) a 60+ SmartPass issued under the Northern Ireland Concessionary Fares Scheme for use from 1st October 2008;[^M_F_390451c1-8dfe-4ed0-8ac0-cdea27f0304e]
 - (m)[^c-1a48ff5b9dfde2c4b7578037e93dc06e] a Half Fare SmartPass issued under the Northern Ireland Concessionary Fares Scheme for use from 1 April 2004;
-- (n) a biometric immigration document issued in accordance with regulations under section 5 of the UK Borders Act 2007.
+- (n) a biometric immigration document issued in accordance with regulations under section 5 of the UK Borders Act 2007;
+- (o)[^c-1ec58389baa0a3c28cb7a0400507c58f] an identity card bearing the Proof of Age Standards Scheme hologram (a PASS card);
+- (p) a badge of a form prescribed under [section 21](https://www.legislation.gov.uk/ukpga/1970/44/section/21) of the [Chronically Sick and Disabled Persons Act 1970](https://www.legislation.gov.uk/ukpga/1970/44/contents) or [section 14](https://www.legislation.gov.uk/ukpga/1978/53/section/14) of the [Chronically Sick and Disabled Persons (Northern Ireland) Act 1978](https://www.legislation.gov.uk/ukpga/1978/53/contents) (Blue Badge Scheme);
+- (q) a Ministry of Defence Form 100 (HM Armed Forces Veteran Card).
 
 In sub-paragraph (a) a licence to drive a motor vehicle is a licence granted under Part 3 of the Road Traffic Act 1972 or Part 3 of the Road Traffic Act 1988[^c19541371] [^M_F_d7c0fcb4-2ee1-4fed-e8a6-2fa7943ae17a]... or under [^M_F_c4f99060-216d-420c-bb9b-83f04d063c46]... the Road Traffic (Northern Ireland) Order 1981 or any corresponding enactment for the time being in force and includes a Community licence within the meaning of those enactments[^M_F_c60c3213-546b-470e-96e3-557d13a44f25].
 
@@ -3063,6 +3067,8 @@ I, the undersigned, being the presiding officer for the   polling station fo
 
 [^M_F_4b81fc18-3057-4e57-8e75-f23f81e3bba0]: Textual amendment: Word in Sch. 1 rule 37(1E)(b) omitted (N.I.) (1.7.2008) by virtue of [S.I. 2008/1741](https://www.legislation.gov.uk/uksi/2008/1741), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2008/1741/regulation/1/1), [15(b)](https://www.legislation.gov.uk/uksi/2008/1741/regulation/15/b)
 
+[^c-684829fedc0e1532e1b1369d9238cda1]: Textual amendment: [Sch. 1 rule 37(1E)(ba)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/ba) inserted (N.I.) (25.11.2026) by [The Voter Identification (Amendment of List of Specified Documents) (Northern Ireland) Regulations 2026 (S.I. 2026/1235)](https://www.legislation.gov.uk/uksi/2026/1235), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/1/2), [2(2)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/2/2)
+
 [^c19541321]: Textual amendment: [Sch. 1 rule 37(1E)(c)-(g)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/c) omitted (N.I.) (30.4.2003) by virtue of [The Representation of the People (Northern Ireland) (Variation of Specified Documents) Regulations 2003 (S.I. 2003/1156)](https://www.legislation.gov.uk/uksi/2003/1156), [reg. 3(1)(3)](https://www.legislation.gov.uk/uksi/2003/1156/regulation/3/1/3)
 
 [^c17894381]: Textual amendment: [Sch. 1 rule 37(1E)(h)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/h) inserted (N.I.) (1.12.2002) by [Electoral Fraud (Northern Ireland) Act 2002 (c. 13)](https://www.legislation.gov.uk/ukpga/2002/13), [s. 4(3)](https://www.legislation.gov.uk/ukpga/2002/13/section/4/3); [S.I. 2002/1648](https://www.legislation.gov.uk/uksi/2002/1648), [art. 4](https://www.legislation.gov.uk/uksi/2002/1648/article/4)
@@ -3080,6 +3086,8 @@ I, the undersigned, being the presiding officer for the   polling station fo
 [^M_F_390451c1-8dfe-4ed0-8ac0-cdea27f0304e]: Textual amendment: Sch. 1 rule 37(1E)(l) inserted (N.I.) (4.2.2010) by [S.I. 2010/278](https://www.legislation.gov.uk/uksi/2010/278), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2010/278/regulation/1/2), [12(2)](https://www.legislation.gov.uk/uksi/2010/278/regulation/12/2)
 
 [^c-1a48ff5b9dfde2c4b7578037e93dc06e]: Textual amendment: [Sch. 1 rules 37(1E)(m)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/m)[(n)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/n) inserted (N.I.) (27.8.2022) by [Elections Act 2022 (c. 37)](https://www.legislation.gov.uk/ukpga/2022/37), [s. 67(1)](https://www.legislation.gov.uk/ukpga/2022/37/section/67/1), [Sch. 1 para. 17(8)(d)](https://www.legislation.gov.uk/ukpga/2022/37/schedule/1/paragraph/17/8/d); [S.I. 2022/916](https://www.legislation.gov.uk/uksi/2022/916), [reg. 2(d)(ix)](https://www.legislation.gov.uk/uksi/2022/916/regulation/2/d/ix)
+
+[^c-1ec58389baa0a3c28cb7a0400507c58f]: Textual amendment: [Sch. 1 rule 37(1E)(o)-(q)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E/o) inserted (N.I.) (25.11.2026) by [The Voter Identification (Amendment of List of Specified Documents) (Northern Ireland) Regulations 2026 (S.I. 2026/1235)](https://www.legislation.gov.uk/uksi/2026/1235), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/2/3)
 
 [^c19541371]: Textual amendment: Words in [Sch. 1 rule 37(1E)](https://www.legislation.gov.uk/ukpga/1983/2/schedule/1/rule/37/1E) substituted (N.I.) (30.4.2003) by [The Representation of the People (Northern Ireland) (Variation of Specified Documents) Regulations 2003 (S.I. 2003/1156)](https://www.legislation.gov.uk/uksi/2003/1156), [reg. 3(1)(4)](https://www.legislation.gov.uk/uksi/2003/1156/regulation/3/1/4)
 

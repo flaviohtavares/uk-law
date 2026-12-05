@@ -229,7 +229,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Criminal Legal Aid (Financial Resources) Regulations 2013](../uk-parliament/regulations/2013/0000-0499/471-the-criminal-legal-aid-financial-resources-regulations-2013.md)
 - [The Criminal Legal Aid (Fixed Payments) (Scotland) Amendment Regulations 2013](../scotland/regulations/2013/0000-0499/92-the-criminal-legal-aid-fixed-payments-scotland-amendment-regulations-2013.md) *(as originally made)*
 - [The Criminal Legal Aid (General) (Amendment) Regulations 2013](../uk-parliament/regulations/2013/2500-2999/2790-the-criminal-legal-aid-general-amendment-regulations-2013.md) *(as originally made)*
-- [The Criminal Legal Aid (General) Regulations 2013](../uk-parliament/regulations/2013/0000-0499/9-the-criminal-legal-aid-general-regulations-2013.md) *(changes pending)*
+- [The Criminal Legal Aid (General) Regulations 2013](../uk-parliament/regulations/2013/0000-0499/9-the-criminal-legal-aid-general-regulations-2013.md)
 - [The Criminal Legal Aid (Motor Vehicle Orders) Regulations 2013](../uk-parliament/regulations/2013/1500-1999/1686-the-criminal-legal-aid-motor-vehicle-orders-regulations-2013.md) *(as originally made)*
 - [The Criminal Legal Aid (Recovery of Defence Costs Orders) Regulations 2013](../uk-parliament/regulations/2013/0500-0999/511-the-criminal-legal-aid-recovery-of-defence-costs-orders-regulations-2013.md)
 - [The Criminal Legal Aid (Remuneration) (Amendment) Regulations 2013](../uk-parliament/regulations/2013/2500-2999/2803-the-criminal-legal-aid-remuneration-amendment-regulations-2013.md) *(as originally made)*

@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 43
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '43'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/43
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 43
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 43. Amendment of the Financial Services and Markets Act 2000 (Collective Investment Schemes) Order 2001
+## 43. Amendment of the Financial Services and Markets Act 2000 (Collective Investment Schemes) Order 2001[^c-75ad540caad3ae1d315a79bb957c0d4f]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Financial Services and Markets Act 2000 (Collective Investment Schemes) Order 2001[^f00046] is amended as follows.
 
@@ -47,6 +51,8 @@ summary: ''
   .
 
 ## Annotations
+
+[^c-75ad540caad3ae1d315a79bb957c0d4f]: Commencement: [Reg. 43](https://www.legislation.gov.uk/uksi/2026/102/regulation/43) in force at 25.2.2026 for specified purposes and at 10.12.2026 in so far as not already in force, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)[(2A)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2A)
 
 [^f00046]: Footnote: [S.I. 2001/1062](https://www.legislation.gov.uk/uksi/2001/1062), to which there are amendments not relevant to this instrument.
 

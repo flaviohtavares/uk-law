@@ -3,14 +3,14 @@ title: The Transport (Scotland) Act 2005 (Commencement No. 4) Order 2008
 id: ssi/2008/15
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-01-22'
-text_date: null
-extent: null
+text_date: '2008-01-22'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/15
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/15/pdfs/ssi_20080015_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/15/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/15/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Transport (Scotland) Act 2005 (Commencement No. 4) Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2008-01-22. See https://www.legislation.gov.uk/changes/affected/ssi/2008/15
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 15 (C. 1)
 
@@ -33,13 +37,13 @@ Made
 
 The Scottish Ministers make the following Order in exercise of the powers conferred by sections 52(4) and 54(2) of the Transport (Scotland) Act 2005[^f00001].
 
-## 1. Citation and interpretation
+## 1. Citation and interpretation[^c-07854a8856abd2153e8b078403f8091e]
 
 (1) This Order may be cited as the Transport (Scotland) Act 2005 (Commencement No. 4) Order 2008.
 
 (2) In this Order “the Act” means the Transport (Scotland) Act 2005.
 
-## 2. Appointed days
+## 2. Appointed days[^c-8f99527859dccd40d089abaa6a489758]
 
 (1) So much of section 19(1) and (7) of the Act (the Scottish Road Works Register) comes into force on 29th February 2008 as is necessary–
 
@@ -60,7 +64,7 @@ Edinburgh
 
 22nd January 2008
 
-## SCHEDULE 1 — PROVISIONS OF THE ACT WHICH, IN SO FAR AS NOT ALREADY IN FORCE, COME INTO FORCE ON 1ST APRIL 2008
+## SCHEDULE 1 — PROVISIONS OF THE ACT WHICH, IN SO FAR AS NOT ALREADY IN FORCE, COME INTO FORCE ON 1ST APRIL 2008[^c-4033dac725f92e5d73f99aca2432a8ac]
 
 Article 2(2)
 
@@ -87,7 +91,7 @@ Article 2(2)
 </tbody>
 </table>
 
-## SCHEDULE 2 — PROVISIONS OF THE ACT WHICH COME INTO FORCE ON 1ST OCTOBER 2008
+## SCHEDULE 2 — PROVISIONS OF THE ACT WHICH COME INTO FORCE ON 1ST OCTOBER 2008[^c-2038116f3dc0936461da702527dbb4b9]
 
 Article 2(3)
 
@@ -136,4 +140,12 @@ The following provisions of the Act have been brought into force by commencement
 
 [^f00001]: Footnote: [2005 asp 12](https://www.legislation.gov.uk/asp/2005/12).
 
+[^c-07854a8856abd2153e8b078403f8091e]: Commencement: Art. 1 in force at made date
+
+[^c-8f99527859dccd40d089abaa6a489758]: Commencement: Art. 2 in force at made date
+
 [^f00002]: Footnote: [1991 c. 22](https://www.legislation.gov.uk/ukpga/1991/22).
+
+[^c-4033dac725f92e5d73f99aca2432a8ac]: Commencement: Sch. 1 in force at made date
+
+[^c-2038116f3dc0936461da702527dbb4b9]: Commencement: Sch. 2 in force at made date

@@ -5,7 +5,7 @@ type: NorthernIrelandAct
 category: primary
 status: revised
 made_date: '2011-03-16'
-text_date: '2016-05-08'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2011/10
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Local Government Finance Act (Northern Ireland) 2011
 
-> Text as at 2016-05-08.
+> Text as at 2026-11-25.
 >
 > Extent: Northern Ireland.
 
@@ -454,7 +454,9 @@ the amount of the sum may be abated from any grant (or contribution) payable to 
 
 (1) Regulations may provide for the payment by councils of such allowances or other payments as may be prescribed to councillors for, or in relation to anything done in connection with, service as councillors.
 
-(2) Payments by a council under the regulations shall be of such amounts or at such rates as may be determined by the council, but shall not exceed such amounts or rates as may be determined by the Department.
+(1A)[^c-bbb5cd87e52a169893a96ae50fe942ad] If the regulations prescribe a basic allowance (that is, an allowance of a standard amount payable to all members of councils for the carrying out of the duties of a councillor), the amount shall be such as may be determined by the Department.
+
+(2) Other than a basic allowance as mentioned in subsection (1A), payments[^c-0e33f1427f641c82a9071528154a56a8] by a council under the regulations shall be of such amounts or at such rates as may be determined by the council, but shall not exceed such amounts or rates as may be determined by the Department.
 
 (3) Regulations may require each council to make a scheme setting out the amounts or rates of the allowances or other payments determined by the council.
 
@@ -466,6 +468,7 @@ the amount of the sum may be abated from any grant (or contribution) payable to 
 (5) Payments by a council under the regulations shall be made subject to and in accordance with—
 
 - (a) its scheme;
+- (aa)[^c-08855d9505f984ec68f161cf48a5cbfd] subsection (1A);
 - (b) regulations under this section; and
 - (c) any guidance issued by the Department.
 
@@ -789,6 +792,12 @@ Section 46.
 [^c22528411]: Commencement: [S. 31](https://www.legislation.gov.uk/nia/2011/10/section/31) wholly in operation at 1.4.2012; [s. 31](https://www.legislation.gov.uk/nia/2011/10/section/31) not in operation at Royal Assent see [s. 47(1)](https://www.legislation.gov.uk/nia/2011/10/section/47/1); [s. 31](https://www.legislation.gov.uk/nia/2011/10/section/31) in operation for certain purposes at 10.9.2011 otherwise 1.4.2012 by [S.R. 2011/306](https://www.legislation.gov.uk/nisr/2011/306), [art. 2(1)(3)](https://www.legislation.gov.uk/nisr/2011/306/article/2/1/3), [Sch.](https://www.legislation.gov.uk/nisr/2011/306/schedule)
 
 [^c-1f79dfeb7753324c34f7b649033ccafe]: Commencement: [S. 31](https://www.legislation.gov.uk/nia/2011/10/section/31) in operation at 1.4.2012 in so far as not already in operation by [S.R. 2011/306](https://www.legislation.gov.uk/nisr/2011/306), [art. 2(3)](https://www.legislation.gov.uk/nisr/2011/306/article/2/3)
+
+[^c-bbb5cd87e52a169893a96ae50fe942ad]: Textual amendment: [S. 31(1A)](https://www.legislation.gov.uk/nia/2011/10/section/31/1A) inserted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 14(2)(a)](https://www.legislation.gov.uk/nia/2026/10/section/14/2/a), [22(2)(3)](https://www.legislation.gov.uk/nia/2026/10/section/22); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
+
+[^c-0e33f1427f641c82a9071528154a56a8]: Textual amendment: Words in [s. 31(2)](https://www.legislation.gov.uk/nia/2011/10/section/31/2) substituted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 14(2)(b)](https://www.legislation.gov.uk/nia/2026/10/section/14/2/b), [22(2)(3)](https://www.legislation.gov.uk/nia/2026/10/section/22); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
+
+[^c-08855d9505f984ec68f161cf48a5cbfd]: Textual amendment: [S. 31(5)(aa)](https://www.legislation.gov.uk/nia/2011/10/section/31/5/aa) inserted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 14(2)(c)](https://www.legislation.gov.uk/nia/2026/10/section/14/2/c), [22(2)(3)](https://www.legislation.gov.uk/nia/2026/10/section/22); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-d35a9f183d6e7782390241abcd7aa921]: Commencement: [S. 32](https://www.legislation.gov.uk/nia/2011/10/section/32) in operation at 1.4.2012 by [S.R. 2011/306](https://www.legislation.gov.uk/nisr/2011/306), [art. 2(3)](https://www.legislation.gov.uk/nisr/2011/306/article/2/3)
 

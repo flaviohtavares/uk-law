@@ -2,9 +2,9 @@
 title: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 47
 act: The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026
 section: '47'
-status: as-enacted
-text_date: null
-extent: null
+status: revised
+text_date: '2026-11-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/102/section/47
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, section 47
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 47. Amendment of the Alternative Investment Fund Managers Regulations 2013
+## 47. Amendment of the Alternative Investment Fund Managers Regulations 2013[^c-ec38412f6843141d21159a1ddf8ac90a]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Alternative Investment Fund Managers Regulations 2013[^f00053] are amended as follows.
 
@@ -40,5 +44,7 @@ summary: ''
 .
 
 ## Annotations
+
+[^c-ec38412f6843141d21159a1ddf8ac90a]: Commencement: [Reg. 47](https://www.legislation.gov.uk/uksi/2026/102/regulation/47) in force at 25.2.2026 for specified purposes and at 10.12.2026 in so far as not already in force, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2)[(2A)](https://www.legislation.gov.uk/uksi/2026/102/regulation/1/2A)
 
 [^f00053]: Footnote: [S.I. 2013/1773](https://www.legislation.gov.uk/uksi/2013/1773), to which there are amendments not relevant to this instrument.

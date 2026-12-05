@@ -100,6 +100,6 @@ Laws in force under the legislation.gov.uk subject heading **JUSTICE OF THE PEAC
 - [Act of Adjournal (Criminal Procedure Rules Amendment No. 2) (Miscellaneous) 2008](../scotland/regulations/2008/0000-0499/62-act-of-adjournal-criminal-procedure-rules-amendment-no-2-miscellaneous-2008.md) *(as originally made)*
 - [Act of Adjournal (Criminal Procedure Rules Amendment No. 3) (Seizure and Disposal of Vehicles) 2008](../scotland/regulations/2008/0000-0499/275-act-of-adjournal-criminal-procedure-rules-amendment-no-3-seizure-and-disposal-of.md) *(as originally made)*
 - [Act of Adjournal (Criminal Procedure Rules Amendment) (Criminal Proceedings etc. (Reform) (Scotland) Act 2007) 2008](../scotland/regulations/2008/0000-0499/61-act-of-adjournal-criminal-procedure-rules-amendment-criminal-proceedings-etc-ref.md) *(as originally made)*
-- [The Justice of the Peace Courts (Sheriffdom of Lothian and Borders) etc. Order 2008](../scotland/regulations/2008/0000-0499/31-the-justice-of-the-peace-courts-sheriffdom-of-lothian-and-borders-etc-order-2008.md) *(as originally made)*
+- [The Justice of the Peace Courts (Sheriffdom of Lothian and Borders) etc. Order 2008](../scotland/regulations/2008/0000-0499/31-the-justice-of-the-peace-courts-sheriffdom-of-lothian-and-borders-etc-order-2008.md) *(changes pending)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

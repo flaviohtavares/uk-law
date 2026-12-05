@@ -32,7 +32,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2008**
 
 - [The Adult Support and Protection (Scotland) Act 2007 (Adults with Incapacity) (Consequential Provisions) Order 2008](../scotland/regulations/2008/0000-0499/50-the-adult-support-and-protection-scotland-act-2007-adults-with-incapacity-conseq.md) *(as originally made)*
-- [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008](../scotland/regulations/2008/0000-0499/49-the-adult-support-and-protection-scotland-act-2007-commencement-no-2-and-transit.md) *(as originally made)*
+- [The Adult Support and Protection (Scotland) Act 2007 (Commencement No. 2 and Transitional Provisions) Order 2008](../scotland/regulations/2008/0000-0499/49-the-adult-support-and-protection-scotland-act-2007-commencement-no-2-and-transit.md) *(changes pending)*
 - [The Adults with Incapacity (Accounts and Funds) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/51-the-adults-with-incapacity-accounts-and-funds-scotland-regulations-2008.md) *(as originally made)*
 - [The Adults with Incapacity (Certificates in Relation to Powers of Attorney) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/56-the-adults-with-incapacity-certificates-in-relation-to-powers-of-attorney-scotla.md) *(as originally made)*
 - [The Adults with Incapacity (Electronic Communications) (Scotland) Order 2008](../scotland/regulations/2008/0000-0499/380-the-adults-with-incapacity-electronic-communications-scotland-order-2008.md) *(as originally made)*

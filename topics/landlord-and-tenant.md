@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **LANDLORD AND TENANT
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Agricultural Holdings Act 1986](../uk-parliament/acts/public/1986/5-agricultural-holdings-act-1986/README.md) *(changes pending)* — 58 regulations on this topic made under it
+- [Agricultural Holdings Act 1986](../uk-parliament/acts/public/1986/5-agricultural-holdings-act-1986/README.md) *(changes pending)* — 57 regulations on this topic made under it
 - [Housing Act 1980](../uk-parliament/acts/public/1980/51-housing-act-1980/README.md) *(changes pending)* — 51 regulations on this topic made under it
 - [Housing Act 1988](../uk-parliament/acts/public/1988/50-housing-act-1988/README.md) *(changes pending)* — 41 regulations on this topic made under it
 - [Commonhold and Leasehold Reform Act 2002](../uk-parliament/acts/public/2002/15-commonhold-and-leasehold-reform-act-2002/README.md) *(changes pending)* — 36 regulations on this topic made under it
@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-420 in force.
+419 in force.
 
 **2026**
 
@@ -232,7 +232,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Administration Charges (Summary of Rights and Obligations) (England) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1258-the-administration-charges-summary-of-rights-and-obligations-england-regulations.md) *(as originally made)*
 - [The Administration Charges (Summary of Rights and Obligations) (Wales) Regulations 2007](../wales/regulations/2007/3000-3499/3162-the-administration-charges-summary-of-rights-and-obligations-wales-regulations-2.md) *(as originally made)*
-- [The Agricultural Holdings (Units of Production) (England) Order 2007](../uk-parliament/regulations/2007/2500-2999/2968-the-agricultural-holdings-units-of-production-england-order-2007.md) *(changes pending)*
 - [The Agricultural Holdings (Units of Production) (Wales) Order 2007](../wales/regulations/2007/2000-2499/2398-the-agricultural-holdings-units-of-production-wales-order-2007.md) *(as originally made)*
 - [The Commonhold and Leasehold Reform Act 2002 (Commencement No.4) (Wales) Order 2007](../wales/regulations/2007/3000-3499/3161-the-commonhold-and-leasehold-reform-act-2002-commencement-no-4-wales-order-2007.md) *(as originally made)*
 - [The Commonhold and Leasehold Reform Act 2002 (Commencement No.6) (England) Order 2007](../uk-parliament/regulations/2007/1000-1499/1256-the-commonhold-and-leasehold-reform-act-2002-commencement-no-6-england-order-200.md) *(as originally made)*
