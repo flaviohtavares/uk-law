@@ -3,15 +3,15 @@ title: The Designs (Convention Countries) Order 2007
 id: uksi/2007/277
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-07'
-text_date: null
-extent: null
+text_date: '2007-02-07'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/277
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/277/pdfs/uksi_20070277_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/277/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2007/277/data.pdf
+pending_changes: 6
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # The Designs (Convention Countries) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (6).** Text as at 2007-02-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/277
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 277
 
@@ -43,17 +49,17 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, by and with the advice of Her Privy Counsel, in exercise of the powers conferred upon Her by sections 13(1) and 37(5) of the Registered Designs Act 1949[^f00001] makes the following Order:
 
-**1.** (1) This Order may be cited as the Designs (Convention Countries) Order 2007 and shall come into force on 6th April 2007.
+**1.**[^c-b5ef5ceef6315d832c136dddc2d2b81d] (1) This Order may be cited as the Designs (Convention Countries) Order 2007 and shall come into force on 6th April 2007.
 
 (2) The Designs (Convention Countries) Order 2006 is revoked[^f00002].
 
-**2.** The countries specified in the Schedule are declared to be convention countries for the purposes of all the provisions of the Registered Designs Act 1949.
+**2.**[^c-87426f0af0a1fba8042dd1ad94e4c9ae] The countries specified in the Schedule are declared to be convention countries for the purposes of all the provisions of the Registered Designs Act 1949.
 
 Christine Cook
 
 Deputy Clerk of the Privy Council
 
-## SCHEDULE — CONVENTION COUNTRIES
+## SCHEDULE — CONVENTION COUNTRIES[^c-e2019dcba4e6e13803364ab5f9653101]
 
 Article 2
 
@@ -255,4 +261,10 @@ This Order revokes the Designs (Convention Countries) Order 2006 ([SI 2006/317](
 
 [^f00001]: Footnote: [1949 c.88](https://www.legislation.gov.uk/ukpga/1949/88)
 
+[^c-b5ef5ceef6315d832c136dddc2d2b81d]: Commencement: Art. 1 in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/277/article/1/1)
+
 [^f00002]: Footnote: [SI 2006/317](https://www.legislation.gov.uk/uksi/2006/317)
+
+[^c-87426f0af0a1fba8042dd1ad94e4c9ae]: Commencement: Art. 2 in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/277/article/1/1)
+
+[^c-e2019dcba4e6e13803364ab5f9653101]: Commencement: Sch. in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/277/article/1/1)

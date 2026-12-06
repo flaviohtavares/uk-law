@@ -3,16 +3,16 @@ title: The Childcare Act 2006 (Childcare Assessments) Regulations 2007
 id: uksi/2007/463
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-19'
-text_date: null
-extent: null
+text_date: '2007-02-19'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/463
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/463/pdfs/uksiem_20070463_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/463/pdfs/uksi_20070463_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/463/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/463/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Childcare Act 2006 (Childcare Assessments) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-19. See https://www.legislation.gov.uk/changes/affected/uksi/2007/463
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 463
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State for Education and Skills makes the following Regulations in exercise of the powers conferred by sections 11(5) and (6)(a) and 104(2) of the Childcare Act 2006[^f00001]:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-3393fb175ed1d391f02441e942d56f15]
 
 (1) These Regulations may be cited as the Childcare Act 2006 (Childcare Assessments) Regulations 2007 and come into force on 1st April 2007.
 
@@ -87,7 +93,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 - (c) childcare which is provided during school hours during the school term; and
 - (d) childcare which is provided outside the school term.
 
-## 2. Consultation
+## 2. Consultation[^c-dc11e3aa7b51fdb816fda68b8b9aa8ff]
 
 The following persons and descriptions of persons are prescribed for the purposes of section 11(6)(a) of the Act—
 
@@ -106,7 +112,7 @@ The following persons and descriptions of persons are prescribed for the purpose
 
   as the authority consider appropriate.
 
-## 3. Preparation of a childcare assessment
+## 3. Preparation of a childcare assessment[^c-63a538c238bc02dc5e8045f35a778ae6]
 
 (1) A childcare assessment must be prepared according to the criteria specified in paragraphs (2) and (3).
 
@@ -136,7 +142,7 @@ The following persons and descriptions of persons are prescribed for the purpose
 - (a) an electoral division or ward of the authority, or
 - (b) such other appropriate geographical division into which the authority have notionally divided their area.
 
-## 4. Prescribed matters for the purposes of the childcare assessment
+## 4. Prescribed matters for the purposes of the childcare assessment[^c-6cf858774bb9fc2ee936daefb89c2191]
 
 A childcare assessment must deal with the following matters—
 
@@ -150,7 +156,7 @@ A childcare assessment must deal with the following matters—
   - (vi) location within the authority’s area;
 - (c) the authority’s estimate of future changes in the supply of, and demand for, childcare in the period covered by the assessment.
 
-## 5. Publication of childcare assessment
+## 5. Publication of childcare assessment[^c-207c9a34cfecadf0e495a64b255c1f73]
 
 An authority must publish a childcare assessment by—
 
@@ -189,6 +195,8 @@ A Regulatory Impact Assessment has been carried out for these Regulations and a 
 
 [^f00001]: Footnote: [2006 c.21](https://www.legislation.gov.uk/ukpga/2006/21).
 
+[^c-3393fb175ed1d391f02441e942d56f15]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/463/regulation/1/1)
+
 [^f00002]: Footnote: See section 106 of the Childcare Act 2006 for the meaning of “English local authority”.
 
 [^f00003]: Footnote: [2002 c.21](https://www.legislation.gov.uk/ukpga/2002/21).
@@ -205,6 +213,8 @@ A Regulatory Impact Assessment has been carried out for these Regulations and a 
 
 [^f00009]: Footnote: [1996 c.56](https://www.legislation.gov.uk/ukpga/1996/56). Section 312 was amended by paragraph 23 of Schedule 7 to the Education Act [1997 (c.44)](https://www.legislation.gov.uk/ukpga/1997/44); by paragraph 71 of Schedule 30 to the School Standards and Framework Act [1998 (c.31)](https://www.legislation.gov.uk/ukpga/1998/31); by paragraph 56 of the Learning and Skills Act [2000 (c.21)](https://www.legislation.gov.uk/ukpga/2000/21) and by paragraph 3 of Schedule 1 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
+[^c-dc11e3aa7b51fdb816fda68b8b9aa8ff]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/463/regulation/1/1)
+
 [^f00010]: Footnote: Local Safeguarding Children Boards are established under section 13 of the Children Act [2004 (c.31)](https://www.legislation.gov.uk/ukpga/2004/31).
 
 [^f00011]: Footnote: [1973 c.50](https://www.legislation.gov.uk/ukpga/1973/50). Section 2 was substituted by section 25(1) of the Employment Act [1988 (c.19)](https://www.legislation.gov.uk/ukpga/1988/19) and amended by Part 1 of Schedule 7 to the Employment Act [1989 (c.38)](https://www.legislation.gov.uk/ukpga/1989/38) and (in relation to Scotland) section 47(1) of the Trade Union Reform and Employment Rights Act [1993 (c.19)](https://www.legislation.gov.uk/ukpga/1993/19).
@@ -212,3 +222,9 @@ A Regulatory Impact Assessment has been carried out for these Regulations and a 
 [^f00012]: Footnote: [2004 c.31](https://www.legislation.gov.uk/ukpga/2004/31).
 
 [^f00013]: Footnote: [1992 c.13](https://www.legislation.gov.uk/ukpga/1992/13).
+
+[^c-63a538c238bc02dc5e8045f35a778ae6]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/463/regulation/1/1)
+
+[^c-6cf858774bb9fc2ee936daefb89c2191]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/463/regulation/1/1)
+
+[^c-207c9a34cfecadf0e495a64b255c1f73]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/463/regulation/1/1)

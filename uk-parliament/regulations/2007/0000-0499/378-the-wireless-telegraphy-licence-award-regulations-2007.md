@@ -3,14 +3,14 @@ title: The Wireless Telegraphy (Licence Award) Regulations 2007
 id: uksi/2007/378
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-14'
-text_date: null
-extent: null
+text_date: '2007-03-08'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/378
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/378/pdfs/uksi_20070378_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/378/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/378/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Wireless Telegraphy (Licence Award) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-03-08. See https://www.legislation.gov.uk/changes/affected/uksi/2007/378
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 378
 
@@ -41,13 +45,13 @@ Before making these Regulations OFCOM have given notice of their proposal to do 
 
 ## PART 1 — INTRODUCTORY
 
-### 1. Citation, commencement and extent
+### 1. Citation, commencement and extent[^c-e969ad5f252a29538802d3bdd51830a0]
 
 (1) These Regulations may be cited as the Wireless Telegraphy (Licence Award) Regulations 2007 and shall come into force on 8th March 2007.
 
 (2) These Regulations shall not extend to the Channel Islands or to the Isle of Man.
 
-### 2. Interpretation
+### 2. Interpretation[^c-03dc5eb54d4f29fcedea317460e821e4]
 
 In these Regulations—
 
@@ -78,11 +82,11 @@ In these Regulations—
 
 ## PART 2 — APPLICATION STAGE
 
-### 3. Applications for the grant of the licence
+### 3. Applications for the grant of the licence[^c-005197915b877812c849720d7201830d]
 
 Applications for the grant of the licence shall only be made in accordance with the procedure set out in these Regulations.
 
-### 4. Application
+### 4. Application[^c-ecf32dc0aecf3228880fe995c63238ae]
 
 (1) Only a body corporate may apply to OFCOM for the licence.
 
@@ -98,7 +102,7 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 ## PART 3 — QUALIFICATION STAGE
 
-### 5. Assessment of bidder groups
+### 5. Assessment of bidder groups[^c-22309bcb965acf9675bf08c9c6ea287d]
 
 (1) OFCOM shall give notice to each applicant of—
 
@@ -121,7 +125,7 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 (6) After the last day specified by OFCOM under paragraphs (3) and (5), OFCOM shall record the members of each applicant’s bidder group.
 
-### 6. Subsequent changes to bidder groups
+### 6. Subsequent changes to bidder groups[^c-5f3728aa8e89d7921b38262acaa14c9e]
 
 (1) After the recording by OFCOM of the members of each applicant’s bidder group, an applicant may change its bidder group but, in relation to the award process, the applicant shall be subject to regulations 7(2) and 26 if they apply to any such change.
 
@@ -129,7 +133,7 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 (3) To add a person who is not an associate of the applicant to its bidder group, an applicant must deliver to OFCOM a document in the form set out in Schedule 3 completed by the applicant (and signed on its behalf by two authorised persons) and completed by and signed by or on behalf of the person in respect of whom that document is completed.
 
-### 7. Determination of applicants who are qualified to bid
+### 7. Determination of applicants who are qualified to bid[^c-8a9289efc1df0215b727d52b7bb43b92]
 
 (1) OFCOM shall determine whether each applicant who has submitted an application in accordance with regulation 4 is qualified to bid in the award process.
 
@@ -162,13 +166,13 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 (6) Where OFCOM determine that an applicant is not qualified to bid in the award process, that applicant’s initial deposit shall not be forfeited for that reason.
 
-### 8. Publication of determination
+### 8. Publication of determination[^c-45245621747daa78d9ef44431983ab1d]
 
 (1) OFCOM shall notify each applicant of their determination under regulation 7(1).
 
 (2) OFCOM shall also notify each applicant qualified to bid of the identity of the other applicants who are so qualified and shall publish the identity of all applicants who are qualified to bid in the award process on OFCOM’s internet website.
 
-### 9. Withdrawal of an application
+### 9. Withdrawal of an application[^c-b1333216018e99d70c781e9d08161f5b]
 
 (1) OFCOM shall notify each applicant qualified to bid of the last day for withdrawal from the award process and shall publish the last day for withdrawal on OFCOM’s internet website (“the last day for withdrawal”).
 
@@ -179,7 +183,7 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 (3) Once an applicant withdraws its application, that applicant shall not be re-admitted to the award process.
 
-### 10. Determination of number of bidders
+### 10. Determination of number of bidders[^c-5d923404b8e42704f65b4c4cfc0fa390]
 
 (1) After the last day for withdrawal, OFCOM shall determine the number of applicants who are qualified to bid for the licence and have not withdrawn from the award process (“bidders”).
 
@@ -193,7 +197,7 @@ Applications for the grant of the licence shall only be made in accordance with 
 
 ## PART 4 — PROCEDURE WHERE THERE IS ONLY ONE BIDDER
 
-### 11. Payment of licence fee
+### 11. Payment of licence fee[^c-ba8e30bc61397b5110a22431dd09a66e]
 
 (1) Where there is only one bidder, OFCOM shall give notice to that bidder of the day by which that bidder must pay into OFCOM’s bank account with accompanying information that identifies the bidder, a sum determined in accordance with paragraph (3).
 
@@ -209,11 +213,11 @@ Applications for the grant of the licence shall only be made in accordance with 
 - (a) not be entitled to the grant of the licence; and
 - (b) not receive a refund of its initial deposit, which shall (where it has not already been forfeited under regulation 26) be forfeited.
 
-### 12. Grant of licence
+### 12. Grant of licence[^c-a2dba27809768f6195eb296ad6f08b4f]
 
 Where OFCOM have received from the bidder the sum determined in accordance with regulation 11(3) by the time specified, OFCOM shall grant the bidder the licence.
 
-### 13. Completion of the award process
+### 13. Completion of the award process[^c-f0869faf221bdc132906f859c97a14fb]
 
 After the grant of a licence, OFCOM shall complete the award process by —
 
@@ -222,7 +226,7 @@ After the grant of a licence, OFCOM shall complete the award process by —
 
 ## PART 5 — PROCEDURE WHERE THERE IS MORE THAN ONE BIDDER
 
-### 14. Notice to bidders
+### 14. Notice to bidders[^c-958c32761499848938715b5707599690]
 
 (1) Where there is more than one bidder, OFCOM shall give notice to each of the bidders of—
 
@@ -232,18 +236,18 @@ After the grant of a licence, OFCOM shall complete the award process by —
 
 (2) OFCOM shall publish on their internet website the identity of the bidders to whom OFCOM have given notice and the sealed bid delivery period.
 
-### 15. Bid documentation
+### 15. Bid documentation[^c-22dea8faa1a61e65b927fb8475e9f7de]
 
 The bid documentation shall consist of—
 
 - (a) a document in the form set out in Schedule 4 completed by the bidder in accordance with regulation 16, signed on its behalf by two authorised persons and bearing that bidder’s password (a “bidding document”); and
 - (b) a document in the form set out in Schedule 5, completed in respect of the bidder and signed on its behalf by two authorised persons.
 
-### 16. Completion of the bidding document
+### 16. Completion of the bidding document[^c-5b79194fa5cabc17345f13080d83ecbe]
 
 Where a bidder wishes to specify a sum on the bidding document which it commits to pay for the licence (a “bid”) it must specify an amount in whole pounds in words and figures which must be greater than or equal to fifty thousand pounds.
 
-### 17. Submission of sealed bids to OFCOM
+### 17. Submission of sealed bids to OFCOM[^c-a288f2d987db5cff598bb74cabd5a759]
 
 (1) The completed bid documentation must be placed in a non-transparent envelope and sealed.
 
@@ -255,7 +259,7 @@ Where a bidder wishes to specify a sum on the bidding document which it commits 
 
 (5) A bidder may only submit one sealed bid.
 
-### 18. Bid deposit
+### 18. Bid deposit[^c-e257d8affea3582388fbb0bca7360020]
 
 (1) In addition to the initial deposit paid at the time of application, a bidder must, on the day specified for delivery of sealed bids under regulation 14, pay into OFCOM’s bank account by a same day electronic transfer, with accompanying information which identifies the bidder, a further sum in pounds as a deposit.
 
@@ -268,11 +272,11 @@ Where a bidder wishes to specify a sum on the bidding document which it commits 
 
 (3) The total amount on deposit after payment of the further sum constitutes the bid deposit.
 
-### 19. Opening of sealed bids
+### 19. Opening of sealed bids[^c-191dde8cd88f6fc6239162fda92974d0]
 
 OFCOM shall only open sealed bids which were submitted to OFCOM in accordance with regulation 17(1) and (3) and shall reject sealed bids which were not so submitted.
 
-### 20. Incomplete or defective completion of bid documents
+### 20. Incomplete or defective completion of bid documents[^c-d49cec966055e6e9f4a3219839ac56cf]
 
 (1) Where, due to the manner of completion, bid documentation is incomplete or defective but OFCOM can identify the bidder and ascertain the bidder’s intention in relation to the bid, OFCOM shall ask the bidder to confirm in a notice to OFCOM by a specified time that OFCOM have correctly identified the bidder and ascertained its intention in relation to the bid.
 
@@ -280,7 +284,7 @@ OFCOM shall only open sealed bids which were submitted to OFCOM in accordance wi
 
 (3) Where the bidder does not confirm in a notice given to OFCOM by the time required which is signed by at least two authorised persons of that bidder that OFCOM have correctly identified the bidder and ascertained the bidder’s intention, the sealed bid in its entirety shall be rejected by OFCOM.
 
-### 21. Rejection of opened sealed bids from the award process
+### 21. Rejection of opened sealed bids from the award process[^c-bb88608cba7f5fc73df750f7f27ba2ce]
 
 (1) OFCOM shall also reject and exclude from the award process the entirety of an opened sealed bid where—
 
@@ -293,13 +297,13 @@ OFCOM shall only open sealed bids which were submitted to OFCOM in accordance wi
 
 (3) OFCOM shall also notify any bidder to whom a notice was given under regulation 14(1) but in respect of whom a sealed bid was not opened.
 
-### 22. Valid bids
+### 22. Valid bids[^c-bbf3a3827a106da149755f71c0be4c1f]
 
 (1) Only bids specified on a bidding document in accordance with regulation 16 and contained in a sealed bid which has not been rejected by OFCOM (“valid bids”) shall be taken into consideration for the purpose of determining the winning bid.
 
 (2) Any bidder to whom a notice was given under regulation 14(1) who does not submit a valid bid shall be excluded from the award process and shall not receive a refund of its initial deposit, or its bid deposit where a bid deposit has been paid, which shall (where not already forfeited under regulation 26) be forfeited.
 
-### 23. Winning bid and determination of licence fee
+### 23. Winning bid and determination of licence fee[^c-8c94e31030a393bb1c2e51b3673b8e14]
 
 (1) The winning bid shall be the highest valid bid.
 
@@ -307,14 +311,14 @@ OFCOM shall only open sealed bids which were submitted to OFCOM in accordance wi
 
 (3) The licence fee shall be the sum equal to the amount the highest valid bid that was not the winning bid except where there are no valid bids other than the winning bid, in which case the licence fee shall be fifty thousand pounds.
 
-### 24. Grant of licence and payment of refund to winning bidder
+### 24. Grant of licence and payment of refund to winning bidder[^c-92655b933bcd7394ff1077e3b02e0c05]
 
 (1) After determining the winning bid, the identity of the winning bidder and the licence fee in accordance with regulation 23, OFCOM shall—
 
 - (a) grant the winning bidder the licence; and
 - (b) refund to the winning bidder the difference between its bid deposit and the licence fee.
 
-### 25. Completion of the award process
+### 25. Completion of the award process[^c-4e2505dd9cf5c318839bce07dfd4557d]
 
 After the grant of the licence, OFCOM shall complete the award process by—
 
@@ -323,14 +327,14 @@ After the grant of the licence, OFCOM shall complete the award process by—
 
 ## PART 6 — ACTIVITY RULES
 
-### 26. Forfeit of deposit and exclusion from award process
+### 26. Forfeit of deposit and exclusion from award process[^c-2c238255e212ac1a3dc323aff2dd5d7b]
 
 If, in relation to an applicant who is qualified to bid or a bidder, OFCOM are satisfied that any of the events set out in regulation 27 are occurring (or have occurred) and that the occurrence would materially affect the outcome of the award process—
 
 - (a) the initial deposit, or the bid deposit where a bid deposit has been paid, shall be forfeited by, and not refunded to, the applicant or bidder concerned; and
 - (b) that applicant or bidder may also be excluded by OFCOM from the award process by OFCOM giving that applicant or bidder notice in writing.
 
-### 27. Events
+### 27. Events[^c-a3ad0804aca931437c30ae444b6dd3a4]
 
 The events referred to in regulation 26, in relation to an applicant who is qualified to bid or bidder, are —
 
@@ -355,11 +359,11 @@ The events referred to in regulation 26, in relation to an applicant who is qual
 
 ## PART 7 — MISCELLANEOUS
 
-### 28. General power of exclusion
+### 28. General power of exclusion[^c-7ab842223ab840c2736aadadda5748d5]
 
 OFCOM may, at any time, notify any applicant or bidder of its exclusion from the award process if, in their opinion, the grant of a licence to that applicant or bidder would be prejudicial to the interests of national security or the applicant or bidder is not a fit and proper person to hold a licence.
 
-### 29. Notification to OFCOM
+### 29. Notification to OFCOM[^c-7b8e1b6378579184a969d3ecdd4672c0]
 
 If, in accordance with any provision of these Regulations, an applicant or bidder is required, or wishes, to notify OFCOM of any fact or circumstance, it must do so by notice in writing which is marked for the attention of the OFCOM personnel which are specified by OFCOM for that purpose on their internet website and must deliver that notice to OFCOM—
 
@@ -367,7 +371,7 @@ If, in accordance with any provision of these Regulations, an applicant or bidde
 - (b) by fax to a number dedicated to the award process which is published by OFCOM on their internet website; or
 - (c) by electronic mail to an electronic mail address dedicated to the award process which is published by OFCOM on their internet website.
 
-### 30. Changes to timing or location
+### 30. Changes to timing or location[^c-2f51034a9e616ebed8d54ab722f14e1a]
 
 (1) Paragraph (2) applies where OFCOM determine that it is impracticable for any reason—
 
@@ -379,7 +383,7 @@ If, in accordance with any provision of these Regulations, an applicant or bidde
 - (i) delivery must be made on a different day or within different times on that day or at a different place;
 - (ii) the action must be completed on a different day or within different times.
 
-### 31. Refunds
+### 31. Refunds[^c-aac84c32932642a1f2ec1bfca9b6b44e]
 
 OFCOM may, in such cases as they think fit, refund, in whole or in part, sums which have been paid to them in accordance with any provision of these Regulations or the licences.
 
@@ -391,31 +395,31 @@ For and by the authority of the Office of Communications
 
 14th February 2007
 
-## SCHEDULE 1 — APPLICATION INFORMATION
+## SCHEDULE 1 — APPLICATION INFORMATION[^c-676b46c3a1eb24ae3e00083edaaafb85]
 
 Regulation 4(3)(a)(i)
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/378/images/uksi_20070378_en_001) [image: see source](https://www.legislation.gov.uk/uksi/2007/378/images/uksi_20070378_en_002)
 
-## SCHEDULE 2 — APPLICATION DOCUMENT
+## SCHEDULE 2 — APPLICATION DOCUMENT[^c-96d20967dc3ec4a9d649307f627790a3]
 
 Regulation 4(3)(a)(ii)
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/378/images/uksi_20070378_en_003)
 
-## SCHEDULE 3 — DOCUMENT FOR MEMBER OF APPLICANT’S BIDDER GROUP WHO IS NOT AN ASSOCIATE
+## SCHEDULE 3 — DOCUMENT FOR MEMBER OF APPLICANT’S BIDDER GROUP WHO IS NOT AN ASSOCIATE[^c-2785814d08e3c1955c2408970e57a905]
 
 Regulation 4(3)(a)(iii)
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/378/images/uksi_20070378_en_004)
 
-## SCHEDULE 4 — BIDDING DOCUMENT
+## SCHEDULE 4 — BIDDING DOCUMENT[^c-898627998337468b683db6ca789b0714]
 
 Regulation 15(a)
 
 [image: see source](https://www.legislation.gov.uk/uksi/2007/378/images/uksi_20070378_en_005)
 
-## SCHEDULE 5 — BIDDER DOCUMENT
+## SCHEDULE 5 — BIDDER DOCUMENT[^c-2fff10b77b9b84af936d1b022fa23cc8]
 
 Regulation 15(b)
 
@@ -451,4 +455,76 @@ A full regulatory impact assessment of the effect these Regulations will have on
 
 [^f00001]: Footnote: [2006 c.36](https://www.legislation.gov.uk/ukpga/2006/36)
 
+[^c-e969ad5f252a29538802d3bdd51830a0]: Commencement: Reg. 1 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-03dc5eb54d4f29fcedea317460e821e4]: Commencement: Reg. 2 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
 [^f00002]: Footnote: [2006 c.45](https://www.legislation.gov.uk/ukpga/2006/45)
+
+[^c-005197915b877812c849720d7201830d]: Commencement: Reg. 3 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-ecf32dc0aecf3228880fe995c63238ae]: Commencement: Reg. 4 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-22309bcb965acf9675bf08c9c6ea287d]: Commencement: Reg. 5 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-5f3728aa8e89d7921b38262acaa14c9e]: Commencement: Reg. 6 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-8a9289efc1df0215b727d52b7bb43b92]: Commencement: Reg. 7 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-45245621747daa78d9ef44431983ab1d]: Commencement: Reg. 8 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-b1333216018e99d70c781e9d08161f5b]: Commencement: Reg. 9 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-5d923404b8e42704f65b4c4cfc0fa390]: Commencement: Reg. 10 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-ba8e30bc61397b5110a22431dd09a66e]: Commencement: Reg. 11 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-a2dba27809768f6195eb296ad6f08b4f]: Commencement: Reg. 12 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-f0869faf221bdc132906f859c97a14fb]: Commencement: Reg. 13 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-958c32761499848938715b5707599690]: Commencement: Reg. 14 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-22dea8faa1a61e65b927fb8475e9f7de]: Commencement: Reg. 15 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-5b79194fa5cabc17345f13080d83ecbe]: Commencement: Reg. 16 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-a288f2d987db5cff598bb74cabd5a759]: Commencement: Reg. 17 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-e257d8affea3582388fbb0bca7360020]: Commencement: Reg. 18 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-191dde8cd88f6fc6239162fda92974d0]: Commencement: Reg. 19 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-d49cec966055e6e9f4a3219839ac56cf]: Commencement: Reg. 20 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-bb88608cba7f5fc73df750f7f27ba2ce]: Commencement: Reg. 21 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-bbf3a3827a106da149755f71c0be4c1f]: Commencement: Reg. 22 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-8c94e31030a393bb1c2e51b3673b8e14]: Commencement: Reg. 23 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-92655b933bcd7394ff1077e3b02e0c05]: Commencement: Reg. 24 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-4e2505dd9cf5c318839bce07dfd4557d]: Commencement: Reg. 25 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-2c238255e212ac1a3dc323aff2dd5d7b]: Commencement: Reg. 26 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-a3ad0804aca931437c30ae444b6dd3a4]: Commencement: Reg. 27 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-7ab842223ab840c2736aadadda5748d5]: Commencement: Reg. 28 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-7b8e1b6378579184a969d3ecdd4672c0]: Commencement: Reg. 29 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-2f51034a9e616ebed8d54ab722f14e1a]: Commencement: Reg. 30 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-aac84c32932642a1f2ec1bfca9b6b44e]: Commencement: Reg. 31 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-676b46c3a1eb24ae3e00083edaaafb85]: Commencement: Sch. 1 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-96d20967dc3ec4a9d649307f627790a3]: Commencement: Sch. 2 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-2785814d08e3c1955c2408970e57a905]: Commencement: Sch. 3 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-898627998337468b683db6ca789b0714]: Commencement: Sch. 4 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)
+
+[^c-2fff10b77b9b84af936d1b022fa23cc8]: Commencement: Sch. 5 in force at 8.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/378/regulation/1/1)

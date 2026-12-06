@@ -3,16 +3,16 @@ title: The Traffic Management (Guidance on Intervention Criteria) (England) Orde
 id: uksi/2007/339
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-07'
-text_date: null
-extent: null
+text_date: '2007-02-07'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/339
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/339/pdfs/uksiem_20070339_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/339/pdfs/uksi_20070339_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/339/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/339/data.pdf
+pending_changes: 63
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Traffic Management (Guidance on Intervention Criteria) (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (63).** Text as at 2007-02-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/339
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 339
 
@@ -42,13 +48,13 @@ Coming into force
 
 The Secretary of State for Transport makes the following Order in exercise of the powers conferred by section 27 of the Traffic Management Act 2004[^f00001].
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-283394a4beb4f001e2bc1049d3f6e398]
 
 (1) This Order may be cited as the Traffic Management (Guidance on Intervention Criteria) (England) Order 2007 and shall come into force on 12th March 2007.
 
 (2) This order applies as respects England only[^f00002].
 
-## 2. Guidance on intervention criteria
+## 2. Guidance on intervention criteria[^c-b161563dfb15e2de7ce630a4d8ef9424]
 
 The guidance about the criteria which the Secretary of State proposes to apply for the purpose of deciding whether to give an intervention notice or make an intervention order is appended in the Schedule to this order.
 
@@ -66,47 +72,47 @@ Department for Transport
 
 Article 2
 
-### 1. INTRODUCTION
+### 1. INTRODUCTION[^c-a0ba52cb37a3195dceb9f4e16cd5fa2f]
 
 Section 16 of the Traffic Management Act 2004 (“the Act”) introduced a new network management duty for local traffic authorities. Such authorities are required to manage their road network to secure the expeditious movement of traffic on that network and to facilitate the same on the networks of others.
 
-**2.** Section 17 of the Act requires a local traffic authority (“an authority”) to make appropriate arrangements for planning and carrying out the duty and these arrangements must include provision for the appointment of a traffic manager.
+**2.**[^c-7c907cd76be14b14d4e3b48c02be4d07] Section 17 of the Act requires a local traffic authority (“an authority”) to make appropriate arrangements for planning and carrying out the duty and these arrangements must include provision for the appointment of a traffic manager.
 
-**3.** Section 19 empowers the Secretary of State to direct an authority to provide him, within a specified period, with information connected with any aspect of the performance of their duties under sections 16 and 17.
+**3.**[^c-d91e609d74e6eba61d3df5bdf1a5af37] Section 19 empowers the Secretary of State to direct an authority to provide him, within a specified period, with information connected with any aspect of the performance of their duties under sections 16 and 17.
 
-**4.** Section 20 enables the Secretary of State to give an “intervention notice” to an authority if he considers that the authority may be failing properly to perform any of their duties under sections 16 and 17.
+**4.**[^c-1d79ed5b62c00ef1c4e9176d241380ed] Section 20 enables the Secretary of State to give an “intervention notice” to an authority if he considers that the authority may be failing properly to perform any of their duties under sections 16 and 17.
 
-**5.** Section 21 empowers the Secretary of State to make an “intervention order” making provision for or in connection with the appointment of a traffic director if he is satisfied that an authority are failing properly to perform any duty under those sections.
+**5.**[^c-d29ef111b8d898a93bb03e01a9a6b6f3] Section 21 empowers the Secretary of State to make an “intervention order” making provision for or in connection with the appointment of a traffic director if he is satisfied that an authority are failing properly to perform any duty under those sections.
 
-**6.** The intervention notice is the first formal stage in the enforcement of the network management duties. It will give brief particulars of the grounds for giving the notice, offer the authority the opportunity to make representations or proposals and may require the authority to provide certain information.
+**6.**[^c-aa340e32d0fe3acc608c24b4cd463b19] The intervention notice is the first formal stage in the enforcement of the network management duties. It will give brief particulars of the grounds for giving the notice, offer the authority the opportunity to make representations or proposals and may require the authority to provide certain information.
 
-**7.** Further action may not be necessary but if it is, intervention in the strictest sense will occur when provision is made by way of an intervention order for or in connection with the appointment of a traffic director. The traffic director will be given such objectives and powers as the Secretary of State considers will secure that the duty in question is properly performed. Section 21(5) sets out the general powers which may be conferred on a traffic director and these will allow him to monitor and report on any matter, intervene in activities of an authority and carry out any of their functions.
+**7.**[^c-424316076510e23de1b26f603c148c9b] Further action may not be necessary but if it is, intervention in the strictest sense will occur when provision is made by way of an intervention order for or in connection with the appointment of a traffic director. The traffic director will be given such objectives and powers as the Secretary of State considers will secure that the duty in question is properly performed. Section 21(5) sets out the general powers which may be conferred on a traffic director and these will allow him to monitor and report on any matter, intervene in activities of an authority and carry out any of their functions.
 
-**8.** In November 2004 the Secretary of State for Transport published guidance under section 18 of the Act entitled ***Network Management Duty Guidance***. This sets out in more detail guidance about the techniques of network management and other matters relating to the performance of the duties imposed by sections 16 and 17. In particular Annex A to the guidance, which is headed ***Good Practice Advice on Techniques and Approach***, describes how an authority may achieve effective improvements to the management of road networks. In performing the duties under sections 16 and 17, authorities must have regard for this guidance.
+**8.**[^c-b525b77dc36c85cabe7f56d4b856c383] In November 2004 the Secretary of State for Transport published guidance under section 18 of the Act entitled ***Network Management Duty Guidance***. This sets out in more detail guidance about the techniques of network management and other matters relating to the performance of the duties imposed by sections 16 and 17. In particular Annex A to the guidance, which is headed ***Good Practice Advice on Techniques and Approach***, describes how an authority may achieve effective improvements to the management of road networks. In performing the duties under sections 16 and 17, authorities must have regard for this guidance.
 
-**9.** Section 27 of the Act requires the Secretary of State, the appropriate national authority as respects England, to give guidance about the criteria he proposes to apply for the purpose of deciding whether to give an intervention notice or make an intervention order and to append that guidance to an order made by statutory instrument. This schedule sets out that guidance which applies in relation to all authorities in England. It should be read in conjunction with the ***Network Management Duty Guidance*** and Part 2 of the Act.
+**9.**[^c-9cc6e6a63b324a53f4d47f9df5abd355] Section 27 of the Act requires the Secretary of State, the appropriate national authority as respects England, to give guidance about the criteria he proposes to apply for the purpose of deciding whether to give an intervention notice or make an intervention order and to append that guidance to an order made by statutory instrument. This schedule sets out that guidance which applies in relation to all authorities in England. It should be read in conjunction with the ***Network Management Duty Guidance*** and Part 2 of the Act.
 
-### 10. THE CONTEXT
+### 10. THE CONTEXT[^c-4b8e12b33ab0962a6f5891c6144758be]
 
 Efficient movement on our road networks is essential for both society and a successful economy. A number of shared priorities have been agreed which provide a focus for central and local government in terms of improving public services and, in relation to transport, reducing the problems of congestion. If network issues need to be addressed, central and local government can work together, in their respective roles, to deliver policies and programmes that are effective in managing or mitigating the impacts of congestion at local level.
 
-**11.** The Act itself, which is seen as a spur for the better management of the road network, provides a built-in opportunity for engagement and recovery, by enabling an authority to work together with the Secretary of State, at an early stage, with the aim of making improvements. Making an intervention order to appoint a traffic director will be a situation reached only after serious efforts have been made to raise the standard of an authority that may not be properly managing its road network.
+**11.**[^c-ae7db855bdf7ad6971fab75cf087826c] The Act itself, which is seen as a spur for the better management of the road network, provides a built-in opportunity for engagement and recovery, by enabling an authority to work together with the Secretary of State, at an early stage, with the aim of making improvements. Making an intervention order to appoint a traffic director will be a situation reached only after serious efforts have been made to raise the standard of an authority that may not be properly managing its road network.
 
-**12.** It is hoped that the potential for intervention will encourage authorities to ensure that they carry out their network management duties. Nevertheless, if concerns develop that an authority may not be addressing the duties imposed by sections 16 and 17 of the Act, the Secretary of State intends to work with that authority, through an engagement process, to encourage the authority to recover so as to avoid reaching the stage where a traffic director has to be appointed. However, if it becomes clear that recovery is not being achieved, or is not an option, to the extent that he is satisfied that an authority are failing properly to perform any duty, he may make an intervention order making provision for or in connection with the appointment of a traffic director.
+**12.**[^c-9744f673b09e5d82c562c79b2c46d9e3] It is hoped that the potential for intervention will encourage authorities to ensure that they carry out their network management duties. Nevertheless, if concerns develop that an authority may not be addressing the duties imposed by sections 16 and 17 of the Act, the Secretary of State intends to work with that authority, through an engagement process, to encourage the authority to recover so as to avoid reaching the stage where a traffic director has to be appointed. However, if it becomes clear that recovery is not being achieved, or is not an option, to the extent that he is satisfied that an authority are failing properly to perform any duty, he may make an intervention order making provision for or in connection with the appointment of a traffic director.
 
-### 13. FUNDAMENTAL PRINCIPLES
+### 13. FUNDAMENTAL PRINCIPLES[^c-61a9993ff3c0b217987fa63c6b7bf92e]
 
 The network management duty, as set out in section 16 of the Act, is qualified to the extent that each authority have other obligations, policies and objectives which they must also address. Accordingly, the duty should not take precedence over everything else that they do. The Secretary of State recognises that all authorities face different challenges and have their own obligations, policies and objectives which will have to be taken into account when performing the duty. In addition, in assessing an individual authority’s performance, he will also consider their approach to the duty within the wider circumstances in which traffic presents itself on their network. The sort of circumstances envisaged could be projects involving economic regeneration, house building or special events. The Secretary of State will not expect every authority to approach the duty in exactly the same way.
 
-**14.** Under the Act, it is for individual authorities to determine how they will frame the duty within the broader range of their responsibilities. For example, it should not undermine an authority’s road safety objectives. Indeed, authorities should plan for both the expeditious and safe movement of all traffic, including pedestrians and cyclists. Each authority should set their own objectives for the expeditious movement of traffic within the context of their other obligations, policies and objectives.
+**14.**[^c-e32698d57e6585b11d3db3d3620a659f] Under the Act, it is for individual authorities to determine how they will frame the duty within the broader range of their responsibilities. For example, it should not undermine an authority’s road safety objectives. Indeed, authorities should plan for both the expeditious and safe movement of all traffic, including pedestrians and cyclists. Each authority should set their own objectives for the expeditious movement of traffic within the context of their other obligations, policies and objectives.
 
-**15.** By virtue of section 17 of the Act, an authority must make such arrangements as they consider appropriate for planning and carrying out the action to be taken in performing the network management duty. These arrangements must be put in place, regardless of the authority’s other obligations, policies and objectives, must include provision for a number of matters specified in that section and their effectiveness must be kept under review.
+**15.**[^c-c3c6afeaadf883f93c29193575a2d182] By virtue of section 17 of the Act, an authority must make such arrangements as they consider appropriate for planning and carrying out the action to be taken in performing the network management duty. These arrangements must be put in place, regardless of the authority’s other obligations, policies and objectives, must include provision for a number of matters specified in that section and their effectiveness must be kept under review.
 
-**16.** Each authority should aim to show that their approach to securing the expeditious movement of traffic, both on their own network and the networks of others, is challenging but realistic. The Secretary of State will be looking for all authorities to demonstrate a robust strategy which integrates with their other responsibilities and has been adopted wherever it is relevant throughout their organisation.
+**16.**[^c-e659c53ec64e1bd048abb651cb83b31e] Each authority should aim to show that their approach to securing the expeditious movement of traffic, both on their own network and the networks of others, is challenging but realistic. The Secretary of State will be looking for all authorities to demonstrate a robust strategy which integrates with their other responsibilities and has been adopted wherever it is relevant throughout their organisation.
 
-**17.** In terms of priorities for keeping the network moving efficiently, the same level of activity is not expected in relation to every road in an authority’s area. Authorities need not concentrate on roads where there is relatively little traffic movement and where this is unlikely to change in the foreseeable future. However, they should know which of their roads fall into this category and which roads are important for the movement of people and goods. Authorities should pay careful attention to the latter category by, for example, facilitating the efficient movement of traffic on key public transport routes and ensuring that the operation of any bus priority measures (such as bus lanes) is subject to minimal disruption.
+**17.**[^c-92e60959b16aa376bb98d5f86a7339c6] In terms of priorities for keeping the network moving efficiently, the same level of activity is not expected in relation to every road in an authority’s area. Authorities need not concentrate on roads where there is relatively little traffic movement and where this is unlikely to change in the foreseeable future. However, they should know which of their roads fall into this category and which roads are important for the movement of people and goods. Authorities should pay careful attention to the latter category by, for example, facilitating the efficient movement of traffic on key public transport routes and ensuring that the operation of any bus priority measures (such as bus lanes) is subject to minimal disruption.
 
-### 18. THE NETWORK MANAGEMENT DUTIES
+### 18. THE NETWORK MANAGEMENT DUTIES[^c-0bdff07ee3a1766fb7981f5012c439a3]
 
 (1) The network management duties are as set out in sections 16 and 17 of the Act and for the purposes of determining the nature and extent of each duty reliance should only be placed on the precise wording of the legislation. However it may assist to explore the duties in more detail and accordingly they are set out as follows in a slightly expanded format.
 
@@ -153,45 +159,45 @@ but this does not require the identification or consideration of anything appear
 
 (8) An authority has a further duty to keep under review the effectiveness of the arrangements they have in place under section 17 of the Act.
 
-### 19. PROCESSES AND OUTCOMES
+### 19. PROCESSES AND OUTCOMES[^c-6227dded064bdf7245e3f808fbd86222]
 
 Section 17 of the Act focuses on the importance of making arrangements for network management. The emphasis on process reflects the fact that management of the road network is not something that an authority should simply add on to their existing operations, but should integrate seamlessly within their wider arrangements to tackle congestion.
 
-**20.** Moreover, it is not always possible to identify direct links between individual actions by an authority through the arrangements and processes they have in place and the outcomes of these actions in terms of network performance. In some cases the results might have been worse but for the actions of an authority, while in others events will have been entirely beyond their control. In any event, an authority should have the arrangements and the review in place, as required under section 17.
+**20.**[^c-7b64b9d4f56d738d368e5efab80a1813] Moreover, it is not always possible to identify direct links between individual actions by an authority through the arrangements and processes they have in place and the outcomes of these actions in terms of network performance. In some cases the results might have been worse but for the actions of an authority, while in others events will have been entirely beyond their control. In any event, an authority should have the arrangements and the review in place, as required under section 17.
 
-**21.** When Part 2 of the Act came into effect, the first steps were to set up arrangements for developing the duties. Attention in this initial phase has been placed on whether an authority have established the arrangements and review required under section 17. These are always required, regardless of local circumstances.
+**21.**[^c-4e3739d551b08aee4cf4c92048462981] When Part 2 of the Act came into effect, the first steps were to set up arrangements for developing the duties. Attention in this initial phase has been placed on whether an authority have established the arrangements and review required under section 17. These are always required, regardless of local circumstances.
 
-**22.** However, the Act indicates that authorities may take any action to avoid, eliminate or reduce congestion or other disruption to movement on the network. Such action may involve the exercise of any power to regulate or coordinate the uses made of any road (or part of a road) in the road network (whether or not the power was conferred on them in their capacity as a traffic authority). It is the outcomes of the action taken that are important in the longer term, especially as performance indicators become agreed and adopted more widely. Authorities should make every effort to focus on taking new action as required, adopting appropriate performance indicators, whether developed centrally or locally and on improving the outcomes as quickly as circumstances allow.
+**22.**[^c-dcdc0fec28ce63ea11aedacd8ba507b1] However, the Act indicates that authorities may take any action to avoid, eliminate or reduce congestion or other disruption to movement on the network. Such action may involve the exercise of any power to regulate or coordinate the uses made of any road (or part of a road) in the road network (whether or not the power was conferred on them in their capacity as a traffic authority). It is the outcomes of the action taken that are important in the longer term, especially as performance indicators become agreed and adopted more widely. Authorities should make every effort to focus on taking new action as required, adopting appropriate performance indicators, whether developed centrally or locally and on improving the outcomes as quickly as circumstances allow.
 
-**23.** The core of the duty is for authorities to manage their network better by tackling road congestion. This is important in large urban areas and many other locations too. In order to demonstrate performance and improvements, authorities should adopt the mandatory indicators used in the Local Transport Plan and Local Implementation Plan processes. All authorities are expected to keep in step with national transport policies and any centrally developed indicators as they are published. However, authorities should adopt targets and indicators that show the full range of their performance against their network management duties and to achieve this many authorities will wish to supplement national performance indicators with indicators which are determined locally.
+**23.**[^c-db805090e45bcd50ccdf7b240f3b5dac] The core of the duty is for authorities to manage their network better by tackling road congestion. This is important in large urban areas and many other locations too. In order to demonstrate performance and improvements, authorities should adopt the mandatory indicators used in the Local Transport Plan and Local Implementation Plan processes. All authorities are expected to keep in step with national transport policies and any centrally developed indicators as they are published. However, authorities should adopt targets and indicators that show the full range of their performance against their network management duties and to achieve this many authorities will wish to supplement national performance indicators with indicators which are determined locally.
 
-**24.** The Secretary of State will expect to see evidence, within the reporting process, of authorities accomplishing their targets, or at least being on course to do so. However, it is recognised that even where outcomes can be measured, the action which an authority take will vary depending on local needs.
+**24.**[^c-26e865c65d0b82fa1998316069cd1cff] The Secretary of State will expect to see evidence, within the reporting process, of authorities accomplishing their targets, or at least being on course to do so. However, it is recognised that even where outcomes can be measured, the action which an authority take will vary depending on local needs.
 
-### 25. DEMONSTRATING THE PERFORMANCE OF THE NETWORK MANAGEMENT DUTIES
+### 25. DEMONSTRATING THE PERFORMANCE OF THE NETWORK MANAGEMENT DUTIES[^c-61e8762f069963b967bf3a0ca86fd2a5]
 
 Section 18(2) of the Act requires an authority to have regard for the ***Network Management Duty Guidance***. Paragraph 47 of the guidance obliges them to reflect the arrangements they have established for fulfilling the network management duty in their Local Transport Plan (“LTP”) or, in the case of a London borough council and the Common Council of the City of London, in their Local Implementation Plan (“LIP”).
 
-**26.** An authority should report on how they are managing their network and tackling congestion within current reporting procedures. Arrangements for, and evidence associated with, network management should not only be reflected in their LTP or, where applicable, LIP but also in any interim monitoring reports. While this guidance necessarily reflects the current reporting regime, different reporting methods may develop in the future.
+**26.**[^c-f61046be51fb3201abec041446d58321] An authority should report on how they are managing their network and tackling congestion within current reporting procedures. Arrangements for, and evidence associated with, network management should not only be reflected in their LTP or, where applicable, LIP but also in any interim monitoring reports. While this guidance necessarily reflects the current reporting regime, different reporting methods may develop in the future.
 
-**27.** It is intended that any reporting process should not impose an unnecessary burden upon an authority. They are not expected to develop a free-standing network management plan for submission to the Secretary of State, although it is recognised that some authorities are finding it useful for their own purposes to produce such a plan.
+**27.**[^c-2e2ef7838884fca642e63247ea58e86b] It is intended that any reporting process should not impose an unnecessary burden upon an authority. They are not expected to develop a free-standing network management plan for submission to the Secretary of State, although it is recognised that some authorities are finding it useful for their own purposes to produce such a plan.
 
-**28.** It is the responsibility of each authority to provide clear evidence that the network management duty is being properly performed and this should include details of the progress made in respect of the priorities that the authority have set themselves. The reporting process provides opportunities for authorities to demonstrate their ability to carry out their network management duties and their successful progress in doing so.
+**28.**[^c-4d86a7a0c440d07b6bfa93f124aeb39d] It is the responsibility of each authority to provide clear evidence that the network management duty is being properly performed and this should include details of the progress made in respect of the priorities that the authority have set themselves. The reporting process provides opportunities for authorities to demonstrate their ability to carry out their network management duties and their successful progress in doing so.
 
-**29.** Where authorities participate in a joint LTP, each should ensure that sufficient evidence has been presented to demonstrate that that authority are properly performing each of their network management duties.
+**29.**[^c-696361f60c44ed0c82d8cd5819ad0653] Where authorities participate in a joint LTP, each should ensure that sufficient evidence has been presented to demonstrate that that authority are properly performing each of their network management duties.
 
-### 30. REPORTING IN LONDON
+### 30. REPORTING IN LONDON[^c-4768e3d949db005fa553cb950ad25fa7]
 
 The network management duties apply to the London borough councils, the Common Council of the City of London and Transport for London. The former are presently required to produce a LIP for Transport for London. The purpose of a LIP is somewhat different from that for an LTP. It is primarily a vehicle for the local implementation of the Mayor’s Transport Strategy. However, London borough councils and the Common Council should describe their approach to their network management duties in their LIP and annual monitoring reports in the same way that an authority outside London do in their LTP and LTP monitoring reports. Their approach should include a description of their performance relating to that part of the Greater London strategic road network[^f00003] within their area and on working together with Transport for London. This information should be made available to the Secretary of State.
 
-**31.** Transport for London is a local traffic authority and should offer evidence supporting its actions in relation to the road networks in London for which it is responsible and to working together with the London borough councils, the Common Council and where appropriate with the Secretary of State. Transport for London should describe its approach to the network management duties in a reporting process agreed with the Secretary of State.
+**31.**[^c-471487adce2139d95838ad69bffc5d58] Transport for London is a local traffic authority and should offer evidence supporting its actions in relation to the road networks in London for which it is responsible and to working together with the London borough councils, the Common Council and where appropriate with the Secretary of State. Transport for London should describe its approach to the network management duties in a reporting process agreed with the Secretary of State.
 
-**32.** As intervention powers rest with the Secretary of State rather than the Mayor, Transport for London is unable to take any action under Part 2 of the Act but will necessarily work closely with the London borough councils and the Common Council on matters affecting their respective network management duties. However, information relating to causes for concern to the Mayor could be forwarded to the Secretary of State for him to consider whether any action is required.
+**32.**[^c-e4c583550d47b0273e4fba3bfeba1ba7] As intervention powers rest with the Secretary of State rather than the Mayor, Transport for London is unable to take any action under Part 2 of the Act but will necessarily work closely with the London borough councils and the Common Council on matters affecting their respective network management duties. However, information relating to causes for concern to the Mayor could be forwarded to the Secretary of State for him to consider whether any action is required.
 
-### 33. ASSESSMENT OF EVIDENCE
+### 33. ASSESSMENT OF EVIDENCE[^c-3a827cf8765949076568cf470e80536a]
 
 The Secretary of State will assess reports from authorities, as well as any supporting documents, to determine how they have performed their network management duties. He will also take into account any serious issue about traffic movement on a road network, of which he becomes aware through means other than normal reporting. In conducting the assessment, the Secretary of State will, in particular, address five primary questions as follows. In relation to each primary question, although not exhaustive, paragraphs 34 to 46 set out examples of subordinate questions that the Secretary of State may consider.
 
-### 34. TO WHAT EXTENT HAVE AN AUTHORITY HAD REGARD FOR THE NETWORK MANAGEMENT DUTY GUIDANCE IN PERFORMING THEIR NETWORK MANAGEMENT DUTIES? (See section 18(2) of the Act)
+### 34. TO WHAT EXTENT HAVE AN AUTHORITY HAD REGARD FOR THE NETWORK MANAGEMENT DUTY GUIDANCE IN PERFORMING THEIR NETWORK MANAGEMENT DUTIES? (See section 18(2) of the Act)[^c-40c4a29e6a3d03eb5f4650a414d38294]
 
 (1) Local circumstances will have a significant influence not only on how an authority manage their network, but also on how they go about making arrangements for the performance of that duty and which traffic management techniques they choose to adopt. It is, therefore, for each individual authority to decide how they plan to perform their duties relating to traffic management.
 
@@ -206,7 +212,7 @@ The Secretary of State will assess reports from authorities, as well as any supp
 - (g) ensuring parity with others; and
 - (h) providing evidence to demonstrate network management.
 
-### 35. Considering the needs of all road users. (See NMDG paragraphs 26, 51, 87-90 and 128)
+### 35. Considering the needs of all road users. (See NMDG paragraphs 26, 51, 87-90 and 128)[^c-aed28ef197b6e836996ffa361da8c747]
 
 (1) How do an authority manage the road space for everyone?
 
@@ -226,7 +232,7 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (9) Are they developing means for ensuring economic and efficient servicing of premises and deliveries, whilst mitigating adverse problems?
 
-### 36. Coordinating and planning works and known events. (See NMDG paragraph 27)
+### 36. Coordinating and planning works and known events. (See NMDG paragraph 27)[^c-23664b559cd53f5ec2fc7c674bdb7a47]
 
 (1) To what extent have the authority promoted pro-active coordination of activities on the network?
 
@@ -234,7 +240,7 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (3) Have they developed, or are they developing, contingency plans for unforeseen events?
 
-### 37. Gathering information and providing information needs. (See NMDG paragraphs 28, 100, 101, 137 and 138)
+### 37. Gathering information and providing information needs. (See NMDG paragraphs 28, 100, 101, 137 and 138)[^c-b3fa021e9469a9bea22a4837f22e0d7f]
 
 (1) How effective are the arrangements the authority have in place to gather accurate information about planned works and events?
 
@@ -250,7 +256,7 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (7) What evidence has been provided to show how well the authority are providing information to other street authorities and meeting existing statutory obligations such as their duty to keep a street works register?
 
-### 38. Incident management and contingency planning. (See NMDG paragraphs 29 and 50)
+### 38. Incident management and contingency planning. (See NMDG paragraphs 29 and 50)[^c-e5b00c77c3603fdb954df44a0516fd9c]
 
 (1) Have the authority established contingency plans for dealing with situations outside the authority’s control promptly and effectively, as far as is reasonably practicable?
 
@@ -258,13 +264,13 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (3) Have these parties the information they need to put the plans into practice quickly?
 
-### 39. Dealing with traffic growth. (See NMDG paragraph 30)
+### 39. Dealing with traffic growth. (See NMDG paragraph 30)[^c-7f9eb67467d569e26bcf2613be7cf569]
 
 (1) What evidence has been given to show that an authority have identified trends in traffic growth on specific routes?
 
 (2) What policies have been put in place for managing incremental change?
 
-### 40. Working with all stakeholders - internal and external. (See the Act and NMDG paragraphs 31 to 33 and 57 to 63)
+### 40. Working with all stakeholders - internal and external. (See the Act and NMDG paragraphs 31 to 33 and 57 to 63)[^c-cf1ab5738e34dc4629fc6e62eb0f43b6]
 
 (1) What evidence is there to show that those responsible within the authority for exercising any power to regulate or coordinate the uses made of any road or part of a road in the road network are aware of, and act upon, the authority’s responsibilities arising in relation to the network management duty?
 
@@ -276,19 +282,19 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (5) Have the authority involved the police, statutory undertakers, Passenger Transport Executives, bus operators, the Traffic Commissioners, residents, local businesses and different road users where appropriate in decision-making processes?
 
-### 41. Ensuring parity with others. (See NMDG paragraphs 68 and 99)
+### 41. Ensuring parity with others. (See NMDG paragraphs 68 and 99)[^c-9105831981b14f284a4ca690c6e6284b]
 
 (1) Do the authority apply the same standards and approaches to their own activities as they do to those of others and do they provide evidence of this, particularly in relation to utilities’ street works and developers’ works?
 
 (2) Do they use locally determined indicators and where relevant any centrally developed key performance indicators?
 
-### 42. Providing evidence to demonstrate network management. (See NMDG paragraph 47)
+### 42. Providing evidence to demonstrate network management. (See NMDG paragraph 47)[^c-8ce265a1d508bf9a53b4e123053bb0cd]
 
 (1) Have the arrangements established by an authority for performing the duty been reflected in their LTP, LIP or any other interim monitoring report?
 
 (2) Do reports about the duty performed by an authority provide clear evidence to demonstrate how they manage their road network?
 
-### 43. TO WHAT EXTENT HAVE THE AUTHORITY CONSIDERED AND WHERE APPROPRIATE TAKEN ACTION AS ENVISAGED BY SECTION 16(2) OF THE ACT?
+### 43. TO WHAT EXTENT HAVE THE AUTHORITY CONSIDERED AND WHERE APPROPRIATE TAKEN ACTION AS ENVISAGED BY SECTION 16(2) OF THE ACT?[^c-256c8ae637e4e2af08b8f40d0a499d3f]
 
 (1) Does the report from the authority about their performance demonstrate what action the authority have considered in order to perform the network management duty and the outcomes of those deliberations?
 
@@ -296,13 +302,13 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (3) Have the authority shown evidence that they have taken any other action that they consider to be relevant?
 
-### 44. TO WHAT EXTENT HAVE THE AUTHORITY EXERCISED ANY POWER IN SUPPORT OF THIS ACTION?
+### 44. TO WHAT EXTENT HAVE THE AUTHORITY EXERCISED ANY POWER IN SUPPORT OF THIS ACTION?[^c-9ca4c9734b4893adb4e08bcbf1a531a3]
 
 (1) Does the report show what powers have been considered in support of the action taken to perform the network management duty?
 
 (2) Has any power been exercised so as to regulate or coordinate the uses made of any road, or part of a road, in the road network, whether or not the power was conferred on them in their capacity as a traffic authority?
 
-### 45. TO WHAT EXTENT HAVE INDICATORS BEEN ADOPTED AND TARGETS TO REDUCE CONGESTION BEEN MET?
+### 45. TO WHAT EXTENT HAVE INDICATORS BEEN ADOPTED AND TARGETS TO REDUCE CONGESTION BEEN MET?[^c-d8d7ec285e38501b87f1c0e7bcbabc41]
 
 (1) Have the authority established performance indicators and relevant targets to enable them to measure expeditious movement of traffic?
 
@@ -310,7 +316,7 @@ The Secretary of State will assess reports from authorities, as well as any supp
 
 (3) Is there evidence that the authority have used such indicators, targets and systems to develop their plans, drive their delivery and report on performance?
 
-### 46. TO WHAT EXTENT DO INDIVIDUAL CIRCUMSTANCES ACCOUNT FOR AN APPARENT FAILURE OF A DUTY?
+### 46. TO WHAT EXTENT DO INDIVIDUAL CIRCUMSTANCES ACCOUNT FOR AN APPARENT FAILURE OF A DUTY?[^c-58905e48e73821b8cadec863ee225738]
 
 To what extent is the apparent failure of a duty a consequence of—
 
@@ -322,23 +328,23 @@ To what extent is the apparent failure of a duty a consequence of—
   - (iii) authorities with similar circumstances, or
   - (iv) all authorities?
 
-### 47. REQUEST FOR INFORMATION
+### 47. REQUEST FOR INFORMATION[^c-38ef6130989c2c15b87a1b336d58dfad]
 
 If the Secretary of State considers that he does not have sufficient information to fully address any particular question, he may contact an authority informally and request further information within a specified period.
 
-**48.** While the informal approach will probably be the main method of obtaining further information, section 19 of the Act nevertheless enables the Secretary of State to formally direct an authority to provide him, within a specified period, with specified information connected with any aspect of the performance of their network management duties. This power may be exercised at any time but is more likely to be used where an authority fail to provide sufficient or satisfactory information, or simply do not respond to an informal request within any period specified.
+**48.**[^c-aa071feac0275c6ebdf4b60c989bc224] While the informal approach will probably be the main method of obtaining further information, section 19 of the Act nevertheless enables the Secretary of State to formally direct an authority to provide him, within a specified period, with specified information connected with any aspect of the performance of their network management duties. This power may be exercised at any time but is more likely to be used where an authority fail to provide sufficient or satisfactory information, or simply do not respond to an informal request within any period specified.
 
-**49.** A direction under section 19 may be given to a single authority, to two or more authorities or to authorities of a description specified in the direction and authorities should respond within the period specified in the direction.
+**49.**[^c-1560e6ab7be35d9d9cc79c56032e1fa6] A direction under section 19 may be given to a single authority, to two or more authorities or to authorities of a description specified in the direction and authorities should respond within the period specified in the direction.
 
-### 50. CONSULTATION BEFORE GIVING AN INTERVENTION NOTICE OR MAKING AN INTERVENTION ORDER
+### 50. CONSULTATION BEFORE GIVING AN INTERVENTION NOTICE OR MAKING AN INTERVENTION ORDER[^c-408ce73113fe282625af00272c65377f]
 
 The Secretary of State must consult with the Mayor of London before giving an intervention notice to, or making an intervention order in relation to, Transport for London, a London borough council or the Common Council of the City of London (see sections 20(5) and 21(10) of the Act).
 
-### 51. CRITERIA FOR DECIDING WHETHER TO GIVE AN INTERVENTION NOTICE
+### 51. CRITERIA FOR DECIDING WHETHER TO GIVE AN INTERVENTION NOTICE[^c-42503002ce222ad3f82d5f70a928f925]
 
 The Secretary of State proposes to apply the following criteria for the purpose of deciding whether an authority may be failing properly to perform any of their duties under sections 16 and 17 of the Act and whether to give an intervention notice.
 
-### 52. CRITERION No.1 (Section 17 duties)
+### 52. CRITERION No.1 (Section 17 duties)[^c-cbfd22deb98d40d9da4460c21acfcc2c]
 
 The extent to which—
 
@@ -355,7 +361,7 @@ The extent to which—
 
 seem to indicate to the Secretary of State that the authority may not have complied with one or more of the requirements of section 17 of the Act and as a consequence may be failing properly to perform any of their duties under that section.
 
-**53.** In applying this criterion, the Secretary of State will address the following questions.
+**53.**[^c-8f79d33c817566f714e73f9afc0b7400] In applying this criterion, the Secretary of State will address the following questions.
 
 - (a) Have the authority considered what arrangements might be appropriate for—
   - (i) planning the action to be taken in performing the duty under section 16 of the Act; and
@@ -375,7 +381,7 @@ seem to indicate to the Secretary of State that the authority may not have compl
   - (iii) assess their performance in managing their road network? (See section 17(5)).
 - (e) Have the authority kept under review the effectiveness of these arrangements? (See section 17(6)).
 
-### 54. CRITERION No.2 (Section 16 - the network management duty)
+### 54. CRITERION No.2 (Section 16 - the network management duty)[^c-39d0866cc65ec34b20387f8e2bffdccd]
 
 The extent to which—
 
@@ -393,7 +399,7 @@ The extent to which—
 
 seem to indicate to the Secretary of State that the authority may not be managing their road network with a view to achieving, so far as may be reasonably practicable having regard for their other obligations, policies and objectives, the objectives of securing the expeditious movement of traffic on their road network and facilitating the expeditious movement of traffic on road networks for which another authority are the traffic authority and as a consequence may be failing properly to perform their network management duty under section 16 of the Act.
 
-**55.** In applying this criterion the Secretary of State will address the following questions.
+**55.**[^c-9e36ee6162b43933a716ae5fb34c73d1] In applying this criterion the Secretary of State will address the following questions.
 
 - (a) What action, if any, are the authority planning to take in performing their network management duty?
 - (b) What action, if any, have the authority actually taken in the performance of their network management duty?
@@ -420,11 +426,11 @@ seem to indicate to the Secretary of State that the authority may not be managin
 - (n) What is the outcome of the authority’s assessment of their performance in managing their road network?
 - (o) What is the outcome of the authority’s review of the effectiveness of the arrangements they have in place under section 17 of the Act?
 
-### 56. CRITERIA FOR DECIDING WHETHER TO MAKE AN INTERVENTION ORDER
+### 56. CRITERIA FOR DECIDING WHETHER TO MAKE AN INTERVENTION ORDER[^c-becf6292d11ee0b4095c75cc40cfde89]
 
 The Secretary of State proposes to apply the following criteria for the purpose of deciding whether an authority are failing to properly perform any of their duties under sections 16 and 17 of the Act and whether to make an intervention order.
 
-### 57. CRITERION No.3 (Section 17 duties)
+### 57. CRITERION No.3 (Section 17 duties)[^c-caeb97d68ea591306978bc5d6f912c0e]
 
 The extent to which—
 
@@ -442,9 +448,9 @@ The extent to which—
 
 satisfy the Secretary of State that the authority have not complied with one or more of the requirements of section 17 of the Act, are, as a consequence, failing properly to perform any of their duties under that section and are unlikely to be able to rectify such failure within a reasonable time.
 
-**58.** In applying this criterion, the Secretary of State will re-address the questions set out in paragraph 53.
+**58.**[^c-633ef94aaf206b1885de70753f67e8f0] In applying this criterion, the Secretary of State will re-address the questions set out in paragraph 53.
 
-### 59. CRITERION No.4 (Section 16 - the network management duty)
+### 59. CRITERION No.4 (Section 16 - the network management duty)[^c-efcaf9715ef99fa8113a9dc8429084b7]
 
 The extent to which—
 
@@ -463,7 +469,7 @@ The extent to which—
 
 satisfy the Secretary of State that the authority are not managing their road network with a view to achieving, so far as may be reasonably practicable having regard to their other obligations, policies and objectives, the objectives of securing the expeditious movement of traffic on their road network and facilitating the expeditious movement of traffic on road networks for which another authority are the traffic authority, are, as a consequence, failing properly to perform their network management duty under section 16 of the Act and are unlikely to be able to rectify such failure within a reasonable time.
 
-**60.** In applying this criterion the Secretary of State will re-address the questions set out in paragraph 55.
+**60.**[^c-0fb02d6ef7e67be18ce7b51f3226f541] In applying this criterion the Secretary of State will re-address the questions set out in paragraph 55.
 
 EXPLANATORY NOTE
 
@@ -485,6 +491,130 @@ As the Order has no impact on the costs of business, charities or voluntary bodi
 
 [^f00001]: Footnote: [2004 c.18](https://www.legislation.gov.uk/ukpga/2004/18).
 
+[^c-283394a4beb4f001e2bc1049d3f6e398]: Commencement: Art. 1 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
 [^f00002]: Footnote: See definition of “appropriate national authority” in section 31 of the Traffic Management Act 2004.
 
+[^c-b161563dfb15e2de7ce630a4d8ef9424]: Commencement: Art. 2 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-a0ba52cb37a3195dceb9f4e16cd5fa2f]: Commencement: Sch. para. 1 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-7c907cd76be14b14d4e3b48c02be4d07]: Commencement: Sch. para. 2 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-d91e609d74e6eba61d3df5bdf1a5af37]: Commencement: Sch. para. 3 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-1d79ed5b62c00ef1c4e9176d241380ed]: Commencement: Sch. para. 4 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-d29ef111b8d898a93bb03e01a9a6b6f3]: Commencement: Sch. para. 5 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-aa340e32d0fe3acc608c24b4cd463b19]: Commencement: Sch. para. 6 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-424316076510e23de1b26f603c148c9b]: Commencement: Sch. para. 7 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-b525b77dc36c85cabe7f56d4b856c383]: Commencement: Sch. para. 8 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-9cc6e6a63b324a53f4d47f9df5abd355]: Commencement: Sch. para. 9 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-4b8e12b33ab0962a6f5891c6144758be]: Commencement: Sch. para. 10 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-ae7db855bdf7ad6971fab75cf087826c]: Commencement: Sch. para. 11 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-9744f673b09e5d82c562c79b2c46d9e3]: Commencement: Sch. para. 12 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-61a9993ff3c0b217987fa63c6b7bf92e]: Commencement: Sch. para. 13 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-e32698d57e6585b11d3db3d3620a659f]: Commencement: Sch. para. 14 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-c3c6afeaadf883f93c29193575a2d182]: Commencement: Sch. para. 15 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-e659c53ec64e1bd048abb651cb83b31e]: Commencement: Sch. para. 16 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-92e60959b16aa376bb98d5f86a7339c6]: Commencement: Sch. para. 17 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-0bdff07ee3a1766fb7981f5012c439a3]: Commencement: Sch. para. 18 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-6227dded064bdf7245e3f808fbd86222]: Commencement: Sch. para. 19 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-7b64b9d4f56d738d368e5efab80a1813]: Commencement: Sch. para. 20 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-4e3739d551b08aee4cf4c92048462981]: Commencement: Sch. para. 21 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-dcdc0fec28ce63ea11aedacd8ba507b1]: Commencement: Sch. para. 22 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-db805090e45bcd50ccdf7b240f3b5dac]: Commencement: Sch. para. 23 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-26e865c65d0b82fa1998316069cd1cff]: Commencement: Sch. para. 24 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-61e8762f069963b967bf3a0ca86fd2a5]: Commencement: Sch. para. 25 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-f61046be51fb3201abec041446d58321]: Commencement: Sch. para. 26 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-2e2ef7838884fca642e63247ea58e86b]: Commencement: Sch. para. 27 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-4d86a7a0c440d07b6bfa93f124aeb39d]: Commencement: Sch. para. 28 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-696361f60c44ed0c82d8cd5819ad0653]: Commencement: Sch. para. 29 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-4768e3d949db005fa553cb950ad25fa7]: Commencement: Sch. para. 30 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
 [^f00003]: Footnote: [S.I. 2005/476](https://www.legislation.gov.uk/uksi/2005/476).
+
+[^c-471487adce2139d95838ad69bffc5d58]: Commencement: Sch. para. 31 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-e4c583550d47b0273e4fba3bfeba1ba7]: Commencement: Sch. para. 32 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-3a827cf8765949076568cf470e80536a]: Commencement: Sch. para. 33 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-40c4a29e6a3d03eb5f4650a414d38294]: Commencement: Sch. para. 34 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-aed28ef197b6e836996ffa361da8c747]: Commencement: Sch. para. 35 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-23664b559cd53f5ec2fc7c674bdb7a47]: Commencement: Sch. para. 36 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-b3fa021e9469a9bea22a4837f22e0d7f]: Commencement: Sch. para. 37 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-e5b00c77c3603fdb954df44a0516fd9c]: Commencement: Sch. para. 38 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-7f9eb67467d569e26bcf2613be7cf569]: Commencement: Sch. para. 39 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-cf1ab5738e34dc4629fc6e62eb0f43b6]: Commencement: Sch. para. 40 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-9105831981b14f284a4ca690c6e6284b]: Commencement: Sch. para. 41 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-8ce265a1d508bf9a53b4e123053bb0cd]: Commencement: Sch. para. 42 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-256c8ae637e4e2af08b8f40d0a499d3f]: Commencement: Sch. para. 43 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-9ca4c9734b4893adb4e08bcbf1a531a3]: Commencement: Sch. para. 44 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-d8d7ec285e38501b87f1c0e7bcbabc41]: Commencement: Sch. para. 45 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-58905e48e73821b8cadec863ee225738]: Commencement: Sch. para. 46 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-38ef6130989c2c15b87a1b336d58dfad]: Commencement: Sch. para. 47 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-aa071feac0275c6ebdf4b60c989bc224]: Commencement: Sch. para. 48 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-1560e6ab7be35d9d9cc79c56032e1fa6]: Commencement: Sch. para. 49 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-408ce73113fe282625af00272c65377f]: Commencement: Sch. para. 50 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-42503002ce222ad3f82d5f70a928f925]: Commencement: Sch. para. 51 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-cbfd22deb98d40d9da4460c21acfcc2c]: Commencement: Sch. para. 52 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-8f79d33c817566f714e73f9afc0b7400]: Commencement: Sch. para. 53 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-39d0866cc65ec34b20387f8e2bffdccd]: Commencement: Sch. para. 54 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-9e36ee6162b43933a716ae5fb34c73d1]: Commencement: Sch. para. 55 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-becf6292d11ee0b4095c75cc40cfde89]: Commencement: Sch. para. 56 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-caeb97d68ea591306978bc5d6f912c0e]: Commencement: Sch. para. 57 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-633ef94aaf206b1885de70753f67e8f0]: Commencement: Sch. para. 58 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-efcaf9715ef99fa8113a9dc8429084b7]: Commencement: Sch. para. 59 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)
+
+[^c-0fb02d6ef7e67be18ce7b51f3226f541]: Commencement: Sch. para. 60 in force at 12.3.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/339/article/1/1)

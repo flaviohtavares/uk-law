@@ -3,16 +3,16 @@ title: The Local Authorities (Capital Finance and Accounting) (Amendment) (Engla
 id: uksi/2007/573
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-27'
-text_date: null
-extent: null
+text_date: '2007-02-27'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/573
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/573/pdfs/uksiem_20070573_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/573/pdfs/uksi_20070573_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/573/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/573/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Local Authorities (Capital Finance and Accounting) (Amendment) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/573
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 573
 
@@ -48,7 +54,7 @@ for all other purposes
 
 The Secretary of State, in exercise of the powers conferred by sections 11, 16(2), 21(1) and 123(1) and (2) of the Local Government Act 2003[^f00001], makes the following Regulations:
 
-## 1. Citation, commencement, application and interpretation
+## 1. Citation, commencement, application and interpretation[^c-2ace82251f2562134705f3dbed577ce3]
 
 (1) These Regulations may be cited as the Local Authorities (Capital Finance and Accounting) (Amendment) (England) Regulations 2007 and shall come into force for the purposes of this regulation and regulations 3 and 5 on 30th March 2007 and for all other purposes on 1st April 2007.
 
@@ -58,7 +64,7 @@ The Secretary of State, in exercise of the powers conferred by sections 11, 16(2
 
 (4) In these Regulations, “the Principal Regulations” means the Local Authorities (Capital Finance and Accounting) (England) Regulations 2003[^f00004].
 
-## 2. Expenditure to be capital expenditure
+## 2. Expenditure to be capital expenditure[^c-f7a5dd73fbdc69099d4b765a5fe48daf]
 
 In regulation 25 of the Principal Regulations (expenditure to be capital expenditure)[^f00005]—
 
@@ -75,7 +81,7 @@ In regulation 25 of the Principal Regulations (expenditure to be capital expendi
 
   .
 
-## 3. Revenue provision
+## 3. Revenue provision[^c-37d7433c306337225879aceb39951eb7]
 
 (1) For regulation 28 of the Principal Regulations (calculation of minimum revenue provision)[^f00007], substitute—
 
@@ -132,7 +138,7 @@ In regulation 25 of the Principal Regulations (expenditure to be capital expendi
 
 (3) For the purposes of the interpretation of any determination made before 30th March 2007 under section 87 (determinations and directions) of, and item 8 of Part I and item 8 of Part II of Schedule 4 (the keeping of the Housing Revenue Account – credits and debits to the account) to, the Local Government and Housing Act 1989, regulation 28 of the Principal Regulations shall have effect as if the substitution made by paragraph (1) had not been made.
 
-## 4. Accounting for capital expenditure
+## 4. Accounting for capital expenditure[^c-aefc485d632151d57ef011d8bf604ccd]
 
 After regulation 29 of the Principal Regulations (commutation adjustment), at the beginning of Part 7 (accounts), insert—
 
@@ -147,7 +153,7 @@ After regulation 29 of the Principal Regulations (commutation adjustment), at th
 
 .
 
-## 5. Back payment following unequal pay – temporary accounting treatment
+## 5. Back payment following unequal pay – temporary accounting treatment[^c-70f0b5cd25868164265ff44e906b5d73]
 
 (1) Paragraph (2) of this regulation, and regulation 30A of the Principal Regulations inserted by that paragraph, shall be revoked on 1st April 2011.
 
@@ -194,7 +200,7 @@ After regulation 29 of the Principal Regulations (commutation adjustment), at th
 
 .
 
-## 6. Early repayment of loans and interest on loans
+## 6. Early repayment of loans and interest on loans[^c-9375e0e81e819e3859bb071763c38dbc]
 
 After regulation 30A of the Principal Regulations (back payment following unequal pay)[^f00013], insert—
 
@@ -326,7 +332,7 @@ After regulation 30A of the Principal Regulations (back payment following unequa
 
 .
 
-## 7. Social HomeBuy Disposal
+## 7. Social HomeBuy Disposal[^c-562aaca45c31320901a1053cb6a15dc3]
 
 For the Schedule to the Principal Regulations (Social HomeBuy disposal)[^f00014], substitute—
 
@@ -423,15 +429,21 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2003 c. 26](https://www.legislation.gov.uk/ukpga/2003/26).
 
+[^c-2ace82251f2562134705f3dbed577ce3]: Commencement: Reg. 1 in force at 30.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
+
 [^f00002]: Footnote: As regards the application of Part 1 of the Local Government Act 2003 to Wales, *see* section 24 of that Act.
 
 [^f00003]: Footnote: As regards the application of Part 1 of the Local Government Act 2003 to parish councils and charter trustees, *see* sections 19, 21(6) and 22(6) of that Act. *See* also regulation 1(3) of the Principal Regulations and regulation 1(3) of [S.I. 2006/521](https://www.legislation.gov.uk/uksi/2006/521) (which amended the Principal Regulations) which provide for certain regulations not to apply to parish councils and charter trustees.
 
 [^f00004]: Footnote: [S.I. 2003/3146](https://www.legislation.gov.uk/uksi/2003/3146), as amended by [S.I. 2004/534](https://www.legislation.gov.uk/uksi/2004/534), [2004/3055](https://www.legislation.gov.uk/uksi/2004/3055) and [2006/521](https://www.legislation.gov.uk/uksi/2006/521).
 
+[^c-f7a5dd73fbdc69099d4b765a5fe48daf]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
+
 [^f00005]: Footnote: Regulation 25 was amended by [S.I. 2004/534](https://www.legislation.gov.uk/uksi/2004/534).
 
 [^f00006]: Footnote: [2006 c. 25](https://www.legislation.gov.uk/ukpga/2006/25).
+
+[^c-37d7433c306337225879aceb39951eb7]: Commencement: Reg. 3 in force at 30.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
 
 [^f00007]: Footnote: Regulation 28 was amended by [S.I. 2004/3055](https://www.legislation.gov.uk/uksi/2004/3055) and [2006/521](https://www.legislation.gov.uk/uksi/2006/521).
 
@@ -443,9 +455,17 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00011]: Footnote: Section 74 was amended by section 222 of, and paragraph 24(2) of Schedule 18 to, the Housing Act [1996 (c. 52)](https://www.legislation.gov.uk/ukpga/1996/52).
 
+[^c-aefc485d632151d57ef011d8bf604ccd]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
+
+[^c-70f0b5cd25868164265ff44e906b5d73]: Commencement: Reg. 5 in force at 30.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
+
 [^f00012]: Footnote: [1970 c. 41](https://www.legislation.gov.uk/ukpga/1970/41).
 
+[^c-9375e0e81e819e3859bb071763c38dbc]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
+
 [^f00013]: Footnote: Regulation 30A of the Principal Regulations is inserted by regulation 5(2) of these Regulations.
+
+[^c-562aaca45c31320901a1053cb6a15dc3]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/573/regulation/1/1)
 
 [^f00014]: Footnote: The Schedule was inserted by [S.I. 2006/521](https://www.legislation.gov.uk/uksi/2006/521).
 

@@ -336,7 +336,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Isle of Man) Order 2007](../uk-parliament/regulations/2007/0000-0499/278-the-wireless-telegraphy-isle-of-man-order-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Licence Award) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/847-the-wireless-telegraphy-licence-award-amendment-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Licence Award) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3380-the-wireless-telegraphy-licence-award-no-2-regulations-2007.md) *(as originally made)*
-- [The Wireless Telegraphy (Licence Award) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/378-the-wireless-telegraphy-licence-award-regulations-2007.md) *(as originally made)*
+- [The Wireless Telegraphy (Licence Award) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/378-the-wireless-telegraphy-licence-award-regulations-2007.md) *(changes pending)*
 - [The Wireless Telegraphy (Licence Charges) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2326-the-wireless-telegraphy-licence-charges-amendment-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Limitation of Number of Grants of Recognised Spectrum Access) Order 2007](../uk-parliament/regulations/2007/0000-0499/394-the-wireless-telegraphy-limitation-of-number-of-grants-of-recognised-spectrum-ac.md) *(as originally made)*
 - [The Wireless Telegraphy (Limitation of Number of Spectrum Access Licences) (No. 2) Order 2007](../uk-parliament/regulations/2007/3000-3499/3381-the-wireless-telegraphy-limitation-of-number-of-spectrum-access-licences-no-2-or.md) *(as originally made)*
@@ -345,9 +345,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Recognised Spectrum Access Charges) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/392-the-wireless-telegraphy-recognised-spectrum-access-charges-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Recognised Spectrum Access) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/393-the-wireless-telegraphy-recognised-spectrum-access-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Register) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3389-the-wireless-telegraphy-register-amendment-no-2-regulations-2007.md) *(as originally made)*
-- [The Wireless Telegraphy (Register) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/381-the-wireless-telegraphy-register-amendment-regulations-2007.md) *(as originally made)*
+- [The Wireless Telegraphy (Register) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/381-the-wireless-telegraphy-register-amendment-regulations-2007.md) *(changes pending)*
 - [The Wireless Telegraphy (Spectrum Trading) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3387-the-wireless-telegraphy-spectrum-trading-amendment-no-2-regulations-2007.md) *(as originally made)*
-- [The Wireless Telegraphy (Spectrum Trading) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/380-the-wireless-telegraphy-spectrum-trading-amendment-regulations-2007.md) *(as originally made)*
+- [The Wireless Telegraphy (Spectrum Trading) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/380-the-wireless-telegraphy-spectrum-trading-amendment-regulations-2007.md) *(changes pending)*
 
 **2006**
 

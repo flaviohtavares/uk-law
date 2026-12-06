@@ -3,16 +3,16 @@ title: The School Finance (Amendment) (England) Regulations 2007
 id: uksi/2007/365
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-10'
-text_date: null
-extent: null
+text_date: '2007-02-10'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/365
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/365/pdfs/uksiem_20070365_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/365/pdfs/uksi_20070365_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/365/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/365/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The School Finance (Amendment) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-02-10. See https://www.legislation.gov.uk/changes/affected/uksi/2007/365
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 365
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State for Education and Skills makes the following Regulations in exercise of the powers conferred upon the Secretary of State by sections 47, 49(2A) and 138(7) of, and paragraph 2B of Schedule 14 to, the School Standards and Framework Act 1998[^f00001].
 
-## 1. Citation, commencement, and application
+## 1. Citation, commencement, and application[^c-bee0a331d324be686a9a370defcdefcb]
 
 (1) These Regulations may be cited as The School Finance (Amendment) (England) Regulations 2007 and come into force on 16th March 2007.
 
@@ -50,7 +56,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 (3) These Regulations apply only in relation to funding period 2.
 
-## 2. Amendment of the School Finance (England) Regulations 2006[^f00002]
+## 2. Amendment of the School Finance (England) Regulations 2006[^c-2bdba3ccb83a5882a6399ab0839c3f2f][^f00002]
 
 (1) The School Finance (England) Regulations 2006 are amended as follows.
 
@@ -189,6 +195,10 @@ Paragraph 20(g) of Schedule 2 is amended to update references following the revo
 ## Annotations
 
 [^f00001]: Footnote: [1998 c.31](https://www.legislation.gov.uk/ukpga/1998/31). Section 49(2A) was inserted by paragraph 4 of Schedule 5 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40). Paragraph 2B of Schedule 14 was inserted by paragraph 5 of that Schedule.For the meaning of “prescribed” and “regulations”, see section 142(1) of the 1998 Act.
+
+[^c-bee0a331d324be686a9a370defcdefcb]: Commencement: Reg. 1 in force at 16.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/365/regulation/1/1)
+
+[^c-2bdba3ccb83a5882a6399ab0839c3f2f]: Commencement: Reg. 2 in force at 16.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/365/regulation/1/1)
 
 [^f00002]: Footnote: [S.I.2006/468](https://www.legislation.gov.uk/uksi/2006/468).
 

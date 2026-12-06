@@ -3,16 +3,16 @@ title: The Rent Repayment Orders (Supplementary Provisions) (England) Regulation
 id: uksi/2007/572
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-27'
-text_date: null
-extent: null
+text_date: '2007-02-27'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/572
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/572/pdfs/uksiem_20070572_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/572/pdfs/uksi_20070572_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/572/made/data.pdf
-pending_changes: 11
+- http://www.legislation.gov.uk/uksi/2007/572/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Rent Repayment Orders (Supplementary Provisions) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 2007-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/572
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 572
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by sections 74(15) and 97(15) of the Housing Act 2004[^f00001] makes these Regulations:
 
-## 1. Citation, commencement, application and interpretation
+## 1. Citation, commencement, application and interpretation[^c-d8365f85a84ce00dbf44defb901bec3e]
 
 (1) These Regulations may be cited as the Rent Repayment Orders (Supplementary Provisions) (England) Regulations 2007 and shall come into force on 6th April 2007.
 
@@ -50,7 +56,7 @@ The Secretary of State, in exercise of the powers conferred by sections 74(15) a
 
 (3) In these Regulations, “the Act” means the Housing Act 2004.
 
-## 2. Overpayments of housing benefit
+## 2. Overpayments of housing benefit[^c-db01b4e57f1ce13408c6fefe3e35ddc4]
 
 (1) Paragraph (2) applies if, in the course of proceedings on an application under subsection (5) of section 73 of the Act (other consequences of operating unlicensed HMOs[^f00002]: rent repayment orders) or subsection (5) of section 96 of the Act (other consequences of operating unlicensed houses[^f00003]: rent repayment orders), it comes to the notice of the local housing authority that in respect of periodical payments payable in connection with occupation of the part or parts of the HMO or of the whole or part of the house to which the application applies there may have been a payment of housing benefit[^f00004] that was not properly payable.
 
@@ -61,7 +67,7 @@ The Secretary of State, in exercise of the powers conferred by sections 74(15) a
 - (a) an amount of housing benefit is properly payable if the person to whom, or in respect of whom, it is paid is entitled to it under the Housing Benefit Regulations 2006[^f00005] or the Housing Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^f00006] (whether on the initial decision or as subsequently revised or superseded or further revised or superseded), and
 - (b) “overpayment of housing benefit” has the meaning given by regulation 99 of the Housing Benefit Regulations 2006 or, as the case may be, regulation 80 of the Housing Benefit (Persons who have obtained the qualifying age for state pension credit) Regulations 2006.
 
-**3.** (1) Subject to paragraph (3), a local housing authority may apply an amount recovered under a rent repayment order for any of the purposes mentioned in paragraph (2).
+**3.**[^c-73596bf5463e795dfd762e3ff475ce5e] (1) Subject to paragraph (3), a local housing authority may apply an amount recovered under a rent repayment order for any of the purposes mentioned in paragraph (2).
 
 (2) The purposes are the reimbursement of the authority’s costs and expenses (whether administrative or legal) incurred in, or associated with—
 
@@ -78,7 +84,7 @@ The Secretary of State, in exercise of the powers conferred by sections 74(15) a
 
 (4) In paragraph (2), “the relevant property” means the HMO or house to which the rent repayment order relates.
 
-## 4. Treatment of surpluses
+## 4. Treatment of surpluses[^c-23470a60c33f9c9f6ec046474c9ffe3c]
 
 An amount recovered under a rent repayment order which is not applied for a purpose mentioned in regulation 3(2), shall be paid into the Consolidated Fund.
 
@@ -116,6 +122,10 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2004 c.34](https://www.legislation.gov.uk/ukpga/2004/34). The powers conferred by sections 74(15) and 97(15) of the Act are exercisable, as respects England, by the Secretary of State and, as respects Wales, by the National Assembly for Wales. See the definition of the “appropriate national authority” in section 261(1).
 
+[^c-d8365f85a84ce00dbf44defb901bec3e]: Commencement: Reg. 1 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/572/regulation/1/1)
+
+[^c-db01b4e57f1ce13408c6fefe3e35ddc4]: Commencement: Reg. 2 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/572/regulation/1/1)
+
 [^f00002]: Footnote: As to the meaning of “HMO”, see sections 55(2) and 77 of the Act.
 
 [^f00003]: Footnote: As to the meaning of “house”, see section 99 of the Act
@@ -125,3 +135,7 @@ A full regulatory impact assessment has not been produced for this instrument as
 [^f00005]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213).
 
 [^f00006]: Footnote: [S.I. 2006/214](https://www.legislation.gov.uk/uksi/2006/214).
+
+[^c-73596bf5463e795dfd762e3ff475ce5e]: Commencement: Reg. 3 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/572/regulation/1/1)
+
+[^c-23470a60c33f9c9f6ec046474c9ffe3c]: Commencement: Reg. 4 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/572/regulation/1/1)

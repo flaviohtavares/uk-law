@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2017-10-30'
-text_date: '2026-07-16'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2017/1012
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2017/1012/pdfs/uksiem_20171012_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/1012/pdfs/uksi_20171012_en.pdf
 - http://www.legislation.gov.uk/uksi/2017/1012/data.pdf
-pending_changes: 22
+pending_changes: 12
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Conservation of Habitats and Species Regulations 2017
 
-> **Warning: changes not yet applied to this text (22).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

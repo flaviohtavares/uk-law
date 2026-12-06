@@ -3,15 +3,15 @@ title: The Fuel-testing Pilot Projects (Biomix Project) Regulations 2007
 id: uksi/2007/314
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-07'
-text_date: null
-extent: null
+text_date: '2007-03-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/314
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/314/pdfs/uksiem_20070314_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/314/pdfs/uksi_20070314_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/314/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/314/data.pdf
 pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Fuel-testing Pilot Projects (Biomix Project) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-03-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/314
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 314
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Commissioners for Her Majesty’s Revenue and Customs make the following Regulations in exercise of the powers conferred by section 20AB(1) to (3), (5)(a) and (12) of the Hydrocarbon Oil Duties Act 1979[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-676bcd47203ef386f39d6aaa355ab5c2]
 
 These Regulations may be cited as the Fuel-testing Pilot Projects (Biomix Project) Regulations 2007 and come into force on 1st March 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-ee31a1f16df15a9938d65a012c5058ca]
 
 In these Regulations—
 
@@ -56,15 +60,15 @@ In these Regulations—
   - (b) biodiesel with ultra low sulphur diesel;
 - “the project” means the project described in the Schedule.
 
-## 3. Experimental fuel
+## 3. Experimental fuel[^c-051d67f0afbfe3880b4a9e45baa59fce]
 
 Biomix is an experimental fuel.
 
-## 4. Experimental period
+## 4. Experimental period[^c-e3bc98487568099dbec21c5b61be9fac]
 
 The experimental period for biomix is 1st March 2007 to 31st August 2008.
 
-## 5. Relief
+## 5. Relief[^c-568c4da0fe1251b4c54b8784b1db7925]
 
 (1) On biomix used or to be used for the purposes of the project there shall be allowed relief from excise duty in the form specified in paragraph (2) or, as the case may be, paragraph (3) (subject to any conditions imposed and directions given by the Commissioners).
 
@@ -80,7 +84,7 @@ Two of the Commissioners for Her Majesty’s Revenue and Customs
 
 7th February 2007
 
-## SCHEDULE
+## SCHEDULE[^c-a9501cfb6e80504afee0fe883196e566]
 
 Regulation 2
 
@@ -100,6 +104,18 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1979 c.5](https://www.legislation.gov.uk/ukpga/1979/5); section 20AB was inserted by section 3 of the Finance Act [2001 (c.9)](https://www.legislation.gov.uk/ukpga/2001/9). Section 27(3) applies the definition of “the Commissioners” in section 1(1) of the Customs and Excise Management [1979 (c.2)](https://www.legislation.gov.uk/ukpga/1979/2), namely “the Commissioners” means “the Commissioners for Her Majesty’s Revenue and Customs”. The definition in section 1(1) was amended by the Commissioners for Revenue and Customs Act [2005 (c.11)](https://www.legislation.gov.uk/ukpga/2005/11), Schedule 4, paragraph 22(b).
 
+[^c-676bcd47203ef386f39d6aaa355ab5c2]: Commencement: Reg. 1 in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)
+
+[^c-ee31a1f16df15a9938d65a012c5058ca]: Commencement: Reg. 2 in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)
+
+[^c-051d67f0afbfe3880b4a9e45baa59fce]: Commencement: Reg. 3 in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)
+
+[^c-e3bc98487568099dbec21c5b61be9fac]: Commencement: Reg. 4 in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)
+
+[^c-568c4da0fe1251b4c54b8784b1db7925]: Commencement: Reg. 5 in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)
+
 [^f00002]: Footnote: Section 11(1) (b) was amended by the Finance Act [1986 (c.41)](https://www.legislation.gov.uk/ukpga/1986/41), section 2(2) and the Finance Act [1997 (c.16)](https://www.legislation.gov.uk/ukpga/1997/16), section 7(5)(a). The current amount was inserted by the Finance Act [2006 (c.25)](https://www.legislation.gov.uk/ukpga/2006/25), section 7(6)(b).
 
 [^f00003]: Footnote: Section 11(1)(ba) was inserted by section 7(5)(b) of the Finance Act [1997 (c.16)](https://www.legislation.gov.uk/ukpga/1997/16). The current amount was inserted by the Finance Act [2006 (c.25)](https://www.legislation.gov.uk/ukpga/2006/25), section 7(6)(c).
+
+[^c-a9501cfb6e80504afee0fe883196e566]: Commencement: Sch. in force at 1.3.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/314/regulation/1)

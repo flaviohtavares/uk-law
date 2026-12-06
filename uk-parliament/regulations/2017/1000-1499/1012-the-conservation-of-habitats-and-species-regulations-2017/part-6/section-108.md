@@ -3,7 +3,7 @@ title: The Conservation of Habitats and Species Regulations 2017, section 108
 act: The Conservation of Habitats and Species Regulations 2017
 section: '108'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2017/1012/section/108
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Conservation of Habitats and Species Regulations 2017, section 108
 
-> **Warning: changes not yet applied to this text (22).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
 >
 > Extent: England, Wales.
 
@@ -35,7 +35,7 @@ summary: ''
 
 (6)[^c-c3949eaf6f66f2c9bedb2513a73969f5] In this regulation “**relevant joint plan**” means—
 
-- (a) a joint spatial development strategy, joint local plan or joint supplementary plan (within the meaning of Part 2 of the 2004 Planning Act),
+- (a) a joint local plan or joint supplementary plan (within the meaning of Part 2 of the 2004 Planning Act),
 - (b) a document which is or forms part of a joint minerals and waste plan under sections 15I and 15IA of that Act (as applied by section 15CB(8) of that Act), or
 - (c) a joint local development plan under section 72 of that Act.
 
@@ -59,4 +59,4 @@ summary: ''
 
 [^c-aa02afa1e54ceb238f281279b87cc72e]: Textual amendment: Words in [reg. 108(5)](https://www.legislation.gov.uk/uksi/2017/1012/regulation/108/5) substituted (25.3.2026) by [Levelling-up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b), [Sch. 8 para. 39(5)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/39/5) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247)); [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
-[^c-c3949eaf6f66f2c9bedb2513a73969f5]: Textual amendment: [Reg. 108(6)](https://www.legislation.gov.uk/uksi/2017/1012/regulation/108/6) inserted (25.3.2026 for specified purposes) by [Levelling-up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b), [Sch. 8 para. 39(6)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/39/6) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247)); [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
+[^c-c3949eaf6f66f2c9bedb2513a73969f5]: Textual amendment: [Reg. 108(6)](https://www.legislation.gov.uk/uksi/2017/1012/regulation/108/6) inserted (25.3.2026 for specified purposes) by [Levelling Up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b), [Sch. 8 para. 39(6)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/39/6) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247)); [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1)) (as amended (26.11.2026) by virtue of [2025 c. 34](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(6)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/6) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b))

@@ -54,7 +54,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Designs (Convention Countries) Order 2007](../uk-parliament/regulations/2007/0000-0499/277-the-designs-convention-countries-order-2007.md) *(as originally made)*
+- [The Designs (Convention Countries) Order 2007](../uk-parliament/regulations/2007/0000-0499/277-the-designs-convention-countries-order-2007.md) *(changes pending)*
 - [The Designs (International Registrations Designating the European Community) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3378-the-designs-international-registrations-designating-the-european-community-regul.md) *(as originally made)*
 
 **2006**

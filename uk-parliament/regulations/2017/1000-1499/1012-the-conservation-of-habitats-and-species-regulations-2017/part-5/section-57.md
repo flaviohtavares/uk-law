@@ -3,7 +3,7 @@ title: The Conservation of Habitats and Species Regulations 2017, section 57
 act: The Conservation of Habitats and Species Regulations 2017
 section: '57'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2017/1012/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Conservation of Habitats and Species Regulations 2017, section 57
 
-> **Warning: changes not yet applied to this text (22).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2017/1012
 >
 > Extent: England, Wales.
 
