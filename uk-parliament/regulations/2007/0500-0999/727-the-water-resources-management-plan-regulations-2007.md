@@ -46,7 +46,7 @@ Coming into force
 
 The National Assembly for Wales in relation to water undertakers whose areas are wholly or mainly in Wales, and the Secretary of State in relation to all other water undertakers, in exercise of the powers conferred upon them by sections 37B(3)(a) and (c),(5), (6) and (8)(a), 213(2)(e) and (f) and 219 of the Water Industry Act 1991[^f00001], and after consultation with each other[^f00002], make the following Regulations:
 
-## 1. Citation, commencement, extent and interpretation
+## 1. Citation, commencement, extent and interpretation[^c-1db951001b9b86b7381151c2ad96aff6]
 
 (1) These Regulations may be cited as the Water Resources Management Plan Regulations 2007 and come into force on 1st April 2007.
 
@@ -59,7 +59,7 @@ The National Assembly for Wales in relation to water undertakers whose areas are
 
 (4) References in these Regulations to “the Secretary of State or the National Assembly for Wales” mean, in relation to a water undertaker whose area is wholly or mainly in Wales, the National Assembly for Wales, and in all other cases, the Secretary of State.
 
-## 2. Publication of draft water resources management plans
+## 2. Publication of draft water resources management plans[^c-7620cc14c7588a9d34375aecace10e67]
 
 (1) A draft water resources management plan published in accordance with section 37B(3)(a) of the Act shall be published both in paper form and on a website.
 
@@ -83,14 +83,14 @@ The National Assembly for Wales in relation to water undertakers whose areas are
   - (iii) which is identified by the water undertaker, in its draft water resources management plan, as a potential partner for the development of new water resources; and
 - (n) the Consumer Council for Water.
 
-## 3. Publication of statement accompanying draft water resources management plans
+## 3. Publication of statement accompanying draft water resources management plans[^c-8479bb52d2469c0f6e9aeab0150f4d72]
 
 Where a water undertaker publishes a statement accompanying the draft water resources management plan in accordance with section 37B(3)(b) of the Act, it shall specify in the statement that any person making representations—
 
 - (a) to the National Assembly for Wales, must send a copy of those representations to the Secretary of State if those representations are made in response to a draft water resources management plan sent to the National Assembly of Wales in accordance with regulation 2(2)(j) or (k); and
 - (b) to the Secretary of State, must send a copy of those representations to the National Assembly for Wales if those representations are made in response to a draft water resources management plan sent to the Secretary of State in accordance with regulation 2(2)(h).
 
-## 4. Representations received by the Secretary of State or the National Assembly for Wales
+## 4. Representations received by the Secretary of State or the National Assembly for Wales[^c-9ce8c2cebf3907962456c2ed4b380d75]
 
 (1) A water undertaker shall, in relation to any representations received by the Secretary of State or the National Assembly for Wales and sent to that undertaker in accordance with section 37B(4) of the Act, prepare a statement detailing—
 
@@ -103,13 +103,13 @@ Where a water undertaker publishes a statement accompanying the draft water reso
 - (a) publish the statement in paper form and on its website; and
 - (b) send a copy of the statement to any person who has made representations in writing in relation to the draft water resources management plan to the Secretary of State or the National Assembly for Wales in accordance with section 37B(4) of the Act.
 
-## 5. Inquiries
+## 5. Inquiries[^c-5a5b0aa5e1a51f55ee45f11df456c64c]
 
 (1) The Secretary of State or the National Assembly for Wales may cause an inquiry or other hearing to be held in connection with a draft water resources management plan.
 
 (2) Where the Secretary of State or the National Assembly for Wales causes an inquiry or other hearing to be held in accordance with paragraph (1), subsections (2) to (5) of section 250 of the Local Government Act 1972[^f00008] shall apply to such inquiry or other hearing as they apply to inquiries under that section, except that for any reference in that section to a “local authority” there shall be read instead a reference to the water undertaker whose draft water resources management plan is the subject of the inquiry or other hearing.
 
-## 6. Publication
+## 6. Publication[^c-34349ff6c9a4e11e8a7f90749ea57bc0]
 
 A water resources management plan published in accordance with section 37B(8)(a) of the Act shall be published both in paper form and on a website.
 
@@ -147,6 +147,10 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00002]: Footnote: Article 2 of, and Schedule 1 to, the Order (as amended by section 100(2) of the Water Act 2003) provide that the functions referred to above, so far as exercisable in relation to England, shall be exercisable only after consultation with the Secretary of State. Article 5 of, and Schedule 2 to, the Order (as amended by section 100(3) of the Water Act 2003) provide that, in so far as they are exercisable in relation to Wales, the functions referred to above shall be exercisable only after consultation with the National Assembly for Wales.
 
+[^c-1db951001b9b86b7381151c2ad96aff6]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
+
+[^c-7620cc14c7588a9d34375aecace10e67]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
+
 [^f00003]: Footnote: [1998 c.45](https://www.legislation.gov.uk/ukpga/1998/45).
 
 [^f00004]: Footnote: [2003 c.10](https://www.legislation.gov.uk/ukpga/2003/10).
@@ -157,6 +161,14 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00007]: Footnote: [1988 c.4](https://www.legislation.gov.uk/ukpga/1988/4).
 
+[^c-8479bb52d2469c0f6e9aeab0150f4d72]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
+
+[^c-9ce8c2cebf3907962456c2ed4b380d75]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
+
+[^c-5a5b0aa5e1a51f55ee45f11df456c64c]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
+
 [^f00008]: Footnote: [1972 c.70](https://www.legislation.gov.uk/ukpga/1972/70). Section 250(2) of the Local Government Act 1972 has been amended by the Statute Law (Repeals) Act [1989 (c. 43)](https://www.legislation.gov.uk/ukpga/1989/43), Schedule 1, Part IV; section 250(3) has been amended by the Criminal Justice Act [1982 (c.48)](https://www.legislation.gov.uk/ukpga/1982/48), sections 37, 38 and 46; section 250(4) has been amended by the Housing and Planning Act [1986 (c.63)](https://www.legislation.gov.uk/ukpga/1986/63), Schedule 12, Part III.
+
+[^c-34349ff6c9a4e11e8a7f90749ea57bc0]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/727/regulation/1/1)
 
 [^f00009]: Footnote: [1998 c.38](https://www.legislation.gov.uk/ukpga/1998/38).

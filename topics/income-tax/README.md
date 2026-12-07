@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Finance Act 1989](../../uk-parliament/acts/public/1989/26-finance-act-1989/README.md) — 73 regulations on this topic made under it
 - [Taxes Management Act 1970](../../uk-parliament/acts/public/1970/9-taxes-management-act-1970/README.md) *(changes pending)* — 69 regulations on this topic made under it
 - [Income Tax Act 2007](../../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 57 regulations on this topic made under it
-- [Finance Act 1999](../../uk-parliament/acts/public/1999/16-finance-act-1999/README.md) *(changes pending)* — 40 regulations on this topic made under it
+- [Finance Act 1999](../../uk-parliament/acts/public/1999/16-finance-act-1999/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Finance Act 2002](../../uk-parliament/acts/public/2002/23-finance-act-2002/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Finance Act 1993](../../uk-parliament/acts/public/1993/34-finance-act-1993/README.md) *(changes pending)* — 36 regulations on this topic made under it
 - [Capital Allowances Act 2001](../../uk-parliament/acts/public/2001/2-capital-allowances-act-2001/README.md) *(changes pending)* — 33 regulations on this topic made under it
@@ -53,7 +53,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1668 in force, by year:
+1667 in force, by year:
 
 | year | in force |
 |---|---|
@@ -76,7 +76,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 45 |
 | [2009](2009.md) | 46 |
 | [2008](2008.md) | 39 |
-| [2007](2007.md) | 49 |
+| [2007](2007.md) | 48 |
 | [2006](2006.md) | 69 |
 | [2005](2005.md) | 51 |
 | [2004](2004.md) | 38 |

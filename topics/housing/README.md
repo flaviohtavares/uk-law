@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **HOUSING**. Repealed
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Housing Act 1985](../../uk-parliament/acts/public/1985/68-housing-act-1985/README.md) *(changes pending)* — 194 regulations on this topic made under it
+- [Housing Act 1985](../../uk-parliament/acts/public/1985/68-housing-act-1985/README.md) *(changes pending)* — 193 regulations on this topic made under it
 - [Housing Act 1996](../../uk-parliament/acts/public/1996/52-housing-act-1996/README.md) *(changes pending)* — 156 regulations on this topic made under it
 - [The Jobseekers (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/2705-the-jobseekers-northern-ireland-order-1995.md) *(changes pending)* — 119 regulations on this topic made under it
 - [Housing (Scotland) Act 1987](../../uk-parliament/acts/public/1987/26-housing-scotland-act-1987/README.md) *(changes pending)* — 114 regulations on this topic made under it
 - [Housing Grants, Construction and Regeneration Act 1996](../../uk-parliament/acts/public/1996/53-housing-grants-construction-and-regeneration-act-1996/README.md) *(changes pending)* — 92 regulations on this topic made under it
-- [Housing Act 2004](../../uk-parliament/acts/public/2004/34-housing-act-2004/README.md) *(changes pending)* — 88 regulations on this topic made under it
+- [Housing Act 2004](../../uk-parliament/acts/public/2004/34-housing-act-2004/README.md) *(changes pending)* — 87 regulations on this topic made under it
 - [Housing Act 1988](../../uk-parliament/acts/public/1988/50-housing-act-1988/README.md) *(changes pending)* — 73 regulations on this topic made under it
 - [Housing (Scotland) Act 2001](../../scotland/acts/2001/10-housing-scotland-act-2001/README.md) *(changes pending)* — 46 regulations on this topic made under it
 - [Housing and Regeneration Act 2008](../../uk-parliament/acts/public/2008/17-housing-and-regeneration-act-2008/README.md) *(changes pending)* — 32 regulations on this topic made under it
@@ -53,7 +53,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1522 in force, by year:
+1520 in force, by year:
 
 | year | in force |
 |---|---|
@@ -76,7 +76,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 37 |
 | [2009](2009.md) | 37 |
 | [2008](2008.md) | 52 |
-| [2007](2007.md) | 52 |
+| [2007](2007.md) | 50 |
 | [2006](2006.md) | 74 |
 | [2005](2005.md) | 56 |
 | [2004](2004.md) | 38 |

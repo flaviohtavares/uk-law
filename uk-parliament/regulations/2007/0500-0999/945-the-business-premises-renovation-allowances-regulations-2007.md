@@ -3,15 +3,15 @@ title: The Business Premises Renovation Allowances Regulations 2007
 id: uksi/2007/945
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-21'
-text_date: null
-extent: null
+text_date: '2007-04-11'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/945
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/945/pdfs/uksiem_20070945_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/945/pdfs/uksi_20070945_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/945/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/945/data.pdf
 pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Business Premises Renovation Allowances Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-04-11. See https://www.legislation.gov.uk/changes/affected/uksi/2007/945
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 945
 
@@ -44,22 +48,22 @@ Coming into force
 
 The Treasury make the following Regulations in exercise of the powers conferred by sections 360C(2)(a) and (3) and 360D(4) of the Capital Allowances Act 2001[^f00001].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-6b7f6df98521128a855d1595f981d3ac]
 
 These Regulations may be cited as the Business Premises Renovation Allowances Regulations 2007 and shall come into force on 11th April 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-a38d53123ff8254bbbbbf699409a60fb]
 
 In these Regulations “the Act” means the Capital Allowances Act 2001.
 
-## 3. Designation of areas as disadvantaged areas
+## 3. Designation of areas as disadvantaged areas[^c-e6f8eb6f60d9c784e6bce1c85cce426e]
 
 The following areas are designated as disadvantaged areas for the purposes of section 360C of the Act (meaning of “**qualifying building**”)—
 
 - (a) areas specified as development areas by the Assisted Areas Order 2007[^f00002];
 - (b) Northern Ireland.
 
-## 4. Meaning of “qualifying business premises”
+## 4. Meaning of “qualifying business premises”[^c-1d738da8e8c56e36f377e2d01ff6a8ab]
 
 (1) For the purposes of Part 3A of the Act (business premises renovation allowances) premises are not qualifying business premises where—
 
@@ -101,6 +105,14 @@ A full regulatory impact assessment for business premises renovation allowances 
 
 [^f00001]: Footnote: [2001 c. 2](https://www.legislation.gov.uk/ukpga/2001/2); sections 360C and 306D, together with the other provisions of Part 3A, are inserted by paragraph 1 of Schedule 6 to the Finance Act [2005 (c. 7)](https://www.legislation.gov.uk/ukpga/2005/7) and have effect in relation to expenditure incurred on or after such day as the Treasury may appoint under section 92 of that Act.
 
+[^c-6b7f6df98521128a855d1595f981d3ac]: Commencement: Reg. 1 in force at 11.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/945/regulation/1)
+
+[^c-a38d53123ff8254bbbbbf699409a60fb]: Commencement: Reg. 2 in force at 11.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/945/regulation/1)
+
+[^c-e6f8eb6f60d9c784e6bce1c85cce426e]: Commencement: Reg. 3 in force at 11.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/945/regulation/1)
+
 [^f00002]: Footnote: [S.I. 2007/107](https://www.legislation.gov.uk/uksi/2007/107).
+
+[^c-1d738da8e8c56e36f377e2d01ff6a8ab]: Commencement: Reg. 4 in force at 11.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/945/regulation/1)
 
 [^f00003]: Footnote: OJ No. L302, 1.11.2006, p.29.

@@ -52,7 +52,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Private Security Industry Act 2001 (Amendments to Schedule 2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2201-the-private-security-industry-act-2001-amendments-to-schedule-2-order-2007.md) *(as originally made)*
-- [The Private Security Industry Act 2001 (Approved Contractor Scheme) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/808-the-private-security-industry-act-2001-approved-contractor-scheme-regulations-20.md) *(as originally made)*
+- [The Private Security Industry Act 2001 (Approved Contractor Scheme) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/808-the-private-security-industry-act-2001-approved-contractor-scheme-regulations-20.md) *(changes pending)*
 - [The Private Security Industry Act 2001 (Commencement No. 2) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/242-the-private-security-industry-act-2001-commencement-no-2-scotland-order-2007.md) *(as originally made)*
 - [The Private Security Industry Act 2001 (Designated Activities) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/398-the-private-security-industry-act-2001-designated-activities-scotland-order-2007.md) *(as originally made)*
 - [The Private Security Industry Act 2001 (Licences) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/810-the-private-security-industry-act-2001-licences-regulations-2007.md) *(as originally made)*

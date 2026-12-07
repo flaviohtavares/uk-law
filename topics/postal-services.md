@@ -63,7 +63,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Dissolution of the Post Office Order 2007](../uk-parliament/regulations/2007/1000-1499/1180-the-dissolution-of-the-post-office-order-2007.md) *(as originally made)*
-- [The Post Office Network Subsidy Scheme Order 2007](../uk-parliament/regulations/2007/0500-0999/962-the-post-office-network-subsidy-scheme-order-2007.md) *(as originally made)*
+- [The Post Office Network Subsidy Scheme Order 2007](../uk-parliament/regulations/2007/0500-0999/962-the-post-office-network-subsidy-scheme-order-2007.md) *(changes pending)*
 - [The Postal Services Act 2000 (Commencement No. 5) Order 2007](../uk-parliament/regulations/2007/1000-1499/1181-the-postal-services-act-2000-commencement-no-5-order-2007.md) *(as originally made)*
 
 **2003**

@@ -3,15 +3,15 @@ title: The Government of Wales Act 2006 (Designation of Receipts) Order 2007
 id: uksi/2007/848
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-14'
-text_date: null
-extent: null
+text_date: '2007-04-06'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/848
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/848/pdfs/uksiem_20070848_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/848/pdfs/uksi_20070848_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/848/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/848/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Government of Wales Act 2006 (Designation of Receipts) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-04-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/848
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 848
 
@@ -44,7 +48,7 @@ Coming into force
 
 The Treasury, in exercise of the powers conferred on them by sections 120(3), 157 and 158(1) of the Government of Wales Act 2006[^f00001], and after consulting the National Assembly for Wales[^f00002], make the following Order:—
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-a3291879d72d5a8eaf06a4ee60d951c3]
 
 (1) This Order may be cited as the Government of Wales Act 2006 (Designation of Receipts) Order 2007 and shall come into force on 6th April 2007.
 
@@ -53,7 +57,7 @@ The Treasury, in exercise of the powers conferred on them by sections 120(3), 15
 - “the Act” means the Government of Wales Act 2006; and
 - “the NHS Act” means the National Health Service (Wales) Act 2006[^f00003].
 
-## 2. Designated receipts
+## 2. Designated receipts[^c-ba7cd3dce9ea2eec77385a4b40c2c175]
 
 (1) Receipts of any description specified in paragraph (2), so far as they are received by or on behalf of the persons or bodies specified in relation to these receipts, shall be designated receipts for the purposes of section 120(3) to (6) of the Act.
 
@@ -68,7 +72,7 @@ The Treasury, in exercise of the powers conferred on them by sections 120(3), 15
 - (b) repayments to the Welsh Ministers of loans made by the former Housing for Wales[^f00005], and
 - (c) repayments to the Welsh Ministers of the outstanding principal amounts under a loan made by the Secretary of State for Wales to Dyfed County Council on 21 December 1979 in the sum of £4 million to be applied towards the reconstruction of the Cleddau bridge.
 
-## 3. Transitional Provisions
+## 3. Transitional Provisions[^c-8773f8e157ba3a812418913c183b221a]
 
 Until the end of the initial period[^f00006] any reference to the Welsh Ministers or to the National Assembly for Wales Commission in this Order has effect as a reference to the National Assembly for Wales constituted by the Government of Wales Act 1998[^f00007].
 
@@ -92,11 +96,17 @@ This Order specifies the receipts of the Welsh Ministers and the National Assemb
 
 [^f00002]: Footnote: Paragraph 56 of Schedule 11 provides that until the end of the initial period (as defined in section 161(5)) section 120 has effect as if the requirement for the Treasury to consult the Welsh Ministers prior to making an order under section 120(3) were a requirement to consult the National Assembly for Wales constituted by the Government of Wales Act 1998.
 
+[^c-a3291879d72d5a8eaf06a4ee60d951c3]: Commencement: Art. 1 in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/848/article/1/1)
+
 [^f00003]: Footnote: [2006 c. 42](https://www.legislation.gov.uk/ukpga/2006/42).
+
+[^c-ba7cd3dce9ea2eec77385a4b40c2c175]: Commencement: Art. 2 in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/848/article/1/1)
 
 [^f00004]: Footnote: [1975 c.70](https://www.legislation.gov.uk/ukpga/1975/70).
 
 [^f00005]: Footnote: Part II of the Housing Act [1988 c.50](https://www.legislation.gov.uk/ukpga/1988/50) established Housing for Wales to take over the responsibilities and powers in Wales of the Housing Corporation (an England, Wales and Scotland body established by the Housing Act 1964). The functions, property, rights and liabilities of Housing for Wales were transferred to the Secretary of State for Wales by the Government of Wales Act 1998, sections 140 to 143 and Schedule 16; and subsequently from the Secretary of State to the National Assembly for Wales by section 23(1) of that Act and the National Assembly for Wales (Transfer of functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)), article 2 and Schedule 1. The Government of Wales Act 2006, sections 162 and paragraphs 30 and 39 of Schedule 11, transfers the functions, property, rights and liabilities of the National Assembly for Wales to the Welsh Ministers at the end of the initial period ( see footnote (c)).
+
+[^c-8773f8e157ba3a812418913c183b221a]: Commencement: Art. 3 in force at 6.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/848/article/1/1)
 
 [^f00006]: Footnote: “the initial period” is defined in section 161(5) of the Act as the period beginning with the day of the poll at the 2007 Assembly election and ending with the day on which the first appointment of the First Minister is made under section 46.
 

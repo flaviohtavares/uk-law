@@ -6,13 +6,13 @@ Laws in force under the legislation.gov.uk subject heading **OVERSEAS TERRITORIE
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Saint Helena Act 1833](../uk-parliament/acts/public/will4-3-4/85-saint-helena-act-1833.md) — 32 regulations on this topic made under it
+- [Saint Helena Act 1833](../uk-parliament/acts/public/will4-3-4/85-saint-helena-act-1833.md) — 31 regulations on this topic made under it
 - [Administration of Justice Act 1956](../uk-parliament/acts/public/eliz2-4-5/46-administration-of-justice-act-1956.md) — 6 regulations on this topic made under it
 - [Colonial Courts of Admiralty Act 1890](../uk-parliament/acts/public/vict-53-54/27-colonial-courts-of-admiralty-act-1890.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-113 in force.
+112 in force.
 
 **2026**
 
@@ -134,10 +134,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Burma (Restrictive Measures) (Overseas Territories) Order 2009](../uk-parliament/regulations/2009/3000-3499/3008-the-burma-restrictive-measures-overseas-territories-order-2009.md) *(as originally made)*
 - [The Export of Goods, Transfer of Technology and Provision of Technical Assistance (Control) (Overseas Territories) (Amendment) Order 2009](../uk-parliament/regulations/2009/3000-3499/3212-the-export-of-goods-transfer-of-technology-and-provision-of-technical-assistance.md) *(as originally made)*
 - [The Judicial Proceedings in Specified Overseas Territories (Restrictive Measures) Order 2009](../uk-parliament/regulations/2009/0500-0999/888-the-judicial-proceedings-in-specified-overseas-territories-restrictive-measures.md)
-
-**2007**
-
-- [The Liberia (Restrictive Measures) (Overseas Territories) (Amendment) Order 2007](../uk-parliament/regulations/2007/0000-0499/284-the-liberia-restrictive-measures-overseas-territories-amendment-order-2007.md) *(changes pending)*
 
 **2006**
 

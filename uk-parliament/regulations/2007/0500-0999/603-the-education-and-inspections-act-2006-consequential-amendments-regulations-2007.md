@@ -3,16 +3,16 @@ title: The Education and Inspections Act 2006 (Consequential Amendments) Regulat
 id: uksi/2007/603
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-28'
-text_date: null
-extent: null
+text_date: '2007-02-28'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/603
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/603/pdfs/uksiem_20070603_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/603/pdfs/uksi_20070603_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/603/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2007/603/data.pdf
+pending_changes: 20
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education and Inspections Act 2006 (Consequential Amendments) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (20).** Text as at 2007-02-28. See https://www.legislation.gov.uk/changes/affected/uksi/2007/603
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 603
 
@@ -44,11 +50,11 @@ Coming into force
 
 The Secretary of State in exercise of the powers conferred by section 183 of the Education and Inspections Act 2006[^f00001] makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-a5866e5267e45de829246b9c6e43df06]
 
 These Regulations may be cited as the Education and Inspections Act 2006 (Consequential Amendments) Regulations 2007 and come into force on 1st April 2007.
 
-## 2. Amendment of the Voluntary Adoption Agencies and the Adoption Agencies (Miscellaneous Amendments) Regulations 2003
+## 2. Amendment of the Voluntary Adoption Agencies and the Adoption Agencies (Miscellaneous Amendments) Regulations 2003[^c-d083b9ec27637147f0724da41aa47a7a]
 
 The Voluntary Adoption Agencies and the Adoption Agencies (Miscellaneous Amendments) Regulations 2003[^f00002] are amended as follows—
 
@@ -64,19 +70,19 @@ The Voluntary Adoption Agencies and the Adoption Agencies (Miscellaneous Amendme
 - (d) in regulation 24G(3)(a) (records with respect to services) for “Commission” substitute “Chief Inspector”;
 - (e) in regulation 24K(1A)(b) (notifiable events) for “Commission” substitute “Chief Inspector”.
 
-## 3. Amendment of the Adoption Agencies Regulations 2005
+## 3. Amendment of the Adoption Agencies Regulations 2005[^c-d15477a52dd68079c9b1ff893fc4f555]
 
 In regulation 2 (interpretation) of the Adoption Agencies Regulations 2005[^f00003] in the definition of “registration authority” for “the Commission for Social Care Inspection” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”.
 
-## 4. Amendment of the Adoption Support Agencies (England) and Adoption Agencies (Miscellaneous Amendments) Regulations 2005
+## 4. Amendment of the Adoption Support Agencies (England) and Adoption Agencies (Miscellaneous Amendments) Regulations 2005[^c-13af89048a01f9a8d2754da53c3bfcbe]
 
 In regulation 2 (interpretation) of the Adoption Support Agencies (England) and Adoption Agencies (Miscellaneous Amendments) Regulations 2005[^f00004] in the definition of “registration authority” for “the Commission for Social Care Inspection” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”.
 
-## 5. Amendment of the Child Minding and Day Care (Suspension of Registration) (England) Regulations 2003
+## 5. Amendment of the Child Minding and Day Care (Suspension of Registration) (England) Regulations 2003[^c-d3aab06d76c8e75f85cc872591e9e149]
 
 In regulation 2 (interpretation) of the Child Minding and Day Care (Suspension of Registration) (England) Regulations 2003[^f00005] in the definition of “Chief Inspector” for “Her Majesty’s Chief Inspector of Schools in England” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”.
 
-## 6. Amendment of the Day Care and Child Minding (Disqualification) (England) Regulations 2005
+## 6. Amendment of the Day Care and Child Minding (Disqualification) (England) Regulations 2005[^c-a1287d757ff247fb501925b2e11fa61c]
 
 The Day Care and Child Minding (Disqualification) (England) Regulations 2005[^f00006] are amended as follows—
 
@@ -90,11 +96,11 @@ The Day Care and Child Minding (Disqualification) (England) Regulations 2005[^f0
 - (b) in regulation 9 (waivers) for “HMCI” substitute “the Chief Inspector” in each place where it occurs;
 - (c) in regulation 11 (appeals) for “HMCI” substitute “the Chief Inspector”.
 
-## 7. Amendment of the Education (Induction Arrangements for School Teachers) (Consolidation) (England) Regulations 2001
+## 7. Amendment of the Education (Induction Arrangements for School Teachers) (Consolidation) (England) Regulations 2001[^c-5cc00a71843dbb2800fde1dbb2272c06]
 
 In regulation 8(2)(a)(ii) (schools in which an induction period may be served) of the Education (Induction Arrangements for School Teachers) (Consolidation) (England) Regulations 2001[^f00007] for the words “Her Majesty’s Inspectors of Schools in England” substitute “Her Majesty’s Inspectors of Education, Children’s Services and Skills”.
 
-## 8. Amendment of the Education (Special Educational Needs) (England) (Consolidation) Regulations 2001
+## 8. Amendment of the Education (Special Educational Needs) (England) (Consolidation) Regulations 2001[^c-e1ac8a234254b0875e2297a54cd4c2cf]
 
 In regulation 24(1) (restriction on disclosure of statements) of the Education (Special Educational Needs) (England) (Consolidation) Regulations 2001[^f00008] for sub-paragraph (i) substitute—
 
@@ -102,7 +108,7 @@ In regulation 24(1) (restriction on disclosure of statements) of the Education (
 
 .
 
-## 9. Amendment of the National Care Standards Commission (Registration) Regulations 2001
+## 9. Amendment of the National Care Standards Commission (Registration) Regulations 2001[^c-ef46b76416956a2d94c4d15461678973]
 
 The National Care Standards Commission (Registration) Regulations 2001[^f00010] are amended as follows—
 
@@ -111,7 +117,7 @@ The National Care Standards Commission (Registration) Regulations 2001[^f00010] 
   - (i) regulations 3, 4, 5, 6, 7(1)(b), 8(1), 9, 10, 11(2), 12(2) and (4), 13, 14, 15(2) and (5); and
   - (ii) paragraphs 4 and 10 of Schedule 2 and paragraphs 12 and 13 of Schedule 3.
 
-## 10. Amendment of the Fostering Services Regulations 2002
+## 10. Amendment of the Fostering Services Regulations 2002[^c-a4a6a467e86e7b9bd4cd73653c4a1278]
 
 The Fostering Services Regulations 2002[^f00012] are amended as follows—
 
@@ -126,7 +132,7 @@ The Fostering Services Regulations 2002[^f00012] are amended as follows—
   - (i) regulations 3, 4(b), 5(2)(c), 6(3), 9, 10(1) and (3), 12(2), 18(4) and (7), 21(3), 40(7), 41(3), 42(2), 44(2) and (3), 45, 46(1) and (2), 47(1), 48 and 50(2) and (4); and
   - (ii) paragraph 13 of Schedule 5 and the heading in column 2 of the Table in Schedule 8.
 
-## 11. Amendment of the Protection of Children and Vulnerable Adults and Care Standards Tribunal Regulations 2002
+## 11. Amendment of the Protection of Children and Vulnerable Adults and Care Standards Tribunal Regulations 2002[^c-ab9c867fea5955d06ca05e135be5532f]
 
 Regulation 1 (citation, commencement and interpretation) of the Protection of Children and Vulnerable Adults and Care Standards Tribunal Regulations 2002[^f00013] is amended as follows—
 
@@ -134,7 +140,7 @@ Regulation 1 (citation, commencement and interpretation) of the Protection of Ch
 - (b) in the definition of “the Chief Inspector” for “Her Majesty’s Chief Inspector of Schools in England” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”;
 - (c) in the definition of “registration authority” in paragraph (a) for “or the Commission for Social Care Inspection” substitute “, the Commission for Social Care Inspection or the Chief Inspector”.
 
-## 12. Amendment of the Residential Family Centres Regulations 2002
+## 12. Amendment of the Residential Family Centres Regulations 2002[^c-55baf6389012a6c98f818b9fe0829eac]
 
 The Residential Family Centres Regulations 2002[^f00014] are amended as follows—
 
@@ -149,11 +155,11 @@ The Residential Family Centres Regulations 2002[^f00014] are amended as follows�
   - (i) regulations 4, 5(2), 6(2), 9, 12(2), 17(3), 18, 20(4) and (7), 21(2), 23(2), 24(2) and (3), 25(5), 27, 28, 29(1), 30 and 31; and
   - (ii) the heading to column 2 of the Table in Schedule 5.
 
-## 13. Amendment of the Disclosure of Adoption Information (Post-Commencement Adoptions) Regulations 2005
+## 13. Amendment of the Disclosure of Adoption Information (Post-Commencement Adoptions) Regulations 2005[^c-24262492e9b0f495f626c9af41e6ab0e]
 
 In regulation 2 (interpretation) of the Disclosure of Adoption Information (Post-Commencement Adoptions) Regulations 2005[^f00015] in the definition of “the registration authority” for “the Commission for Social Care Inspection” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”.
 
-## 14. Amendment of the Children Act 2004 (Children’s Services) Regulations 2005
+## 14. Amendment of the Children Act 2004 (Children’s Services) Regulations 2005[^c-da7a81248329f5524a2d0fbed17abe93]
 
 Regulation 2 (children’s services) of the Children Act 2004 (Children’s Services) Regulations 2005[^f00016] is amended as follows—
 
@@ -173,7 +179,7 @@ Regulation 2 (children’s services) of the Children Act 2004 (Children’s Serv
 
   .
 
-## 15. Amendment of the Children Act 2004 (Joint Area Reviews) Regulations 2005
+## 15. Amendment of the Children Act 2004 (Joint Area Reviews) Regulations 2005[^c-0b3c5f2701e3f9afdb749dfd7f823182]
 
 The Children Act 2004 (Joint Area Reviews) Regulations 2005[^f00017] are amended as follows—
 
@@ -220,11 +226,11 @@ The Children Act 2004 (Joint Area Reviews) Regulations 2005[^f00017] are amended
     ; and
   - (ii) omit sub-paragraph (3).
 
-## 16. Amendment to the Electronic Commerce Directive (Adoption and Children Act 2002) Regulations 2005
+## 16. Amendment to the Electronic Commerce Directive (Adoption and Children Act 2002) Regulations 2005[^c-98c8fc688d87a07cbacad1c8324a25ac]
 
 In regulation 2 (interpretation) of the Electronic Commerce Directive (Adoption and Children Act 2002) Regulations 2005[^f00018] in paragraph 2(d)(v) for “the Commission for Social Care Inspection” substitute “Her Majesty’s Chief Inspector of Education, Children’s Services and Skills”.
 
-## 17. Amendment of the Education (Pupil Registration) (England) Regulations 2006
+## 17. Amendment of the Education (Pupil Registration) (England) Regulations 2006[^c-5a18d0742d25e1834b6066688250e259]
 
 In regulation 10(1) (inspection of registers) of the Education (Pupil Registration) (England) Regulations 2006[^f00019]—
 
@@ -255,38 +261,72 @@ The amendments made by these Regulations reflect the transfer of functions under
 
 [^f00001]: Footnote: [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
 
+[^c-a5866e5267e45de829246b9c6e43df06]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
+[^c-d083b9ec27637147f0724da41aa47a7a]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00002]: Footnote: [S.I. 2003/367](https://www.legislation.gov.uk/uksi/2003/367), amended by [S.I. 2004/664](https://www.legislation.gov.uk/uksi/2004/664), [2005/3341](https://www.legislation.gov.uk/uksi/2005/3341).
+
+[^c-d15477a52dd68079c9b1ff893fc4f555]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00003]: Footnote: [S.I. 2005/389](https://www.legislation.gov.uk/uksi/2005/389), to which there are amendments not relevant to these Regulations.
 
+[^c-13af89048a01f9a8d2754da53c3bfcbe]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00004]: Footnote: [S.I. 2005/2720](https://www.legislation.gov.uk/uksi/2005/2720).
+
+[^c-d3aab06d76c8e75f85cc872591e9e149]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00005]: Footnote: [S.I. 2003/332](https://www.legislation.gov.uk/uksi/2003/332).
 
+[^c-a1287d757ff247fb501925b2e11fa61c]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00006]: Footnote: [S.I. 2005/2296](https://www.legislation.gov.uk/uksi/2005/2296), amended by [S.I. 2007/197](https://www.legislation.gov.uk/uksi/2007/197).
 
+[^c-5cc00a71843dbb2800fde1dbb2272c06]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00007]: Footnote: [S.I. 2001/2897](https://www.legislation.gov.uk/uksi/2001/2897), relevant amending instruments are [S.I. 2003/2148](https://www.legislation.gov.uk/uksi/2003/2148), [2005/1740](https://www.legislation.gov.uk/uksi/2005/1740).
+
+[^c-e1ac8a234254b0875e2297a54cd4c2cf]: Commencement: Reg. 8 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00008]: Footnote: [S.I. 2001/3455](https://www.legislation.gov.uk/uksi/2001/3455), amended by [S.I. 2006/3346](https://www.legislation.gov.uk/uksi/2006/3346); there are other amending instruments but none is relevant.
 
 [^f00009]: Footnote: [2005 c. 18](https://www.legislation.gov.uk/ukpga/2005/18).
 
+[^c-ef46b76416956a2d94c4d15461678973]: Commencement: Reg. 9 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00010]: Footnote: [S.I. 2001/3969](https://www.legislation.gov.uk/uksi/2001/3969); relevant amending instruments are [S.I. 2002/865](https://www.legislation.gov.uk/uksi/2002/865), [2002/2469](https://www.legislation.gov.uk/uksi/2002/2469), [2003/369](https://www.legislation.gov.uk/uksi/2003/369), [2003/1845](https://www.legislation.gov.uk/uksi/2003/1845), [2003/2323](https://www.legislation.gov.uk/uksi/2003/2323), [2004/664](https://www.legislation.gov.uk/uksi/2004/664), [2004/696](https://www.legislation.gov.uk/uksi/2004/696), [2004/2071](https://www.legislation.gov.uk/uksi/2004/2071).
 
 [^f00011]: Footnote: “Registration authority” is defined in section 5 of the Care Standards Act [2000 (c. 14)](https://www.legislation.gov.uk/ukpga/2000/14).
 
+[^c-a4a6a467e86e7b9bd4cd73653c4a1278]: Commencement: Reg. 10 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00012]: Footnote: [S.I. 2002/57](https://www.legislation.gov.uk/uksi/2002/57); relevant amending instruments are [S.I. 2002/865](https://www.legislation.gov.uk/uksi/2002/865), [2004/664](https://www.legislation.gov.uk/uksi/2004/664), [2006/1738](https://www.legislation.gov.uk/uksi/2006/1738).
+
+[^c-ab9c867fea5955d06ca05e135be5532f]: Commencement: Reg. 11 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00013]: Footnote: [S.I. 2002/816](https://www.legislation.gov.uk/uksi/2002/816), amended by [S.I. 2004/664](https://www.legislation.gov.uk/uksi/2004/664); there are other amending instruments but none is relevant.
 
+[^c-55baf6389012a6c98f818b9fe0829eac]: Commencement: Reg. 12 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00014]: Footnote: [S.I. 2002/3213](https://www.legislation.gov.uk/uksi/2002/3213), amended by [S.I. 2004/664](https://www.legislation.gov.uk/uksi/2004/664); there are other amending instruments but none is relevant.
+
+[^c-24262492e9b0f495f626c9af41e6ab0e]: Commencement: Reg. 13 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00015]: Footnote: [S.I. 2005/888](https://www.legislation.gov.uk/uksi/2005/888), to which there are amendments not relevant to these Regulations.
 
+[^c-da7a81248329f5524a2d0fbed17abe93]: Commencement: Reg. 14 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00016]: Footnote: [S.I. 2005/1972](https://www.legislation.gov.uk/uksi/2005/1972).
+
+[^c-0b3c5f2701e3f9afdb749dfd7f823182]: Commencement: Reg. 15 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00017]: Footnote: [S.I. 2005/1973](https://www.legislation.gov.uk/uksi/2005/1973).
 
+[^c-98c8fc688d87a07cbacad1c8324a25ac]: Commencement: Reg. 16 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
+
 [^f00018]: Footnote: [S.I. 2005/3222](https://www.legislation.gov.uk/uksi/2005/3222).
+
+[^c-5a18d0742d25e1834b6066688250e259]: Commencement: Reg. 17 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/603/regulation/1)
 
 [^f00019]: Footnote: [S.I. 2006/1751](https://www.legislation.gov.uk/uksi/2006/1751).

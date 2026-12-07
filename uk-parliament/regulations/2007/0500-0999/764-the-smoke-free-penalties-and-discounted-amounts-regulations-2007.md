@@ -3,16 +3,16 @@ title: The Smoke-free (Penalties and Discounted Amounts) Regulations 2007
 id: uksi/2007/764
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-07'
-text_date: null
-extent: null
+text_date: '2007-04-02'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/764
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/764/pdfs/uksiem_20070764_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/764/pdfs/uksi_20070764_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/764/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2007/764/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Smoke-free (Penalties and Discounted Amounts) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-04-02. See https://www.legislation.gov.uk/changes/affected/uksi/2007/764
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 764
 
@@ -44,7 +48,7 @@ In England
 
 The Secretary of State for Health, in exercise of the powers conferred by sections 6(8), 7(6), 8(7) and 79(3) of, and paragraphs 5 and 8 of Schedule 1 to, the Health Act 2006[^f00001] makes the following Regulations, a draft of which was laid before Parliament in accordance with section 79(4) of that Act and approved by a resolution of each House of Parliament:—
 
-## 1. Citation, extent, commencement and interpretation
+## 1. Citation, extent, commencement and interpretation[^c-4a0027ba86d35a88c7f557e3c8a6ce6b][^c-74eb87a1e3fa203a014433eccf900398]
 
 (1) These Regulations may be cited as the Smoke-free (Penalties and Discounted Amounts) Regulations 2007.
 
@@ -58,7 +62,7 @@ The Secretary of State for Health, in exercise of the powers conferred by sectio
 - “Schedule 1” means Schedule 1 to the Health Act 2006; and
 - “section” means a section of that Act.
 
-## 2. Penalties and discounted amounts
+## 2. Penalties and discounted amounts[^c-d258920cae59e1936f98731a2dc188e6][^c-2d564b198559ad842101c2ca88018b93]
 
 (1) Level 3 is specified for the purposes of section 6(8) (no-smoking sign offences).
 
@@ -109,3 +113,11 @@ A Regulatory Impact Assessment has been prepared for these Regulations and a cop
 ## Annotations
 
 [^f00001]: Footnote: [2006 c.28](https://www.legislation.gov.uk/ukpga/2006/28).
+
+[^c-4a0027ba86d35a88c7f557e3c8a6ce6b]: Commencement: Reg. 1 in force at 2.4.2007 for W., see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2007/764/regulation/1/3)
+
+[^c-74eb87a1e3fa203a014433eccf900398]: Commencement: Reg. 1 in force at 1.7.2007 for E., see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2007/764/regulation/1/3)
+
+[^c-d258920cae59e1936f98731a2dc188e6]: Commencement: Reg. 2 in force at 2.4.2007 for W., see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2007/764/regulation/1/3)
+
+[^c-2d564b198559ad842101c2ca88018b93]: Commencement: Reg. 2 in force at 1.7.2007 for E., see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2007/764/regulation/1/3)

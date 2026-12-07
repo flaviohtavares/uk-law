@@ -296,7 +296,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Air Force Act 1955 (Part 1) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/651-the-air-force-act-1955-part-1-regulations-2007.md) *(as originally made)*
+- [The Air Force Act 1955 (Part 1) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/651-the-air-force-act-1955-part-1-regulations-2007.md) *(changes pending)*
 - [The Armed Forces (Alignment of Service Discipline Acts) Order 2007](../uk-parliament/regulations/2007/1500-1999/1859-the-armed-forces-alignment-of-service-discipline-acts-order-2007.md) *(as originally made)*
 - [The Armed Forces (Redress of Individual Grievances) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3353-the-armed-forces-redress-of-individual-grievances-regulations-2007.md) *(as originally made)*
 - [The Armed Forces (Service Complaints Commissioner) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3352-the-armed-forces-service-complaints-commissioner-regulations-2007.md) *(as originally made)*

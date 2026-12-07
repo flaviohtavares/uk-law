@@ -12,7 +12,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/923/pdfs/uksiem_20070923_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/923/pdfs/uksi_20070923_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/923/made/data.pdf
-pending_changes: 1
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''

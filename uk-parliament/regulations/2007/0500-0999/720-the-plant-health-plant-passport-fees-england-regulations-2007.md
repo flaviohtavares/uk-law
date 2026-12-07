@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: '2007-04-06'
+text_date: '2007-03-06'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/720
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/720/pdfs/uksiem_20070720_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/720/pdfs/uksi_20070720_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/720/data.pdf
-pending_changes: 1
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,11 +20,13 @@ summary: ''
 
 # The Plant Health (Plant Passport Fees) (England) Regulations 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/720
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/720
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 720
 
@@ -46,13 +48,13 @@ Coming into force
 
 The Secretary of State, with the consent of the Treasury, makes the following Regulations in exercise of the powers conferred by section 56 of the Finance Act 1973[^f00001].
 
-## 1. Title, commencement, extent and application
+## 1. Title, commencement, extent and application[^c-3a54f8f76b6dcb97ad436ef36dad8ddc]
 
 (1) These Regulations may be cited as the Plant Health (Plant Passport Fees) (England) Regulations 2007 and come into force on 6th April 2007.
 
 (2) These Regulations extend to England and Wales but apply only in relation to England.
 
-## 2. Interpretation
+## 2. Interpretation[^c-af71d0a1a60e9964a46a95c98f49ffdf]
 
 In these Regulations—
 
@@ -63,7 +65,7 @@ In these Regulations—
   - (a) article 2 of the 2004 Order in respect of an authority under that Order; or
   - (b) article 2(1) of the 2005 Order in respect of an authority under that Order.
 
-## 3. Fee for inspections for plant passporting purposes
+## 3. Fee for inspections for plant passporting purposes[^c-3f0223593a3a6b2792ca9c781a975808]
 
 (1) The fee specified in paragraph (2) shall be paid to the Secretary of State in respect of any inspection (including a check of business records) carried out in connection with—
 
@@ -72,7 +74,7 @@ In these Regulations—
 
 (2) The fee is £20.25 for each quarter of an hour or part thereof spent on site by an inspector with a minimum of £40.50 in respect of any visit.
 
-## 4. Revocations
+## 4. Revocations[^c-9f791ebb7342add860f2f8db7b0cb476]
 
 The following Regulations are revoked insofar as they apply to England—
 
@@ -115,9 +117,17 @@ A regulatory impact assessment was prepared in respect of the predecessor to the
 
 [^f00001]: Footnote: [1973 c. 51](https://www.legislation.gov.uk/ukpga/1973/51).
 
+[^c-3a54f8f76b6dcb97ad436ef36dad8ddc]: Commencement: Reg. 1 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/720/regulation/1/1)
+
+[^c-af71d0a1a60e9964a46a95c98f49ffdf]: Commencement: Reg. 2 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/720/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2004/2590](https://www.legislation.gov.uk/uksi/2004/2590).
 
 [^f00003]: Footnote: [S.I. 2005/2530](https://www.legislation.gov.uk/uksi/2005/2530).
+
+[^c-3f0223593a3a6b2792ca9c781a975808]: Commencement: Reg. 3 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/720/regulation/1/1)
+
+[^c-9f791ebb7342add860f2f8db7b0cb476]: Commencement: Reg. 4 in force at 6.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/720/regulation/1/1)
 
 [^f00004]: Footnote: [S.I. 1993/1642](https://www.legislation.gov.uk/uksi/1993/1642).
 

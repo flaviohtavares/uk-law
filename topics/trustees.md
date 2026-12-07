@@ -6,21 +6,17 @@ Laws in force under the legislation.gov.uk subject heading **TRUSTEES**. Repeale
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Public Trustee Act 1906](../uk-parliament/acts/public/edw7-6/55-public-trustee-act-1906.md) — 24 regulations on this topic made under it
+- [Public Trustee Act 1906](../uk-parliament/acts/public/edw7-6/55-public-trustee-act-1906.md) — 23 regulations on this topic made under it
 - [Trustee Investments Act 1961](../uk-parliament/acts/public/eliz2-9-10/62-trustee-investments-act-1961.md) *(changes pending)* — 21 regulations on this topic made under it
-- [Public Trustee (Fees) Act 1957](../uk-parliament/acts/public/eliz2-5-6/12-public-trustee-fees-act-1957.md) — 8 regulations on this topic made under it
+- [Public Trustee (Fees) Act 1957](../uk-parliament/acts/public/eliz2-5-6/12-public-trustee-fees-act-1957.md) — 7 regulations on this topic made under it
 
 ## Regulations
 
-51 in force.
+50 in force.
 
 **2008**
 
 - [The Public Trustee (Fees) Order 2008](../uk-parliament/regulations/2008/0500-0999/611-the-public-trustee-fees-order-2008.md) *(as originally made)*
-
-**2007**
-
-- [The Public Trustee (Fees) (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/681-the-public-trustee-fees-amendment-order-2007.md) *(changes pending)*
 
 **2005**
 

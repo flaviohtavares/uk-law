@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **CORONERS**. Repeale
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Coroners Act 1988](../uk-parliament/acts/public/1988/13-coroners-act-1988.md) — 38 regulations on this topic made under it
 - [Coroners and Justice Act 2009](../uk-parliament/acts/public/2009/25-coroners-and-justice-act-2009/README.md) *(changes pending)* — 38 regulations on this topic made under it
+- [Coroners Act 1988](../uk-parliament/acts/public/1988/13-coroners-act-1988.md) — 37 regulations on this topic made under it
 
 ## Regulations
 
-104 in force.
+103 in force.
 
 **2026**
 
@@ -123,7 +123,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Cumbria (Coroners’ Districts) Order 2007](../uk-parliament/regulations/2007/1000-1499/1165-the-cumbria-coroners-districts-order-2007.md) *(as originally made)*
-- [The Norfolk (Coroners’ Districts) Order 2007](../uk-parliament/regulations/2007/0500-0999/737-the-norfolk-coroners-districts-order-2007.md) *(changes pending)*
 
 **2006**
 

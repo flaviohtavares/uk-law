@@ -88,7 +88,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Child Trust Funds](child-trust-funds.md) | 1 | 48 |
 | [Childcare](childcare.md) | 2 | 34 |
 | [Children](children.md) | 1 | 31 |
-| [Children and Young Persons](children-and-young-persons/README.md) | 31 | 1029 |
+| [Children and Young Persons](children-and-young-persons/README.md) | 31 | 1028 |
 | [Children and Young Persons, Englandandwales](children-and-young-persons-englandandwales.md) | 0 | 5 |
 | [Children and Young Persons, Northernireland](children-and-young-persons-northernireland.md) | 0 | 4 |
 | [Children's Commissioner](children-s-commissioner.md) | 0 | 7 |
@@ -142,12 +142,12 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Contracts](contracts.md) | 2 | 33 |
 | [Control of Fuel and Electricity](control-of-fuel-and-electricity.md) | 2 | 29 |
 | [Copyright](copyright.md) | 2 | 137 |
-| [Coroners](coroners.md) | 2 | 104 |
+| [Coroners](coroners.md) | 2 | 103 |
 | [Corporation Tax](corporation-tax.md) | 13 | 522 |
 | [Council Tax](council-tax.md) | 3 | 418 |
 | [Countryside](countryside.md) | 4 | 203 |
 | [County Court](county-court.md) | 0 | 91 |
-| [County Courts](county-courts.md) | 7 | 456 |
+| [County Courts](county-courts.md) | 7 | 454 |
 | [Court of Judicature](court-of-judicature.md) | 0 | 51 |
 | [Court of Session](court-of-session.md) | 10 | 397 |
 | [Courts-Martial (Appeals)](courts-martial-appeals.md) | 1 | 9 |
@@ -155,7 +155,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Cremation](cremation.md) | 2 | 20 |
 | [Criminal Evidence](criminal-evidence.md) | 2 | 14 |
 | [Criminal Justice](criminal-justice.md) | 0 | 8 |
-| [Criminal Law](criminal-law/README.md) | 66 | 1269 |
+| [Criminal Law](criminal-law/README.md) | 66 | 1268 |
 | [Criminal Law, England and Wales Criminal Law](criminal-law-england-and-wales-criminal-law.md) | 1 | 6 |
 | [Criminal Procedure](criminal-procedure.md) | 9 | 122 |
 | [Crofters, Cottars and Small Landholders](crofters-cottars-and-small-landholders.md) | 2 | 28 |
@@ -210,7 +210,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Enterprise](enterprise.md) | 2 | 14 |
 | [Enterprise Zones](enterprise-zones.md) | 0 | 16 |
 | [Environment](environment.md) | 0 | 8 |
-| [Environmental Protection](environmental-protection/README.md) | 31 | 1248 |
+| [Environmental Protection](environmental-protection/README.md) | 31 | 1247 |
 | [Equal Opportunities](equal-opportunities.md) | 0 | 13 |
 | [Equal Opportunities and Human Rights](equal-opportunities-and-human-rights.md) | 1 | 7 |
 | [Equality](equality.md) | 3 | 82 |
@@ -231,7 +231,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Fair Trading](fair-trading.md) | 0 | 10 |
 | [Family Court](family-court.md) | 0 | 66 |
 | [Family Law](family-law.md) | 11 | 356 |
-| [Family Proceedings](family-proceedings.md) | 3 | 215 |
+| [Family Proceedings](family-proceedings.md) | 3 | 214 |
 | [Family Provision](family-provision.md) | 0 | 7 |
 | [Fees](fees.md) | 0 | 15 |
 | [Fees and Charges](fees-and-charges.md) | 3 | 147 |
@@ -285,7 +285,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Horse Racing and Betting](horse-racing-and-betting.md) | 0 | 1 |
 | [Horticulture](horticulture.md) | 1 | 40 |
 | [Houses in Multiple Occupation](houses-in-multiple-occupation.md) | 0 | 9 |
-| [Housing](housing/README.md) | 44 | 1522 |
+| [Housing](housing/README.md) | 44 | 1520 |
 | [Housing, England and Wales Housing](housing-england-and-wales-housing.md) | 1 | 7 |
 | [Hovercraft](hovercraft.md) | 1 | 27 |
 | [Human Fertilisation and Embryology](human-fertilisation-and-embryology.md) | 2 | 39 |
@@ -294,7 +294,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Identity Cards](identity-cards.md) | 0 | 16 |
 | [Immigration](immigration.md) | 18 | 602 |
 | [Immigration and Asylum](immigration-and-asylum.md) | 3 | 40 |
-| [Income Tax](income-tax/README.md) | 44 | 1668 |
+| [Income Tax](income-tax/README.md) | 44 | 1667 |
 | [Individuals](individuals.md) | 0 | 5 |
 | [Industrial and Provident Societies](industrial-and-provident-societies.md) | 1 | 56 |
 | [Industrial Assurance](industrial-assurance.md) | 1 | 16 |
@@ -424,7 +424,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Outer Space](outer-space.md) | 1 | 12 |
 | [Overseas Aid](overseas-aid.md) | 0 | 14 |
 | [Overseas Development and Co-Operation](overseas-development-and-co-operation.md) | 2 | 43 |
-| [Overseas Territories](overseas-territories.md) | 3 | 113 |
+| [Overseas Territories](overseas-territories.md) | 3 | 112 |
 | [Parliament](parliament.md) | 7 | 77 |
 | [Parliamentary Commissioner](parliamentary-commissioner.md) | 1 | 25 |
 | [Partnership](partnership.md) | 1 | 55 |
@@ -579,8 +579,8 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Sugar](sugar.md) | 1 | 19 |
 | [Summary Jurisdiction](summary-jurisdiction.md) | 1 | 26 |
 | [Summer Time](summer-time.md) | 1 | 6 |
-| [Supreme Court](supreme-court.md) | 3 | 103 |
-| [Supreme Court of](supreme-court-of.md) | 6 | 391 |
+| [Supreme Court](supreme-court.md) | 3 | 102 |
+| [Supreme Court of](supreme-court-of.md) | 6 | 389 |
 | [Supreme Court of England and Wales County Courts](supreme-court-of-england-and-wales-county-courts.md) | 1 | 7 |
 | [Supreme Court of Judicature](supreme-court-of-judicature.md) | 0 | 42 |
 | [Supreme Court of the](supreme-court-of-the.md) | 0 | 20 |
@@ -609,7 +609,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Transport and Works](transport-and-works.md) | 2 | 246 |
 | [Treasure](treasure.md) | 1 | 4 |
 | [Tribunals and Inquiries](tribunals-and-inquiries.md) | 4 | 355 |
-| [Trustees](trustees.md) | 3 | 51 |
+| [Trustees](trustees.md) | 3 | 50 |
 | [Trusts](trusts.md) | 0 | 7 |
 | [United Nations](united-nations.md) | 1 | 210 |
 | [Universities and Colleges](universities-and-colleges.md) | 0 | 7 |

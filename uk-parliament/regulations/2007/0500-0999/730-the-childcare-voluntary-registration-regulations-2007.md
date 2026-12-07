@@ -3,36 +3,36 @@ title: The Childcare (Voluntary Registration) Regulations 2007
 id: uksi/2007/730
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-03-06'
-text_date: '2007-03-06'
+text_date: '2008-09-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/730
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/730/pdfs/uksiem_20070730_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/730/pdfs/uksi_20070730_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/730/data.pdf
-pending_changes: 84
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Childcare (Voluntary Registration) Regulations 2007
 
-> **Warning: changes not yet applied to this text (84).** Text as at 2007-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/730
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
 
-**Not yet in force.**
+**No longer in force.**
 
 2007 No. 730
 
 children and young persons, england
 
-The Childcare (Voluntary Registration) Regulations 2007
+The Childcare (Voluntary Registration) Regulations 2007 (revoked)[^c-d4b67c8a845cda32dcbccde645197ea1]
 
 Made
 
@@ -46,743 +46,294 @@ Coming into force
 
 6th April 2007
 
-The Secretary of State for Education and Skills makes the following Regulations in exercise of the powers conferred by sections 62(2), (3) and (5), 63(2), (4) and (6), 64(3) and (5), 67, 69(1) and (2), 90(2), 96(6)(b) and 104(2) of the Childcare Act 2006[^f00001].
+[^c-d4b67c8a845cda32dcbccde645197ea1]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-In accordance with section 67(2) of that Act he has consulted with Her Majesty’s Chief Inspector of Schools in England and with other persons he considers appropriate.
+**No longer in force.**
 
-## PART 1 — General
+## PART 1 — General[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 1. Citation and commencement[^c-0666ea9f7165dfa3eb0b69177981990b]
+### 1. Citation and commencement[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-These Regulations may be cited as the Childcare (Voluntary Registration) Regulations 2007 and come into force on 6th April 2007.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 2. Interpretation[^c-bc2ea59a9aa796f2e9dfac8b60875b44]
+### 2. Interpretation[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(1) In these Regulations—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- “the Act” means the Childcare Act 2006;
-- “enhanced criminal record certificate” means an enhanced criminal record certificate issued under section 113B of the Police Act 1997[^f00002];
-- “harm” has the same meaning as in section 31(9) of the Children Act 1989[^f00003];
-- “home child-carer” means an individual who—
-  - (a) cares for a child for a parent (“P1”), or
-  - (b) in addition to that work, cares for another child for a different parent (“P2”),
+### 3. Prescribed day for the purposes of the definition of later years provision[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-  and whose work consists (in a case within paragraph (a)) of caring for the child wholly or mainly in P1’s home or (in a case within paragraph (b)) of caring for the children wholly or mainly in P1’s home or P2’s home or both;
-- “manager” means—
-  - (a) where the applicant is an individual, the applicant or (if the applicant employs staff) the individual who will be managing the early years provision or later years provision;
-  - (b) where the applicant is a partnership, a body corporate or any unincorporated association other than a partnership, the individual who will be managing the early years provision or later years provision;
-- “nominated individual”, in relation to an applicant which is a partnership, a body corporate or any unincorporated association other than a partnership, means a partner, director, secretary or other officer who is responsible for supervising the management of the childcare;
-- “parent” includes a person who is not a parent of the child but who has parental responsibility for the child, and a person who is a relative of the child;
-- “registered person” means a person providing early years provision or later years provision who is registered under Chapter 4 of Part 3 of the Act;
-- “relative”, in relation to a child, means a grandparent, aunt, uncle, brother or sister (whether of the full blood or half-blood or by marriage or civil partnership) or a step-parent.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In these Regulations, except in regulations 4(2) and 6(2), any reference to providing childminding or childcare includes a reference to childminding or childcare that is to be provided.
+## PART 2 — Registration in Part B of the general childcare register[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(3) In these Regulations any reference to employing a person includes employing a person whether or not for payment and allowing a person to work as a volunteer, and references to a person being employed shall be construed accordingly.
+### 4. Applications for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 3. Prescribed day for the purposes of the definition of later years provision[^c-e6092342815d1c45348591f6d939642a]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The day prescribed for the purposes of paragraph (b) in the definition of “later years provision” in section 96(6) of the Act is the date on which the child attains the age of 18.
+### 5. Fee to accompany an application for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-## PART 2 — Registration in Part B of the general childcare register
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 4. Applications for registration[^c-0806c1fa30e84d66fe95fba74cf0fc45]
+### 6. Prescribed requirements for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(1) Subject to paragraph (2), an application under section 62(1) of the Act for registration in Part B of the general childcare register[^f00004] as a childminder must include the information set out in Part 1 of Schedule 1 about the matters listed in that Part of that Schedule.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) Where the applicant is not providing childminding at the time he makes an application under section 62(1) of the Act, the information prescribed in paragraphs 4 to 7 in Part 1 of Schedule 1 is not required.
+### 7. Certificates of registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(3) An application under section 63(1) of the Act for registration in Part B of the general childcare register in respect of premises must include the information set out in Part 1 of Schedule 2 about the matters listed in that Part of that Schedule.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 5. Fee to accompany an application for registration[^c-cfb41e956e5253fd299e6ff3ed3ea769]
+## PART 3 — Provisions governing the activities of registered persons[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(1) The fee prescribed for the purposes of section 62(2)(c) of the Act (registration in Part B of the general childcare register as a childminder) is £100.
+### 8. Matters prescribed for the purposes of section 67 of the Act[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(2) The fee prescribed for the purposes of section 63(2)(c) of the Act (registration in Part B of the general childcare register in respect of premises) is £110.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 6. Prescribed requirements for registration[^c-4089690374db00df89b8845f354fb743]
+### 9. Matters to be considered by the Chief Inspector[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(1) Subject to paragraph (2), the requirements prescribed for the purposes of section 62(3)(b) of the Act are those set out in Part 2 of Schedule 1.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) Where, at the time he makes an application under section 62(1) of the Act, the applicant—
+### 10. Proceedings under Part 3 of the Act[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) is not providing childminding, or
-- (b) is a home child-carer,
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-the requirements set out in paragraphs 11, 12 and 15 of Part 2 of Schedule 1 are not prescribed requirements in relation to his application.
+## PART 4 — Disclosure of information for the purposes of applications to register and cancellation of registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(3) The requirements prescribed for the purposes of section 63(4)(b) of the Act are those set out in Part 2 of Schedule 2.
+### 11. Power of the Chief Inspector in relation to information and prescribed requirements for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 7. Certificates of registration[^c-1e603bfe1d3f812abe8ba6b4430e1704]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) A certificate of registration given to an applicant in pursuance of section 64(1) of the Act must give the following information about the applicant and the registration of the applicant—
+### 12. Disclosure of information: prescribed description of information[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) the name of the registered person;
-- (b) the date of registration;
-- (c) any conditions imposed on the person’s registration under section 66(1) of the Act.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) A certificate of registration given to an applicant in pursuance of section 64(2) of the Act must give the following information about the applicant and the registration of the applicant—
+## PART 5 — Suspension of registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) the name of the registered person;
-- (b) the date of registration;
-- (c) the address of the premises on which the childcare is being provided;
-- (d) any conditions imposed on the person’s registration under section 66(1) of the Act.
+### 13. Suspension of registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(3) The fee prescribed for the purposes of section 64(5) of the Act (fee for copy of lost or destroyed certificate of registration) is £5.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## PART 3 — Provisions governing the activities of registered persons
+### 14. Circumstances in which registration may be suspended[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 8. Matters prescribed for the purposes of section 67 of the Act[^c-4476daa2f32ee71213ccc0d4e6e9bd44]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-A registered person must, in relation to the early years provision or later years provision (or both) in respect of which the registered person is registered under Chapter 4 of Part 3 of the Act—
+### 15. Suspension of registration: further provisions[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) meet such of the requirements prescribed in Schedule 3 as are applicable to that person, and
-- (b) in the provision of childcare have regard to the needs of each child relating to childcare.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 9. Matters to be considered by the Chief Inspector[^c-8fbab98eead877c265120f57463f9b03]
+### 16. Lifting of suspension[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-Any allegation that a registered person has failed to meet the requirements prescribed in Schedule 3 or to have regard to the matter specified in regulation 8(b) may be taken into account by the Chief Inspector[^f00005] in the exercise of her functions under Part 3 of the Act.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 10. Proceedings under Part 3 of the Act[^c-3c787d0bfd26a5dc27f5bc7cbb381e8b]
+### 17. Right of appeal against suspension[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-Any allegation that a registered person has failed to meet the requirements prescribed in Schedule 3 or to have regard to the matter specified in regulation 8(b) may be taken into account in any proceedings under Part 3 of the Act.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## PART 4 — Disclosure of information for the purposes of applications to register and cancellation of registration
+[^c-d4b67c8a845cda32dcbccde645197ea1]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 11. Power of the Chief Inspector in relation to information and prescribed requirements for registration[^c-cc02e2f4b7d4a5e26dceef318461fd42]
+**No longer in force.**
 
-The Chief Inspector may, in the circumstances set out in section 90(2) of the Act, treat the prescribed requirements for registration as not being satisfied or (as the case may be) as having ceased to be satisfied.
-
-### 12. Disclosure of information: prescribed description of information[^c-579890879bf3016abce30706f84c34c9]
-
-(1) Information is of a prescribed description for the purposes of section 90(2)(a)(iii) of the Act if it falls within a description set out in paragraph (2).
-
-(2) The information—
-
-- (a) confirms the identity of A;
-- (b) is information about A contained in an enhanced criminal record certificate;
-- (c) confirms relevant qualifications claimed by A;
-- (d) is information about the health of A held by a medical practitioner;
-- (e) is information, other than information of a kind referred to in sub-paragraphs (a) to (d), about the character, capacity, employment record or other relevant experience of A held by—
-  - (i) an educational institution currently or formerly attended by A,
-  - (ii) an employer or former employer of A, or
-  - (iii) a medical practitioner;
-- (f) is information relating to the character of A held by the governing body or proprietor of a school which was or is attended by a child of A or a child for whom A has parental responsibility;
-- (g) is information about A held by a local authority in connection with the exercise of its social services functions;
-- (h) is information about A, whether or not of a kind described in paragraphs (a) to (g), held by—
-  - (i) the National Assembly for Wales in pursuance of its functions as registration authority under Part 10A of the Children Act 1989,
-  - (ii) the Scottish Commission for the Regulation of Care, pursuant to Part 1 of the Regulation of Care (Scotland) Act 2001[^f00006],
-  - (iii) a Health and Social Services Board pursuant to Part 11 of the Children (Northern Ireland) Order 1995[^f00007],
-  - (iv) a body acting on behalf of the Crown in the Channel Islands or the Isle of Man,
-  - (v) the national authority of any other member State of the European Economic Area having functions comprising the regulation of childcare.
-
-(3) In this regulation—
-
-- “relevant qualification” means a qualification evidencing competence, or level of competence, in an area that is relevant to any of the Chief Inspector’s functions under section 62(3)(b), 63(4)(b) or 68(2) of the Act;
-- “social services functions” means functions which are social services functions for the purposes of the Local Authority Social Services Act 1970[^f00008].
-
-## PART 5 — Suspension of registration
-
-### 13. Suspension of registration[^c-97640a715c9935b170c2eb6f8e901cb3]
-
-The registration of a registered person may be suspended by the Chief Inspector by notice in the circumstances prescribed in regulation 14 for the period prescribed in regulation 15.
-
-### 14. Circumstances in which registration may be suspended[^c-0857524dd1c30bd6a3ca7165cbf060ed]
-
-(1) The circumstances prescribed for the purposes of section 69(1) of the Act are that the Chief Inspector has reasonable cause to believe that the continued provision of childcare by the registered person exposes or may expose any relevant child to the risk of harm.
-
-(2) In this regulation “relevant child” means a child for whom childcare is or may be provided by the registered person.
-
-### 15. Suspension of registration: further provisions[^c-ad6f18fa5461ac6d6f8f2492778ea07d]
-
-(1) Subject to paragraph (2), the period for which the registration of a registered person may be suspended is six weeks beginning with the date specified in the notice of suspension given in accordance with paragraph (4).
-
-(2) Subject to paragraph (3), in a case in which a further period of suspension is based on the same circumstances as the period of suspension immediately preceding that further period of suspension, the Chief Inspector’s power to suspend registration may only be exercised so as to give rise to a continuous period of suspension of 12 weeks.
-
-(3) Where however it is not reasonably practicable (for reasons beyond the control of the Chief Inspector)—
-
-- (a) to complete any investigation as to the circumstances giving rise to the Chief Inspector’s belief referred to in regulation 14, or
-- (b) for any necessary steps to be taken to reduce or eliminate the risk of harm referred to in regulation 14,
-
-within a period of 12 weeks, the period of suspension may continue until the end of the investigation referred to in sub-paragraph (a) or until the steps referred to in sub-paragraph (b) have been taken.
-
-(4) A notice under regulation 13 may be given to the person in question—
-
-- (a) by delivering it to him,
-- (b) by sending it by post, or
-- (c) subject to paragraph (5), by transmitting it electronically.
-
-(5) If the notice is transmitted electronically, it is to be treated as given only if the requirements of paragraph (6) are met.
-
-(6) The person to whom the notice is to be given must have indicated to the Chief Inspector his willingness to receive notices transmitted by electronic means and provided an address suitable for that purpose, and the notice must be sent to the address provided by him.
-
-### 16. Lifting of suspension[^c-dadbaf59aaa60c48ff376656c3043162]
-
-If, at any time during a period of suspension under regulation 13, it appears to the Chief Inspector that the circumstances prescribed in regulation 14(1) no longer exist, the Chief Inspector must lift the suspension.
-
-### 17. Right of appeal against suspension[^c-df5f3c8e29969ec959374d5da27f3a49]
-
-(1) A person whose registration has been suspended under regulation 13 may appeal to the Tribunal[^f00009] against suspension.
-
-(2) Subject to paragraph (3), on an appeal the Tribunal must either—
-
-- (a) confirm the Chief Inspector’s decision to suspend registration; or
-- (b) direct that the suspension shall cease to have effect.
-
-(3) If the suspension of a person’s registration against which an appeal has been made under paragraph (1) no longer has effect the Tribunal must dismiss the appeal.
-
-Beverley Hughes
-
-Minister of State
-
-Department for Education and Skills
-
-6th March 2007
-
-## SCHEDULE 1 — Applications under section 62(1): prescribed information and requirements
+## SCHEDULE 1 — Applications under section 62(1): prescribed information and requirements[^c-d4b67c8a845cda32dcbccde645197ea1]
 
 Regulations 4(1) and 6(1)
 
-### PART 1 — Prescribed information about prescribed matters
+### PART 1 — Prescribed information about prescribed matters[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 1. Information about the applicant[^c-c0db50a6a4b69a5ca5552357cc7bc8eb]
+#### 1. Information about the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-The full name (including any alias or former name), date of birth, address and telephone number of the applicant.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**2.**[^c-cc8bbb60e2e559e6ba5a747759fbe838] The following information about any criminal convictions of the applicant—
+**2.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) the date of the offence;
-- (b) the nature of the offence;
-- (c) the place where the offence occurred;
-- (d) the name of the court where the person was convicted; and
-- (e) the penalty imposed.
+**3.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-4a2baf0011a3a83efc7dd60043d01e07] Details of any criminal offences in respect of which the applicant has been cautioned by a police officer after he has admitted the offence.
+#### 4. Information about the childminding being provided by the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 4. Information about the childminding being provided by the applicant[^c-fd4ff48cc742d6c75684e63a3693bc6e]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The address of the domestic premises on which the childminding is being provided.
+**5.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.**[^c-0aa2ac6cf1b32a2c83b81f98d7451d79] The hours during which the childminding is being provided.
+**6.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-16bdf1f832bac1fbb4342c0a7b9b4d30] The number and ages of children in respect of whom the applicant is providing childminding.
+**7.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**7.**[^c-fca649e25bfcbbc4852c119325074f0d] Whether or not the individual is a home child-carer.
+### PART 2 — Prescribed requirements for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### PART 2 — Prescribed requirements for registration
+#### 8. Requirements relating to the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 8. Requirements relating to the applicant[^c-97d1632ad4ec889720806e37db85ba5e]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The applicant is an individual.
+**9.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**9.**[^c-0d6ba1b50c221265481f05a83d5095a7] The applicant is suitable to provide childminding.
+**10.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**10.**[^c-cbb659cd5118faed6106a7924907cf8f] An application for an enhanced criminal record certificate relating to the applicant is included with the application.
+#### 11. Requirements relating to the premises on which the childminding is being provided[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 11. Requirements relating to the premises on which the childminding is being provided[^c-5393d29967d36b79e261a37eec1adfcd]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The premises are suitable for the provision of childminding.
+**12.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**12.**[^c-f10d68d1dcb08fc0029c848d33f385dc] The applicant has carried out a full risk assessment of the premises and the activities he will be providing and has taken all necessary measures to minimise any identified risks.
+#### 13. Requirements about the arrangements for childminding on the premises[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 13. Requirements about the arrangements for childminding on the premises[^c-bb4b87dc5eb087b24b9232855b0c69c1]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The childminding provided is provided—
+**14.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in respect of a particular child for a continuous period of at least two hours, or
-- (b) as part of arrangements whereby childcare is provided—
-  - (i) for a period ending at the start of normal school hours, or beginning at the end of normal school hours, or
-  - (ii) for a continuous period of at least two hours.
+**15.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**14.**[^c-9ef32b88e03ae273dfdd87df9ee60ac8] The childminding provided is safe and suitable for the children to whom it is provided.
+#### 16. Requirements about persons on the premises[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**15.**[^c-27f72645edeb574036ff9287f07e2d6d] Any equipment used in the provision of childminding is safe and suitable for the children to whom it is provided.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 16. Requirements about persons on the premises[^c-87e0255a69afc5d72769b0c66ba6fc28]
-
-The applicant has a first aid qualification which is appropriate to the ages of the children for whom childminding is provided and to the nature of the provision.
-
-## SCHEDULE 2 — Applications under section 63(1): prescribed information and requirements
+## SCHEDULE 2 — Applications under section 63(1): prescribed information and requirements[^c-d4b67c8a845cda32dcbccde645197ea1]
 
 Regulations 4(3) and 6(3)
 
-### PART 1 — Prescribed information about prescribed matters
+### PART 1 — Prescribed information about prescribed matters[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 1. Information about the applicant[^c-6f9d7b3bb8b04517a970bd5e22da1cbe]
+#### 1. Information about the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-Where the applicant for registration is an individual—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) his full name (including any alias or former name), date of birth, address and telephone number; and
-- (b) in relation to the manager (if any), the information prescribed in paragraph (a).
+**2.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**2.**[^c-b4d42a8fa205c5842adec1f61a2df80b] Where the applicant for registration is a partnership—
+**3.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) the name and address of the partnership;
-- (b) in relation to the nominated individual (if different from the manager) and the manager, the information prescribed in paragraph 1(a).
+#### 4. Information about the applicant for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**3.**[^c-47872fd3948fd1e479e27d71a8935274] Where the applicant for registration is a body corporate or any unincorporated association other than a partnership—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) its name and the address of its registered office or principal office;
-- (b) in relation to the nominated individual (if different from the manager) and the manager, the information prescribed in paragraph 1(a).
+**5.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 4. Information about the applicant for registration[^c-bd9596f199c74d7a506d81d305f7a3ff]
+**6.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-In paragraphs 5 and 6, in a case in which the applicant is not an individual, references to the applicant are to be read as references to the nominated individual (if different from the manager) and the manager.
+#### 7. Information about the childcare being provided by the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**5.**[^c-19352e16f7c3e688cfd300828fb086c0] The following information about any criminal convictions of the applicant—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) the date of the offence;
-- (b) the nature of the offence;
-- (c) the place where the offence occurred;
-- (d) the name of the court where the person was convicted; and
-- (e) the penalty imposed.
+**8.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-258224fe1b40e1fee01352d61bf34c50] Details of any criminal offences in respect of which the applicant has been cautioned by a police officer after he has admitted the offence.
+**9.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 7. Information about the childcare being provided by the applicant[^c-c05f9b696cbf3668c4404c0cba39296d]
+### PART 2 — Prescribed requirements for registration[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-The address of the premises on which the childcare is being provided.
+#### 10. Requirements relating to the applicant[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**8.**[^c-e4cc14218e6c1eb516392a088de1b921] The hours during which the childcare is being provided.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**9.**[^c-7ef51738bd7ea5df12670125e03aeab7] The number and ages of children in respect of whom childcare is being provided.
+**11.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### PART 2 — Prescribed requirements for registration
+**12.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 10. Requirements relating to the applicant[^c-0b581ab42f9c7da424bed5f86d22cbeb]
+#### 13. Requirements relating to the premises on which the childcare is being provided[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-The applicant is suitable to provide childcare.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**11.**[^c-5e7b96a2f93bb9af896c2a4012353301] The manager (if any) is suitable to care for children.
+**14.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**12.**[^c-9cbf3a03d43cd14f3b5abb4932eb8a25] An application for an enhanced criminal record certificate, relating (where the applicant is an individual) to the applicant or (where the applicant is not an individual) to the nominated individual (if different from the manager) and the manager, is included with the application.
+#### 15. Requirements about the arrangements for childcare on the premises[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-#### 13. Requirements relating to the premises on which the childcare is being provided[^c-f70a5e7f4bc8cd648c61a27c6659697b]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The premises on which the childcare is being provided are suitable for the provision of childcare (other than childminding).
+**16.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**14.**[^c-ce8e44780f0bbd1b3281d6c12fe9626d] The applicant has carried out a full risk assessment of the premises on which the childcare is being provided and the activities being provided and has taken all necessary measures to minimise any identified risks.
+**17.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 15. Requirements about the arrangements for childcare on the premises[^c-b22b1cc7d342d011cd55aa83c21b7927]
+#### 18. Requirements about persons on the premises[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-The childcare being provided is provided—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in respect of a particular child for a continuous period of at least two hours, or
-- (b) as part of arrangements whereby childcare is provided—
-  - (i) for a period ending at the start of normal school hours, or beginning at the end of normal school hours, or
-  - (ii) for a continuous period of at least two hours.
-
-**16.**[^c-c086bd8233463d8c718060bea77ed49d] The childcare being provided is safe and suitable for the children to whom it is provided.
-
-**17.**[^c-88f4e28b56c13c5fa5b43c58b3809128] Any equipment used in the provision of childcare is safe and suitable for the children to whom it is provided.
-
-#### 18. Requirements about persons on the premises[^c-6e92bf42aa6bcdd6788a7a43ed7fbe95]
-
-The registered person or another person caring for children on the premises has a first aid qualification which is appropriate to the ages of the children for whom childcare is provided and to the nature of the provision.
-
-## SCHEDULE 3 — Requirements governing the activities of registered persons
+## SCHEDULE 3 — Requirements governing the activities of registered persons[^c-d4b67c8a845cda32dcbccde645197ea1]
 
 Regulation 8
 
-### 1. Welfare of the children being cared for[^c-7663ab9f6f3577f1d2ef9b39eac588c9]
+### 1. Welfare of the children being cared for[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-Children receiving childcare are kept safe from harm.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**2.**[^c-d12f40177ace350d603eda95723c698d] At least one person who is caring for children on the premises on which childcare is being provided has a first aid qualification which is appropriate to the ages of the children for whom childcare is provided and to the nature of the provision.
+**2.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-e6215511178b0eda3f18e43a633d236a] In the case of a registered person who is registered under section 62 of the Act, the registered person is present at all times on the premises on which childcare is provided while the childcare is being provided.
+**3.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.**[^c-c7ff9f8d6b43dc15b016fe6b129d94d3] (1) In the case of a registered person who is registered under section 63 of the Act, two persons are present at all times on the premises on which childcare is provided while the childcare is being provided.
+**4.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) Nothing in sub-paragraph (1) shall require each person present to be the registered person or a person employed by the registered person provided that—
+**5.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) at least one such person is either the registered person or a person employed by the registered person, and
-- (b) any other such person is suitable to work with children,
+**6.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-and for the purposes of this sub-paragraph a person is not suitable to work with children unless the registered person is satisfied that an enhanced criminal record certificate has been obtained in respect of that person.
+### 7. Arrangements for safeguarding the children being cared for[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**5.**[^c-65f0e18b17e4a725a0a60ff10e465232] (1) In the case of a registered person who is not a home child-carer, the registered person ensures, so far as is reasonably practicable, that no person smokes, or consumes or is under the influence of, drugs (including medication that may have an adverse effect on the individual’s ability to provide childcare) or alcohol—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) on premises on which childcare is being provided at any time while childcare is being provided on the premises, or
-- (b) in the presence of a child receiving childcare.
+**8.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In the case of a registered person who is a home child-carer, the registered person—
+### 9. Suitability of persons to care for, etc, the children being cared for[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) does not smoke or consume drugs (including medication that may have an adverse effect on the registered person’s ability to provide childcare) or alcohol, and
-- (b) is not under the influence of drugs (including medication that may have an adverse effect on the registered person’s ability to provide childcare) or alcohol,
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-while providing childcare.
+**10.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-065bc672725fe761dfdb54d907aed296] (1) The registered person or any person employed by him does not use corporal punishment on a child receiving childcare.
+### 11. Qualifications and training[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-(2) In the case of a registered person who is not a home child-carer, the registered person ensures, so far as is reasonably practicable, that no person living or working on the premises where the childcare is provided uses corporal punishment on a child receiving childcare.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) In this paragraph “corporal punishment” means anything done for the purpose of punishing a child (whether or not there are other reasons for doing it) which, absent any justification, would constitute battery.
+### 12. Suitability of premises and equipment[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 7. Arrangements for safeguarding the children being cared for[^c-57aed3764272eb78f402d153670dd093]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) In the case of a registered person who is not a home child-carer, a written statement of procedures to be followed for the protection of children, which is intended to safeguard the children concerned from abuse or neglect, is available and implemented.
+**13.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In the case of a registered person who is a home child-carer, the registered person ensures he has appropriate knowledge of child protection considerations and procedures to safeguard children from abuse or neglect.
+### 14. Manner in which the childcare provision is organised[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**8.**[^c-9cc8fe699d6d52c50951f6c766896eca] (1) In the case of a registered person who is not a home child-carer, no individual who is not suitable to work with children has unsupervised access to a child receiving childcare.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) For the purposes of this paragraph a person is not suitable to work with children unless the registered person is satisfied that an enhanced criminal record certificate has been obtained in respect of that person.
+**15.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 9. Suitability of persons to care for, etc, the children being cared for[^c-a4a089601468cb1761bbc4d7bd1ac95b]
+**16.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The registered person and any person caring for, or in regular contact with, children—
+**17.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) is suitable to work with children,
-- (b) is of integrity and good character,
-- (c) has skills and experience suitable for the work,
-- (d) is physically and mentally fit for the work.
+### 18. Procedures for dealing with complaints[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**10.**[^c-ff2d9572f0d5b2443a75d34b3402233a] (1) Effective systems are in place to ensure that any person caring for, or in regular contact with, children satisfies the requirements in paragraph 9.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) As part of meeting the requirement in this paragraph a registered person must obtain an enhanced criminal record certificate in relation any person who is employed by the registered person and who is caring for, or in regular contact with, children.
+### 19. Keeping of records (other than records of complaints)[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-### 11. Qualifications and training[^c-773998d5e6e939ce5a6bc8c7d5c747cf]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-At least one person who is caring for children on the premises has successfully completed training in the core skills as set out in the document “Common Core of Skills and Knowledge for the Children’s Workforce”[^f00010].
+**20.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 12. Suitability of premises and equipment[^c-8c5f8e537a88ed8efd0cf9552c2baf15]
+**21.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1) The premises and equipment used for the purposes of the childcare concerned are suitable for the provision of that childcare and in particular—
+**22.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in the case of a registered person who is not a home child-carer, the premises are safe for the provision of that childcare;
-- (b) a child is not able to leave the premises without a person who is caring for children on the premises becoming aware of the child leaving except where—
-  - (i) the childcare is open access childcare, or
-  - (ii) the registered person has agreed with the parent of the child, where he is not a young child[^f00011], that the requirement in this sub-paragraph shall not apply; and
-- (c) no person is able to enter the premises without a person who is caring for children on the premises being aware of the entry of that person.
+**23.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In this paragraph “open access childcare” means childcare, other than childminding, under the arrangements for which a child, other than a young child, may leave the premises unaccompanied.
+**24.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**13.**[^c-7e324a264912c9b8f4965e27428de714] (1) In the case of a registered person who is not a home child-carer, a risk assessment of those premises and that equipment is undertaken—
+### 25. Provision of information[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-- (a) at least once in each calendar year, and
-- (b) immediately, where the need for an assessment arises,
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-and all necessary measures are taken to minimise any identified risks.
+**26.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In the case of a registered person who is a home child-carer, the registered person advises parents of any health and safety risks.
+**27.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 14. Manner in which the childcare provision is organised[^c-19edad1072784db6fdd5594147f1b129]
+**28.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-In the case of a registered person who is not a home child-carer, arrangements are in place, with other providers of early years provision or later years provision, or with parents, for occasions on which the registered person is not able to provide the childminding in respect of which he is registered.
+**29.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**15.**[^c-7648726eaa5b776f99fe46bace696531] The behaviour of the children is managed in a suitable manner.
+### 30. Other matters[^c-d4b67c8a845cda32dcbccde645197ea1]
 
-**16.**[^c-d57c2fe74204a8156ba1b469d9240a60] The childcare for children who have attained the age of eight does not have an adverse impact on the childcare for children who have not attained that age.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**17.**[^c-ffc8b4c01ed49fc0783b6d9895fa2a8d] (1) No child is refused the provision of childcare or, in the provision of childcare, treated less favourably than another child by reason of—
+**31.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) the race, home language, family background or gender of the child,
-- (b) the religion or belief of the child or his parents, or
-- (c) any disability or learning difficulty (within the meaning of section 312(2) of the Education Act 1996[^f00012]) which the child may have.
+**32.**[^c-d4b67c8a845cda32dcbccde645197ea1] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In relation to a physical feature which makes it impossible or unreasonably difficult for disabled children to make use of the childcare the registered person is treated as complying with this paragraph if he has complied with the duty in section 21 of the Disability Discrimination Act 1995[^f00013].
+**May not be in force at this date. Check the source.**
 
-### 18. Procedures for dealing with complaints[^c-b6e2ad5962c9f6d9829e6240d62512f4]
-
-(1) In the case of a registered person who is not a home child-carer, in relation to complaints—
-
-- (a) there is a written statement of procedures to be followed in relation to complaints,
-- (b) each complaint is fully investigated,
-- (c) a written record is made of any complaint, the outcome of the investigation and the action taken in response,
-- (d) the parent who made the complaint is provided (in written or electronic form if requested by the parent) as soon as is reasonably practicable, and in any event within 20 days of the date on which the complaint is made, with an account of the findings of the investigation into the complaint and the action, if any, that has been taken, or is to be taken as a result,
-- (e) the registered person supplies to the Chief Inspector at her request within such reasonable time as she may specify—
-  - (i) a statement containing a summary of any complaints made during the preceding 12 months and the action taken in consequence,
-  - (ii) a list of all complaints recorded pursuant to paragraph (c) within such period of time (not exceeding 2 years before the date on which the request was made) as may be specified by her,
-- (f) the record referred to in paragraph (c) is retained for a period of two years from the date on which the record was made.
-
-(2) In this paragraph a “complaint” means a complaint which—
-
-- (a) is made in writing or electronic form to the registered person by a parent in respect of a child for whom the registered person provides childcare, and
-- (b) relates to any of the requirements prescribed in this Schedule.
-
-### 19. Keeping of records (other than records of complaints)[^c-467d3a517c56b129eed121824f8ea974]
-
-Subject to paragraph 20, in the case of a registered person who is not a home child-carer, in relation to each child who is cared for on the premises, a record is maintained consisting of—
-
-- (a) name, home address and date of birth,
-- (b) name, home address and telephone number of a parent,
-- (c) a daily record of the names of the children looked after on the premises and their hours of attendance.
-
-**20.**[^c-553386fbc1628a1a36f4bd149a609262] There is no requirement to comply with paragraph 19 in relation to a child if the childcare is open access childcare (as defined in paragraph 12(2)).
-
-**21.**[^c-10bf7c833cbf4f28b7c2b3f3df77138d] In the case of a registered person who is not a home child-carer, a record is maintained of accidents occurring on the premises on which the childcare is provided.
-
-**22.**[^c-56e7fc98265f66840d080b3e2f68f889] In the case of a registered person who is not a home child-carer, a record is maintained of any medicinal product administered to any child who is cared for on the premises including—
-
-- (a) the date and circumstances of its administration,
-- (b) by whom it was administered,
-- (c) a record of a parent’s consent.
-
-**23.**[^c-70bee7eb191efa51c548472997bb0b7e] In the case of a registered person who is not a home child-carer, a record is maintained of the name, home address and telephone number of every person living or employed on the premises on which the childcare is provided.
-
-**24.**[^c-e53a7761c863928fc9ecce7cab9f50d5] The records specified in paragraphs 19 and 21 to 23 are retained for a period of two years from the date on which the entry was made.
-
-### 25. Provision of information[^c-d085ec141c769cb1a30fbf4c0459d1ac]
-
-(1) In the case of a registered person who is not a home child-carer, the following information is made available to parents of children cared for on the premises—
-
-- (a) information on the activities the children will undertake;
-- (b) if the childcare is open access childcare (as defined in paragraph 12(2)), a statement to that effect;
-- (c) copies of the written statements of procedures referred to in paragraphs 7(1) and 18(1)(a);
-- (d) information about the system of registration under Chapter 4 of Part 3 of the Act;
-- (e) the address of the Chief Inspector.
-
-(2) In the case of a registered person who is a home child-carer, the registered person provides parents with information about Part B of the general childcare register and informs them of the address of the Chief Inspector.
-
-**26.**[^c-5d149f6968e185dab6b0ddbc29e2af21] Subject to paragraph 28, if any of the events listed in paragraph 27 takes place, the registered person—
-
-- (a) notifies the Chief Inspector as soon as is reasonably practicable, and
-- (b) provides her with information relating to the event as soon as is reasonably practicable and in any event within 14 days of the event occurring.
-
-**27.**[^c-b9691cad6a239b95d9eb9fba99da5328] The events referred to in paragraph 26 are—
-
-- (a) the death of, or serious accident or serious injury to, a child while receiving early years provision or later years provision;
-- (b) the death of, or serious accident or injury to, any other person on the premises on which the early years provision or later years provision is provided;
-- (c) any allegation of serious harm to or abuse of a child committed—
-  - (i) by any person caring for children on the premises, whether the allegation relates to harm or abuse occasioned on those premises or elsewhere,
-  - (ii) by any person, where the allegation relates to harm or abuse occasioned on those premises,
-- (d) any incident of food poisoning affecting two or more children cared for on those premises.
-
-**28.**[^c-a9e4a169421c95962d85ec70201bf19b] (1) In the case of a registered person who is not a home child-carer, paragraph 26 applies in relation to events occurring while the registered person is providing childcare and in relation to any other events of which the registered person is aware.
-
-(2) In the case of a registered person who is a home child-carer, paragraph 26 only applies in relation to events occurring while the registered person is providing childcare.
-
-**29.**[^c-035453f5dd992319daec0cf1df79ebba] The Chief Inspector is informed of—
-
-- (a) any significant event which is likely to affect the suitability to work with children of the registered person or any person caring for, or in regular contact with, children;
-- (b) any change in circumstances which affects the information held by the Chief Inspector as a result of the requirements of—
-  - (i) paragraphs 1 to 4 and 7 of Schedule 1, or
-  - (ii) paragraphs 1 to 7 of Schedule 2;
-- (c) the matters referred to in paragraphs 4 to 7 of Schedule 1 where (by virtue of regulation 4(2)) information about those matters was not included in the application under section 62(1) of the Act, as soon as they are known, together with any change in circumstances which affects the information held by the Chief Inspector relating to the matters referred to in paragraphs 4 and 7 of Schedule 1.
-
-### 30. Other matters[^c-3c35fb3102da0045a1f74be6463e88f8]
-
-The registered person is covered by insurance in respect of liability which may be incurred in respect of death, injury, public liability, damage or other loss.
-
-**31.**[^c-fd2bed6a18e898a754d85eba12b10a66] (1) In the case of a registered person who is not a home child-carer, the certificate of registration is displayed on the premises on which childcare is provided.
-
-(2) A registered person who is a home child-carer must show the certificate of registration to a parent on request.
-
-**32.**[^c-1e74261ec4e62461f06e05d86d22e5dd] (1) If a registered person other than a home child-carer is suspended by virtue of regulation 13 the notice of suspension is displayed on the premises on which childcare is provided.
-
-(2) If a registered person who is a home child-carer is suspended by virtue of regulation 13, the home child-carer must show the notice of suspension to each parent to whom he provides childcare.
-
-EXPLANATORY NOTE
-
-(This note is not part of the Regulations)
-
-These Regulations make provision relating to the voluntary registration of childminders and other providers of childcare under Chapter 4 of Part 3 of the Childcare Act 2006 (“the Act”).
-
-Regulation 3 prescribes the date when a child reaches 18 as the upper age limit for “later years provision” (as defined in section 96 of the Act). Consequently childcare provided for children up to the age of 18 can be registered voluntarily.
-
-Part 2 deals with registration. Regulation 4 with Part 1 of Schedule 1 and Part 1 of Schedule 2 provides for information which must be included with an application for registration. Regulation 5 provides for the fee to accompany the application (£100 in the case of an application to be registered as a childminder and £110 in the case of an application by other providers or proposed providers of childcare). Regulation 6 together with Part 2 of Schedule 1 and Part 2 of Schedule 2 prescribes the requirements which must be satisfied for an application for registration to be granted. Regulation 7 makes provision for certificates of registration.
-
-Part 3 contains provisions governing the activities of registered persons. Regulation 8 with Schedule 3 sets out requirements which must be met by registered persons and also provides that registered persons must have regard to the needs of children to whom childcare is provided. Regulations 9 and 10 provide that an allegation that a registered person has failed to meet these requirements can be taken into account, by Her Majesty’s Chief Inspector of Education, Children’s Services and Skills (“the Chief Inspector”) when exercising any of her functions under Part 3 of the Act, or in any proceedings under that Part.
-
-Regulation 11 in Part 4 provides that the Chief Inspector can treat the requirements for registration prescribed in Part 2 of Schedule 1 and Part 2 of Schedule 2 as not being satisfied if consent to the release of certain information to the Chief Inspector is withheld. Regulation 12 prescribes the type of information in question.
-
-Part 5 provides for suspension of registration. Under regulations 13 and 14 the registration can be suspended by the Chief Inspector if she has reasonable cause to believe that the continued provision of childcare by the registered person exposes or may expose a child being cared for to the risk of harm. Regulation 15 provides for the maximum period of suspension and makes further provision as to the notice of suspension, and regulation 16 provides for lifting of a suspension. Regulation 17 provides for a right of appeal to the Care Standards Tribunal against suspension.
-
-Copies of the document “Common Core of Skills and Knowledge for the Children’s Workforce” (ISBN 1-84478-375-8) referred to in paragraph 11 of Schedule 3 can be obtained from DfES Publications, PO Box 5050, Sherwood Park, Annesley, Nottingham NG15 ODJ (Tel 0845 6022260), Email dfes@prolog.uk.com.
-
-A regulatory impact assessment has been prepared for these Regulations. It is available from the Department for Education and Skills’ website http://www.dfes.gov.uk/ria/ and is annexed to the Explanatory Memorandum which is available alongside the instrument on the OPSI website www.opsi.gov.uk
+[^c-d4b67c8a845cda32dcbccde645197ea1]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [2006 c.21](https://www.legislation.gov.uk/ukpga/2006/21). See section 98(1) for the definitions of “prescribed” and “regulations”.
-
-[^c-0666ea9f7165dfa3eb0b69177981990b]: Commencement: Reg. 1 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-bc2ea59a9aa796f2e9dfac8b60875b44]: Commencement: Reg. 2 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00002]: Footnote: [1997 c.50](https://www.legislation.gov.uk/ukpga/1997/50); section 113B was inserted by section 163(2) of the Serious Organised Crime and Police Act [2005 (c.15)](https://www.legislation.gov.uk/ukpga/2005/15).
-
-[^f00003]: Footnote: [1989 c.41](https://www.legislation.gov.uk/ukpga/1989/41).
-
-[^c-e6092342815d1c45348591f6d939642a]: Commencement: Reg. 3 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-0806c1fa30e84d66fe95fba74cf0fc45]: Commencement: Reg. 4 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00004]: Footnote: See section 32 of the Childcare Act 2006.
-
-[^c-cfb41e956e5253fd299e6ff3ed3ea769]: Commencement: Reg. 5 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-4089690374db00df89b8845f354fb743]: Commencement: Reg. 6 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-1e603bfe1d3f812abe8ba6b4430e1704]: Commencement: Reg. 7 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-4476daa2f32ee71213ccc0d4e6e9bd44]: Commencement: Reg. 8 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-8fbab98eead877c265120f57463f9b03]: Commencement: Reg. 9 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00005]: Footnote: For the definition of “the Chief Inspector” see section 98(1) of the Childcare Act 2006, as amended by paragraph 117 of Schedule 14 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
-
-[^c-3c787d0bfd26a5dc27f5bc7cbb381e8b]: Commencement: Reg. 10 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-cc02e2f4b7d4a5e26dceef318461fd42]: Commencement: Reg. 11 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-579890879bf3016abce30706f84c34c9]: Commencement: Reg. 12 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00006]: Footnote: [2001 asp 8](https://www.legislation.gov.uk/asp/2001/8).
-
-[^f00007]: Footnote: [S.I. 1995/755 (N.I.2)](https://www.legislation.gov.uk/nisi/1995/755).
-
-[^f00008]: Footnote: [1970 c.42](https://www.legislation.gov.uk/ukpga/1970/42). See section 1A of that Act, inserted by section 102(3) of the Local Government Act [2003 (c.26)](https://www.legislation.gov.uk/ukpga/2003/26).
-
-[^c-97640a715c9935b170c2eb6f8e901cb3]: Commencement: Reg. 13 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-0857524dd1c30bd6a3ca7165cbf060ed]: Commencement: Reg. 14 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-ad6f18fa5461ac6d6f8f2492778ea07d]: Commencement: Reg. 15 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-dadbaf59aaa60c48ff376656c3043162]: Commencement: Reg. 16 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-df5f3c8e29969ec959374d5da27f3a49]: Commencement: Reg. 17 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00009]: Footnote: The Tribunal established by section 9 of the Protection of Children Act [1999 (c.14)](https://www.legislation.gov.uk/ukpga/1999/14).
-
-[^c-c0db50a6a4b69a5ca5552357cc7bc8eb]: Commencement: Sch. 1 para. 1 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-cc8bbb60e2e559e6ba5a747759fbe838]: Commencement: Sch. 1 para. 2 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-4a2baf0011a3a83efc7dd60043d01e07]: Commencement: Sch. 1 para. 3 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-fd4ff48cc742d6c75684e63a3693bc6e]: Commencement: Sch. 1 para. 4 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-0aa2ac6cf1b32a2c83b81f98d7451d79]: Commencement: Sch. 1 para. 5 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-16bdf1f832bac1fbb4342c0a7b9b4d30]: Commencement: Sch. 1 para. 6 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-fca649e25bfcbbc4852c119325074f0d]: Commencement: Sch. 1 para. 7 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-97d1632ad4ec889720806e37db85ba5e]: Commencement: Sch. 1 para. 8 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-0d6ba1b50c221265481f05a83d5095a7]: Commencement: Sch. 1 para. 9 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-cbb659cd5118faed6106a7924907cf8f]: Commencement: Sch. 1 para. 10 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-5393d29967d36b79e261a37eec1adfcd]: Commencement: Sch. 1 para. 11 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-f10d68d1dcb08fc0029c848d33f385dc]: Commencement: Sch. 1 para. 12 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-bb4b87dc5eb087b24b9232855b0c69c1]: Commencement: Sch. 1 para. 13 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-9ef32b88e03ae273dfdd87df9ee60ac8]: Commencement: Sch. 1 para. 14 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-27f72645edeb574036ff9287f07e2d6d]: Commencement: Sch. 1 para. 15 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-87e0255a69afc5d72769b0c66ba6fc28]: Commencement: Sch. 1 para. 16 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-6f9d7b3bb8b04517a970bd5e22da1cbe]: Commencement: Sch. 2 para. 1 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-b4d42a8fa205c5842adec1f61a2df80b]: Commencement: Sch. 2 para. 2 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-47872fd3948fd1e479e27d71a8935274]: Commencement: Sch. 2 para. 3 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-bd9596f199c74d7a506d81d305f7a3ff]: Commencement: Sch. 2 para. 4 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-19352e16f7c3e688cfd300828fb086c0]: Commencement: Sch. 2 para. 5 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-258224fe1b40e1fee01352d61bf34c50]: Commencement: Sch. 2 para. 6 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-c05f9b696cbf3668c4404c0cba39296d]: Commencement: Sch. 2 para. 7 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-e4cc14218e6c1eb516392a088de1b921]: Commencement: Sch. 2 para. 8 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-7ef51738bd7ea5df12670125e03aeab7]: Commencement: Sch. 2 para. 9 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-0b581ab42f9c7da424bed5f86d22cbeb]: Commencement: Sch. 2 para. 10 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-5e7b96a2f93bb9af896c2a4012353301]: Commencement: Sch. 2 para. 11 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-9cbf3a03d43cd14f3b5abb4932eb8a25]: Commencement: Sch. 2 para. 12 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-f70a5e7f4bc8cd648c61a27c6659697b]: Commencement: Sch. 2 para. 13 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-ce8e44780f0bbd1b3281d6c12fe9626d]: Commencement: Sch. 2 para. 14 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-b22b1cc7d342d011cd55aa83c21b7927]: Commencement: Sch. 2 para. 15 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-c086bd8233463d8c718060bea77ed49d]: Commencement: Sch. 2 para. 16 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-88f4e28b56c13c5fa5b43c58b3809128]: Commencement: Sch. 2 para. 17 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-6e92bf42aa6bcdd6788a7a43ed7fbe95]: Commencement: Sch. 2 para. 18 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-7663ab9f6f3577f1d2ef9b39eac588c9]: Commencement: Sch. 3 para. 1 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-d12f40177ace350d603eda95723c698d]: Commencement: Sch. 3 para. 2 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-e6215511178b0eda3f18e43a633d236a]: Commencement: Sch. 3 para. 3 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-c7ff9f8d6b43dc15b016fe6b129d94d3]: Commencement: Sch. 3 para. 4 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-65f0e18b17e4a725a0a60ff10e465232]: Commencement: Sch. 3 para. 5 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-065bc672725fe761dfdb54d907aed296]: Commencement: Sch. 3 para. 6 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-57aed3764272eb78f402d153670dd093]: Commencement: Sch. 3 para. 7 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-9cc8fe699d6d52c50951f6c766896eca]: Commencement: Sch. 3 para. 8 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-a4a089601468cb1761bbc4d7bd1ac95b]: Commencement: Sch. 3 para. 9 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-ff2d9572f0d5b2443a75d34b3402233a]: Commencement: Sch. 3 para. 10 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-773998d5e6e939ce5a6bc8c7d5c747cf]: Commencement: Sch. 3 para. 11 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00010]: Footnote: ISBN 1-84478-375-8.
-
-[^c-8c5f8e537a88ed8efd0cf9552c2baf15]: Commencement: Sch. 3 para. 12 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00011]: Footnote: For the definition of “young child” in the Childcare Act 2006 see, by virtue of section 98(1), section 19 of that Act.
-
-[^c-7e324a264912c9b8f4965e27428de714]: Commencement: Sch. 3 para. 13 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-19edad1072784db6fdd5594147f1b129]: Commencement: Sch. 3 para. 14 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-7648726eaa5b776f99fe46bace696531]: Commencement: Sch. 3 para. 15 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-d57c2fe74204a8156ba1b469d9240a60]: Commencement: Sch. 3 para. 16 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-ffc8b4c01ed49fc0783b6d9895fa2a8d]: Commencement: Sch. 3 para. 17 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^f00012]: Footnote: [1996 c.56](https://www.legislation.gov.uk/ukpga/1996/56). Section 312(2) was amended by paragraph 23 of Schedule 7 to the Education Act [1997 (c.44)](https://www.legislation.gov.uk/ukpga/1997/44); paragraph 56 of Schedule 9 to the Learning and Skills Act [2000 (c.21)](https://www.legislation.gov.uk/ukpga/2000/21); and paragraph 3 of Schedule 1 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
-
-[^f00013]: Footnote: [1995 c.50](https://www.legislation.gov.uk/ukpga/1995/50).
-
-[^c-b6e2ad5962c9f6d9829e6240d62512f4]: Commencement: Sch. 3 para. 18 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-467d3a517c56b129eed121824f8ea974]: Commencement: Sch. 3 para. 19 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-553386fbc1628a1a36f4bd149a609262]: Commencement: Sch. 3 para. 20 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-10bf7c833cbf4f28b7c2b3f3df77138d]: Commencement: Sch. 3 para. 21 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-56e7fc98265f66840d080b3e2f68f889]: Commencement: Sch. 3 para. 22 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-70bee7eb191efa51c548472997bb0b7e]: Commencement: Sch. 3 para. 23 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-e53a7761c863928fc9ecce7cab9f50d5]: Commencement: Sch. 3 para. 24 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-d085ec141c769cb1a30fbf4c0459d1ac]: Commencement: Sch. 3 para. 25 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-5d149f6968e185dab6b0ddbc29e2af21]: Commencement: Sch. 3 para. 26 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-b9691cad6a239b95d9eb9fba99da5328]: Commencement: Sch. 3 para. 27 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-a9e4a169421c95962d85ec70201bf19b]: Commencement: Sch. 3 para. 28 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-035453f5dd992319daec0cf1df79ebba]: Commencement: Sch. 3 para. 29 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-3c35fb3102da0045a1f74be6463e88f8]: Commencement: Sch. 3 para. 30 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-fd2bed6a18e898a754d85eba12b10a66]: Commencement: Sch. 3 para. 31 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
-
-[^c-1e74261ec4e62461f06e05d86d22e5dd]: Commencement: Sch. 3 para. 32 in force at 6.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/730/regulation/1)
+[^c-d4b67c8a845cda32dcbccde645197ea1]: Textual amendment: [Regulations](https://www.legislation.gov.uk/uksi/2007/730) revoked (1.9.2008) by [The Childcare (General Childcare Register) Regulations 2008 (S.I. 2008/975)](https://www.legislation.gov.uk/uksi/2008/975), [regs. 1](https://www.legislation.gov.uk/uksi/2008/975/regulation/1), [3](https://www.legislation.gov.uk/uksi/2008/975/regulation/3)

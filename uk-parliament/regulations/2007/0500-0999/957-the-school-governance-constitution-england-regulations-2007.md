@@ -3,16 +3,16 @@ title: The School Governance (Constitution) (England) Regulations 2007
 id: uksi/2007/957
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-22'
-text_date: null
-extent: null
+text_date: '2007-03-22'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/957
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/957/pdfs/uksiem_20070957_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/957/pdfs/uksi_20070957_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/957/made/data.pdf
-pending_changes: 54
+- http://www.legislation.gov.uk/uksi/2007/957/data.pdf
+pending_changes: 130
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The School Governance (Constitution) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (130).** Text as at 2007-03-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/957
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 957
 
@@ -44,13 +50,13 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 ## Part 1 — Introduction
 
-### 1. Citation, commencement and application
+### 1. Citation, commencement and application[^c-e55031023a5e2826cbeb8c8bcd82a1f0]
 
 (1) These Regulations may be cited as the School Governance (Constitution) (England) Regulations 2007 and come into force on 25th May 2007.
 
 (2) These Regulations apply only in relation to England.
 
-### 2. Revocations and amendments
+### 2. Revocations and amendments[^c-ac8dda003d1ba8046702623326b49b0b]
 
 (1) The School Governance (Constitution) (England) Regulations 2003[^f00002] are revoked.
 
@@ -60,7 +66,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 (4) In regulation 6(4) of the School Governance (Collaboration) (England) Regulations 2003[^f00005] for “under regulation 20 of, and paragraphs 2 to 11 of Schedule 6 to the School Governance (Constitution) (England) Regulations 2003” substitute “under regulation 21 of, and paragraphs 2 to 11 of Schedule 6 to the School Governance (Constitution) (England) Regulations 2007”.
 
-### 3. Interpretation
+### 3. Interpretation[^c-0d557e161b7f6f9555630e3a137028c1]
 
 (1) In these Regulations—
 
@@ -79,7 +85,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 ## Part 2 — Categories of Governor
 
-### 4. Parent governors
+### 4. Parent governors[^c-9f7ca18f9244e10bcbb74a270031e072]
 
 (1) In these Regulations “parent governor” means—
 
@@ -98,7 +104,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 (3) A person is not disqualified from continuing to hold office as a parent governor when he ceases to be a parent of a registered pupil at the school or to fulfil any of the requirements set out in paragraphs 10 and 11 of Schedule 1 (as the case may be) unless he is otherwise disqualified under these Regulations.
 
-### 5. Staff governors
+### 5. Staff governors[^c-4bea79b64228ae022dfbf5a1a0667a87]
 
 (1) In these Regulations “staff governor” means—
 
@@ -111,13 +117,13 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 (4) Upon ceasing to work at the school, a staff governor of a school is to be disqualified from continuing to hold office as such a governor.
 
-### 6. LEA governors
+### 6. LEA governors[^c-22cfd2ebe52eadb457f99c9a4e5661af]
 
 (1) In these Regulations “LEA governor” means a person who is appointed as a governor by the local education authority.
 
 (2) A person is disqualified from appointment as a LEA governor of a school if he is eligible to be a staff governor of the school.
 
-### 7. Community governors
+### 7. Community governors[^c-ab862b7b14eb71b5343e0c323284bbba]
 
 (1) In these Regulations “community governor” means a person who is appointed as a governor by the governing body and who is—
 
@@ -131,7 +137,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 - (a) eligible to be a staff governor of the school; or
 - (b) an elected member of the local education authority.
 
-### 8. Foundation governors
+### 8. Foundation governors[^c-f99e673876901d0f5bccfee95f6503f1]
 
 (1) In these Regulations—
 
@@ -143,7 +149,7 @@ The Secretary of State for Education and Skills makes the following Regulations 
 
 (2) Upon ceasing to hold the office from which his governorship derives, an ex officio foundation governor is disqualified from continuing to hold office as such a governor.
 
-### 9. Partnership governors
+### 9. Partnership governors[^c-93cca1f3720e7e23f44fc204c35c8ace]
 
 (1) In these Regulations “partnership governor” means—
 
@@ -157,11 +163,11 @@ The Secretary of State for Education and Skills makes the following Regulations 
 - (c) an elected member of the local education authority; or
 - (d) employed by the local education authority in connection with their functions as a local education authority.
 
-### 10. Sponsor governors
+### 10. Sponsor governors[^c-fbb1e692075ddfa25b33890560192c59]
 
 In these Regulations “sponsor governor” means a person who is nominated as a sponsor governor and is appointed as such by the governing body in accordance with Schedule 5.
 
-### 11. Associate members
+### 11. Associate members[^c-59de43a853dd5e5d1b739a1c5da6196b]
 
 (1) In these Regulations “associate member” means a person who is appointed by the governing body as a member of any committee established by them but who is not a governor.
 
@@ -173,7 +179,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 ## Part 3 — Composition of Governing Bodies
 
-### 12. General Principles
+### 12. General Principles[^c-e9945082d239b5ec7f50ef774396f67b]
 
 (1) The instrument of government of a school is to specify the size and membership of the governing body, which is to be no fewer than 9 and no more than 20 governors.
 
@@ -196,7 +202,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 (5) In calculating the number of staff governors required, the head teacher must be included whether or not he has resigned his governorship.
 
-### 13. Community schools, maintained nursery schools and community special schools
+### 13. Community schools, maintained nursery schools and community special schools[^c-ad20e5eef8f803de35e07facb2e0923f]
 
 (1) The governing body of a community school, a maintained nursery school or a community special school[^f00011] is to comprise the following:
 
@@ -207,7 +213,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 (2) The governing body may in addition appoint up to two sponsor governors, or where the school is a secondary school[^f00012], up to four sponsor governors.
 
-### 14. Foundation and foundation special schools which do not have a foundation
+### 14. Foundation and foundation special schools which do not have a foundation[^c-9062bd2f1a7e064106a772a407903cac]
 
 (1) The governing body of a foundation school or a foundation special school[^f00013] which, in either case, does not have a foundation, is to comprise the following:
 
@@ -219,7 +225,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 (2) The governing body may in addition appoint up to two sponsor governors or, where the school is a secondary school, up to four sponsor governors.
 
-### 15. Foundation and foundation special schools which have a foundation but which are not qualifying foundation schools
+### 15. Foundation and foundation special schools which have a foundation but which are not qualifying foundation schools[^c-cd595fb10042885c6b5a09c5c038ec1d]
 
 (1) The governing body of a foundation school or a foundation special school[^f00014] which, in either case, has a foundation but which is not a qualifying foundation school, is to comprise the following:
 
@@ -231,7 +237,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 (2) The governing body may in addition appoint up to two sponsor governors or, where the school is a secondary school, up to four sponsor governors.
 
-### 16. Qualifying foundation schools
+### 16. Qualifying foundation schools[^c-d62ffa4ae295d600c2799c0c1a523c31]
 
 (1) The governing body of a qualifying foundation school is to comprise the following:
 
@@ -247,7 +253,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 - (a) the governing body may appoint up to two sponsor governors, or where the school is a secondary school up to four sponsor governors; and
 - (b) the foundation may appoint such number of foundation governors (up to two or, where the school is a secondary school, up to four) as are required to preserve their majority.
 
-### 17. Voluntary controlled schools
+### 17. Voluntary controlled schools[^c-28241735d785834369fca0f7deb60b59]
 
 (1) The governing body of a voluntary controlled school[^f00015] is to comprise the following:
 
@@ -259,7 +265,7 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 
 (2) The governing body may in addition appoint up to two sponsor governors or, where the school is a secondary school, up to four sponsor governors.
 
-### 18. Voluntary aided schools
+### 18. Voluntary aided schools[^c-79526bb1e796ee12390d54a83e45f2b7]
 
 (1) The governing body of a voluntary aided school[^f00016] is to comprise the following:
 
@@ -274,21 +280,21 @@ In these Regulations “sponsor governor” means a person who is nominated as a
 - (a) the governing body may appoint up to two sponsor governors, or where the school is a secondary school up to four sponsor governors; and
 - (b) the person who is entitled to appoint foundation governors may appoint such number of foundation governors (up to two or, where the school is a secondary school, up to four) as are required to preserve their majority.
 
-### 19. Notification of appointments
+### 19. Notification of appointments[^c-1586e61a555f49d697c4c50204c5614c]
 
 Where any person makes an appointment or nominates a person to be appointed to the governing body, he must give written notice of the appointment or the nomination to the clerk to the governing body specifying the name and usual place of residence of the person appointed or nominated.
 
-### 20. Surplus governors
+### 20. Surplus governors[^c-2b89eda4b42fddaf056b59bd141ea903]
 
 Where a maintained school has more governors of a particular category than are provided for by the instrument of government for the school, a governor of that category may serve out his term of office.
 
 ## Part 4 — Qualifications and Tenure of Office
 
-### 21. Qualifications and disqualifications
+### 21. Qualifications and disqualifications[^c-28cd2b0dad392483b132cd208a16acb9]
 
 Schedule 6 sets out the circumstances in which a person is qualified for or disqualified from holding or continuing in office as a governor.
 
-### 22. Term of Office
+### 22. Term of Office[^c-2767330787518aa4e52e0ac221833b62]
 
 (1) Subject to paragraphs (2) to (5), a governor is to hold office for a fixed period of four years from the date of his election or appointment.
 
@@ -313,7 +319,7 @@ Schedule 6 sets out the circumstances in which a person is qualified for or disq
 
 (7) In this regulation “the original governor” means the ex officio foundation governor in whose place the substitute governor is appointed to act.
 
-### 23. Resignation
+### 23. Resignation[^c-2b4e239ab7b7a38627b85d23136ce862]
 
 (1) A governor may at any time resign his office by giving written notice to the clerk to the governing body.
 
@@ -321,7 +327,7 @@ Schedule 6 sets out the circumstances in which a person is qualified for or disq
 
 (3) An ex officio foundation governor may resign as governor either permanently or temporarily, but his resignation does not prejudice the ex officio governorship of his successor in the office from which the ex officio governorship derives.
 
-### 24. Removal of LEA and foundation governors
+### 24. Removal of LEA and foundation governors[^c-2cee6499203e8b0ddc6838c4ac4b0403]
 
 (1) Any LEA governor or foundation governor may be removed from office by the person who appointed him, who must give written notice thereof to the clerk to the governing body and to the governor so removed.
 
@@ -329,7 +335,7 @@ Schedule 6 sets out the circumstances in which a person is qualified for or disq
 
 (3) The governing body may, in accordance with the procedure set out in regulation 27, remove any ex officio foundation governor at the request of the person named in the instrument of government as the person entitled to make such a request.
 
-### 25. Removal of community governors, partnership governors and sponsor governors
+### 25. Removal of community governors, partnership governors and sponsor governors[^c-18adf4dc563e98b7c5896149aa444870]
 
 (1) Any community governor, partnership governor or sponsor governor may be removed from office by the governing body in accordance with the procedure set out in regulation 27.
 
@@ -339,11 +345,11 @@ Schedule 6 sets out the circumstances in which a person is qualified for or disq
 
 (4) In this Part, “nominating body” means any person from whom nominations were sought for the purpose of appointing, and who nominated, the governor in question.
 
-### 26. Removal of appointed parent governors
+### 26. Removal of appointed parent governors[^c-45ec7171fbb1235d8f43ebadc7555fc5]
 
 Any parent governor appointed by the governing body under paragraphs 9 to 11 of Schedule 1 may be removed by the governing body in accordance with the procedure set out in regulation 27.
 
-### 27. Procedure for removal of governors by the governing body
+### 27. Procedure for removal of governors by the governing body[^c-c1bfa33e7ac3883c009c0dd51ea5d3d7]
 
 (1) This regulation applies in relation to the removal of a governor from office in accordance with regulation 24(3), 25 or 26.
 
@@ -356,18 +362,18 @@ Any parent governor appointed by the governing body under paragraphs 9 to 11 of 
 
 ## Part 5 — Instrument of Government
 
-### 28. Interpretation of “appropriate diocesan authority” and “appropriate religious body”
+### 28. Interpretation of “appropriate diocesan authority” and “appropriate religious body”[^c-9e47b5a7d8b24da9e03479141ae77032]
 
 In this Part—
 
 - “appropriate diocesan authority” has the meaning given by section 142(1) and (4) of SSFA 1998; and
 - “appropriate religious body”, in relation to a school designated under section 69(3) of SSFA 1998 as having a religious character that is not a Church of England school or a Roman Catholic Church school, means the body that the Secretary of State considers appropriate in relation to the religion or religious denomination to which the school belongs.
 
-### 29. Duty to have regard to guidance
+### 29. Duty to have regard to guidance[^c-aee26dc46ea2d5d4834257bf92c43a22]
 
 In respect of the making of instruments of government, the matters to be dealt with in such instruments, the form of such instruments, and the review and variation of such instruments, governing bodies and local education authorities must have regard to any guidance given from time to time by the Secretary of State.
 
-### 30. Contents and form of instrument of government
+### 30. Contents and form of instrument of government[^c-90a21cad1c702c54e08e2ce0477aacc7]
 
 (1) The instrument of government for a maintained school must set out—
 
@@ -393,7 +399,7 @@ In respect of the making of instruments of government, the matters to be dealt w
 
 (3) Where the school has a foundation, the instrument of government must (subject to any statutory provision) comply with the foundation’s governing documents, including any trust deed relating to the school.
 
-### 31. Duty to make instrument of government and procedure for making the instrument
+### 31. Duty to make instrument of government and procedure for making the instrument[^c-69e77191b3bc6c58a5704c30b05e57a2]
 
 (1) The governing body must prepare a draft of the instrument of government and submit it to the local education authority which will make it in accordance with this regulation.
 
@@ -418,7 +424,7 @@ the instrument of government must be made by them in the form of the draft or (a
 
 and the instrument of government must be made by them either in the form of a revised draft agreed between them and the governing body or (in the absence of such agreement) in such form as they think fit having regard, in particular, to the category of school to which the school belongs and, where the school has a foundation, to its relationship with its foundation as specified in accordance with regulation 30(1)(b).
 
-### 32. Review of instrument of government
+### 32. Review of instrument of government[^c-4324d078c27d94a37bf1f24840cdefaf]
 
 (1) The governing body or the local education authority may review the instrument of government at any time after it is made.
 
@@ -453,7 +459,7 @@ the instrument of government must be varied by them either in the manner agreed 
 
 (8) Where the instrument of government is varied under this regulation the instrument must set out the date on which the variation takes effect.
 
-### 33. Other requirements relating to instruments of government
+### 33. Other requirements relating to instruments of government[^c-734ab4b278c424f6bc93d344b537b413]
 
 (1) The local education authority must ensure that the persons set out in paragraph (2) are provided (free of charge) with—
 
@@ -480,40 +486,40 @@ Department for Education and Skills
 
 Regulation 4
 
-**1.** Subject to paragraphs 2 and 3, in this Schedule “appropriate authority” means—
+**1.**[^c-b20efdb31293a97e18bf79035ade41f2] Subject to paragraphs 2 and 3, in this Schedule “appropriate authority” means—
 
 - (a) in relation to a community school, a community special school, a maintained nursery school or a voluntary controlled school, the local education authority; and
 - (b) in relation to a voluntary aided school, foundation school or foundation special school, the governing body.
 
-**2.** Where a local education authority is the appropriate authority in relation to a school, that authority may delegate to the head teacher of the school any of their functions under this Schedule.
+**2.**[^c-5f34995c2beeeb652b7a20a647f9e3b0] Where a local education authority is the appropriate authority in relation to a school, that authority may delegate to the head teacher of the school any of their functions under this Schedule.
 
-**3.** The local education authority may be the appropriate authority in relation to a school within paragraph 1(b) if the governing body and the local education authority so agree.
+**3.**[^c-7a7bd51aab4bce2d9b0f59265e36b603] The local education authority may be the appropriate authority in relation to a school within paragraph 1(b) if the governing body and the local education authority so agree.
 
-**4.** Subject to paragraphs 5 to 8 the appropriate authority must make all the necessary arrangements for the election of parent governors.
+**4.**[^c-0ccac925fd315a26ee6a34399ae9638e] Subject to paragraphs 5 to 8 the appropriate authority must make all the necessary arrangements for the election of parent governors.
 
-**5.** The power conferred by paragraph 4 does not include power to impose any requirements as to the minimum number of votes required to be cast for a candidate to be elected.
+**5.**[^c-fa028431fb68d40bd3ac76cb2d2661d4] The power conferred by paragraph 4 does not include power to impose any requirements as to the minimum number of votes required to be cast for a candidate to be elected.
 
-**6.** Any election which is contested must be held by ballot.
+**6.**[^c-5262884bb9babadfe282dc6fc6a93365] Any election which is contested must be held by ballot.
 
-**7.** (1) The arrangements made under paragraph 4 must provide for every person who is entitled to vote to have an opportunity to do so by post.
+**7.**[^c-b2e81cc3fe057ae2e15c0db71b6b3ece] (1) The arrangements made under paragraph 4 must provide for every person who is entitled to vote to have an opportunity to do so by post.
 
 (2) For the purposes of sub-paragraph (1), “post” includes delivery by hand.
 
 (3) The arrangements made under paragraph 4 may provide for every person who is entitled to vote to have an opportunity to do so by electronic means.
 
-**8.** Where a vacancy for a parent governor arises, the appropriate authority must take such steps as are reasonably practicable to secure that every person who is known to them to be a parent of a registered pupil at the school, and where the school is a maintained nursery school, a parent of a child for whom educational or other provision is made on the premises of the school (including any such provision made by the governing body under section 27 of EA 2002), is—
+**8.**[^c-a9e834ea03736795e02ee1eb461d7727] Where a vacancy for a parent governor arises, the appropriate authority must take such steps as are reasonably practicable to secure that every person who is known to them to be a parent of a registered pupil at the school, and where the school is a maintained nursery school, a parent of a child for whom educational or other provision is made on the premises of the school (including any such provision made by the governing body under section 27 of EA 2002), is—
 
 - (a) informed of the vacancy and that it is required to be filled by election;
 - (b) informed that he is entitled to stand as a candidate and vote in the election; and
 - (c) given the opportunity to do so.
 
-**9.** The number of parent governors required must be made up by parent governors appointed by the governing body, if one or more vacancies for parent governors arises and either—
+**9.**[^c-66fcbb299ee6c9af3f2943a6775d903f] The number of parent governors required must be made up by parent governors appointed by the governing body, if one or more vacancies for parent governors arises and either—
 
 - (a) the number of parents standing for election is less than the number of vacancies;
 - (b) at least 50 per cent of the registered pupils at the school are boarders and it would, in the opinion of the appropriate authority, be impractical for there to be an election of parent governors; or
 - (c) in the case of a school which is a community special or foundation special school established in a hospital, it would, in the opinion of the appropriate authority, be impractical for there to be an election of parent governors.
 
-**10.** (1) Except where paragraph 11 applies, the governing body must appoint as a parent governor—
+**10.**[^c-66bb1ef03b423aa42bc96aa4d643c7b5] (1) Except where paragraph 11 applies, the governing body must appoint as a parent governor—
 
 - (a) a parent of a registered pupil at the school;
 - (b) a parent of a former registered pupil at the school; or
@@ -521,7 +527,7 @@ Regulation 4
 
 (2) The governing body may only appoint a person referred to in sub-paragraph (1)(b) or (c) if it is not reasonably practicable to appoint a person referred to in the sub-paragraph which immediately precedes it.
 
-**11.** (1) Where the school is a community special school or a foundation special school, the governing body must appoint—
+**11.**[^c-72cd4d9da2da3e3ae41f6c76b6266816] (1) Where the school is a community special school or a foundation special school, the governing body must appoint—
 
 - (a) a parent of a registered pupil at the school;
 - (b) a parent of a former registered pupil at the school;
@@ -534,26 +540,26 @@ Regulation 4
 
 Regulation 5
 
-**1.** In this Schedule “appropriate authority” has the same meaning as in Schedule 1.
+**1.**[^c-2264b1fab6937ec157e7f3bf674facbf] In this Schedule “appropriate authority” has the same meaning as in Schedule 1.
 
-**2.** Where an authority is the appropriate authority in relation to a school, that authority may delegate to the head teacher of the school any of their functions under this Schedule.
+**2.**[^c-abe61dc00f82ca545bf2b4e4481fb470] Where an authority is the appropriate authority in relation to a school, that authority may delegate to the head teacher of the school any of their functions under this Schedule.
 
-**3.** Subject to paragraphs 4 and 5, the appropriate authority must make all the necessary arrangements for the election of staff governors.
+**3.**[^c-246d2a8a9c48907645f094479c80012c] Subject to paragraphs 4 and 5, the appropriate authority must make all the necessary arrangements for the election of staff governors.
 
-**4.** The power conferred by paragraph 3—
+**4.**[^c-59bccdba30fe97fab1837d73011eca68] The power conferred by paragraph 3—
 
 - (a) includes the power to make provision as to qualifying dates, but
 - (b) does not include power to impose any requirements as to the minimum number of votes required to be cast for a candidate to be elected.
 
-**5.** Any election which is contested must be held by ballot.
+**5.**[^c-a0ddec621e5cb32265209bbe45f93bad] Any election which is contested must be held by ballot.
 
 ## SCHEDULE 3 — Appointment of community governors at community special schools and foundation special schools
 
 Regulation 7(2)
 
-**1.** Subject to paragraphs 2 and 3, the governing body of a community special school or a foundation special school must appoint community governors in accordance with regulation 7(1).
+**1.**[^c-8f1aab568783b4cd969cee8fa7738dba] Subject to paragraphs 2 and 3, the governing body of a community special school or a foundation special school must appoint community governors in accordance with regulation 7(1).
 
-**2.** (1) In relation to a community special school or foundation special school established in a hospital, the local education authority must designate—
+**2.**[^c-607baad497d2cf2ea1b6b3a327794950] (1) In relation to a community special school or foundation special school established in a hospital, the local education authority must designate—
 
 - (a) one or more primary care trusts, or
 - (b) the National Health Service Trust or NHS foundation trust,
@@ -568,7 +574,7 @@ with which the school is most closely connected as the appropriate body.
 - “NHS foundation trust” has the same meaning as in section 30(1) of the National Health Service Act 2006; and
 - “Primary care trust” means a body established or continuing under section 18 of the National Health Service Act 2006.
 
-**3.** The governing body of a community special school or a foundation special school not established in a hospital must appoint as one of their community governors—
+**3.**[^c-9289e741d913a6b37cb01254d2146c3b] The governing body of a community special school or a foundation special school not established in a hospital must appoint as one of their community governors—
 
 - (a) if a voluntary organisation is designated by the local education authority, in relation to the school, as the appropriate voluntary organisation concerned with matters in respect of which the school is specially organised, a person nominated by that organisation; or
 - (b) if two or more voluntary organisations are so designated as appropriate voluntary organisations concerned with such matters, a person nominated by those organisations acting jointly.
@@ -577,36 +583,36 @@ with which the school is most closely connected as the appropriate body.
 
 Regulation 9
 
-**1.** Where a partnership governor is required in relation to a school which is designated under section 69(3) of SSFA 1998 as having a religious character, the governing body must seek nominations from—
+**1.**[^c-f71b2586e8aaaf11005f991627b67a42] Where a partnership governor is required in relation to a school which is designated under section 69(3) of SSFA 1998 as having a religious character, the governing body must seek nominations from—
 
 - (a) in the case of a Church of England school or a Roman Catholic Church school, the appropriate diocesan authority; and
 - (b) in any other case, the appropriate religious body.
 
-**2.** Where a partnership governor is required in relation to a school which does not have a religious character, the governing body must seek nominations from parents of registered pupils at the school, and from such other persons in the community served by the school as they consider appropriate.
+**2.**[^c-a8f4331fa1abcafdb2ced645b2c9b780] Where a partnership governor is required in relation to a school which does not have a religious character, the governing body must seek nominations from parents of registered pupils at the school, and from such other persons in the community served by the school as they consider appropriate.
 
-**3.** No person may nominate for appointment, or appoint, a person as a partnership governor unless that person would be eligible for appointment by the governing body as a community governor.
+**3.**[^c-7d17493bd54983574310003fc7d94a9c] No person may nominate for appointment, or appoint, a person as a partnership governor unless that person would be eligible for appointment by the governing body as a community governor.
 
-**4.** Subject to paragraph 5(2), no governor may nominate a person for appointment as a partnership governor.
+**4.**[^c-569163094cfeb63a687d7296801b0d3b] Subject to paragraph 5(2), no governor may nominate a person for appointment as a partnership governor.
 
-**5.** (1) The governing body must appoint such number of partnership governors as is required by the instrument of government from among eligible nominees.
+**5.**[^c-1f906558247329fc3273efa0562e16c6] (1) The governing body must appoint such number of partnership governors as is required by the instrument of government from among eligible nominees.
 
 (2) If the number of eligible nominees is less than the number of vacancies, the number of partnership governors required may be made up by persons selected by the governing body.
 
-**6.** Where the governing body makes an appointment under paragraph 5(2), having rejected any person nominated under paragraphs 1 or 2, they must give written reasons for their decision to—
+**6.**[^c-b60826d6476295f7f65bb7050ea2df6c] Where the governing body makes an appointment under paragraph 5(2), having rejected any person nominated under paragraphs 1 or 2, they must give written reasons for their decision to—
 
 - (a) the local education authority;
 - (b) the person or body who nominated the person rejected; and
 - (c) the person rejected.
 
-**7.** The governing body must make all necessary arrangements for and determine all other matters relating to the nomination and appointment of partnership governors.
+**7.**[^c-1feb29f1f51f17bae81d48039bfd2e1e] The governing body must make all necessary arrangements for and determine all other matters relating to the nomination and appointment of partnership governors.
 
-**8.** For the purposes of this Schedule, “appropriate diocesan authority” and “appropriate religious body” have the meanings given by regulation 28.
+**8.**[^c-1a72de1f33002df2ed332f7ecfbade9c] For the purposes of this Schedule, “appropriate diocesan authority” and “appropriate religious body” have the meanings given by regulation 28.
 
 ## SCHEDULE 5 — Appointment of sponsor governors
 
 Regulation 10
 
-**1.** (1) In this Schedule, “sponsor” in relation to a school means—
+**1.**[^c-414340ace692cb8d2a043d30ed45c015] (1) In this Schedule, “sponsor” in relation to a school means—
 
 - (a) a person who gives or has given substantial financial assistance (which for these purposes includes benefits in kind) to the school other than pursuant to statutory obligation; or
 - (b) any other person (not being otherwise represented on the governing body) who provides or has provided substantial services to the school,
@@ -618,15 +624,15 @@ Regulation 10
 - (a) he is a partner or relative (including a spouse or someone living with that person as if he or she were that person’s spouse); or
 - (b) either or both persons are a body corporate and one owns at least one-fifth of the other’s equity share capital (within the meaning of the Companies Act 1985[^f00019]), or is entitled to exercise or control the exercise of more than one-fifth of the voting power of the other at any general meeting.
 
-**2.** Where the school has one or more sponsors, the governing body may determine that the instrument of government will provide for the governing body to appoint such number of sponsor governors, not exceeding two or four, as the case may be, nominated in accordance with paragraph 3.
+**2.**[^c-7f248d39436be500c453e0a7fb8a9c28] Where the school has one or more sponsors, the governing body may determine that the instrument of government will provide for the governing body to appoint such number of sponsor governors, not exceeding two or four, as the case may be, nominated in accordance with paragraph 3.
 
-**3.** The governing body must seek nominations for such appointments from the sponsor or (as the case may be) from one or more of the sponsors.
+**3.**[^c-e6b34ef8e2666a0d219eff0670059cdf] The governing body must seek nominations for such appointments from the sponsor or (as the case may be) from one or more of the sponsors.
 
 ## SCHEDULE 6 — Qualifications and disqualifications
 
 Regulation 22
 
-### 1. General
+### 1. General[^c-bbf0d3ab6375249e6693f9bc07e3991a]
 
 (1) A person is disqualified from holding or from continuing to hold office as a governor of a school at any time when he is a registered pupil at the school.
 
@@ -634,15 +640,15 @@ Regulation 22
 
 (3) Sub-paragraphs (1) and (2) do not apply to an associate member appointed under regulation 11.
 
-**2.** No person may at any time hold the office of more than one governor of the same school.
+**2.**[^c-dc755fd5005d70e564782f2a8f1134b4] No person may at any time hold the office of more than one governor of the same school.
 
-**3.** Save as otherwise provided in these Regulations**,** the fact that a person is qualified to be elected or appointed as a governor of a particular category at a school does not disqualify him from election or appointment or from continuing as a governor of any other category at that school.
+**3.**[^c-b914c10d7389e94e5183a38d7e1699e2] Save as otherwise provided in these Regulations**,** the fact that a person is qualified to be elected or appointed as a governor of a particular category at a school does not disqualify him from election or appointment or from continuing as a governor of any other category at that school.
 
-### 4. Mental disorder
+### 4. Mental disorder[^c-790b670bbf63e3f9e9b87a5d79192607]
 
 A person is disqualified from holding or from continuing to hold office as a governor of a school at any time when he is detained under the Mental Health Act 1983[^f00020].
 
-### 5. Failure to attend meetings
+### 5. Failure to attend meetings[^c-138f0478eb1c51ae7b4c8e4f3741b03d]
 
 (1) This paragraph applies to any governor who is not a governor by virtue of his office.
 
@@ -650,14 +656,14 @@ A person is disqualified from holding or from continuing to hold office as a gov
 
 (3) A foundation governor (other than an ex officio foundation governor), LEA governor, community governor, partnership governor or sponsor governor who has been disqualified as a governor of a school under sub-paragraph (2) is not qualified for election, nomination or appointment as a governor of any category at that school during the twelve months immediately following his disqualification under sub-paragraph (2).
 
-### 6. Bankruptcy
+### 6. Bankruptcy[^c-c3446bf32cd8321fedfdee6aad38c8cd]
 
 A person is disqualified from holding or continuing to hold office as a governor of a school if—
 
 - (a) his estate has been sequestrated and the sequestration has not been discharged, annulled or reduced; or
 - (b) he is the subject of a bankruptcy restrictions order or an interim order.
 
-### 7. Disqualification of company directors
+### 7. Disqualification of company directors[^c-bebce62fd9b302db4b206ef62c8976b9]
 
 A person is disqualified from holding, or from continuing to hold, office as a governor of a school at any time when he is subject to—
 
@@ -666,14 +672,14 @@ A person is disqualified from holding, or from continuing to hold, office as a g
 - (c) a disqualification undertaking accepted under the Company Directors Disqualification (Northern Ireland) Order 2002[^f00023]; or
 - (d) an order made under section 429(2)(b) of the Insolvency Act 1986[^f00024] (*failure to pay under county court administration order*).
 
-### 8. Disqualification of charity trustees
+### 8. Disqualification of charity trustees[^c-328e2c32fe439ddb93873ce3115ab40e]
 
 A person is disqualified from holding or from continuing to hold office as a governor of a school if—
 
 - (a) he has been removed from the office of trustee for a charity by an order made by the Charity Commissioners or the High Court on the grounds of any misconduct or mismanagement in the administration of the charity for which he was responsible or to which he was privy, or to which he contributed or which he facilitated by his conduct; or
 - (b) he has been removed, under section 34 of the Charities and Trustee Investment (Scotland) Act 2005[^f00025] *(Powers of Court of Session)*, from being concerned in the management or control of any body.
 
-### 9. Persons whose employment is prohibited or restricted
+### 9. Persons whose employment is prohibited or restricted[^c-7aa4c7585f38cf775520209716edff20]
 
 A person is disqualified from holding or from continuing to hold office as a governor of a school at any time when he is—
 
@@ -683,7 +689,7 @@ A person is disqualified from holding or from continuing to hold office as a gov
 - (d) disqualified from registration under Part 10A of the Children Act 1989[^f00028] for child minding or providing day care; or
 - (e) disqualified from registration under Part 3 of the Childcare Act 2006[^f00029].
 
-### 10. Criminal convictions
+### 10. Criminal convictions[^c-35b238f5fd39d6987fb995911674265c]
 
 (1) Subject to sub-paragraph (5) below, a person is disqualified from holding, or continuing to hold, office as a governor of a school where any of sub-paragraphs (2) to (4) or (6) below apply to him.
 
@@ -707,11 +713,11 @@ he has been convicted, whether in the United Kingdom or elsewhere, of any offenc
 
 he has been convicted under section 547 of EA 1996[^f00030] (*nuisance or disturbance on school premises*) or under section 85A of the Further and Higher Education Act 1992[^f00031] (*Nuisance or disturbance on educational premises*) of an offence and has been sentenced to a fine.
 
-### 11. Refusal to make an application for a criminal records certificate
+### 11. Refusal to make an application for a criminal records certificate[^c-89167496a376df4f8fd1a085627deaa6]
 
 A person is disqualified from holding or continuing to hold office as a governor at any time when he refuses a request by the clerk to the governing body to make an application under section 113A of the Police Act 1997[^f00032] for a criminal records certificate.
 
-### 12. Notification to clerk
+### 12. Notification to clerk[^c-aeddbdd970dff6ffb4365ea8c7997a3f]
 
 Where, by virtue of any of paragraphs 6 to 10—
 
@@ -756,6 +762,10 @@ Regulation 22 provides that (with some exceptions) a governor’s term of office
 
 [^f00001]: Footnote: [2002 c.32](https://www.legislation.gov.uk/ukpga/2002/32); by virtue of the definition of “regulations” in section 212(1) of the Education Act 2002, these Regulations made by the Secretary of State apply only in relation to England.
 
+[^c-e55031023a5e2826cbeb8c8bcd82a1f0]: Commencement: Reg. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-ac8dda003d1ba8046702623326b49b0b]: Commencement: Reg. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2003/348](https://www.legislation.gov.uk/uksi/2003/348), as amended by the School Governance (Constitution and Procedures) (England) (Amendment) Regulations 2003, the School Governance (Constitution, Procedures and New Schools) (England) (Amendment) Regulations 2004 and the School Governance (Constitution, Federations and New Schools) (England) (Amendment) Regulations 2005.
 
 [^f00003]: Footnote: [S.I. 2005/1730](https://www.legislation.gov.uk/uksi/2005/1730).
@@ -764,35 +774,171 @@ Regulation 22 provides that (with some exceptions) a governor’s term of office
 
 [^f00005]: Footnote: [S.I. 2003/1962](https://www.legislation.gov.uk/uksi/2003/1962).
 
+[^c-0d557e161b7f6f9555630e3a137028c1]: Commencement: Reg. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00006]: Footnote: [1996 c.56](https://www.legislation.gov.uk/ukpga/1996/56).
 
 [^f00007]: Footnote: [1998 c.31](https://www.legislation.gov.uk/ukpga/1998/31).
+
+[^c-9f7ca18f9244e10bcbb74a270031e072]: Commencement: Reg. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-4bea79b64228ae022dfbf5a1a0667a87]: Commencement: Reg. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00008]: Footnote: Within the meaning of section 122 of EA 2002.
 
 [^f00009]: Footnote: Within the meaning of section 20 of EA 2002.
 
+[^c-22cfd2ebe52eadb457f99c9a4e5661af]: Commencement: Reg. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-ab862b7b14eb71b5343e0c323284bbba]: Commencement: Reg. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-f99e673876901d0f5bccfee95f6503f1]: Commencement: Reg. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00010]: Footnote: As designated by Order of the Secretary of State under section 69(3) of SSFA 1998.
+
+[^c-93cca1f3720e7e23f44fc204c35c8ace]: Commencement: Reg. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-fbb1e692075ddfa25b33890560192c59]: Commencement: Reg. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-59de43a853dd5e5d1b739a1c5da6196b]: Commencement: Reg. 11 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-e9945082d239b5ec7f50ef774396f67b]: Commencement: Reg. 12 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-ad20e5eef8f803de35e07facb2e0923f]: Commencement: Reg. 13 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00011]: Footnote: Within the meaning of section 20 of and Schedule 2 to the SSFA 1998 and section 39(1) of the EA 2002.
 
 [^f00012]: Footnote: Within the meaning of section 5(2) of EA 1996.
 
+[^c-9062bd2f1a7e064106a772a407903cac]: Commencement: Reg. 14 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00013]: Footnote: Within the meaning of section 20 of and Schedule 2 to SSFA 1998.
+
+[^c-cd595fb10042885c6b5a09c5c038ec1d]: Commencement: Reg. 15 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00014]: Footnote: Within the meaning of section 20 of and Schedule 2 to SSFA 1998.
 
+[^c-d62ffa4ae295d600c2799c0c1a523c31]: Commencement: Reg. 16 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-28241735d785834369fca0f7deb60b59]: Commencement: Reg. 17 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00015]: Footnote: Within the meaning of section 20 of and Schedule 2 to SSFA 1998.
+
+[^c-79526bb1e796ee12390d54a83e45f2b7]: Commencement: Reg. 18 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00016]: Footnote: Within the meaning of section 20 of and Schedule 2 to SSFA 1998.
 
+[^c-1586e61a555f49d697c4c50204c5614c]: Commencement: Reg. 19 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-2b89eda4b42fddaf056b59bd141ea903]: Commencement: Reg. 20 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-28cd2b0dad392483b132cd208a16acb9]: Commencement: Reg. 21 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-2767330787518aa4e52e0ac221833b62]: Commencement: Reg. 22 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00017]: Footnote: [2006 c.40](https://www.legislation.gov.uk/ukpga/2006/40).
+
+[^c-2b4e239ab7b7a38627b85d23136ce862]: Commencement: Reg. 23 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-2cee6499203e8b0ddc6838c4ac4b0403]: Commencement: Reg. 24 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-18adf4dc563e98b7c5896149aa444870]: Commencement: Reg. 25 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-45ec7171fbb1235d8f43ebadc7555fc5]: Commencement: Reg. 26 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-c1bfa33e7ac3883c009c0dd51ea5d3d7]: Commencement: Reg. 27 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-9e47b5a7d8b24da9e03479141ae77032]: Commencement: Reg. 28 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-aee26dc46ea2d5d4834257bf92c43a22]: Commencement: Reg. 29 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-90a21cad1c702c54e08e2ce0477aacc7]: Commencement: Reg. 30 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-69e77191b3bc6c58a5704c30b05e57a2]: Commencement: Reg. 31 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-4324d078c27d94a37bf1f24840cdefaf]: Commencement: Reg. 32 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-734ab4b278c424f6bc93d344b537b413]: Commencement: Reg. 33 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-b20efdb31293a97e18bf79035ade41f2]: Commencement: Sch. 1 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-5f34995c2beeeb652b7a20a647f9e3b0]: Commencement: Sch. 1 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-7a7bd51aab4bce2d9b0f59265e36b603]: Commencement: Sch. 1 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-0ccac925fd315a26ee6a34399ae9638e]: Commencement: Sch. 1 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-fa028431fb68d40bd3ac76cb2d2661d4]: Commencement: Sch. 1 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-5262884bb9babadfe282dc6fc6a93365]: Commencement: Sch. 1 para. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-b2e81cc3fe057ae2e15c0db71b6b3ece]: Commencement: Sch. 1 para. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-a9e834ea03736795e02ee1eb461d7727]: Commencement: Sch. 1 para. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-66fcbb299ee6c9af3f2943a6775d903f]: Commencement: Sch. 1 para. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-66bb1ef03b423aa42bc96aa4d643c7b5]: Commencement: Sch. 1 para. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-72cd4d9da2da3e3ae41f6c76b6266816]: Commencement: Sch. 1 para. 11 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-2264b1fab6937ec157e7f3bf674facbf]: Commencement: Sch. 2 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-abe61dc00f82ca545bf2b4e4481fb470]: Commencement: Sch. 2 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-246d2a8a9c48907645f094479c80012c]: Commencement: Sch. 2 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-59bccdba30fe97fab1837d73011eca68]: Commencement: Sch. 2 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-a0ddec621e5cb32265209bbe45f93bad]: Commencement: Sch. 2 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-8f1aab568783b4cd969cee8fa7738dba]: Commencement: Sch. 3 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-607baad497d2cf2ea1b6b3a327794950]: Commencement: Sch. 3 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00018]: Footnote: [2006 c.41](https://www.legislation.gov.uk/ukpga/2006/41).
 
+[^c-9289e741d913a6b37cb01254d2146c3b]: Commencement: Sch. 3 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-f71b2586e8aaaf11005f991627b67a42]: Commencement: Sch. 4 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-a8f4331fa1abcafdb2ced645b2c9b780]: Commencement: Sch. 4 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-7d17493bd54983574310003fc7d94a9c]: Commencement: Sch. 4 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-569163094cfeb63a687d7296801b0d3b]: Commencement: Sch. 4 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-1f906558247329fc3273efa0562e16c6]: Commencement: Sch. 4 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-b60826d6476295f7f65bb7050ea2df6c]: Commencement: Sch. 4 para. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-1feb29f1f51f17bae81d48039bfd2e1e]: Commencement: Sch. 4 para. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-1a72de1f33002df2ed332f7ecfbade9c]: Commencement: Sch. 4 para. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-414340ace692cb8d2a043d30ed45c015]: Commencement: Sch. 5 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00019]: Footnote: The Companies Act 1985 has been prospectively repealed and replaced by the Companies Act 2006.
 
+[^c-7f248d39436be500c453e0a7fb8a9c28]: Commencement: Sch. 5 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-e6b34ef8e2666a0d219eff0670059cdf]: Commencement: Sch. 5 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-bbf0d3ab6375249e6693f9bc07e3991a]: Commencement: Sch. 6 para. 1 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-dc755fd5005d70e564782f2a8f1134b4]: Commencement: Sch. 6 para. 2 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-b914c10d7389e94e5183a38d7e1699e2]: Commencement: Sch. 6 para. 3 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-790b670bbf63e3f9e9b87a5d79192607]: Commencement: Sch. 6 para. 4 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00020]: Footnote: [1983 c.20](https://www.legislation.gov.uk/ukpga/1983/20).
+
+[^c-138f0478eb1c51ae7b4c8e4f3741b03d]: Commencement: Sch. 6 para. 5 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-c3446bf32cd8321fedfdee6aad38c8cd]: Commencement: Sch. 6 para. 6 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
+[^c-bebce62fd9b302db4b206ef62c8976b9]: Commencement: Sch. 6 para. 7 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00021]: Footnote: [1986 c.46](https://www.legislation.gov.uk/ukpga/1986/46).
 
@@ -802,7 +948,11 @@ Regulation 22 provides that (with some exceptions) a governor’s term of office
 
 [^f00024]: Footnote: [1986 c.45](https://www.legislation.gov.uk/ukpga/1986/45).
 
+[^c-328e2c32fe439ddb93873ce3115ab40e]: Commencement: Sch. 6 para. 8 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00025]: Footnote: [2005 asp 10](https://www.legislation.gov.uk/asp/2005/10).
+
+[^c-7aa4c7585f38cf775520209716edff20]: Commencement: Sch. 6 para. 9 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
 
 [^f00026]: Footnote: [1999 c.14](https://www.legislation.gov.uk/ukpga/1999/14); as amended by the Care Standards Act 2000 ([2000 c.14](https://www.legislation.gov.uk/ukpga/2000/14)).
 
@@ -812,8 +962,14 @@ Regulation 22 provides that (with some exceptions) a governor’s term of office
 
 [^f00029]: Footnote: [2006 c.21](https://www.legislation.gov.uk/ukpga/2006/21).
 
+[^c-35b238f5fd39d6987fb995911674265c]: Commencement: Sch. 6 para. 10 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00030]: Footnote: As amended by SSFA 1998 and by section 206 of and Schedule 20 to EA 2002 and by section 6 of and Schedule 1 to the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
 [^f00031]: Footnote: [1992 c.13](https://www.legislation.gov.uk/ukpga/1992/13); inserted by section 206 of and Schedule 20 to EA 2002.
 
+[^c-89167496a376df4f8fd1a085627deaa6]: Commencement: Sch. 6 para. 11 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)
+
 [^f00032]: Footnote: [1997 c.50](https://www.legislation.gov.uk/ukpga/1997/50); inserted by section 163 of the Serious Organised Crime and Police Act 2005 ([2005 c.15](https://www.legislation.gov.uk/ukpga/2005/15)).
+
+[^c-aeddbdd970dff6ffb4365ea8c7997a3f]: Commencement: Sch. 6 para. 12 in force at 25.5.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/957/regulation/1/1)

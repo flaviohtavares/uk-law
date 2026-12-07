@@ -3,16 +3,16 @@ title: The Air Force Act 1955 (Part 1) Regulations 2007
 id: uksi/2007/651
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-27'
-text_date: null
-extent: null
+text_date: '2007-02-27'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/651
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/651/pdfs/uksiem_20070651_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/651/pdfs/uksi_20070651_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/651/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2007/651/data.pdf
+pending_changes: 18
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Air Force Act 1955 (Part 1) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (18).** Text as at 2007-02-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/651
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 651
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Defence Council make the following Regulations in exercise of the powers conferred by sections 22 and 23 of the Air Force Act 1955[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-76058ccb2297195f07d4836b92e4a2a2]
 
 These Regulations may be cited as the Air Force Act 1955 (Part 1) Regulations 2007 and shall come into force on 1st April 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-4f0d18f87171c47ff319c35646425647]
 
 (1) In these Regulations, unless the context otherwise requires—
 
@@ -57,7 +63,7 @@ These Regulations may be cited as the Air Force Act 1955 (Part 1) Regulations 20
 
 (2) Other expressions have the same meaning as in Part 1 of the 1955 Act.
 
-## 3. Competent air force authorities
+## 3. Competent air force authorities[^c-cac45eeebad08b228221ecad60a7663b]
 
 (1) The officers specified appropriately in the second column of Part 1 of Schedule 1 to these Regulations shall, in pursuance of section 11(3) of the 1955 Act and in addition to the Defence Council and the Air Force Board, be competent air force authorities for the purpose of giving an order authorising the discharge of an airman of the regular air force for the reason stated in the first column of Schedule 1 opposite the officer so specified.
 
@@ -67,30 +73,30 @@ These Regulations may be cited as the Air Force Act 1955 (Part 1) Regulations 20
 
 (4) Every reference in this regulation and the said Schedule 1 to a specified officer shall have effect as if it included a reference to any member of the staff of that officer who has been duly authorised by him to act on his behalf. In the case of any Commander-in-Chief any such reference to him as a specified officer shall have effect as if it also included a reference to an Air Officer Commanding a Group or other Formation or, if authorised in writing by any Commander-in-Chief, to a Commanding Officer not below the rank of Group Captain.
 
-## 4. Prescribed forms
+## 4. Prescribed forms[^c-07bbe41e00f08278f2dd18f6d10af144]
 
 (1) The form set out in Schedule 2 to these Regulations or a form substantially to the like effect shall be the prescribed form of notice to be used for the purposes of section 2(1) of the 1955 Act.
 
 (2) The form set out in Schedule 3 to these Regulations or a form substantially to the like effect shall be the prescribed form to be used for the purpose of section 9(6) of the 1955 Act.
 
-## 5. Enlistment and attestation
+## 5. Enlistment and attestation[^c-c98e1af8114554ea64e20c8ec3990337]
 
 The following officers, and any officers who have been duly authorised by them to act on their behalf, are authorised to enlist recruits in the regular air force within or without Her Majesty’s dominions—
 
 - (a) the Air Secretary; and
 - (b) the Commandant RAF College and Director of Recruitment (RAF).
 
-**6.** The person to whom the attestation paper of a recruit shall be delivered in accordance with the provisions of paragraph 5 of Schedule 1 to the 1955 Act shall be the Air Secretary.
+**6.**[^c-dcc789bc352184de09c44408eff6e93a] The person to whom the attestation paper of a recruit shall be delivered in accordance with the provisions of paragraph 5 of Schedule 1 to the 1955 Act shall be the Air Secretary.
 
-**7.** A recruit may be finally approved for service only by an officer who, in accordance with regulation 5, is authorised to enlist recruits in the regular air force.
+**7.**[^c-25baf8f2bf34f02599d0c7d63774a38f] A recruit may be finally approved for service only by an officer who, in accordance with regulation 5, is authorised to enlist recruits in the regular air force.
 
-**8.** All recruits shall be enlisted for general service.
+**8.**[^c-7e4573ce716e16aa6b77a0ca396929b9] All recruits shall be enlisted for general service.
 
-## 9. Discharge certificates
+## 9. Discharge certificates[^c-0b1a527b8411754aeb6802e7b1417324]
 
 The particulars to be contained in a certificate of discharge shall be those set out in Schedule 4 to these Regulations.
 
-## 10. Restoration of forfeited services
+## 10. Restoration of forfeited services[^c-9982d8719c2d661c36aac72baf755ff4]
 
 (1) Where an airman has forfeited the whole or any part of his service an order authorising the restoration of service so forfeited may be made with his consent in writing, either—
 
@@ -103,7 +109,7 @@ The particulars to be contained in a certificate of discharge shall be those set
 
 (3) The service to be restored to an airman under this regulation shall be the whole period of service forfeited less the period as respects which he was convicted as being, or confessed to have been, a deserter; provided that where service has been forfeited on more than one occasion by reason of desertion, the service to be restored shall be that forfeited on the last occasion less the period as respects which he was then convicted of being, or confessed to have been, a deserter.
 
-## 11. Revocation of Regulations
+## 11. Revocation of Regulations[^c-30ec5eec00041e146981dfcd63dbf2df]
 
 The following instruments are hereby revoked—
 
@@ -124,7 +130,7 @@ Date 27th February 2007
 
 Regulation 3(1)
 
-### PART 1
+### PART 1[^c-839f4712bf29ae613fd713f49aba0a42]
 
 <table>
 <thead>
@@ -210,7 +216,7 @@ Regulation 3(1)
 
 Regulation 3(2)
 
-### PART 2
+### PART 2[^c-7d59b754747e14bc739e449da0bacb23]
 
 <table>
 <thead>
@@ -237,11 +243,11 @@ Regulation 3(2)
 
 [^f01001][^f01002][^f01002]
 
-## SCHEDULE 3
+## SCHEDULE 3[^c-5490d8367338455949f0456538af794e]
 
 Regulation 4(2)
 
-## SCHEDULE 4
+## SCHEDULE 4[^c-9b17da14b0b029940cab7cbbfaa51fb7]
 
 Regulation 9
 
@@ -263,15 +269,41 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [1955 c.19](https://www.legislation.gov.uk/ukpga/1955/19); the power to make regulations under section 22 was vested in the Defence Council by virtue of an amendment to section 22 by [S.I. 1964/488](https://www.legislation.gov.uk/uksi/1964/488). Section 22(2) (which provides for such regulations to be made by statutory instrument) was inserted by the Armed Forces Act [1996 (c.46)](https://www.legislation.gov.uk/ukpga/1996/46), section 4(1), and came into force on 1st May 2001.
 
+[^c-76058ccb2297195f07d4836b92e4a2a2]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-4f0d18f87171c47ff319c35646425647]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-cac45eeebad08b228221ecad60a7663b]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
 [^f00002]: Footnote: [1980 c.9](https://www.legislation.gov.uk/ukpga/1980/9).
+
+[^c-07bbe41e00f08278f2dd18f6d10af144]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-c98e1af8114554ea64e20c8ec3990337]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-dcc789bc352184de09c44408eff6e93a]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-25baf8f2bf34f02599d0c7d63774a38f]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-7e4573ce716e16aa6b77a0ca396929b9]: Commencement: Reg. 8 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-0b1a527b8411754aeb6802e7b1417324]: Commencement: Reg. 9 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-9982d8719c2d661c36aac72baf755ff4]: Commencement: Reg. 10 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-30ec5eec00041e146981dfcd63dbf2df]: Commencement: Reg. 11 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
 
 [^f00003]: Footnote: These Regulations were made by the Defence Council on 28th March 2001 and came into force on 1st April 2001.
 
 [^f00004]: Footnote: [S.I. 2003/786](https://www.legislation.gov.uk/uksi/2003/786).
 
+[^c-839f4712bf29ae613fd713f49aba0a42]: Commencement: Sch. 1 Pt. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
 [^f01000]: Footnote: (a)
 
     [S.I.2007/650](https://www.legislation.gov.uk/uksi/2007/650).
+
+[^c-7d59b754747e14bc739e449da0bacb23]: Commencement: Sch. 1 Pt. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
 
 [^f01001]: Footnote: (a)
 
@@ -280,3 +312,7 @@ A full regulatory impact assessment has not been produced for this instrument as
 [^f01002]: Footnote: (b)
 
     Section 9(3) and (4), which were repealed and replaced by section 126 of, and Schedule 7 to, the Reserve Forces Act 1996 continue to apply by virtue of those provisions to the category of airmen defined in paragraph 6 of Schedule 7, principally those who were in service immediately before 1st April 1997.
+
+[^c-5490d8367338455949f0456538af794e]: Commencement: Sch. 3 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)
+
+[^c-9b17da14b0b029940cab7cbbfaa51fb7]: Commencement: Sch. 4 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/651/regulation/1)

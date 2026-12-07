@@ -3,28 +3,30 @@ title: Court Funds (Amendment) Rules 2007
 id: uksi/2007/729
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-03-07'
-text_date: '2007-04-06'
+text_date: '2011-10-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/729
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/729/pdfs/uksiem_20070729_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/729/pdfs/uksi_20070729_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/729/data.pdf
-pending_changes: 1
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # Court Funds (Amendment) Rules 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/729
+> This law has been repealed or revoked.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
+
+**No longer in force.**
 
 2007 No. 729
 
@@ -32,7 +34,7 @@ Supreme Court of England and Wales
 
 County Courts, England and Wales
 
-Court Funds (Amendment) Rules 2007
+Court Funds (Amendment) Rules 2007 (revoked)[^c-5472ed333988ac5bbb0bcf7289a5b9fd]
 
 Made
 
@@ -46,237 +48,58 @@ Coming into force
 
 6th April 2007
 
-The Lord Chancellor, in exercise of the powers conferred on him by section 38(7) of the Administration of Justice Act 1982[^f00001], and with the concurrence of the Treasury, makes the following Rules:
+[^c-5472ed333988ac5bbb0bcf7289a5b9fd]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation, commencement and interpretation[^c-e6d089b468f0d59e7d14b1e779b5acfa]
+**No longer in force.**
 
-These Rules may be cited as the Court Funds (Amendment) Rules 2007 and come into force on 6th April 2007.
+## 1. Citation, commencement and interpretation[^c-5472ed333988ac5bbb0bcf7289a5b9fd]
 
-**2.**[^c-76be85b7146b098a7c7a21c28584ff1a] In these Rules a reference to a rule by number alone means the rule so numbered in the Court Funds Rules 1987[^f00002].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 3. Amendments to the Court Funds Rules 1987[^c-ba5d35e4d022bd2cf95727b422255d1d]
+**2.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Court Funds Rules 1987 are amended as follows—
+## 3. Amendments to the Court Funds Rules 1987[^c-5472ed333988ac5bbb0bcf7289a5b9fd]
 
-- (a) for “minor”, wherever it appears, substitute “child”;
-- (b) for “minor’s”, wherever it appears, substitute “child’s”; and
-- (c) for “person under disability”, wherever it appears, substitute “person under a disability”.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.**[^c-618d0c82ae1445fdc302bec51d600033] In rule 2(2)—
+**4.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) replace the definition of “Appointed Officer” with—
+**5.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > - “**Appropriation**” means where the whole or any part of money paid into court under a court order or in support of a defence of tender before claim—
-  >   - (a) prior to 6th April 2007, was treated as a CPR Part 36 payment in accordance with CPR Part 37 as it was in force immediately prior to that date; and
-  >   - (b) on or after 6th April 2007, is used to satisfy a Part 36 offer in accordance with CPR Part 37.3,
-  >
-  >   and the verb “**appropriate**” shall be construed accordingly.;
+**6.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  ;
-- (b) omit the definition of “Authorised Officer”;
-- (c) in the definition of “The Bank” omit the words “the Bank of England or”;
-- (d) omit the definition of “Court Funds Office”;
-- (e) omit the definition of “Duty”;
-- (f) before the definition of “Employment Appeal Tribunal” insert—
+**7.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > - “**Effective date of appropriation**” means, in relation to funds appropriated prior to 6th April 2007, the date on which a notice of appropriation was received by the Accountant General;
+**8.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  ;
-- (g) omit the definition of “Fund or Fund in Court”; and
-- (h) after the definition of “Special Account” insert—
+**9.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > - “**Transitional funds**” means money which, less than 21 days prior to 6th April 2007, in satisfaction of a claim—
-  >   - (a) had been paid into court in accordance with CPR Part 36; or
-  >   - (b) had been appropriated in accordance with CPR Part 37,
-  >
-  >   as those Parts were in force immediately prior to 6th April 2007;.
+**10.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  .
+**11.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.**[^c-8ac981d0d3a62479f9e92d366e35f69a] Omit rule 10.
+**12.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.**[^c-d42ff6c70e3108f59c31ffb759a7ea39] In rule 11, omit “and whether the payments are” to the end of the rule.
+**13.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**7.**[^c-6d0b47fc935c5f7f9f332ff57f1ef461] Omit rule 12.
+**14.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**8.**[^c-d948df7d716b22827759d3556c1c5680] In rule 14, for “CPR rule 37.5”, wherever it appears, substitute “CPR rule 37.4”.
+**15.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**9.**[^c-e9c998dbbc2922e05edd606113c80254] Rule 15 is amended as follows—
+**16.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) omit rule 15(1)(iii)(a); and
-- (b) in rule 15(1)(iii)(b) for “CPR rule 37.3” substitute “CPR rule 37.2”.
+**17.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**10.**[^c-2973b0271765852cbd7e3bf5123fcb54] In rule 19, after paragraph (3) insert—
+**18.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> (4) Money paid to a court office under rules 16(7) or 19(2) and which is remitted to the Accountant General in accordance with rules 16(7) or 19(3) must be accompanied by a notice stating the reason for the payment and its date.
+**19.**[^c-5472ed333988ac5bbb0bcf7289a5b9fd] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**11.**[^c-03482776e631f4c67f12c7e9c5197a45] For rule 25, substitute—
+[^c-5472ed333988ac5bbb0bcf7289a5b9fd]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> **25.** (1) Where—
->
-> - (i) a defendant has paid money into court under a court order or in support of a defence of tender before claim; and
-> - (ii) a Part 36 offer is subsequently accepted without needing the permission of the court,
->
-> any request for payment lodged with the Accountant General by the claimant must include the written consent of the defendant that all, or part, of the money paid into court may be used to satisfy the offer (in whole or in part).
->
-> (2) Where, before the date on which a request for payment is received under paragraph (1), interest has accrued on the money in question, some or all of the accrued interest may be included in the amount used to satisfy the offer, and this rule applies to the interest in the same way as it applies to the money paid into court.
+**May not be in force at this date. Check the source.**
 
-**12.**[^c-188f1d43aa7c37d5d214c6d705a890a2] For rule 28(4) substitute—
-
-> (4) This rule does not apply to transitional funds.
-
-**13.**[^c-aeed75328d00087da928c868280eb70b] For rule 31, substitute the following—
-
-> **31. Treatment of transitional funds**
->
-> (1) Transitional funds must be placed to a basic account 21 days after the effective date of lodgment or the effective date of appropriation and interest accrues on those funds from the date of placement to that account.
->
-> (2) Paragraph (1) does not apply where a request for payment from the claimant is received in the Court Funds Office within the 21 days specified in that paragraph.
->
-> (3) Where the claimant is a person under a disability—
->
-> - (i) paragraph (1) applies unless the court otherwise directs;
-> - (ii) where the court directs that paragraph (1) does not apply, interest accrues on the funds in court from the date they are placed to a basic account; and
-> - (iii) transitional funds placed to a basic account shall, unless the court otherwise directs, remain so placed until the claim is determined or the court approves a settlement, whether or not the claimant has indicated that he wishes to accept the payment or appropriation.
-
-**14.**[^c-6444f73528192cee0fd9da01d71ac546] For rule 32 substitute the following—
-
-> **32. Interest on payment out of money in court**
->
-> (1) No interest accrues on money held in court in relation to a claim after the date on which the claimant serves notice on the Accountant General of acceptance of a Part 36 offer.
->
-> (2) Where—
->
-> - (i) the permission of the court is not required to take money out of court; and
-> - (ii) money lodged or appropriated by the defendant in satisfaction of a claim has been accepted by and paid to the claimant,
->
-> the Accountant General must pay any accrued interest remaining in court in respect of that claim to the defendant.
->
-> (3) Where the permission of the court is required to take money out of court, including where the court determines a claim or approves a settlement on behalf of a person under a disability, any interest which has accrued on the money in court must be dealt with as the court orders.
-
-**15.**[^c-d17cd1111c47e7e88445e5581aa779bd] Omit rule 38(1)(i).
-
-**16.**[^c-02e66b9caf80b2446591bdfcc94906a4] In rule 40(2) for “paragraphs (4) to (10)” substitute “paragraphs (4) to (9)”.
-
-**17.**[^c-dfa439eb1f2acff6e6530bd5db941fc7] Rule 44 is amended as follows—
-
-- (a) in rule 44(1) omit “and rule 45”;
-- (b) In rule 44(2) omit “in accordance with Rule 25”;
-- (c) for rule 44(4)(i) substitute—
-
-  > - (i) funds have been lodged or appropriated by one or more, but not all, of a number of defendants sued jointly or in the alternative, unless—
-  >   - (a) the claimant discontinues the claim against all the other defendants;
-  >   - (b) those defendants consent in writing to the payment; and
-  >   - (c) a copy of the notice of discontinuance and the written consent of each consenting defendant is lodged with the Accountant General.
-- (d) for rule 44(4)(ii) substitute—
-
-  > - (ii) a defence of tender before claim has been pleaded, unless—
-  >   - (a) a Part 36 offer is accepted without needing the permission of the court; and
-  >   - (b) the written consent of the defendant that all, or part, of the money paid into court in support of that defence may be used to satisfy the offer (in whole or in part) is lodged with the Accountant General;
-
-  ; and
-- (e) for rule 44(4)(v) substitute the following—
-
-  > - (v) in respect of transitional funds—
-  >   - (a) the payment into court or appropriation was made less than 21 days prior to the start of the trial; or
-  >   - (b) the claimant has not accepted the payment or appropriation within 21 days of the payment into court or appropriation; or
-  > - (vi) paragraphs 25(1)(i) and (ii) apply, unless the request for payment lodged with the Accountant General by the claimant includes the written consent of the defendant that all, or part, of the money paid into court may be used to satisfy the offer (in whole or in part).
-  >
-  > (5) Rule 44(4)(v) does not apply where—
-  >
-  > - (i) at the time the request for payment is made the claimant certifies to the Accountant General that the parties have agreed liability for costs; or
-  > - (ii) less than 21 days prior to 6th April 2007—
-  >   - (a) the defendant increased a Part 36 payment or appropriation by lodging further funds or by appropriating all or a further part of a sum lodged in court; and
-  >   - (b) the increased payment or appropriation is accepted within 21 days of the effective date of lodgment or appropriation of the further funds.
-
-  .
-
-**18.**[^c-3b0c918108a82430080706af1950e7d8] Omit rule 45.
-
-**19.**[^c-b055e4bb1a40d7b4fa8f0dcc935d04e0] Rule 57 is amended as follows—
-
-- (a) in rule 57(2) omit the words “Subject to paragraph (3),”;
-- (b) in rule 57(2)(i)–
-  - (i) at the beginning of the rule insert “subject to paragraph (3),”; and
-  - (ii) for the word “and” substitute “or”;
-- (c) for rule 57(2)(ii) substitute—
-
-  > - (ii) subject to paragraph (4), the Accountant General is, at any time, satisfied that although all reasonable steps have been taken to trace the person entitled to it and to pay it to him, that person cannot be traced.
-
-  ; and
-- (d) omit rule 57(5).
-
-Falconer of Thoroton, C
-
-5th March 2007
-
-We concur,
-
-Dave Watts
-
-Alan Campbell
-
-Two of the Lords Commissioners of Her Majesty’s Treasury
-
-7th March 2007
-
-EXPLANATORY NOTE
-
-(This note is not part of the Rules)
-
-These Rules amend the Court Funds Rules 1987 as a result of changes to Parts 36 and 37 of the Civil Procedure Rules 1998 contained in the Civil Procedure (Amendment No. 3) Rules 2006 ([S.I. 2006/3435](https://www.legislation.gov.uk/uksi/2006/3435)).
-
-In addition the Court Funds Rules 1987 are amended as follows:
-
-- The opportunity has been taken to remove some definitions which are no longer applicable.
-- References to “minor” are changed to “child” throughout the rules.
-- Rule 10 is revoked, on the basis that it has not been invoked for some years and is now obsolete.
-- Rule 11 is amended, reflecting the fact that the Court Funds Office has no facility to deduct tax at source from monies held in court.
-- Rule 12 is revoked, on the basis that it has not been invoked for some years and is now obsolete.
-- Rule 57(2) is amended so that the Accountant General may treat a fund as unclaimed either if there is a balance on the account which has not been dealt with for 10 years, or if he is otherwise satisfied at any time that following reasonable steps to trace the person entitled to the money, that person cannot be traced.
-
-A full regulatory impact assessment has not been produced for this instrument as no impact on the private or voluntary sectors is foreseen.
+[^c-5472ed333988ac5bbb0bcf7289a5b9fd]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1982 c. 53](https://www.legislation.gov.uk/ukpga/1982/53).
-
-[^c-e6d089b468f0d59e7d14b1e779b5acfa]: Commencement: Rule 1 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-76be85b7146b098a7c7a21c28584ff1a]: Commencement: Rule 2 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^f00002]: Footnote: [S.I. 1987/821](https://www.legislation.gov.uk/uksi/1987/821); relevant amending instruments are [S.I. 1988/817](https://www.legislation.gov.uk/uksi/1988/817), [1991/1227](https://www.legislation.gov.uk/uksi/1991/1227), [1997/177](https://www.legislation.gov.uk/uksi/1997/177), [2000/2918](https://www.legislation.gov.uk/uksi/2000/2918), [2001/703](https://www.legislation.gov.uk/uksi/2001/703), [2003/375](https://www.legislation.gov.uk/uksi/2003/375) and [2003/720](https://www.legislation.gov.uk/uksi/2003/720).
-
-[^c-ba5d35e4d022bd2cf95727b422255d1d]: Commencement: Rule 3 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-618d0c82ae1445fdc302bec51d600033]: Commencement: Rule 4 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-8ac981d0d3a62479f9e92d366e35f69a]: Commencement: Rule 5 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-d42ff6c70e3108f59c31ffb759a7ea39]: Commencement: Rule 6 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-6d0b47fc935c5f7f9f332ff57f1ef461]: Commencement: Rule 7 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-d948df7d716b22827759d3556c1c5680]: Commencement: Rule 8 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-e9c998dbbc2922e05edd606113c80254]: Commencement: Rule 9 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-2973b0271765852cbd7e3bf5123fcb54]: Commencement: Rule 10 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-03482776e631f4c67f12c7e9c5197a45]: Commencement: Rule 11 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-188f1d43aa7c37d5d214c6d705a890a2]: Commencement: Rule 12 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-aeed75328d00087da928c868280eb70b]: Commencement: Rule 13 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-6444f73528192cee0fd9da01d71ac546]: Commencement: Rule 14 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-d17cd1111c47e7e88445e5581aa779bd]: Commencement: Rule 15 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-02e66b9caf80b2446591bdfcc94906a4]: Commencement: Rule 16 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-dfa439eb1f2acff6e6530bd5db941fc7]: Commencement: Rule 17 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-3b0c918108a82430080706af1950e7d8]: Commencement: Rule 18 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
-
-[^c-b055e4bb1a40d7b4fa8f0dcc935d04e0]: Commencement: Rule 19 in force at 6.4.2007, see [rule 1](https://www.legislation.gov.uk/uksi/2007/729/rule/1)
+[^c-5472ed333988ac5bbb0bcf7289a5b9fd]: Textual amendment: Rules revoked (3.10.2011) by [The Court Funds Rules 2011 (S.I. 2011/1734)](https://www.legislation.gov.uk/uksi/2011/1734), [rule 1(1)](https://www.legislation.gov.uk/uksi/2011/1734/rule/1/1), [Sch.](https://www.legislation.gov.uk/uksi/2011/1734/schedule) (with [rule 1(2)](https://www.legislation.gov.uk/uksi/2011/1734/rule/1/2))

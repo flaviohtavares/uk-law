@@ -3,15 +3,15 @@ title: The National Health Service (Pharmaceutical Services) (Remuneration for P
 id: uksi/2007/674
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-05'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/674
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/674/pdfs/uksiem_20070674_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/674/pdfs/uksi_20070674_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/674/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/674/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The National Health Service (Pharmaceutical Services) (Remuneration for Persons providing Pharmaceutical Services) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/674
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 674
 
@@ -42,13 +46,13 @@ Coming into force
 
 The Secretary of State for Health makes the following Regulations in exercise of the powers conferred by sections 164 and 272(8) of the National Health Service Act 2006[^f00001].
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-8d1584704c5a3fee36311a682d7b4451]
 
 (1) These Regulations may be cited as the National Health Service (Pharmaceutical Services) (Remuneration for Persons providing Pharmaceutical Services) (Amendment) Regulations 2007 and shall come into force on 1st April 2007.
 
 (2) These Regulations shall apply in relation to England only.
 
-## 2. Interpretation
+## 2. Interpretation[^c-a1614d0ff4005820ad0e2349a634cc41]
 
 In these Regulations—
 
@@ -58,7 +62,7 @@ In these Regulations—
 - “the Prescribed Functions Regulations” means the National Health Service (Payments by Local Authorities to NHS Bodies) (Prescribed Functions) Regulations 2000[^f00005]; and
 - “the principal Regulations” means the National Health Service (Pharmaceutical Services) Regulations 2005[^f00006].
 
-## 3. Amendment of regulation 2 of the principal Regulations
+## 3. Amendment of regulation 2 of the principal Regulations[^c-5b675b6307afeba0d2c2c972c92fc37f]
 
 In regulation 2 (interpretation) of the principal Regulations, in paragraph (1), in the appropriate alphabetical position, insert—
 
@@ -66,7 +70,7 @@ In regulation 2 (interpretation) of the principal Regulations, in paragraph (1),
 
 .
 
-## 4. Substitution of regulation 56 of the principal Regulations
+## 4. Substitution of regulation 56 of the principal Regulations[^c-422ea1d3c2efa8169b7b69a13f8a889f]
 
 For regulation 56 (standards of, and payments for, drugs and appliances) of the principal Regulations substitute—
 
@@ -98,19 +102,19 @@ For regulation 56 (standards of, and payments for, drugs and appliances) of the 
 
 .
 
-## 5. Amendment of regulation 57 of the principal Regulations
+## 5. Amendment of regulation 57 of the principal Regulations[^c-edfd054f5684032419a4e54a6f6d27ac]
 
 In regulation 57(1) (claims and overpayments) of the principal Regulations, for the words “by virtue of regulation 56(2)” substitute “as a consequence of regulation 56(h)”.
 
-## 6. Amendment of regulation 70 of the principal Regulations
+## 6. Amendment of regulation 70 of the principal Regulations[^c-043c14e40b4a03c13eae4056501e7e69]
 
 In regulation 70(1)(f)(publication of particulars) of the principal Regulations, for the words “by virtue of regulation 56(2)” substitute “as a consequence of regulation 56(h)”.
 
-## 7. Amendment of paragraph 23 of Schedule 1 to the principal Regulations
+## 7. Amendment of paragraph 23 of Schedule 1 to the principal Regulations[^c-b9e0dec6b197880ff381abbadd4c1a90]
 
 In paragraph 23(4) (matters to be considered when issuing directions in respect of pharmacy opening hours) of Schedule 1 to the principal Regulations, for the words “under the Drug Tariff” substitute “in accordance with a determination made as a consequence of regulation 56(h)”.
 
-## 8. Amendment of the Local Pharmaceutical Service Regulations
+## 8. Amendment of the Local Pharmaceutical Service Regulations[^c-e286d2e4a87f450fda4380828fefc5bd]
 
 In regulation 2(1) (interpretation) of the Local Pharmaceutical Services Regulations, for the definition of “Drug Tariff” substitute—
 
@@ -118,7 +122,7 @@ In regulation 2(1) (interpretation) of the Local Pharmaceutical Services Regulat
 
 .
 
-## 9. Amendment of the Indicative Amounts Regulations
+## 9. Amendment of the Indicative Amounts Regulations[^c-964b344c1ae1c075cdcea61054784178]
 
 In regulation 1(2) (interpretation) of the Indicative Amounts Regulations, for the definition of “Drug Tariff” substitute—
 
@@ -126,7 +130,7 @@ In regulation 1(2) (interpretation) of the Indicative Amounts Regulations, for t
 
 .
 
-## 10. Amendment of the Prescribed Functions Regulations
+## 10. Amendment of the Prescribed Functions Regulations[^c-c60fc3eb8ad13f43324a0e51c5dc0e14]
 
 In regulation 2(2) (prescribed functions of relevant NHS bodies) of the Prescribed Functions Regulations, for sub-paragraph (d) substitute—
 
@@ -134,7 +138,7 @@ In regulation 2(2) (prescribed functions of relevant NHS bodies) of the Prescrib
 
 .
 
-## 11. Amendment of the Charges for Drugs and Appliances Regulations
+## 11. Amendment of the Charges for Drugs and Appliances Regulations[^c-915198414c3dd99e84720b24a0952e4a]
 
 In regulation 2(1) (interpretation) of the Charges for Drugs and Appliances Regulations, for the definition of “Drug Tariff” substitute—
 
@@ -168,6 +172,10 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2006 c.41](https://www.legislation.gov.uk/ukpga/2006/41).
 
+[^c-8d1584704c5a3fee36311a682d7b4451]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-a1614d0ff4005820ad0e2349a634cc41]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2000/620](https://www.legislation.gov.uk/uksi/2000/620); the relevant amending instruments are [S.I. 2003/699](https://www.legislation.gov.uk/uksi/2003/699) and [2005/641](https://www.legislation.gov.uk/uksi/2005/641).
 
 [^f00003]: Footnote: [S.I. 1997/980](https://www.legislation.gov.uk/uksi/1997/980); the relevant amending instrument is [S.I. 2005/641](https://www.legislation.gov.uk/uksi/2005/641).
@@ -177,3 +185,21 @@ A full regulatory impact assessment has not been produced for this instrument as
 [^f00005]: Footnote: [S.I. 2000/618](https://www.legislation.gov.uk/uksi/2000/618); the relevant amending instrument is [S.I. 2005/641](https://www.legislation.gov.uk/uksi/2005/641).
 
 [^f00006]: Footnote: [S.I. 2005/641](https://www.legislation.gov.uk/uksi/2005/641); amended by [S.I. 2005/1015](https://www.legislation.gov.uk/uksi/2005/1015), [1501](https://www.legislation.gov.uk/uksi/2005/1501), [3315](https://www.legislation.gov.uk/uksi/2005/3315), [3491](https://www.legislation.gov.uk/uksi/2005/3491) and [2006/552](https://www.legislation.gov.uk/uksi/2006/552), [913](https://www.legislation.gov.uk/uksi/2006/913), [1501](https://www.legislation.gov.uk/uksi/2006/1501) and [3373](https://www.legislation.gov.uk/uksi/2006/3373).
+
+[^c-5b675b6307afeba0d2c2c972c92fc37f]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-422ea1d3c2efa8169b7b69a13f8a889f]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-edfd054f5684032419a4e54a6f6d27ac]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-043c14e40b4a03c13eae4056501e7e69]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-b9e0dec6b197880ff381abbadd4c1a90]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-e286d2e4a87f450fda4380828fefc5bd]: Commencement: Reg. 8 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-964b344c1ae1c075cdcea61054784178]: Commencement: Reg. 9 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-c60fc3eb8ad13f43324a0e51c5dc0e14]: Commencement: Reg. 10 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)
+
+[^c-915198414c3dd99e84720b24a0952e4a]: Commencement: Reg. 11 in force at 1.4.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/674/regulation/1/1)

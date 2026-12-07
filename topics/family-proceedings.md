@@ -12,7 +12,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-215 in force.
+214 in force.
 
 **2026**
 
@@ -206,7 +206,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Family Proceedings Fees (Amendment No.2) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/453-the-family-proceedings-fees-amendment-no-2-order-northern-ireland-2007.md) *(as originally made)*
 - [The Family Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2175-the-family-proceedings-fees-amendment-no-2-order-2007.md) *(changes pending)*
 - [The Family Proceedings Fees (Amendment) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/381-the-family-proceedings-fees-amendment-order-northern-ireland-2007.md) *(as originally made)*
-- [The Family Proceedings Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/0500-0999/682-the-family-proceedings-fees-amendment-order-2007.md) *(changes pending)*
 
 **2006**
 
