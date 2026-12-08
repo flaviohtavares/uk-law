@@ -3,15 +3,15 @@ title: The Bluetongue (Wales) Order 2007
 id: wsi/2007/3150
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-02'
-text_date: null
-extent: null
+text_date: '2007-11-02'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3150
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3150/pdfs/wsi_20073150_en.pdf
 - http://www.legislation.gov.uk/wsi/2007/3150/pdfs/wsi_20073150_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3150/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3150/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Bluetongue (Wales) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-02. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3150
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3150 (W.267)
 
@@ -44,11 +48,11 @@ The Welsh Ministers make the following Order in exercise of the powers conferred
 
 ## PART 1 — Introduction
 
-### 1. Title, application and commencement
+### 1. Title, application and commencement[^c-51b2567c7017ff3502686f61969a0412]
 
 The title of this Order is the Bluetongue (Wales) Order 2007; it applies in relation to Wales and comes into force at 6.00 pm on 2 November 2007.
 
-### 2. Interpretation
+### 2. Interpretation[^c-e68860a9045fd4085c8fc3c2249c0d14]
 
 (1) In this Order—
 
@@ -58,11 +62,11 @@ The title of this Order is the Bluetongue (Wales) Order 2007; it applies in rela
 
 (2) Any authorisation, licence, notice or direction under this Order must be in writing, may be subject to conditions and may be amended, suspended or revoked by notice in writing at any time.
 
-### 3. Extension of the definition of “disease”
+### 3. Extension of the definition of “disease”[^c-3f9650ab9c92962e58ef2bc46a6e52c3]
 
 The definition of “disease” in section 88(1) of the Animal Health Act 1981 is extended to include bluetongue.
 
-### 4. Exemptions
+### 4. Exemptions[^c-19bb04f2dcf8b9b18a7b59497b5813f2]
 
 (1) This Order does not apply to bluetongue virus possessed under a licence issued under the Specified Animal Pathogens Order 1998[^f00005].
 
@@ -70,7 +74,7 @@ The definition of “disease” in section 88(1) of the Animal Health Act 1981 i
 
 ## PART 2 — Suspected and confirmed bluetongue
 
-### 5. Initial requirements where bluetongue is known or suspected
+### 5. Initial requirements where bluetongue is known or suspected[^c-1700c30b760ab4268e41b5690ba37ff8]
 
 (1) The owner or keeper of any animal or carcase, or any person who examines or inspects any animal or carcase, who knows or suspects that the animal or carcase is infected with bluetongue, must—
 
@@ -81,7 +85,7 @@ The definition of “disease” in section 88(1) of the Animal Health Act 1981 i
 
 (3) In this article “Divisional Veterinary Manager” means the veterinary inspector authorised by the Welsh Ministers to receive information about animals or carcases diseased or suspected of being diseased for the area in which such animals or carcases are situated.
 
-### 6. Suspected or infected premises
+### 6. Suspected or infected premises[^c-714e1eb1652f16a498471f83f75c3283]
 
 (1) An inspector who knows or suspects that the bluetongue virus exists on any premises must immediately serve a notice on the occupier or on the keeper of any animals on those premises requiring that—
 
@@ -98,7 +102,7 @@ The definition of “disease” in section 88(1) of the Animal Health Act 1981 i
 
 (3) The person making the inventory must keep it for at least two years.
 
-### 7. Powers of veterinary inspectors and officers
+### 7. Powers of veterinary inspectors and officers[^c-8758d6d118296c74610e43efd2bc5413]
 
 If a notice has been served under the previous article, a veterinary inspector (and, other than in the case of examination of an animal, an inspector or an officer of the Welsh Ministers acting under the direction of a veterinary inspector) upon entering the premises may—
 
@@ -113,7 +117,7 @@ If a notice has been served under the previous article, a veterinary inspector (
 - (i) require the cleansing and disinfection of any part of the premises or of any person, animal or thing on the premises; or
 - (j) require the occupier, any veterinary surgeon who has attended any animal on the premises or any other person who has been in charge of or in contact with any such animal to give details of any other animal or other premises with which any such animal may have come into contact.
 
-### 8. Temporary control zones
+### 8. Temporary control zones[^c-a70db6846e748fa064e3bad541e805af]
 
 (1) Following the service of a notice under article 6, the Welsh Ministers may declare a temporary control zone.
 
@@ -125,7 +129,7 @@ If a notice has been served under the previous article, a veterinary inspector (
 
 (5) Premises partly inside and partly outside a temporary control zone are treated as being wholly inside that zone.
 
-### 9. Measures on confirmation of the bluetongue virus
+### 9. Measures on confirmation of the bluetongue virus[^c-b3e7036adee47b81a3b5a999a9b44bc3]
 
 (1) If the Chief Veterinary Officer confirms that the bluetongue virus is circulating in Wales, the Welsh Ministers, on being satisfied on epidemiological, geographical, ecological or meteorological grounds that this is appropriate for disease control purposes, must declare an area to be a control zone.
 
@@ -135,7 +139,7 @@ If a notice has been served under the previous article, a veterinary inspector (
 
 (4) Premises which are only partly inside a control zone are treated as being wholly within that control zone.
 
-### 10. Restrictions in protection and surveillance zones
+### 10. Restrictions in protection and surveillance zones[^c-af14ff84102ed86dcbe4c740399f847c]
 
 (1) If the Chief Veterinary Officer confirms that the bluetongue virus is circulating in Wales the Welsh Ministers—
 
@@ -155,7 +159,7 @@ If a notice has been served under the previous article, a veterinary inspector (
 - (a) premises (except premises which are partly inside a control zone) which are partly inside a protection zone are treated as being wholly within the protection zone, and
 - (b) premises (except premises which are partly inside a surveillance zone) which are partly inside a surveillance zone are treated as being wholly within the surveillance zone.
 
-### 11. Powers of inspectors and officers in control or restricted zones
+### 11. Powers of inspectors and officers in control or restricted zones[^c-20bc1cd60e1e5861ab4ca4ac46f427dd]
 
 (1) In a control or restricted zone, veterinary inspectors, officers authorised by the Welsh Ministers and inspectors have the powers they have in article 7.
 
@@ -168,25 +172,25 @@ If a notice has been served under the previous article, a veterinary inspector (
 
 (3) In this article “sentinel animal” means an animal that does not have antibodies to the bluetongue virus when first introduced or retained at the premises, and is used for surveillance for the bluetongue virus.
 
-### 12. Slaughter of animals
+### 12. Slaughter of animals[^c-404c91676a665367ecfd94c1bd101eaa]
 
 (1) The Welsh Ministers may designate slaughterhouses for the purposes of slaughtering animals transported out of a restricted zone.
 
 (2) If an animal is transported from a restricted zone to a slaughterhouse outside the restricted zone in accordance with a licence, the occupier of the slaughterhouse must slaughter the animal within 24 hours of arrival.
 
-### 13. Subsequent movement of animals
+### 13. Subsequent movement of animals[^c-423ebba3ae5b04892cd049e557a7ed95]
 
 If an animal, semen, ovum or embryo that has been in a restricted zone is moved on to premises outside the restricted zone, an inspector may serve a notice on the occupier of those premises, and on the occupier of any premises to which the animal is subsequently moved, prohibiting the movement of that animal from those premises except under the authority of a licence issued by an inspector.
 
-### 14. Bluetongue outside Wales
+### 14. Bluetongue outside Wales[^c-74816618d97ed018ab35f4310532dd87]
 
 If bluetongue is confirmed outside Wales, the Welsh Ministers may declare a control zone or restricted zone in Wales if this is appropriate for disease control purposes.
 
-### 15. Slaughter of animals
+### 15. Slaughter of animals[^c-f80dcfb5512aa70c4019ce39635f9cc2]
 
 Section 32 of the Animal Health Act 1981 (which relates to slaughter and compensation) applies to bluetongue.
 
-### 16. Declarations of zones
+### 16. Declarations of zones[^c-9449c5189c42fdc8b1a3770ac0c7893e]
 
 Declarations of zones—
 
@@ -197,19 +201,19 @@ Declarations of zones—
 
 ## PART 3 — Miscellaneous
 
-### 17. Surveillance
+### 17. Surveillance[^c-755f9698ca299ccb078b87671ffef3df]
 
 An officer of the Welsh Ministers may enter any premises on which animals are kept (whether or not in a control zone or restricted zone) for the purposes of monitoring or surveillance for the bluetongue virus or antibodies to the bluetongue virus.
 
-### 18. Vaccination against bluetongue
+### 18. Vaccination against bluetongue[^c-586723142d83abee431cbaefedbc2912]
 
 No person may vaccinate an animal against bluetongue unless authorised by the Welsh Ministers.
 
-### 19. Powers of inspectors in case of default
+### 19. Powers of inspectors in case of default[^c-dbbafbdfcb816e82ec8261d403e84610]
 
 A notice served under this Order must be complied with at the expense of the person on whom it is served, and if it is not complied with an inspector may arrange for it to be complied with at the expense of that person.
 
-### 20. General powers of inspectors
+### 20. General powers of inspectors[^c-f70391a44957ba69ec7ecbf98fe947c6]
 
 An inspector or officer of the Welsh Ministers who enters premises under this Order may take with him or her—
 
@@ -217,14 +221,14 @@ An inspector or officer of the Welsh Ministers who enters premises under this Or
 - (b) any equipment; and
 - (c) such other person as is appropriate.
 
-### 21. Damage
+### 21. Damage[^c-8283829f94f5d0fb1bbcc61927fa0390]
 
 No person may—
 
 - (a) damage, interfere with or remove any traps set for midges under this Order; or
 - (b) deface, obliterate or remove any mark made by any person under this Order.
 
-### 22. Licences
+### 22. Licences[^c-a8bff9c0d5c09800a95dddf265263961]
 
 (1) A person moving anything under the authority of a specific licence granted under this Order must—
 
@@ -242,17 +246,17 @@ No person may—
   - (vi) the address of the premises of destination;
 - (b) on demand by a veterinary inspector or other officer of the Welsh Ministers or by an inspector, produce the consignment note and allow a copy or extract to be taken.
 
-### 23. Licences granted outside Wales
+### 23. Licences granted outside Wales[^c-f4ed4efe282fc20f173cecf0473be405]
 
 Licences granted in England or Scotland for activities which could be licensed in Wales under this Order have effect in Wales as if they were licences granted under this Order.
 
-### 24. Provision of assistance
+### 24. Provision of assistance[^c-4162b5dfb364740ad20ee6a308b98a61]
 
 (1) Any person required to give reasonable assistance or information to a person acting under this Order must, unless he or she has reasonable cause, do so without delay.
 
 (2) No person must provide information which he or she knows to be false or misleading to a person acting under this Order.
 
-### 25. Offences by bodies corporate
+### 25. Offences by bodies corporate[^c-dc0610a2d262dceb87547f06c5a604f3]
 
 (1) Where a body corporate is guilty of an offence under this Order, and that offence is proved to have been committed with the consent or connivance of, or to have been attributable to any neglect on the part of—
 
@@ -263,13 +267,13 @@ that person is guilty of the offence as well as the body corporate.
 
 (2) For the purposes of this article, “director”, in relation to a body corporate whose affairs are managed by its members, means a member of the body corporate.
 
-### 26. Enforcement
+### 26. Enforcement[^c-b9668e4e9f5c20b141573063b6311fc8]
 
 (1) This Order is enforced by the local authority.
 
 (2) The Welsh Ministers may direct, in relation to cases of a particular description or to particular cases, that they will enforce this Order instead.
 
-### 27. Revocations
+### 27. Revocations[^c-c8113daa565a7f9f1ed5c6ebfd7b1459]
 
 The following are revoked—
 
@@ -312,9 +316,63 @@ A regulatory impact assessment has not been prepared for this Order.
 
 [^f00004]: Footnote: [1981 c. 22](https://www.legislation.gov.uk/ukpga/1981/22). Functions under the Act were transferred to the National Assembly for Wales by [S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672) and [S.I. 2004/3044](https://www.legislation.gov.uk/uksi/2004/3044). By virtue of paragraph 30 of Schedule 11 to the Government of Wales Act 2006, these functions are now exercisable by the Welsh Ministers.
 
+[^c-51b2567c7017ff3502686f61969a0412]: Commencement: Art. 1 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-e68860a9045fd4085c8fc3c2249c0d14]: Commencement: Art. 2 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-3f9650ab9c92962e58ef2bc46a6e52c3]: Commencement: Art. 3 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-19bb04f2dcf8b9b18a7b59497b5813f2]: Commencement: Art. 4 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
 [^f00005]: Footnote: [S. I. 1998/463](https://www.legislation.gov.uk/uksi/1998/463).
 
 [^f00006]: Footnote: [S. I. 2006/1536 (W.153)](https://www.legislation.gov.uk/wsi/2006/1536).
+
+[^c-1700c30b760ab4268e41b5690ba37ff8]: Commencement: Art. 5 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-714e1eb1652f16a498471f83f75c3283]: Commencement: Art. 6 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-8758d6d118296c74610e43efd2bc5413]: Commencement: Art. 7 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-a70db6846e748fa064e3bad541e805af]: Commencement: Art. 8 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-b3e7036adee47b81a3b5a999a9b44bc3]: Commencement: Art. 9 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-af14ff84102ed86dcbe4c740399f847c]: Commencement: Art. 10 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-20bc1cd60e1e5861ab4ca4ac46f427dd]: Commencement: Art. 11 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-404c91676a665367ecfd94c1bd101eaa]: Commencement: Art. 12 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-423ebba3ae5b04892cd049e557a7ed95]: Commencement: Art. 13 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-74816618d97ed018ab35f4310532dd87]: Commencement: Art. 14 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-f80dcfb5512aa70c4019ce39635f9cc2]: Commencement: Art. 15 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-9449c5189c42fdc8b1a3770ac0c7893e]: Commencement: Art. 16 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-755f9698ca299ccb078b87671ffef3df]: Commencement: Art. 17 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-586723142d83abee431cbaefedbc2912]: Commencement: Art. 18 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-dbbafbdfcb816e82ec8261d403e84610]: Commencement: Art. 19 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-f70391a44957ba69ec7ecbf98fe947c6]: Commencement: Art. 20 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-8283829f94f5d0fb1bbcc61927fa0390]: Commencement: Art. 21 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-a8bff9c0d5c09800a95dddf265263961]: Commencement: Art. 22 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-f4ed4efe282fc20f173cecf0473be405]: Commencement: Art. 23 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-4162b5dfb364740ad20ee6a308b98a61]: Commencement: Art. 24 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-dc0610a2d262dceb87547f06c5a604f3]: Commencement: Art. 25 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-b9668e4e9f5c20b141573063b6311fc8]: Commencement: Art. 26 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
+
+[^c-c8113daa565a7f9f1ed5c6ebfd7b1459]: Commencement: Art. 27 in force at made date at 6.00 pm, see [art. 1](https://www.legislation.gov.uk/wsi/2007/3150/article/1)
 
 [^f00007]: Footnote: [S. I. 2003/326 (W.47)](https://www.legislation.gov.uk/wsi/2003/326).
 

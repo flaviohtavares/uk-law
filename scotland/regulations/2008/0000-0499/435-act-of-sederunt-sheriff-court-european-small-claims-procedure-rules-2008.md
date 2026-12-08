@@ -3,14 +3,14 @@ title: Act of Sederunt (Sheriff Court European Small Claims Procedure Rules) 200
 id: ssi/2008/435
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-12-19'
-text_date: null
-extent: null
+text_date: '2009-01-12'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/435
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/435/pdfs/ssi_20080435_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/435/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/435/data.pdf
 pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # Act of Sederunt (Sheriff Court European Small Claims Procedure Rules) 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2009-01-12. See https://www.legislation.gov.uk/changes/affected/ssi/2008/435
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 435
 
@@ -37,7 +41,7 @@ Coming into force
 
 The Lords of Council and Session, under and by virtue of the powers conferred by section 32 of the Sheriff Courts (Scotland) Act 1971[^f00001], and of all other powers enabling them in that behalf, having approved draft rules submitted to them by the Sheriff Court Rules Council in accordance with section 34 of that Act, do hereby enact and declare:
 
-## 1. Citation and commencement, etc
+## 1. Citation and commencement, etc[^c-e183ad7786095909efe3b5ce615e8f55]
 
 (1) This Act of Sederunt–
 
@@ -46,7 +50,7 @@ The Lords of Council and Session, under and by virtue of the powers conferred by
 
 (2) This Act of Sederunt is to be inserted in the Books of Sederunt.
 
-## 2. Interpretation
+## 2. Interpretation[^c-295afb74bbd71eb2ed35c4ae52513517]
 
 (1) In this Act of Sederunt–
 
@@ -61,7 +65,7 @@ The Lords of Council and Session, under and by virtue of the powers conferred by
 
 (4) A reference in this Act of Sederunt to a numbered Article is a reference to the Article of the Regulation so numbered.
 
-## 3. Communication by the court
+## 3. Communication by the court[^c-a6a6ef0542e37ec2aa0d3a3427b24270]
 
 (1) This rule applies where–
 
@@ -77,7 +81,7 @@ The Lords of Council and Session, under and by virtue of the powers conferred by
 
 (4) The sheriff clerk must complete a certificate of posting to which must be attached the relevant postal receipt.
 
-## 4. Transfer to domestic procedure
+## 4. Transfer to domestic procedure[^c-3ceabd3a227b5b4de040c286196d64fb]
 
 (1) This rule applies where, under paragraph 3 of Article 4 (commencement of the procedure) it is determined that a claim presented under the procedure established by the Regulation is outside the scope of the Regulation.
 
@@ -92,7 +96,7 @@ The Lords of Council and Session, under and by virtue of the powers conferred by
 
 (5) The sheriff clerk must, within 21 days of the making of the order, send to the claimant a notice in Form 2.
 
-## 5. Ancillary applications
+## 5. Ancillary applications[^c-1c8b4caf9d91276b79954938e59e5d8f]
 
 (1) An application under paragraph 1 of Article 18 (review of judgment) is to be in Form 3.
 
@@ -112,31 +116,31 @@ Edinburgh
 
 ## SCHEDULE
 
-### FORM 1 — Form of notice that claim presented under European Small Claims Procedure outside scope of Regulation
+### FORM 1 — Form of notice that claim presented under European Small Claims Procedure outside scope of Regulation[^c-1b89c3bfebdbfa7681e0b9d9cd40feea]
 
 Rule 4(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/435/images/ssi_20080435_en_001)
 
-### FORM 2 — Form of notice that claim presented under European Small Claims Procedure transferred to domestic procedure
+### FORM 2 — Form of notice that claim presented under European Small Claims Procedure transferred to domestic procedure[^c-45ff343acc7c1874f79372f4079b5490]
 
 Rule 4(5)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/435/images/ssi_20080435_en_002)
 
-### FORM 3 — Form of application for review of a judgement given in the European Small Claims Procedure under Article 18(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007
+### FORM 3 — Form of application for review of a judgement given in the European Small Claims Procedure under Article 18(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007[^c-34c96de0659cfba282659bb3c5185f6a]
 
 Rule 5(1)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/435/images/ssi_20080435_en_003)
 
-### FORM 4 — Form of application for refusal of enforcement of a judgement given in the European Small Claims Procedure under Article 22(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007
+### FORM 4 — Form of application for refusal of enforcement of a judgement given in the European Small Claims Procedure under Article 22(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007[^c-7d6529b63b6f6a8b38d06aa5f3495b9e]
 
 Rule 5(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/435/images/ssi_20080435_en_004)
 
-### FORM 5 — Form of application for stay or limitation of enforcement of a judgement given in the European Small Claims Procedure under Article 23(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007
+### FORM 5 — Form of application for stay or limitation of enforcement of a judgement given in the European Small Claims Procedure under Article 23(1) of Regulation [(EC) No 861/2007](https://www.legislation.gov.uk/european/regulation/2007/0861) of 11th July 2007[^c-fa8e0c79d4cb12e2de9ee99d50d982e5]
 
 Rule 5(3)
 
@@ -154,6 +158,10 @@ Regulation (EC) No.861/2007 of the European Parliament and the Council of 11th J
 
 [^f00001]: Footnote: [1971 c. 58](https://www.legislation.gov.uk/ukpga/1971/58). Section 32 was amended by the Law Reform (Miscellaneous Provisions) (Scotland) Act [1985 (c. 73)](https://www.legislation.gov.uk/ukpga/1985/73), Schedule 2, paragraph 12, the Civil Evidence (Scotland) Act [1988 (c. 32)](https://www.legislation.gov.uk/ukpga/1988/32), section 2(4), the Children (Scotland) Act [1995 (c. 36)](https://www.legislation.gov.uk/ukpga/1995/36), Schedule 4, paragraph 18(2), the [Adults with Incapacity (Scotland) Act 2000 (asp 4)](https://www.legislation.gov.uk/asp/2000/4), schedule 5, paragraph 13, the [Debt Arrangement and Attachment (Scotland) Act 2002 (asp 17)](https://www.legislation.gov.uk/asp/2002/17), section 43 and the [Bankruptcy and Diligence etc. (Scotland) Act 2007 (asp 3)](https://www.legislation.gov.uk/asp/2007/3), section 33 and was extended by the Child Support Act [1991 (c. 48)](https://www.legislation.gov.uk/ukpga/1991/48), sections 39(2) and 49 and the [Vulnerable Witnesses (Scotland) Act 2004 (asp 3)](https://www.legislation.gov.uk/asp/2004/3), section 14(2).
 
+[^c-e183ad7786095909efe3b5ce615e8f55]: Commencement: Rule 1 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-295afb74bbd71eb2ed35c4ae52513517]: Commencement: Rule 2 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
 [^f00002]: Footnote: O.J. No. L 199, 31.07.07, p.1.
 
 [^f00003]: Footnote: [1907 c. 51](https://www.legislation.gov.uk/ukpga/1907/51). Schedule 1 was substituted by [S.I. 1993/1956](https://www.legislation.gov.uk/uksi/1993/1956) and amended by [S.I. 1996/2167](https://www.legislation.gov.uk/uksi/1996/2167) and [2445](https://www.legislation.gov.uk/uksi/1996/2445) and [S.S.I. 2000/239](https://www.legislation.gov.uk/ssi/2000/239) and [408](https://www.legislation.gov.uk/ssi/2000/408), [2001/8](https://www.legislation.gov.uk/ssi/2001/8) and [144](https://www.legislation.gov.uk/ssi/2001/144), [2002/7](https://www.legislation.gov.uk/ssi/2002/7), [128](https://www.legislation.gov.uk/ssi/2002/128) and [560](https://www.legislation.gov.uk/ssi/2002/560), [2003/25](https://www.legislation.gov.uk/ssi/2003/25) and [26](https://www.legislation.gov.uk/ssi/2003/26), [2004/197](https://www.legislation.gov.uk/ssi/2004/197) and [350](https://www.legislation.gov.uk/ssi/2004/350), [2005/20](https://www.legislation.gov.uk/ssi/2005/20), [189](https://www.legislation.gov.uk/ssi/2005/189), [638](https://www.legislation.gov.uk/ssi/2005/638) and [648](https://www.legislation.gov.uk/ssi/2005/648), [2006/198](https://www.legislation.gov.uk/ssi/2006/198), [207](https://www.legislation.gov.uk/ssi/2006/207), [293](https://www.legislation.gov.uk/ssi/2006/293), [410](https://www.legislation.gov.uk/ssi/2006/410) and [509](https://www.legislation.gov.uk/ssi/2006/509), [2007/6](https://www.legislation.gov.uk/ssi/2007/6), [339](https://www.legislation.gov.uk/ssi/2007/339), [440](https://www.legislation.gov.uk/ssi/2007/440) and [463](https://www.legislation.gov.uk/ssi/2007/463) and [2008/121](https://www.legislation.gov.uk/ssi/2008/121), [223](https://www.legislation.gov.uk/ssi/2008/223) and [365](https://www.legislation.gov.uk/ssi/2008/365).
@@ -161,3 +169,19 @@ Regulation (EC) No.861/2007 of the European Parliament and the Council of 11th J
 [^f00004]: Footnote: [S.S.I. 2002/132](https://www.legislation.gov.uk/ssi/2002/132), amended by S.S.I, [2003/26](https://www.legislation.gov.uk/ssi/2003/26), [2004/197](https://www.legislation.gov.uk/ssi/2004/197), [2005/648](https://www.legislation.gov.uk/ssi/2005/648), [2006/509](https://www.legislation.gov.uk/ssi/2006/509), [2007/6](https://www.legislation.gov.uk/ssi/2007/6), [339](https://www.legislation.gov.uk/ssi/2007/339), [440](https://www.legislation.gov.uk/ssi/2007/440) and [463](https://www.legislation.gov.uk/ssi/2007/463) and [2008/121](https://www.legislation.gov.uk/ssi/2008/121), [223](https://www.legislation.gov.uk/ssi/2008/223) and [365](https://www.legislation.gov.uk/ssi/2008/365).
 
 [^f00005]: Footnote: [S.S.I. 2002/133](https://www.legislation.gov.uk/ssi/2002/133), amended by S.S.I, [2003/26](https://www.legislation.gov.uk/ssi/2003/26), [2004/197](https://www.legislation.gov.uk/ssi/2004/197), [2005/648](https://www.legislation.gov.uk/ssi/2005/648), [2006/509](https://www.legislation.gov.uk/ssi/2006/509), [2007/6](https://www.legislation.gov.uk/ssi/2007/6), [339](https://www.legislation.gov.uk/ssi/2007/339), [440](https://www.legislation.gov.uk/ssi/2007/440) and [463](https://www.legislation.gov.uk/ssi/2007/463) and [2008/121](https://www.legislation.gov.uk/ssi/2008/121), [223](https://www.legislation.gov.uk/ssi/2008/223) and [365](https://www.legislation.gov.uk/ssi/2008/365).
+
+[^c-a6a6ef0542e37ec2aa0d3a3427b24270]: Commencement: Rule 3 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-3ceabd3a227b5b4de040c286196d64fb]: Commencement: Rule 4 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-1c8b4caf9d91276b79954938e59e5d8f]: Commencement: Rule 5 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-1b89c3bfebdbfa7681e0b9d9cd40feea]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2008/435/schedule) Form 1 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-45ff343acc7c1874f79372f4079b5490]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2008/435/schedule) Form 2 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-34c96de0659cfba282659bb3c5185f6a]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2008/435/schedule) Form 3 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-7d6529b63b6f6a8b38d06aa5f3495b9e]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2008/435/schedule) Form 4 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)
+
+[^c-fa8e0c79d4cb12e2de9ee99d50d982e5]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2008/435/schedule) Form 5 in force at 12.1.2009, see [rule 1(1)(b)](https://www.legislation.gov.uk/ssi/2008/435/rule/1/1/b)

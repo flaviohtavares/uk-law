@@ -5,7 +5,7 @@ type: WelshParliamentAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2023-06-14'
-text_date: '2026-11-20'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/asc/2023/3
 pdf_urls:
@@ -24,7 +24,7 @@ summary: ''
 
 # Historic Environment (Wales) Act 2023
 
-> **Warning: changes not yet applied to this text (29).** Text as at 2026-11-20. See https://www.legislation.gov.uk/changes/affected/asc/2023/3
+> **Warning: changes not yet applied to this text (29).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asc/2023/3
 >
 > Extent: England, Wales.
 

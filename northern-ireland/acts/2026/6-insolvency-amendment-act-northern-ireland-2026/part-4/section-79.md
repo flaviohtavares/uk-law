@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 79
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '79'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/79
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 79
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 79. Release of trustee[^c-2d1d76dd1afa0cbe2c17431366dfdc97]
+## 79. Release of trustee[^c-2d1d76dd1afa0cbe2c17431366dfdc97][^c-85bc4e04180f6a55efe4e12d5cab0d60]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) Article 272 (release of trustee) is amended as follows.
 
@@ -55,3 +53,5 @@ summary: ''
 ## Annotations
 
 [^c-2d1d76dd1afa0cbe2c17431366dfdc97]: Commencement: S. 79 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-85bc4e04180f6a55efe4e12d5cab0d60]: Commencement: [S. 79](https://www.legislation.gov.uk/nia/2026/6/section/79) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z2)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z2) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

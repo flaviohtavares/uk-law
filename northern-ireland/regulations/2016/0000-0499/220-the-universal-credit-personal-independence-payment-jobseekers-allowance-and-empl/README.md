@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2016-05-04'
-text_date: '2026-04-30'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2016/220
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations (Northern Ireland) 2016
 
-> Text as at 2026-04-30.
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 

@@ -3,7 +3,7 @@ title: Legislation (Wales) Act 2019, SCHEDULE 1
 act: Legislation (Wales) Act 2019
 section: schedule-1
 status: revised
-text_date: '2026-01-01'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/anaw/2019/4/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Legislation (Wales) Act 2019, SCHEDULE 1
 
-> Text as at 2026-01-01.
+> Text as at 2026-12-01.
 >
 > Extent: England, Wales.
 
@@ -54,6 +54,7 @@ TABLE
 <tr><td>family court (<em>llys teulu</em>)</td><td>“<strong>family court</strong>” means the family court in England and Wales, established by section 31A of the Matrimonial and Family Proceedings Act 1984 (c. 42)</td></tr>
 <tr><td>financial year (<em>blwyddyn ariannol</em>)</td><td>“<strong>financial year</strong>” means a year ending with 31 March</td></tr>
 <tr><td>First Minister (<em>Prif Weinidog</em>)</td><td>“<strong>First Minister</strong>” means the First Minister for Wales, appointed under section 46(1) of the Government of Wales Act 2006 (c. 32) (and see section 45(2) of that Act, which provides that references to the Welsh Ministers include the First Minister)</td></tr>
+<tr><td>general limit in a magistrates’ court (<em>terfyn cyffredinol mewn llys ynadon</em>)</td><td>“<strong>general limit in a magistrates’ court</strong>”, in relation to a term of imprisonment in respect of an offence triable either way under the law of England and Wales, means the limit laid down in respect of the offence by section 224(1) of the Sentencing Code (as it has effect from time to time).</td></tr>
 <tr><td>Her Majesty's Revenue and Customs (<em>Cyllid a Thollau Ei Mawrhydi</em>)</td><td>“<strong>Her Majesty's Revenue and Customs</strong>” has the meaning given by section 4 of the Commissioners for Revenue and Customs Act 2005 (c. 11) (and see sections 3(5) and 11(4) of the Borders, Citizenship and Immigration Act 2009 (c. 11), which provide for references to Her Majesty's Revenue and Customs to include certain officials designated under that Act)</td></tr>
 <tr><td>High Court (<em>Uchel Lys</em>)</td><td>“<strong>High Court</strong>” means Her Majesty's High Court of Justice in England and Wales</td></tr>
 <tr><td>implementation period completion day (<em>diwrnod cwblhau'r cyfnod gweithredu</em>)</td><td>“<strong>implementation period completion day</strong>” means “IP completion day” within the meaning of the European Union (Withdrawal Agreement) Act 2020 (c. 1), and related expressions are to be interpreted accordingly (see section 39(1) to (5) of that Act)</td></tr>
@@ -105,7 +106,7 @@ TABLE
 </tbody>
 </table>
 
-[^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-ec9d2f7804b0362e91d4d7c560c4edbd][^c-23dc1d234a644abf31213d60c289cb09][^c-d8bb590d1a30757fff121c223b2109df][^c-6667ea5c7cf865c4fcc8b644e1043973][^c-c70ef026524547ed9192318715d88a08][^c-8fc1332d62fe33c5e81ec262db1c632f][^c-003068d1656815ea9c6b6c951fed9bf4][^c-87e3ce55f5f3e35e5e4a547432ee310d][^c-785fd3280bfeb8ee9f42b5f39c641c36][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-3b55cb53c0b4de519626cad2774b7899][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-f3b7157c195e7dbdd969cad24f5aa64e][^c-d94ac29031fc6648289a37f6bbe77eb9]
+[^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-ec9d2f7804b0362e91d4d7c560c4edbd][^c-23dc1d234a644abf31213d60c289cb09][^c-d8bb590d1a30757fff121c223b2109df][^c-6667ea5c7cf865c4fcc8b644e1043973][^c-c70ef026524547ed9192318715d88a08][^c-8fc1332d62fe33c5e81ec262db1c632f][^c-003068d1656815ea9c6b6c951fed9bf4][^c-87e3ce55f5f3e35e5e4a547432ee310d][^c-27278cc3e96714eac9deb2c46844776a][^c-785fd3280bfeb8ee9f42b5f39c641c36][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-a79fa06228197714df919f724ff01423][^c-3b55cb53c0b4de519626cad2774b7899][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-1bd0dc24c9e69d2cc0c6b22d46d7dd28][^c-f3b7157c195e7dbdd969cad24f5aa64e][^c-d94ac29031fc6648289a37f6bbe77eb9]
 
 ## Annotations
 
@@ -130,6 +131,8 @@ TABLE
 [^c-003068d1656815ea9c6b6c951fed9bf4]: Textual amendment: Words in Sch. 1 Table substituted (31.1.2020) by [European Union (Withdrawal Agreement) Act 2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1), [s. 42(7)](https://www.legislation.gov.uk/ukpga/2020/1/section/42/7), [Sch. 5 para. 62(b)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/62/b) (with [s. 38(3)](https://www.legislation.gov.uk/ukpga/2020/1/section/38/3)); [S.I. 2020/75](https://www.legislation.gov.uk/uksi/2020/75), [reg. 4(n)(xxviii)](https://www.legislation.gov.uk/uksi/2020/75/regulation/4/n/xxviii)
 
 [^c-87e3ce55f5f3e35e5e4a547432ee310d]: Textual amendment: Words in Sch. 1 Table inserted (31.1.2020) by [European Union (Withdrawal Agreement) Act 2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1), [s. 42(7)](https://www.legislation.gov.uk/ukpga/2020/1/section/42/7), [Sch. 5 para. 62(c)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/62/c) (with [s. 38(3)](https://www.legislation.gov.uk/ukpga/2020/1/section/38/3)); [S.I. 2020/75](https://www.legislation.gov.uk/uksi/2020/75), [reg. 4(n)(xxviii)](https://www.legislation.gov.uk/uksi/2020/75/regulation/4/n/xxviii)
+
+[^c-27278cc3e96714eac9deb2c46844776a]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/anaw/2019/4/schedule/1) Table inserted (1.12.2026) by [The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2026 (W.S.I. 2026/143)](https://www.legislation.gov.uk/wsi/2026/143), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2026/143/regulation/1/2), [2(2)](https://www.legislation.gov.uk/wsi/2026/143/regulation/2/2)
 
 [^c-785fd3280bfeb8ee9f42b5f39c641c36]: Textual amendment: Words in Sch. 1 Table inserted (31.1.2020) by [European Union (Withdrawal Agreement) Act 2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1), [s. 42(7)](https://www.legislation.gov.uk/ukpga/2020/1/section/42/7), [Sch. 5 para. 62(d)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/62/d) (with [s. 38(3)](https://www.legislation.gov.uk/ukpga/2020/1/section/38/3)); [S.I. 2020/75](https://www.legislation.gov.uk/uksi/2020/75), [reg. 4(n)(xxviii)](https://www.legislation.gov.uk/uksi/2020/75/regulation/4/n/xxviii)
 

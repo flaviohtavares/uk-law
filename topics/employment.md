@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Employment Rights (Northern Ireland) Order 1996](../northern-ireland/orders-in-council/1996/1919-the-employment-rights-northern-ireland-order-1996/README.md) *(changes pending)* — 51 regulations on this topic made under it
 - [The Employment Relations (Northern Ireland) Order 1999](../northern-ireland/orders-in-council/1999/2790-the-employment-relations-northern-ireland-order-1999.md) — 22 regulations on this topic made under it
-- [Gangmasters (Licensing) Act 2004](../uk-parliament/acts/public/2004/11-gangmasters-licensing-act-2004.md) *(changes pending)* — 17 regulations on this topic made under it
+- [Gangmasters (Licensing) Act 2004](../uk-parliament/acts/public/2004/11-gangmasters-licensing-act-2004.md) *(changes pending)* — 16 regulations on this topic made under it
 - [The Employment (Northern Ireland) Order 2002](../northern-ireland/orders-in-council/2002/2836-the-employment-northern-ireland-order-2002.md) — 13 regulations on this topic made under it
 - [The Industrial Relations (Northern Ireland) Order 1992](../northern-ireland/orders-in-council/1992/807-the-industrial-relations-northern-ireland-order-1992/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [The Work and Families (Northern Ireland) Order 2006](../northern-ireland/orders-in-council/2006/1947-the-work-and-families-northern-ireland-order-2006.md) — 7 regulations on this topic made under it
@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-224 in force.
+223 in force.
 
 **2026**
 
@@ -207,7 +207,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Employment (Northern Ireland) Order 2003 (Amendment of Schedules 2, 3 and 4) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/91-the-employment-northern-ireland-order-2003-amendment-of-schedules-2-3-and-4-orde.md) *(as originally made)*
 - [The Flexible Working (Eligibility, Complaints and Remedies) (Amendment) (No. 2) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/393-the-flexible-working-eligibility-complaints-and-remedies-amendment-no-2-regulati.md) *(as originally made)*
 - [The Flexible Working (Eligibility, Complaints and Remedies) (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/53-the-flexible-working-eligibility-complaints-and-remedies-amendment-regulations-n.md) *(as originally made)*
-- [The Gangmasters (Licensing Conditions) (No.2) (Amendment) Rules 2007](../uk-parliament/regulations/2007/0000-0499/401-the-gangmasters-licensing-conditions-no-2-amendment-rules-2007.md) *(changes pending)*
 - [The Gangmasters (Licensing) Act 2004 (Commencement No. 5) Order 2007](../uk-parliament/regulations/2007/0500-0999/695-the-gangmasters-licensing-act-2004-commencement-no-5-order-2007.md) *(as originally made)*
 - [The Industrial Court (Proceedings) (Amendment) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/495-the-industrial-court-proceedings-amendment-rules-northern-ireland-2007.md) *(as originally made)*
 - [The Industrial Court (Proceedings) Rules (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/290-the-industrial-court-proceedings-rules-northern-ireland-2007.md)

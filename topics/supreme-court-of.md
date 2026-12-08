@@ -9,13 +9,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Matrimonial and Family Proceedings Act 1984](../uk-parliament/acts/public/1984/42-matrimonial-and-family-proceedings-act-1984/README.md) *(changes pending)* — 57 regulations on this topic made under it
 - [Civil Procedure Act 1997](../uk-parliament/acts/public/1997/12-civil-procedure-act-1997.md) *(changes pending)* — 44 regulations on this topic made under it
 - [Administration of Justice Act 1982](../uk-parliament/acts/public/1982/53-administration-of-justice-act-1982/README.md) — 19 regulations on this topic made under it
-- [Finance Act 1990](../uk-parliament/acts/public/1990/29-finance-act-1990/README.md) *(changes pending)* — 18 regulations on this topic made under it
+- [Finance Act 1990](../uk-parliament/acts/public/1990/29-finance-act-1990/README.md) *(changes pending)* — 17 regulations on this topic made under it
 - [Colonial Probates Act 1892](../uk-parliament/acts/public/vict-55-56/6-colonial-probates-act-1892.md) — 3 regulations on this topic made under it
 - [Criminal Justice Act 1987](../uk-parliament/acts/public/1987/38-criminal-justice-act-1987.md) *(changes pending)* — 3 regulations on this topic made under it
 
 ## Regulations
 
-389 in force.
+388 in force.
 
 **2026**
 
@@ -74,7 +74,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Family Proceedings (Amendment) (No.2) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2187-the-family-proceedings-amendment-no-2-rules-2007.md) *(as originally made)*
 - [The Family Proceedings (Amendment) (No.3) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2268-the-family-proceedings-amendment-no-3-rules-2007.md) *(as originally made)*
 - [The Family Proceedings (Amendment) Rules 2007](../uk-parliament/regulations/2007/1500-1999/1622-the-family-proceedings-amendment-rules-2007.md) *(as originally made)*
-- [The Family Proceedings Fees (Amendment) (No.2) Order 2007](../uk-parliament/regulations/2007/2000-2499/2175-the-family-proceedings-fees-amendment-no-2-order-2007.md) *(changes pending)*
 - [The Non-Contentious Probate Fees (Amendment) Order 2007](../uk-parliament/regulations/2007/2000-2499/2174-the-non-contentious-probate-fees-amendment-order-2007.md) *(as originally made)*
 
 **2006**

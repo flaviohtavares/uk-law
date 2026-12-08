@@ -3,14 +3,14 @@ title: The War Pensions (Mercantile Marine) Scheme 1964
 id: uksi/1964/2058
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1964-12-21'
-text_date: null
-extent: null
+text_date: '1965-01-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1964/2058
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1964/2058/pdfs/uksi_19642058_en.pdf
-- http://www.legislation.gov.uk/uksi/1964/2058/made/data.pdf
+- http://www.legislation.gov.uk/uksi/1964/2058/data.pdf
 pending_changes: 25
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -19,7 +19,11 @@ summary: ''
 
 # The War Pensions (Mercantile Marine) Scheme 1964
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (25).** Text as at 1965-01-01. See https://www.legislation.gov.uk/changes/affected/uksi/1964/2058
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 1964 No. 2058
 
@@ -39,11 +43,11 @@ The Minister of Pensions and National Insurance, with the consent of the Treasur
 
 ## PART I — CITATION, COMMENCEMENT AND INTERPRETATION
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-ee51858759f48c95c819289d4b99f127]
 
 This Scheme may be cited as the War Pensions (Mercantile Marine) Scheme 1964, and shall come into operation on 1st January 1965.
 
-### 2. Definitions
+### 2. Definitions[^c-ababfe1c95e3f083f11a52080fcf6b73]
 
 In this Scheme, unless the context otherwise requires—
 
@@ -128,7 +132,7 @@ In this Scheme, unless the context otherwise requires—
 
 (35) “**war injury**” and “**war risk injury**” have the meanings respectively assigned thereto in Schedule 1 to this Scheme.
 
-### 3. Interpretation
+### 3. Interpretation[^c-2215553a6eb38ea4a3c11f101f98bee9]
 
 (1) The rules for the construction of Acts of Parliament contained in the Interpretation Act 1889 shall apply in relation to this Scheme and in relation to the revocations effected by it as if this Scheme and the Schemes revoked by it were Acts of Parliament, and as if each revocation were a repeal.
 
@@ -154,7 +158,7 @@ or until such other date as the Minister may direct in relation to that person o
 
 ## PART II — PERSONS TO WHOM THIS SCHEME APPLIES
 
-### 4. Members of the Merchant Navy and the sea fishing service
+### 4. Members of the Merchant Navy and the sea fishing service[^c-8f2cfad632f39939a5e9c3763059dcc8]
 
 (1) Subject to the following provisions of this Article, this Scheme applies to any member of the Merchant Navy or sea fishing service whose disablement or death is directly attributable to a qualifying injury sustained or detention suffered by reason of his service as a mariner in a British ship.
 
@@ -175,13 +179,13 @@ or until such other date as the Minister may direct in relation to that person o
   unless the ship is, or was, for the time being placed at the disposal of or chartered by or on behalf of Her Majesty's Government in the United Kingdom; or
 - (b) in a ship which was used for private amusement or pleasure while he was serving or employed therein.
 
-### 5. Members of the pilotage and light vessel services
+### 5. Members of the pilotage and light vessel services[^c-7ce7bed19cdb7708c36fcc5c343b2128]
 
 (1) This Scheme applies also to any member of the pilotage or light vessel service whose disablement or death is directly attributable to a qualifying injury sustained or detention suffered by reason of his service.
 
 (2) The cases in which a member of the pilotage or light vessel service who has sustained a qualifying injury or suffered detention is to be treated as having sustained the injury or suffered the detention by reason of his service are set out in Part II of Schedule 2 to this Scheme.
 
-### 6. Salvage workers
+### 6. Salvage workers[^c-1daff4ca1eaef3838cb33c4c1a91b9a9]
 
 (1) This Scheme applies also to any salvage worker whose disablement or death is directly attributable to a qualifying injury sustained or detention suffered by reason of his service.
 
@@ -189,19 +193,19 @@ or until such other date as the Minister may direct in relation to that person o
 
 ## PART III — RANKS
 
-### 7. Equivalent naval ranks
+### 7. Equivalent naval ranks[^c-9704123d2ca85bf247f4dcf7bf2e12af]
 
 (1) For the purposes of this Scheme, the rank of a member of the Merchant Navy, sea fishing service, pilotage or light vessel service or of a salvage worker shall be determined by reference to the equivalent naval rank or, in the case of a woman, the equivalent naval status, which that person is to be treated, by virtue of the following provisions of this Part of this Scheme, as holding on the material date.
 
 (2) A person to whom none of the following provisions of this Part of this Scheme is applicable shall be treated as holding on the material date such equivalent naval rank or status as the Minister may consider appropriate.
 
-### 8. Ranks of member of the Merchant Navy and the sea fishing service
+### 8. Ranks of member of the Merchant Navy and the sea fishing service[^c-417ff73c07e223745aaab99d968bcc5c]
 
 (1) A member of the Merchant Navy or sea fishing service who on the material date was in the service of a British ship as a mariner, or was on leave from a British ship outside the British Islands, or was at any place except on land in the British Islands in the course of proceeding to, or of returning from, or of waiting to proceed to or return from, employment in a British ship as a mariner, shall be treated as holding on that date the equivalent naval rank which is specified in Schedule 3 to this Scheme in relation to the class of the ship, the grade or grade and circumstances in which he was serving, or was due to be employed, or had just ceased to be employed, in the ship, and the qualifications which he held on that date for service or employment therein.
 
 (2) A member of the Merchant Navy or sea fishing service who on the material date did not come within paragraph (1) of this Article shall be treated as holding on that date the equivalent naval rank appropriate in his case under that paragraph by reference to the British ship in which he last served and the grade, or grade and circumstances in which he was serving, and the qualifications which he held for service, in that ship immediately before he ceased to serve therein.
 
-### 9. Ranks of pilots and apprentice pilots
+### 9. Ranks of pilots and apprentice pilots[^c-a9098306165af42a1f4bb719f939dc7d]
 
 (1) A pilot shall be treated as holding on the material date the equivalent naval rank which would be appropriate in his case under Article 8 of this Scheme if he were on that date serving as the master of a British ship of the following tonnage and class, namely—
 
@@ -212,31 +216,31 @@ or until such other date as the Minister may direct in relation to that person o
 
 (2) An apprentice pilot shall be treated as holding on the material date the equivalent naval rank of Chief Petty Officer.
 
-### 10. Ranks of masters and members of the crews of pilot boats
+### 10. Ranks of masters and members of the crews of pilot boats[^c-ea7912c79124edaa78597b87d805ae04]
 
 (1) The master of a pilot boat shall be treated as holding on the material date the equivalent naval rank of Sub-Lieutenant or Warrant Officer as may be appropriate, in the opinion of the Minister, having regard to the tonnage of the pilot boat of which he was on that date the master, and the qualifications which he held on that date.
 
 (2) A member of the crew of a pilot boat shall be treated as holding on the material date the equivalent naval rank which would be appropriate in his case under Article 8 of this Scheme, in relation to the grade, or grade and circumstances, in which he was serving on that date, and the qualifications which he held on that date, if the pilot boat were a home trade cargo ship.
 
-### 11. Ranks of members of the light vessel service
+### 11. Ranks of members of the light vessel service[^c-d501c4c1a7b35a5baea3a94efdfee76f]
 
 (1) A member of the light vessel service in the service of Trinity House who on the material date was in the service of, or was at any place except on land in the British Islands, in the course of proceeding to, or returning from service in, a lightship, lightship tender or lighthouse tender, shall be treated as holding on that date the equivalent naval rank which is specified in the appropriate Table in Schedule 4 to this Scheme in relation to the grade, or grade and circumstances, in which he was serving, or was due to serve, or had just ceased to serve, in the ship or tender, and the qualifications which he held on that date.
 
 (2) In relation to a member of the light vessel service not in the service of Trinity House, paragraph (1) of this Article shall have effect as if any reference in Schedule 4 to this Scheme to a grade included a reference to any capacity which, in the opinion of the Minister, is equivalent to that grade.
 
-### 12. Ranks of salvage workers
+### 12. Ranks of salvage workers[^c-dc9467257bff8233272b02fad587d9d9]
 
 A salvage worker who on the material date was engaged in salvage operations, or was on leave outside the British Islands during the carrying on of salvage operations, or was at any place except on land in the British Islands in the course of proceeding to or returining from engagement in salvage operations, or of waiting to proceed to or return from engagement in salvage operations, shall be treated as holding on that date the equivalent naval rank which is specified in Schedule 5 to this Scheme in relation to the grade, or grade and circumstances, in which he was, or was due to be, or had just ceased to be, engaged in those salvage operations, and the qualifications which he held on that date.
 
-### 13. Ranks of women
+### 13. Ranks of women[^c-214af637cbf087e00a55ec345790552c]
 
 The equivalent naval status which a woman is to be treated as holding on the material date shall be the status equivalent to the rank which, by virtue of Article 8, 9, 10, 11 or 12 of this Scheme, would have been her equivalent naval rank if she had been a man.
 
-### 14. Adjustment of ranks
+### 14. Adjustment of ranks[^c-16f8f1a05f94a4e2e211544ca22fe631]
 
 Where the equivalent naval rank or status which a person is to be treated, by virtue of the provisions of Article 8, 9, 10, 11, 12 or 13 of this Scheme, as holding on the material date is, in the opinion of the Minister, too high or too low, having regard to any circumstances which the Minister may consider relevant to the determination of that person's rank or status, that person shall be treated as holding on that date such equivalent naval rank or status as the Minister may consider appropriate.
 
-### 15. Cases where disablement or death is due to more than one cause
+### 15. Cases where disablement or death is due to more than one cause[^c-b500c41812b1ea83032e38e3866234db]
 
 Where the disablement or death of a person is directly attributable, not to a single qualifying injury or period of detention, but to two or more such causes, and different ranks would, by virtue of the foregoing provisions of this Part of this Scheme, be applicable to the different causes of the disablement or death—
 
@@ -245,7 +249,7 @@ Where the disablement or death of a person is directly attributable, not to a si
 
 ## PART IV — APPLICATION AND MODIFICATION OF THE NAVAL ORDER
 
-### 16. Interpretation of Part IV, Schedule 6 and the Naval Order
+### 16. Interpretation of Part IV, Schedule 6 and the Naval Order[^c-efe4a8c11b9207e469715604205bab16]
 
 (1) Unless the context otherwise requires, in this Part of this Scheme and in Schedule 6—
 
@@ -254,13 +258,13 @@ Where the disablement or death of a person is directly attributable, not to a si
 
 (2) The Naval Order as applied by this Scheme shall be construed as one with this Scheme.
 
-### 17. Application of the Naval Order
+### 17. Application of the Naval Order[^c-5e92dcdb9fe03c95665e82748aab186d]
 
 (1) Where the disablement or death of a member of the Merchant Navy is directly attributable to a qualifying injury sustained or detention suffered by reason of his service as a mariner in a British ship, the Naval Order shall apply to his case in accordance with the following provisions of this Article.
 
 (2) For the purposes of their application to the case of a member of the Merchant Navy, the provisions of the Naval Order, in so far as they concern pensions and other grants in respect of disablement or death due to service after 2nd September 1939, shall have effect subject to the modifications and additions contained in this Scheme and in Schedule 6 to this Scheme.
 
-### 18. Persons previously disabled
+### 18. Persons previously disabled[^c-24b99d5abe3b1e83e3409d9913df045d]
 
 (1) Where a member of the Merchant Navy who has suffered disablement which is directly attributable to a qualifying injury sustained or detention suffered by reason of his service as a mariner in a British ship (in this Article referred to as the “**relevant disablement**”) has been awarded a pension or other grant payable out of public funds (otherwise than under this Scheme) in respect of some other disablement however caused, the degree of the relevant disablement shall not exceed the difference between—
 
@@ -273,7 +277,7 @@ Where the disablement or death of a person is directly attributable, not to a si
 
 (4) Where an award may be made under the Naval Order as applied by this Scheme in respect of a member of the disabled person's family in respect of whom an award is not comprised in the pension or other grant in respect of the other disablement, the provisions of this Article shall not apply in relation to that award.
 
-### 19. Funeral grants
+### 19. Funeral grants[^c-9f9959f06ea8592d25ad56595e5f2b7e]
 
 (1) Subject to the following provisions of this Article, where the death of a member of the Merchant Navy is directly attributable to a qualifying injury sustained or detention suffered by reason of his service as a mariner in a British ship and his funeral is carried out privately at the expense of any person, a funeral grant not exceeding £25 may be awarded in respect of the expense incurred by that person.
 
@@ -283,7 +287,7 @@ Where the disablement or death of a person is directly attributable, not to a si
 
 (4) Any reference in the Naval Order as applied by this Scheme to a gratuity shall, unless the context otherwise requires, be treated as including a reference to a grant under this Article.
 
-### 20. Awards on death
+### 20. Awards on death[^c-a6a791504427f3e881dd5466dd82a831]
 
 (1) An award under this Scheme in respect of the death of a member of the Merchant Navy, where such death occurs more than 7 years after the date of the relevant qualifying injury or end of detention, shall not be made unless at the date of his death he then was, or at any time previously thereto had been, in receipt of a pension awarded by the Minister under this Scheme or any previous Scheme.
 
@@ -291,7 +295,7 @@ Where the disablement or death of a person is directly attributable, not to a si
 
 ## PART V — MISCELLANEOUS AND GENERAL PROVISIONS
 
-### 21. Prevention of double payments
+### 21. Prevention of double payments[^c-8a6f6db23790c8227b8bc8196443db27]
 
 (1) Where the Minister is satisfied that a payment (not being a payment in respect of the expenses incurred in connection with a funeral) has been or will be made under an enactment or Order in Council to which this Article applies in respect of an injury which results in disablement or death, no award of a pension, allowance or gratuity in respect of that disablement or death shall be made under this Scheme or under the Naval Order as applied by this Scheme, and any such award which has been made shall be cancelled:
 
@@ -305,7 +309,7 @@ Provided that, where the Minister is satisfied that, in respect of any period, t
 - (d) any Order in Council relating to pensions for men serving in Admiralty Yard craft or to pensions for officers of the Royal Fleet Auxiliaries;
 - (e) any enactment relating to persons in the service of a local lighthouse authority within the meaning of the Merchant Shipping Acts 1894 to 1949.
 
-### 22. Modification of awards in certain cases
+### 22. Modification of awards in certain cases[^c-90ff558aa8dc400bf9bffd1bcda55e2c]
 
 (1) The rate or amount of any pension, allowance, gratuity or funeral grant which may be awarded under this Scheme or under the Naval Order as applied by this Scheme to or in respect of a person to whom this Article applies may be reduced to such extent as the Minister may consider appropriate, and (unless the Minister, having regard to any circumstances which seem to him relevant, otherwise directs in relation to a person coming within paragraph (2)( *c*) or (*d*) of this Article) shall not exceed two-thirds of the rate or amount which, but for this Article, would have been applicable.
 
@@ -320,23 +324,23 @@ Provided that, where the Minister is satisfied that, in respect of any period, t
 
 (4) For the purposes of this Article, a pension or allowance of equivalent standard means a pension or allowance payable at a rate and subject to conditions not less favourable than the rate at which and the conditions subject to which a pension or allowance was payable to or in respect of a person immediately before the date from which liability for payment thereof is assumed in accordance with any arrangements referred to in paragraph (3) of this Article.
 
-### 23. Enemy subjects and persons resident in enemy occupied territory
+### 23. Enemy subjects and persons resident in enemy occupied territory[^c-91edf477c5c86d2b2f2f3ce8afdee8ac]
 
 The Minister may withhold or cancel an award of a pension, allowance, gratuity or funeral grant under this Scheme or under the Naval Order as applied by this Scheme if he is satisfied that the person to or in respect of whom that pension, allowance, gratuity or funeral grant may be or has been awarded, possessed the nationality of or resided (otherwise than by reason of compulsion) in, or in any of the possessions of, or in any territory occupied by, any state at a time when it was at war with Her Majesty.
 
-### 24. Power to award lump sum payments
+### 24. Power to award lump sum payments[^c-58f494a2b7cdce450561852d32221594]
 
 Where, in the case of any person to whom a pension or allowance may be or has been awarded under this Scheme or under the Naval Order as applied by this Scheme, the Minister is satisfied that the payment of a lump sum in lieu of that pension or allowance is justified by the circumstances of the case, the Minister may award to that person such a lump sum as aforesaid, and any reference in this Scheme or in the Naval Order as applied by this Scheme to a gratuity shall be construed as including a reference to a lump sum awarded under this Article.
 
-### 25. Invalidity of assignments
+### 25. Invalidity of assignments[^c-6369fb05b6b0700b8ca0f26b03d3dbdd]
 
 Any assignment or charge, and any agreement to assign or charge, any pension, allowance, gratuity or funeral grant which may be or has been awarded under this Scheme or under the Naval Order as applied by this Scheme shall, for the purposes of this Scheme, be void.
 
-### 26. Determination of medical questions
+### 26. Determination of medical questions[^c-3c07d8e312919afb3f46476f89830b8d]
 
 The provisions of the Naval Order as applied by this Scheme shall apply in relation to any medical question which arises under this Scheme in like manner as they apply in relation to any matter which is required by the Naval Order to be certified and which involves a medical question.
 
-### 27. Declarations and certificates
+### 27. Declarations and certificates[^c-aaffb26831bcc47c3ab42bd295a289b7]
 
 (1) Any person to whom a pension, allowance or gratuity has been awarded under this Scheme or under the Naval Order as applied by this Scheme, and any person to whom payment of that pension, allowance or gratuity is to be made, shall, if and when required by the Minister so to do, subscribe such declaration as the Minister may from time to time direct.
 
@@ -344,13 +348,13 @@ The provisions of the Naval Order as applied by this Scheme shall apply in relat
 
 (3) If such a declaration or certificate as may have been required by the Minister under this Article to be subscribed or furnished is not subscribed or furnished, payment of the pension, allowance or gratuity shall be withheld until the requirements of the Minister under this Article have been satisfied.
 
-### 28. Administration of Scheme
+### 28. Administration of Scheme[^c-9c16d7bca04c1d41c7ed6d413f7a5d12]
 
 (1) The Minister shall be the sole administrator of this Scheme and, subject to the provisions of the Pensions Appeal Tribunals Acts 1943 and 1949, all questions with respect to the effect or operation of this Scheme shall be determined by the Minister and his decision thereon shall be final and conclusive.
 
 (2) The Minister may make regulations for giving effect to the purposes of this Scheme.
 
-### 29. Revocation of previous Schemes and transitional provisions
+### 29. Revocation of previous Schemes and transitional provisions[^c-d6240bfae50aaca430492d5526fc213b]
 
 (1) Subject to the provisions of this Article, the War Pensions (Mercantile Marine) Scheme 1949[^f00001] and the War Pensions (Mercantile Marine) (Amendment) Scheme 1963[^f00002] are hereby revoked.
 
@@ -384,7 +388,7 @@ Two of the Lords Commissioners of Her Majesty's Treasury
 
 ## SCHEDULE 1 — WAR INJURIES AND WAR RISK INJURIES
 
-**1.** A war injury is a physical injury—
+**1.**[^c-8a2c4cf08fb065b5b2bbd34f1bcb032b] A war injury is a physical injury—
 
 - (a) caused by—
   - (i) the discharge of any missile (including liquids and gas); or
@@ -394,7 +398,7 @@ Two of the Lords Commissioners of Her Majesty's Treasury
   either by the enemy or in combating the enemy or in repelling an imagined attack by the enemy; or
 - (b) caused by the impact on any person or property of any enemy aircraft, or any aircraft belonging to, or held by any person on behalf of or for the benefit of, Her Majesty or any allied power, or any part of, or anything dropped from, any such aircraft.
 
-**2.** A war risk injury is a physical injury sustained on or after 3rd September 1939 at sea or in any other tidal water or in the waters of any harbour and attributable to—
+**2.**[^c-f981c637b25257639c0d3156bf2f0024] A war risk injury is a physical injury sustained on or after 3rd September 1939 at sea or in any other tidal water or in the waters of any harbour and attributable to—
 
 - (a) the taking of measures with a view to avoiding, preventing or hindering enemy action against ships, or as a precaution in anticipation of enemy action against ships, or for rescue or salvage purposes in consequence of enemy action against ships; or
 - (b) the absence, by reason of circumstances connected with any war in which Her Majesty may be engaged, of any aid to navigation for ships, or of any warning of danger to ships, being an aid or warning which would be normal in time of peace; or
@@ -406,16 +410,16 @@ Two of the Lords Commissioners of Her Majesty's Treasury
   - (i) in relation to injuries sustained in the waters of a harbour, the measures specified in subparagraph (*a*) of this paragraph do not include the prohibition or restriction of lights other than navigational lights; and
   - (ii) in relation to a salvage worker, or the master or member of a crew of a salvage vessel, the reference in subparagraph (*a*) of this paragraph to measures taken for salvage purposes shall not apply.
 
-**3.** For the purposes of paragraph 2 of this Schedule, an injury shall be treated as being attributable to the matters specified in subparagraph (a), subparagraph (b), subparagraph (c) or subparagraph (d) of that paragraph if, but only if, they substantially increased the risk of the peril occuring which caused the injury.
+**3.**[^c-fb058d49cba05c16f7182e344b2ee73a] For the purposes of paragraph 2 of this Schedule, an injury shall be treated as being attributable to the matters specified in subparagraph (a), subparagraph (b), subparagraph (c) or subparagraph (d) of that paragraph if, but only if, they substantially increased the risk of the peril occuring which caused the injury.
 
-**4.** In this Schedule—
+**4.**[^c-72d96f8859eeadbaa611f0e290dc8d1e] In this Schedule—
 
 - (a) the expression “**navigational light**” means a light displayed, whether on a ship or otherwise, as an aid to navigation for ships or as a warning of danger to ships; and
 - (b) the expression “**physical injury**” includes tuberculosis and any other organic disease, and the aggravation thereof.
 
 ## SCHEDULE 2 — QUALIFYING INJURIES AND DETENTION COVERED BY THE SCHEME
 
-### PART I — QUALIFYING INJURIES SUSTAINED, OR DETENTION SUFFERED, BY REASON OF SERVICE AS A MARINER IN A BRITISH SHIP
+### PART I — QUALIFYING INJURIES SUSTAINED, OR DETENTION SUFFERED, BY REASON OF SERVICE AS A MARINER IN A BRITISH SHIP[^c-b282fe76fa8a04adfb692cd630255139]
 
 The cases in which a person who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service as a mariner in a British ship are where the injury, or the capture on which his detention was consequent, as the case may be, occured—
 
@@ -429,20 +433,20 @@ The cases in which a person who has sustained a qualifying injury, or suffered d
 
 ### PART II — QUALIFYING INJURIES SUSTAINED, OR DETENTION SUFFERED, BY REASON OF SERVICE AS A MEMBER OF THE PILOTAGE OR LIGHT VESSEL SERVICE
 
-**1.** The cases in which a pilot or apprentice pilot who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service are where the injury, or the capture on which his detention was consequent, as the case may be, occurred—
+**1.**[^c-9869db92acb9a227983218435db74de3] The cases in which a pilot or apprentice pilot who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service are where the injury, or the capture on which his detention was consequent, as the case may be, occurred—
 
 - (a) at any time during a period while he was on a seagoing ship, if during some part of that period he was acting or was due to act as pilot or apprentice pilot;
 - (b) while he was on board a pilot boat;
 - (c) while he was at any place, except on land in the British Islands, while proceeding to or returning from a seagoing ship in which he was due to act, or had acted, as pilot or apprentice pilot or to or from a pilot boat.
 
-**2.** The cases in which the master or a member of the crew of a pilot boat, lightship, lighthouse tender or lightship tender who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service are where the injury, or the capture on which his detention was consequent, as the case may be, occurred—
+**2.**[^c-7bbf0acb2a901cc1b36bb1dd294c2e22] The cases in which the master or a member of the crew of a pilot boat, lightship, lighthouse tender or lightship tender who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service are where the injury, or the capture on which his detention was consequent, as the case may be, occurred—
 
 - (a) while he was in the service of the boat, lightship or tender;
 - (b) while he was at any place, except on land in the British Islands, in the course of—
   - (i) proceeding to the boat, lightship or tender for the purpose of being in the service thereof; or
   - (ii) returning from the boat, lightship or tender after being in the service thereof.
 
-### PART III — QUALIFYING INJURIES SUSTAINED, OR DETENTION SUFFERED, BY REASON OF SERVICE AS A SALVAGE WORKER
+### PART III — QUALIFYING INJURIES SUSTAINED, OR DETENTION SUFFERED, BY REASON OF SERVICE AS A SALVAGE WORKER[^c-3945f3d2b4a5a801b3659d88701013c9]
 
 The cases in which a salvage worker who has sustained a qualifying injury, or suffered detention, is to be treated as having sustained the injury, or suffered the detention, by reason of his service are where the injury, or the capture on which his detention was consequent, occurred—
 
@@ -451,7 +455,7 @@ The cases in which a salvage worker who has sustained a qualifying injury, or su
 - (c) while he was at any place, except on land in the British Islands, in the course of proceeding to or returning from engagement in such salvage operations;
 - (d) while he was waiting at any place outside the British Islands to proceed or return as aforesaid, whether the delay was due to sickness or to any other cause outside his control.
 
-## SCHEDULE 3 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE MERCHANT NAVY AND THE SEA FISHING SERVICE
+## SCHEDULE 3 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE MERCHANT NAVY AND THE SEA FISHING SERVICE[^c-d488ae8befdca99bef7c5b6f555cfa25]
 
 For the purposes of this Schedule—
 
@@ -691,7 +695,7 @@ ROYAL AIR FORCE AUXILIARY VESSELS
 | Stoker |  |
 | Boy |  |
 
-## SCHEDULE 4 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE LIGHT VESSEL SERVICE
+## SCHEDULE 4 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE LIGHT VESSEL SERVICE[^c-16cd3c417ae44fd6fc02eb6ba9843cae]
 
 In this Schedule “**certificated**” , in relation to the service of a person in any grade in a tender, means that the person holds a valid certificate of competency under the Merchant Shipping Act 1894 of that grade or of a higher grade.
 
@@ -745,7 +749,7 @@ LIGHTHOUSE TENDERS AND LIGHTSHIP TENDERS
 | Steward |  |
 | Assistant Steward |  |
 
-## SCHEDULE 5 — EQUIVALENT NAVAL RANKS OF SALVAGE WORKERS
+## SCHEDULE 5 — EQUIVALENT NAVAL RANKS OF SALVAGE WORKERS[^c-48258273b09df26a06c8bacf95605cf0]
 
 In this Schedule “**certificated**” means:—
 
@@ -773,7 +777,7 @@ being in either case a certificate issued by the Minister of Transport or any Mi
 | Shipwright | Chief Petty Officer. |
 | Carpenter | Chief Petty Officer. |
 
-## SCHEDULE 6
+## SCHEDULE 6[^c-1bd64c7073d20f1226504f937e27a5f9]
 
 The provisions of the Naval Order shall be modified for the purposes of their application to members of the Merchant Navy in the following respects:—
 
@@ -813,6 +817,64 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 
 ## Annotations
 
+[^c-ee51858759f48c95c819289d4b99f127]: Commencement: Art. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-ababfe1c95e3f083f11a52080fcf6b73]: Commencement: Art. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-2215553a6eb38ea4a3c11f101f98bee9]: Commencement: Art. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-8f2cfad632f39939a5e9c3763059dcc8]: Commencement: Art. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-7ce7bed19cdb7708c36fcc5c343b2128]: Commencement: Art. 5 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-1daff4ca1eaef3838cb33c4c1a91b9a9]: Commencement: Art. 6 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-9704123d2ca85bf247f4dcf7bf2e12af]: Commencement: Art. 7 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-417ff73c07e223745aaab99d968bcc5c]: Commencement: Art. 8 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-a9098306165af42a1f4bb719f939dc7d]: Commencement: Art. 9 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-ea7912c79124edaa78597b87d805ae04]: Commencement: Art. 10 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-d501c4c1a7b35a5baea3a94efdfee76f]: Commencement: Art. 11 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-dc9467257bff8233272b02fad587d9d9]: Commencement: Art. 12 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-214af637cbf087e00a55ec345790552c]: Commencement: Art. 13 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-16f8f1a05f94a4e2e211544ca22fe631]: Commencement: Art. 14 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-b500c41812b1ea83032e38e3866234db]: Commencement: Art. 15 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-efe4a8c11b9207e469715604205bab16]: Commencement: Art. 16 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-5e92dcdb9fe03c95665e82748aab186d]: Commencement: Art. 17 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-24b99d5abe3b1e83e3409d9913df045d]: Commencement: Art. 18 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-9f9959f06ea8592d25ad56595e5f2b7e]: Commencement: Art. 19 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-a6a791504427f3e881dd5466dd82a831]: Commencement: Art. 20 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-8a6f6db23790c8227b8bc8196443db27]: Commencement: Art. 21 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-90ff558aa8dc400bf9bffd1bcda55e2c]: Commencement: Art. 22 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-91edf477c5c86d2b2f2f3ce8afdee8ac]: Commencement: Art. 23 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-58f494a2b7cdce450561852d32221594]: Commencement: Art. 24 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-6369fb05b6b0700b8ca0f26b03d3dbdd]: Commencement: Art. 25 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-3c07d8e312919afb3f46476f89830b8d]: Commencement: Art. 26 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-aaffb26831bcc47c3ab42bd295a289b7]: Commencement: Art. 27 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-9c16d7bca04c1d41c7ed6d413f7a5d12]: Commencement: Art. 28 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-d6240bfae50aaca430492d5526fc213b]: Commencement: Art. 29 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
 [^f00001]: Footnote: (1949 I, p. 3204).
 
 [^f00002]: Footnote: (1963 II, p. 1900).
@@ -823,6 +885,24 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 
 [^f00005]: Footnote: (1948 I, p. 3348).
 
+[^c-8a2c4cf08fb065b5b2bbd34f1bcb032b]: Commencement: Sch. 1 para. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-f981c637b25257639c0d3156bf2f0024]: Commencement: Sch. 1 para. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-fb058d49cba05c16f7182e344b2ee73a]: Commencement: Sch. 1 para. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-72d96f8859eeadbaa611f0e290dc8d1e]: Commencement: Sch. 1 para. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-b282fe76fa8a04adfb692cd630255139]: Commencement: Sch. 2 Pt. I in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-9869db92acb9a227983218435db74de3]: Commencement: Sch. 2 para. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-7bbf0acb2a901cc1b36bb1dd294c2e22]: Commencement: Sch. 2 para. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-3945f3d2b4a5a801b3659d88701013c9]: Commencement: Sch. 2 Pt. III in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-d488ae8befdca99bef7c5b6f555cfa25]: Commencement: Sch. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
 [^f00006]: Footnote: In the case of a home trade passenger ship of under 2,501 tons, of a speed of 15 knots or over, navigating and engineer officers in receipt of “speed money”, also the master, shall be treated as holding the equivalent naval rank which would be appropriate if the ship were of a tonnage of 2,501 to 10,000 tons inclusive.
 
 [^f00007]: Footnote: If certificated—Sub-Lieutenant.
@@ -830,3 +910,9 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 [^f00008]: Footnote: If certificated—Sub-Lieutenant.
 
 [^f00009]: Footnote: If certificated—Sub-Lieutenant.
+
+[^c-16cd3c417ae44fd6fc02eb6ba9843cae]: Commencement: Sch. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-48258273b09df26a06c8bacf95605cf0]: Commencement: Sch. 5 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+
+[^c-1bd64c7073d20f1226504f937e27a5f9]: Commencement: Sch. 6 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)

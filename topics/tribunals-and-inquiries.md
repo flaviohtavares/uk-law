@@ -13,7 +13,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-355 in force.
+354 in force.
 
 **2026**
 
@@ -353,7 +353,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electricity Generating Stations and Overhead Lines (Inquiries Procedure) (England and Wales) Rules 2007](../uk-parliament/regulations/2007/0500-0999/841-the-electricity-generating-stations-and-overhead-lines-inquiries-procedure-engla.md) *(as originally made)*
 - [The Local Inquiries, Qualifying Inquiries and Qualifying Procedures (Standard Daily Amount) (Wales) Regulations 2007](../wales/regulations/2007/0500-0999/728-the-local-inquiries-qualifying-inquiries-and-qualifying-procedures-standard-dail.md) *(as originally made)*
 - [The Rights of Way (Hearings and Inquiries Procedure) (England) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2008-the-rights-of-way-hearings-and-inquiries-procedure-england-rules-2007.md)
-- [The Town and Country Planning (Amendment of Appeals Procedures) (Wales) Rules 2007](../uk-parliament/regulations/2007/2000-2499/2285-the-town-and-country-planning-amendment-of-appeals-procedures-wales-rules-2007.md) *(changes pending)*
 - [The Tribunals, Courts and Enforcement Act 2007 (Commencement No. 1) Order 2007](../uk-parliament/regulations/2007/2500-2999/2709-the-tribunals-courts-and-enforcement-act-2007-commencement-no-1-order-2007.md) *(as originally made)*
 
 **2006**

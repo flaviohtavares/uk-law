@@ -3,15 +3,15 @@ title: The Smoke Control Areas (Authorised Fuels) (Scotland) Amendment Regulatio
 id: ssi/2007/56
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-07'
-text_date: null
-extent: null
+text_date: '2007-03-02'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/56
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/56/pdfs/ssien_20070056_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/56/pdfs/ssi_20070056_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/56/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/56/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Smoke Control Areas (Authorised Fuels) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-03-02. See https://www.legislation.gov.uk/changes/affected/ssi/2007/56
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 56
 
@@ -42,13 +46,13 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 20(6) and 63(1) of the Clean Air Act 1993[^f00001] and of all other powers enabling them in that behalf, hereby make the following Regulations:
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-2f6d91cb9ab62ac5b929552a6ab76037]
 
 (1) These Regulations may be cited as the Smoke Control Areas (Authorised Fuels) (Scotland) Amendment Regulations 2007 and come into force on 2nd March 2007.
 
 (2) These Regulations extend to Scotland only.
 
-## 2. Amendments to the Smoke Control Areas (Authorised Fuels) (Scotland) Regulations 2001
+## 2. Amendments to the Smoke Control Areas (Authorised Fuels) (Scotland) Regulations 2001[^c-916e6b4861c9b14e5fa61e7300ff0886]
 
 (1) Schedule 1 (authorised fuels) to the Smoke Control Areas (Authorised Fuels) (Scotland) Regulations 2001[^f00002] is amended as follows.
 
@@ -97,5 +101,9 @@ A regulatory impact assessment has not been produced for these Regulations as th
 ## Annotations
 
 [^f00001]: Footnote: [1993 c. 11](https://www.legislation.gov.uk/ukpga/1993/11). Section 63(1) was amended by the Environment Act [1995 (c. 25)](https://www.legislation.gov.uk/ukpga/1995/25), Schedule 22, paragraph 199. The functions of the Secretary of State were transferred, insofar as within devolved competence, to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-2f6d91cb9ab62ac5b929552a6ab76037]: Commencement: Reg. 1 in force at 2.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/56/regulation/1/1)
+
+[^c-916e6b4861c9b14e5fa61e7300ff0886]: Commencement: Reg. 2 in force at 2.3.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/56/regulation/1/1)
 
 [^f00002]: Footnote: [S.S.I. 2001/433](https://www.legislation.gov.uk/ssi/2001/433) as amended by [S.S.I. 2002/527](https://www.legislation.gov.uk/ssi/2002/527) and [2005/614](https://www.legislation.gov.uk/ssi/2005/614).

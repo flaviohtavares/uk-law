@@ -3,16 +3,16 @@ title: The Graduate Endowment (Scotland) Regulations 2008
 id: ssi/2008/235
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-06-06'
-text_date: '2008-06-30'
+text_date: '2015-04-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/235
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/235/pdfs/ssien_20080235_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/235/pdfs/ssi_20080235_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/235/data.pdf
-pending_changes: 5
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Graduate Endowment (Scotland) Regulations 2008
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2008-06-30. See https://www.legislation.gov.uk/changes/affected/ssi/2008/235
+> Text as at 2015-04-01.
 >
 > Extent: Scotland.
 
@@ -154,9 +154,9 @@ The amount of any loan is the amount of the graduate endowment for which the lia
 
 ### 11. Interest[^c-7b2c51338f7238c97c4d7f74660c6d97]
 
-(1) Subject to paragraph (2), loans must bear interest from the date on which they are applied by the Scottish Ministers in accordance with regulation 10 at the rate which will result in an annual percentage rate of charge determined in accordance with the Consumer Credit (Total Charge for Credit) Regulations 1980[^f00006] equal to the percentage increase between the retail prices all items index published by the Office for National Statistics for the month of March immediately preceding the month in which the loan is applied by the Scottish Ministers in accordance with regulation 10 and that index so published for the previous March.
+(1) Subject to paragraph (2), loans must bear interest from the date on which they are applied by the Scottish Ministers in accordance with regulation 10 at the rate which will result in an annual percentage rate of charge determined in accordance with rules made by the Financial Conduct Authority under article 60M of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 for the purposes of Chapter 14A of Part 2 of that Order[^c-98d01ec03f3bd1daf37037e6e942e74d] equal to the percentage increase between the retail prices all items index published by the Office for National Statistics for the month of March immediately preceding the month in which the loan is applied by the Scottish Ministers in accordance with regulation 10 and that index so published for the previous March.
 
-(2) If the rate referred to in paragraph (1) exceeds the rate for the time being specified for the purposes of any exemption conferred by virtue of section 16(5)(b) of the Consumer Credit Act 1974[^f00007] loans shall bear interest at the rate so specified.
+(2) If the rate referred to in paragraph (1) exceeds the rate for the time being specified by article 60G(3)(d) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001[^c-3642539315f1b6b1f37c73e2657f1181] loans shall bear interest at the rate so specified.
 
 (3) Interest is calculated on the principal outstanding daily, and is added to the principal monthly.
 
@@ -164,11 +164,11 @@ The amount of any loan is the amount of the graduate endowment for which the lia
 
 Where after the date of sequestration of a liable student’s estate, he or she receives, or is entitled to receive, a loan in accordance with these Regulations–
 
-- (a) the sheriff must not, in fixing an amount under section 32(2) of the Bankruptcy (Scotland) Act 1985[^f00008] treat the loan as income of that student;
+- (a) the Accountant in Bankruptcy must not, in fixing an amount under section 32A[^c-34d1e14e11d0eaa3aa200ce61be1e2a4] of the Bankruptcy (Scotland) Act 1985[^f00008] treat the loan as income of that student;
 - (b) for the purpose of section 32(6) the loan must not be treated as estate vesting in, or requiring to be conveyed or delivered to, the student’s permanent trustee; and
 - (c) any debt or liability to which the student is, or may become, subject in respect of the loan must not be treated as a debt or liability–
   - (i) for the purposes of the sequestration (or of any offer of composition to the permanent trustee); or
-  - (ii) from which the student is discharged on the expiry of a period after the date of sequestration, under or by virtue of section 54 or 75(4) of that Act (or on an order being made under paragraph 11 of Schedule 4 to that Act as respects the student and the permanent trustee).
+  - (ii) from which the student is discharged on the expiry of a period after the date of sequestration, under or by virtue of section 54 , 54A, 54C[^c-f9552f38fb15e09c5907cc51c4e945ed] or 75(4) of that Act (or on an order being made under paragraph 11 of Schedule 4 to that Act as respects the student and the permanent trustee).
 
 FIONA HYSLOP
 
@@ -218,10 +218,14 @@ These Regulations make provision for graduates liable to pay their graduate endo
 
 [^c-7b2c51338f7238c97c4d7f74660c6d97]: Commencement: Reg. 11 in force at 30.6.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/235/regulation/1)
 
-[^f00006]: Footnote: S.I. [1980/51](https://www.legislation.gov.uk/uksi/1980/51), amended by S.I. [1999/3177](https://www.legislation.gov.uk/uksi/1999/3177).
+[^c-98d01ec03f3bd1daf37037e6e942e74d]: Textual amendment: Words in [reg. 11(1)](https://www.legislation.gov.uk/ssi/2008/235/regulation/11/1) substituted (26.7.2013 for specified purposes, 1.4.2014 in so far as not already in force) by [The Financial Services and Markets Act 2000 (Regulated Activities) (Amendment) (No.2) Order 2013 (S.I. 2013/1881)](https://www.legislation.gov.uk/uksi/2013/1881), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/2)[(6)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/6), [Sch. para. 34(a)](https://www.legislation.gov.uk/uksi/2013/1881/schedule/paragraph/34/a)
 
-[^f00007]: Footnote: [1974 c. 39](https://www.legislation.gov.uk/ukpga/1974/39).
+[^c-3642539315f1b6b1f37c73e2657f1181]: Textual amendment: Words in [reg. 11(2)](https://www.legislation.gov.uk/ssi/2008/235/regulation/11/2) substituted (26.7.2013 for specified purposes, 1.4.2014 in so far as not already in force) by [The Financial Services and Markets Act 2000 (Regulated Activities) (Amendment) (No.2) Order 2013 (S.I. 2013/1881)](https://www.legislation.gov.uk/uksi/2013/1881), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/2)[(6)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/6), [Sch. para. 34(b)](https://www.legislation.gov.uk/uksi/2013/1881/schedule/paragraph/34/b)
 
 [^c-37d7e857045ef14b9aa197b5a99e713c]: Commencement: Reg. 12 in force at 30.6.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/235/regulation/1)
 
+[^c-34d1e14e11d0eaa3aa200ce61be1e2a4]: Textual amendment: Words in [reg. 12(a)](https://www.legislation.gov.uk/ssi/2008/235/regulation/12/a) substituted (1.4.2015) by [The Bankruptcy and Debt Advice (Scotland) Act 2014 (Consequential Provisions) Order 2014 (S.S.I. 2014/293)](https://www.legislation.gov.uk/ssi/2014/293), [art. 1](https://www.legislation.gov.uk/ssi/2014/293/article/1), [sch. para. 11(a)](https://www.legislation.gov.uk/ssi/2014/293/schedule/paragraph/11/a) (with [art. 3(2)](https://www.legislation.gov.uk/ssi/2014/293/article/3/2))
+
 [^f00008]: Footnote: [1985 c. 66](https://www.legislation.gov.uk/ukpga/1985/66); section 32 was amended by the Child Support Act [1991 (c. 48)](https://www.legislation.gov.uk/ukpga/1991/48), Schedule 5, paragraph 6, the Pensions Act [1995 (c. 26)](https://www.legislation.gov.uk/ukpga/1995/26), Schedule 3, paragraph 14 and the Welfare Reform and Pensions Act [1999 (c. 30)](https://www.legislation.gov.uk/ukpga/1999/30), Schedule 2, paragraph 1 and prospectively by the [Bankruptcy and Diligence etc. (Scotland) Act 2007 (asp 3)](https://www.legislation.gov.uk/asp/2007/3), sections 17, 18 and 19 and schedule 1
+
+[^c-f9552f38fb15e09c5907cc51c4e945ed]: Textual amendment: Words in [reg. 12(c)(ii)](https://www.legislation.gov.uk/ssi/2008/235/regulation/12/c/ii) inserted (1.4.2015) by [The Bankruptcy and Debt Advice (Scotland) Act 2014 (Consequential Provisions) Order 2014 (S.S.I. 2014/293)](https://www.legislation.gov.uk/ssi/2014/293), [art. 1](https://www.legislation.gov.uk/ssi/2014/293/article/1), [sch. para. 11(b)](https://www.legislation.gov.uk/ssi/2014/293/schedule/paragraph/11/b) (with [art. 3(2)](https://www.legislation.gov.uk/ssi/2014/293/article/3/2))

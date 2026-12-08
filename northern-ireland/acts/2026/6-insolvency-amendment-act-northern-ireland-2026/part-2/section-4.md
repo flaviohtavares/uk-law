@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 4
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '4'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 4
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 4. Application of proceeds of office-holder claims[^c-b2a10829b3f33bf7a4baffffc82e78fa]
+## 4. Application of proceeds of office-holder claims[^c-b2a10829b3f33bf7a4baffffc82e78fa][^c-b8256de97d86fa93f39bfbff026825bc]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 After Article 150ZA insert—
 
@@ -55,3 +53,5 @@ After Article 150ZA insert—
 ## Annotations
 
 [^c-b2a10829b3f33bf7a4baffffc82e78fa]: Commencement: S. 4 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-b8256de97d86fa93f39bfbff026825bc]: Commencement: [S. 4](https://www.legislation.gov.uk/nia/2026/6/section/4) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(d)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/d) (with [art. 5(3)](https://www.legislation.gov.uk/nisr/2026/180/article/5/3))

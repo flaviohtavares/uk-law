@@ -3,16 +3,16 @@ title: The Disability Discrimination (Private Clubs etc.) Regulations 2005
 id: uksi/2005/3258
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2005-11-23'
-text_date: null
-extent: null
+text_date: '2005-12-05'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2005/3258
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2005/3258/pdfs/uksiem_20053258_en.pdf
 - http://www.legislation.gov.uk/uksi/2005/3258/pdfs/uksi_20053258_en.pdf
-- http://www.legislation.gov.uk/uksi/2005/3258/made/data.pdf
-pending_changes: 3
+- http://www.legislation.gov.uk/uksi/2005/3258/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Disability Discrimination (Private Clubs etc.) Regulations 2005
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 2005-12-05. See https://www.legislation.gov.uk/changes/affected/uksi/2005/3258
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2005 No. 3258
 
@@ -48,7 +52,7 @@ Now therefore, the Secretary of State for Work and Pensions in exercise of the p
 
 ## PART 1 — INTRODUCTORY
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-39a06772190c14bf979865999b608d08]
 
 (1) These Regulations may be cited as the Disability Discrimination (Private Clubs etc.) Regulations 2005.
 
@@ -56,7 +60,7 @@ Now therefore, the Secretary of State for Work and Pensions in exercise of the p
 
 (3) This regulation, and regulations 2 to 5, shall come into force on 5th December 2005.
 
-### 2. Interpretation
+### 2. Interpretation[^c-0b2965a9b572dfb72e756b6c43b530a2]
 
 In these Regulations—
 
@@ -65,7 +69,7 @@ In these Regulations—
 
 ## PART 2 — LESS FAVOURABLE TREATMENT: JUSTIFICATION
 
-### 3. Circumstances in which mental incapacity justification does not apply
+### 3. Circumstances in which mental incapacity justification does not apply[^c-362cd1b190641ea79c26cdabb023c222]
 
 The conditions specified in section 21G(3)(b) of the 1995 Act shall not apply where another person is acting for a disabled person by virtue of—
 
@@ -73,7 +77,7 @@ The conditions specified in section 21G(3)(b) of the 1995 Act shall not apply wh
 - (b) functions conferred by or under Part 7 of the Mental Health Act 1983[^f00003]; or
 - (c) powers exercisable in relation to the disabled person’s property or affairs in consequence of the appointment, under the law of Scotland, of a guardian, tutor or judicial factor.
 
-### 4. Circumstances in which less favourable treatment is justified: guarantees
+### 4. Circumstances in which less favourable treatment is justified: guarantees[^c-62822f1673f15d3be75b6eff57e61e6c]
 
 (1) Where, for a reason which relates to the disabled person’s disability, an association treats a disabled person less favourably than it treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 21G(1) of the 1995 Act in the circumstances specified in paragraph (2).
 
@@ -87,7 +91,7 @@ The conditions specified in section 21G(3)(b) of the 1995 Act shall not apply wh
 
 (3) In this regulation “guarantee” includes any document having the effect referred to in paragraph (2)(a) whether or not that document is described as a guarantee by the association.
 
-### 5. Circumstances in which less favourable treatment is justified: deposits
+### 5. Circumstances in which less favourable treatment is justified: deposits[^c-3e219c17906adcd63c2cd99222f96a06]
 
 (1) Where, for a reason which relates to the disabled person’s disability, an association treats a disabled person less favourably than it treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 21G(1) of the 1995 Act in the circumstances specified in paragraph (2).
 
@@ -99,7 +103,9 @@ The conditions specified in section 21G(3)(b) of the 1995 Act shall not apply wh
 
 ## PART 3 — REASONABLE ADJUSTMENTS
 
-### 6. Members, associates and guests: benefits, facilities or services
+**Not yet in force.**
+
+### 6. Members, associates and guests: benefits, facilities or services[^c-ef89b669fc7ca330977068667b0a25ad]
 
 (1) Where an association has a practice, policy or procedure which makes or would make it impossible or unreasonably difficult for disabled persons who are members, associates or guests to make use of a benefit, facility or service which it provides, or is prepared to provide, to other members, associates or guests as the case may be, it is the duty of the association to take such steps as it is reasonable in all the circumstances to take in order to change that practice, policy or procedure so that it no longer has that effect.
 
@@ -119,7 +125,7 @@ it is the duty of the association providing that benefit, facility or service to
 
 (4) It is unlawful for an association to discriminate against a disabled person who is a member, associate or guest by failing to comply with a duty imposed on it by this regulation in circumstances in which the effect of that failure is to make it impossible or unreasonably difficult for the disabled person who is a member, associate or guest to make use of any benefit, facility or service which it provides, or is prepared to provide, to other members, associates or guests as the case may be.
 
-### 7. Members and associates: membership
+### 7. Members and associates: membership[^c-5b12ae718cf58b7bf521ad7bf0d677d6]
 
 (1) Where an association has a practice, policy or procedure which makes or would make it impossible or unreasonably difficult for disabled persons who are members or associates, in comparison with members or associates who are not disabled, to retain their membership or rights as an associate, or to avoid having their membership or rights as an associate varied, it is the duty of the association to take such steps as it is reasonable in all the circumstances to take in order to change that practice, policy or procedure so that it no longer has that effect.
 
@@ -132,7 +138,7 @@ it is the duty of the association to take such steps as it is reasonable in all 
 
 (3) It is unlawful for an association to discriminate against a disabled person who is a member or associate by failing to comply with a duty imposed on it by this regulation in circumstances in which the effect of that failure is to make it impossible or unreasonably difficult for the disabled person who is a member or associate, in comparison with members or associates who are not disabled, to retain their membership or rights as an associate, or to avoid having their membership or rights as an associate varied.
 
-### 8. Persons who might wish to become members
+### 8. Persons who might wish to become members[^c-dd470ef41a1f2776c73543d4b1535cb7]
 
 (1) Where an association has a practice, policy or procedure which makes it impossible or unreasonably difficult for disabled persons, in comparison with persons who are not disabled, to be admitted as members of the association, it is the duty of the association to take such steps as it is reasonable in all the circumstances to take in order to change that practice, policy or procedure so that it no longer has that effect.
 
@@ -145,7 +151,7 @@ it is the duty of the association to take such steps as it is reasonable in all 
 
 (3) It is unlawful for an association to discriminate against a disabled person by failing to comply with a duty imposed on it by this regulation in circumstances in which the effect of that failure is to make it impossible or unreasonably difficult for the disabled person, in comparison with persons who are not disabled, to be admitted as a member of the association.
 
-### 9. Persons who are likely to become guests
+### 9. Persons who are likely to become guests[^c-923af2f03a57876d1ae2d41ada22ee0b]
 
 (1) Where an association has a practice, policy or procedure which makes it impossible or unreasonably difficult for disabled persons, in comparison with persons who are not disabled, to be invited as guests of the association, it is the duty of the association to take such steps as it is reasonable in all the circumstances to take in order to change that practice, policy or procedure so that it no longer has that effect.
 
@@ -158,7 +164,7 @@ it is the duty of the association to take such steps as it is reasonable in all 
 
 (3) It is unlawful for an association to discriminate against a disabled person by failing to comply with a duty imposed on it by this regulation in circumstances in which the effect of that failure is to make it impossible or unreasonably difficult for the disabled person, in comparison with persons who are not disabled, to be invited as a guest of the association.
 
-### 10. Duty of associations to make adjustments relating to physical features
+### 10. Duty of associations to make adjustments relating to physical features[^c-fdcf716fef14b69b70464e7387a2ec72]
 
 The duty at regulation 6(2) to take steps for a purpose relating to a physical feature applies, for example, to the following physical features (whether permanent or temporary)—
 
@@ -170,7 +176,7 @@ The duty at regulation 6(2) to take steps for a purpose relating to a physical f
   - (ii) for the purpose of providing such benefits, facilities or services;
 - (e) any other physical element or quality of any land comprised in the premises occupied by the association.
 
-### 11. Reasonableness where consent of third party necessary for an adjustment to physical features of premises
+### 11. Reasonableness where consent of third party necessary for an adjustment to physical features of premises[^c-76b7e94262b958484d22133c9d9dbe50]
 
 (1) This regulation prescribes particular circumstances, for the purposes of regulation 6(2), in which it is reasonable, and in which it is not reasonable, for an association to have to take the steps specified in this regulation.
 
@@ -183,7 +189,7 @@ it is reasonable for the association to have to request that consent; but it is 
 
 (3) In this regulation “binding obligation” means a legally binding obligation (not contained in a lease) in relation to premises whether arising from an agreement or otherwise.
 
-### 12. Reasonableness and design standards
+### 12. Reasonableness and design standards[^c-f7385fc06a58547327cc17cfef0b950e]
 
 (1) This regulation prescribes particular circumstances, for the purposes of regulation 6(2), in which it is not reasonable for an association to have to take the steps specified in this regulation.
 
@@ -194,7 +200,7 @@ it is reasonable for the association to have to request that consent; but it is 
 
 (3) Whether a physical feature satisfies the relevant design standard shall be determined in accordance with the Schedule.
 
-### 13. Duty of associations to make adjustments: justification
+### 13. Duty of associations to make adjustments: justification[^c-2a9022604641f9efbb464ddb77af7cf8]
 
 (1) For the purposes of section 21G(6) of the 1995 Act, failure to comply with a duty set out in any of regulations 6 to 9 is justified only if—
 
@@ -212,7 +218,7 @@ it is reasonable for the association to have to request that consent; but it is 
 - (b) functions conferred by or under Part 7 of the Mental Health Act 1983; or
 - (c) powers exercisable in relation to the disabled person’s property or affairs in consequence of the appointment, under the law of Scotland, of a guardian, tutor or judicial factor.
 
-### 14. Duty of associations to make adjustments: limitations
+### 14. Duty of associations to make adjustments: limitations[^c-e988263fc0c73cb1b30a25a561f9d8da]
 
 The duties set out in this Part of these Regulations do not require—
 
@@ -229,13 +235,15 @@ Department for Work and Pensions
 
 23rd November 2005
 
+**Not yet in force.**
+
 ## SCHEDULE — REMOVAL OR ALTERATION OF PHYSICAL FEATURES: DESIGN STANDARDS
 
 Regulation 12(3)
 
 ### Definition of “relevant design standard”
 
-**1.** (1) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in England or Wales, satisfies the relevant design standard for the purposes of regulation 12(2) where it accords with the relevant objectives, design considerations and provisions in Approved Document M.
+**1.**[^c-807b1d89c353f3cca3ea35f0e7b5975c] (1) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in England or Wales, satisfies the relevant design standard for the purposes of regulation 12(2) where it accords with the relevant objectives, design considerations and provisions in Approved Document M.
 
 (2) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in Scotland, satisfies the relevant design standard for the purposes of regulation 12(2) where—
 
@@ -249,7 +257,7 @@ Regulation 12(3)
 
 ### Buildings in England and Wales
 
-**2.** (1) For the purposes of this paragraph and paragraph 1(1)—
+**2.**[^c-60533136c64bde0e8a6e4465328193b8] (1) For the purposes of this paragraph and paragraph 1(1)—
 
 - (a) “Approved Document M” means—
   - (i) the 1992 edition of the document of that title approved by the Secretary of State as practical guidance on meeting the requirements of Part M of Schedule 1 to the Building Regulations 1991[^f00004], first published for the Department of the Environment by Her Majesty’s Stationery Office in 1991 (ISBN 011 752447 6); or
@@ -270,7 +278,7 @@ Regulation 12(3)
 
 ### Buildings in Scotland
 
-**3.** (1) For the purposes of this paragraph and paragraph 1(2)—
+**3.**[^c-7beaa481c4ae73dcac4b366abe955531] (1) For the purposes of this paragraph and paragraph 1(2)—
 
 - (a) “Technical Standards” means the Technical Standards defined by regulation 2(1) of the Building Standards (Scotland) Regulations 1990[^f00006] in effect at the time when the physical feature was provided in or in connection with the building;
 - (b) “Technical Handbook” means the Scottish Building Standards Agency Technical Handbook for non-domestic buildings approved by the Scottish Ministers as guidance meeting the requirements of the Building (Scotland) Regulations 2004[^f00007], published by Astron for the Scottish Building Standards Agency on 1st November 2004 (ISBN 09546292 3 X).
@@ -317,11 +325,45 @@ The Schedule refers to “Approved Document M” (in the case of England and Wal
 
 [^f00002]: Footnote: Sections 21F, 21G and 21H were inserted by section 12 of the Disability Discrimination Act 2005; section 67(3) was amended by paragraphs 1 and 33(3) of Schedule 1 to the Disability Discrimination Act 2005; section 68(1), which was amended by paragraphs 1 and 34 of Schedule 1 to the Disability Discrimination Act 2005, is cited because of the meaning there given to “prescribed” and “regulations”.
 
+[^c-39a06772190c14bf979865999b608d08]: Commencement: Reg. 1 in force at 5.12.2005, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/3)
+
+[^c-0b2965a9b572dfb72e756b6c43b530a2]: Commencement: Reg. 2 in force at 5.12.2005, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/3)
+
+[^c-362cd1b190641ea79c26cdabb023c222]: Commencement: Reg. 3 in force at 5.12.2005, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/3)
+
 [^f00003]: Footnote: [1983 c. 20](https://www.legislation.gov.uk/ukpga/1983/20). Part 7 is repealed by section 66 and Schedule 7 of the Mental Capacity Act [2005 (c. 9)](https://www.legislation.gov.uk/ukpga/2005/9) which are not yet in force.
+
+[^c-62822f1673f15d3be75b6eff57e61e6c]: Commencement: Reg. 4 in force at 5.12.2005, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/3)
+
+[^c-3e219c17906adcd63c2cd99222f96a06]: Commencement: Reg. 5 in force at 5.12.2005, see [reg. 1(3)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/3)
+
+[^c-ef89b669fc7ca330977068667b0a25ad]: Commencement: Reg. 6 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-5b12ae718cf58b7bf521ad7bf0d677d6]: Commencement: Reg. 7 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-dd470ef41a1f2776c73543d4b1535cb7]: Commencement: Reg. 8 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-923af2f03a57876d1ae2d41ada22ee0b]: Commencement: Reg. 9 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-fdcf716fef14b69b70464e7387a2ec72]: Commencement: Reg. 10 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-76b7e94262b958484d22133c9d9dbe50]: Commencement: Reg. 11 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-f7385fc06a58547327cc17cfef0b950e]: Commencement: Reg. 12 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-2a9022604641f9efbb464ddb77af7cf8]: Commencement: Reg. 13 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-e988263fc0c73cb1b30a25a561f9d8da]: Commencement: Reg. 14 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-807b1d89c353f3cca3ea35f0e7b5975c]: Commencement: Sch. para. 1 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
+
+[^c-60533136c64bde0e8a6e4465328193b8]: Commencement: Sch. para. 2 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
 
 [^f00004]: Footnote: S.I. [1991/2768](https://www.legislation.gov.uk/uksi/1991/2768) (revoked by S.I. [2000/2531](https://www.legislation.gov.uk/uksi/2000/2531) as from 1 January 2001, except in relation to building work carried out or to be carried out in accordance with a building notice, an initial notice, an amendment notice or a public body’s notice given to, or full plans deposited with, a local authority, before that date).
 
 [^f00005]: Footnote: S.I. [2000/2531](https://www.legislation.gov.uk/uksi/2000/2531) (Part M substituted by S.I. [2003/2692](https://www.legislation.gov.uk/uksi/2003/2692)).
+
+[^c-7beaa481c4ae73dcac4b366abe955531]: Commencement: Sch. para. 3 in force at 4.12.2006, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2005/3258/regulation/1/2)
 
 [^f00006]: Footnote: S.I. [1990/2179 (S.187)](https://www.legislation.gov.uk/uksi/1990/2179) (as amended by [S.S.I. 1999/173](https://www.legislation.gov.uk/ssi/1999/173) and [S.S.I. 2001/320](https://www.legislation.gov.uk/ssi/2001/320)).
 

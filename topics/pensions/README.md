@@ -23,7 +23,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Police Pensions Act 1976](../../uk-parliament/acts/public/1976/35-police-pensions-act-1976.md) — 47 regulations on this topic made under it
 - [Fire Services Act 1947](../../uk-parliament/acts/public/geo6-10-11/41-fire-services-act-1947.md) — 42 regulations on this topic made under it
 - [Fire and Rescue Services Act 2004](../../uk-parliament/acts/public/2004/21-fire-and-rescue-services-act-2004/README.md) *(changes pending)* — 42 regulations on this topic made under it
-- [Judicial Pensions and Retirement Act 1993](../../uk-parliament/acts/public/1993/8-judicial-pensions-and-retirement-act-1993/README.md) *(changes pending)* — 41 regulations on this topic made under it
+- [Judicial Pensions and Retirement Act 1993](../../uk-parliament/acts/public/1993/8-judicial-pensions-and-retirement-act-1993/README.md) *(changes pending)* — 40 regulations on this topic made under it
 - [The Welfare Reform and Pensions (Northern Ireland) Order 1999](../../northern-ireland/orders-in-council/1999/3147-the-welfare-reform-and-pensions-northern-ireland-order-1999/README.md) *(changes pending)* — 40 regulations on this topic made under it
 - [Pensions Act 2014](../../uk-parliament/acts/public/2014/19-pensions-act-2014/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Social Security Pensions (Northern Ireland) Order 1975](../../northern-ireland/orders-in-council/1975/1503-social-security-pensions-northern-ireland-order-1975.md) — 30 regulations on this topic made under it
@@ -55,7 +55,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2050 in force, by year:
+2049 in force, by year:
 
 | year | in force |
 |---|---|
@@ -78,7 +78,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 63 |
 | [2009](2009.md) | 58 |
 | [2008](2008.md) | 51 |
-| [2007](2007.md) | 57 |
+| [2007](2007.md) | 56 |
 | [2006](2006.md) | 111 |
 | [2005](2005.md) | 172 |
 | [2004](2004.md) | 30 |

@@ -5,7 +5,7 @@ type: WelshNationalAssemblyAct
 category: primary
 status: revised
 made_date: '2019-09-10'
-text_date: '2026-01-01'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/anaw/2019/4
 pdf_urls:
@@ -24,7 +24,7 @@ summary: ''
 
 # Legislation (Wales) Act 2019
 
-> Text as at 2026-01-01.
+> Text as at 2026-12-01.
 >
 > Extent: England, Wales.
 

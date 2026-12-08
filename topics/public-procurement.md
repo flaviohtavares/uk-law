@@ -13,7 +13,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-83 in force.
+82 in force.
 
 **2026**
 
@@ -134,10 +134,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Cleaner Road Transport Vehicles (Scotland) Regulations 2010](../scotland/regulations/2010/0000-0499/390-the-cleaner-road-transport-vehicles-scotland-regulations-2010.md)
 - [The Public Services Reform (Scotland) Act 2010 (Consequential Modifications) Order 2010](../scotland/regulations/2010/0000-0499/222-the-public-services-reform-scotland-act-2010-consequential-modifications-order-2.md)
-
-**2008**
-
-- [The Public Contracts and Utilities Contracts (Common Procurement Vocabulary Codes) Amendment (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/291-the-public-contracts-and-utilities-contracts-common-procurement-vocabulary-codes.md) *(as originally made)*
 
 **2006**
 

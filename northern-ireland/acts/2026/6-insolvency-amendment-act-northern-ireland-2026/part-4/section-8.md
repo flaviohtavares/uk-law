@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 8
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '8'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 8
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 8. Abolition of requirements to hold meetings: individual insolvency[^c-b2b7d9dde16933f8bcba19a89653ba1d]
+## 8. Abolition of requirements to hold meetings: individual insolvency[^c-b2b7d9dde16933f8bcba19a89653ba1d][^c-67ede21818e248c7588583504c9fdc27]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) After Article 345 insert—
 
@@ -142,3 +140,5 @@ summary: ''
 ## Annotations
 
 [^c-b2b7d9dde16933f8bcba19a89653ba1d]: Commencement: S. 8 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-67ede21818e248c7588583504c9fdc27]: Commencement: [S. 8](https://www.legislation.gov.uk/nia/2026/6/section/8) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(b)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/b) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

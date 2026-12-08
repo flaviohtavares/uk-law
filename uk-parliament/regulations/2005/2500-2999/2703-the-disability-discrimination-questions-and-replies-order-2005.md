@@ -3,16 +3,16 @@ title: The Disability Discrimination (Questions and Replies) Order 2005
 id: uksi/2005/2703
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2005-09-28'
-text_date: null
-extent: null
+text_date: '2005-09-28'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2005/2703
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2005/2703/pdfs/uksiem_20052703_en.pdf
 - http://www.legislation.gov.uk/uksi/2005/2703/pdfs/uksi_20052703_en.pdf
-- http://www.legislation.gov.uk/uksi/2005/2703/made/data.pdf
-pending_changes: 4
+- http://www.legislation.gov.uk/uksi/2005/2703/data.pdf
+pending_changes: 11
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Disability Discrimination (Questions and Replies) Order 2005
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (11).** Text as at 2005-09-28. See https://www.legislation.gov.uk/changes/affected/uksi/2005/2703
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2005 No. 2703
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State for Work and Pensions, in exercise of the powers conferred upon him by section 56(2) and (4) and section 67(3) of the Disability Discrimination Act 1995[^f00001], hereby makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-9d7578d7bec5817e279407976197b904]
 
 (1) This Order may be cited as the Disability Discrimination (Questions and Replies) Order 2005 and shall come into force on 5th December 2005.
 
@@ -51,7 +57,7 @@ The Secretary of State for Work and Pensions, in exercise of the powers conferre
 - “the Act” means the Disability Discrimination Act 1995;
 - “court” means a county court or, in Scotland, the sheriff court.
 
-## 2. Forms for questions and replies
+## 2. Forms for questions and replies[^c-8d5ca9dfdec87799b47436af68dd88d4]
 
 The forms respectively set out in Schedules 1 and 2 to this Order or forms to the like effect with such variation as the circumstances may require are, respectively, hereby prescribed for the purposes of section 56 of the Act for cases falling within Part 3 of the Act (discrimination in other areas), other than section 21A (employment services)[^f00002] and sections 19 to 21 (discrimination in relation to services and duty to make adjustments) in so far as sections 19 to 21 relate to a group insurance arrangement[^f00003], as forms—
 
@@ -60,7 +66,7 @@ The forms respectively set out in Schedules 1 and 2 to this Order or forms to th
 
 and articles 3 and 4 of this Order shall apply to such cases.
 
-## 3. Period for service of questions
+## 3. Period for service of questions[^c-f819561b09715016c8480d6a126424e6]
 
 In proceedings before a court, a question shall, for the purposes of section 56(3) of the Act, only be admissible as evidence in any proceedings under Part 3 of the Act, other than section 21A (employment services) and sections 19 to 21 in so far as sections 19 to 21 relate to a group insurance arrangement—
 
@@ -69,7 +75,7 @@ In proceedings before a court, a question shall, for the purposes of section 56(
   - (ii) where the dispute has been referred by the Disability Rights Commission for conciliation in pursuance of arrangements under section 28[^f00004] of the Act, if it was served within the period of eight months beginning on the date of the act complained of;
 - (b) where proceedings have commenced, only if it is served with leave of the court and within the period specified by it.
 
-## 4. Manner of service of questions and replies
+## 4. Manner of service of questions and replies[^c-499bf7fd7e6583ec7c7bcceed3bcd262]
 
 A question or, as the case may be, a reply may be duly served—
 
@@ -78,7 +84,7 @@ A question or, as the case may be, a reply may be duly served—
 - (c) where the person to be served is a body corporate or is a trade union or employers' association within the meaning of the Trade Union and Labour Relations (Consolidation) Act 1992[^f00005], by delivering it to the secretary or clerk of the body, union or association at its registered or principal office or by sending it by post to the secretary or clerk at that office; or
 - (d) where the person to be served is acting by a solicitor, by delivering it at, or by sending it by post to, the solicitor’s address for service.
 
-## 5. Amendment of the Disability Discrimination (Questions and Replies) Order 2004
+## 5. Amendment of the Disability Discrimination (Questions and Replies) Order 2004[^c-458eaf781d90a6620b4c40f76d9286d4]
 
 (1) Amend the Disability Discrimination (Questions and Replies) Order 2004[^f00006] as follows.
 
@@ -119,13 +125,13 @@ Department for Work and Pensions
 
 28th September 2005
 
-## SCHEDULE 1 — THE DISABILITY DISCRIMINATION ACT 1995, section 56(2)(a)
+## SCHEDULE 1 — THE DISABILITY DISCRIMINATION ACT 1995, section 56(2)(a)[^c-ced3ac8bfe6f1d526379e2cf5054bc89]
 
 Article 2
 
 [image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_001) [image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_002)
 
-## SCHEDULE 2 — THE DISABILITY DISCRIMINATION ACT 1995, section 56(2)(b)
+## SCHEDULE 2 — THE DISABILITY DISCRIMINATION ACT 1995, section 56(2)(b)[^c-5e28fa61ba692dbc012be43e99db238e]
 
 Article 2
 
@@ -149,14 +155,28 @@ An assessment of the impact of this Order on business, charities and the volunta
 
 [^f00001]: Footnote: [1995 c. 50](https://www.legislation.gov.uk/ukpga/1995/50). Section 56 of the 1995 Act was substituted by section 17 of the Disability Discrimination Act [2005 (c. 13)](https://www.legislation.gov.uk/ukpga/2005/13) (“the 2005 Act”) and section 67(3) of the 1995 Act was amended by paragraphs 1, 33(1) and (3) of Schedule 1 to the 2005 Act.
 
+[^c-9d7578d7bec5817e279407976197b904]: Commencement: Art. 1 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+
+[^c-8d5ca9dfdec87799b47436af68dd88d4]: Commencement: Art. 2 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+
 [^f00002]: Footnote: Section 21A was inserted by S.I. [2003/1673](https://www.legislation.gov.uk/uksi/2003/1673) and amended by paragraphs 1 and 15 of Schedule 1 to the 2005 Act.
 
 [^f00003]: Footnote: The definition of “group insurance arrangement” was inserted in section 68(1) of the Disability Discrimination Act 1995 by section 11(3) of the 2005 Act.
 
+[^c-f819561b09715016c8480d6a126424e6]: Commencement: Art. 3 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+
 [^f00004]: Footnote: Section 28 was substituted by section 10 of the Disability Rights Commission Act [1999 (c. 17)](https://www.legislation.gov.uk/ukpga/1999/17).
 
+[^c-499bf7fd7e6583ec7c7bcceed3bcd262]: Commencement: Art. 4 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+
 [^f00005]: Footnote: [1992 c. 52](https://www.legislation.gov.uk/ukpga/1992/52).
+
+[^c-458eaf781d90a6620b4c40f76d9286d4]: Commencement: Art. 5 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
 [^f00006]: Footnote: S.I. [2004/1168](https://www.legislation.gov.uk/uksi/2004/1168).
 
 [^f00007]: Footnote: The definition of “group insurance arrangement” was inserted in section 68(1) of the Disability Discrimination Act 1995 by section 11(3) of the Disability Discrimination Act 2005.
+
+[^c-ced3ac8bfe6f1d526379e2cf5054bc89]: Commencement: Sch. 1 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+
+[^c-5e28fa61ba692dbc012be43e99db238e]: Commencement: Sch. 2 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)

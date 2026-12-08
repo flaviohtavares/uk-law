@@ -3,15 +3,15 @@ title: Insolvency (Amendment) Act (Northern Ireland) 2026
 id: nia/2026/6
 type: NorthernIrelandAct
 category: primary
-status: revised
+status: revised-with-pending-changes
 made_date: '2026-06-24'
-text_date: '2026-06-25'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6
 pdf_urls:
 - http://www.legislation.gov.uk/nia/2026/6/pdfs/nia_20260006_en.pdf
 - http://www.legislation.gov.uk/nia/2026/6/data.pdf
-pending_changes: 0
+pending_changes: 11
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026
 
-> Text as at 2026-06-25.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
@@ -41,15 +41,11 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 1 — Introductory](part-1/section-1.md)
 
 ### Part 2 — Office-holder actions
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 2 — Power for administrator to bring claim for fraudulent or wrongful trading](part-2/section-2.md)
 - [Section 3 — Power for liquidator or administrator to assign causes of action](part-2/section-3.md)
@@ -59,8 +55,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 5 — Exercise of powers by liquidator: removal of need for sanction](part-3/section-5.md)
 - [Section 6 — Exercise of powers by trustee in bankruptcy: removal of need for sanction](part-3/section-6.md)
 
@@ -68,13 +62,9 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 #### Chapter 1 — Principal amendments
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 7 — Abolition of requirements to hold meetings: company insolvency](part-4/section-7.md)
 - [Section 8 — Abolition of requirements to hold meetings: individual insolvency](part-4/section-8.md)
@@ -84,8 +74,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 #### Chapter 2 — Further amendments: Company insolvency
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 ##### Moratoriums
 
@@ -101,8 +89,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 14 — Nominee’s report on company’s proposal](part-4/section-14.md)
 - [Section 15 — Summoning of meetings](part-4/section-15.md)
 - [Section 16 — Decisions of meetings](part-4/section-16.md)
@@ -115,8 +101,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 21 — Administration](part-4/section-21.md)
 - [Section 22 — Offences](part-4/section-22.md)
 
@@ -124,16 +108,12 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 23 — Report by administrative receiver](part-4/section-23.md)
 - [Section 24 — Committee of creditors](part-4/section-24.md)
 
 ##### Winding up
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 25 — Progress report to company](part-4/section-25.md)
 - [Section 26 — Final meeting prior to dissolution](part-4/section-26.md)
@@ -174,8 +154,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 59 — Definition of “the relevant date”](part-4/section-59.md)
 - [Section 60 — Admissibility of evidence in statement of affairs etc](part-4/section-60.md)
 - [Section 61 — Representation of corporations at meetings](part-4/section-61.md)
@@ -185,13 +163,9 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 ##### Individual voluntary arrangements
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 63 — Nominee’s report on debtor’s proposal](part-4/section-63.md)
 - [Section 64 — Debtor’s proposal and nominee’s report](part-4/section-64.md)
@@ -208,8 +182,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 ##### Bankruptcy
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 74 — Definition of “bankrupt’s estate”](part-4/section-74.md)
 - [Section 75 — Default in connection with voluntary arrangement](part-4/section-75.md)
@@ -230,16 +202,12 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 88 — Extension of administrator’s term of office](part-5/section-88.md)
 - [Section 89 — Administration: payments to unsecured creditors](part-5/section-89.md)
 
 ### Part 6 — Small debts
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 90 — Creditors not required to prove small debts: company insolvency](part-6/section-90.md)
 - [Section 91 — Creditors not required to prove small debts: individual insolvency](part-6/section-91.md)
@@ -255,8 +223,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 ### Part 8 — Voluntary arrangements
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 93 — Abolition of fast-track voluntary arrangements](part-8/section-93.md)
 
@@ -298,8 +264,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 - [Section 102 — Miscellaneous provision about insolvency law](part-11/section-102.md)
 - [Section 103 — Notice of proposed resolution for voluntary winding up](part-11/section-103.md)
 - [Section 104 — Notice of result of resolution to wind up voluntarily](part-11/section-104.md)
@@ -309,8 +273,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 ### Part 12 — Insolvent Partnerships
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 - [Section 107 — Amendments of the 1995 Order](part-12/section-107.md)
 - [Section 108 — Voluntary arrangements of insolvent partnerships](part-12/section-108.md)
@@ -334,8 +296,6 @@ Be it enacted by being passed by the Northern Ireland Assembly and assented to b
 - [Section 121 — Short title](part-13/section-121.md)
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 Schedules
 

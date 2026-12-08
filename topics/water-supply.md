@@ -229,7 +229,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **1992**
 
 - [The Central Regional Council (Gartmorn Reservoir) Byelaws Extension Order 1992](../uk-parliament/regulations/1992/0000-0499/356-the-central-regional-council-gartmorn-reservoir-byelaws-extension-order-1992.md) *(as originally made)*
-- [The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992](../uk-parliament/regulations/1992/1000-1499/1332-the-council-tax-administration-and-enforcement-scotland-regulations-1992.md) *(changes pending)*
+- [The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992](../uk-parliament/regulations/1992/1000-1499/1332-the-council-tax-administration-and-enforcement-scotland-regulations-1992.md)
 - [The Council Tax (Discounts) (Scotland) Order 1992](../uk-parliament/regulations/1992/1000-1499/1408-the-council-tax-discounts-scotland-order-1992.md) *(as originally made)*
 - [The Council Tax (Discounts) (Scotland) Regulations 1992](../uk-parliament/regulations/1992/1000-1499/1409-the-council-tax-discounts-scotland-regulations-1992.md)
 - [The Council Tax (Exempt Dwellings) (Scotland) Amendment Order 1992](../uk-parliament/regulations/1992/2500-2999/2796-the-council-tax-exempt-dwellings-scotland-amendment-order-1992.md) *(as originally made)*

@@ -3,15 +3,15 @@ title: The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regu
 id: ssi/2008/240
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-06-06'
-text_date: null
-extent: null
+text_date: '2008-06-30'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/240
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssien_20080240_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssi_20080240_en.pdf
-- http://www.legislation.gov.uk/ssi/2008/240/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2008/240/data.pdf
 pending_changes: 24
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (24).** Text as at 2008-06-30. See https://www.legislation.gov.uk/changes/affected/ssi/2008/240
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2008 No. 240
 
@@ -42,7 +46,7 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by sections 12(3), 33, 36(1), (2)(a), (e) and (g) and 41A of the Legal Aid (Scotland) Act 1986[^f00001] and all other powers enabling them to do so.
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-9f4c94c92beb7cdc78b5cbf96c2ee2f0]
 
 (1) These Regulations may be cited as the Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008 and come into force on 30th June 2008.
 
@@ -52,7 +56,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 ## Fees etc.
 
-### 2. Criminal legal aid and assistance by way of representation
+### 2. Criminal legal aid and assistance by way of representation[^c-305a31e5de66bdd7f6d28d919cb5888d]
 
 (1) The Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999[^f00002] are amended as follows.
 
@@ -178,7 +182,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 - (a) a Schedule 1A containing a table of payments for relevant criminal legal aid (as defined);
 - (b) a Schedule 1B containing the table of payments for relevant ABWOR (as defined).
 
-### 3. Advice and assistance
+### 3. Advice and assistance[^c-0d9c70eb349e798e2c6fda180046555d]
 
 (1) The Advice and Assistance (Scotland) Regulations 1996 are amended as follows.
 
@@ -277,7 +281,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
   - (viii) in entry E, for “8 pence” substitute “9 pence” and for “copies” substitute “copied”;
 - (c) omit paragraph 2.
 
-### 4. Duty solicitors
+### 4. Duty solicitors[^c-88d8c4e96d9f20a67db65490c7d23161]
 
 (1) The Criminal Legal Aid (Scotland) (Fees) Regulations 1989[^f00005] are amended as follows.
 
@@ -321,7 +325,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 ## Further provision
 
-### 5. Supply of information by assisted persons etc.
+### 5. Supply of information by assisted persons etc.[^c-d948aeba57a9b0b504c99909401eb09f]
 
 (1) A person who is receiving, or has received, criminal legal assistance must supply the Board with such information (including documents) as the Board may require from the person for the purposes of performing its functions under the Legal Aid (Scotland) Act 1986.
 
@@ -332,7 +336,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 (3) In this regulation, reference to counsel includes reference to a solicitor advocate.
 
-### 6. Withholding payment in certain summary criminal matters
+### 6. Withholding payment in certain summary criminal matters[^c-2f38520cbccd7e498b35317df4544fcc]
 
 (1) Paragraphs (2) and (3) apply where, under the Legal Aid (Scotland) Act 1986–
 
@@ -348,7 +352,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 - (a) withhold (wholly) payment from the Fund in respect of the provision; or
 - (b) if such payment has been made, fully recover it.
 
-### 7. Single payment in summary criminal cases
+### 7. Single payment in summary criminal cases[^c-1dd0519e0a6d3af64f928343df8c4cff]
 
 (1) Paragraphs (3) and (4) apply where, under the Legal Aid (Scotland) Act 1986, more than one relevant type of criminal legal assistance is made to the same person in respect of the same matter.
 
@@ -376,7 +380,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 ## Miscellaneous
 
-### 8. Miscellaneous
+### 8. Miscellaneous[^c-0733953233131348d5c1e0e325fda7cf]
 
 (1) The Advice and Assistance (Scotland) Amendment (No. 2) Regulations 2006[^f00006] are revoked.
 
@@ -395,7 +399,7 @@ Edinburgh
 
 6th June 2008
 
-## SCHEDULE
+## SCHEDULE[^c-e6bae748f50709872d4c2b779d338369]
 
 Regulation 2(10)
 
@@ -472,14 +476,32 @@ They make provision to allow for a single (consolidated) payment where different
 
 [^f00001]: Footnote: [1986 c. 47](https://www.legislation.gov.uk/ukpga/1986/47) (as relevantly amended). Functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-9f4c94c92beb7cdc78b5cbf96c2ee2f0]: Commencement: Reg. 1 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-305a31e5de66bdd7f6d28d919cb5888d]: Commencement: Reg. 2 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
 [^f00002]: Footnote: S.I. [1999/491](https://www.legislation.gov.uk/uksi/1999/491).
 
 [^f00003]: Footnote: Criminal Procedure (Scotland) Act [1995 (c. 46)](https://www.legislation.gov.uk/ukpga/1995/46).
 
 [^f00004]: Footnote: S.I. [1996/2447](https://www.legislation.gov.uk/uksi/1996/2447).
 
+[^c-0d9c70eb349e798e2c6fda180046555d]: Commencement: Reg. 3 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-88d8c4e96d9f20a67db65490c7d23161]: Commencement: Reg. 4 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
 [^f00005]: Footnote: S.I. [1989/1491](https://www.legislation.gov.uk/uksi/1989/1491).
 
+[^c-d948aeba57a9b0b504c99909401eb09f]: Commencement: Reg. 5 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-2f38520cbccd7e498b35317df4544fcc]: Commencement: Reg. 6 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-1dd0519e0a6d3af64f928343df8c4cff]: Commencement: Reg. 7 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-0733953233131348d5c1e0e325fda7cf]: Commencement: Reg. 8 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
 [^f00006]: Footnote: [S.S.I. 2006/233](https://www.legislation.gov.uk/ssi/2006/233).
+
+[^c-e6bae748f50709872d4c2b779d338369]: Commencement: Sch. in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
 [^f00007]: Footnote: S.I. [1996/513](https://www.legislation.gov.uk/uksi/1996/513).

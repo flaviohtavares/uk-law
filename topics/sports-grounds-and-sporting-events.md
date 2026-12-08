@@ -9,7 +9,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Safety of Sports Grounds Act 1975](../uk-parliament/acts/public/1975/52-safety-of-sports-grounds-act-1975.md) — 51 regulations on this topic made under it
 - [Football Spectators Act 1989](../uk-parliament/acts/public/1989/37-football-spectators-act-1989.md) *(changes pending)* — 44 regulations on this topic made under it
 - [Criminal Law (Consolidation) (Scotland) Act 1995](../uk-parliament/acts/public/1995/39-criminal-law-consolidation-scotland-act-1995.md) *(changes pending)* — 16 regulations on this topic made under it
-- [Glasgow Commonwealth Games Act 2008](../scotland/acts/2008/4-glasgow-commonwealth-games-act-2008.md) — 11 regulations on this topic made under it
 - [Football (Offences) Act 1991](../uk-parliament/acts/public/1991/19-football-offences-act-1991.md) — 8 regulations on this topic made under it
 - [Football Governance Act 2025](../uk-parliament/acts/public/2025/21-football-governance-act-2025/README.md) — 7 regulations on this topic made under it
 - [Fire Safety and Safety of Places of Sport Act 1987](../uk-parliament/acts/public/1987/27-fire-safety-and-safety-of-places-of-sport-act-1987.md) — 5 regulations on this topic made under it

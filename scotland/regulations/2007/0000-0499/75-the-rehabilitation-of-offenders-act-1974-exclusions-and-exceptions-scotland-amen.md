@@ -3,15 +3,15 @@ title: The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Sco
 id: ssi/2007/75
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-13'
-text_date: null
-extent: null
+text_date: '2007-02-14'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/75
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/75/pdfs/ssien_20070075_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/75/pdfs/ssi_20070075_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/75/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/75/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Amendment Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-02-14. See https://www.legislation.gov.uk/changes/affected/ssi/2007/75
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 75
 
@@ -36,17 +40,17 @@ Coming into force in accordance with article 1(1)
 
 The Scottish Ministers, in exercise of the powers conferred by sections 4(4), 7(4) and 10(1) of the Rehabilitation of Offenders Act 1974[^f00001] and of all other powers enabling them in that behalf, hereby make the following Order, a draft of which has, in accordance with section 10(2) of that Act, been laid before and approved by resolution of the Scottish Parliament:
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-64eb96095a952c81824624a17ca00a6d]
 
 (1) This Order may be cited as the Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Amendment Order 2007 and shall come into force on the day after the day on which it is made.
 
 (2) This Order extends to Scotland and, in so far as it extends beyond Scotland, it does so only as a matter of Scots law.
 
-## 2. Amendment of the Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Order 2003
+## 2. Amendment of the Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Order 2003[^c-6a25bee59b09791b3104d4cba2fab077]
 
 The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Order 2003[^f00002] is amended in accordance with the following provisions of this Order.
 
-## 3. Amendment of Schedule 1
+## 3. Amendment of Schedule 1[^c-8dc03ce5c0f2cfab8ea0ef0b1b08eedc]
 
 In Schedule 1–
 
@@ -87,7 +91,7 @@ In Schedule 1–
 
   .
 
-## 4. Amendment of Schedule 3
+## 4. Amendment of Schedule 3[^c-b196e9d9bc8cc3b891ffd5be305e0fef]
 
 In Schedule 3–
 
@@ -123,7 +127,7 @@ In Schedule 3–
 
   .
 
-## 5. Amendment of Schedule 4
+## 5. Amendment of Schedule 4[^c-20166197d5589daad62243703555dbad]
 
 In Schedule 4–
 
@@ -198,7 +202,13 @@ Professions, offices, employments and occupations set out in Schedule 4 to the 2
 
 [^f00001]: Footnote: [1974 c. 53](https://www.legislation.gov.uk/ukpga/1974/53); the functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) and the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2003 (S.I. [2003/415](https://www.legislation.gov.uk/uksi/2003/415)).
 
+[^c-64eb96095a952c81824624a17ca00a6d]: Commencement: Art. 1 in force at 14.2.2007, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2007/75/article/1/1)
+
+[^c-6a25bee59b09791b3104d4cba2fab077]: Commencement: Art. 2 in force at 14.2.2007, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2007/75/article/1/1)
+
 [^f00002]: Footnote: [S.S.I. 2003/231](https://www.legislation.gov.uk/ssi/2003/231), amended by S.I. [2003/1590](https://www.legislation.gov.uk/uksi/2003/1590), [S.S.I. 2005/445](https://www.legislation.gov.uk/ssi/2005/445) and [2006/194](https://www.legislation.gov.uk/ssi/2006/194). Prospectively amended by S.I. [2005/2011](https://www.legislation.gov.uk/uksi/2005/2011).
+
+[^c-8dc03ce5c0f2cfab8ea0ef0b1b08eedc]: Commencement: Art. 3 in force at 14.2.2007, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2007/75/article/1/1)
 
 [^f00003]: Footnote: S.I. [1991/1531](https://www.legislation.gov.uk/uksi/1991/1531); relevantly amended by S.I. [2005/1082](https://www.legislation.gov.uk/uksi/2005/1082).
 
@@ -216,6 +226,8 @@ Professions, offices, employments and occupations set out in Schedule 4 to the 2
 
 [^f00010]: Footnote: [1988 c. 33](https://www.legislation.gov.uk/ukpga/1988/33).
 
+[^c-b196e9d9bc8cc3b891ffd5be305e0fef]: Commencement: Art. 4 in force at 14.2.2007, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2007/75/article/1/1)
+
 [^f00011]: Footnote: O.J. No. L 134, 30.4.2004, p.1.
 
 [^f00012]: Footnote: O.J. No. L 134, 30.4.2004, p.114.
@@ -225,6 +237,8 @@ Professions, offices, employments and occupations set out in Schedule 4 to the 2
 [^f00014]: Footnote: [S.S.I. 2006/1](https://www.legislation.gov.uk/ssi/2006/1).
 
 [^f00015]: Footnote: [S.S.I. 2006/2](https://www.legislation.gov.uk/ssi/2006/2).
+
+[^c-20166197d5589daad62243703555dbad]: Commencement: Art. 5 in force at 14.2.2007, see [art. 1(1)](https://www.legislation.gov.uk/ssi/2007/75/article/1/1)
 
 [^f00016]: Footnote: [1984 c. 24](https://www.legislation.gov.uk/ukpga/1984/24). Section 36A was inserted by S.I. [2005/2011](https://www.legislation.gov.uk/uksi/2005/2011).
 

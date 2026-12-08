@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 49
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '49'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/49
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 49
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 49. Release of liquidator: voluntary winding up[^c-bb03c4948179b0ef23b6885eca222594]
+## 49. Release of liquidator: voluntary winding up[^c-bb03c4948179b0ef23b6885eca222594][^c-01a8fe8d4c34cf37330556f012752eeb]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) Article 147 (release of liquidator in voluntary winding up) is amended as follows.
 
@@ -57,3 +55,5 @@ summary: ''
 ## Annotations
 
 [^c-bb03c4948179b0ef23b6885eca222594]: Commencement: S. 49 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-01a8fe8d4c34cf37330556f012752eeb]: Commencement: [S. 49](https://www.legislation.gov.uk/nia/2026/6/section/49) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/v) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

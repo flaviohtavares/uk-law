@@ -3,7 +3,7 @@ title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 22
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '22'
 status: not-yet-in-force
-text_date: '2026-06-25'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/22
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

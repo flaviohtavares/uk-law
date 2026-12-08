@@ -3,15 +3,15 @@ title: The Adoption Agencies Regulations 1983
 id: uksi/1983/1964
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1983-12-30'
-text_date: null
-extent: null
+text_date: '1983-12-30'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1983/1964
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1983/1964/pdfs/uksi_19831964_en.pdf
-- http://www.legislation.gov.uk/uksi/1983/1964/made/data.pdf
-pending_changes: 92
+- http://www.legislation.gov.uk/uksi/1983/1964/data.pdf
+pending_changes: 131
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # The Adoption Agencies Regulations 1983
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (131).** Text as at 1983-12-30. See https://www.legislation.gov.uk/changes/affected/uksi/1983/1964
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 1983 No. 1964
 
@@ -41,7 +47,7 @@ Coming into Operation
 
 The Secretary of State for Social Services in relation to England and the Secretary of State for Wales in relation to Wales, in exercise of their powers under section 32 of the Adoption Act 1958[^f00001] and section 4(1) of the Children Act 1975[^f00002], and of all other powers enabling them in that behalf, hereby make the following regulations:—
 
-## 1. Citation, commencement, extent and interpretation
+## 1. Citation, commencement, extent and interpretation[^c-8af69be1e6c1ea480ad36e85c19b06dd]
 
 (1) These regulations may be cited as the Adoption Agencies Regulations 1983 and shall come into operation on 27th May 1984.
 
@@ -59,13 +65,13 @@ The Secretary of State for Social Services in relation to England and the Secret
 
 (5) Any reference in these regulations to a numbered regulation or the Schedule is to the regulation bearing that number in or the Schedule to these regulations and any reference in a regulation or the Schedule to a numbered paragraph is a reference to the paragraph bearing that number in that regulation or the Schedule.
 
-## 2. Approval of adoption societies
+## 2. Approval of adoption societies[^c-4eb6cb1f5cffdcad316675e99e23b7e8]
 
 (1) An application to the Secretary of State under section 4 of the 1975 Act (approval of adoption societies) shall be made in writing on a form supplied by the Secretary of State.
 
 (2) An unincorporated body of persons shall not apply for approval under section 4 of the 1975 Act.
 
-## 3. Annual reports and information to be provided by approved adoption societies
+## 3. Annual reports and information to be provided by approved adoption societies[^c-2daa4c462db548e6ddcce119ce4343c6]
 
 Every approved adoption society shall—
 
@@ -74,11 +80,11 @@ Every approved adoption society shall—
 - (c) where the society proposes to cease, or expects to cease, to act as an adoption society, so notify the Secretary of State in writing not less than one month, or as soon as is reasonably practicable, before the date when the society will cease, or expects to cease, so to act; and
 - (d) where the society has ceased to act as an adoption society, notify the Secretary of State in writing that it has ceased so to act as soon thereafter as is reasonably practicable.
 
-## 4. Application of regulations to certain adoption agencies
+## 4. Application of regulations to certain adoption agencies[^c-4a4ee73ed51d6a932d658278848ae08e]
 
 Where an adoption agency operates only for the purpose of putting persons into contact with other adoption agencies and for the purpose of putting such agencies into contact with each other or for either of such purposes, regulation 5 and, to the extent that it requires consultation with the adoption panel and the making of arrangements for the exercise of the panel's functions, regulation 6, shall not apply to such an agency.
 
-## 5. Establishment of adoption panel and appointment of members
+## 5. Establishment of adoption panel and appointment of members[^c-f71dfe2c3541bc82a2390dc690e12719]
 
 (1) An adoption agency shall forthwith establish at least one adoption panel and shall appoint the persons referred to in paragraphs (2) and (3) to be members of such a panel, so however that no more than 10 members shall be appointed to a panel and the persons appointed to a panel shall include at least one man and one woman.
 
@@ -97,7 +103,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (6) An adoption panel shall keep a written record of any of the recommendations specified in regulation 10 which it makes.
 
-## 6. Adoption agency arrangements for adoption work
+## 6. Adoption agency arrangements for adoption work[^c-a8b6c5c2d2b23ecce8867196611c1a06]
 
 (1) An adoption agency shall, in consultation with the adoption panel and to the extent specified in paragraph (5) with the adoption agency's medical adviser, make arrangements which shall be set out in writing to govern the exercise of the agency's and the panel's functions and such arrangements shall be reviewed by the agency not less than once every three years.
 
@@ -113,7 +119,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (5) The adoption agency's medical adviser shall be consulted in relation to the arrangements for access to and disclosure of health information which is required or permitted by virtue of regulation 15.
 
-## 7. Adoption agency's duties in respect of a child and his parents or guardian
+## 7. Adoption agency's duties in respect of a child and his parents or guardian[^c-b7a4afd1746a0a00c26d72cf37a078b6]
 
 (1) When an adoption agency is considering adoption for a child it shall either—
 
@@ -137,7 +143,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 - (b) obtain the particulars of him referred to in Parts III and IV of the Schedule together with any other relevant information which may be requested by the adoption panel, and arrange and obtain a copy of the written report of such examinations, screening procedures and tests on him as are recommended by the adoption agency's medical adviser, and
 - (c) ascertain so far as possible whether he intends to apply for custody of the child.
 
-## 8. Adoption agency's duties in respect of a prospective adopter
+## 8. Adoption agency's duties in respect of a prospective adopter[^c-c9c07b93fb63349e215bbbbd4f46fa36]
 
 (1) When an adoption agency is considering whether a person may be suitable to be an adoptive parent, either—
 
@@ -157,7 +163,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 - (f) obtain a written report from the prospective adopter's local authority in relation to him, and
 - (g) prepare a written report containing the agency's observations on the matters referred to in this regulation, which shall be passed together with all information obtained by it by virtue of this regulation to the adoption panel or to another adoption agency.
 
-## 9. Adoption agency's duties in respect of proposed placement
+## 9. Adoption agency's duties in respect of proposed placement[^c-0ff78aa3bb5a0a7f20a8ab81cf306efa]
 
 (1) Subject to paragraph (2), an adoption agency shall refer its proposal to place a particular child for adoption with a prospective adopter, which it considers may be appropriate, together with a written report containing its observations on the proposal and any information relevant to the proposed placement, to its adoption panel.
 
@@ -170,7 +176,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (4) An adoption agency shall obtain, so far as is reasonably practicable, any other relevant information which may be requested by the adoption panel in connection with the proposed placement.
 
-## 10. Adoption panel functions
+## 10. Adoption panel functions[^c-0ed3df2a57f3c8bb7afee9c901aba274]
 
 (1) Subject to paragraphs (2) and (3), an adoption panel shall consider the case of every child, prospective adopter and proposed placement referred to it by the adoption agency and shall make one or more of the recommendations to the agency, as the case may be, as to—
 
@@ -192,7 +198,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 - (b) request the adoption agency to obtain any other relevant information which the panel considers necessary,
 - (c) obtain legal advice in relation to each case together with advice on an application for an adoption order or, as the case may be, an application to free a child for adoption.
 
-## 11. Adoption agency decisions and notifications
+## 11. Adoption agency decisions and notifications[^c-50e4e0a3d695c12d3775cb867a4e8e8a]
 
 (1) An adoption agency shall make a decision on a matter referred to in regulation 10(1)(a), (b) or (c) only after taking into account the recommendation of the adoption panel made by virtue of that regulation on such matter.
 
@@ -203,7 +209,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 - (c) the prospective adopter of its decision as to whether it considers him to be suitable to be an adoptive parent, and
 - (d) the prospective adopter of its decision that he would be suitable as such for a particular child.
 
-## 12. Placement for adoption
+## 12. Placement for adoption[^c-c67fe104e74f464f1f08f566d63ecf2d]
 
 (1) Where an adoption agency has decided in accordance with regulation 11(1) that a prospective adopter would be a suitable adoptive parent for a particular child it shall provide the prospective adopter with written information about the child, his personal history and background, including his religious and cultural background, his health history and current state of health, together with the adoption agency's written proposals in respect of the adoption, including proposals as to the date of placement for adoption with the prospective adopter.
 
@@ -221,13 +227,13 @@ Where an adoption agency operates only for the purpose of putting persons into c
 - (j) monitor the child's health during the placement to the extent that the adoption agency's medical adviser considers necessary, and
 - (k) review the placement of the child if an application for an adoption order has not been made within three months of the placement, and on such other occasions as the adoption agency considers necessary.
 
-## 13. Review of case where no placement made within six months of freeing for adoption
+## 13. Review of case where no placement made within six months of freeing for adoption[^c-22f37cbba01b6550b9e32de845dd4907]
 
 (1) Where a child has been freed for adoption by virtue of an order under section 14 of the 1975 Act (freeing child for adoption) and six months have elapsed since the making of that order and the child does not have his home with a prospective adopter, the adoption agency in which parental rights and duties are then vested by virtue of section 14 or 23 of the 1975 Act shall review that child's case to determine why no placement has been made and what action if any should be taken to safeguard and promote his welfare.
 
 (2) A case to which paragraph (1) applies shall be subject to such a review at intervals of not more than six months.
 
-## 14. Confidentiality and preservation of case records
+## 14. Confidentiality and preservation of case records[^c-ef8a99388322cfd9ed72442cb09ed476]
 
 (1) Subject to regulation 15, any information obtained or recommendations or decisions made by virtue of these regulations shall be treated by the adoption agency as confidential.
 
@@ -235,7 +241,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (3) Subject to regulation 16(2), an adoption agency shall preserve the indexes to all its case records and the case records in respect of those cases in which an adoption order is made in a place of special security for at least 75 years and shall preserve other case records in a place of special security for so long as it considers appropriate, so however that any case records and indexes may be so preserved on microfilm or such other system as reproduces the total contents of any such record or index.
 
-## 15. Access to case records and disclosure of information
+## 15. Access to case records and disclosure of information[^c-e2aa56b249a5fafaba7254b970c7eb21]
 
 (1) Subject to paragraph (3), an adoption agency shall provide such access to its case records and the indexes to them and disclose such information in its possession, as may be required—
 
@@ -253,7 +259,7 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (3) A written record shall be kept by an adoption agency of any access provided or disclosure made by virtue of this regulation.
 
-## 16. Transfer of case records
+## 16. Transfer of case records[^c-508483043038c0e008263893d90c79ca]
 
 (1) Subject to paragraphs (2) and (3), an adoption agency may transfer a copy of a case record (or part thereof) to another adoption agency when it considers this to be in the interests of a child or prospective adopter to whom the record relates, and a written record shall be kept of any such transfer.
 
@@ -264,11 +270,11 @@ Where an adoption agency operates only for the purpose of putting persons into c
 
 (3) An adoption agency to which case records are transferred by virtue of paragraph (2)(a) or (b) shall notify the Secretary of State in writing of such transfer.
 
-## 17. Progress reports under section 15 of the 1975 Act
+## 17. Progress reports under section 15 of the 1975 Act[^c-48e49bc982be214d758fa0ddf1762b8f]
 
 Where parental rights and duties relating to a child who is in Great Britain have been transferred from one adoption agency to another by virtue of an order under section 23 of the 1975 Act, the agency in which those rights and duties are vested shall provide such information as the agency which obtained the order under section 14 of the 1975 Act considers necessary for it to comply with its duty under section 15(2) and (3) of the 1975 Act (progress reports to former parent).
 
-## 18. Revocations
+## 18. Revocations[^c-a2e29189175aac411889db6eca7dbcdd]
 
 The Adoption Agencies Regulations 1976 and the Adoption Agencies (Amendment) Regulations 1981 are hereby revoked.
 
@@ -294,41 +300,41 @@ Regulations 7(2)(b) and (c) and (3)(b), and 8(2)(b) and (c)
 
 ### PART I — PARTICULARS RELATING TO THE CHILD
 
-**1.** Name, sex, date and place of birth and address.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, sex, date and place of birth and address.
 
-**2.** Whether legitimate or illegitimate at birth and, if illegitimate whether subsequently legitimated.
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] Whether legitimate or illegitimate at birth and, if illegitimate whether subsequently legitimated.
 
-**3.** Nationality.
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] Nationality.
 
-**4.** Physical description.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] Physical description.
 
-**5.** Personality and social development.
+**5.**[^c-48123bbdec65a64a708eaa346c5c6344] Personality and social development.
 
-**6.** Religion, including details of baptism, confirmation or equivalent ceremonies.
+**6.**[^c-42a3f852b6f55ca47506e35f28a22da8] Religion, including details of baptism, confirmation or equivalent ceremonies.
 
-**7.** Details of any wardship proceedings and of any court orders or local authority resolutions relating to the parental rights and duties in respect of the child or to his custody and maintenance.
+**7.**[^c-4820aa41a3dd8f7a29e538820aec0936] Details of any wardship proceedings and of any court orders or local authority resolutions relating to the parental rights and duties in respect of the child or to his custody and maintenance.
 
-**8.** Details of any brothers and sisters, including dates of birth, arrangements in respect of care and custody and whether any brother or sister is also being considered for adoption.
+**8.**[^c-ddec8b7467a562720bc1a52f8d03a4ff] Details of any brothers and sisters, including dates of birth, arrangements in respect of care and custody and whether any brother or sister is also being considered for adoption.
 
-**9.** Extent of access to members of the child's natural family and, if the child is illegitimate, his father, and in each case the nature of the relationship enjoyed.
+**9.**[^c-904a0494d0a39ca4d686fe100cea91e6] Extent of access to members of the child's natural family and, if the child is illegitimate, his father, and in each case the nature of the relationship enjoyed.
 
-**10.** If the child has been in the care of a local authority or voluntary organisation, details (including dates) of any placements with foster parents, or other arrangements in respect of the care of the child, including particulars of the persons with whom the child has had his home and observations on the care provided.
+**10.**[^c-3ab53473f987824da28ebb6fe919174d] If the child has been in the care of a local authority or voluntary organisation, details (including dates) of any placements with foster parents, or other arrangements in respect of the care of the child, including particulars of the persons with whom the child has had his home and observations on the care provided.
 
-**11.** Names, addresses and types of schools attended, with dates and educational attainments.
+**11.**[^c-d2c5d5a2a2d71553882db129d5fa8008] Names, addresses and types of schools attended, with dates and educational attainments.
 
-**12.** Any special needs in relation to the child's health (whether physical or mental) and his emotional and behavioural development and whether he is subject to a statement under the Education Act 1981.
+**12.**[^c-7a512e7ad0ce565856e3fb8c1007b9a7] Any special needs in relation to the child's health (whether physical or mental) and his emotional and behavioural development and whether he is subject to a statement under the Education Act 1981.
 
-**13.** What, if any, rights to or interest in property or any claim to damages, under the Fatal Accidents Act 1976 or otherwise, the child stands to retain or lose if adopted.
+**13.**[^c-a8930b8f938d06c9470592ce6c21c0f0] What, if any, rights to or interest in property or any claim to damages, under the Fatal Accidents Act 1976 or otherwise, the child stands to retain or lose if adopted.
 
-**14.** Wishes and feelings in relation to adoption and, as the case may be, an application under section 14 of the 1975 Act, including any wishes in respect of religious and cultural upbringing.
+**14.**[^c-f6062b1d007e7dca3af167f7c7a84cab] Wishes and feelings in relation to adoption and, as the case may be, an application under section 14 of the 1975 Act, including any wishes in respect of religious and cultural upbringing.
 
-**15.** Any other relevant information which the agency considers may assist the panel.
+**15.**[^c-1a806fb576d88c1240440a0155d177ec] Any other relevant information which the agency considers may assist the panel.
 
 ### PART II — MATTERS TO BE COVERED IN REPORT ON THE CHILD'S HEALTH
 
-**1.** Name, date of birth, sex, weight and height.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, date of birth, sex, weight and height.
 
-**2.** A neo-natal report on the child, including—
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] A neo-natal report on the child, including—
 
 - (a) details of the birth, and any complications,
 - (b) results of a physical examination and screening tests,
@@ -337,7 +343,7 @@ Regulations 7(2)(b) and (c) and (3)(b), and 8(2)(b) and (c)
 - (e) any other relevant information which may assist the panel,
 - (f) the name and address of any doctor who may be able to provide further information about any of the above matters.
 
-**3.** A full health history and examination of the child, including—
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] A full health history and examination of the child, including—
 
 - (a) details of any serious illness, disability, accident, hospital admission or attendance at an out-patient department, and in each case any treatment given,
 - (b) details and dates of immunisations,
@@ -345,117 +351,117 @@ Regulations 7(2)(b) and (c) and (3)(b), and 8(2)(b) and (c)
 - (d) for a child over five years of age, the school health history (if available),
 - (e) any other relevant information which may assist the panel.
 
-**4.** The signature, name, address and qualifications of the registered medical practitioner who prepared the report, the date of the report and of the examinations carried out together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] The signature, name, address and qualifications of the registered medical practitioner who prepared the report, the date of the report and of the examinations carried out together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
 
 ### PART III — PARTICULARS RELATING TO EACH NATURAL PARENT, INCLUDING WHERE APPROPRIATE THE FATHER OF AN ILLEGITIMATE CHILD
 
-**1.** Name, date and place of birth and address.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, date and place of birth and address.
 
-**2.** Marital status and date and place of marriage (if any).
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] Marital status and date and place of marriage (if any).
 
-**3.** Past and present relationship (if any) with the other natural parent, including comments on its stability.
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] Past and present relationship (if any) with the other natural parent, including comments on its stability.
 
-**4.** Physical description.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] Physical description.
 
-**5.** Personality.
+**5.**[^c-48123bbdec65a64a708eaa346c5c6344] Personality.
 
-**6.** Religion.
+**6.**[^c-42a3f852b6f55ca47506e35f28a22da8] Religion.
 
-**7.** Educational attainments.
+**7.**[^c-4820aa41a3dd8f7a29e538820aec0936] Educational attainments.
 
-**8.** Past and present occupations and interests.
+**8.**[^c-ddec8b7467a562720bc1a52f8d03a4ff] Past and present occupations and interests.
 
-**9.** Names and brief details of the personal circumstances of the parents and any brothers and sisters of the natural parent, with their ages or ages at death.
+**9.**[^c-904a0494d0a39ca4d686fe100cea91e6] Names and brief details of the personal circumstances of the parents and any brothers and sisters of the natural parent, with their ages or ages at death.
 
-**10.** Wishes and feelings in relation to adoption and, as the case may be, an application under section 14 of the 1975 Act, including any wishes in respect of the child's religious and cultural upbringing.
+**10.**[^c-3ab53473f987824da28ebb6fe919174d] Wishes and feelings in relation to adoption and, as the case may be, an application under section 14 of the 1975 Act, including any wishes in respect of the child's religious and cultural upbringing.
 
-**11.** Any other relevant information which the agency considers may assist the panel.
+**11.**[^c-d2c5d5a2a2d71553882db129d5fa8008] Any other relevant information which the agency considers may assist the panel.
 
 ### PART IV — PARTICULARS RELATING TO THE HEALTH OF EACH NATURAL PARENT INCLUDING WHERE APPROPRIATE THE FATHER OF AN ILLEGITIMATE CHILD
 
-**1.** Name, date of birth, sex, weight and height.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, date of birth, sex, weight and height.
 
-**2.** A family health history, covering the parents, the brothers and sisters (if any) and the other children (if any) of the natural parent with details of any serious physical or mental illness and inherited and congenital disease.
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] A family health history, covering the parents, the brothers and sisters (if any) and the other children (if any) of the natural parent with details of any serious physical or mental illness and inherited and congenital disease.
 
-**3.** Past health history, including details of any serious physical or mental illness, disability, accident, hospital admission or attendance at an out-patient department, and in each case any treatment given.
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] Past health history, including details of any serious physical or mental illness, disability, accident, hospital admission or attendance at an out-patient department, and in each case any treatment given.
 
-**4.** A full obstetric history of the mother, including any problems in the ante-natal, labour and post-natal periods, with the results of any tests carried out during or immediately after pregnancy.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] A full obstetric history of the mother, including any problems in the ante-natal, labour and post-natal periods, with the results of any tests carried out during or immediately after pregnancy.
 
-**5.** Details of any present illness, including treatment and prognosis.
+**5.**[^c-48123bbdec65a64a708eaa346c5c6344] Details of any present illness, including treatment and prognosis.
 
-**6.** Any other relevant information which the agency considers may assist the panel.
+**6.**[^c-42a3f852b6f55ca47506e35f28a22da8] Any other relevant information which the agency considers may assist the panel.
 
-**7.** The signature, name, address and qualifications of any registered medical practitioner who supplied any of the information in this Part together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
+**7.**[^c-4820aa41a3dd8f7a29e538820aec0936] The signature, name, address and qualifications of any registered medical practitioner who supplied any of the information in this Part together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
 
 ### PART V — PARTICULARS RELATING TO A GUARDIAN
 
-**1.** Particulars referred to in paragraphs 1, 6, 10 and 11 of Part III.
+**1.**[^c-1a4acce32da811d815a889a067539828] Particulars referred to in paragraphs 1, 6, 10 and 11 of Part III.
 
 ### PART VI — PARTICULARS RELATING TO THE PROSPECTIVE ADOPTER
 
-**1.** Name, date and place of birth and address.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, date and place of birth and address.
 
-**2.** Domicile.
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] Domicile.
 
-**3.** Marital status, date and place of marriage (if any) and comments on stability of relationship.
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] Marital status, date and place of marriage (if any) and comments on stability of relationship.
 
-**4.** Details of any previous marriage.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] Details of any previous marriage.
 
-**5.** If a married person proposes to adopt a child alone, the reasons for this.
+**5.**[^c-48123bbdec65a64a708eaa346c5c6344] If a married person proposes to adopt a child alone, the reasons for this.
 
-**6.** Physical description.
+**6.**[^c-42a3f852b6f55ca47506e35f28a22da8] Physical description.
 
-**7.** Personality.
+**7.**[^c-4820aa41a3dd8f7a29e538820aec0936] Personality.
 
-**8.** Religion, and whether willing to follow any wishes of a child or his natural parents or guardian in respect of the child's religious and cultural upbringing.
+**8.**[^c-ddec8b7467a562720bc1a52f8d03a4ff] Religion, and whether willing to follow any wishes of a child or his natural parents or guardian in respect of the child's religious and cultural upbringing.
 
-**9.** Educational attainments.
+**9.**[^c-904a0494d0a39ca4d686fe100cea91e6] Educational attainments.
 
-**10.** Past and present occupations and interests.
+**10.**[^c-3ab53473f987824da28ebb6fe919174d] Past and present occupations and interests.
 
-**11.** Details of income and comments on the living standards of the household.
+**11.**[^c-d2c5d5a2a2d71553882db129d5fa8008] Details of income and comments on the living standards of the household.
 
-**12.** Details of other members of the prospective adopter's household (including any children of the prospective adopter even if not resident in the household).
+**12.**[^c-7a512e7ad0ce565856e3fb8c1007b9a7] Details of other members of the prospective adopter's household (including any children of the prospective adopter even if not resident in the household).
 
-**13.** Details of the parents and any brothers or sisters of the prospective adopter, with their ages or ages at death.
+**13.**[^c-a8930b8f938d06c9470592ce6c21c0f0] Details of the parents and any brothers or sisters of the prospective adopter, with their ages or ages at death.
 
-**14.** Attitudes to adoption of such other members of the prospective adopter's household and family as the agency considers appropriate.
+**14.**[^c-f6062b1d007e7dca3af167f7c7a84cab] Attitudes to adoption of such other members of the prospective adopter's household and family as the agency considers appropriate.
 
-**15.** Previous experience of caring for children as step-parent, foster parent, child-minder or prospective adopter and assessment of ability in this respect, together where appropriate with assessment of ability in bringing up the prospective adopter's own children.
+**15.**[^c-1a806fb576d88c1240440a0155d177ec] Previous experience of caring for children as step-parent, foster parent, child-minder or prospective adopter and assessment of ability in this respect, together where appropriate with assessment of ability in bringing up the prospective adopter's own children.
 
-**16.** Reasons for wishing to adopt a child and extent of understanding of the nature and effect of adoption.
+**16.**[^c-6b65eb95e17b5da7c766b0283028dc23] Reasons for wishing to adopt a child and extent of understanding of the nature and effect of adoption.
 
-**17.** Assessment of ability to bring up an adopted child throughout his childhood.
+**17.**[^c-aacf0b08ac917c40eba87f230d143e69] Assessment of ability to bring up an adopted child throughout his childhood.
 
-**18.** Details of any adoption allowance payable.
+**18.**[^c-7348d067d8fb27192512e4bb49493e95] Details of any adoption allowance payable.
 
-**19.** Names and addresses of two referees who will give personal references on the prospective adopter.
+**19.**[^c-0598ec87566222b53c8df4a51aeaabf4] Names and addresses of two referees who will give personal references on the prospective adopter.
 
-**20.** Name and address of the prospective adopter's registered medical practitioner, if any.
+**20.**[^c-b858c0aa260c3634d1c9ca0b68043d29] Name and address of the prospective adopter's registered medical practitioner, if any.
 
-**21.** Any other relevant information which the agency considers may assist the panel.
+**21.**[^c-3545ea44c5e7dfdd8d94391d44965eab] Any other relevant information which the agency considers may assist the panel.
 
 ### PART VII — MATTERS TO BE COVERED IN REPORT ON HEALTH OF THE PROSPECTIVE ADOPTER
 
-**1.** Name, date of birth, sex, weight and height.
+**1.**[^c-1a4acce32da811d815a889a067539828] Name, date of birth, sex, weight and height.
 
-**2.** A family health history, covering the parents, the brothers and sisters (if any) and the children (if any) of the prospective adopter, with details of any serious physical or mental illness and inherited and congenital disease.
+**2.**[^c-ccbecdcf52f3e76d31116d689e39268b] A family health history, covering the parents, the brothers and sisters (if any) and the children (if any) of the prospective adopter, with details of any serious physical or mental illness and inherited and congenital disease.
 
-**3.** Marital history, including (if applicable) reasons for inability to have children.
+**3.**[^c-4a5af3450fd5e4fa55c437b9dc592b32] Marital history, including (if applicable) reasons for inability to have children.
 
-**4.** Past health history, including details of any serious physical or mental illness, disability, accident, hospital admission or attendance at an out-patient department, and in each case any treatment given.
+**4.**[^c-831b50644549b609ab17b1404c8f1cb0] Past health history, including details of any serious physical or mental illness, disability, accident, hospital admission or attendance at an out-patient department, and in each case any treatment given.
 
-**5.** Obstetric history (if applicable).
+**5.**[^c-48123bbdec65a64a708eaa346c5c6344] Obstetric history (if applicable).
 
-**6.** Details of any present illness, including treatment and prognosis.
+**6.**[^c-42a3f852b6f55ca47506e35f28a22da8] Details of any present illness, including treatment and prognosis.
 
-**7.** A full medical examination.
+**7.**[^c-4820aa41a3dd8f7a29e538820aec0936] A full medical examination.
 
-**8.** Details of any daily consumption of alcohol, tobacco and habit-forming drugs.
+**8.**[^c-ddec8b7467a562720bc1a52f8d03a4ff] Details of any daily consumption of alcohol, tobacco and habit-forming drugs.
 
-**9.** Any other relevant information which the agency considers may assist the panel.
+**9.**[^c-904a0494d0a39ca4d686fe100cea91e6] Any other relevant information which the agency considers may assist the panel.
 
-**10.** The signature, name, address and qualifications of the registered medical practitioner who prepared the report, the date of the report and of the examinations carried out together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
+**10.**[^c-3ab53473f987824da28ebb6fe919174d] The signature, name, address and qualifications of the registered medical practitioner who prepared the report, the date of the report and of the examinations carried out together with the name and address of any doctor (if different) who may be able to provide further information about any of the above matters.
 
 EXPLANATORY NOTE
 
@@ -468,3 +474,81 @@ The Regulations make provision for the approval of adoption societies and for an
 [^f00001]: Footnote: Section 32 was amended by the Children Act 1975 (c.72). Schedule 3, paragraph 27, and Schedule 4, Part VII (*see* the Children Act 1975 (Commencement No. 5) Order 1981 (S.I. 1981/1792)).
 
 [^f00002]: Footnote: *See* the Children Act 1975 (Commencement No. 5) Order 1981, Schedule 1.
+
+[^c-8af69be1e6c1ea480ad36e85c19b06dd]: Commencement: Reg. 1 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-4eb6cb1f5cffdcad316675e99e23b7e8]: Commencement: Reg. 2 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-2daa4c462db548e6ddcce119ce4343c6]: Commencement: Reg. 3 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-4a4ee73ed51d6a932d658278848ae08e]: Commencement: Reg. 4 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-f71dfe2c3541bc82a2390dc690e12719]: Commencement: Reg. 5 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-a8b6c5c2d2b23ecce8867196611c1a06]: Commencement: Reg. 6 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-b7a4afd1746a0a00c26d72cf37a078b6]: Commencement: Reg. 7 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-c9c07b93fb63349e215bbbbd4f46fa36]: Commencement: Reg. 8 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-0ff78aa3bb5a0a7f20a8ab81cf306efa]: Commencement: Reg. 9 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-0ed3df2a57f3c8bb7afee9c901aba274]: Commencement: Reg. 10 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-50e4e0a3d695c12d3775cb867a4e8e8a]: Commencement: Reg. 11 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-c67fe104e74f464f1f08f566d63ecf2d]: Commencement: Reg. 12 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-22f37cbba01b6550b9e32de845dd4907]: Commencement: Reg. 13 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-ef8a99388322cfd9ed72442cb09ed476]: Commencement: Reg. 14 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-e2aa56b249a5fafaba7254b970c7eb21]: Commencement: Reg. 15 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-508483043038c0e008263893d90c79ca]: Commencement: Reg. 16 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-48e49bc982be214d758fa0ddf1762b8f]: Commencement: Reg. 17 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-a2e29189175aac411889db6eca7dbcdd]: Commencement: Reg. 18 in force at 27.5.1984, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-1a4acce32da811d815a889a067539828]: Commencement: Sch. para. 1 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-ccbecdcf52f3e76d31116d689e39268b]: Commencement: Sch. para. 2 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-4a5af3450fd5e4fa55c437b9dc592b32]: Commencement: Sch. para. 3 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-831b50644549b609ab17b1404c8f1cb0]: Commencement: Sch. para. 4 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-48123bbdec65a64a708eaa346c5c6344]: Commencement: Sch. para. 5 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-42a3f852b6f55ca47506e35f28a22da8]: Commencement: Sch. para. 6 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-4820aa41a3dd8f7a29e538820aec0936]: Commencement: Sch. para. 7 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-ddec8b7467a562720bc1a52f8d03a4ff]: Commencement: Sch. para. 8 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-904a0494d0a39ca4d686fe100cea91e6]: Commencement: Sch. para. 9 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-3ab53473f987824da28ebb6fe919174d]: Commencement: Sch. para. 10 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-d2c5d5a2a2d71553882db129d5fa8008]: Commencement: Sch. para. 11 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-7a512e7ad0ce565856e3fb8c1007b9a7]: Commencement: Sch. para. 12 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-a8930b8f938d06c9470592ce6c21c0f0]: Commencement: Sch. para. 13 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-f6062b1d007e7dca3af167f7c7a84cab]: Commencement: Sch. para. 14 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-1a806fb576d88c1240440a0155d177ec]: Commencement: Sch. para. 15 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-6b65eb95e17b5da7c766b0283028dc23]: Commencement: Sch. para. 16 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-aacf0b08ac917c40eba87f230d143e69]: Commencement: Sch. para. 17 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-7348d067d8fb27192512e4bb49493e95]: Commencement: Sch. para. 18 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-0598ec87566222b53c8df4a51aeaabf4]: Commencement: Sch. para. 19 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-b858c0aa260c3634d1c9ca0b68043d29]: Commencement: Sch. para. 20 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)
+
+[^c-3545ea44c5e7dfdd8d94391d44965eab]: Commencement: Sch. para. 21 in force at 27.5.1984 in operation, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1983/1964/regulation/1/1)

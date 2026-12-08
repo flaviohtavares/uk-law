@@ -3,16 +3,16 @@ title: The Disability Discrimination (Service Providers and Public Authorities C
 id: uksi/2005/2901
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2005-10-17'
-text_date: null
-extent: null
+text_date: '2005-10-17'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2005/2901
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2005/2901/pdfs/uksiem_20052901_en.pdf
 - http://www.legislation.gov.uk/uksi/2005/2901/pdfs/uksi_20052901_en.pdf
-- http://www.legislation.gov.uk/uksi/2005/2901/made/data.pdf
-pending_changes: 4
+- http://www.legislation.gov.uk/uksi/2005/2901/data.pdf
+pending_changes: 22
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Disability Discrimination (Service Providers and Public Authorities Carrying Out Functions) Regulations 2005
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2005-10-17. See https://www.legislation.gov.uk/changes/affected/uksi/2005/2901
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2005 No. 2901
 
@@ -50,11 +56,11 @@ The Secretary of State for Work and Pensions, in exercise of the powers conferre
 
 ## PART 1 — INTRODUCTORY
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-8f0a23a4ab0a30a8f8d4a1878b191961]
 
 These Regulations may be cited as the Disability Discrimination (Service Providers and Public Authorities Carrying Out Functions) Regulations 2005 and shall come into force on 4th December 2006, except for this regulation and regulation 12 which shall come into force on 5th December 2005.
 
-### 2. Interpretation
+### 2. Interpretation[^c-eeef584ff414a5e76d51aa853dc217ce]
 
 (1) In these Regulations—
 
@@ -73,7 +79,7 @@ These Regulations may be cited as the Disability Discrimination (Service Provide
 
 ## PART 2 — JUSTIFICATION
 
-### 3. Circumstances in which mental incapacity justification does not apply
+### 3. Circumstances in which mental incapacity justification does not apply[^c-af457605538f512cfb964d042493f584]
 
 The conditions specified in sections 20(4)(b) and 21D(4)(b) of the 1995 Act shall not apply where another person is acting for a disabled person by virtue of—
 
@@ -81,7 +87,7 @@ The conditions specified in sections 20(4)(b) and 21D(4)(b) of the 1995 Act shal
 - (b) functions conferred by or under Part 7 of the Mental Health Act 1983[^f00003]; or
 - (c) powers exercisable in relation to the disabled person’s property or affairs in consequence of the appointment, under the law of Scotland, of a guardian, tutor or judicial factor.
 
-### 4. Insurance services: circumstances in which less favourable treatment is justified
+### 4. Insurance services: circumstances in which less favourable treatment is justified[^c-f0b8993589d16ec620bdbb99a41302c6]
 
 (1) Where, for a reason which relates to the disabled person’s disability, a provider of services treats a disabled person less favourably than he treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 20 of the 1995 Act in the circumstances specified in paragraph (2).
 
@@ -91,7 +97,7 @@ The conditions specified in sections 20(4)(b) and 21D(4)(b) of the 1995 Act shal
 - (b) based upon information (for example, actuarial or statistical data or a medical report) which is relevant to the assessment of the risk to be insured and is from a source on which it is reasonable to rely; and
 - (c) reasonable having regard to the information relied upon and any other relevant factors.
 
-### 5. Insurance services: transitional provisions for existing policies
+### 5. Insurance services: transitional provisions for existing policies[^c-0a6555c75919001e013e527f6dfc541d]
 
 (1) Subject to paragraph (2), and except where regulation 6 applies, where, for a reason which relates to the disabled person’s disability, a provider of services treats a disabled person less favourably than he treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 20 of the 1995 Act if the treatment is in connection with insurance business carried on by the provider of services and relates to an existing policy.
 
@@ -101,7 +107,7 @@ The conditions specified in sections 20(4)(b) and 21D(4)(b) of the 1995 Act shal
 
 (4) A review of an existing policy which is part of, or incidental to, a general reassessment by the provider of services of the pricing structure for a group of policies shall not be treated as a review for the purposes of paragraphs (2) and (3).
 
-### 6. Insurance services: transitional provisions for cover documents and master policies
+### 6. Insurance services: transitional provisions for cover documents and master policies[^c-68e3f82b72656cd140ebf299298dbdff]
 
 (1) Subject to paragraphs (2) and (3), where, for a reason which relates to the disabled person’s disability, a provider of services treats a disabled person less favourably than he treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 20 of the 1995 Act if the treatment is in connection with insurance business carried on by the provider of services and relates to a cover document which incepted before 2nd December 1997 and which was not due to be renewed, or the terms of which document were not due to be reviewed, before 4th December 2006.
 
@@ -119,7 +125,7 @@ and for this purpose “the relevant master policy” means the master policy un
 - “cover document” means a certificate or policy issued under a master policy;
 - “master policy” means a contract between an insurer and another person under which that person is entitled to issue certificates or policies to individuals, and which details the terms on which that person may do so.
 
-### 7. Provision of services and guarantees: circumstances in which less favourable treatment is justified
+### 7. Provision of services and guarantees: circumstances in which less favourable treatment is justified[^c-8f8d0910377f8c4457d967d9e0a7107c]
 
 (1) Where, for a reason which relates to the disabled person’s disability, a provider of services treats a disabled person less favourably than he treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 20 of the 1995 Act in the circumstances specified in paragraph (2).
 
@@ -133,7 +139,7 @@ and for this purpose “the relevant master policy” means the master policy un
 
 (3) In this regulation “guarantee” includes any document having the effect referred to in paragraph (2)(a) whether or not that document is described as a guarantee by the provider of services.
 
-### 8. Deposits in respect of the provision of goods and facilities: circumstances in which less favourable treatment is justified
+### 8. Deposits in respect of the provision of goods and facilities: circumstances in which less favourable treatment is justified[^c-484dedee9f441da3829a9bff033c4cd4]
 
 (1) Where, for a reason which relates to the disabled person’s disability, a provider of services treats a disabled person less favourably than he treats or would treat others to whom that reason does not or would not apply, that treatment shall be taken to be justified for the purposes of section 20 of the 1995 Act in the circumstances specified in paragraph (2).
 
@@ -145,7 +151,7 @@ and for this purpose “the relevant master policy” means the master policy un
 
 ## PART 3 — REASONABLE ADJUSTMENTS TO PHYSICAL FEATURES
 
-### 9. Physical features
+### 9. Physical features[^c-741059dcaef58910388b88e10908a94f]
 
 For the purposes of sections 21(2) and 21E(3) of the 1995 Act, the following are to be treated as physical features (whether permanent or temporary)—
 
@@ -157,7 +163,7 @@ For the purposes of sections 21(2) and 21E(3) of the 1995 Act, the following are
   - (ii) for the purpose of providing such services or carrying out such functions;
 - (e) any other physical element or quality of any land comprised in the premises occupied by the provider of services or public authority carrying out its functions.
 
-### 10. Reasonableness where consent of third party necessary for an adjustment to physical features of premises
+### 10. Reasonableness where consent of third party necessary for an adjustment to physical features of premises[^c-a0daffd982e2b7b1a1f34f753ae9be5d]
 
 (1) This regulation prescribes particular circumstances, for the purposes of sections 21 and 21E of the 1995 Act, in which it is reasonable, and in which it is not reasonable, for a provider of services or a public authority carrying out its functions to have to take the steps specified in this regulation.
 
@@ -170,7 +176,7 @@ it is reasonable for the provider of services or public authority carrying out i
 
 (3) In this regulation “binding obligation” means a legally binding obligation (not contained in a lease) in relation to premises whether arising from an agreement or otherwise.
 
-### 11. Reasonableness and design standards
+### 11. Reasonableness and design standards[^c-07e720e6f48fabd7ab9564a461b5b5d7]
 
 (1) This regulation prescribes particular circumstances, for the purposes of sections 21 and 21E of the 1995 Act, in which it is not reasonable for a provider of services or a public authority carrying out its functions to have to take the steps specified in this regulation.
 
@@ -183,7 +189,7 @@ it is reasonable for the provider of services or public authority carrying out i
 
 ## PART 4 — MISCELLANEOUS PROVISIONS
 
-### 12. Amendment of regulation 8 of the Disability Discrimination (Services and Premises) Regulations 1996
+### 12. Amendment of regulation 8 of the Disability Discrimination (Services and Premises) Regulations 1996[^c-e9d82280bc30267b8bcb33bf125d5ce8]
 
 (1) Regulation 8 of the Disability Discrimination (Services and Premises) Regulations 1996[^f00004] is amended as follows.
 
@@ -193,7 +199,7 @@ it is reasonable for the provider of services or public authority carrying out i
 
 .
 
-### 13. Amendment of regulation 1 of the Disability Discrimination (Providers of Services) (Adjustment of Premises) Regulations 2001
+### 13. Amendment of regulation 1 of the Disability Discrimination (Providers of Services) (Adjustment of Premises) Regulations 2001[^c-af80cf515e182515de95a69bb09a3a20]
 
 (1) Regulation 1 of the Disability Discrimination (Providers of Services) (Adjustment of Premises) Regulations 2001[^f00005] is amended as follows.
 
@@ -203,7 +209,7 @@ it is reasonable for the provider of services or public authority carrying out i
 
 .
 
-### 14. Revocations
+### 14. Revocations[^c-27fb7b2401072dbe8517b987abae705f]
 
 The Regulations specified in column 1 of Schedule 2 shall be revoked to the extent specified in column 3 of that Schedule.
 
@@ -223,7 +229,7 @@ Regulation 11(3)
 
 ### Definition of “relevant design standard”
 
-**1.** (1) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in England or Wales, satisfies the relevant design standard for the purposes of regulation 11(2) where it accords with the relevant objectives, design considerations and provisions in Approved Document M.
+**1.**[^c-96c212b42e4af8c0904afb5b5453b4cd] (1) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in England or Wales, satisfies the relevant design standard for the purposes of regulation 11(2) where it accords with the relevant objectives, design considerations and provisions in Approved Document M.
 
 (2) Subject to sub-paragraph (3), a physical feature, in relation to a building situated in Scotland, satisfies the relevant design standard for the purposes of regulation 11(2) where—
 
@@ -237,7 +243,7 @@ Regulation 11(3)
 
 ### Buildings in England and Wales
 
-**2.** (1) For the purposes of this paragraph and paragraph 1(1)—
+**2.**[^c-5bf320da48abcd99a5e0715ce4d7780e] (1) For the purposes of this paragraph and paragraph 1(1)—
 
 - (a) “Approved Document M” means—
   - (i) the 1992 edition of the document of that title approved by the Secretary of State as practical guidance on meeting the requirements of Part M of Schedule 1 to the Building Regulations 1991[^f00006], first published for the Department of the Environment by Her Majesty’s Stationery Office in 1991 (ISBN 011 752447 6); or
@@ -258,7 +264,7 @@ Regulation 11(3)
 
 ### Buildings in Scotland
 
-**3.** (1) For the purposes of this paragraph and paragraph 1(2)—
+**3.**[^c-9cfd7ec30fb15981a61e2baa1a2f80bf] (1) For the purposes of this paragraph and paragraph 1(2)—
 
 - (a) “Technical Standards” means the Technical Standards as defined by regulation 2(1) of the Building Standards (Scotland) Regulations 1990[^f00008] in effect at the time when the physical feature was provided in or in connection with the building;
 - (b) “Technical Handbook” means the Scottish Building Standards Agency Technical Handbook for non-domestic buildings approved by the Scottish Ministers as guidance meeting the requirements of the Building (Scotland) Regulations 2004[^f00009], published by Astron for the Scottish Building Standards Agency on 1st November 2004 (ISBN 09546292 3 X).
@@ -272,7 +278,7 @@ Regulation 11(3)
 
 (4) Where in relation to the physical feature in question any provision of the Technical Standards or Technical Handbook refers to a standard or specification (in whole or in part), that standard or specification shall be construed as referring to any equivalent standard or specification recognised for use in any member state of the European Community or European Economic Area.
 
-## SCHEDULE 2 — REVOCATIONS
+## SCHEDULE 2 — REVOCATIONS[^c-729705728b38937951f5f0daf6afc392]
 
 Regulation 14
 
@@ -316,18 +322,54 @@ Schedule 1 refers to “Approved Document M” (in the case of England and Wales
 
 [^f00001]: Footnote: [1995 c. 50](https://www.legislation.gov.uk/ukpga/1995/50); section 20(7) was amended by the Disability Discrimination Act [2005 (c. 13)](https://www.legislation.gov.uk/ukpga/2005/13) (“the 2005 Act”), Schedule 1, paragraphs 1 and 14; sections 21D(7) and 21E were inserted by section 2 of the 2005 Act; section 27 was amended by the 2005 Act, Schedule 1, paragraphs 1 and 23; section 67(3) was amended by the 2005 Act, Schedule 1, paragraphs 1 and 33(3); and section 68(1), which is cited because of the meaning there given to “prescribed” and “regulations”, was amended by the 2005 Act, Schedule 1, paragraphs 1 and 34.
 
+[^c-8f0a23a4ab0a30a8f8d4a1878b191961]: Commencement: Reg. 1 in force at 5.12.2005, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-eeef584ff414a5e76d51aa853dc217ce]: Commencement: Reg. 2 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
 [^f00002]: Footnote: [2000 c. 8](https://www.legislation.gov.uk/ukpga/2000/8).
+
+[^c-af457605538f512cfb964d042493f584]: Commencement: Reg. 3 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
 
 [^f00003]: Footnote: [1983 c. 20](https://www.legislation.gov.uk/ukpga/1983/20). Part 7 is repealed by section 66 and Schedule 7 of the Mental Capacity Act [2005 (c. 9)](https://www.legislation.gov.uk/ukpga/2005/9) which are not yet in force.
 
+[^c-f0b8993589d16ec620bdbb99a41302c6]: Commencement: Reg. 4 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-0a6555c75919001e013e527f6dfc541d]: Commencement: Reg. 5 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-68e3f82b72656cd140ebf299298dbdff]: Commencement: Reg. 6 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-8f8d0910377f8c4457d967d9e0a7107c]: Commencement: Reg. 7 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-484dedee9f441da3829a9bff033c4cd4]: Commencement: Reg. 8 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-741059dcaef58910388b88e10908a94f]: Commencement: Reg. 9 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-a0daffd982e2b7b1a1f34f753ae9be5d]: Commencement: Reg. 10 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-07e720e6f48fabd7ab9564a461b5b5d7]: Commencement: Reg. 11 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-e9d82280bc30267b8bcb33bf125d5ce8]: Commencement: Reg. 12 in force at 5.12.2005, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
 [^f00004]: Footnote: [S.I. 1996/1836](https://www.legislation.gov.uk/uksi/1996/1836).
 
+[^c-af80cf515e182515de95a69bb09a3a20]: Commencement: Reg. 13 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
 [^f00005]: Footnote: [S.I. 2001/3253](https://www.legislation.gov.uk/uksi/2001/3253).
+
+[^c-27fb7b2401072dbe8517b987abae705f]: Commencement: Reg. 14 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-96c212b42e4af8c0904afb5b5453b4cd]: Commencement: Sch. 1 para. 1 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
+[^c-5bf320da48abcd99a5e0715ce4d7780e]: Commencement: Sch. 1 para. 2 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
 
 [^f00006]: Footnote: [S.I. 1991/2768](https://www.legislation.gov.uk/uksi/1991/2768) (revoked by [S.I. 2000/2531](https://www.legislation.gov.uk/uksi/2000/2531) as from 1 January 2001, except in relation to building work carried out or to be carried out in accordance with a building notice, an initial notice, an amendment notice or a public body’s notice given to, or full plans deposited with, a local authority, before that date).
 
 [^f00007]: Footnote: [S.I. 2000/2531](https://www.legislation.gov.uk/uksi/2000/2531) (Part M substituted by [S.I. 2003/2692](https://www.legislation.gov.uk/uksi/2003/2692)).
 
+[^c-9cfd7ec30fb15981a61e2baa1a2f80bf]: Commencement: Sch. 1 para. 3 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)
+
 [^f00008]: Footnote: [S.I. 1990/2179](https://www.legislation.gov.uk/uksi/1990/2179) (s.187) (as amended by [S.S.I. 1999/173](https://www.legislation.gov.uk/ssi/1999/173) and [S.S.I. 2001/320](https://www.legislation.gov.uk/ssi/2001/320)).
 
 [^f00009]: Footnote: [S.S.I. 2004/406](https://www.legislation.gov.uk/ssi/2004/406).
+
+[^c-729705728b38937951f5f0daf6afc392]: Commencement: Sch. 2 in force at 4.12.2006, see [reg. 1](https://www.legislation.gov.uk/uksi/2005/2901/regulation/1)

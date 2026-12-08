@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-10-10'
-text_date: '2007-11-01'
+text_date: '2007-10-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2922
 pdf_urls:
@@ -20,11 +20,13 @@ summary: ''
 
 # The Value Added Tax (Amendment) (No. 6) Regulations 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2922
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-10. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2922
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 2922
 
@@ -46,11 +48,11 @@ Coming into force
 
 The Commissioners for Her Majesty’s Revenue and Customs make the following Regulations in exercise of the powers conferred upon them by paragraph 7(2), (3) and (4) of Schedule 7 to the Value Added Tax Act 1994[^f00001]:
 
-**1.**[^c-eeb22a5ba1392908ecb1fed6a7972bca] These Regulations may be cited as the Value Added Tax (Amendment) (No. 6) Regulations 2007 and come into force on 1st November 2007.
+**1.**[^c-fc757554a920b40fcc38a70d8397b046] These Regulations may be cited as the Value Added Tax (Amendment) (No. 6) Regulations 2007 and come into force on 1st November 2007.
 
-**2.**[^c-2135839ee9dd2984d9e2dce7e94fa19c] The Value Added Tax Regulations 1995[^f00002] are amended as follows.
+**2.**[^c-84b274683b99566495a63bccd6d26bab] The Value Added Tax Regulations 1995[^f00002] are amended as follows.
 
-**3.**[^c-d8e0b33ac2c62daec30dfc8367ec9bf4] After regulation 116 insert—
+**3.**[^c-41ee3f47d33a9b7af91568dc361c2223] After regulation 116 insert—
 
 > **PART 15A — GOODS USED FOR NON-BUSINESS PURPOSES DURING THEIR ECONOMIC LIFE**
 >
@@ -196,10 +198,10 @@ A full regulatory impact assessment of the effect that the change made by this O
 
 [^f00001]: Footnote: [1994 c.23](https://www.legislation.gov.uk/ukpga/1994/23); section 96(1) defines “the Commissioners” as meaning the Commissioners of Customs and Excise and “regulations” as meaning the regulations made by the Commissioners under the Act. The functions of the Commissioners of Customs and Excise were transferred to the Commissioners for Her Majesty’s Revenue and Customs by section 5(2) of the Commissioners for Revenue and Customs Act [2005 (c. 11)](https://www.legislation.gov.uk/ukpga/2005/11). Section 50(1) of that Act provides that a reference to the Commissioners of Customs and Excise shall be taken as a reference to the Commissioners for Her Majesty’s Revenue and Customs. Paragraph 7(2), (3) and (4) of the Value Added Tax Act 1994 was inserted by section 99(5) of the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11).
 
-[^c-eeb22a5ba1392908ecb1fed6a7972bca]: Commencement: Reg. 1 in force at 1.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)
+[^c-fc757554a920b40fcc38a70d8397b046]: Commencement: Reg. 1 not in force at made date, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)
 
-[^c-2135839ee9dd2984d9e2dce7e94fa19c]: Commencement: Reg. 2 in force at 1.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)
+[^c-84b274683b99566495a63bccd6d26bab]: Commencement: Reg. 2 not in force at made date, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)
 
 [^f00002]: Footnote: [S.I. 1995/2518](https://www.legislation.gov.uk/uksi/1995/2518) to which there are amendments not relevant to these Regulations.
 
-[^c-d8e0b33ac2c62daec30dfc8367ec9bf4]: Commencement: Reg. 3 in force at 1.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)
+[^c-41ee3f47d33a9b7af91568dc361c2223]: Commencement: Reg. 3 not in force at made date, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2922/regulation/1)

@@ -20,7 +20,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2026**
 
-- [The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/211-the-motor-vehicles-construction-and-use-amendment-regulations-northern-ireland-2.md) *(as originally made)*
+- [The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/211-the-motor-vehicles-construction-and-use-amendment-regulations-northern-ireland-2.md) *(changes pending)*
 - [The Motor Vehicles (Driving Licences) (Amendment No. 2) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/119-the-motor-vehicles-driving-licences-amendment-no-2-regulations-northern-ireland.md)
 - [The Motor Vehicles (Driving Licences) (Amendment No. 3) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/129-the-motor-vehicles-driving-licences-amendment-no-3-regulations-northern-ireland.md)
 - [The Motor Vehicles (Driving Licences) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/118-the-motor-vehicles-driving-licences-amendment-regulations-northern-ireland-2026.md)

@@ -22,6 +22,8 @@ summary: ''
 
 Regulations 4 and 6
 
+### PART A — STRUCTURE[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART A STRUCTURE
 
 <table>
@@ -35,6 +37,8 @@ PART A STRUCTURE
 <tr><td><strong>A3</strong>. The building shall be constructed so that in the event of an accident the building will not suffer collapse to an extent disproportionate to the cause.</td><td></td></tr>
 </tbody>
 </table>
+
+### PART B — FIRE SAFETY[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 PART B FIRE SAFETY
 
@@ -53,6 +57,8 @@ PART B FIRE SAFETY
 </tbody>
 </table>
 
+### PART C — SITE PREPARATION AND RESISTANCE TO CONTAMINANTS AND MOISTURE[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART C SITE PREPARATION AND RESISTANCE TO CONTAMINANTS AND MOISTURE
 
 <table>
@@ -64,7 +70,9 @@ PART C SITE PREPARATION AND RESISTANCE TO CONTAMINANTS AND MOISTURE
 </tbody>
 </table>
 
-PART D TOXIC SUBSTANCES
+### PART D — PART D TOXIC SUBSTANCES[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
+TOXIC SUBSTANCES
 
 <table>
 <tbody>
@@ -72,6 +80,8 @@ PART D TOXIC SUBSTANCES
 <tr><td><strong>D1</strong>. If insulating material is inserted into a cavity in a cavity wall, reasonable precautions shall be taken to prevent the subsequent permeation of any toxic fumes from that material into any part of the building occupied by people.</td><td></td></tr>
 </tbody>
 </table>
+
+### PART E — RESISTANCE TO THE PASSAGE OF SOUND[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 PART E RESISTANCE TO THE PASSAGE OF SOUND
 
@@ -88,6 +98,8 @@ PART E RESISTANCE TO THE PASSAGE OF SOUND
 </tbody>
 </table>
 
+### PART F — VENTILATION[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART F VENTILATION
 
 <table>
@@ -97,7 +109,9 @@ PART F VENTILATION
 </tbody>
 </table>
 
-PART G SANITATION, HOT WATER SAFETY AND WATER EFFICIENCY
+### PART G — SANITATION, HOT WATER SAFETY AND WATER EFFICIENCY[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
+SANITATION, HOT WATER SAFETY AND WATER EFFICIENCY
 
 <table>
 <tbody>
@@ -120,6 +134,8 @@ PART G SANITATION, HOT WATER SAFETY AND WATER EFFICIENCY
 
 [^c-87f65af62a8a5043df1a3bb48ee02473][^c-e9b42a53883f045b864a70d23f4c6ed3]
 
+### PART H — DRAINAGE AND WASTE DISPOSAL[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART H DRAINAGE AND WASTE DISPOSAL
 
 <table>
@@ -141,6 +157,8 @@ PART H DRAINAGE AND WASTE DISPOSAL
 
 [^c-03b02bb873f58312ec7438d847d7e1df][^c-872fab41e60cd34c1c1cc6f0dd0cb7ae][^c-68ae69cc01cf8208fc5d92b9fd9a6354][^c-782c98b17c54792c0dea4c24ff226f31]
 
+### PART J — COMBUSTION APPLIANCES AND FUEL STORAGE SYSTEMS[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART J COMBUSTION APPLIANCES AND FUEL STORAGE SYSTEMS
 
 <table>
@@ -161,6 +179,8 @@ PART J COMBUSTION APPLIANCES AND FUEL STORAGE SYSTEMS
 <tr><td><strong>J7</strong>. Oil storage tanks and the pipes connecting them to combustion appliances shall—<br>(a) be so constructed and protected as to reduce to a reasonable level the risk of the oil escaping and causing pollution; and<br>(b) have affixed in a prominent position a durable notice containing information on how to respond to an oil escape so as to reduce to a reasonable level the risk of pollution.</td><td>Requirement J7 applies only to fixed oil storage tanks with capacities of 3,500 litres or less, and connecting pipes, which are—<br>(a) located outside the building; and<br>(b) serve fixed combustion appliances (including incinerators) in a building used wholly or mainly as a private dwelling,<br>but does not apply to buried systems.</td></tr>
 </tbody>
 </table>
+
+### PART K — PROTECTION FROM FALLING, COLLISION AND IMPACT[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 PART K PROTECTION FROM FALLING, COLLISION AND IMPACT *(affected by repeal, see note)*[^c-d68aaa2e8068382df88b95c095825b7f]
 
@@ -206,6 +226,8 @@ PART K PROTECTION FROM FALLING, COLLISION AND IMPACT[^c-6762153a90d4350ac9fc0a6e
 </tbody>
 </table>
 
+### PART L — CONSERVATION OF FUEL AND POWER[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART L CONSERVATION OF FUEL AND POWER
 
 <table>
@@ -218,6 +240,8 @@ PART L CONSERVATION OF FUEL AND POWER
 </table>
 
 [^c-38572a1a20942e685724ab47f2e4ecca][^c-7c8e576acbfb66aab18d1a7c68816d14][^c-06bfc59b2f2b7be40c70fa18592de75e][^c-00926543f7fad52bc25aa2754c79f623]
+
+### PART M — ACCESS TO AND USE OF BUILDINGS[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 PART M ACCESS TO AND USE OF BUILDINGS *(affected by repeal, see note)*[^c-0905732a37e1b1351d2ce944b698229e]
 
@@ -251,6 +275,8 @@ PART M ACCESS TO AND USE OF BUILDINGS[^c-72423fccdd1bc54b2618b8476979d87e]
 </tbody>
 </table>
 
+### PART N — GLAZING—SAFETY IN RELATION TO IMPACT, OPENING AND CLEANING[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 [^c-c8a822c89075909212f721e71a2fbd00]PART N GLAZING—SAFETY IN RELATION TO IMPACT, OPENING AND CLEANING *(affected by repeal, see note)*[^c-74409e6b41061987ce95039925aac65a]
 
 <table>
@@ -267,6 +293,8 @@ PART M ACCESS TO AND USE OF BUILDINGS[^c-72423fccdd1bc54b2618b8476979d87e]
 </table>
 
 [^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a][^c-74409e6b41061987ce95039925aac65a]
+
+### PART O — OVERHEATING[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 PART O OVERHEATING[^c-70cc1e19219bf07aa9e2e02238370c97]
 
@@ -286,6 +314,8 @@ PART O OVERHEATING[^c-ac0379372085aaa7339fb260b1647232]
 </tbody>
 </table>
 
+### PART P — ELECTRICAL SAFETY[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 PART P ELECTRICAL SAFETY
 
 <table>
@@ -295,6 +325,8 @@ PART P ELECTRICAL SAFETY
 </tbody>
 </table>
 
+### PART Q — SECURITY[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 [^c-74d6a8ed30b7adf1915ccbc98c8b7865]PART Q SECURITY[^c-1eb4a8e25c44025f55c96d580c118ec7]
 
 <table>
@@ -303,6 +335,8 @@ PART P ELECTRICAL SAFETY
 <tr><td><strong>Q1</strong><br>Reasonable provision must be made to deter and resist unauthorised access to—<br>(a) any dwelling; and<br>(b) any part of a building from which access can be gained to a flat within the building.</td><td>Requirement Q1 applies only in relation to new dwellings.Requirement Q1 applies only when a dwelling is erected.</td></tr>
 </tbody>
 </table>
+
+### PART R — INFRASTRUCTURE FOR ELECTRONIC COMMUNICATIONS[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 [^c-4760dd35affe4bf5e2c5a870c4a4531e]Part R[^c-7d44b57914977fb092c9e70e14ffe138] [^c-35ef1c8fc504c0c3200f8ad144e11d0b]INFRASTRUCTURE FOR ELECTRONIC COMMUNICATIONS[^c-65fd8ffe12ac1117c5accff7465dcc2c]
 
@@ -318,6 +352,8 @@ PART P ELECTRICAL SAFETY
 </table>
 
 [^c-9e053bebb69f87356b3006f474da3e23][^c-00ecb5b0dc821923b9b96d80620c982f][^c-f8dff2a0765139f4814ade19843ccfb7][^c-97c5b02e258c0688eed31a336d0de036][^c-6ccdec6aa68d180f4ff16202c2122b91][^c-67bd59c91c61d8e5c2efab47beb582b7][^c-98deedab888a97648fd09c16717879d8][^c-83eddb86d11871783bab12c128140ccb]
+
+### PART S — INFRASTRUCTURE FOR THE CHARGING OF ELECTRIC VEHICLES[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
 
 Part S Infrastructure for the Charging of Electric Vehicles[^c-79dd4235ba45649ea85627b97d9bbd6e]
 
@@ -338,6 +374,8 @@ Part S Infrastructure for the Charging of Electric Vehicles[^c-79dd4235ba45649ea
 </tbody>
 </table>
 
+### PART T — TOILET ACCOMMODATION[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]
+
 <table>
 <thead>
 <tr><th colspan="2"><em>PART T TOILET ACCOMMODATION <em>(Extent: E)</em></em></th></tr>
@@ -351,72 +389,74 @@ Part S Infrastructure for the Charging of Electric Vehicles[^c-79dd4235ba45649ea
 
 ## Annotations
 
-[^c-87f65af62a8a5043df1a3bb48ee02473]: Textual amendment: Words in [Sch. 1 Pt. G](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/G) substituted (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [3(3)(a)](https://www.legislation.gov.uk/wsi/2018/552/regulation/3/3/a) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
+[^M_X_cd2c1cfb-5811-40b4-b21d-e7bcf4c4880a]: Editorial: Editorial note: From 1.7.2026 this Schedule has been restructured to enable navigation to its component Parts. To view any Part of this Schedule at a point in time earlier than 1.7.2026, please open the whole of Sch. 1 and use the timeline available at that level.
 
-[^c-e9b42a53883f045b864a70d23f4c6ed3]: Textual amendment: Words in [Sch. 1 Pt. G](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/G) inserted (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [3(3)(b)](https://www.legislation.gov.uk/wsi/2018/552/regulation/3/3/b) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
+[^c-87f65af62a8a5043df1a3bb48ee02473]: Textual amendment: Words in Sch. 1 Pt. G substituted (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [3(3)(a)](https://www.legislation.gov.uk/wsi/2018/552/regulation/3/3/a) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
 
-[^c-03b02bb873f58312ec7438d847d7e1df]: Textual amendment: Words “M1 (access and use), or” in [Sch. 1 Pt. H](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/H) substituted for “M1 (access to and use of buildings other than dwellings)” (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(a)(i)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/a/i) (with )
+[^c-e9b42a53883f045b864a70d23f4c6ed3]: Textual amendment: Words in Sch. 1 Pt. G inserted (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [3(3)(b)](https://www.legislation.gov.uk/wsi/2018/552/regulation/3/3/b) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
 
-[^c-872fab41e60cd34c1c1cc6f0dd0cb7ae]: Textual amendment: Words in [Sch. 1 Pt. H](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/H) substituted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(a)(i)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/a/i) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
+[^c-03b02bb873f58312ec7438d847d7e1df]: Textual amendment: Words “M1 (access and use), or” in Sch. 1 Pt. H substituted for “M1 (access to and use of buildings other than dwellings)” (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(a)(i)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/a/i) (with )
+
+[^c-872fab41e60cd34c1c1cc6f0dd0cb7ae]: Textual amendment: Words in Sch. 1 Pt. H substituted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(a)(i)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/a/i) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
 
 [^c-68ae69cc01cf8208fc5d92b9fd9a6354]: Textual amendment: Words “, or requirement M4(1), (2) or (3) (access to and use of dwellings)” in [Sch. 1 Pt. H](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/H) omitted (W. in relation to excepted energy buildings) (8.6.2018) by virtue of [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(a)(ii)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/a/ii) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
 
-[^c-782c98b17c54792c0dea4c24ff226f31]: Textual amendment: Words in [Sch. 1 Pt. H](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/H) inserted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(a)(ii)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/a/ii) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
+[^c-782c98b17c54792c0dea4c24ff226f31]: Textual amendment: Words in Sch. 1 Pt. H inserted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(a)(ii)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/a/ii) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
 
-[^c-d68aaa2e8068382df88b95c095825b7f]: Textual amendment: [Sch. 1 Pt. K](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/K) substituted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(b)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/b) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
+[^c-d68aaa2e8068382df88b95c095825b7f]: Textual amendment: Sch. 1 Pt. K substituted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(b)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/b) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
 
 [^c-6762153a90d4350ac9fc0a6e47b626e6]: Textual amendment: Sch. 1 Pt. K substituted (E., but only in relation to excepted energy buildings in W.) (6.4.2013) by [The Building Regulations &c. (Amendment) Regulations 2012 (S.I. 2012/3119)](https://www.legislation.gov.uk/uksi/2012/3119), [Sch. 1](https://www.legislation.gov.uk/uksi/2012/3119/schedule/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2012/3119/schedule/2) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2012/3119/regulation/1/3), [45-47](https://www.legislation.gov.uk/uksi/2012/3119/regulation/45)) (as amended by [S.I. 2013/181](https://www.legislation.gov.uk/uksi/2013/181), [reg. 5](https://www.legislation.gov.uk/uksi/2013/181/regulation/5), [Sch.](https://www.legislation.gov.uk/uksi/2013/181/schedule)) \[Editorial note: This amendment no longer applies at all in relation to W. from 8.6.2018\]
 
-[^c-38572a1a20942e685724ab47f2e4ecca]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. L inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(a)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/a) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
+[^c-38572a1a20942e685724ab47f2e4ecca]: Textual amendment: Words in Sch. 1 Pt. L inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(a)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/a) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
 
-[^c-7c8e576acbfb66aab18d1a7c68816d14]: Textual amendment: Words in [Sch. 1 Pt. L](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/L) inserted (W.) (23.11.2022) by [The Building (Amendment) (Wales) Regulations 2022 (S.I. 2022/564)](https://www.legislation.gov.uk/wsi/2022/564), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2022/564/regulation/1/3), [16(a)](https://www.legislation.gov.uk/wsi/2022/564/regulation/16/a) (with [reg. 21](https://www.legislation.gov.uk/wsi/2022/564/regulation/21))
+[^c-7c8e576acbfb66aab18d1a7c68816d14]: Textual amendment: Words in Sch. 1 Pt. L inserted (W.) (23.11.2022) by [The Building (Amendment) (Wales) Regulations 2022 (S.I. 2022/564)](https://www.legislation.gov.uk/wsi/2022/564), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2022/564/regulation/1/3), [16(a)](https://www.legislation.gov.uk/wsi/2022/564/regulation/16/a) (with [reg. 21](https://www.legislation.gov.uk/wsi/2022/564/regulation/21))
 
-[^c-06bfc59b2f2b7be40c70fa18592de75e]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. L inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(b)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/b) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
+[^c-06bfc59b2f2b7be40c70fa18592de75e]: Textual amendment: Words in Sch. 1 Pt. L inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(b)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/b) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
 
-[^c-00926543f7fad52bc25aa2754c79f623]: Textual amendment: Words in [Sch. 1 Pt. L](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/L) omitted (29.3.2023) by virtue of [The Building (Amendment) (Wales) (No. 2) Regulations 2022 (S.I. 2022/993)](https://www.legislation.gov.uk/wsi/2022/993), [regs. 1(3)(b)](https://www.legislation.gov.uk/wsi/2022/993/regulation/1/3/b), [2(2)](https://www.legislation.gov.uk/wsi/2022/993/regulation/2/2) (with [reg. 4](https://www.legislation.gov.uk/wsi/2022/993/regulation/4))
+[^c-00926543f7fad52bc25aa2754c79f623]: Textual amendment: Words in Sch. 1 Pt. L omitted (29.3.2023) by virtue of [The Building (Amendment) (Wales) (No. 2) Regulations 2022 (S.I. 2022/993)](https://www.legislation.gov.uk/wsi/2022/993), [regs. 1(3)(b)](https://www.legislation.gov.uk/wsi/2022/993/regulation/1/3/b), [2(2)](https://www.legislation.gov.uk/wsi/2022/993/regulation/2/2) (with [reg. 4](https://www.legislation.gov.uk/wsi/2022/993/regulation/4))
 
-[^c-0905732a37e1b1351d2ce944b698229e]: Textual amendment: [Sch. 1 Pt. M](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/M) substituted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(c)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/c) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
+[^c-0905732a37e1b1351d2ce944b698229e]: Textual amendment: Sch. 1 Pt. M substituted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(c)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/c) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
 
-[^c-72423fccdd1bc54b2618b8476979d87e]: Textual amendment: [Sch. 1 Pt. M](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/M) substituted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/b) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
+[^c-72423fccdd1bc54b2618b8476979d87e]: Textual amendment: Sch. 1 Pt. M substituted (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/b) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [4](https://www.legislation.gov.uk/uksi/2015/767/regulation/4))
 
-[^c-c8a822c89075909212f721e71a2fbd00]: Textual amendment: [Sch. 1 Pt. N](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/N) inserted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(d)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/d) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
+[^c-c8a822c89075909212f721e71a2fbd00]: Textual amendment: Sch. 1 Pt. N inserted (W. in relation to excepted energy buildings) (8.6.2018) by [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(d)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/d) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
 
 [^c-74409e6b41061987ce95039925aac65a]: Textual amendment: Sch. 1 Pt. N omitted (E., but only in relation to excepted energy buildings in W.) (6.4.2013) by virtue of [The Building Regulations &c. (Amendment) Regulations 2012 (S.I. 2012/3119)](https://www.legislation.gov.uk/uksi/2012/3119), [reg. 27(b)](https://www.legislation.gov.uk/uksi/2012/3119/regulation/27/b), [Sch. 1](https://www.legislation.gov.uk/uksi/2012/3119/schedule/1) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2012/3119/regulation/1/3), [45-47](https://www.legislation.gov.uk/uksi/2012/3119/regulation/45)) (as amended by [S.I. 2013/181](https://www.legislation.gov.uk/uksi/2013/181), [reg. 5](https://www.legislation.gov.uk/uksi/2013/181/regulation/5), [Sch.](https://www.legislation.gov.uk/uksi/2013/181/schedule)) \[Editorial note: This amendment no longer applies at all in relation to W. from 8.6.2018\]
 
-[^c-70cc1e19219bf07aa9e2e02238370c97]: Textual amendment: [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. O inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(c)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/c) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
+[^c-70cc1e19219bf07aa9e2e02238370c97]: Textual amendment: Sch. 1 Pt. O inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) Regulations 2021 (S.I. 2021/1391)](https://www.legislation.gov.uk/uksi/2021/1391), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/1), [11(c)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/11/c) (with [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1391/regulation/1/2), [17](https://www.legislation.gov.uk/uksi/2021/1391/regulation/17)) (as amended (5.6.2023) by [S.I. 2023/520](https://www.legislation.gov.uk/uksi/2023/520), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/520/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2023/520/regulation/3))
 
-[^c-ac0379372085aaa7339fb260b1647232]: Textual amendment: [Sch. 1 Pt. O](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/O) inserted (W.) (23.11.2022) by [The Building (Amendment) (Wales) Regulations 2022 (S.I. 2022/564)](https://www.legislation.gov.uk/wsi/2022/564), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2022/564/regulation/1/3), [16(b)](https://www.legislation.gov.uk/wsi/2022/564/regulation/16/b) (with [reg. 21](https://www.legislation.gov.uk/wsi/2022/564/regulation/21))
+[^c-ac0379372085aaa7339fb260b1647232]: Textual amendment: Sch. 1 Pt. O inserted (W.) (23.11.2022) by [The Building (Amendment) (Wales) Regulations 2022 (S.I. 2022/564)](https://www.legislation.gov.uk/wsi/2022/564), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2022/564/regulation/1/3), [16(b)](https://www.legislation.gov.uk/wsi/2022/564/regulation/16/b) (with [reg. 21](https://www.legislation.gov.uk/wsi/2022/564/regulation/21))
 
-[^c-74d6a8ed30b7adf1915ccbc98c8b7865]: Textual amendment: [Sch. 1 Pt. Q](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/Q) omitted (W. in relation to excepted energy buildings) (8.6.2018) by virtue of [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(e)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/e) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
+[^c-74d6a8ed30b7adf1915ccbc98c8b7865]: Textual amendment: Sch. 1 Pt. Q omitted (W. in relation to excepted energy buildings) (8.6.2018) by virtue of [The Building Regulations &c. (Amendment) (Excepted Energy Buildings) (Wales) Regulations 2018 (S.I. 2018/558)](https://www.legislation.gov.uk/wsi/2018/558), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2018/558/regulation/1/2), [13(e)](https://www.legislation.gov.uk/wsi/2018/558/regulation/13/e) (with [reg. 29](https://www.legislation.gov.uk/wsi/2018/558/regulation/29))
 
-    [Sch. 1 Pt. Q](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/Q) inserted (with additional words in column 1 and a different limit on application in column 2) (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [5](https://www.legislation.gov.uk/wsi/2018/552/regulation/5) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
+    Sch. 1 Pt. Q inserted (with additional words in column 1 and a different limit on application in column 2) (W.) (1.11.2018) by [The Building (Amendment) (Wales) Regulations 2018 (S.I. 2018/552)](https://www.legislation.gov.uk/wsi/2018/552), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2018/552/regulation/1/3), [5](https://www.legislation.gov.uk/wsi/2018/552/regulation/5) (with [reg. 6](https://www.legislation.gov.uk/wsi/2018/552/regulation/6))
 
-[^c-1eb4a8e25c44025f55c96d580c118ec7]: Textual amendment: [Sch. 1 Pt. Q](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/Q) added (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(c)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/c) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [5](https://www.legislation.gov.uk/uksi/2015/767/regulation/5))
+[^c-1eb4a8e25c44025f55c96d580c118ec7]: Textual amendment: Sch. 1 Pt. Q added (E., but only in relation to excepted energy buildings in W.) (1.10.2015) by [The Building Regulations &c. (Amendment) Regulations 2015 (S.I. 2015/767)](https://www.legislation.gov.uk/uksi/2015/767), [regs. 1(4)(b)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/4/b), [2(11)(c)](https://www.legislation.gov.uk/uksi/2015/767/regulation/2/11/c) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2015/767/regulation/1/3), [5](https://www.legislation.gov.uk/uksi/2015/767/regulation/5))
 
 [^c-4760dd35affe4bf5e2c5a870c4a4531e]: Textual amendment: [Sch. 1 Pt. R](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R) inserted (E., but only in relation to excepted energy buildings in W.) (9.5.2016) by [The Building (Amendment) Regulations 2016 (S.I. 2016/490)](https://www.legislation.gov.uk/uksi/2016/490), [regs. 1(4)](https://www.legislation.gov.uk/uksi/2016/490/regulation/1/4), [2(6)](https://www.legislation.gov.uk/uksi/2016/490/regulation/2/6) (with [regs. 1(3)](https://www.legislation.gov.uk/uksi/2016/490/regulation/1/3), [3](https://www.legislation.gov.uk/uksi/2016/490/regulation/3))
 
-[^c-7d44b57914977fb092c9e70e14ffe138]: Textual amendment: [Sch. 1 Pt. R](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R) inserted (W. for remaining purposes) (8.4.2016) by [The Building (Amendment) (Wales) Regulations 2016 (S.I. 2016/361)](https://www.legislation.gov.uk/wsi/2016/361), [regs. 1(4)](https://www.legislation.gov.uk/wsi/2016/361/regulation/1/4), [2(5)](https://www.legislation.gov.uk/wsi/2016/361/regulation/2/5) (with [regs. 1(3)](https://www.legislation.gov.uk/wsi/2016/361/regulation/1/3), [3](https://www.legislation.gov.uk/wsi/2016/361/regulation/3))
+[^c-7d44b57914977fb092c9e70e14ffe138]: Textual amendment: Sch. 1 Pt. R inserted (W. for remaining purposes) (8.4.2016) by [The Building (Amendment) (Wales) Regulations 2016 (S.I. 2016/361)](https://www.legislation.gov.uk/wsi/2016/361), [regs. 1(4)](https://www.legislation.gov.uk/wsi/2016/361/regulation/1/4), [2(5)](https://www.legislation.gov.uk/wsi/2016/361/regulation/2/5) (with [regs. 1(3)](https://www.legislation.gov.uk/wsi/2016/361/regulation/1/3), [3](https://www.legislation.gov.uk/wsi/2016/361/regulation/3))
 
-[^c-35ef1c8fc504c0c3200f8ad144e11d0b]: Textual amendment: [Sch. 1 Pt. R](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R) heading substituted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(a)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/a) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
+[^c-35ef1c8fc504c0c3200f8ad144e11d0b]: Textual amendment: Sch. 1 Pt. R heading substituted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(a)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/a) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
 
-[^c-65fd8ffe12ac1117c5accff7465dcc2c]: Textual amendment: [Sch. 1 Pt. R](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) heading substituted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(2)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/2) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
+[^c-65fd8ffe12ac1117c5accff7465dcc2c]: Textual amendment: Sch. 1 Pt. R heading substituted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(2)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/2) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
 
-[^c-9e053bebb69f87356b3006f474da3e23]: Textual amendment: [Sch. 1 Pt. R paras. RA1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R/paragraph/RA1), [RA2](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R/paragraph/RA2) inserted (with differences as shown) (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(b)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/b) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
+[^c-9e053bebb69f87356b3006f474da3e23]: Textual amendment: Sch. 1 Pt. R paras. RA1, RA2 inserted (with differences as shown) (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(b)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/b) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
 
-[^c-00ecb5b0dc821923b9b96d80620c982f]: Textual amendment: [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R paras. RA1, RA2 inserted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(3)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/3) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
+[^c-00ecb5b0dc821923b9b96d80620c982f]: Textual amendment: Sch. 1 Pt. R paras. RA1, RA2 inserted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(3)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/3) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
 
-[^c-f8dff2a0765139f4814ade19843ccfb7]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R para. RA1(3) substituted (W.) (1.7.2026) by [The Building etc. (Amendment) (No. 2) (Wales) Regulations 2025 (S.I. 2025/1320)](https://www.legislation.gov.uk/uksi/2025/1320), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1320/regulation/1/2), [6(22)](https://www.legislation.gov.uk/uksi/2025/1320/regulation/6/22) (with [reg. 19](https://www.legislation.gov.uk/uksi/2025/1320/regulation/19))
+[^c-f8dff2a0765139f4814ade19843ccfb7]: Textual amendment: Words in Sch. 1 Pt. R para. RA1(3) substituted (W.) (1.7.2026) by [The Building etc. (Amendment) (No. 2) (Wales) Regulations 2025 (S.I. 2025/1320)](https://www.legislation.gov.uk/uksi/2025/1320), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1320/regulation/1/2), [6(22)](https://www.legislation.gov.uk/uksi/2025/1320/regulation/6/22) (with [reg. 19](https://www.legislation.gov.uk/uksi/2025/1320/regulation/19))
 
-[^c-97c5b02e258c0688eed31a336d0de036]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R para. RA1(3) substituted (E.) (1.10.2023) by [The Building Regulations etc. (Amendment) (England) Regulations 2023 (S.I. 2023/911)](https://www.legislation.gov.uk/uksi/2023/911), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/911/regulation/1/2), [7(21)](https://www.legislation.gov.uk/uksi/2023/911/regulation/7/21) (with [regs. 22-24](https://www.legislation.gov.uk/uksi/2023/911/regulation/22))
+[^c-97c5b02e258c0688eed31a336d0de036]: Textual amendment: Words in Sch. 1 Pt. R para. RA1(3) substituted (E.) (1.10.2023) by [The Building Regulations etc. (Amendment) (England) Regulations 2023 (S.I. 2023/911)](https://www.legislation.gov.uk/uksi/2023/911), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/911/regulation/1/2), [7(21)](https://www.legislation.gov.uk/uksi/2023/911/regulation/7/21) (with [regs. 22-24](https://www.legislation.gov.uk/uksi/2023/911/regulation/22))
 
-[^c-6ccdec6aa68d180f4ff16202c2122b91]: Textual amendment: [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R para. R1 heading substituted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/uksi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2025/377/regulation/1/3), [4(4)(c)(i)](https://www.legislation.gov.uk/uksi/2025/377/regulation/4/4/c/i) (with [reg. 3](https://www.legislation.gov.uk/uksi/2025/377/regulation/3))
+[^c-6ccdec6aa68d180f4ff16202c2122b91]: Textual amendment: Sch. 1 Pt. R para. R1 heading substituted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/uksi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2025/377/regulation/1/3), [4(4)(c)(i)](https://www.legislation.gov.uk/uksi/2025/377/regulation/4/4/c/i) (with [reg. 3](https://www.legislation.gov.uk/uksi/2025/377/regulation/3))
 
-[^c-67bd59c91c61d8e5c2efab47beb582b7]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R para. R1 heading substituted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(4)(a)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/4/a) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
+[^c-67bd59c91c61d8e5c2efab47beb582b7]: Textual amendment: Words in Sch. 1 Pt. R para. R1 heading substituted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(4)(a)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/4/a) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
 
-[^c-98deedab888a97648fd09c16717879d8]: Textual amendment: Words in [Sch. 1 Pt. R para. R1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/R/paragraph/R1) inserted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(c)(ii)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/c/ii) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
+[^c-98deedab888a97648fd09c16717879d8]: Textual amendment: Words in Sch. 1 Pt. R para. R1 inserted (W.) (1.7.2025) by [The Building etc. (Amendment) (Wales) Regulations 2025 (S.I. 2025/377)](https://www.legislation.gov.uk/wsi/2025/377), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2025/377/regulation/1/3), [4(4)(c)(ii)](https://www.legislation.gov.uk/wsi/2025/377/regulation/4/4/c/ii) (with [reg. 3](https://www.legislation.gov.uk/wsi/2025/377/regulation/3))
 
-[^c-83eddb86d11871783bab12c128140ccb]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1) Pt. R para. R1 inserted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(4)(b)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/4/b) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
+[^c-83eddb86d11871783bab12c128140ccb]: Textual amendment: Words in Sch. 1 Pt. R para. R1 inserted (E.) (26.12.2022) by [The Building etc. (Amendment) (England) (No. 2) Regulations 2022 (S.I. 2022/984)](https://www.legislation.gov.uk/uksi/2022/984), [reg. 1(4)](https://www.legislation.gov.uk/uksi/2022/984/regulation/1/4), [Sch. para. 8(4)(b)](https://www.legislation.gov.uk/uksi/2022/984/schedule/paragraph/8/4/b) (with [reg. 3](https://www.legislation.gov.uk/uksi/2022/984/regulation/3))
 
-[^c-79dd4235ba45649ea85627b97d9bbd6e]: Textual amendment: [Sch. 1 Pt. S](https://www.legislation.gov.uk/uksi/2010/2214/schedule/1/part/S) inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) (No. 2) Regulations 2021 (S.I. 2021/1392)](https://www.legislation.gov.uk/uksi/2021/1392), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/1/2), [2(5)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/2/5) (with [regs. 1(4)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/1/4), [4](https://www.legislation.gov.uk/uksi/2021/1392/regulation/4))
+[^c-79dd4235ba45649ea85627b97d9bbd6e]: Textual amendment: Sch. 1 Pt. S inserted (E.) (15.6.2022) by [The Building Regulations etc. (Amendment) (England) (No. 2) Regulations 2021 (S.I. 2021/1392)](https://www.legislation.gov.uk/uksi/2021/1392), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/1/2), [2(5)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/2/5) (with [regs. 1(4)](https://www.legislation.gov.uk/uksi/2021/1392/regulation/1/4), [4](https://www.legislation.gov.uk/uksi/2021/1392/regulation/4))
 
 [^c-8fb26ce2bb1cab8c21e5af5a187c06aa]: Textual amendment: Sch. 1 Pt. T inserted (E.) (1.10.2024) by [The Building (Amendment) (England) Regulations 2024 (S.I. 2024/645)](https://www.legislation.gov.uk/uksi/2024/645), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/645/regulation/1/2), [2(4)](https://www.legislation.gov.uk/uksi/2024/645/regulation/2/4) (with [reg. 3](https://www.legislation.gov.uk/uksi/2024/645/regulation/3))

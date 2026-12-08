@@ -3,7 +3,7 @@ title: Historic Environment (Wales) Act 2023, section 117
 act: Historic Environment (Wales) Act 2023
 section: '117'
 status: revised-with-pending-changes
-text_date: '2026-11-20'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/asc/2023/3/section/117
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Historic Environment (Wales) Act 2023, section 117
 
-> **Warning: changes not yet applied to this text (29).** Text as at 2026-11-20. See https://www.legislation.gov.uk/changes/affected/asc/2023/3
+> **Warning: changes not yet applied to this text (29).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asc/2023/3
 >
 > Extent: England, Wales.
 
@@ -43,7 +43,7 @@ summary: ''
 
 (6) A person guilty of an offence under this section is liable—
 
-- (a) on summary conviction, to a fine or imprisonment for a term not exceeding the applicable limit under section 224(1A)(b) of the Sentencing Code, or both;
+- (a) on summary conviction, to a fine or imprisonment for a term not exceeding the general limit in a magistrates’ court[^c-092439a51793a1efcc173013e468a4bf], or both;
 - (b) on conviction on indictment, to a fine or imprisonment for a term not exceeding 2 years, or both.
 
 (7) In determining the amount of any fine to be imposed on a person convicted of an offence under this section, the court must in particular have regard to any financial benefit which has accrued or appears likely to accrue to the person in consequence of the offence.
@@ -53,3 +53,5 @@ summary: ''
 [^c-2d74d0cc7d4f378a02a724c55e9550bc]: Commencement: S. 117 not in force at Royal Assent, see [s. 212(2)](https://www.legislation.gov.uk/asc/2023/3/section/212/2)
 
 [^c-628353c3c7c31b8541a8973a03d563cb]: Commencement: [S. 117](https://www.legislation.gov.uk/asc/2023/3/section/117) in force at 4.11.2024 by [S.I. 2024/860](https://www.legislation.gov.uk/wsi/2024/860), [art. 3(b)](https://www.legislation.gov.uk/wsi/2024/860/article/3/b)
+
+[^c-092439a51793a1efcc173013e468a4bf]: Textual amendment: Words in [s. 117(6)(a)](https://www.legislation.gov.uk/asc/2023/3/section/117/6/a) substituted (1.12.2026) by [The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2026 (W.S.I. 2026/143)](https://www.legislation.gov.uk/wsi/2026/143), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2026/143/regulation/1/2), [3(3)](https://www.legislation.gov.uk/wsi/2026/143/regulation/3/3)

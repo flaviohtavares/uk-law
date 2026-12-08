@@ -26,7 +26,9 @@ Regulation 40
 
 **A2.**[^c-1cf83dbde9cb3bdc4fe175325c431572] Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in the Mandatory Work Activity Scheme.
 
-**A3.**[^c-c9b7f6cd239661cd1071146eeefd28d0] Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in the Employment, Skills and Enterprise Scheme.
+**A3.** [^M_F_4957bec8-ca4c-4323-8c70-a8537772e11f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in a scheme prescribed in regulation 3 of the Jobseeker’s Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013[^M_F_f82c7921-2b21-48f6-821f-f0016f743910]
 
 **A4.**[^c-5a598e601852d6c8b8eaa284c4fb7deb] Any payment made to the claimant in respect of any child care, travel or other expenses incurred, or to be incurred, by the claimant in respect of the claimant’s participation in a scheme prescribed in regulation 3 of the Jobseeker’s Allowance (Supervised Jobsearch Pilot Scheme) Regulations 2014.
 
@@ -445,7 +447,9 @@ in respect of which such assistance is or was received.
 
 [^c-1cf83dbde9cb3bdc4fe175325c431572]: Textual amendment: Sch. 5 para. A2 inserted (25.4.2011) by [The Jobseekers Allowance (Mandatory Work Activity Scheme) Regulations 2011 (S.I. 2011/688)](https://www.legislation.gov.uk/uksi/2011/688), [regs. 1](https://www.legislation.gov.uk/uksi/2011/688/regulation/1), [14(1)(b)](https://www.legislation.gov.uk/uksi/2011/688/regulation/14/1/b)[(2)](https://www.legislation.gov.uk/uksi/2011/688/regulation/14/2)
 
-[^c-c9b7f6cd239661cd1071146eeefd28d0]: Textual amendment: Sch. 5 para. A3 inserted (20.5.2011) by [The Jobseekers Allowance (Employment, Skills and Enterprise Scheme) Regulations 2011 (S.I. 2011/917)](https://www.legislation.gov.uk/uksi/2011/917), [regs. 1](https://www.legislation.gov.uk/uksi/2011/917/regulation/1), [14(1)(b)](https://www.legislation.gov.uk/uksi/2011/917/regulation/14/1/b)[(2)](https://www.legislation.gov.uk/uksi/2011/917/regulation/14/2)
+[^M_F_4957bec8-ca4c-4323-8c70-a8537772e11f]: Textual amendment: Sch. 5 para. A3 omitted (12.2.2013) by virtue of [Jobseekers (Back to Work Schemes) Act 2013 (c. 17)](https://www.legislation.gov.uk/ukpga/2013/17), [ss. 1(14)](https://www.legislation.gov.uk/ukpga/2013/17/section/1/14), (with [s. 1(10)](https://www.legislation.gov.uk/ukpga/2013/17/section/1/10))
+
+[^M_F_f82c7921-2b21-48f6-821f-f0016f743910]: Textual amendment: Sch. 5 para. A3 inserted (12.2.2013 at 6.45pm) by [The Jobseeker’s Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013 (S.I. 2013/276)](https://www.legislation.gov.uk/uksi/2013/276), [regs. 1](https://www.legislation.gov.uk/uksi/2013/276/regulation/1), [11(1)(b)](https://www.legislation.gov.uk/uksi/2013/276/regulation/11/1/b), [(2)](https://www.legislation.gov.uk/uksi/2013/276/regulation/11/2)
 
 [^c-5a598e601852d6c8b8eaa284c4fb7deb]: Textual amendment: Sch. 5 para. A4 inserted (temp. until 30.4.2015) (18.7.2014) by [The Jobseeker s Allowance (Supervised Jobsearch Pilot Scheme) Regulations 2014 (S.I. 2014/1913)](https://www.legislation.gov.uk/uksi/2014/1913), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2014/1913/regulation/1/1), [13](https://www.legislation.gov.uk/uksi/2014/1913/regulation/13)
 

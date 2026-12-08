@@ -3,15 +3,15 @@ title: The Occupational Pension Schemes (Levy Ceiling) Order 2006
 id: uksi/2006/742
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2006-03-13'
-text_date: null
-extent: null
+text_date: '2006-03-14'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2006/742
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2006/742/pdfs/uksiem_20060742_en.pdf
 - http://www.legislation.gov.uk/uksi/2006/742/pdfs/uksi_20060742_en.pdf
-- http://www.legislation.gov.uk/uksi/2006/742/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2006/742/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Occupational Pension Schemes (Levy Ceiling) Order 2006
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2006-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2006/742
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2006 No. 742
 
@@ -40,11 +44,11 @@ A draft of this instrument has been laid before Parliament in accordance with se
 
 Accordingly the Secretary of State for Work and Pensions, with the approval of the Treasury[^f00002], makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-4f1ef995938853717bf0080807a5c7b3]
 
 This Order may be cited as the Occupational Pension Schemes (Levy Ceiling) Order 2006 and shall come into force on the day after the day on which it is made.
 
-## 2. The levy ceiling
+## 2. The levy ceiling[^c-a5343cf93519c51ed97b720df8d61066]
 
 For the purposes of section 177 of the Pensions Act 2004 (amounts to be raised by the pension protection levies), the levy ceiling for the financial year beginning on 1st April 2006 is £775,000,000.
 
@@ -81,3 +85,7 @@ A Regulatory Impact Assessment of the impact on business, charities or the volun
 [^f00001]: Footnote: [2004 c. 35](https://www.legislation.gov.uk/ukpga/2004/35).
 
 [^f00002]: Footnote: *See* section 178(2) of the Pensions Act 2004 which provides that an order under subsection (1) in respect of the first financial year for which levies are imposed under section 175 may be made only with the approval of the Treasury.
+
+[^c-4f1ef995938853717bf0080807a5c7b3]: Commencement: Art. 1 in force at 14.3.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/742/article/1)
+
+[^c-a5343cf93519c51ed97b720df8d61066]: Commencement: Art. 2 in force at 14.3.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/742/article/1)

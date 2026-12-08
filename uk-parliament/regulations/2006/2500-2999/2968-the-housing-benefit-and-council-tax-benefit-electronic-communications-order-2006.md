@@ -3,16 +3,16 @@ title: The Housing Benefit and Council Tax Benefit (Electronic Communications) O
 id: uksi/2006/2968
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2006-11-14'
-text_date: null
-extent: null
+text_date: '2006-11-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2006/2968
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2006/2968/pdfs/uksiem_20062968_en.pdf
 - http://www.legislation.gov.uk/uksi/2006/2968/pdfs/uksi_20062968_en.pdf
-- http://www.legislation.gov.uk/uksi/2006/2968/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2006/2968/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Housing Benefit and Council Tax Benefit (Electronic Communications) Order 2006
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2006-11-14. See https://www.legislation.gov.uk/changes/affected/uksi/2006/2968
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2006 No. 2968
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Secretary of State for Work and Pensions, considering that the authorisation of the use of electronic communications by this Order for any purpose is such that the extent (if any) to which records of things done for that purpose that will be available will be no less satisfactory in cases where use is made of electronic communications than in other cases, in exercise of the powers conferred by sections 8 and 9 of the Electronic Communications Act 2000[^f00001], makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-66fbb72f0bbe98db645d6b331f3394b1]
 
 This Order may be cited as the Housing Benefit and Council Tax Benefit (Electronic Communications) Order 2006 and shall come into force on 20th December 2006.
 
-## 2. Amendment of the Housing Benefit Regulations 2006
+## 2. Amendment of the Housing Benefit Regulations 2006[^c-b119d35187eeeb15dccd17b887f98f01]
 
 (1) The Housing Benefit Regulations 2006[^f00002] are amended as follows.
 
@@ -81,7 +87,7 @@ This Order may be cited as the Housing Benefit and Council Tax Benefit (Electron
 
 (5) After Schedule 10 (prescribed authorities) insert as Schedule 11 the Schedule set out in the Schedule to this Order.
 
-## 3. Amendment of the Housing Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006
+## 3. Amendment of the Housing Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^c-9f77c9e332ac33fee5d2ddc463c4426b]
 
 (1) The Housing Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^f00003] are amended as follows.
 
@@ -116,7 +122,7 @@ This Order may be cited as the Housing Benefit and Council Tax Benefit (Electron
 
 (5) After Schedule 9 (prescribed authorities) insert as Schedule 10 the Schedule set out in the Schedule to this Order.
 
-## 4. Amendment of the Council Tax Benefit Regulations 2006
+## 4. Amendment of the Council Tax Benefit Regulations 2006[^c-a255b8355100ea22c6a2c37cf675bd12]
 
 (1) The Council Tax Benefit Regulations 2006[^f00004] are amended as follows.
 
@@ -151,7 +157,7 @@ This Order may be cited as the Housing Benefit and Council Tax Benefit (Electron
 
 (5) After Schedule 8 (prescribed authorities) insert as Schedule 9 the Schedule set out in the Schedule to this Order.
 
-## 5. Amendment of the Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006
+## 5. Amendment of the Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^c-870ae919c22441ae895fe6681179335b]
 
 (1) The Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^f00005] are amended as follows.
 
@@ -196,7 +202,7 @@ Department for Work and Pensions
 
 14th November 2006
 
-## SCHEDULE
+## SCHEDULE[^c-f648ed469cccc0c20bcbaf0ed5997b98]
 
 Articles 2(5), 3(5), 4(5) and 5(5)
 
@@ -293,10 +299,22 @@ A full regulatory impact assessment has not been carried out in respect of this 
 
 [^f00001]: Footnote: [2000 c.7](https://www.legislation.gov.uk/ukpga/2000/7).
 
+[^c-66fbb72f0bbe98db645d6b331f3394b1]: Commencement: Art. 1 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+
+[^c-b119d35187eeeb15dccd17b887f98f01]: Commencement: Art. 2 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+
 [^f00002]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213).
+
+[^c-9f77c9e332ac33fee5d2ddc463c4426b]: Commencement: Art. 3 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
 
 [^f00003]: Footnote: [S.I. 2006/214](https://www.legislation.gov.uk/uksi/2006/214).
 
+[^c-a255b8355100ea22c6a2c37cf675bd12]: Commencement: Art. 4 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+
 [^f00004]: Footnote: [S.I. 2006/215](https://www.legislation.gov.uk/uksi/2006/215).
 
+[^c-870ae919c22441ae895fe6681179335b]: Commencement: Art. 5 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+
 [^f00005]: Footnote: [S.I. 2006/216](https://www.legislation.gov.uk/uksi/2006/216).
+
+[^c-f648ed469cccc0c20bcbaf0ed5997b98]: Commencement: Sch. in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)

@@ -26,7 +26,9 @@ Regulation 44
 
 **A2.**[^c-0d8c208d05cbe061b33337d7bb820441] Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in the Mandatory Work Activity Scheme but only for 52 weeks beginning with the date of receipt of the payment.
 
-**A3.**[^c-80854cb0481de333be4b611ae9404eaf] Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in a scheme prescribed in regulation 3 of the Jobseeker's Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013 but only for 52 weeks beginning with the date of receipt of the payment.
+**A3.** [^M_F_4a7c5dc3-adb1-4de4-d17b-1c342f538761]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Any payment made to the claimant in respect of any travel or other expenses incurred, or to be incurred, by him in respect of his participation in a scheme prescribed in regulation 3 of the Jobseeker's Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013 but only for 52 weeks beginning with the date of receipt of the payment.[^c-80854cb0481de333be4b611ae9404eaf]
 
 **A4.**[^c-e5fbb4d5b08c191b4b325fa2d1fa50d7] Any payment made to the claimant in respect of any child care, travel or other expenses incurred, or to be incurred, by the claimant in respect of the claimant’s participation in a scheme prescribed by regulation 3 of the Jobseeker’s Allowance (Supervised Jobsearch Pilot Scheme) Regulations 2014, but only for 52 weeks beginning with the date of receipt of the payment.
 
@@ -437,7 +439,9 @@ but only for a period of 52 weeks from the date of receipt of the payment.
 
 [^c-0d8c208d05cbe061b33337d7bb820441]: Textual amendment: Sch. 6 para. A2 inserted (25.4.2011) by [The Jobseekers Allowance (Mandatory Work Activity Scheme) Regulations 2011 (S.I. 2011/688)](https://www.legislation.gov.uk/uksi/2011/688), [regs. 1](https://www.legislation.gov.uk/uksi/2011/688/regulation/1), [15(1)(b)](https://www.legislation.gov.uk/uksi/2011/688/regulation/15/1/b)[(2)](https://www.legislation.gov.uk/uksi/2011/688/regulation/15/2)
 
-[^c-80854cb0481de333be4b611ae9404eaf]: Textual amendment: Sch. 6 para. A3 inserted (12.2.2013) by [The Jobseeker s Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013 (S.I. 2013/276)](https://www.legislation.gov.uk/uksi/2013/276), [regs. 1](https://www.legislation.gov.uk/uksi/2013/276/regulation/1), [12](https://www.legislation.gov.uk/uksi/2013/276/regulation/12)
+[^M_F_4a7c5dc3-adb1-4de4-d17b-1c342f538761]: Textual amendment: [Sch. 6 para. A3](https://www.legislation.gov.uk/uksi/2006/213/schedule/6/paragraph/A3) omitted (12.2.2013) by virtue of [Jobseekers (Back to Work Schemes) Act 2013 (c. 17)](https://www.legislation.gov.uk/ukpga/2013/17), [ss. 1(14)](https://www.legislation.gov.uk/ukpga/2013/17/section/1/14), (with [s. 1(10)](https://www.legislation.gov.uk/ukpga/2013/17/section/1/14))
+
+[^c-80854cb0481de333be4b611ae9404eaf]: Textual amendment: [Sch. 6 para. A3](https://www.legislation.gov.uk/uksi/2006/213/schedule/6/paragraph/A3) inserted (12.2.2013 at 6.45pm) by [The Jobseeker s Allowance (Schemes for Assisting Persons to Obtain Employment) Regulations 2013 (S.I. 2013/276)](https://www.legislation.gov.uk/uksi/2013/276), [regs. 1](https://www.legislation.gov.uk/uksi/2013/276/regulation/1), [12(1)(b)](https://www.legislation.gov.uk/uksi/2013/276/regulation/12/1/b)[(2)](https://www.legislation.gov.uk/uksi/2013/276/regulation/12/2)
 
 [^c-e5fbb4d5b08c191b4b325fa2d1fa50d7]: Textual amendment: Sch. 6 para. A4 inserted (temp. until 30.4.2015) (18.7.2014) by [The Jobseeker s Allowance (Supervised Jobsearch Pilot Scheme) Regulations 2014 (S.I. 2014/1913)](https://www.legislation.gov.uk/uksi/2014/1913), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2014/1913/regulation/1/1), [14](https://www.legislation.gov.uk/uksi/2014/1913/regulation/14)
 

@@ -3,16 +3,16 @@ title: The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northe
 id: nisr/2026/211
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-02'
-text_date: null
-extent: null
+text_date: '2026-12-02'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/211
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/211/pdfs/nisrem_20260211_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/211/pdfs/nisr_20260211_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/211/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/211/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/nisr/2026/211
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 211
 
@@ -38,11 +44,11 @@ Coming into operation
 
 The Department for Infrastructure[^f00001] makes the following Regulations in exercise of the powers conferred by Articles 55(1), (2)(b) and (6) and 110(2) of the Road Traffic (Northern Ireland) Order 1995[^f00002] and now vested in it[^f00003].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-2ec50970e91ef3edd1b53d28c835e436]
 
 These Regulations may be cited as the Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026 and shall come into operation on 1st August 2027.
 
-## 2. Amendment of the Motor Vehicles (Construction and Use) Regulations
+## 2. Amendment of the Motor Vehicles (Construction and Use) Regulations[^c-11669837c512162b702b779b44dc59d8]
 
 In Part II of Schedule 10 to the Motor Vehicles (Construction and Use) Regulations (Northern Ireland) 1999[^f00004] (emissions from certain motor vehicles), for paragraph 8 substitute—
 
@@ -94,5 +100,9 @@ A Regulatory Impact Assessment and an Explanatory Memorandum have been produced 
 [^f00002]: Footnote: [S.I. 1995/2994 (N.I. 18)](https://www.legislation.gov.uk/nisi/1995/2994); Article 55 was amended by Article 42(1) of the Road Traffic (Northern Ireland) Order 2007 ([S.I. 2007/916 (N.I. 10)](https://www.legislation.gov.uk/nisi/2007/916))
 
 [^f00003]: Footnote: *See* Article 8(1)(b) of, and Part 2 of Schedule 5 to, the Department (Transfer of Functions) Order (Northern Ireland) 2016 ([S.R. 2016 No.76](https://www.legislation.gov.uk/nisr/2016/76))
+
+[^c-2ec50970e91ef3edd1b53d28c835e436]: Commencement: Reg. 1 in operation at 1.8.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/211/regulation/1)
+
+[^c-11669837c512162b702b779b44dc59d8]: Commencement: Reg. 2 in operation at 1.8.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/211/regulation/1)
 
 [^f00004]: Footnote: [S.R.1999 No. 454](https://www.legislation.gov.uk/nisr/1999/454); paragraph 8 was substituted by [S.R. 2018 No. 87](https://www.legislation.gov.uk/nisr/2018/87), regulation 2(4)

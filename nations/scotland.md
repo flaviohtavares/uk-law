@@ -6,7 +6,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Acts of the Scottish Parliament (since 1999)
 
-385 in force.
+384 in force.
 
 **2026**
 
@@ -326,7 +326,6 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 - [Abolition of Bridge Tolls (Scotland) Act 2008](../scotland/acts/2008/1-abolition-of-bridge-tolls-scotland-act-2008.md)
 - [Budget (Scotland) Act 2008](../scotland/acts/2008/2-budget-scotland-act-2008.md)
-- [Glasgow Commonwealth Games Act 2008](../scotland/acts/2008/4-glasgow-commonwealth-games-act-2008.md)
 - [Graduate Endowment Abolition (Scotland) Act 2008](../scotland/acts/2008/3-graduate-endowment-abolition-scotland-act-2008.md)
 - [Judiciary and Courts (Scotland) Act 2008](../scotland/acts/2008/6-judiciary-and-courts-scotland-act-2008/README.md) *(changes pending)*
 - [Public Health etc. (Scotland) Act 2008](../scotland/acts/2008/5-public-health-etc-scotland-act-2008/README.md)
@@ -685,7 +684,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Scottish Statutory Instruments
 
-7620 in force, by year:
+7617 in force, by year:
 
 | year | in force |
 |---|---|
@@ -707,7 +706,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2011](../scotland/regulations/2011/) | 282 |
 | [2010](../scotland/regulations/2010/) | 259 |
 | [2009](../scotland/regulations/2009/) | 248 |
-| [2008](../scotland/regulations/2008/) | 260 |
+| [2008](../scotland/regulations/2008/) | 257 |
 | [2007](../scotland/regulations/2007/) | 391 |
 | [2006](../scotland/regulations/2006/) | 397 |
 | [2005](../scotland/regulations/2005/) | 440 |

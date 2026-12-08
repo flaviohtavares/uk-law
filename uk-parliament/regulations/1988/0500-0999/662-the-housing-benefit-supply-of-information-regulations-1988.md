@@ -3,14 +3,14 @@ title: The Housing Benefit (Supply of Information) Regulations 1988
 id: uksi/1988/662
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1988-03-30'
-text_date: null
-extent: null
+text_date: '1988-04-01'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1988/662
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1988/662/pdfs/uksi_19880662_en.pdf
-- http://www.legislation.gov.uk/uksi/1988/662/made/data.pdf
+- http://www.legislation.gov.uk/uksi/1988/662/data.pdf
 pending_changes: 55
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Housing Benefit (Supply of Information) Regulations 1988
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (55).** Text as at 1988-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/1988/662
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 1988 No. 662
 
@@ -41,7 +45,7 @@ Whereas a draft of this instrument was laid before Parliament in accordance with
 
 Now, therefore, the Secretary of State for Social Services in exercise of the powers conferred on him by sections 31(1) and (2) and 84(1) of the Social Security Act 1986[^f00001] and of all other powers enabling him in that behalf, after consultation with organisations appearing to him to be representative of authorities concerned[^f00002], by this instrument, which is made before the end of a period of 12 months from the commencement of the enactments under which it is made, hereby makes the following Regulations—
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-e6107fc3dfd953fbcd74b532bbaae3f9]
 
 (1) These Regulations, which may be cited as the Housing Benefit (Supply of Information) Regulations 1988, shall come into force on 1st April 1988.
 
@@ -58,7 +62,7 @@ Now, therefore, the Secretary of State for Social Services in exercise of the po
   - (a) where a claimant is a member of a married or unmarried couple, the other member of that couple; or
   - (b) where a claimant is polygamously married to two or more members of his household, any such member.
 
-## 2. Information to be supplied by the Secretary of State to an authority
+## 2. Information to be supplied by the Secretary of State to an authority[^c-a4284a5960fd79c6ffdf0c7b61d6d113]
 
 (1) For the purposes of section 31(1) of the Act (information which may be supplied by the Secretary of State where required by authorities in connection with the exercise of their functions relating to housing benefit), the information prescribed by this regulation is—
 
@@ -75,7 +79,7 @@ Now, therefore, the Secretary of State for Social Services in exercise of the po
 
 (2) Where the Secretary of State is aware of a claim for housing benefit in a case where an amount of income support payable to the claimant or his partner is being paid direct to the claimant’s landlord, the Secretary of State may inform the authority concerned with the claim that such payments are being made and when such payments cease.
 
-## 3. Information to be supplied by an authority to the Secretary of State
+## 3. Information to be supplied by an authority to the Secretary of State[^c-4b38bada489c592c3b9bc35e99557172]
 
 For the purposes of section 31(2) of the Act (information which shall be supplied by an authority where required by the Secretary of State in connection with any of his functions under the benefit Acts), the information prescribed by this regulation is—
 
@@ -108,8 +112,14 @@ The Regulations are made before the expiry of 12 months from the commencement of
 
 [^f00002]: Footnote: See section 61(7) of the Social Security Act [1986 (c. 50)](https://www.legislation.gov.uk/ukpga/1986/50).
 
+[^c-e6107fc3dfd953fbcd74b532bbaae3f9]: Commencement: Reg. 1 in force at 1.4.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1988/662/regulation/1/1)
+
 [^f00003]: Footnote: See the definition of “the benefit Acts” in section 84(1) of the Social Security Act 1986.
 
 [^f00004]: Footnote: S.I. [1987/1971](https://www.legislation.gov.uk/uksi/1987/1971).
 
 [^f00005]: Footnote: S.I. [1987/1967](https://www.legislation.gov.uk/uksi/1987/1967).
+
+[^c-a4284a5960fd79c6ffdf0c7b61d6d113]: Commencement: Reg. 2 in force at 1.4.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1988/662/regulation/1/1)
+
+[^c-4b38bada489c592c3b9bc35e99557172]: Commencement: Reg. 3 in force at 1.4.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1988/662/regulation/1/1)

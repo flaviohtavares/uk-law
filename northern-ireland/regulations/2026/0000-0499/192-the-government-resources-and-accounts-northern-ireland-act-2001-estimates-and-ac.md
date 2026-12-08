@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2026-11-16'
-text_date: '2026-11-16'
+text_date: '2026-12-07'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/192
 pdf_urls:
@@ -20,13 +20,11 @@ summary: ''
 
 # The Government Resources and Accounts (Northern Ireland) Act 2001 (Estimates and Accounts) (Designation of Bodies) (Amendment) Order 2026
 
-> Text as at 2026-11-16.
+> Text as at 2026-12-07.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 192
 

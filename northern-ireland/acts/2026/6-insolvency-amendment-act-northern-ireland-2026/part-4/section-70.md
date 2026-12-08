@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 70
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '70'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/70
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 70
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 70. Challenge of meeting’s decision[^c-f13302f83097d59b6580b794b90b7380]
+## 70. Challenge of meeting’s decision[^c-f13302f83097d59b6580b794b90b7380][^c-4e6918bad3f942d389f2729c159f95b8]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) Article 236 (challenge of meeting’s decision) is amended as follows.
 
@@ -66,3 +64,5 @@ summary: ''
 ## Annotations
 
 [^c-f13302f83097d59b6580b794b90b7380]: Commencement: S. 70 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-4e6918bad3f942d389f2729c159f95b8]: Commencement: [S. 70](https://www.legislation.gov.uk/nia/2026/6/section/70) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

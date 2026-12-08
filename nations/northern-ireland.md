@@ -10,13 +10,13 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 **2026**
 
-- [Administrative and Financial Provisions Act (Northern Ireland) 2026](../northern-ireland/acts/2026/10-administrative-and-financial-provisions-act-northern-ireland-2026.md)
+- [Administrative and Financial Provisions Act (Northern Ireland) 2026](../northern-ireland/acts/2026/10-administrative-and-financial-provisions-act-northern-ireland-2026.md) *(changes pending)*
 - [Budget Act (Northern Ireland) 2026](../northern-ireland/acts/2026/3-budget-act-northern-ireland-2026.md)
 - [Deaths, Still-Births and Baby Loss Act (Northern Ireland) 2026](../northern-ireland/acts/2026/2-deaths-still-births-and-baby-loss-act-northern-ireland-2026.md)
 - [Dilapidation Act (Northern Ireland) 2026](../northern-ireland/acts/2026/11-dilapidation-act-northern-ireland-2026.md) *(as originally made)*
 - [Hospital Parking Charges Act (Northern Ireland) 2026](../northern-ireland/acts/2026/4-hospital-parking-charges-act-northern-ireland-2026.md)
 - [Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026](../northern-ireland/acts/2026/9-inquiry-mother-and-baby-institutions-magdalene-laundries-and-workhouses-and-redr.md)
-- [Insolvency (Amendment) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/6-insolvency-amendment-act-northern-ireland-2026/README.md)
+- [Insolvency (Amendment) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/6-insolvency-amendment-act-northern-ireland-2026/README.md) *(changes pending)*
 - [Northern Ireland Fiscal Council Act (Northern Ireland) 2026](../northern-ireland/acts/2026/8-northern-ireland-fiscal-council-act-northern-ireland-2026.md)
 - [RHI (Closure of Non-Domestic Scheme) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/5-rhi-closure-of-non-domestic-scheme-act-northern-ireland-2026.md)
 - [School Uniforms (Guidelines and Allowances) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/1-school-uniforms-guidelines-and-allowances-act-northern-ireland-2026.md)
@@ -1357,11 +1357,11 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Northern Ireland Statutory Rules
 
-7293 in force, by year:
+7292 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](../northern-ireland/regulations/2026/) | 135 |
+| [2026](../northern-ireland/regulations/2026/) | 136 |
 | [2025](../northern-ireland/regulations/2025/) | 116 |
 | [2024](../northern-ireland/regulations/2024/) | 120 |
 | [2023](../northern-ireland/regulations/2023/) | 127 |
@@ -1389,7 +1389,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2001](../northern-ireland/regulations/2001/) | 212 |
 | [2000](../northern-ireland/regulations/2000/) | 179 |
 | [1999](../northern-ireland/regulations/1999/) | 229 |
-| [1998](../northern-ireland/regulations/1998/) | 191 |
+| [1998](../northern-ireland/regulations/1998/) | 189 |
 | [1997](../northern-ireland/regulations/1997/) | 324 |
 | [1996](../northern-ireland/regulations/1996/) | 440 |
 | [1995](../northern-ireland/regulations/1995/) | 44 |

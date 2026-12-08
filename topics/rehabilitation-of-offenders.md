@@ -105,7 +105,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/75-the-rehabilitation-of-offenders-act-1974-exclusions-and-exceptions-scotland-amen.md) *(as originally made)*
+- [The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/75-the-rehabilitation-of-offenders-act-1974-exclusions-and-exceptions-scotland-amen.md) *(changes pending)*
 
 **2006**
 

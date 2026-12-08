@@ -172,7 +172,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Wales Statutory Instruments
 
-3872 in force, by year:
+3871 in force, by year:
 
 | year | in force |
 |---|---|
@@ -192,7 +192,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2013](../wales/regulations/2013/) | 128 |
 | [2012](../wales/regulations/2012/) | 113 |
 | [2011](../wales/regulations/2011/) | 125 |
-| [2010](../wales/regulations/2010/) | 114 |
+| [2010](../wales/regulations/2010/) | 113 |
 | [2009](../wales/regulations/2009/) | 145 |
 | [2008](../wales/regulations/2008/) | 155 |
 | [2007](../wales/regulations/2007/) | 188 |

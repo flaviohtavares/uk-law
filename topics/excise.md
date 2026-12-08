@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **EXCISE**. Repealed 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Hydrocarbon Oil Duties Act 1979](../uk-parliament/acts/public/1979/5-hydrocarbon-oil-duties-act-1979/README.md) *(changes pending)* — 42 regulations on this topic made under it
+- [Hydrocarbon Oil Duties Act 1979](../uk-parliament/acts/public/1979/5-hydrocarbon-oil-duties-act-1979/README.md) *(changes pending)* — 41 regulations on this topic made under it
 - [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 35 regulations on this topic made under it
 - [Tobacco Products Duty Act 1979](../uk-parliament/acts/public/1979/7-tobacco-products-duty-act-1979.md) *(changes pending)* — 15 regulations on this topic made under it
 - [Excise Duties (Surcharges or Rebates) Act 1979](../uk-parliament/acts/public/1979/8-excise-duties-surcharges-or-rebates-act-1979.md) — 14 regulations on this topic made under it
@@ -14,7 +14,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-175 in force.
+174 in force.
 
 **2026**
 
@@ -221,7 +221,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Gaming Duty (Additional Games) Order 2007](../uk-parliament/regulations/2007/2500-2999/2910-the-gaming-duty-additional-games-order-2007.md) *(as originally made)*
 - [The Hydrocarbon Oil (Marking) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1416-the-hydrocarbon-oil-marking-amendment-regulations-2007.md) *(as originally made)*
 - [The Hydrocarbon Oil Duties (Reliefs for Electricity Generation) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2191-the-hydrocarbon-oil-duties-reliefs-for-electricity-generation-amendment-regulati.md) *(as originally made)*
-- [The Hydrocarbon Oil Duties (Sulphur-free Diesel) (Hydrogenation of Biomass) (Reliefs) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2406-the-hydrocarbon-oil-duties-sulphur-free-diesel-hydrogenation-of-biomass-reliefs.md) *(changes pending)*
 - [The Lottery Duty (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/870-the-lottery-duty-amendment-regulations-2007.md) *(as originally made)*
 - [The Remote Gaming Duty Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2192-the-remote-gaming-duty-regulations-2007.md) *(as originally made)*
 

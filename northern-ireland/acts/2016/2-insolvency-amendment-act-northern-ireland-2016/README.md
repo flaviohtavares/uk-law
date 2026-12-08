@@ -5,14 +5,14 @@ type: NorthernIrelandAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2016-01-29'
-text_date: '2022-11-04'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2016/2
 pdf_urls:
 - http://www.legislation.gov.uk/nia/2016/2/pdfs/niaen_20160002_en.pdf
 - http://www.legislation.gov.uk/nia/2016/2/pdfs/nia_20160002_en.pdf
 - http://www.legislation.gov.uk/nia/2016/2/data.pdf
-pending_changes: 5
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2016
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2022-11-04. See https://www.legislation.gov.uk/changes/affected/nia/2016/2
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2016/2
 >
 > Extent: Northern Ireland.
 

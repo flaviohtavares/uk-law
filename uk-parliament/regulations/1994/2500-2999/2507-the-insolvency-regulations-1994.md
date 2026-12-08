@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1994-09-26'
-text_date: '1994-10-24'
+text_date: '2011-10-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1994/2507
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1994/2507/data.pdf
-pending_changes: 68
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Insolvency Regulations 1994
 
-> **Warning: changes not yet applied to this text (68).** Text as at 1994-10-24. See https://www.legislation.gov.uk/changes/affected/uksi/1994/2507
+> **Warning: changes not yet applied to this text (15).** Text as at 2011-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/1994/2507
 >
 > Extent: England, Wales.
 
@@ -46,7 +46,7 @@ Coming into force
 
 24th October 1994
 
-The Secretary of State, in exercise of the powers conferred on him by Rule 12.1 of the Insolvency Rules 1986[^f00001] and sections 411 and 412 of, and paragraphs 27 of Schedule 8 and 30 of Schedule 9 to, the Insolvency Act 1986[^f00002] and of all other powers enabling him in that behalf, hereby makes the following Regulations:—
+The Secretary of State, in exercise of the powers conferred on him by Rule 12.1 of the Insolvency Rules 1986[^f00001] and sections 411 and 412 of, and paragraphs 27 of Schedule 8 and 30 of Schedule 9 to, the Insolvency Act 1986[^f00002] and of all other powers enabling him in that behalf, hereby makes the following Regulations:—[^c-3ee026098a4723ad7c0a65d37bf5d978][^c-419e507b023d65a462e064bb0ae8d291][^c-c8702b51bc35f6d45bfc62c61297e60e]
 
 ## PART 1 — GENERAL
 
@@ -62,10 +62,13 @@ Subject to regulation 37 below, the Regulations listed in Schedule 1 to these Re
 
 (1) In these Regulations, except where the context otherwise requires—
 
-- “bank” means any authorised institution in England and Wales within the meaning of the Banking Act 1987[^f00003] or a European deposit-taker as defined in regulation 82(3) of the Banking Coordination (Second Council Directive) Regulations 1992[^f00004] that is to say a European authorised institution which has lawfully established a branch in the United Kingdom for the purpose of accepting deposits;
+- “bank” means—[^c-dc761d7af9bb3f696be523b0f91e0367]
+  - (a) a person who has permission under Part 4 of the Financial Services and Markets Act 2000 to accept deposits, or
+  - (b) an EEA firm of the kind mentioned in paragraph 5(b) of Schedule 3 to that Act, which has permission under paragraph 15 of that Schedule (as a result of qualifying for authorisation under paragraph 12(1) of that Schedule) to accept deposits;
 - “bankrupt” means the bankrupt or his estate;
 - “company” means the company which is being wound up;
 - “creditors' committee” means any committee established under section 301;
+- “electronic transfer” means transmission by any electronic means;[^c-8b6cf02b40093b8b2c63f04edea5a28b]
 - “liquidation committee” means, in the case of a winding up by the court, any committee established under section 141 and, in the case of a creditors' voluntary winding up, any committee established under section 101;
 - “liquidator” includes, in the case of a company being wound up by the court, the official receiver when so acting;
 - “local bank” means any bank in, or in the neighbourhood of, the insolvency district, or the district in respect of which the court has winding-up jurisdiction, in which the proceedings are taken, or in the locality in which any business of the company or, as the case may be, the bankrupt is carried on;
@@ -78,14 +81,68 @@ and other expressions used in these Regulations and defined by the Rules have th
 
 (2) A Rule referred to in these Regulations by number means the Rule so numbered in the Rules.
 
-(3) Any application to be made to the Secretary of State or to the Department or anything required to be sent to the Secretary of State or to the Department under these Regulations shall be addressed to the Department of Trade and Industry, The Insolvency Service, PO Box 3690, Birmingham B2 4UY.
+(3) Any application to be made to the Secretary of State or to the Department or anything required to be sent to the Secretary of State or to the Department under these Regulations shall be addressed to the Department for Business, Innovation and Skills[^c-42c4b90f3a0a33840b4690ad11a4085c], The Insolvency Service, PO Box 3690, Birmingham B2 4UY.
 
 (4) Where a regulation makes provision for the use of a form obtainable from the Department, the Department may provide different forms for different cases arising under that regulation.
 
-(5) Subject to regulation 37 below, these Regulations apply—
+(5) Subject to regulation 37 below, these Regulations (except for regulations 3A and 36A)[^c-1796346aa906d39ec1486e2eae25b51e] apply—
 
 - (a) to winding-up proceedings commenced on or after 29th December 1986; and
 - (b) to bankruptcy proceedings where the bankruptcy petition is or was presented on or after that day.
+
+(6)[^c-0646539843f1087356dd9031a0d212c0] Regulation 3A applies in any case where a company entered into administration on or after 15th September 2003 other than a case where the company entered into administration by virtue of a petition presented before that date.
+
+(7) Regulation 36A applies in any case where an insolvency practitioner is appointed on or after 1st April 2005.
+
+## PART 1A — ADMINISTRATION[^c-f7b7bf83206549173b657f04c9f4e690]
+
+### 3A. Disposal of company’s records and provision of information to the Secretary of State
+
+(1) The person who was the last administrator of a company which has been dissolved may, at any time after the expiration of a period of one year from the date of dissolution, destroy or otherwise dispose of the books, papers and other records of the company.
+
+(2) An administrator or former administrator shall within 14 days of a request by the Secretary of State give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company.
+
+### 3B. Payment of unclaimed dividends or other money[^c-6e081a6d05049054fa65284e0aa82e71]
+
+(1) This regulation applies to monies which—
+
+- (a) are held by the former administrator of a dissolved company, and
+- (b) represent either or both of the following—
+  - (i) unclaimed dividends due to creditors, or
+  - (ii) sums held by the company in trust in respect of dividends or other sums due to any person as a member or former member of the company.
+
+(2) Any monies to which this regulation applies may be paid into the Insolvency Services Account.
+
+(3) Where under this regulation the former administrator pays any sums into the Insolvency Services Account, he shall at the same time give notice to the Secretary of State of—
+
+- (a) the name of the company,
+- (b) the name and address of the person to whom the dividend or other sum is payable,
+- (c) the amount of the dividend or other sum, and
+- (d) the date on which it was paid.
+
+(4) Where a dividend or other sum is paid to a person by way of a payment instrument, any payment into the Insolvency Services Account in respect of that dividend or sum pursuant to paragraph (2) may not be made earlier than on or after the expiry of 6 months from the date of the payment instrument.
+
+## PART 1B — ADMINISTRATIVE RECEIVERSHIP[^c-3803b202ebaf363027ff8beb4f73f4de]
+
+### 3C. Payment of unclaimed dividends or other money
+
+(1) This regulation applies to monies which—
+
+- (a) are held by the former administrative receiver of a dissolved company, and
+- (b) represent either or both of the following—
+  - (i) unclaimed dividends due to creditors, or
+  - (ii) sums held by the company in trust in respect of dividends or other sums due to any person as a member or former member of the company.
+
+(2) Any monies to which this regulation applies may be paid into the Insolvency Services Account.
+
+(3) Where under this regulation the former administrative receiver pays any sums into the Insolvency Services Account, he shall at the same time give notice to the Secretary of State of—
+
+- (a) the name of the company,
+- (b) the name and address of the person to whom the dividend or other sum is payable,
+- (c) the amount of the dividend or other sum, and
+- (d) the date on which it was paid.
+
+(3) Where a dividend or other sum is paid to a person by way of a payment instrument, any payment in respect of that dividend or sum into the Insolvency Services Account pursuant to paragraph (2) may not be made earlier than on or after the expiry of 6 months from the date of the payment instrument.
 
 ## PART 2 — WINDING UP
 
@@ -104,16 +161,17 @@ of companies which the courts in England and Wales have jurisdiction to wind up.
 
 (1) In the case of a winding up by the court, subject to regulation 6 below, the liquidator shall pay all money received by him in the course of carrying out his functions as such without any deduction into the Insolvency Services Account kept by the Secretary of State with the Bank of England to the credit of the company once every 14 days or forthwith if £5,000 or more has been received.
 
-(2) In the case of a voluntary winding up, the liquidator shall, within 14 days of the expiration of the period of 6 months from the date of his appointment and of every period of six months thereafter until he vacates office, pay into the Insolvency Services Account to the credit of the company the balance of funds in his hands or under his control relating to the company, including any unclaimed or undistributed assets or dividends, but excluding such part (if any) as he considers necessary to retain for the immediate purposes of the winding up.
+(2)[^c-8e938bcd2d944d7fe33cfca0d4fcf4af] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) Every payment of money into the Insolvency Services Account under this regulation shall be—
+(3)[^c-0a3569a769ec1f0b9555e66a16652e42] Every payment of money into the Insolvency Services Account under this regulation shall be—
 
 - (a) made through the Bank Giro system; or
-- (b) sent direct to the Bank of England, PO Box 3, Birmingham B2 5EY by cheque drawn in favour of the “Insolvency Services Account” and crossed “A/c payee only” “Bank of England”,
+- (b) sent direct to the Bank of England, Threadneedle Street, London EC2R 8AH by cheque drawn in favour of the “Insolvency Services Account” and crossed “A/c payee only” “Bank of England”; or
+- (c) made by electronic transfer,
 
 and the liquidator shall on request be given by the Department a receipt for the money so paid.
 
-(4) Every payment of money under paragraphs (1) and (2) above shall be accompanied by a form obtainable from the Department for that purpose or by a form that is substantially similar.
+(4) Every payment of money made under sub-paragraph (a) or (b) of paragraph (3) above[^c-4f9e154edce83d068299e9b4d938fdf4] shall be accompanied by a form obtainable from the Department for that purpose or by a form that is substantially similar. Every payment of money made under sub-paragraph (c) of paragraph (3) above shall specify the name of the liquidator making the payment and the name of the company to whose credit such payment is made.[^c-31166fc319365530a66cc578e916b25f]
 
 (5) Where in a voluntary winding up a liquidator pays any unclaimed dividend into the Insolvency Services Account, he shall at the same time give notice to the Secretary of State, on a form obtainable from the Department or on one that is substantially similar, of the name and address of the person to whom the dividend is payable and the amount of the dividend.
 
@@ -137,11 +195,18 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 ### 7. Payment of disbursements etc. out of the Insolvency Services Account[^c-826613307c6582b562238dea0d69f32d]
 
+(A1)[^c-ff89be6c456e55d31580c7efce909f1f] Paragraphs (1) and (2)[^c-08dd0fe7f6ca993369b3efee6a619c10] of this regulation are subject to paragraph (3A).
+
 (1) In the case of a winding up by the court, on application to the Department, the liquidator shall be repaid all necessary disbursements made by him, and expenses properly incurred by him, in the course of his administration to the date of his vacation of office out of any money standing to the credit of the company in the Insolvency Services Account.
 
 (2) In the case of a winding up by the court, the liquidator shall on application to the Department obtain payment instruments to the order of the payee for sums which become payable on account of the company for delivery by the liquidator to the persons to whom the payments are to be made.
 
-(3) In the case of a voluntary winding up, where the liquidator requires to make payments out of any money standing to the credit of the company in the Insolvency Services Account in respect of the expenses of the winding up, he shall apply to the Secretary of State who may either authorise payment to the liquidator of the sum required by him, or may direct payment instruments to be issued to the liquidator for delivery by him to the persons to whom the payments are to be made.
+(3)[^c-c848af758901f7ac82c2f80d7cac861a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(3A)[^c-4a6d7a55e629f544cbcde6c2af8c20b2] In respect of an application made by the liquidator under paragraph (1) or (2)[^c-c0e26d7e5b5050d94b77bd704a178c36] above, the Secretary of State, if requested to do so by the liquidator, may, at his discretion,
+
+- (a) make the payment which is the subject of the application to the liquidator by electronic transfer; or
+- (b) as an alternative to the issue of payment instruments, make payment by electronic transfer to the persons to whom the liquidator would otherwise deliver payment instruments.
 
 (4) Any application under this regulation shall be made by the liquidator on a form obtainable from the Department for the purpose or on a form that is substantially similar.
 
@@ -151,13 +216,20 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 ### 8. Payment[^c-d6dc1b8bc82d2c305c915001c14384f8]
 
+(A1)[^c-41d70d8d1d2b8bced3367ffe12e521ae] Paragraphs (1) and (2)[^c-bcccef3117800275585e2fbbab4f0e66] of this regulation are subject to paragraph (3A).
+
 (1) In the case of a winding up by the court, the liquidator shall pay every dividend by payment instruments which shall be prepared by the Department on the application of the liquidator and transmitted to him for distribution amongst the creditors.
 
 (2) In the case of a winding up by the court, the liquidator shall pay every return of capital to contributories by payment instruments which shall be prepared by the Department on application.
 
-(3) In the case of a voluntary winding up, where the liquidator requires to make payments out of any money standing to the credit of the company in the Insolvency Services Account by way of distribution, he shall apply in writing to the Secretary of State who may either authorise payment to the liquidator of the sum required by him, or may direct payment instruments to be issued to the liquidator for delivery by him to the persons to whom the payments are to be made.
+(3)[^c-e4ca0b2a64717a98e9e912bfbf35df60] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(4) Any application under this regulation for a payment instrument shall be made by the liquidator on a form obtainable from the Department for the purpose or on a form which is substantially similar.
+(3A)[^c-9d652d526f34548195917316fd5aaf46] In respect of an application made by the liquidator under paragraph (1) or (2)[^c-cc682ae22257bdb7507748d03d861e53] above, the Secretary of State, if requested to do so by the liquidator, may, at his discretion,
+
+- (a) as an alternative to the issue of payment instruments, make payment by electronic transfer to the persons to whom the liquidator would otherwise deliver payment instruments; or
+- (b) make the payment which is the subject of the application to the liquidator by electronic transfer.
+
+(4) Any application under this regulation for a payment instrument or payment by electronic transfer[^c-9d3769dd32fcf1e15133fe182dd6079c] shall be made by the liquidator on a form obtainable from the Department for the purpose or on a form which is substantially similar.
 
 (5) In the case of a winding up by the court, the liquidator shall enter the total amount of every dividend and of every return to contributories that he desires to pay under this regulation in the records to be kept under regulation 10 below in one sum.
 
@@ -175,17 +247,15 @@ and the liquidator shall on request be given by the Department a receipt for the
 
 (5) Any request made under paragraphs (1), (2) or (3) above shall be sufficient authority to the Secretary of State for the investment or sale as the case may be.
 
-(6) Whenever the amount standing to the credit of a company in the Insolvency Services Account on or after 24th October 1994 exceeds £2,000, the company shall be entitled to interest on the excess at the rate of 3½ per cent. per annum provided that:
+(6)[^c-2d1d92c1fa08f1bc4ac88401d24968a3] Subject to paragraphs (6A) and (6B), at any time after 1st April 2004 whenever there are any monies standing to the credit of the company in the Insolvency Services Account the company shall be entitled to interest on those monies at the rate of 4.25 per cent per annum.
 
-- (a) where, in the opinion of the liquidator, it is necessary or expedient in order to facilitate the conclusion of the winding up that interest should cease to accrue, he may give notice in writing to the Secretary of State to that effect and interest shall cease to accrue from the date of receipt of that notice by the Secretary of State; and
-- (b) at any time after receipt by the Secretary of State of a notice under sub-paragraph (a) above, provided that the balance standing to the credit of the company exceeds £2,000, the liquidator may give notice in writing to the Secretary of State requesting that interest should accrue on the excess and interest shall start to accrue on the excess at the rate of 3½ per cent. per annum from the date of receipt of the notice by the Secretary of State.
+(6A) Interest shall cease to accrue pursuant to paragraph (6) from the date of receipt by the Secretary of State of a notice in writing from the liquidator that in the opinion of the liquidator it is necessary or expedient in order to facilitate the conclusion of the winding up that interest should cease to accrue but interest shall start to accrue again pursuant to paragraph (6) where the liquidator gives a further notice in writing to the Secretary of State requesting that interest should start to accrue again.
+
+(6B) The Secretary of State may by notice published in the London Gazette vary the rate of interest prescribed by paragraph (6) and such variation shall have effect from the day after the date of publication of the notice in the London Gazette or such later date as may be specified in the notice.
 
 (7) All money received in respect of investments and interest earned under this regulation shall be paid into the Insolvency Services Account to the credit of the company.
 
-(8) In addition to the application of paragraphs (1) to (7) above, in a voluntary winding up:
-
-- (a) any money invested or deposited at interest by the liquidator shall be deemed to be money under his control, and when such money forms part of the balance of funds in his hands or under his control relating to the company required to be paid into the Insolvency Services Account under regulation 5 above, the liquidator shall realise the investment or withdraw the deposit and shall pay the proceeds into that Account: Provided that where the money is invested in Government securities, such securities may, with the permission of the Secretary of State, be transferred to the control of the Secretary of State instead of being forthwith realised and the proceeds paid into the Insolvency Services Account; and
-- (b) where any of the money represented by securities transferred to the control of the Secretary of State pursuant to sub-paragraph (a) above is, in the opinion of the liquidator, required for the immediate purposes of the winding up he may request the Secretary of State to raise such sums as may be required by the sale of such of those securities as may be necessary and such request shall be sufficient authority to the Secretary of State for the sale and the Secretary of State shall pay the proceeds of the realisation into the Insolvency Services Account in accordance with paragraph (7) above and deal with them in the same way as other money paid into that Account may be dealt with.
+(8)[^c-f30b1ddb5e692a7238b6a243a055a648] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## RECORDS TO BE MAINTAINED BY LIQUIDATORS AND THE PROVISION OF INFORMATION
 
@@ -198,7 +268,7 @@ and the liquidator shall on request be given by the Department a receipt for the
 - (a) separate financial records in respect of each company; and
 - (b) such other financial records as are required to explain the receipts and payments entered in the records described in sub-paragraph (a) above or regulation 12(2) below, including an explanation of the source of any receipts and the destination of any payments;
 
-and shall, subject to regulation 12(2) below as to trading accounts, from day to day enter in those records all the receipts and payments (including, in the case of a voluntary winding up, those relating to the Insolvency Services Account) made by him.
+and shall, subject to regulation 12(2) below as to trading accounts, from day to day enter in those records all the receipts and payments [^c-7a17aab8603e06fe8a1dced9b3d2ab7a]... made by him.
 
 (3) In the case of a winding up by the court, the liquidator shall obtain and keep bank statements relating to any local bank account in the name of the company.
 
@@ -277,13 +347,34 @@ and any such demand may—
 
 ### 17. Voluntary liquidator to provide information to Secretary of State[^c-338a09f390eccb13bb1112be2e621f96]
 
-(1) In the case of a voluntary winding up, a liquidator or former liquidator, whether the winding up has been concluded under Rule 4.223 or not, shall, within 14 days of a request by the Secretary of State, give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company and such other particulars as the Secretary of State may require for the purpose of ascertaining or getting in any money payable into the Insolvency Services Account.
+(1) In the case of a voluntary winding up, a liquidator or former liquidator, whether the winding up has been concluded under Rule 4.223 or not, shall, within 14 days of a request by the Secretary of State, give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company [^c-85e9ae0b04e106587311fff4bf21dd70]... as the Secretary of State may require for the purpose of ascertaining or getting in any money payable into the Insolvency Services Account.
 
-(2) The particulars referred to in paragraph (1) above shall, if the Secretary of State so requires, be certified by the liquidator, or former liquidator, as the case may be.
+(2)[^c-e4017db21fb46f461f77ae63df278ec5] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 18. Payment of unclaimed or undistributed assets, dividends or other money on dissolution of company[^c-6735f66c8d956e626fecaebfb7774956]
+### 18. Payment of unclaimed dividends or other money[^c-99ee2a4076833962f4f5bd6047178f15]
 
-In the case of a company which has been dissolved, notwithstanding anything in these Regulations, any money in the hands of any or any former liquidator at the date of dissolution of the company or his earlier vacation of office, representing unclaimed or undistributed assets of the company or dividends or held by the company in trust in respect of dividends or other sums due to any person as a member or former member of the company, shall forthwith be paid by him into the Insolvency Services Account.
+(1) This regulation applies to monies which—
+
+- (a) are held by the former liquidator of a dissolved company, and
+- (b) represent either or both of the following—
+  - (i) unclaimed dividends due to creditors, or
+  - (ii) sums held by the company in trust in respect of dividends or other sums due to any person as a member or former member of the company.
+
+(2) Monies to which this regulation applies—
+
+- (a) may in the case of a voluntary winding up,
+- (b) must in the case of a winding up by the court,
+
+be paid into the Insolvency Services Account.
+
+(3) Where the former liquidator pays any sums into the Insolvency Services Account pursuant to paragraph (2), he shall at the same time give notice to the Secretary of State of—
+
+- (a) the name of the company,
+- (b) the name and address of the person to whom the dividend or other sum is payable,
+- (c) the amount of the dividend, and
+- (d) the date on which it was paid.
+
+(4) Where a dividend or other sum is paid to a person by way of a payment instrument, any payment into the Insolvency Services Account in respect of that dividend or sum pursuant to paragraph (2) may not be made earlier than on or after the expiry of 6 months from the date of the payment instrument.
 
 ## PART 3 — BANKRUPTCY
 
@@ -299,14 +390,15 @@ In the case of a company which has been dissolved, notwithstanding anything in t
 
 (1) Subject to regulation 21 below, the trustee shall pay all money received by him in the course of carrying out his functions as such without any deduction into the Insolvency Services Account kept by the Secretary of State with the Bank of England to the credit of the bankrupt once every 14 days or forthwith if £5,000 or more has been received.
 
-(2) Every payment of money into the Insolvency Services Account under this regulation shall be—
+(2)[^c-e2e25fae4925402e6cac51db94dfd8d0] Every payment of money into the Insolvency Services Account under this regulation shall be—
 
 - (a) made through the Bank Giro system; or
-- (b) sent direct to the Bank of England, PO Box 3, Birmingham B2 5EY by cheque drawn in favour of the “Insolvency Services Account” and crossed “A/c payee only” “Bank of England”,
+- (b) sent direct to the Bank of England, Threadneedle Street, London EC2R 8AH by cheque drawn in favour of the “Insolvency Services Account” and crossed “A/c payee only” “Bank of England”; or
+- (c) made by electronic transfer,
 
 and the trustee shall on request be given by the Department a receipt for the money so paid.
 
-(3) Every payment of money under paragraph (1) above shall be accompanied by a form obtainable from the Department for that purpose or by a form that is substantially similar.
+(3) Every payment of money made under sub-paragraph (a) or (b) of paragraph (2) above[^c-36222110b744b85ce9fcdc4d845691f1] shall be accompanied by a form obtainable from the Department for that purpose or by a form that is substantially similar. Every payment of money made under sub-paragraph (c) of paragraph (2) above shall specify the name of the trustee making the payment and the name of the bankrupt to whose credit such payment is made.[^c-40353957cf3c8ca1cce671344fcc15ae]
 
 ### 21. Local bank account and handling of funds not forming part of the bankrupt’s estate[^c-9f4a8b39772b14bc8e366c3966b4822b]
 
@@ -326,9 +418,16 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 ### 22. Payment of disbursements etc. out of the Insolvency Services Account[^c-672e7526840c9a09ffed656ee22f79e6]
 
+(A1)[^c-6d252e939083070b84285afa99b75f1f] Paragraphs (1) and (2) of this regulation are subject to paragraph (2A).
+
 (1) On application to the Department, the trustee shall be repaid all necessary disbursements made by him, and expenses properly incurred by him, in the course of his administration to the date of his vacation of office out of any money standing to the credit of the bankrupt in the Insolvency Services Account.
 
 (2) The trustee shall on application to the Department obtain payment instruments to the order of the payee for sums which become payable on account of the bankrupt for delivery by the trustee to the persons to whom the payments are to be made.
+
+(2A)[^c-ed987890ee32c90a25e8144874533780] In respect of an application made by the trustee under paragraph (1) or (2) above, the Secretary of State, if requested to do so by the trustee, may, at his discretion,
+
+- (a) make the payment which is the subject of the application to the trustee by electronic transfer; or
+- (b) as an alternative to the issue of payment instruments, make payment by electronic transfer to the persons to whom the trustee would otherwise deliver payment instruments.
 
 (3) Any application under this regulation shall be made on a form obtainable from the Department or on one that is substantially similar.
 
@@ -338,13 +437,35 @@ and the trustee shall on request be given by the Department a receipt for the mo
 
 ### 23. Payment[^c-9f721a62af64a0113272a50c30526714]
 
-(1) The trustee shall pay every dividend by payment instruments which shall be prepared by the Department on the application of the trustee and transmitted to him for distribution amongst the creditors.
+(1) Subject to paragraph (1A),[^c-21f261f9d14d4699ff7d6a147b621b53] the trustee shall pay every dividend by payment instruments which shall be prepared by the Department on the application of the trustee and transmitted to him for distribution amongst the creditors.
 
-(2) Any application under this regulation for a payment instrument shall be made by the trustee on a form obtainable from the Department for the purpose or on a form which is substantially similar.
+(1A)[^c-a46a07caaa37f73fc1720662db250a92] In respect of an application made by the trustee under paragraph (1) above, the Secretary of State, if requested to do so by the trustee, may, at his discretion, as an alternative to the issue of payment instruments, make payment by electronic transfer to the persons to whom the trustee would otherwise deliver payment instruments.
+
+(2) Any application under this regulation for a payment instrument or payment by electronic transfers[^c-ce14929d2ef599fbfc63c6247539c433] shall be made by the trustee on a form obtainable from the Department for the purpose or on a form which is substantially similar.
 
 (3) The trustee shall enter the total amount of every dividend that he desires to pay under this regulation in the records to be kept under regulation 24 below in one sum.
 
 (4) On the trustee vacating office, he shall send to the Department any valid unclaimed or undelivered payment instruments for dividends after endorsing them with the word “cancelled”.
+
+### 23A. Investment or Otherwise Handling of Funds in Bankruptcy and Payment of Interest[^c-1accd7e93c15bf8ca54b2cddaf016241]
+
+(1) When the cash balance standing to the credit of the bankrupt in the account in respect of that bankrupt kept by the Secretary of State is in excess of the amount which, in the opinion of the trustee, is required for the immediate purposes of the bankruptcy and should be invested, he may request the Secretary of State to invest the amount not so required in Government securities, to be placed to the credit of that account for the benefit of the bankrupt.
+
+(2) When any of the money so invested is, in the opinion of the trustee, required for the immediate purposes of the bankruptcy, he may request the Secretary of State to raise such sum as may be required by the sale of such of those securities as may be necessary.
+
+(3) In cases where investments have been made at the request of the trustee in pursuance of paragraph (1) above and additional sums to the amounts so invested, including money received under paragraph (7) below, are paid into the Insolvency Services Account to the credit of the bankrupt, a request shall be made to the Secretary of State by the trustee if it is desired that these additional funds should be invested.
+
+(4) Any request relating to the investment in, or sale of, as the case may be, Treasury Bills under paragraphs (1), (2) or (3) above shall be made on a form obtainable from the Department or on one that is substantially similar and any request relating to the purchase or sale, as the case may be, of any other type of Government security made under the provisions of those paragraphs shall be made in writing.
+
+(5) Any request made under paragraphs (1), (2) or (3) above shall be sufficient authority to the Secretary of State for the investment or sale as the case may be.
+
+(6)[^c-3b8d6f4fed1118b65cecafee36a4aa99] Subject to paragraphs (6A) and (6B), at any time after 1st April 2004 whenever there are any monies standing to the credit of the estate of the bankrupt in the Insolvency Services Account the estate shall be entitled to interest on those monies at the rate of 4.25 per cent per annum.
+
+(6A) Interest shall cease to accrue pursuant to paragraph (6) from the date of receipt by the Secretary of State of a notice in writing from the trustee that in the opinion of the trustee it is necessary or expedient in order to facilitate the conclusion of the bankruptcy that interest should cease to accrue but interest shall start to accrue again pursuant to paragraph (6) where the trustee gives a further notice in writing to the Secretary of State requesting that interest should start to accrue again.
+
+(6B) The Secretary of State may by notice published in the London Gazette vary the rate of interest prescribed by paragraph (6) and such variation shall have effect from the day after the date of publication of the notice in the London Gazette or such later date as may be specified in the notice.
+
+(7) All money received in respect of investments and interest earned under this regulation shall be paid into the Insolvency Services Account to the credit of the bankrupt.
 
 ## RECORDS TO BE MAINTAINED BY TRUSTEES AND THE PROVISION OF INFORMATION
 
@@ -443,37 +564,56 @@ representing, in either case, unclaimed or undistributed assets of the bankrupt 
 
 ## PART 5 — REMUNERATION OF OFFICIAL RECEIVER
 
-### 33. Official receiver’s remuneration while acting as liquidator or trustee calculated as a percentage of the value of assets realised or distributed[^c-a4b03ee0710ad3e2fea589f11a59a851]
+### 33. Official receiver’s remuneration while acting as liquidator or trustee calculated as a percentage of the value of assets realised or distributed[^c-ede33de9fcb941ba1bfcb78cd65f0f27]
 
-Subject to regulations 34, 35 and 36 below, when he is the liquidator of a company or trustee, the official receiver’s remuneration for his services as such shall be calculated on the scales in Table 1 of Schedule 2 to these Regulations, as a percentage of the money received by him from the realisation of the assets of the company or the bankrupt, as the case may be, (including any Value Added Tax received on the realisation but after deducting any sums paid to secured creditors in respect of their securities and any sums spent out of money received in carrying on the business of the company or the bankrupt, as the case may be) and a percentage of the value of assets distributed to the creditors of the company or the bankrupt, as the case may be, (including payments made in respect of preferential debts) and, in the case of a company, to contributories.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 34. Limits on official receiver’s remuneration as trustee[^c-dffdb18ca0b6a230c25b5b9d98d748a4]
+### 34. Limits on official receiver’s remuneration as trustee[^c-07e425f39eb5edf7ed80b12556912a31]
 
-(1) That part of the official receiver’s remuneration for his services as trustee which is calculated on the realisation scale set out in Table 1 of Schedule 2 to these Regulations shall not exceed such sum as is arrived at by:
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) applying that scale to such part of the proceeds of the realisation of the bankrupt’s assets as is required to pay:
-  - (i) the bankruptcy debts to the extent required to be paid by the Rules (ignoring those debts paid otherwise than out of the proceeds of the realisation of the bankrupt’s assets or which have been secured to the satisfaction of the court);
-  - (ii) the expenses of the bankruptcy other than:
-    - (A) fees or the remuneration of the official receiver;
-    - (B) any sums spent out of money received in carrying on the business of the bankrupt;
-  - (iii) fees payable under the Insolvency Fees Order 1986[^f00005] other than Fee No. 5 and Fee No. 13 in Part II of the Schedule to that Order; and
-  - (iv) the remuneration of the official receiver other than remuneration calculated pursuant to regulation 33 by reference to the realisation scale in Table 1 of Schedule 2 to these Regulations; and
-- (b) deducting from the sum arrived at under sub-paragraph (a) above any sum paid in respect of Fee No. 5 in Part II of the Schedule to the Insolvency Fees Order 1986.
+### 35. Official receiver’s general remuneration while acting as interim receiver, provisional liquidator, liquidator or trustee[^c-07b90362f3f3d665f3f8a179778acdf6]
 
-(2) For the purposes of this regulation the expression “bankruptcy debts” shall include any interest payable by virtue of section 328(4).
+(1) The official receiver shall be entitled to remuneration calculated in accordance with the applicable hourly rates set out in paragraph (2) for services provided by him (or any of his officers) in relation to—
 
-### 35. Official receiver’s general remuneration while acting as interim receiver, provisional liquidator, liquidator or trustee[^c-d804a0e614da04e0b8f16529f1217029]
+- (a) a distribution made by him when acting as liquidator or trustee to creditors (including preferential or secured creditors or both such classes of creditor);
+- (b) the realisation of assets on behalf of the holder of a fixed or floating charge or both types of those charges;
+- (c) the supervision of a special manager;
+- (d) the performance by him of any functions where he acts as provisional liquidator; or
+- (e) the performance by him of any functions where he acts as an interim receiver.
 
-(1) When he is an interim receiver appointed under section 286 or the provisional liquidator of a company being wound up or where as official receiver he performs any duty as liquidator or trustee for which remuneration is not provided in these Regulations or a fee is not provided under any order made under section 414 or 415, the official receiver’s remuneration for the services provided by himself and his officers in that capacity shall be calculated on the total hourly rate as specified in Table 2 or, as the case may be, Table 3 in Schedule 2 to these Regulations.
+(2) The applicable hourly rates referred to in paragraph (1) are—
 
-(2) Table 2 shall be used when calculating the remuneration of the official receiver of the London insolvency district and Table 3 shall be used when calculating the remuneration of the official receiver of any other district.
+- (a) in relation to the official receiver of the London insolvency district, those set out in Table 2 in Schedule 2; and
+- (b) in relation to any other official receiver, those set out in Table 3 in Schedule 2.
 
-### 36. Official receiver’s remuneration while acting as liquidator or provisional liquidator in respect of the realisation of property charged[^c-4d8107c26ce2c196befc079cb7e9daf7]
+### 36. Official receiver’s remuneration while acting as liquidator or provisional liquidator in respect of the realisation of property charged[^c-2f3bb4acbba384c41da2ced67d871747]
 
-When he is a liquidator or provisional liquidator, the official receiver’s remuneration in respect of the realisation of property of the company—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) for secured creditors (other than a creditor who holds a floating charge on the company’s undertaking or property) shall be calculated on the realisation scale set out in Table 1 in Schedule 2 to these Regulations in the manner set out in regulation 33; and
-- (b) for creditors who hold a floating charge on the company’s undertaking or property shall be calculated on both the scales set out in Table 1 in Schedule 2 and in the manner set out in regulation 33.
+## PART 5A — INFORMATION ABOUT TIME SPENT ON A CASE TO BE PROVIDED BY INSOLVENCY PRACTITIONER TO CREDITORS ETC.[^c-f6b01b3d208d954608761482bbe23ab6]
+
+**36A.** (1) Subject as set out in this regulation, in respect of any case in which he acts, an insolvency practitioner shall on request in writing made by any person mentioned in paragraph (2), supply free of charge to that person a statement of the kind described in paragraph (3).
+
+(2) The persons referred to in paragraph (1) are—
+
+- (a) any creditor in the case;
+- (b) where the case relates to a company, any director or contributory of that company; and
+- (c) where the case relates to an individual, that individual.
+
+(3) The statement referred to in paragraph (1) shall comprise in relation to the period beginning with the date of the insolvency practitioner’s appointment and ending with the relevant date the following details—
+
+- (a) the total number of hours spent on the case by the insolvency practitioner and any staff assigned to the case during that period;
+- (b) for each grade of individual so engaged, the average hourly rate at which any work carried out by individuals in that grade is charged; and
+- (c) the number of hours spent by each grade of staff during that period.
+
+(4) In relation to paragraph (3) the “relevant date ” means the date next before the date of the making of the request on which the insolvency practitioner has completed any period in office which is a multiple of six months or, where the insolvency practitioner has vacated office, the date that he vacated office.
+
+(5) Where an insolvency practitioner has vacated office, an obligation to provide information under this regulation shall only arise in relation to a request that is made within 2 years of the date he vacates office.
+
+(6) Any statement required to be provided to any person under this regulation shall be supplied within 28 days of the date of the receipt of the request by the insolvency practitioner.
+
+(7) In this regulation the expression “insolvency practitioner” shall be construed in accordance with section 388 of the Insolvency Act 1986.
 
 ## PART 6 — TRANSITIONAL AND SAVING PROVISIONS
 
@@ -502,40 +642,39 @@ Regulation 2
 
 Regulations 33 to 36
 
-**TABLE 1**
+**[^c-c8862d7b78c054a7ef6723af148b4564]...**
 
-|  |  |
+**TABLE 2 –[^c-e0b25fe3411e80a4ad88b7df59ea3d63]**
+
+**London rates**
+
+| ***Grade according to the Insolvency Service grading structure/Status of Official*** | ***Total hourly rate £*** |
 | --- | --- |
-| The realisation scale |  |
-| - i on the first £5,000 or fraction thereof | 20% |
-| - ii on the next £5,000 or fraction thereof | 15% |
-| - iii on the next £90,000 or fraction thereof | 10% |
-| - iv on all further sums realised | 5% |
-| The distribution scale |  |
-| - i on the first £5,000 or fraction thereof | 10% |
-| - ii on the next £5,000 or fraction thereof | 7½% |
-| - iii on the next £90,000 or fraction thereof | 5% |
-| - iv on all further sums distributed | 2½% |
-
-**TABLE 2**
-
-| *Grade or Status of Official* | *Total hourly rate* |
-| --- | --- |
-|  | £ |
-| Official Receiver | 49 |
-| Deputy/Assistant Official Receiver | 41 |
-| Senior Examiner | 34 |
-| Examiner | 31 |
+| D2/Official Receiver | 65 |
+| C2/Deputy or Assistant Official Receiver | 55 |
+| C1/Senior Examiner | 50 |
+| B3/Examiner | 40 |
+| B2/Administrator | 40 |
+| B1/Examiner | 35 |
+| B1/Administrator | 40 |
+| A2/Administrator | 35 |
+| A1/Administrator | 30 |
 
 **TABLE 3**
 
-| *Grade or Status of Official* | *Total hourly rate* |
+**Provincial rates**
+
+| ***Grade according to the Insolvency Service grading structure/Status of Official*** | ***Total hourly rate £*** |
 | --- | --- |
-|  | £ |
-| Official Receiver | 34 |
-| Deputy/Assistant Official Receiver | 28 |
-| Senior Examiner | 28 |
-| Examiner | 26 |
+| D2/Official Receiver | 60 |
+| C2/Deputy or Assistant Official Receiver | 50 |
+| C1/Senior Examiner | 45 |
+| B3/Examiner | 40 |
+| B2/Administrator | 37 |
+| B1/Examiner | 33 |
+| B1/Administrator | 36 |
+| A2/Administrator | 31 |
+| A1/Administrator | 27\. |
 
 ## SCHEDULE 3
 
@@ -653,29 +792,83 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^f00002]: Footnote: [1986 c. 45](https://www.legislation.gov.uk/ukpga/1986/45).
 
+[^c-3ee026098a4723ad7c0a65d37bf5d978]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/1994/2507) applied (with modifications) (6.4.2001) by [Limited Liability Partnerships Regulations 2001 (S.I. 2001/1090)](https://www.legislation.gov.uk/uksi/2001/1090), [reg. 1](https://www.legislation.gov.uk/uksi/2001/1090/regulation/1), [Sch. 6 para. 10](https://www.legislation.gov.uk/uksi/2001/1090/schedule/6/paragraph/10) (with [reg. 10(2)](https://www.legislation.gov.uk/uksi/2001/1090/regulation/10/2))
+
+[^c-419e507b023d65a462e064bb0ae8d291]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/1994/2507) applied (with modifications) (21.2.2009) by [The Banking Act 2009 (Parts 2 and 3 Consequential Amendments) Order 2009 (S.I. 2009/317)](https://www.legislation.gov.uk/uksi/2009/317), [arts. 1](https://www.legislation.gov.uk/uksi/2009/317/article/1), [3](https://www.legislation.gov.uk/uksi/2009/317/article/3), [Sch.](https://www.legislation.gov.uk/uksi/2009/317/schedule)
+
+[^c-c8702b51bc35f6d45bfc62c61297e60e]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/1994/2507) applied (with modifications) (8.2.2011) by [The Investment Bank Special Administration Regulations 2011 (S.I. 2011/245)](https://www.legislation.gov.uk/uksi/2011/245), [reg. 1](https://www.legislation.gov.uk/uksi/2011/245/regulation/1), [Sch. 6 Pt. 1](https://www.legislation.gov.uk/uksi/2011/245/schedule/6/part/1) (with [reg. 27(a)](https://www.legislation.gov.uk/uksi/2011/245/regulation/27/a))
+
 [^c-9ae909b4e3867ec373ec2af49fcf6db5]: Commencement: Reg. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-db6c63806e1bdbfdcb03035dddcd3348]: Commencement: Reg. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-14ca59972fa449de3f4bff20115f8979]: Commencement: Reg. 3 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
-[^f00003]: Footnote: [1987 c. 22](https://www.legislation.gov.uk/ukpga/1987/22).
+[^c-dc761d7af9bb3f696be523b0f91e0367]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/1) substituted (1.12.2001) by [The Financial Services and Markets Act 2000 (Consequential Amendments and Repeals) Order 2001 (S.I. 2001/3649)](https://www.legislation.gov.uk/uksi/2001/3649), [arts. 1](https://www.legislation.gov.uk/uksi/2001/3649/article/1), [471](https://www.legislation.gov.uk/uksi/2001/3649/article/471)
 
-[^f00004]: Footnote: S.I. [1992/3218](https://www.legislation.gov.uk/uksi/1992/3218) amended by S.I. [1993/3225](https://www.legislation.gov.uk/uksi/1993/3225).
+[^c-8b6cf02b40093b8b2c63f04edea5a28b]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/1)
+
+[^c-42c4b90f3a0a33840b4690ad11a4085c]: Textual amendment: Words in [reg. 3(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/3) substituted (13.11.2009) by [The Secretary of State for Business, Innovation and Skills Order 2009 (S.I. 2009/2748)](https://www.legislation.gov.uk/uksi/2009/2748), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/2748/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2009/2748/schedule/paragraph/17)
+
+[^c-1796346aa906d39ec1486e2eae25b51e]: Textual amendment: Words in [reg. 3(5)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/5) inserted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [5(2)](https://www.legislation.gov.uk/uksi/2005/512/regulation/5/2)
+
+[^c-0646539843f1087356dd9031a0d212c0]: Textual amendment: [Reg. 3(6)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/6)[(7)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/7) inserted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [5(3)](https://www.legislation.gov.uk/uksi/2005/512/regulation/5/3)
+
+[^c-f7b7bf83206549173b657f04c9f4e690]: Textual amendment: [Pt. 1A](https://www.legislation.gov.uk/uksi/1994/2507/part/1A) inserted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [6](https://www.legislation.gov.uk/uksi/2005/512/regulation/6)
+
+[^c-6e081a6d05049054fa65284e0aa82e71]: Textual amendment: [Reg. 3B](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3B) inserted (6.4.2008) by [The Insolvency (Amendment) Regulations 2008 (S.I. 2008/670)](https://www.legislation.gov.uk/uksi/2008/670), [regs. 1](https://www.legislation.gov.uk/uksi/2008/670/regulation/1), [3(2)](https://www.legislation.gov.uk/uksi/2008/670/regulation/3/2)
+
+[^c-3803b202ebaf363027ff8beb4f73f4de]: Textual amendment: [Pt. 1B](https://www.legislation.gov.uk/uksi/1994/2507/part/1B) inserted (6.4.2008) by [The Insolvency (Amendment) Regulations 2008 (S.I. 2008/670)](https://www.legislation.gov.uk/uksi/2008/670), [regs. 1](https://www.legislation.gov.uk/uksi/2008/670/regulation/1), [3(2)](https://www.legislation.gov.uk/uksi/2008/670/regulation/3/2)
 
 [^c-7a84325e99c8f61d575aae7e0ead8000]: Commencement: Reg. 4 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-b6b083d1b6700fe91b654ad88c92f240]: Commencement: Reg. 5 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-8e938bcd2d944d7fe33cfca0d4fcf4af]: Textual amendment: [Reg. 5(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/5/2) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-0a3569a769ec1f0b9555e66a16652e42]: Textual amendment: [Reg. 5(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/5/3) substituted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 2](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/2)
+
+[^c-4f9e154edce83d068299e9b4d938fdf4]: Textual amendment: Words in [reg. 5(4)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/5/4) substituted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 3](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/3)
+
+[^c-31166fc319365530a66cc578e916b25f]: Textual amendment: Words in [reg. 5(4)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/5/4) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 3](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/3)
+
 [^c-63c02f6572f5c9c90faaf09ccd8b28de]: Commencement: Reg. 6 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-826613307c6582b562238dea0d69f32d]: Commencement: Reg. 7 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-ff89be6c456e55d31580c7efce909f1f]: Textual amendment: [Reg. 7(A1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/7/A1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 4](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/4)
+
+[^c-08dd0fe7f6ca993369b3efee6a619c10]: Textual amendment: Words in [reg. 7(A1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/7/A1) substituted (1.10.2011) by [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 2](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/2) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-c848af758901f7ac82c2f80d7cac861a]: Textual amendment: [Reg. 7(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/7/3) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 3](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/3) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-4a6d7a55e629f544cbcde6c2af8c20b2]: Textual amendment: [Reg. 7(3A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/7/3A) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 5](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/5)
+
+[^c-c0e26d7e5b5050d94b77bd704a178c36]: Textual amendment: Words in [reg. 7(3A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/7/3A) substituted (1.10.2011) by [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 4](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/4) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
 [^c-d6dc1b8bc82d2c305c915001c14384f8]: Commencement: Reg. 8 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-41d70d8d1d2b8bced3367ffe12e521ae]: Textual amendment: [Reg. 8(A1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/A1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 6](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/6)
+
+[^c-bcccef3117800275585e2fbbab4f0e66]: Textual amendment: Words in [reg. 8(A1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/A1) substituted (1.10.2011) by [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 5](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/5) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-e4ca0b2a64717a98e9e912bfbf35df60]: Textual amendment: [Reg. 8(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/3) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 6](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/6) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-9d652d526f34548195917316fd5aaf46]: Textual amendment: [Reg. 8(3A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/3A) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 7](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/7)
+
+[^c-cc682ae22257bdb7507748d03d861e53]: Textual amendment: Words in [reg. 8(3A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/3A) substituted (1.10.2011) by [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 7](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/7) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-9d3769dd32fcf1e15133fe182dd6079c]: Textual amendment: Words in [reg. 8(4)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/8/4) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 8](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/8)
 
 [^c-4ef1fd9eeab4e1f53ff7233784fdd733]: Commencement: Reg. 9 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-2d1d92c1fa08f1bc4ac88401d24968a3]: Textual amendment: [Reg. 9(6)-(6B)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/9/6) substituted for [reg. 9(6)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/9/6) (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 2(1)](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/2/1) (with [Sch. para. 2(2)](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/2/2))
+
+[^c-f30b1ddb5e692a7238b6a243a055a648]: Textual amendment: [Reg. 9(8)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/9/8) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 8](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/8) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
 [^c-291e26735124a753610c01bafbf97237]: Commencement: Reg. 10 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-7a17aab8603e06fe8a1dced9b3d2ab7a]: Textual amendment: Words in [reg. 10(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/10/2) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 9](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/9) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
 
 [^c-6b60ba8bff6102c6111be9a19a7300ea]: Commencement: Reg. 11 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
@@ -691,17 +884,41 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-338a09f390eccb13bb1112be2e621f96]: Commencement: Reg. 17 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
-[^c-6735f66c8d956e626fecaebfb7774956]: Commencement: Reg. 18 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+[^c-85e9ae0b04e106587311fff4bf21dd70]: Textual amendment: Words in [reg. 17(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/17/1) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 10](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/10) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-e4017db21fb46f461f77ae63df278ec5]: Textual amendment: [Reg. 17(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/17/2) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 11](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/11) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
+
+[^c-99ee2a4076833962f4f5bd6047178f15]: Textual amendment: Reg. 18 substituted (6.4.2008) by [The Insolvency (Amendment) Regulations 2008 (S.I. 2008/670)](https://www.legislation.gov.uk/uksi/2008/670), [regs. 1](https://www.legislation.gov.uk/uksi/2008/670/regulation/1), [3(3)](https://www.legislation.gov.uk/uksi/2008/670/regulation/3/3)
 
 [^c-c2c13c6b700e34bc732592943cfd9fa1]: Commencement: Reg. 19 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-e04d9311c43f3ebb00d8b79e4415ac3e]: Commencement: Reg. 20 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-e2e25fae4925402e6cac51db94dfd8d0]: Textual amendment: [Reg. 20(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/20/2) substituted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 9](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/9)
+
+[^c-36222110b744b85ce9fcdc4d845691f1]: Textual amendment: Words in [reg. 20(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/20/3) substituted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 10](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/10)
+
+[^c-40353957cf3c8ca1cce671344fcc15ae]: Textual amendment: Words in [reg. 20(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/20/3) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 10](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/10)
+
 [^c-9f4a8b39772b14bc8e366c3966b4822b]: Commencement: Reg. 21 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-672e7526840c9a09ffed656ee22f79e6]: Commencement: Reg. 22 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-6d252e939083070b84285afa99b75f1f]: Textual amendment: [Reg. 22(A1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/22/A1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 11](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/11)
+
+[^c-ed987890ee32c90a25e8144874533780]: Textual amendment: [Reg. 22(2A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/22/2A) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 12](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/12)
+
 [^c-9f721a62af64a0113272a50c30526714]: Commencement: Reg. 23 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-21f261f9d14d4699ff7d6a147b621b53]: Textual amendment: Words in [reg. 23(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/23/1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 13](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/13)
+
+[^c-a46a07caaa37f73fc1720662db250a92]: Textual amendment: [Reg. 23(1A)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/23/1A) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 14](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/14)
+
+[^c-ce14929d2ef599fbfc63c6247539c433]: Textual amendment: Words in [reg. 23(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/23/1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 15](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/15)
+
+[^c-1accd7e93c15bf8ca54b2cddaf016241]: Textual amendment: Reg. 23A inserted (2.4.2001) by [The Insolvency (Amendment) Regulations 2001 (S.I. 2001/762)](https://www.legislation.gov.uk/uksi/2001/762), [reg. 1](https://www.legislation.gov.uk/uksi/2001/762/regulation/1), [Sch.](https://www.legislation.gov.uk/uksi/2001/762/schedule)
+
+[^c-3b8d6f4fed1118b65cecafee36a4aa99]: Textual amendment: Reg. 23A(6)-(6B) substituted for reg. 23A(6) (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 3(1)](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/3/1) (with [Sch. para. 3(2)](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/3/2))
 
 [^c-e9704ae05b176fb788cbcc9964e523ba]: Commencement: Reg. 24 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
@@ -721,15 +938,15 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-11b9e63b9729bc113adf835eed988db8]: Commencement: Reg. 32 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
-[^c-a4b03ee0710ad3e2fea589f11a59a851]: Commencement: Reg. 33 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+[^c-ede33de9fcb941ba1bfcb78cd65f0f27]: Textual amendment: [Reg. 33](https://www.legislation.gov.uk/uksi/1994/2507/regulation/33) revoked (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 4](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/4)
 
-[^c-dffdb18ca0b6a230c25b5b9d98d748a4]: Commencement: Reg. 34 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+[^c-07e425f39eb5edf7ed80b12556912a31]: Textual amendment: [Reg. 34](https://www.legislation.gov.uk/uksi/1994/2507/regulation/34) revoked (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 4](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/4)
 
-[^f00005]: Footnote: S.I. [1986/2030](https://www.legislation.gov.uk/uksi/1986/2030) as amended by S.I. [1988/95](https://www.legislation.gov.uk/uksi/1988/95), S.I. [1990/560](https://www.legislation.gov.uk/uksi/1990/560), S.I. [1991/496](https://www.legislation.gov.uk/uksi/1991/496) and S.I. [1992/34](https://www.legislation.gov.uk/uksi/1992/34).
+[^c-07b90362f3f3d665f3f8a179778acdf6]: Textual amendment: Reg. 35 substituted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [7](https://www.legislation.gov.uk/uksi/2005/512/regulation/7) (with [reg. 3](https://www.legislation.gov.uk/uksi/2005/512/regulation/3))
 
-[^c-d804a0e614da04e0b8f16529f1217029]: Commencement: Reg. 35 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+[^c-2f3bb4acbba384c41da2ced67d871747]: Textual amendment: [Reg. 36](https://www.legislation.gov.uk/uksi/1994/2507/regulation/36) revoked (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 4](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/4)
 
-[^c-4d8107c26ce2c196befc079cb7e9daf7]: Commencement: Reg. 36 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+[^c-f6b01b3d208d954608761482bbe23ab6]: Textual amendment: [Pt. 5A](https://www.legislation.gov.uk/uksi/1994/2507/part/5A) inserted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [8](https://www.legislation.gov.uk/uksi/2005/512/regulation/8)
 
 [^c-83d73b811bac881fd43a33d7718abb41]: Commencement: Reg. 37 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
@@ -744,6 +961,10 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 [^f00009]: Footnote: S.I. [1991/380](https://www.legislation.gov.uk/uksi/1991/380).
 
 [^c-d222578920496bb52f8c1a83c5d2a44d]: Commencement: Sch. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-c8862d7b78c054a7ef6723af148b4564]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1994/2507/schedule/2) Table 1 omitted (1.4.2004) by virtue of [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 6](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/6)
+
+[^c-e0b25fe3411e80a4ad88b7df59ea3d63]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1994/2507/schedule/2) Tables 2, 3 substituted (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 7](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/7)
 
 [^c-16d5eaec4aa3be2125a11e1b85de6fc4]: Commencement: Sch. 3 para. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 

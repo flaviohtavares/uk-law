@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 48
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '48'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/48
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 48
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 48. Removal of liquidator: winding up by the High Court[^c-c36f6b12569f9da75590b6ba45d2b62f]
+## 48. Removal of liquidator: winding up by the High Court[^c-c36f6b12569f9da75590b6ba45d2b62f][^c-bf52f0a0a936cd13c1ee8a1e0eaa3e7e]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) Article 146 (removal etc of liquidator in winding up by the High Court) is amended as follows.
 
@@ -40,3 +38,5 @@ summary: ''
 ## Annotations
 
 [^c-c36f6b12569f9da75590b6ba45d2b62f]: Commencement: S. 48 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-bf52f0a0a936cd13c1ee8a1e0eaa3e7e]: Commencement: [S. 48](https://www.legislation.gov.uk/nia/2026/6/section/48) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(u)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/u) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

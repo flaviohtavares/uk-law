@@ -3,16 +3,16 @@ title: The State Pension Debits and Credits (Revaluation) Order (Northern Irelan
 id: nisr/2026/209
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-01'
-text_date: null
-extent: null
+text_date: '2026-12-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/209
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/209/pdfs/nisrem_20260209_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/209/pdfs/nisr_20260209_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/209/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/209/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/nisr/2026/209
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 209
 
@@ -40,7 +46,7 @@ The Secretary of State for Work and Pensions has made an Order[^f00003] under se
 
 Accordingly the Department for Communities makes the following Order.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-525ec7480fc43ade7237934112788548][^c-2c753ccd4fc14081508a22f0a8213eda]
 
 (1) This Order may be cited as the State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026 and shall come into operation on—
 
@@ -49,7 +55,7 @@ Accordingly the Department for Communities makes the following Order.
 
 (2) In this Article “**a state pension**” means a state pension under Part 1 of the Pensions Act (Northern Ireland) 2015[^f00007].
 
-## 2. The increase in the amount of relevant debits or credits
+## 2. The increase in the amount of relevant debits or credits[^c-3025f359e64366965c36bb82c16546f6][^c-b8d3fee44ea61ab7a5e2df641253884e]
 
 For the purposes of paragraph 3 of each of Schedules 8 and 10 to the Pensions Act (Northern Ireland) 2015 (pension sharing: appropriate weekly rate and reduction), the amount of relevant debits or credits for the tax year specified in the first column of the table set out in the Schedule to this Order is directed to be increased by the percentage of their amount specified in the corresponding entry in the second column.
 
@@ -61,7 +67,7 @@ David Tarr
 
 A senior officer of the Department for Communities
 
-## Schedule — Percentage increase of the amounts of relevant debits or credits for specified tax years
+## Schedule — Percentage increase of the amounts of relevant debits or credits for specified tax years[^c-277b5724d7a5a704e3fc1035c82131ba]
 
 Article 2
 
@@ -101,8 +107,18 @@ Article 1(1) ensures that the revaluation of relevant debits and credits will ap
 
 [^f00004]: Footnote: [1992 c. 5](https://www.legislation.gov.uk/ukpga/1992/5)
 
+[^c-525ec7480fc43ade7237934112788548]: Commencement: Art. 1 in operation at 22.12.2026 for specified purposes, see [art. 1(1)(a)](https://www.legislation.gov.uk/nisr/2026/209/article/1/1/a)
+
+[^c-2c753ccd4fc14081508a22f0a8213eda]: Commencement: Art. 1 in operation at 12.4.2027 in so far as not already in force, see [art. 1(1)(b)](https://www.legislation.gov.uk/nisr/2026/209/article/1/1/b)
+
 [^f00005]: Footnote: [S.R. 1987 No. 465](https://www.legislation.gov.uk/nisr/1987/465); regulation 15(1) was amended by regulation 2(6) of [S.R. 2005 No. 299](https://www.legislation.gov.uk/nisr/2005/299) and Article 9(7)(a) of [S.R. 2015 No. 411](https://www.legislation.gov.uk/nisr/2015/411)
 
 [^f00006]: Footnote: For the meaning of “pensionable age” *see* section 167(1) of the Social Security Administration (Northern Ireland) Act 1992 which refers to paragraph 1 of Schedule 2 to the Pensions (Northern Ireland) Order 1995 ([S.I. 1995/3213 (N.I. 22)](https://www.legislation.gov.uk/nisi/1995/3213))
 
 [^f00007]: Footnote: [2015 c. 5 (N.I.)](https://www.legislation.gov.uk/nia/2015/5)
+
+[^c-3025f359e64366965c36bb82c16546f6]: Commencement: Art. 2 in operation at 22.12.2026 for specified purposes, see [art. 1(1)(a)](https://www.legislation.gov.uk/nisr/2026/209/article/1/1/a)
+
+[^c-b8d3fee44ea61ab7a5e2df641253884e]: Commencement: Art. 2 in operation at 12.4.2027 in so far as not already in force, see [art. 1(1)(b)](https://www.legislation.gov.uk/nisr/2026/209/article/1/1/b)
+
+[^c-277b5724d7a5a704e3fc1035c82131ba]: Commencement: Sch. in operation at 22.12.2026, see [art. 1(1)(a)](https://www.legislation.gov.uk/nisr/2026/209/article/1/1/a)

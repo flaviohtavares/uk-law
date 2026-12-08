@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 5
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '5'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 5
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 5. Exercise of powers by liquidator: removal of need for sanction[^c-0ffd4fdcc817ace67f6ad621358630aa]
+## 5. Exercise of powers by liquidator: removal of need for sanction[^c-0ffd4fdcc817ace67f6ad621358630aa][^c-0aeb0240be4e6a1b0012a6bdd520adb7]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) In Article 140 (voluntary winding up: powers of liquidator), for paragraphs (2) and (3) substitute—
 
@@ -57,3 +55,5 @@ summary: ''
 ## Annotations
 
 [^c-0ffd4fdcc817ace67f6ad621358630aa]: Commencement: S. 5 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-0aeb0240be4e6a1b0012a6bdd520adb7]: Commencement: [S. 5](https://www.legislation.gov.uk/nia/2026/6/section/5) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(e)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/e)

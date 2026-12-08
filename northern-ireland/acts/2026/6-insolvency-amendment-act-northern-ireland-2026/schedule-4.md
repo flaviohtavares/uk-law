@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, Schedule 4
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: schedule-4
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, Schedule 4
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
@@ -20,17 +20,15 @@ summary: ''
 
 *Extent: N.I.*
 
-**Not yet in force.**
-
 Section 117
 
 ### Part 1 — Amendments to Schedule 1
 
-**1.**[^c-83564fdc2a4ee4ddae4475de1d504772] This Part of this Schedule amends Schedule 1 to the 1995 Order, which sets out modified Articles 14 to 20B of the Insolvency (Northern Ireland) Order 1989 (“the 1989 Order”).
+**1.**[^c-83564fdc2a4ee4ddae4475de1d504772][^c-8fc0816c7964e803ff7b510cee1ef711][^c-28357423e02714ecfe52650316b7aa5d] This Part of this Schedule amends Schedule 1 to the 1995 Order, which sets out modified Articles 14 to 20B of the Insolvency (Northern Ireland) Order 1989 (“the 1989 Order”).
 
 #### Amendments in consequence of repeal of Article 348A by paragraph 15 of Schedule 3 to the Insolvency (Amendment) Act (Northern Ireland) 2016
 
-**2.**[^c-d46315b181feb8a37af657b9c416cb96] In Part 1 of Schedule 1—
+**2.**[^c-d46315b181feb8a37af657b9c416cb96][^c-2a514b475f6481edb1a54544770699eb] In Part 1 of Schedule 1—
 
 - (a) in modified Article 14(2), omit “or authorised to act as nominee,”;
 - (b) in modified Article 15(5), omit “, or authorised to act as nominee,”;
@@ -39,7 +37,9 @@ Section 117
 
 #### Other amendments to modified Articles of the 1989 Order
 
-**3.**[^c-f24326473e6db73dbc2c7e3a139f9c82] Paragraphs 4 to 10 make further amendments to the modified Articles of the 1989 Order that are set out in Part 1 of Schedule 1.
+**3.**[^c-f24326473e6db73dbc2c7e3a139f9c82][^c-8888fdacafefc10e0e0b027558d797f3] Paragraphs 4 to 10 make further amendments to the modified Articles of the 1989 Order that are set out in Part 1 of Schedule 1.
+
+**Not yet in force.**
 
 **4.**[^c-aa56546046e2c94f3cc9306f0cd36176] In modified Article 15(2), for sub-paragraphs (b) and (c) substitute—
 
@@ -47,6 +47,8 @@ Section 117
 > - (c) if in his opinion it should, the date on which, and time and place at which, he proposes a meeting should be held.
 
 .
+
+**Not yet in force.**
 
 **5.**[^c-c47802312216754f04d79b157b3db9b9] (1) For modified Article 16 substitute—
 
@@ -68,7 +70,7 @@ Section 117
 
 .
 
-**6.**[^c-dc2c7072894a55fefb6fba72ac8c27e2] (1) Modified Article 17 is amended as follows.
+**6.**[^c-dc2c7072894a55fefb6fba72ac8c27e2][^c-f08767309b1b3884f5233d859f5ac433] (1) Modified Article 17 is amended as follows.
 
 (2) For paragraph (1) substitute—
 
@@ -100,9 +102,9 @@ Section 117
 
 (8) For the Article heading substitute “Decisions of the members of the partnership and its creditors.”.
 
-**7.**[^c-71ef0634b9f6463f2f74b484411d478a] (1) Modified Article 17A is amended as follows.
+**7.**[^c-71ef0634b9f6463f2f74b484411d478a] (1)[^c-c6b2ff6252a3ef2848611d5c1871b5e5][^c-09936609d3284e61f87daeb816bc4ddf] Modified Article 17A is amended as follows.
 
-(2) For paragraph (2) substitute—
+(2)[^c-c6b2ff6252a3ef2848611d5c1871b5e5] For paragraph (2) substitute—
 
 > (2) The decision has effect if, in accordance with the rules—
 >
@@ -113,7 +115,7 @@ Section 117
 
 (3) In paragraphs (3), (4)(a) and (6)(a), for “creditors’ meeting” substitute “partnership’s creditors”.
 
-(4) In paragraph (5), for “the Financial Services Authority is entitled to be heard on the application” substitute
+(4)[^c-d56abf824c512cbc25d3856f1227e340] In paragraph (5), for “the Financial Services Authority is entitled to be heard on the application” substitute
 
 > the following persons are entitled to be heard on the application—
 >
@@ -122,7 +124,7 @@ Section 117
 
 .
 
-(5) After paragraph (7) add—
+(5)[^c-d56abf824c512cbc25d3856f1227e340] After paragraph (7) add—
 
 > (8) In this Article a “PRA-regulated partnership” is a partnership that—
 >
@@ -143,9 +145,9 @@ Section 117
 
 .
 
-(3) In paragraph (2)(b)(i), for the words from “at that” to “it)” substitute “in the qualifying decision procedure by which the creditors decided on whether to approve the arrangement”.
+(3)[^c-a4f35da2c83a88cd505c4bd14170d94f] In paragraph (2)(b)(i), for the words from “at that” to “it)” substitute “in the qualifying decision procedure by which the creditors decided on whether to approve the arrangement”.
 
-(4) In paragraph (2)(b)(ii), for “it” substitute “that procedure”.
+(4)[^c-a4f35da2c83a88cd505c4bd14170d94f] In paragraph (2)(b)(ii), for “it” substitute “that procedure”.
 
 (5) For paragraph (4)(a) substitute—
 
@@ -175,7 +177,7 @@ Section 117
 
 .
 
-(4) In paragraph (2)—
+(4)[^c-f9278caa227fe1915d02154f2f7c677d] In paragraph (2)—
 
 - (a) in sub-paragraph (a), for “either of the meetings” substitute “the meeting of the members of the partnership or in the relevant qualifying decision procedure”;
 - (b) in sub-paragraph (b), for “at the creditors’ meeting” substitute “in the relevant qualifying decision procedure”.
@@ -233,15 +235,17 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **10.**[^c-fc05e3b642c8a6df747c74ffc446e8e7] In modified Article 20, in paragraph (2)(a), for “given at one or both of the meetings summoned under” substitute “of the voluntary arrangement by the members of the partnership or its creditors (or both) pursuant to”.
 
 ### Part 2 — Amendments to Schedule 2
 
-**11.**[^c-0d4b6db0e579a6430d817e285d182ae1] (1) This Part of this Schedule amends Schedule 2 to the 1995 Order, which sets out modified provisions of Schedules B1 and 1 to the 1989 Order.
+**11.**[^c-0d4b6db0e579a6430d817e285d182ae1][^c-c8789346faaaa00f5f2982bc80bc68d4][^c-fd6c055b2684d2e64bb25f19cc18a18b] (1) This Part of this Schedule amends Schedule 2 to the 1995 Order, which sets out modified provisions of Schedules B1 and 1 to the 1989 Order.
 
 (2) References in this Part to a numbered paragraph are to that paragraph of Schedule 2 to the 1995 Order, except where otherwise stated.
 
-**12.**[^c-9279d0b74531ca9d6844b89df4203a8d] (1) For paragraph 1 substitute—
+**12.**[^c-9279d0b74531ca9d6844b89df4203a8d][^c-720b8fe191de3a678b9a996e4120f003] (1) For paragraph 1 substitute—
 
 > **1.** Paragraphs 2 to 56 set out modified provisions of Schedule B1 to the Order; and paragraph 57 sets out modified Schedule 1 to the Order.
 
@@ -260,11 +264,13 @@ Section 117
 
   .
 
+**Not yet in force.**
+
 **13.**[^c-4199b8255645b6179c68496ab811f47e] In modified paragraph 1(1) of Schedule B1 (set out in paragraph 2), omit the definitions of “correspondence” and “creditors’ meeting”.
 
-**14.**[^c-a05ea371dc31d3b48933d69146988600] In modified paragraph 14(1) of Schedule B1 (set out in paragraph 8), for “applicable” substitute “application”.
+**14.**[^c-a05ea371dc31d3b48933d69146988600][^c-02a0c328c2288b54a17946ca5fd09982] In modified paragraph 14(1) of Schedule B1 (set out in paragraph 8), for “applicable” substitute “application”.
 
-**15.**[^c-b730973e8a286bb5b1b94d5c6bd83771] After paragraph 12 insert—
+**15.**[^c-b730973e8a286bb5b1b94d5c6bd83771][^c-95d903d2335d50dc3e57376d2919cf88] After paragraph 12 insert—
 
 > **12A.** Paragraph 26A is modified to read as follows—
 >
@@ -276,29 +282,33 @@ Section 117
 
 .
 
-**16.**[^c-8527565b76e71635fac2d799e5c373e4] In modified paragraph 41 of Schedule B1 (set out in paragraph 21), omit sub-paragraphs (2) and (3).
+**16.**[^c-8527565b76e71635fac2d799e5c373e4][^c-9d6a4d74e0a571592f5cf02fbf57a503] In modified paragraph 41 of Schedule B1 (set out in paragraph 21), omit sub-paragraphs (2) and (3).
 
-**17.**[^c-a3e9bba0fea81b48744dc6d6b9c01d64] After paragraph 21 insert—
+**17.**[^c-a3e9bba0fea81b48744dc6d6b9c01d64][^c-1add6268825f151670137c14497fe2ea] After paragraph 21 insert—
 
 > **21A.** Omit paragraph 42.
 
 .
 
-**18.**[^c-e4bf172fbb80f4c91b2fa8fa78a665c8] In modified paragraph 43(5)(b) of Schedule B1 (set out in paragraph 22), for “Financial Services Authority” substitute “Financial Conduct Authority or Prudential Regulation Authority”.
+**18.**[^c-e4bf172fbb80f4c91b2fa8fa78a665c8][^c-78ed577ca8c5cb2c0bb32644d1fcf285] In modified paragraph 43(5)(b) of Schedule B1 (set out in paragraph 22), for “Financial Services Authority” substitute “Financial Conduct Authority or Prudential Regulation Authority”.
 
-**19.**[^c-898ba7d2f8d35a121f234e4c5a14139b] In modified paragraph 44(5) of Schedule B1 (set out in paragraph 23), after “legal proceedings” insert “, application to enforce judgment”.
+**19.**[^c-898ba7d2f8d35a121f234e4c5a14139b][^c-42579281a2114dbbed6af66d16cab73e] In modified paragraph 44(5) of Schedule B1 (set out in paragraph 23), after “legal proceedings” insert “, application to enforce judgment”.
+
+**Not yet in force.**
 
 **20.**[^c-4b1ccf9ad61ab607b49ed79250cd7bb7] In modified paragraph 50(4)(b) of Schedule B1 (set out in paragraph 27), after “partnership” insert “, other than an opted-out creditor,”.
 
-**21.**[^c-eb7f6041cf9f7391ec1c2329f7da7f72] (1) Modified paragraph 53 of Schedule B1 (set out in paragraph 28) is amended as follows.
+**21.**[^c-eb7f6041cf9f7391ec1c2329f7da7f72] (1)[^c-cb7abc852c5fc27da9f6510d51bd9259] Modified paragraph 53 of Schedule B1 (set out in paragraph 28) is amended as follows.
 
 (2) In sub-paragraph (2), for the words from “summon” to “requested” substitute “seek a decision from the partnership’s creditors as to whether they approve the proposals set out in the statement made under paragraph 50(1) if requested to do so”.
 
-(3) For sub-paragraph (3) substitute—
+(3)[^c-cb7abc852c5fc27da9f6510d51bd9259] For sub-paragraph (3) substitute—
 
 > (3) Where a decision is sought by virtue of sub-paragraph (2) the initial decision date (as defined in paragraph 52(3)) must be within the prescribed period.
 
 .
+
+**Not yet in force.**
 
 **22.**[^c-a54595a01ecdfeb13a4ef8216e9f0e05] In modified paragraph 56 of Schedule B1 (set out in paragraph 29), for sub-paragraph (1) substitute—
 
@@ -309,9 +319,9 @@ Section 117
 
 .
 
-**23.**[^c-19392ffaf4c87e6d882c6bc6dd6ed92e] (1) Modified paragraph 75 of Schedule B1 (set out in paragraph 36) is amended as follows.
+**23.**[^c-19392ffaf4c87e6d882c6bc6dd6ed92e] (1)[^c-f0918eb512aece447a4cbd6cc9d4d030] Modified paragraph 75 of Schedule B1 (set out in paragraph 36) is amended as follows.
 
-(2) In sub-paragraph (2), for “effectively” substitute “efficiently”.
+(2)[^c-94640b4aff0a56f912352700ae6c7c9d] In sub-paragraph (2), for “effectively” substitute “efficiently”.
 
 (3) For sub-paragraph (4)(c) substitute—
 
@@ -319,13 +329,19 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **24.**[^c-c0e036e4c761df3b57aa58d78379bcf1] In modified paragraph 81(4) of Schedule B1 (set out in paragraph 37), after “partnership” insert “, other than an opted-out creditor,”.
 
-**25.**[^c-800198725d7dbf2529fa9934f90f725c] In modified paragraph 83(1)(b) of Schedule B1 (set out in paragraph 38), for “Financial Services Authority” substitute “Financial Conduct Authority or Prudential Regulation Authority”.
+**25.**[^c-800198725d7dbf2529fa9934f90f725c][^c-d2d184b5bf48daa3048f16831c7f20af] In modified paragraph 83(1)(b) of Schedule B1 (set out in paragraph 38), for “Financial Services Authority” substitute “Financial Conduct Authority or Prudential Regulation Authority”.
+
+**Not yet in force.**
 
 **26.**[^c-0a23750ed601347248c4cb561d2d565a] In modified paragraph 85(4) of Schedule B1 (set out in paragraph 40), after “creditor” insert “, other than an opted-out creditor,”.
 
-**27.**[^c-6a6bb2079448d3abded918774b67f1f6] In modified paragraph 88(2)(a) of Schedule B1 (set out in paragraph 41), for “or”, in the first place that it occurs, substitute “to”.
+**27.**[^c-6a6bb2079448d3abded918774b67f1f6][^c-dd6fccacf5abb2e29455d541c5e774ea] In modified paragraph 88(2)(a) of Schedule B1 (set out in paragraph 41), for “or”, in the first place that it occurs, substitute “to”.
+
+**Not yet in force.**
 
 **28.**[^c-8762fff2a363c308abdedda555e27f69] In modified paragraph 98 of Schedule B1 (set out in paragraph 50), for sub-paragraphs (2) and (3) substitute—
 
@@ -334,6 +350,8 @@ Section 117
 > (3) The decision has effect only if, before the decision is made, the new administrator has consented to act in writing.
 
 .
+
+**Not yet in force.**
 
 **29.**[^c-62fb7053387ecf6ab3ff4d2fd06399fb] In modified paragraph 99 of Schedule B1 (set out in paragraph 51), for sub-paragraphs (2) and (3) substitute—
 
@@ -359,6 +377,8 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **30.**[^c-b388abfc7dbc9a36ce908403fbabc1e7] (1) Modified paragraph 99 of Schedule B1 (as amended by paragraph 29 above) is further amended as follows.
 
 (2) In sub-paragraph (2A)(b), for “resolution” substitute “decision”.
@@ -369,20 +389,22 @@ Section 117
 
 .
 
-**31.**[^c-7c18cc4265f0fb4530868b02bfad9249] In paragraph 3 of modified Schedule 1 (set out in paragraph 57), at the beginning, insert “Without prejudice to Article 28 or 30 of the Property (Northern Ireland) Order 1997,”.
+**31.**[^c-7c18cc4265f0fb4530868b02bfad9249][^c-1cb4560e37d763d4edb890e8c71ab15e] In paragraph 3 of modified Schedule 1 (set out in paragraph 57), at the beginning, insert “Without prejudice to Article 28 or 30 of the Property (Northern Ireland) Order 1997,”.
 
 ### Part 3 — Amendments to Schedule 3
 
-**32.**[^c-b58cb584980490b97b80447073469a85] (1) This Part of this Schedule amends Schedule 3 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
+**32.**[^c-b58cb584980490b97b80447073469a85][^c-d249380427ede9279e56602f2a9b0a88][^c-ff710be7717fbdb241d4a78f949dbcc1] (1) This Part of this Schedule amends Schedule 3 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
 
 (2) References in this Part to a numbered paragraph are to that paragraph of Schedule 3 to the 1995 Order, except where otherwise stated.
+
+**Not yet in force.**
 
 **33.**[^c-0b1c396a7ae7bef90c1bc438c82dca90] In paragraph 1—
 
 - (a) after “in Part I,” insert “Articles 116, 117, 142, 143, 146 and 148 are modified in accordance with Part 2,”;
 - (b) after “113”, insert “, 118, 120, 164”.
 
-**34.**[^c-50209dc514122320c86e8c738c334181] (1) Modified Article 185 (set out in paragraph 3) is amended as follows.
+**34.**[^c-50209dc514122320c86e8c738c334181][^c-2f418c77b8f619d3bf1a84e4681f7e3d] (1) Modified Article 185 (set out in paragraph 3) is amended as follows.
 
 (2) In paragraph (3A), for “EC Regulation” (in both places) substitute “EU Regulation”.
 
@@ -390,7 +412,7 @@ Section 117
 
 (4) In paragraph (6), for “62” substitute “63”.
 
-**35.**[^c-f2421644e8a75a81a188c88036f4930b] After paragraph 8 insert—
+**35.**[^c-f2421644e8a75a81a188c88036f4930b][^c-45f7d66e089561733b822d71ba5dcdea][^c-913fb5f3cbbe998d653b7f197b5f2769] After paragraph 8 insert—
 
 > **Article 116: Functions of official receiver in relation to office of responsible insolvency practitioner**
 >
@@ -485,7 +507,7 @@ Section 117
 
 .
 
-**36.**[^c-20a6c8e6ffad66604a5ae5f41a998341] (1) Modified Schedule 2 (set out in paragraph 10) is amended as follows.
+**36.**[^c-20a6c8e6ffad66604a5ae5f41a998341][^c-c072e914024c277aba012611a595d349] (1) Modified Schedule 2 (set out in paragraph 10) is amended as follows.
 
 (2) Omit the headings for Parts 1 and 2.
 
@@ -493,13 +515,13 @@ Section 117
 
 ### Part 4 — Amendments to Schedule 4
 
-**37.**[^c-05669796ff4cce4e947484e3d0d2973d] (1) This Part of this Schedule amends Schedule 4 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
+**37.**[^c-05669796ff4cce4e947484e3d0d2973d][^c-00caf16e8e77255b4172110bc2cff2d1][^c-4927caec578c85ec6098099df823dbb0] (1) This Part of this Schedule amends Schedule 4 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
 
 (2) References in this Part to a numbered paragraph are to that paragraph of Schedule 4 to the 1995 Order, except where otherwise stated.
 
-**38.**[^c-5e1106ef5e0b3e9280068d1e83c06b69] (1) Paragraph 1 is amended as follows.
+**38.**[^c-5e1106ef5e0b3e9280068d1e83c06b69] (1)[^c-e8f53beb2f8841575798c2998054d57c] Paragraph 1 is amended as follows.
 
-(2) In sub-paragraph (1), after “in Part I,” insert “Article 142 is modified in accordance with Part 2,”.
+(2)[^c-e8f53beb2f8841575798c2998054d57c] In sub-paragraph (1), after “in Part I,” insert “Article 142 is modified in accordance with Part 2,”.
 
 (3) In sub-paragraph (2)—
 
@@ -507,7 +529,7 @@ Section 117
 - (b) after “198,” insert “208ZE, 208ZF,”;
 - (c) for “and 327” substitute “, 327, 345A and 345B”.
 
-**39.**[^c-ccfb73bf5e54a00ddebde939ef35d481] (1) Modified Article 185 (set out in paragraph 3) is amended as follows.
+**39.**[^c-ccfb73bf5e54a00ddebde939ef35d481][^c-10b7fed4a7f2d1524153c62462ae8f9a] (1) Modified Article 185 (set out in paragraph 3) is amended as follows.
 
 (2) In paragraph (3A), for “EC Regulation” (in both places) substitute “EU Regulation”.
 
@@ -515,15 +537,17 @@ Section 117
 
 (4) In paragraph (6), for “62” substitute “63”.
 
+**Not yet in force.**
+
 **40.**[^c-b38610a89b17189604f9bfd40cf99d6b] In modified Article 11(4)(a) (set out in paragraph 5), for “a meeting summoned by the trustee of that estate under Article 124 has been held” substitute “the trustee of that estate has vacated office under Article 146(6)”.
 
-**41.**[^c-f67c76c63ac80dec5602dcbafd1987e3] In modified Article 241(3) (set out in paragraph 6(3)), for “£750” substitute “£5,000”.
+**41.**[^c-f67c76c63ac80dec5602dcbafd1987e3][^c-94b8110d1a14170d29679e29f21d6f51] In modified Article 241(3) (set out in paragraph 6(3)), for “£750” substitute “£5,000”.
 
-**42.**[^c-8b1988b8ae47ab423c17fb2f86c15c0e] (1) In modified Article 104(2) (set out in paragraph 8), omit the words from “a liquidator” to “the EC Regulation) or”.
+**42.**[^c-8b1988b8ae47ab423c17fb2f86c15c0e][^c-8209834cde3f7ef054c1e74cdc9d86c8] (1) In modified Article 104(2) (set out in paragraph 8), omit the words from “a liquidator” to “the EC Regulation) or”.
 
 (2) In consequence of sub-paragraph (1), omit Article 5(2) of the Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003 ([SR 2003/144](https://www.legislation.gov.uk/nisr/2003/144)).
 
-**43.**[^c-3084c925c27ddd89e4a1025f8f5ab4cd] (1) Modified Article 116 (set out in paragraph 12) is amended as follows.
+**43.**[^c-3084c925c27ddd89e4a1025f8f5ab4cd][^c-a77c33521af794f59177a153441d3f85] (1) Modified Article 116 (set out in paragraph 12) is amended as follows.
 
 (2) In paragraph (1), omit “and of Article 116A”.
 
@@ -554,12 +578,18 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **44.**[^c-d29c483c122bd6f4092ed0d909e020ef] Modified Article 116A (set out in paragraph 12) is omitted.
+
+**Not yet in force.**
 
 **45.**[^c-e5eec4b83f172aad6559a68473210863] In modified Article 117(3) (set out in paragraph 13)—
 
 - (a) for “a meeting is held in pursuance of a decision under Article 116A(1)(a)” substitute “a nomination is sought from the creditors of the partnership and of any insolvent member”;
 - (b) for “as a result of that meeting” substitute “by the creditors”.
+
+**Not yet in force.**
 
 **46.**[^c-36dd636c1f9b0e90a5b2e1fa6f714ef6] (1) Modified Article 117A (set out in paragraph 13) is amended as follows.
 
@@ -573,6 +603,8 @@ Section 117
 > - (b) if such a committee has not been established, explain the procedure for establishing one.
 
 .
+
+**Not yet in force.**
 
 **47.**[^c-7bed003ddef9221c41fbdd81c7f31976] (1) Modified Article 118 (set out in paragraph 14) is amended as follows.
 
@@ -592,6 +624,8 @@ Section 117
 
 (3) In the heading to that Article, for “meetings of creditors” substitute “decision-making”.
 
+**Not yet in force.**
+
 **48.**[^c-5e2ee3e31f8eb5428e0cc42209fab3c1] (1) Modified Article 119 (set out in paragraph 15) is amended as follows.
 
 (2) In paragraph (4), for the words from “he has no duty” to the end substitute “Article 116(5)(a) and (b) do not apply.”.
@@ -607,7 +641,7 @@ Section 117
 
 .
 
-**49.**[^c-9d0299b5cb9d1d502320487d589590d6] For modified Article 120 (set out in paragraph 16) substitute—
+**49.**[^c-9d0299b5cb9d1d502320487d589590d6][^c-904220320f6ecb3b0c340c6edb04cd0c] For modified Article 120 (set out in paragraph 16) substitute—
 
 > **120. Liquidation committee**
 >
@@ -623,11 +657,15 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **50.**[^c-d8c887b71e40ea34c23d61a647e7a757] (1) Modified Article 120A (set out in paragraph 16) is amended as follows.
 
 (2) In paragraph (3), for “Article 116A(5)” substitute “Article 116(9)”.
 
 (3) In paragraphs (3), (4), (5), (6) and (7), for “creditors’ committee” substitute “liquidation committee”.
+
+**Not yet in force.**
 
 **51.**[^c-22946c17cd8d9a9b89943bb7b670a32c] For modified Article 124 (set out in paragraph 18) substitute—
 
@@ -651,7 +689,7 @@ Section 117
 
 .
 
-**52.**[^c-5b7afb063c5e3c2e164f9222c62fa6ec] After paragraph 19 insert—
+**52.**[^c-5b7afb063c5e3c2e164f9222c62fa6ec][^c-36fe9abbc08599d6fc0d5d742d4173a2] After paragraph 19 insert—
 
 > **Article 142: Liquidator’s powers on winding up**
 >
@@ -659,11 +697,15 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **53.**[^c-70c7cb59df2085294e3a26e57d760ebe] For modified Article 143(2) and (3) (set out in paragraph 20) substitute—
 
 > (2) The responsible insolvency practitioner may seek a decision on any matter from the creditors of the partnership or of any insolvent member; and must seek a decision on a matter if requested to do so by one-tenth in value of the creditors.
 
 .
+
+**Not yet in force.**
 
 **54.**[^c-596675dd01fbeb3ebe033245b4a5bf7a] (1) Modified Article 146 (set out in paragraph 21) is amended as follows.
 
@@ -687,6 +729,8 @@ Section 117
 > (6) A responsible insolvency practitioner who, under Article 124, has produced an account of the winding-up of the partnership or of any corporate member, or an account of the administration of an individual member’s estate, vacates office in relation to the partnership, that corporate member or that individual member’s estate immediately upon complying with the requirements of Article 124(4) in relation to the partnership, the corporate member or (as the case may be) the estate.
 
 .
+
+**Not yet in force.**
 
 **55.**[^c-64ed57e42f42b710604590a7361902ad] (1) Modified Article 148 (set out in paragraph 22) is amended as follows.
 
@@ -714,9 +758,9 @@ Section 117
 
 .
 
-**56.**[^c-69ccb07de15a3915c603c0204378d989] In modified Article 149(1) (set out in paragraph 23), for “partnerships” (where it appears after the words “an insolvent”) substitute “partnership”.
+**56.**[^c-69ccb07de15a3915c603c0204378d989][^c-011c350517c40069f1f392b83df52d51] In modified Article 149(1) (set out in paragraph 23), for “partnerships” (where it appears after the words “an insolvent”) substitute “partnership”.
 
-**57.**[^c-c53b7ce03858db949d847156213214e7] (1) Modified Article 149A (set out in paragraph 23) is amended as follows.
+**57.**[^c-c53b7ce03858db949d847156213214e7][^c-a6126a9b536338af332a2f97a05a30a1] (1) Modified Article 149A (set out in paragraph 23) is amended as follows.
 
 (2) In paragraph (3), for “interest” substitute “interests”.
 
@@ -724,7 +768,9 @@ Section 117
 
 (4) In paragraph (9), after “referred to in” insert “sub-paragraph (a) of”.
 
-**58.**[^c-13fe153b027ceff71f1b0cc17aef78ba] In modified Article 149C(8) (set out in paragraph 23), for “the Insolvency Regulations (Northern Ireland) 1991 or the Insolvency (Fees) Order (Northern Ireland) 1991” substitute “the Insolvency Regulations (Northern Ireland) 1996 or the Insolvency (Fees) Order (Northern Ireland) 2006”.
+**58.**[^c-13fe153b027ceff71f1b0cc17aef78ba][^c-3bb332625e96c108235fd3fecbc8d15f] In modified Article 149C(8) (set out in paragraph 23), for “the Insolvency Regulations (Northern Ireland) 1991 or the Insolvency (Fees) Order (Northern Ireland) 1991” substitute “the Insolvency Regulations (Northern Ireland) 1996 or the Insolvency (Fees) Order (Northern Ireland) 2006”.
+
+**Not yet in force.**
 
 **59.**[^c-2c3621cf88d709175dc006d1bc6b0dcd] After paragraph 24 insert—
 
@@ -743,13 +789,13 @@ Section 117
 
 .
 
-**60.**[^c-0a430bf78cb6ee5993badee16cd830b1] (1) Modified Article 194 (set out in paragraph 26) is amended as follows.
+**60.**[^c-0a430bf78cb6ee5993badee16cd830b1][^c-52d50070c3cf7af106d492c7663398eb] (1) Modified Article 194 (set out in paragraph 26) is amended as follows.
 
 (2) In paragraph (1), for “provision” substitute “provisional”.
 
 (3) In paragraph (5), for “anyone” substitute “any one”.
 
-**61.**[^c-f5270afae3451a63ea0e0641d8ab7962] After paragraph 27 insert—
+**61.**[^c-f5270afae3451a63ea0e0641d8ab7962][^c-73660628dc06eeae4fc6046b9ea1d9da] After paragraph 27 insert—
 
 > **Article 208ZE: Decisions by creditors: general**
 >
@@ -841,9 +887,9 @@ Section 117
 
 .
 
-**62.**[^c-f80776fa5801284a3168dcc9ac9be393] In paragraph 27A (modification of Article 256A), for “356A” substitute “256A”.
+**62.**[^c-f80776fa5801284a3168dcc9ac9be393][^c-f78fbe61c70a02adc2ff4ee13e626bc2] In paragraph 27A (modification of Article 256A), for “356A” substitute “256A”.
 
-**63.**[^c-74425d889af9eb1daf43ed76d4409dd6] (1) Modified Schedule 2 (set out in paragraph 29) is amended as follows.
+**63.**[^c-74425d889af9eb1daf43ed76d4409dd6][^c-a3851c80455e38c7ccd47d52008e8d95] (1) Modified Schedule 2 (set out in paragraph 29) is amended as follows.
 
 (2) Omit the headings for Parts 1 and 2.
 
@@ -851,9 +897,9 @@ Section 117
 
 ### Part 5 — Amendments to Schedule 5
 
-**64.**[^c-65d5f9135fdcdb345886b84a4fe3dc11] Schedule 5 to the 1995 Order is amended as follows.
+**64.**[^c-65d5f9135fdcdb345886b84a4fe3dc11][^c-83001c5cca9eb0d8dee6da2cf99466e5] Schedule 5 to the 1995 Order is amended as follows.
 
-**65.**[^c-e4ed4871bc166a4f7afc11af494f6166] (1) Modified Article 185 is amended as follows.
+**65.**[^c-e4ed4871bc166a4f7afc11af494f6166][^c-47634ec3802415aabcbe0af99c722072] (1) Modified Article 185 is amended as follows.
 
 (2) In paragraph (3A), for “EC Regulation” (in both places) substitute “EU Regulation”.
 
@@ -866,9 +912,9 @@ Section 117
 
 ### Part 6 — Amendments to Schedule 6
 
-**66.**[^c-940c895dfc1ab89683b346cc9bf2fdd5] Schedule 6 to the 1995 Order is amended as follows.
+**66.**[^c-940c895dfc1ab89683b346cc9bf2fdd5][^c-c7d8ab354068515405e2c9d5daaf55bf] Schedule 6 to the 1995 Order is amended as follows.
 
-**67.**[^c-2758aaae9653df381ddd08e68dd0b112] (1) Modified Article 185 (set out in paragraph 3 of that Schedule) is amended as follows.
+**67.**[^c-2758aaae9653df381ddd08e68dd0b112][^c-3574c2b847f7bc2e38ec239fc1585ba5] (1) Modified Article 185 (set out in paragraph 3 of that Schedule) is amended as follows.
 
 (2) In paragraph (3A), for “EC Regulation” (in both places) substitute “EU Regulation”.
 
@@ -881,19 +927,21 @@ Section 117
 
 ### Part 7 — Amendments to Schedule 7
 
-**68.**[^c-33a6f51472eea39a8646024bcd20d13f] (1) This Part of this Schedule amends Schedule 7 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
+**68.**[^c-33a6f51472eea39a8646024bcd20d13f][^c-9eaf7a22f9a026c34c07bd638f94415f] (1) This Part of this Schedule amends Schedule 7 to the 1995 Order, which sets out certain modified provisions of the 1989 Order.
 
 (2) References in this Part to a numbered paragraph are to that paragraph of Schedule 7 to the 1995 Order, except where otherwise stated.
 
-**69.**[^c-7d72216fe8b50557769cb887845c654e] In paragraph 1(2)—
+**69.**[^c-7d72216fe8b50557769cb887845c654e][^c-5cd03178acae6f35dcc1bdeb0fe341eb] In paragraph 1(2)—
 
 - (a) before “257” insert “256A,”;
 - (b) for “265 to 274” substitute “265, 269, 271 to 274”;
 - (c) after “285,” insert “286A,”.
 
+**Not yet in force.**
+
 **70.**[^c-cc2c18d11fc53e33caceb2eab035e081] In modified Article 11(4)(a) (set out in paragraph 2), for “a meeting summoned by the trustee of that estate under Article 304 has been held” substitute “the trustee of that estate has vacated office under Article 271(6)”.
 
-**71.**[^c-9a17bd2e5e0229184e31af41abc0c930] For modified Article 239 (set out in paragraph 4) substitute—
+**71.**[^c-9a17bd2e5e0229184e31af41abc0c930][^c-6b496a81f536d3d7bd837ad00eb240e3] For modified Article 239 (set out in paragraph 4) substitute—
 
 > **239.** (1) A joint bankruptcy petition may be presented to the High Court by virtue of Article 11 of the Insolvent Partnerships Order (Northern Ireland) 1995 only if—
 >
@@ -912,6 +960,8 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **72.**[^c-34f6754f6bda3e048e037fa0f4c155a0] (1) Modified Article 265 (set out in paragraph 10) is amended as follows.
 
 (2) For paragraph (1) substitute—
@@ -924,7 +974,11 @@ Section 117
 
 (4) For the heading to paragraph 10 substitute “Article 265: Appointment of trustees: general provision”.
 
+**Not yet in force.**
+
 **73.**[^c-1e8e539e76300465813c97494dba98df] Omit paragraphs 11 and 12 (which set out modified Articles 266 and 268).
+
+**Not yet in force.**
 
 **74.**[^c-6d9f9407d1356b33c6202651652c4d1d] (1) Modified Article 269 (set out in paragraph 13) is amended as follows.
 
@@ -936,7 +990,11 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **75.**[^c-cc852fc5b80b5229ff02eae1774aa37c] Omit paragraph 14 (which sets out modified Article 270).
+
+**Not yet in force.**
 
 **76.**[^c-f4bcfec640775834e46523f072f9fda3] (1) Modified Article 271 (set out in paragraph 15) is amended as follows.
 
@@ -961,6 +1019,8 @@ Section 117
 > (6) A trustee who, under Article 304, has produced an account of the winding up of a partnership business and administration of the partnership property, or an account of the administration of a member’s estate, vacates office in relation to the partnership, or that member’s estate, immediately upon complying with the requirements of Article 304(3) in relation to the partnership or (as the case may be) the estate.
 
 .
+
+**Not yet in force.**
 
 **77.**[^c-d04169955a67bcbda66bd5a9ff5f8582] (1) Modified Article 272 (set out in paragraph 16) is amended as follows.
 
@@ -988,7 +1048,11 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **78.**[^c-ccd0edbf97f0b3b0ec9831f70545e75d] In modified Article 273(5) (set out in paragraph 17), for “holding of a final meeting summoned under Article 304” substitute “vacation of office by the trustee under Article 271(6)”.
+
+**Not yet in force.**
 
 **79.**[^c-290fe60d152cddce2a966aae0c958126] (1) Modified Article 274 (set out in paragraph 18) is amended as follows.
 
@@ -999,15 +1063,19 @@ Section 117
 - (a) omit “A combined general meeting of”;
 - (b) for “an appointment made by that meeting” substitute “the appointment”.
 
+**Not yet in force.**
+
 **80.**[^c-ac01ad44ac9481cad6b951258e09c6ab] In modified Article 274A(3) (set out in paragraph 18), omit “266(8) or”.
 
-**81.**[^c-3b48a44523b11a65453f59094264bedb] In modified Article 300A(6) (set out in paragraph 21), omit “postponed”.
+**81.**[^c-3b48a44523b11a65453f59094264bedb][^c-79d613102a48fad0f48c5c7ad1ab0491] In modified Article 300A(6) (set out in paragraph 21), omit “postponed”.
 
-**82.**[^c-732fd148a622066d9c3ae96db5cb1af8] (1) Modified Article 300C (set out in paragraph 21) is amended as follows.
+**82.**[^c-732fd148a622066d9c3ae96db5cb1af8][^c-a5a66232d4b09e4074513f1d60d259a2] (1) Modified Article 300C (set out in paragraph 21) is amended as follows.
 
 (2) In paragraph (3), omit “or (as the case may be) in accordance with the Rules”.
 
 (3) In paragraph (8), for “the Insolvency Regulations (Northern Ireland) 1991 or the Insolvency (Fees) Order (Northern Ireland) 1991” substitute “the Insolvency Regulations (Northern Ireland) 1996 or the Insolvency (Fees) Order (Northern Ireland) 2006”.
+
+**Not yet in force.**
 
 **83.**[^c-601d0d3b8dc8b02a56c92c89b228b4a4] For paragraph 22 substitute—
 
@@ -1042,9 +1110,9 @@ Section 117
 
 ### Part 8 — Amendments to Schedule 8
 
-**84.**[^c-8b0e891e05eadbc44c28e438fb35a93f] This Part of this Schedule amends Schedule 8 to the 1995 Order, which sets out modified provisions of the Company Directors Disqualification (Northern Ireland) Order 2002 that apply for the purposes of Article 16 of the 1995 Order.
+**84.**[^c-8b0e891e05eadbc44c28e438fb35a93f][^c-73ea40bfa15575e62beb4c0cc0c22f59] This Part of this Schedule amends Schedule 8 to the 1995 Order, which sets out modified provisions of the Company Directors Disqualification (Northern Ireland) Order 2002 that apply for the purposes of Article 16 of the 1995 Order.
 
-**85.**[^c-a7830eaccdb6572b48d528581f92ca54] For modified Article 9 substitute—
+**85.**[^c-a7830eaccdb6572b48d528581f92ca54][^c-db8adbc9c8a1112dc70e7377e75fea7d] For modified Article 9 substitute—
 
 > **Disqualification for unfitness**
 >
@@ -1112,6 +1180,8 @@ Section 117
 
 .
 
+**Not yet in force.**
+
 **86.**[^c-69ca24778a2dcb63d6214ef1445293df] For modified Article 10 substitute—
 
 > **10. Disqualification orders under Article 9: applications and acceptance of undertakings**
@@ -1146,7 +1216,7 @@ Section 117
 
 .
 
-**87.**[^c-95d072d523b2245346f7e32c079e2fdd] After modified Article 10 (substituted by paragraph 86 above) insert—
+**87.**[^c-95d072d523b2245346f7e32c079e2fdd][^c-f7008f3274d635f614d2d3825fede486] After modified Article 10 (substituted by paragraph 86 above) insert—
 
 > **10A. Office-holder’s report on conduct of officers of the partnership**
 >
@@ -1187,9 +1257,9 @@ Section 117
 
 .
 
-**88.**[^c-522d78e860bd3f2a0a507a3a99451610] Omit modified Article 11.
+**88.**[^c-522d78e860bd3f2a0a507a3a99451610][^c-757cf67cfae662f49a9dd0abab302a7e] Omit modified Article 11.
 
-**89.**[^c-d3a9aea8f0e63a37f26d4a45ecaade06] After modified Article 10A (substituted by paragraph 87 above) insert—
+**89.**[^c-d3a9aea8f0e63a37f26d4a45ecaade06][^c-afee09db9773e6f02f78d763420a0aa6] After modified Article 10A (substituted by paragraph 87 above) insert—
 
 > **Persons instructing unfit officers**
 >
@@ -1263,9 +1333,9 @@ Section 117
 
 .
 
-**90.**[^c-11c158d8a905abf5d9c71eb7c578b8e4] Omit modified Article 13.
+**90.**[^c-11c158d8a905abf5d9c71eb7c578b8e4][^c-fd9ab6de991e2f3f1df3862c9f334ecb] Omit modified Article 13.
 
-**91.**[^c-c82bcc96316b12433d682df807dbd305] After modified Article 12 (inserted by paragraph 89 above) insert—
+**91.**[^c-c82bcc96316b12433d682df807dbd305][^c-6ef17321b3f174b4942b3b8a6e5937c7] After modified Article 12 (inserted by paragraph 89 above) insert—
 
 > **14. Participation in wrongful trading**
 >
@@ -1293,7 +1363,7 @@ Section 117
 
 .
 
-**92.**[^c-89897a56f6b6134473da1f70da71895f] After modified Article 19 insert—
+**92.**[^c-89897a56f6b6134473da1f70da71895f][^c-6c60ba1f0670d8aea3314b4fb844c720] After modified Article 19 insert—
 
 > **Compensation orders and undertakings**
 >
@@ -1358,7 +1428,7 @@ Section 117
 
 .
 
-**93.**[^c-64f9eaf556fa37e634f72a154b110183] After modified Article 21 insert—
+**93.**[^c-64f9eaf556fa37e634f72a154b110183][^c-8ba3c3269a8adedc3c2d55913af86be2] After modified Article 21 insert—
 
 > **22. Register of disqualification orders and undertakings**
 >
@@ -1415,7 +1485,7 @@ Section 117
 
 .
 
-**94.**[^c-235909c4fa25c6cc5ce90ff645af1718] For modified Schedule 1 substitute—
+**94.**[^c-235909c4fa25c6cc5ce90ff645af1718][^c-cd81befbd674d646f384883253967790] For modified Schedule 1 substitute—
 
 > **Schedule 1 — Determining Unfitness etc: Matters To Be Taken Into Account**
 >
@@ -1445,7 +1515,7 @@ Section 117
 
 ### Part 9 — Amendment to Schedule 10
 
-**95.**[^c-7725ae5c0dedadc0a38ca47605404774] (1) Schedule 10 to the 1995 Order (subordinate legislation applied by Article 18 to that Order) is amended as follows.
+**95.**[^c-7725ae5c0dedadc0a38ca47605404774][^c-cbe8714c211ddd38b3078f40a62ed3c0] (1) Schedule 10 to the 1995 Order (subordinate legislation applied by Article 18 to that Order) is amended as follows.
 
 (2) After the entry referring to the Insolvency (Monetary Limits) Order (Northern Ireland) 1991 insert—
 
@@ -1457,9 +1527,17 @@ Section 117
 
 [^c-83564fdc2a4ee4ddae4475de1d504772]: Commencement: Sch. 4 para. 1 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-8fc0816c7964e803ff7b510cee1ef711]: Commencement: [Sch. 4 para. 1](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/1) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(i)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/i)
+
+[^c-28357423e02714ecfe52650316b7aa5d]: Commencement: [Sch. 4 para. 1](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/1) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(i)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/i) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-d46315b181feb8a37af657b9c416cb96]: Commencement: Sch. 4 para. 2 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-2a514b475f6481edb1a54544770699eb]: Commencement: [Sch. 4 para. 2](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/2) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(ii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/ii)
+
 [^c-f24326473e6db73dbc2c7e3a139f9c82]: Commencement: Sch. 4 para. 3 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-8888fdacafefc10e0e0b027558d797f3]: Commencement: [Sch. 4 para. 3](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/3) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(iii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/iii)
 
 [^c-aa56546046e2c94f3cc9306f0cd36176]: Commencement: Sch. 4 para. 4 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
@@ -1467,47 +1545,87 @@ Section 117
 
 [^c-dc2c7072894a55fefb6fba72ac8c27e2]: Commencement: Sch. 4 para. 6 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-f08767309b1b3884f5233d859f5ac433]: Commencement: [Sch. 4 para. 6](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/6) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(ii)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/ii) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-71ef0634b9f6463f2f74b484411d478a]: Commencement: Sch. 4 para. 7 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-c6b2ff6252a3ef2848611d5c1871b5e5]: Commencement: [Sch. 4 para. 7(1)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/7/1)[(2)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/7/2) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(iii)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/iii)[(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/iv) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
+[^c-09936609d3284e61f87daeb816bc4ddf]: Commencement: [Sch. 4 para. 7(1)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/7/1) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/iv)
+
+[^c-d56abf824c512cbc25d3856f1227e340]: Commencement: [Sch. 4 para. 7(4)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/7/4)[(5)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/7/5) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/v)
 
 [^c-89eed9d7ce4d72c7c1e8579baf344711]: Commencement: Sch. 4 para. 8 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-a4f35da2c83a88cd505c4bd14170d94f]: Commencement: [Sch. 4 para. 8(3)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/8/3)[(4)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/8/4) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/v) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-92a6b226c8edcafb4c9b143cbe10c453]: Commencement: Sch. 4 para. 9 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-f9278caa227fe1915d02154f2f7c677d]: Commencement: [Sch. 4 para. 9(4)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/9/4) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(vi)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/vi) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
 
 [^c-fc05e3b642c8a6df747c74ffc446e8e7]: Commencement: Sch. 4 para. 10 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-0d4b6db0e579a6430d817e285d182ae1]: Commencement: Sch. 4 para. 11 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-c8789346faaaa00f5f2982bc80bc68d4]: Commencement: [Sch. 4 para. 11](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/11) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(vi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/vi)
+
+[^c-fd6c055b2684d2e64bb25f19cc18a18b]: Commencement: [Sch. 4 para. 11](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/11) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(vii)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/vii) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-9279d0b74531ca9d6844b89df4203a8d]: Commencement: Sch. 4 para. 12 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-720b8fe191de3a678b9a996e4120f003]: Commencement: [Sch. 4 para. 12](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/12) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(vii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/vii)
 
 [^c-4199b8255645b6179c68496ab811f47e]: Commencement: Sch. 4 para. 13 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-a05ea371dc31d3b48933d69146988600]: Commencement: Sch. 4 para. 14 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-02a0c328c2288b54a17946ca5fd09982]: Commencement: [Sch. 4 para. 14](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/14) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
+
 [^c-b730973e8a286bb5b1b94d5c6bd83771]: Commencement: Sch. 4 para. 15 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-95d903d2335d50dc3e57376d2919cf88]: Commencement: [Sch. 4 para. 15](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/15) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
 
 [^c-8527565b76e71635fac2d799e5c373e4]: Commencement: Sch. 4 para. 16 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-9d6a4d74e0a571592f5cf02fbf57a503]: Commencement: [Sch. 4 para. 16](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/16) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
+
 [^c-a3e9bba0fea81b48744dc6d6b9c01d64]: Commencement: Sch. 4 para. 17 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-1add6268825f151670137c14497fe2ea]: Commencement: [Sch. 4 para. 17](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/17) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
 
 [^c-e4bf172fbb80f4c91b2fa8fa78a665c8]: Commencement: Sch. 4 para. 18 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-78ed577ca8c5cb2c0bb32644d1fcf285]: Commencement: [Sch. 4 para. 18](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/18) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
+
 [^c-898ba7d2f8d35a121f234e4c5a14139b]: Commencement: Sch. 4 para. 19 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-42579281a2114dbbed6af66d16cab73e]: Commencement: [Sch. 4 para. 19](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/19) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(viii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/viii)
 
 [^c-4b1ccf9ad61ab607b49ed79250cd7bb7]: Commencement: Sch. 4 para. 20 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-eb7f6041cf9f7391ec1c2329f7da7f72]: Commencement: Sch. 4 para. 21 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-cb7abc852c5fc27da9f6510d51bd9259]: Commencement: [Sch. 4 para. 21(1)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/21/1)[(3)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/21/3) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(viii)(xi)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2) (as substituted by [S.R. 2026/194](https://www.legislation.gov.uk/nisr/2026/194), [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-a54595a01ecdfeb13a4ef8216e9f0e05]: Commencement: Sch. 4 para. 22 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-19392ffaf4c87e6d882c6bc6dd6ed92e]: Commencement: Sch. 4 para. 23 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-f0918eb512aece447a4cbd6cc9d4d030]: Commencement: [Sch. 4 para. 23(1)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/23/1) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(ix)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/ix)
+
+[^c-94640b4aff0a56f912352700ae6c7c9d]: Commencement: [Sch. 4 para. 23(2)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/23/2) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(x)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/x)
 
 [^c-c0e036e4c761df3b57aa58d78379bcf1]: Commencement: Sch. 4 para. 24 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-800198725d7dbf2529fa9934f90f725c]: Commencement: Sch. 4 para. 25 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-d2d184b5bf48daa3048f16831c7f20af]: Commencement: [Sch. 4 para. 25](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/25) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xi)
+
 [^c-0a23750ed601347248c4cb561d2d565a]: Commencement: Sch. 4 para. 26 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-6a6bb2079448d3abded918774b67f1f6]: Commencement: Sch. 4 para. 27 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-dd6fccacf5abb2e29455d541c5e774ea]: Commencement: [Sch. 4 para. 27](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/27) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xii)
 
 [^c-8762fff2a363c308abdedda555e27f69]: Commencement: Sch. 4 para. 28 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
@@ -1517,29 +1635,57 @@ Section 117
 
 [^c-7c18cc4265f0fb4530868b02bfad9249]: Commencement: Sch. 4 para. 31 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-1cb4560e37d763d4edb890e8c71ab15e]: Commencement: [Sch. 4 para. 31](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/31) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xiii)
+
 [^c-b58cb584980490b97b80447073469a85]: Commencement: Sch. 4 para. 32 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-d249380427ede9279e56602f2a9b0a88]: Commencement: [Sch. 4 para. 32](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/32) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(x)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/x) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
+[^c-ff710be7717fbdb241d4a78f949dbcc1]: Commencement: [Sch. 4 para. 32](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/32) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xiv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xiv)
 
 [^c-0b1c396a7ae7bef90c1bc438c82dca90]: Commencement: Sch. 4 para. 33 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-50209dc514122320c86e8c738c334181]: Commencement: Sch. 4 para. 34 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-2f418c77b8f619d3bf1a84e4681f7e3d]: Commencement: [Sch. 4 para. 34](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/34) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xv)
+
 [^c-f2421644e8a75a81a188c88036f4930b]: Commencement: Sch. 4 para. 35 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-45f7d66e089561733b822d71ba5dcdea]: Commencement: [Sch. 4 para. 35](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/35) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(xi)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/xi) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
+[^c-913fb5f3cbbe998d653b7f197b5f2769]: Commencement: [Sch. 4 para. 35](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/35) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xvi)
 
 [^c-20a6c8e6ffad66604a5ae5f41a998341]: Commencement: Sch. 4 para. 36 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-c072e914024c277aba012611a595d349]: Commencement: [Sch. 4 para. 36](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/36) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xvii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xvii)
+
 [^c-05669796ff4cce4e947484e3d0d2973d]: Commencement: Sch. 4 para. 37 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-00caf16e8e77255b4172110bc2cff2d1]: Commencement: [Sch. 4 para. 37](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/37) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(xii)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/xii) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
+[^c-4927caec578c85ec6098099df823dbb0]: Commencement: [Sch. 4 para. 37](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/37) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xviii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xviii)
 
 [^c-5e1106ef5e0b3e9280068d1e83c06b69]: Commencement: Sch. 4 para. 38 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-e8f53beb2f8841575798c2998054d57c]: Commencement: [Sch. 4 para. 38(1)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/38/1)[(2)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/38/2) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xix)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xix) (as amended by S.R. 2026/194, [arts. 2(2)](https://www.legislation.gov.uk/nisr/2026/194/article/2/2), [3](https://www.legislation.gov.uk/nisr/2026/194/article/3))
+
 [^c-ccfb73bf5e54a00ddebde939ef35d481]: Commencement: Sch. 4 para. 39 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-10b7fed4a7f2d1524153c62462ae8f9a]: Commencement: [Sch. 4 para. 39](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/39) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xx)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xx)
 
 [^c-b38610a89b17189604f9bfd40cf99d6b]: Commencement: Sch. 4 para. 40 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-f67c76c63ac80dec5602dcbafd1987e3]: Commencement: Sch. 4 para. 41 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-94b8110d1a14170d29679e29f21d6f51]: Commencement: [Sch. 4 para. 41](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/41) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxi) (with [art. 5(5)](https://www.legislation.gov.uk/nisr/2026/180/article/5/5))
+
 [^c-8b1988b8ae47ab423c17fb2f86c15c0e]: Commencement: Sch. 4 para. 42 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-8209834cde3f7ef054c1e74cdc9d86c8]: Commencement: [Sch. 4 para. 42](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/42) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxii)
+
 [^c-3084c925c27ddd89e4a1025f8f5ab4cd]: Commencement: Sch. 4 para. 43 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-a77c33521af794f59177a153441d3f85]: Commencement: [Sch. 4 para. 43](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/43) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(xiii)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/xiii) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
 
 [^c-d29c483c122bd6f4092ed0d909e020ef]: Commencement: Sch. 4 para. 44 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
@@ -1553,11 +1699,15 @@ Section 117
 
 [^c-9d0299b5cb9d1d502320487d589590d6]: Commencement: Sch. 4 para. 49 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-904220320f6ecb3b0c340c6edb04cd0c]: Commencement: [Sch. 4 para. 49](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/49) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(xiv)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/xiv) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
+
 [^c-d8c887b71e40ea34c23d61a647e7a757]: Commencement: Sch. 4 para. 50 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-22946c17cd8d9a9b89943bb7b670a32c]: Commencement: Sch. 4 para. 51 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-5b7afb063c5e3c2e164f9222c62fa6ec]: Commencement: Sch. 4 para. 52 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-36fe9abbc08599d6fc0d5d742d4173a2]: Commencement: [Sch. 4 para. 52](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/52) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxiii)
 
 [^c-70c7cb59df2085294e3a26e57d760ebe]: Commencement: Sch. 4 para. 53 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
@@ -1567,35 +1717,63 @@ Section 117
 
 [^c-69ccb07de15a3915c603c0204378d989]: Commencement: Sch. 4 para. 56 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-011c350517c40069f1f392b83df52d51]: Commencement: [Sch. 4 para. 56](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/56) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxiv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxiv)
+
 [^c-c53b7ce03858db949d847156213214e7]: Commencement: Sch. 4 para. 57 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-a6126a9b536338af332a2f97a05a30a1]: Commencement: [Sch. 4 para. 57](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/57) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxiv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxiv)
+
 [^c-13fe153b027ceff71f1b0cc17aef78ba]: Commencement: Sch. 4 para. 58 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-3bb332625e96c108235fd3fecbc8d15f]: Commencement: [Sch. 4 para. 58](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/58) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxiv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxiv)
 
 [^c-2c3621cf88d709175dc006d1bc6b0dcd]: Commencement: Sch. 4 para. 59 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-0a430bf78cb6ee5993badee16cd830b1]: Commencement: Sch. 4 para. 60 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-52d50070c3cf7af106d492c7663398eb]: Commencement: [Sch. 4 para. 60](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/60) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxv)
+
 [^c-f5270afae3451a63ea0e0641d8ab7962]: Commencement: Sch. 4 para. 61 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-73660628dc06eeae4fc6046b9ea1d9da]: Commencement: [Sch. 4 para. 61](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/61) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(z7)(xv)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/z7/xv) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))
 
 [^c-f80776fa5801284a3168dcc9ac9be393]: Commencement: Sch. 4 para. 62 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-f78fbe61c70a02adc2ff4ee13e626bc2]: Commencement: [Sch. 4 para. 62](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/62) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
+
 [^c-74425d889af9eb1daf43ed76d4409dd6]: Commencement: Sch. 4 para. 63 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-a3851c80455e38c7ccd47d52008e8d95]: Commencement: [Sch. 4 para. 63](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/63) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
 
 [^c-65d5f9135fdcdb345886b84a4fe3dc11]: Commencement: Sch. 4 para. 64 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-83001c5cca9eb0d8dee6da2cf99466e5]: Commencement: [Sch. 4 para. 64](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/64) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
+
 [^c-e4ed4871bc166a4f7afc11af494f6166]: Commencement: Sch. 4 para. 65 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-47634ec3802415aabcbe0af99c722072]: Commencement: [Sch. 4 para. 65](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/65) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
 
 [^c-940c895dfc1ab89683b346cc9bf2fdd5]: Commencement: Sch. 4 para. 66 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-c7d8ab354068515405e2c9d5daaf55bf]: Commencement: [Sch. 4 para. 66](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/66) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
+
 [^c-2758aaae9653df381ddd08e68dd0b112]: Commencement: Sch. 4 para. 67 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-3574c2b847f7bc2e38ec239fc1585ba5]: Commencement: [Sch. 4 para. 67](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/67) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvi)
 
 [^c-33a6f51472eea39a8646024bcd20d13f]: Commencement: Sch. 4 para. 68 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-9eaf7a22f9a026c34c07bd638f94415f]: Commencement: [Sch. 4 para. 68](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/68) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxvii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxvii)
+
 [^c-7d72216fe8b50557769cb887845c654e]: Commencement: Sch. 4 para. 69 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-5cd03178acae6f35dcc1bdeb0fe341eb]: Commencement: [Sch. 4 para. 69](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/69) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxviii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxviii)
 
 [^c-cc2c18d11fc53e33caceb2eab035e081]: Commencement: Sch. 4 para. 70 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-9a17bd2e5e0229184e31af41abc0c930]: Commencement: Sch. 4 para. 71 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-6b496a81f536d3d7bd837ad00eb240e3]: Commencement: [Sch. 4 para. 71](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/71) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxix)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxix)
 
 [^c-34f6754f6bda3e048e037fa0f4c155a0]: Commencement: Sch. 4 para. 72 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
@@ -1617,30 +1795,56 @@ Section 117
 
 [^c-3b48a44523b11a65453f59094264bedb]: Commencement: Sch. 4 para. 81 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-79d613102a48fad0f48c5c7ad1ab0491]: Commencement: [Sch. 4 para. 81](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/81) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxx)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxx)
+
 [^c-732fd148a622066d9c3ae96db5cb1af8]: Commencement: Sch. 4 para. 82 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-a5a66232d4b09e4074513f1d60d259a2]: Commencement: [Sch. 4 para. 82](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/82) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxx)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxx)
 
 [^c-601d0d3b8dc8b02a56c92c89b228b4a4]: Commencement: Sch. 4 para. 83 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-8b0e891e05eadbc44c28e438fb35a93f]: Commencement: Sch. 4 para. 84 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-73ea40bfa15575e62beb4c0cc0c22f59]: Commencement: [Sch. 4 para. 84](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/84) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxi)
+
 [^c-a7830eaccdb6572b48d528581f92ca54]: Commencement: Sch. 4 para. 85 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-db8adbc9c8a1112dc70e7377e75fea7d]: Commencement: [Sch. 4 para. 85](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/85) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxii) (with [art. 5(6)](https://www.legislation.gov.uk/nisr/2026/180/article/5/6))
 
 [^c-69ca24778a2dcb63d6214ef1445293df]: Commencement: Sch. 4 para. 86 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
 [^c-95d072d523b2245346f7e32c079e2fdd]: Commencement: Sch. 4 para. 87 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-f7008f3274d635f614d2d3825fede486]: Commencement: [Sch. 4 para. 87](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/87) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(8)](https://www.legislation.gov.uk/nisr/2026/180/article/5/8)) (as amended by S.R. 2026/194, [arts. 2(4)(c)](https://www.legislation.gov.uk/nisr/2026/194/article/2/4/c), [3](https://www.legislation.gov.uk/nisr/2026/194/article/3))
+
 [^c-522d78e860bd3f2a0a507a3a99451610]: Commencement: Sch. 4 para. 88 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-757cf67cfae662f49a9dd0abab302a7e]: Commencement: [Sch. 4 para. 88](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/88) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii)
 
 [^c-d3a9aea8f0e63a37f26d4a45ecaade06]: Commencement: Sch. 4 para. 89 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-afee09db9773e6f02f78d763420a0aa6]: Commencement: [Sch. 4 para. 89](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/89) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(9)](https://www.legislation.gov.uk/nisr/2026/180/article/5/9))
+
 [^c-11c158d8a905abf5d9c71eb7c578b8e4]: Commencement: Sch. 4 para. 90 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-fd9ab6de991e2f3f1df3862c9f334ecb]: Commencement: [Sch. 4 para. 90](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/90) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(10)](https://www.legislation.gov.uk/nisr/2026/180/article/5/10))
 
 [^c-c82bcc96316b12433d682df807dbd305]: Commencement: Sch. 4 para. 91 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-6ef17321b3f174b4942b3b8a6e5937c7]: Commencement: [Sch. 4 para. 91](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/91) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(11)](https://www.legislation.gov.uk/nisr/2026/180/article/5/11))
+
 [^c-89897a56f6b6134473da1f70da71895f]: Commencement: Sch. 4 para. 92 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-6c60ba1f0670d8aea3314b4fb844c720]: Commencement: [Sch. 4 para. 92](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/92) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(12)](https://www.legislation.gov.uk/nisr/2026/180/article/5/12))
 
 [^c-64f9eaf556fa37e634f72a154b110183]: Commencement: Sch. 4 para. 93 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-8ba3c3269a8adedc3c2d55913af86be2]: Commencement: [Sch. 4 para. 93](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/93) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii)
+
 [^c-235909c4fa25c6cc5ce90ff645af1718]: Commencement: Sch. 4 para. 94 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
 
+[^c-cd81befbd674d646f384883253967790]: Commencement: [Sch. 4 para. 94](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/94) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii) (with [art. 5(13)](https://www.legislation.gov.uk/nisr/2026/180/article/5/13))
+
 [^c-7725ae5c0dedadc0a38ca47605404774]: Commencement: Sch. 4 para. 95 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-cbe8714c211ddd38b3078f40a62ed3c0]: Commencement: [Sch. 4 para. 95](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/95) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxiii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxiii)

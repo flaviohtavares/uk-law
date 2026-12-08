@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 9
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '9'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 9
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 9. Ability for creditors to opt not to receive certain notices: company insolvency[^c-2144279510b97953182e221922c866c8]
+## 9. Ability for creditors to opt not to receive certain notices: company insolvency[^c-2144279510b97953182e221922c866c8][^c-7ef14383f83f2bfdab2f4c8436c9d0c0]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) After Article 208ZI (inserted by section 101(1) below) insert—
 
@@ -73,3 +71,5 @@ summary: ''
 ## Annotations
 
 [^c-2144279510b97953182e221922c866c8]: Commencement: S. 9 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-7ef14383f83f2bfdab2f4c8436c9d0c0]: Commencement: [S. 9](https://www.legislation.gov.uk/nia/2026/6/section/9) in operation at 16.10.2026 for specified purposes by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 4(1)](https://www.legislation.gov.uk/nisr/2026/180/article/4/1)[(2)(c)](https://www.legislation.gov.uk/nisr/2026/180/article/4/2/c) (as substituted by S.R. 2026/194, [art. 3](https://www.legislation.gov.uk/nisr/2026/194/article/3), [Sch.](https://www.legislation.gov.uk/nisr/2026/194/schedule))

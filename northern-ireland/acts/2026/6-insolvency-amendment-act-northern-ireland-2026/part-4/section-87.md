@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 87
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '87'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/87
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 87
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 87. Provision that may be included in individual insolvency rules[^c-a933229ae610300811d9a0bcc2a22c0f]
+## 87. Provision that may be included in individual insolvency rules[^c-a933229ae610300811d9a0bcc2a22c0f][^c-d179455c8bea69473a117a2b25d48943]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) Schedule 6 (provision that may be included in individual insolvency rules) is amended as follows.
 
@@ -38,3 +36,5 @@ summary: ''
 ## Annotations
 
 [^c-a933229ae610300811d9a0bcc2a22c0f]: Commencement: S. 87 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-d179455c8bea69473a117a2b25d48943]: Commencement: [S. 87](https://www.legislation.gov.uk/nia/2026/6/section/87) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(i)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/i)

@@ -2,8 +2,8 @@
 title: Insolvency (Amendment) Act (Northern Ireland) 2026, section 2
 act: Insolvency (Amendment) Act (Northern Ireland) 2026
 section: '2'
-status: not-yet-in-force
-text_date: '2026-06-25'
+status: revised-with-pending-changes
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/6/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Insolvency (Amendment) Act (Northern Ireland) 2026, section 2
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (11).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nia/2026/6
 >
 > Extent: Northern Ireland.
 
-## 2. Power for administrator to bring claim for fraudulent or wrongful trading[^c-116c6e06508befd87afffe091441ebcc]
+## 2. Power for administrator to bring claim for fraudulent or wrongful trading[^c-116c6e06508befd87afffe091441ebcc][^c-9271c52396949045e19bdc51452637ce]
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 (1) In Part 7 of the 1989 Order, after Article 208 insert—
 
@@ -87,3 +85,5 @@ summary: ''
 ## Annotations
 
 [^c-116c6e06508befd87afffe091441ebcc]: Commencement: S. 2 not in operation at Royal Assent, see [s. 120(02)](https://www.legislation.gov.uk/nia/2026/6/section/120/02)
+
+[^c-9271c52396949045e19bdc51452637ce]: Commencement: [S. 2](https://www.legislation.gov.uk/nia/2026/6/section/2) in operation at 16.10.2026 by [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(b)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/b) (with [art. 5(1)](https://www.legislation.gov.uk/nisr/2026/180/article/5/1))

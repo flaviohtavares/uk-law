@@ -3,16 +3,16 @@ title: The Local Government Pensions Etc. (Councillors and VisitScotland) (Scotl
 id: ssi/2007/71
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-12'
-text_date: null
-extent: null
+text_date: '2007-02-12'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/71
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/71/pdfs/ssien_20070071_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/71/pdfs/ssi_20070071_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/71/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/71/data.pdf
+pending_changes: 13
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Local Government Pensions Etc. (Councillors and VisitScotland) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (13).** Text as at 2007-02-12. See https://www.legislation.gov.uk/changes/affected/ssi/2007/71
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 71
 
@@ -42,7 +48,7 @@ The Scottish Ministers, in exercise of the powers conferred by sections 7 and 24
 
 ## PART 1 — General
 
-### 1. Citation, commencement and extent
+### 1. Citation, commencement and extent[^c-adb80a00958d13574353cfe1f10d5cb4]
 
 (1) These Regulations may be cited as the Local Government Pensions Etc. (Councillors and VisitScotland) (Scotland) Amendment Regulations 2007.
 
@@ -50,13 +56,13 @@ The Scottish Ministers, in exercise of the powers conferred by sections 7 and 24
 
 (3) These Regulations shall come into force for the purposes of regulations 10 and 11 on 1st April 2007 and for all other purposes on 2nd May 2007.
 
-### 2. Amendment of the Local Government Pension Scheme (Scotland) Regulations 1998
+### 2. Amendment of the Local Government Pension Scheme (Scotland) Regulations 1998[^c-4b0aa0cf24e4d1c869cda3cc0c5e712b]
 
 The Local Government Pension Scheme (Scotland) Regulations 1998[^f00002] are amended in accordance with regulations 3 to 8, 10 and 11 of these Regulations.
 
 ## PART 2 — Councillors' pensions
 
-### 3. Re-employed and rejoining deferred members
+### 3. Re-employed and rejoining deferred members[^c-f607962432ab0c1ef0bb4f56778bf1db]
 
 In regulation 31 (re-employed and rejoining deferred members)–
 
@@ -67,7 +73,7 @@ In regulation 31 (re-employed and rejoining deferred members)–
 
   .
 
-### 4. Eligibility: members of local authorities
+### 4. Eligibility: members of local authorities[^c-80b8edceaa514e02f5148e110b059638]
 
 In regulation 129 (further cases of eligibility: non-employees)–
 
@@ -84,7 +90,7 @@ In regulation 129 (further cases of eligibility: non-employees)–
 
   .
 
-### 5. Modifications for councillor members
+### 5. Modifications for councillor members[^c-520dfb22bc6f1aff49a4bdfd04e7a65e]
 
 After regulation 133 (transfers under the Local Government etc. (Scotland) Act 1994 etc: early leavers), insert the following–
 
@@ -94,9 +100,9 @@ After regulation 133 (transfers under the Local Government etc. (Scotland) Act 1
 
 .
 
-**6.** After Schedule 6 (former contributors) insert as Schedule 7 the schedule set out in the Schedule to these Regulations.
+**6.**[^c-0f8971b200513e3c58461141a2e1776b] After Schedule 6 (former contributors) insert as Schedule 7 the schedule set out in the Schedule to these Regulations.
 
-### 7. Interpretation
+### 7. Interpretation[^c-02266cc2683046fa2b6ac6761e5f5114]
 
 In Schedule 1 (interpretation)–
 
@@ -123,7 +129,7 @@ In Schedule 1 (interpretation)–
 
   .
 
-### 8. Excluded Membership
+### 8. Excluded Membership[^c-d3d18e21916b811d90dd6747f86ef5bb]
 
 In Schedule 3 (excluded membership)–
 
@@ -143,7 +149,7 @@ In Schedule 3 (excluded membership)–
 
   .
 
-### 9. Exclusion of councillors from the Local Government (Discretionary Payments and Injury Benefits) (Scotland) Regulations 1998
+### 9. Exclusion of councillors from the Local Government (Discretionary Payments and Injury Benefits) (Scotland) Regulations 1998[^c-555c7bd47cdd1627ae1b871edc7f2c43]
 
 After regulation 3 (general exclusion – teachers) of the Local Government (Discretionary Payments and Injury Benefits) (Scotland) Regulations 1998[^f00005] insert–
 
@@ -163,7 +169,7 @@ After regulation 3 (general exclusion – teachers) of the Local Government (Dis
 
 ## PART 3 — Scheme employers: VisitScotland
 
-### 10. Scheme Employers: VisitScotland
+### 10. Scheme Employers: VisitScotland[^c-8f610cb6525aef91a2bb811eaef7dec2]
 
 For paragraph 10 of Schedule 2 (Scheme employers) substitute–
 
@@ -171,7 +177,7 @@ For paragraph 10 of Schedule 2 (Scheme employers) substitute–
 
 .
 
-**11.** As new entries at the end of the Table in Part II of Schedule 5 (appropriate funds), insert–
+**11.**[^c-886ce07fbdf290a0dc93c4c6dc175708] As new entries at the end of the Table in Part II of Schedule 5 (appropriate funds), insert–
 
 > |  |  |
 > | --- | --- |
@@ -200,7 +206,7 @@ Edinburgh
 
 12th February 2007
 
-## SCHEDULE — NEW SCHEDULE 7 TO THE LOCAL GOVERNMENT PENSION SCHEME (SCOTLAND) REGULATIONS 1998
+## SCHEDULE — NEW SCHEDULE 7 TO THE LOCAL GOVERNMENT PENSION SCHEME (SCOTLAND) REGULATIONS 1998[^c-5ac8cded547e7e2df5fa3e44b1853544]
 
 Regulation 6
 
@@ -497,20 +503,44 @@ Part 3 of these Regulations amends the principal Regulations to add VisitScotlan
 
 [^f00001]: Footnote: [1972 c. 11](https://www.legislation.gov.uk/ukpga/1972/11). The functions of the Secretary of State exercised in the making of these Regulations were transferred to the Scottish Ministers as regards Scotland by virtue of the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 1999, article 2 and Schedule 1 (S.I. [1999/1750](https://www.legislation.gov.uk/uksi/1999/1750)).
 
+[^c-adb80a00958d13574353cfe1f10d5cb4]: Commencement: Reg. 1 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-4b0aa0cf24e4d1c869cda3cc0c5e712b]: Commencement: Reg. 2 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
 [^f00002]: Footnote: S.I. [1998/366](https://www.legislation.gov.uk/uksi/1998/366); the relevant amending instruments are [S.S.I. 2000/199](https://www.legislation.gov.uk/ssi/2000/199), [2001/23](https://www.legislation.gov.uk/ssi/2001/23), [2002/311](https://www.legislation.gov.uk/ssi/2002/311), [2005/293](https://www.legislation.gov.uk/ssi/2005/293), [315](https://www.legislation.gov.uk/ssi/2005/315) and [554](https://www.legislation.gov.uk/ssi/2005/554), [2006/123](https://www.legislation.gov.uk/ssi/2006/123), [468](https://www.legislation.gov.uk/ssi/2006/468) and [514](https://www.legislation.gov.uk/ssi/2006/514).
+
+[^c-f607962432ab0c1ef0bb4f56778bf1db]: Commencement: Reg. 3 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-80b8edceaa514e02f5148e110b059638]: Commencement: Reg. 4 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-520dfb22bc6f1aff49a4bdfd04e7a65e]: Commencement: Reg. 5 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-0f8971b200513e3c58461141a2e1776b]: Commencement: Reg. 6 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-02266cc2683046fa2b6ac6761e5f5114]: Commencement: Reg. 7 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
 
 [^f00003]: Footnote: [1994 c. 39](https://www.legislation.gov.uk/ukpga/1994/39).
 
 [^f00004]: Footnote: [1973 c. 65](https://www.legislation.gov.uk/ukpga/1973/65).
 
+[^c-d3d18e21916b811d90dd6747f86ef5bb]: Commencement: Reg. 8 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
+[^c-555c7bd47cdd1627ae1b871edc7f2c43]: Commencement: Reg. 9 in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
 [^f00005]: Footnote: S.I. [1998/192](https://www.legislation.gov.uk/uksi/1998/192); to which there are amendments not relevant to these Regulations.
 
 [^f00006]: Footnote: [1994 c. 39](https://www.legislation.gov.uk/ukpga/1994/39).
 
+[^c-8f610cb6525aef91a2bb811eaef7dec2]: Commencement: Reg. 10 in force at 1.4.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
+
 [^f00007]: Footnote: [1969 c. 51](https://www.legislation.gov.uk/ukpga/1969/51); the name of the body established under section 1(1) of that Act was changed from the Scottish Tourist Board to VisitScotland by section 1(1) of the [Tourist Boards (Scotland) Act 2006 (asp 15)](https://www.legislation.gov.uk/asp/2006/15).
+
+[^c-886ce07fbdf290a0dc93c4c6dc175708]: Commencement: Reg. 11 in force at 1.4.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
 
 [^f00008]: Footnote: The Scottish Network 1 Tourist Board was created by [S.S.I. 2004/396](https://www.legislation.gov.uk/ssi/2004/396) (as amended by [S.S.I. 2004/464](https://www.legislation.gov.uk/ssi/2004/464)), and dissolved by section 3(2) of the Tourist Boards (Scotland) Act 2006.
 
 [^f00009]: Footnote: The Scottish Network 2 Tourist Board was created by [S.S.I. 2004/397](https://www.legislation.gov.uk/ssi/2004/397) (as amended by [S.S.I. 2004/465](https://www.legislation.gov.uk/ssi/2004/465)), and dissolved by section 3(2) of the Tourist Boards (Scotland) Act 2006.
+
+[^c-5ac8cded547e7e2df5fa3e44b1853544]: Commencement: Sch. in force at 2.5.2007, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2007/71/regulation/1/3)
 
 [^f00010]: Footnote: [S.S.I. 2007/70](https://www.legislation.gov.uk/ssi/2007/70)

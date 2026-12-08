@@ -3,15 +3,15 @@ title: Administrative and Financial Provisions Act (Northern Ireland) 2026
 id: nia/2026/10
 type: NorthernIrelandAct
 category: primary
-status: revised
+status: revised-with-pending-changes
 made_date: '2026-10-26'
-text_date: '2026-10-27'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/10
 pdf_urls:
 - http://www.legislation.gov.uk/nia/2026/10/pdfs/nia_20260010_en.pdf
 - http://www.legislation.gov.uk/nia/2026/10/data.pdf
-pending_changes: 0
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Administrative and Financial Provisions Act (Northern Ireland) 2026
 
-> Text as at 2026-10-27.
+> **Warning: changes not yet applied to this text (4).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/nia/2026/10
 >
 > Extent: Northern Ireland.
 
@@ -119,9 +119,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 
 .
 
-### 6. Support services for victims and survivors[^c-3843b1608b2533fc76e34177b660ac02]
-
-**Not yet in force.**
+### 6. Support services for victims and survivors[^c-3843b1608b2533fc76e34177b660ac02][^c-78f615c2f15d47c1590c1c8602796825]
 
 (1) The Executive Office may arrange or facilitate the provision of a relevant service to an individual who is a victim and survivor.
 
@@ -168,9 +166,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 - (a) make payments to any person in pursuance of arrangements under subsection (1),
 - (b) facilitate something under subsection (1) by making payments towards the cost of providing it.
 
-### 7. Asylum and immigration integration support services[^c-214f17c9ff53450f3324f8a0453205cc]
-
-**Not yet in force.**
+### 7. Asylum and immigration integration support services[^c-214f17c9ff53450f3324f8a0453205cc][^c-012e9e644907873fb613ecbe57d0062a]
 
 (1) The Executive Office may provide, or arrange or facilitate the provision of, a relevant service to an individual in Northern Ireland who—
 
@@ -200,9 +196,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 - “**asylum-seeker**” and **“dependant of an asylum-seeker”** have the same meanings as in Part 2 of the Nationality, Immigration and Asylum Act 2002,
 - “**the immigration rules**” means the rules made under section 3(2) of the Immigration Act 1971.
 
-### 8. Public appointments: provision of development opportunities[^c-c69feab310ba21d17b64f5e52d86eac3]
-
-**Not yet in force.**
+### 8. Public appointments: provision of development opportunities[^c-c69feab310ba21d17b64f5e52d86eac3][^c-9c04337037e2f1ee29db6d3890640ae5]
 
 (1) The Executive Office may provide, or arrange or facilitate the provision of, opportunities for people to acquire the skills or experience required to hold public appointments.
 
@@ -252,9 +246,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 
 (9) In determining for the purposes of subsection (8) whether a disclosure would breach the data protection legislation, the powers conferred by section 9 are to be taken into account.
 
-### 11. Training of teachers[^c-3ae2066bbf1934237326f3aec63a7702]
-
-**Not yet in force.**
+### 11. Training of teachers[^c-3ae2066bbf1934237326f3aec63a7702][^c-99db8ed885bc2adbae38d31c5cc860dd]
 
 (1) The Education and Libraries (Northern Ireland) Order 1986 is amended as follows.
 
@@ -266,9 +258,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 
 .
 
-### 12. Postgraduate qualifications in educational psychology[^c-2667259d42628c95cc6647b43f2e592d]
-
-**Not yet in force.**
+### 12. Postgraduate qualifications in educational psychology[^c-2667259d42628c95cc6647b43f2e592d][^c-8d937124ddb97bd64a9bc5b35296549d]
 
 (1) The Department of Education, or the Education Authority with the permission of the Department of Education, may—
 
@@ -318,9 +308,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 - “**housing association**” and **“registered”** have the same meanings as in Part 2 of the Housing (Northern Ireland) Order 1992 (see Article 3 of that Order),
 - “**right-to-buy discount**” has the meaning given by section 8(2) of the Housing (Amendment) Act (Northern Ireland) 2020.
 
-### 14. Setting of rate of basic allowance for councillors[^c-c8d7ffcf99bd17be98d26621189bff5d]
-
-**Not yet in force.**
+### 14. Setting of rate of basic allowance for councillors[^c-c8d7ffcf99bd17be98d26621189bff5d][^c-70d38095cc5697f4892165263ac5a292]
 
 (1) The Local Government Finance Act (Northern Ireland) 2011 is amended as follows.
 
@@ -346,9 +334,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 
 .
 
-### 15. Discretion as to a particular Commissioner’s term of office[^c-932dd0d3df2f1b60744bc9bf4570f96d]
-
-**Not yet in force.**
+### 15. Discretion as to a particular Commissioner’s term of office[^c-932dd0d3df2f1b60744bc9bf4570f96d][^c-95b82447b83b3a0079357d6982b0f8bc]
 
 (1) Schedule 2 to the Historical Institutional Abuse (Northern Ireland) Act 2019 is amended as follows.
 
@@ -397,9 +383,7 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
   - (i) after “Article” insert “(other than regulations under paragraph (1A))”,
   - (ii) after the second “shall” insert “(discounting the potential effect of provision made by virtue of paragraph (1A))”.
 
-### 17. Marine licensing[^c-083f69256fbf46643a03a1d360a4d323]
-
-**Not yet in force.**
+### 17. Marine licensing[^c-083f69256fbf46643a03a1d360a4d323][^c-3d41fdb1f1aab5990809d90a2f96251f]
 
 (1) Part 4 of the Marine and Coastal Access Act 2009 is amended as follows.
 
@@ -464,15 +448,15 @@ After Article 29 of the Tourism (Northern Ireland) Order 1992, insert—
 
 ## Financial governance
 
-**Not yet in force.**
-
-### 19. Advances out of Consolidated Fund: increase in limit[^c-5cd8bc343777270d403400b5f9bbde0c]
+### 19. Advances out of Consolidated Fund: increase in limit[^c-5cd8bc343777270d403400b5f9bbde0c][^c-a6941c6f7f847890e4d7b4691df36cba]
 
 (1) The Financial Provisions (Northern Ireland) Order 1998 is amended as follows.
 
 (2) In Article 6(2), for “2” substitute “4”.
 
 ### 20. Petroleum and minerals: removal of requirement for separate accounts[^c-a2b3e73a735c58a9524726c8a591b3ba]
+
+**Not yet in force.**
 
 The following provisions are repealed—
 
@@ -518,33 +502,51 @@ This Act may be cited as the Administrative and Financial Provisions Act (Northe
 
 [^c-75fd3125f1f1e6f6a033d14c8a736634]: Commencement: S. 5 in operation at 27.10.2026, see [s. 22(1)(a)](https://www.legislation.gov.uk/nia/2026/10/section/22/1/a)
 
-[^c-3843b1608b2533fc76e34177b660ac02]: Commencement: S. 6 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-3843b1608b2533fc76e34177b660ac02]: Commencement: [S. 6](https://www.legislation.gov.uk/nia/2026/10/section/6) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
 
-[^c-214f17c9ff53450f3324f8a0453205cc]: Commencement: S. 7 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-78f615c2f15d47c1590c1c8602796825]: Commencement: [S. 6](https://www.legislation.gov.uk/nia/2026/10/section/6) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
-[^c-c69feab310ba21d17b64f5e52d86eac3]: Commencement: S. 8 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-214f17c9ff53450f3324f8a0453205cc]: Commencement: [S. 7](https://www.legislation.gov.uk/nia/2026/10/section/7) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-012e9e644907873fb613ecbe57d0062a]: Commencement: [S. 7](https://www.legislation.gov.uk/nia/2026/10/section/7) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
+
+[^c-c69feab310ba21d17b64f5e52d86eac3]: Commencement: [S. 8](https://www.legislation.gov.uk/nia/2026/10/section/8) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-9c04337037e2f1ee29db6d3890640ae5]: Commencement: [S. 8](https://www.legislation.gov.uk/nia/2026/10/section/8) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-2232c5c256f02ff271d0d75def455495]: Commencement: S. 9 in operation at 27.10.2026, see [s. 22(1)(b)](https://www.legislation.gov.uk/nia/2026/10/section/22/1/b)
 
 [^c-1a65c8642970f0a3b7f9bd20547fc649]: Commencement: S. 10 in operation at 27.10.2026, see [s. 22(1)(b)](https://www.legislation.gov.uk/nia/2026/10/section/22/1/b)
 
-[^c-3ae2066bbf1934237326f3aec63a7702]: Commencement: S. 11 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-3ae2066bbf1934237326f3aec63a7702]: Commencement: [S. 11](https://www.legislation.gov.uk/nia/2026/10/section/11) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
 
-[^c-2667259d42628c95cc6647b43f2e592d]: Commencement: S. 12 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-99db8ed885bc2adbae38d31c5cc860dd]: Commencement: [S. 11](https://www.legislation.gov.uk/nia/2026/10/section/11) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
+
+[^c-2667259d42628c95cc6647b43f2e592d]: Commencement: [S. 12](https://www.legislation.gov.uk/nia/2026/10/section/12) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-8d937124ddb97bd64a9bc5b35296549d]: Commencement: [S. 12](https://www.legislation.gov.uk/nia/2026/10/section/12) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-435fb076c64c014a5b4d660045763d9c]: Commencement: S. 13 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
 
-[^c-c8d7ffcf99bd17be98d26621189bff5d]: Commencement: S. 14 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-c8d7ffcf99bd17be98d26621189bff5d]: Commencement: [S. 14](https://www.legislation.gov.uk/nia/2026/10/section/14) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
 
-[^c-932dd0d3df2f1b60744bc9bf4570f96d]: Commencement: S. 15 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-70d38095cc5697f4892165263ac5a292]: Commencement: [S. 14](https://www.legislation.gov.uk/nia/2026/10/section/14) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
+
+[^c-932dd0d3df2f1b60744bc9bf4570f96d]: Commencement: [S. 15](https://www.legislation.gov.uk/nia/2026/10/section/15) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-95b82447b83b3a0079357d6982b0f8bc]: Commencement: [S. 15](https://www.legislation.gov.uk/nia/2026/10/section/15) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-6de94304553afcb9ab14d83da5ccaaae]: Commencement: S. 16 in operation at 27.10.2026, see [s. 22(1)(c)](https://www.legislation.gov.uk/nia/2026/10/section/22/1/c)
 
-[^c-083f69256fbf46643a03a1d360a4d323]: Commencement: S. 17 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-083f69256fbf46643a03a1d360a4d323]: Commencement: [S. 17](https://www.legislation.gov.uk/nia/2026/10/section/17) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-3d41fdb1f1aab5990809d90a2f96251f]: Commencement: [S. 17](https://www.legislation.gov.uk/nia/2026/10/section/17) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-f8ac5277a4a51efe5287013a3f80dc79]: Commencement: S. 18 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
 
-[^c-5cd8bc343777270d403400b5f9bbde0c]: Commencement: S. 19 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
+[^c-5cd8bc343777270d403400b5f9bbde0c]: Commencement: [S. 19](https://www.legislation.gov.uk/nia/2026/10/section/19) not in operation at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2)
+
+[^c-a6941c6f7f847890e4d7b4691df36cba]: Commencement: [S. 19](https://www.legislation.gov.uk/nia/2026/10/section/19) in operation at 25.11.2026 by [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-a2b3e73a735c58a9524726c8a591b3ba]: Commencement: S. 20 not in operation at Royal Assent, see [s. 22(2)(2)](https://www.legislation.gov.uk/nia/2026/10/section/22/2/2)
 

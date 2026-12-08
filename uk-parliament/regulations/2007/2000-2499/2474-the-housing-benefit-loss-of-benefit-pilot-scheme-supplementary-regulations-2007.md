@@ -3,16 +3,16 @@ title: The Housing Benefit (Loss of Benefit) (Pilot Scheme) (Supplementary) Regu
 id: uksi/2007/2474
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-08-23'
-text_date: null
-extent: null
+text_date: '2007-08-23'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2474
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2474/pdfs/uksiem_20072474_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2474/pdfs/uksi_20072474_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2474/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2474/data.pdf
+pending_changes: 14
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Housing Benefit (Loss of Benefit) (Pilot Scheme) (Supplementary) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (14).** Text as at 2007-08-23. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2474
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 2474
 
@@ -46,13 +52,13 @@ In accordance with section 176(1) of the Social Security Administration Act 1992
 
 This instrument contains only regulations made by virtue of, or consequential upon, section 31 of the Welfare Reform Act 2007 [^f00003]and is made before the end of the period of 6 months beginning with the coming into force of that section[^f00004].
 
-## 1. Citation, commencement and duration
+## 1. Citation, commencement and duration[^c-86d2f634171ab9e3066ef95e9b6da730]
 
 (1) These Regulations may be cited as the Housing Benefit (Loss of Benefit) (Pilot Scheme) (Supplementary) Regulations 2007 and shall come into force on 1st November 2007.
 
 (2) These Regulations shall cease to have effect on 31st October 2009 unless revoked with effect from an earlier date.
 
-## 2. Interpretation
+## 2. Interpretation[^c-1720d5663d9906aebaaf0c1754e919eb]
 
 (1) In these Regulations—
 
@@ -62,7 +68,7 @@ This instrument contains only regulations made by virtue of, or consequential up
 
 (2) Unless the context otherwise requires, any reference in these Regulations to a numbered section or Schedule is a reference to the section of or Schedule to, the Social Security Contributions and Benefits Act 1992 bearing that number.
 
-## 3. Application of pilot scheme
+## 3. Application of pilot scheme[^c-855594c2a83d1e76845040cc0deb9556]
 
 These Regulations apply in relation to a former occupier[^f00008] only where the following conditions are satisfied in his case—
 
@@ -70,11 +76,11 @@ These Regulations apply in relation to a former occupier[^f00008] only where the
 - (b) the warning notice[^f00010] was served on him by a relevant local authority specified in that Schedule on or after the date there specified in relation to that authority;
 - (c) housing benefit is awarded in respect of a dwelling which is within the area of a relevant authority specified in that Schedule.
 
-## 4. Warning notice
+## 4. Warning notice[^c-650ba360644654cc50107fdc29981bff]
 
 The warning notice served under section 130B(2) must be in writing.
 
-## 5. Matters which are to be taken into account in determining good cause
+## 5. Matters which are to be taken into account in determining good cause[^c-19a8efbe49101b0b3e25cde741ed8f0f]
 
 (1) In determining whether a person has, or does not have, good cause for failing to take action specified in a warning notice, the matters and circumstances which are to be taken into account include the following—
 
@@ -119,17 +125,17 @@ The warning notice served under section 130B(2) must be in writing.
   - (i) where a claimant is a member of a couple, the other member of that couple;
   - (ii) where a claimant is polygamously married to two or more members of his household, any such member.
 
-## 6. Circumstances in which a person is to be regarded as having good cause
+## 6. Circumstances in which a person is to be regarded as having good cause[^c-b24fa5b559395ae8ca6315164bdfe57d]
 
 A person is to be regarded as having good cause for failing to take any action specified in a warning notice if the time specified in the warning notice for taking the action is less than one week after the date the warning notice was issued.
 
-## 7. Notification by relevant authority where sanction for anti-social behaviour applies
+## 7. Notification by relevant authority where sanction for anti-social behaviour applies[^c-c2adc9164f6d9500efe41b39f3c3da61]
 
 (1) Except where paragraph (2) applies, regulation 90 of the Housing Benefit Regulations 2006[^f00011] (notification of decisions) applies to a decision made under section 130B (loss of housing benefit following eviction on certain grounds) as if that decision had been made under those regulations.
 
 (2) Where the claimant has attained the qualifying age for state pension credit, regulation 71 of the Housing Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^f00012] (notification of decisions) applies to decisions made under section 130B as if the decision had been made under those Regulations.
 
-## 8. Amendment of the Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001
+## 8. Amendment of the Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001[^c-bcb48fe7d476ead60ccc9f129b04a499]
 
 The Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001[^f00013] are to apply subject to the following amendments—
 
@@ -163,7 +169,7 @@ The Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 
 
   .
 
-## 9. Amendment of the Discretionary Financial Assistance Regulations 2001
+## 9. Amendment of the Discretionary Financial Assistance Regulations 2001[^c-0efb3f56a329d537c7f44a17aeee6537]
 
 At the end of regulation 3 of the Discretionary Financial Assistance Regulations 2001[^f00016] (circumstances in which discretionary housing payments may be made), add—
 
@@ -171,7 +177,7 @@ At the end of regulation 3 of the Discretionary Financial Assistance Regulations
 
 .
 
-## 10. Provision of information by court to Secretary of State
+## 10. Provision of information by court to Secretary of State[^c-b57b77a053369dacaeb68a24b045d114]
 
 (1) Where, in respect of a dwelling situated in the area of an authority specified in the Schedule to the Pilot Scheme Regulations, a court—
 
@@ -199,7 +205,7 @@ the court must notify the Secretary of State in writing within 4 weeks of doing 
 
 (5) In this regulation, “court” means a county court, the High Court, the Court of Appeal and the Judicial Committee of the House of Lords.
 
-## 11. Supply of relevant information to Secretary of State for housing benefit purposes
+## 11. Supply of relevant information to Secretary of State for housing benefit purposes[^c-793588a820c0162f91212d80075d0423]
 
 (1) The relevant local authority, or person authorised to exercise any function of such an authority relating to rehabilitation services, must notify the Secretary of State or any person providing services to him if any of the following occur—
 
@@ -212,7 +218,7 @@ the court must notify the Secretary of State in writing within 4 weeks of doing 
 
 (2) Information supplied under paragraph (1) must be supplied in writing within 4 weeks of the event to which it relates.
 
-## 12. Provision of relevant information for purposes relating to housing benefit administration
+## 12. Provision of relevant information for purposes relating to housing benefit administration[^c-90050a0c00078a396eff8b886b4382db]
 
 (1) The following authorities and persons, namely—
 
@@ -234,7 +240,7 @@ must provide any information specified in paragraph (2) which is held by that au
 
 (5) This regulation does not limit the circumstances in which information may be supplied apart from this regulation.
 
-## 13. Provision of relevant information for use in the provision of rehabilitation services
+## 13. Provision of relevant information for use in the provision of rehabilitation services[^c-50019a5cf73925be08b946a7520d529d]
 
 (1) The following authorities and persons, namely—
 
@@ -310,11 +316,17 @@ These Regulations have no impact on business, charities and the voluntary sector
 
 [^f00004]: Footnote: *See* section 173(5) of the Social Security Administration Act 1992. The requirement to refer Regulations to the Social Security Advisory Committee does not apply where Regulations are contained in a statutory instrument made before the end of the period of 6 months beginning with the coming into force of the enactment under which the regulations were made or consequential upon a specified enactment and made before the end of the period of 6 months beginning with the coming into force of that enactment.
 
+[^c-86d2f634171ab9e3066ef95e9b6da730]: Commencement: Reg. 1 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-1720d5663d9906aebaaf0c1754e919eb]: Commencement: Reg. 2 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
 [^f00005]: Footnote: [S.I. 2007/2202](https://www.legislation.gov.uk/uksi/2007/2202).
 
 [^f00006]: Footnote: *See* section 130B(1).
 
 [^f00007]: Footnote: [2000 c.19](https://www.legislation.gov.uk/ukpga/2000/19). Paragraph 1(1) of Schedule 7 defines a “relevant authority” as an authority administering housing benefit or council tax benefit.
+
+[^c-855594c2a83d1e76845040cc0deb9556]: Commencement: Reg. 3 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
 
 [^f00008]: Footnote: *See* section 130B(1).
 
@@ -322,9 +334,19 @@ These Regulations have no impact on business, charities and the voluntary sector
 
 [^f00010]: Footnote: *See* section 130B(2).
 
+[^c-650ba360644654cc50107fdc29981bff]: Commencement: Reg. 4 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-19a8efbe49101b0b3e25cde741ed8f0f]: Commencement: Reg. 5 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-b24fa5b559395ae8ca6315164bdfe57d]: Commencement: Reg. 6 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-c2adc9164f6d9500efe41b39f3c3da61]: Commencement: Reg. 7 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
 [^f00011]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213).
 
 [^f00012]: Footnote: [S.I. 2006/214](https://www.legislation.gov.uk/uksi/2006/214).
+
+[^c-bcb48fe7d476ead60ccc9f129b04a499]: Commencement: Reg. 8 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
 
 [^f00013]: Footnote: [S.I. 2001/1002](https://www.legislation.gov.uk/uksi/2001/1002).
 
@@ -332,4 +354,14 @@ These Regulations have no impact on business, charities and the voluntary sector
 
 [^f00015]: Footnote: Paragraph (14A) was inserted by [S.I. 2005/2677](https://www.legislation.gov.uk/uksi/2005/2677).
 
+[^c-0efb3f56a329d537c7f44a17aeee6537]: Commencement: Reg. 9 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
 [^f00016]: Footnote: [SI 2001/1167](https://www.legislation.gov.uk/uksi/2001/1167). Regulation 3 was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217), [S.I. 2001/1711](https://www.legislation.gov.uk/uksi/2001/1711) and [SI 2002/490](https://www.legislation.gov.uk/uksi/2002/490).
+
+[^c-b57b77a053369dacaeb68a24b045d114]: Commencement: Reg. 10 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-793588a820c0162f91212d80075d0423]: Commencement: Reg. 11 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-90050a0c00078a396eff8b886b4382db]: Commencement: Reg. 12 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
+
+[^c-50019a5cf73925be08b946a7520d529d]: Commencement: Reg. 13 in force at 1.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2474/regulation/1/1)
