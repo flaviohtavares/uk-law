@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1974-07-31'
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

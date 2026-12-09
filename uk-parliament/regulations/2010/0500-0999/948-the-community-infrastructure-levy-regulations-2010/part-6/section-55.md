@@ -3,7 +3,7 @@ title: The Community Infrastructure Levy Regulations 2010, section 55
 act: The Community Infrastructure Levy Regulations 2010
 section: '55'
 status: revised
-text_date: '2026-10-30'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/948/section/55
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Community Infrastructure Levy Regulations 2010, section 55
 
-> Text as at 2026-10-30.
+> Text as at 2026-11-18.
 >
 > Extent: England, Wales.
 

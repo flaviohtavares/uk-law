@@ -3,15 +3,15 @@ title: The Integration Loans for Refugees and Others Regulations 2007
 id: uksi/2007/1598
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-04'
-text_date: null
-extent: null
+text_date: '2007-06-11'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1598
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1598/pdfs/uksiem_20071598_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1598/pdfs/uksi_20071598_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1598/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1598/data.pdf
 pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Integration Loans for Refugees and Others Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-06-11. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1598
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1598
 
@@ -38,11 +42,11 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by section 13 of the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004[^f00001], makes the following Regulations, a draft of which has been laid before and approved by resolution of each House of Parliament:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-3c87f0ccc647a0cc5ccb9bad91efaf1d]
 
 These Regulations may be cited as the Integration Loans for Refugees and Others Regulations 2007 and shall come into force on the expiry of seven days beginning with the day on which they were made.
 
-## 2. Interpretation
+## 2. Interpretation[^c-5609491ba8cb08510d495e3a16fda47e]
 
 In these Regulations—
 
@@ -58,11 +62,11 @@ In these Regulations—
   - (d) his outgoings;
   - (e) the number of dependants he has.
 
-## 3. Minimum and maximum amounts of integration loans
+## 3. Minimum and maximum amounts of integration loans[^c-0fbe3912d56dc929fe95f98aa2b768b6]
 
 The Secretary of State may specify (and vary from time to time) a minimum and a maximum amount of an integration loan.
 
-## 4. Eligibility to apply for an integration loan
+## 4. Eligibility to apply for an integration loan[^c-c6ad8c2c4410a5a8bf5b2b2e40ccdfc4]
 
 (1) Subject to paragraph (3) the persons eligible to apply for an integration loan are persons who are refugees for the purpose of section 13(1) of the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004 and persons falling within one of the classes prescribed in paragraph (2).
 
@@ -80,7 +84,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 (4) A person is insolvent for the purpose of this regulation if the Secretary of State is of the opinion that, having regard to his financial position, he would be incapable of making the repayments required under regulation 9.
 
-## 5. Applications for integration loans
+## 5. Applications for integration loans[^c-83ae55accbf02e7445fbdb3b31a73b14]
 
 (1) To be valid an application for an integration loan—
 
@@ -91,7 +95,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 (2) Where a valid application for an integration loan has been made the Secretary of State may make an integration loan.
 
-## 6. Matters to be taken into account by the Secretary of State
+## 6. Matters to be taken into account by the Secretary of State[^c-41bbaf81e12c9932e1a6b02425c1021b]
 
 (1) In determining whether or not to make an integration loan, the Secretary of State must, in addition to other matters appearing to him to be relevant, take into account—
 
@@ -103,7 +107,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 (2) For these purposes “available budget” refers to the amount allocated by the Secretary of State for all integration loans in the financial year in which the application is being determined.
 
-## 7. Conditions as to the use of an integration loan
+## 7. Conditions as to the use of an integration loan[^c-2f5a51f65f341b841245ae7e294594d7]
 
 (1) An integration loan may be subject to conditions, including a condition that it must be used in accordance with the intended use stipulated in the application.
 
@@ -114,7 +118,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 - (c) the terms of repayment;
 - (d) the procedure by which the recipient of a loan may request a revision of the terms of repayment should his circumstances change.
 
-## 8. Decision on an application
+## 8. Decision on an application[^c-cc8f3291d1929f788813f37d8fed0db2]
 
 (1) The Secretary of State must issue a written decision on an application for an integration loan which sets out the following—
 
@@ -129,7 +133,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 - (b) to satisfy himself that the applicant is eligible for an integration loan;
 - (c) to determine whether to make an integration loan, and if so the amount of the loan and the terms of repayment.
 
-## 9. Repayment of an integration loan
+## 9. Repayment of an integration loan[^c-cb2edc700c30b69a9cc23f4a0e5033e0]
 
 (1) Where the recipient of an integration loan is in receipt of a specified benefit within the meaning of paragraph 1 of Schedule 9 to the Social Security (Claims and Payments) Regulations 1987[^f00004], or of paragraph 1 of Schedule 8A to the Social Security (Claims and Payments) Regulations (Northern Ireland) 1987[^f00005], the terms of repayment may be set in accordance with paragraph (3).
 
@@ -147,7 +151,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 - (c) the level of repayment;
 - (d) the methods by which repayment may be made.
 
-## 10. Revision of the terms of repayment
+## 10. Revision of the terms of repayment[^c-4069710e88d82db9bee33a825a38d68d]
 
 (1) Where the circumstances of the recipient of an integration loan change, the Secretary of State may revise the terms of repayment.
 
@@ -159,7 +163,7 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 (3) The recipient of an integration loan must be informed in writing of a revision of the terms of repayment.
 
-## 11. Joint applications for integration loans
+## 11. Joint applications for integration loans[^c-86be548f7326b5e40f7ac3f0c8eb1bb1]
 
 (1) Two people may make a joint application for an integration loan if—
 
@@ -232,10 +236,32 @@ Regulation 11 makes provision for spouses and civil partners, and those who are 
 
 [^f00001]: Footnote: [2004 c. 19](https://www.legislation.gov.uk/ukpga/2004/19). as amended by section 45 of the Immigration, Asylum and Nationality Act [2006 c.13](https://www.legislation.gov.uk/ukpga/2006/13).
 
+[^c-3c87f0ccc647a0cc5ccb9bad91efaf1d]: Commencement: Reg. 1 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-5609491ba8cb08510d495e3a16fda47e]: Commencement: Reg. 2 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
 [^f00002]: Footnote: [1999 c. 33](https://www.legislation.gov.uk/ukpga/1999/33). The definition in section 94(1) is prospectively substituted by section 44(3) of the Nationality, Immigration and Asylum Act [2002 (c.41)](https://www.legislation.gov.uk/ukpga/2002/41). This amendment is not in force.
 
 [^f00003]: Footnote: [1971 c. 77](https://www.legislation.gov.uk/ukpga/1971/77).
 
+[^c-0fbe3912d56dc929fe95f98aa2b768b6]: Commencement: Reg. 3 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-c6ad8c2c4410a5a8bf5b2b2e40ccdfc4]: Commencement: Reg. 4 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-83ae55accbf02e7445fbdb3b31a73b14]: Commencement: Reg. 5 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-41bbaf81e12c9932e1a6b02425c1021b]: Commencement: Reg. 6 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-2f5a51f65f341b841245ae7e294594d7]: Commencement: Reg. 7 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-cc8f3291d1929f788813f37d8fed0db2]: Commencement: Reg. 8 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-cb2edc700c30b69a9cc23f4a0e5033e0]: Commencement: Reg. 9 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
 [^f00004]: Footnote: [SI. 1987/1968](https://www.legislation.gov.uk/uksi/1987/1968). Paragraph 1 of Schedule 9 was amended by [SI 1996/672](https://www.legislation.gov.uk/uksi/1996/672); [SI. 1996/1460](https://www.legislation.gov.uk/uksi/1996/1460); [SI. 1996/3195](https://www.legislation.gov.uk/uksi/1996/3195); [SI. 2002/2441](https://www.legislation.gov.uk/uksi/2002/2441); [SI 2002/3019](https://www.legislation.gov.uk/uksi/2002/3019) and [SI. 2005/777](https://www.legislation.gov.uk/uksi/2005/777).
 
 [^f00005]: Footnote: [SR. 1987/465](https://www.legislation.gov.uk/nisr/1987/465); Schedule 8A was inserted by [SR 1988 No 67](https://www.legislation.gov.uk/nisr/1988/67). Schedule 8A was amended by [SR 1994 No 456](https://www.legislation.gov.uk/nisr/1994/456); [SR1996 No 354](https://www.legislation.gov.uk/nisr/1996/354); SR 1996; and [SR 2003 No 191](https://www.legislation.gov.uk/nisr/2003/191); No 622.
+
+[^c-4069710e88d82db9bee33a825a38d68d]: Commencement: Reg. 10 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-86be548f7326b5e40f7ac3f0c8eb1bb1]: Commencement: Reg. 11 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)

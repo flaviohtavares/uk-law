@@ -3,15 +3,15 @@ title: The Land Registration, Statutory Charges, Ground Rents and Registry of De
 id: nisr/2026/206
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-11-26'
-text_date: null
-extent: null
+text_date: '2026-11-26'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/206
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/206/pdfs/nisrem_20260206_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/206/pdfs/nisr_20260206_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/206/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/206/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-26.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2026 No. 206
 
@@ -40,7 +44,7 @@ In accordance with section 1(3) of that Act it considers that authorisation of t
 
 ## PART 1 — INTRODUCTION
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-57d7cec0f1c4ae3df81058ab32f33f66]
 
 (1) This Order may be cited as the Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026.
 
@@ -55,13 +59,15 @@ In accordance with section 1(3) of that Act it considers that authorisation of t
 
 ## PART 2 — ELECTRONIC COMMUNICATION WITH THE REGISTRAR OF TITLES (AMENDMENT OF PRIMARY LEGISLATION)
 
+**Not yet in force.**
+
 ### Amendment of the Land Registration Act (Northern Ireland) 1970
 
-#### 2. Amendment of the Land Registration Act (Northern Ireland) 1970
+#### 2. Amendment of the Land Registration Act (Northern Ireland) 1970[^c-dd9d493f4318d3cf0d07b8a17cf2c215]
 
 The Land Registration Act (Northern Ireland) 1970[^f00003] is amended in accordance with articles 3 to 10.
 
-#### 3. Amendment of section 32
+#### 3. Amendment of section 32[^c-53e1c030c5e1d9ed0ac393ec9b82b0ab]
 
 (1) Section 32 is amended in accordance with paragraphs (2) to (6).
 
@@ -158,11 +164,11 @@ The Land Registration Act (Northern Ireland) 1970[^f00003] is amended in accorda
 
 .
 
-#### 4. Amendment of section 32A
+#### 4. Amendment of section 32A[^c-f47ab4b21b434750a3632b136a1327df]
 
 In section 32A, after “statutory provision” insert “or rule of law”.
 
-#### 5. Insertion of section 92A
+#### 5. Insertion of section 92A[^c-7350fddbd420ac9c01c4a06daf41f6d3]
 
 After section 92, insert—
 
@@ -237,7 +243,7 @@ After section 92, insert—
 
 .
 
-#### 6. Insertion of section 92B
+#### 6. Insertion of section 92B[^c-d6918c4308df80da77b9df98a6e5cde3]
 
 After section 92A (as inserted by article 5), insert—
 
@@ -286,7 +292,7 @@ After section 92A (as inserted by article 5), insert—
 
 .
 
-#### 7. Insertion of section 92C
+#### 7. Insertion of section 92C[^c-6f9e950f785fa73881c5e755cedee018]
 
 After section 92B (as inserted by article 6), insert—
 
@@ -328,7 +334,7 @@ After section 92B (as inserted by article 6), insert—
 
 .
 
-#### 8. Amendment of Schedule 1
+#### 8. Amendment of Schedule 1[^c-ce16f75b76485537c71a7c2e171faaef]
 
 (1) Schedule 1 is amended in accordance with paragraph (2).
 
@@ -362,7 +368,7 @@ After section 92B (as inserted by article 6), insert—
 
 .
 
-#### 9. Amendment of Schedule 1A
+#### 9. Amendment of Schedule 1A[^c-b706a1666d91d774d6e1be1695808278]
 
 (1) Schedule 1A is amended in accordance with paragraphs (2) to (4).
 
@@ -385,7 +391,7 @@ After section 92B (as inserted by article 6), insert—
 
 (4) In paragraph 4, for “authenticated in accordance with paragraph 3(2)” substitute “that is valid by virtue of paragraph 2 for the creation, transfer, variation or extinction of an estate or interest in land”.
 
-#### 10. Consequential amendments
+#### 10. Consequential amendments[^c-0e62243886d298623856ece18d3fb584]
 
 (1) In section 91(3), for “or by the recorded delivery service” substitute “, by the recorded delivery service or by electronic communication”.
 
@@ -404,11 +410,11 @@ After section 92B (as inserted by article 6), insert—
 
 ### Amendment of the Ground Rents Act (Northern Ireland) 2001
 
-#### 11. Amendment of the Ground Rents Act (Northern Ireland) 2001
+#### 11. Amendment of the Ground Rents Act (Northern Ireland) 2001[^c-5965acce1386ddc4820d9fb63905c220]
 
 The Ground Rents Act (Northern Ireland) 2001[^f00005] is amended in accordance with articles 12 to 19.
 
-#### 12. Insertion of section 4A
+#### 12. Insertion of section 4A[^c-6f600f7d950651d4227813ff213280fa]
 
 After section 4, insert—
 
@@ -457,7 +463,7 @@ After section 4, insert—
 
 .
 
-#### 13. Insertion of section 5A
+#### 13. Insertion of section 5A[^c-4863dbbf7c2b64d462a7e95a16adbf75]
 
 After section 5, insert—
 
@@ -489,7 +495,7 @@ After section 5, insert—
 
 .
 
-#### 14. Insertion of section 5B
+#### 14. Insertion of section 5B[^c-17aee96046f410384fb71b10d24292eb]
 
 After section 5A (as inserted by article 13), insert—
 
@@ -513,7 +519,7 @@ After section 5A (as inserted by article 13), insert—
 
 .
 
-#### 15. Insertion of section 6A
+#### 15. Insertion of section 6A[^c-a441999dce67cde83bf8bbc86e86aa09]
 
 After section 6, insert—
 
@@ -559,7 +565,7 @@ After section 6, insert—
 
 .
 
-#### 16. Insertion of section 6B
+#### 16. Insertion of section 6B[^c-3b004244b8dee8e2b33a6fd0c7e6fc22]
 
 After section 6A (as inserted by article 15), insert—
 
@@ -576,7 +582,7 @@ After section 6A (as inserted by article 15), insert—
 
 .
 
-#### 17. Insertion of section 7A
+#### 17. Insertion of section 7A[^c-c4b0d9de3cfa10437685e1e1fadf95a1]
 
 After section 7, insert—
 
@@ -595,7 +601,7 @@ After section 7, insert—
 
 .
 
-#### 18. Insertion of section 23A
+#### 18. Insertion of section 23A[^c-baf6f0b62c18c7455a9b5d3239caf26b]
 
 (1) After section 23, insert—
 
@@ -636,7 +642,7 @@ After section 7, insert—
 
 .
 
-#### 19. Consequential amendments
+#### 19. Consequential amendments[^c-ceb518bcc606ad58c3416a5ce1038135]
 
 (1) Section 27 is amended in accordance with paragraphs (2) and (3).
 
@@ -658,11 +664,11 @@ After section 7, insert—
 
 ### Amendment of the Property (Northern Ireland) Order 1997
 
-#### 20. Amendment of the Property (Northern Ireland) Order 1997
+#### 20. Amendment of the Property (Northern Ireland) Order 1997[^c-222b248866483d29955247eac4806dd4]
 
 The Property (Northern Ireland) Order 1997[^f00007] is amended in accordance with articles 21 to 26.
 
-#### 21. Insertion of Article 35ZA
+#### 21. Insertion of Article 35ZA[^c-6f87d81b8477c6e5d1969d5eb06b1b13]
 
 After Article 35, insert—
 
@@ -692,7 +698,7 @@ After Article 35, insert—
 
 .
 
-#### 22. Insertion of Article 35B
+#### 22. Insertion of Article 35B[^c-c7a47e04dad2b6fa1c954996e76d1db4]
 
 After Article 35A, insert—
 
@@ -722,7 +728,7 @@ After Article 35A, insert—
 
 .
 
-#### 23. Insertion of Article 35C
+#### 23. Insertion of Article 35C[^c-e6d45e5b110b1ccc76c31b2bd6ecfdf0]
 
 After Article 35B (as inserted by article 22), insert—
 
@@ -769,7 +775,7 @@ After Article 35B (as inserted by article 22), insert—
 
 .
 
-#### 24. Insertion of Article 35D
+#### 24. Insertion of Article 35D[^c-192b40919d4f9fb2ad05ecea21d129d4]
 
 After Article 35C (as inserted by article 23), insert—
 
@@ -814,7 +820,7 @@ After Article 35C (as inserted by article 23), insert—
 
 .
 
-#### 25. Insertion of Article 42A
+#### 25. Insertion of Article 42A[^c-52093f85f2fc8c13b09b8d089e528316]
 
 After Article 42, insert—
 
@@ -855,7 +861,7 @@ After Article 42, insert—
 
 .
 
-#### 26. Consequential amendments
+#### 26. Consequential amendments[^c-bc8aa6eb15ad633b03c753cff6dda296]
 
 (1) Article 2 is amended in accordance with paragraphs (2) and (3).
 
@@ -877,13 +883,15 @@ After Article 42, insert—
 
 ## PART 3 — ELECTRONIC COMMUNICATION WITH THE REGISTRAR OF TITLES (AMENDMENT OF SECONDARY LEGISLATION)
 
+**Not yet in force.**
+
 ### Amendment of the Land Registration Rules (Northern Ireland) 1994
 
-#### 27. Amendment of the Land Registration Rules (Northern Ireland) 1994
+#### 27. Amendment of the Land Registration Rules (Northern Ireland) 1994[^c-c069ef34b9971e30a90901fdb1c1b971]
 
 The Land Registration Rules (Northern Ireland) 1994[^f00008] are amended in accordance with articles 28 to 32.
 
-#### 28. Amendment of rule 2
+#### 28. Amendment of rule 2[^c-cec001a732eaab8e418d097c0aa2d2d1]
 
 (1) Rule 2(1) is amended in accordance with paragraphs (2) to (6).
 
@@ -908,7 +916,7 @@ The Land Registration Rules (Northern Ireland) 1994[^f00008] are amended in acco
 
 .
 
-#### 29. Insertion of rule 2A
+#### 29. Insertion of rule 2A[^c-18a8b70509d644470a098d66bdfa6504]
 
 After rule 2, insert—
 
@@ -940,7 +948,7 @@ After rule 2, insert—
 
 .
 
-#### 30. Insertion of rule 2B
+#### 30. Insertion of rule 2B[^c-58ae2386998a05b39363ab018bd07a55]
 
 After rule 2A (as inserted by article 29), insert—
 
@@ -954,7 +962,7 @@ After rule 2A (as inserted by article 29), insert—
 
 .
 
-#### 31. Insertion of rule 191A
+#### 31. Insertion of rule 191A[^c-293548f223eaeb585c6b7090bc9faadd]
 
 After rule 191, insert—
 
@@ -989,7 +997,7 @@ After rule 191, insert—
 
 .
 
-#### 32. Amendment of miscellaneous rules
+#### 32. Amendment of miscellaneous rules[^c-f9618b8d224b2262ea809f34b0e129b9]
 
 (1) Rule 4 is amended in accordance with paragraphs (2) to (4).
 
@@ -1152,13 +1160,15 @@ After rule 191, insert—
 
 ## PART 4 — ELECTRONIC COMMUNICATION WITH THE REGISTRAR OF DEEDS (AMENDMENT OF PRIMARY & SECONDARY LEGISLATION)
 
+**Not yet in force.**
+
 ### Amendment of the Registration of Deeds Act (Northern Ireland) 1970
 
-#### 33. Amendment of the Registration of Deeds Act (Northern Ireland) 1970
+#### 33. Amendment of the Registration of Deeds Act (Northern Ireland) 1970[^c-aec250345139a36bf570e45f27c3bbfe]
 
 The Registration of Deeds Act (Northern Ireland) 1970[^f00009] is amended in accordance with articles 34 to 38.
 
-#### 34. Insertion of section 16A
+#### 34. Insertion of section 16A[^c-d39e01c66ff987efe75d619593047a52]
 
 After section 16 insert—
 
@@ -1201,7 +1211,7 @@ After section 16 insert—
 
 .
 
-#### 35. Amendment of section 6
+#### 35. Amendment of section 6[^c-f19afb66f9776a959af4110170dbf762]
 
 (1) The existing text of section 6 becomes subsection (1) of that section.
 
@@ -1221,7 +1231,7 @@ After section 16 insert—
 
 .
 
-#### 36. Amendment of section 9
+#### 36. Amendment of section 9[^c-ef0a56412c7b65629b6d0347ce4dd60d]
 
 (1) Section 9 is amended as follows.
 
@@ -1233,7 +1243,7 @@ After section 16 insert—
 
 .
 
-#### 37. Amendment of section 13
+#### 37. Amendment of section 13[^c-4fb1854f35e2938825bfb2bc51e6664b]
 
 (1) Section 13 is amended as follows.
 
@@ -1245,7 +1255,7 @@ After section 16 insert—
 
 (3) In subsection (5), after “subsection (4)” insert “or an electronic copy of a certificate under subsection (4A)”.
 
-#### 38. Amendment of section 20
+#### 38. Amendment of section 20[^c-ead9660ac06f023259d0ce5143ed4746]
 
 (1) Section 20 is amended as follows.
 
@@ -1267,11 +1277,11 @@ After section 16 insert—
 
 ### Amendment of the Registration of Deeds Regulations (Northern Ireland) 1997
 
-#### 39. Amendment of the Registration of Deeds Regulations (Northern Ireland) 1997
+#### 39. Amendment of the Registration of Deeds Regulations (Northern Ireland) 1997[^c-3f9c0bff54801643eb56bdb09c4d5ae9]
 
 The Registration of Deeds Regulations (Northern Ireland) 1997[^f00010] are amended in accordance with articles 40 to 43.
 
-#### 40. Insertion of regulation 4A
+#### 40. Insertion of regulation 4A[^c-1d3627c51036449229ca8831a2134856]
 
 After regulation 4 insert—
 
@@ -1307,7 +1317,7 @@ After regulation 4 insert—
 
 .
 
-#### 41. Further amendment of Part 1 of the Regulations
+#### 41. Further amendment of Part 1 of the Regulations[^c-fd6d49108cbdc81377c3b6ad27ec27ed]
 
 (1) Part 1 is amended as follows.
 
@@ -1352,7 +1362,7 @@ After regulation 4 insert—
 
   .
 
-#### 42. Amendment of Parts 3 and 4 of the Regulations
+#### 42. Amendment of Parts 3 and 4 of the Regulations[^c-29bfd3322cbe92ea14ca418be600e199]
 
 (1) Parts 3 and 4 are amended as follows.
 
@@ -1376,7 +1386,7 @@ After regulation 4 insert—
 
 .
 
-#### 43. Amendment of Part 5 of the Regulations
+#### 43. Amendment of Part 5 of the Regulations[^c-add59b0b4959370f2ca1b68f66dd5810]
 
 (1) Part 5 is amended as follows.
 
@@ -1410,7 +1420,7 @@ After regulation 4 insert—
 
 ### Amendment of the Property (Discharge of Mortgage by Receipt) (Northern Ireland) Order 1983
 
-#### 44. Amendment of the Property (Discharge of Mortgage by Receipt) (Northern Ireland) Order 1983
+#### 44. Amendment of the Property (Discharge of Mortgage by Receipt) (Northern Ireland) Order 1983[^c-527125f8502d08bdb8c68f16ecec24fd]
 
 For Article 3(6)(b) of the Property (Discharge of Mortgage by Receipt) (Northern Ireland) Order 1983[^f00011] substitute—
 
@@ -1719,21 +1729,109 @@ This article makes a minor amendment to the 1983 Order to allow the Registrar of
 
 [^f00002]: Footnote: [2001 c. 9 (N.I.)](https://www.legislation.gov.uk/nia/2001/9)
 
+[^c-57d7cec0f1c4ae3df81058ab32f33f66]: Commencement: Art. 1 in operation at 26.11.2026, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2026/206/article/1/2)
+
+[^c-dd9d493f4318d3cf0d07b8a17cf2c215]: Commencement: Art. 2 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
 [^f00003]: Footnote: [1970 c. 18 (N.I.)](https://www.legislation.gov.uk/apni/1970/18) relevant amending Order [S.R. 2011 No.158](https://www.legislation.gov.uk/nisr/2011/158) (N.I.)
+
+[^c-53e1c030c5e1d9ed0ac393ec9b82b0ab]: Commencement: Art. 3 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-f47ab4b21b434750a3632b136a1327df]: Commencement: Art. 4 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-7350fddbd420ac9c01c4a06daf41f6d3]: Commencement: Art. 5 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-d6918c4308df80da77b9df98a6e5cde3]: Commencement: Art. 6 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-6f9e950f785fa73881c5e755cedee018]: Commencement: Art. 7 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
 
 [^f00004]: Footnote: [1835 c.62](https://www.legislation.gov.uk/ukpga/1835/62)
 
+[^c-ce16f75b76485537c71a7c2e171faaef]: Commencement: Art. 8 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-b706a1666d91d774d6e1be1695808278]: Commencement: Art. 9 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-0e62243886d298623856ece18d3fb584]: Commencement: Art. 10 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-5965acce1386ddc4820d9fb63905c220]: Commencement: Art. 11 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
 [^f00005]: Footnote: [2001 c.5 (N.I.)](https://www.legislation.gov.uk/nia/2001/5)
+
+[^c-6f600f7d950651d4227813ff213280fa]: Commencement: Art. 12 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
 
 [^f00006]: Footnote: [1954 Chapter 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
+[^c-4863dbbf7c2b64d462a7e95a16adbf75]: Commencement: Art. 13 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-17aee96046f410384fb71b10d24292eb]: Commencement: Art. 14 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-a441999dce67cde83bf8bbc86e86aa09]: Commencement: Art. 15 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-3b004244b8dee8e2b33a6fd0c7e6fc22]: Commencement: Art. 16 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-c4b0d9de3cfa10437685e1e1fadf95a1]: Commencement: Art. 17 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-baf6f0b62c18c7455a9b5d3239caf26b]: Commencement: Art. 18 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-ceb518bcc606ad58c3416a5ce1038135]: Commencement: Art. 19 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-222b248866483d29955247eac4806dd4]: Commencement: Art. 20 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
 [^f00007]: Footnote: [1997 No. 1179 (N.I. 8)](https://www.legislation.gov.uk/nisi/1997/1179) as amended by [2001 c.5 (N.I.)](https://www.legislation.gov.uk/nia/2001/5)
+
+[^c-6f87d81b8477c6e5d1969d5eb06b1b13]: Commencement: Art. 21 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-c7a47e04dad2b6fa1c954996e76d1db4]: Commencement: Art. 22 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-e6d45e5b110b1ccc76c31b2bd6ecfdf0]: Commencement: Art. 23 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-192b40919d4f9fb2ad05ecea21d129d4]: Commencement: Art. 24 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-52093f85f2fc8c13b09b8d089e528316]: Commencement: Art. 25 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-bc8aa6eb15ad633b03c753cff6dda296]: Commencement: Art. 26 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-c069ef34b9971e30a90901fdb1c1b971]: Commencement: Art. 27 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
 
 [^f00008]: Footnote: [S.R. 1994 No. 424](https://www.legislation.gov.uk/nisr/1994/424) as amended by [S.R. 2000 No. 165](https://www.legislation.gov.uk/nisr/2000/165), [S.R. 2002 No. 229](https://www.legislation.gov.uk/nisr/2002/229), [S.R. 2007 No. 4](https://www.legislation.gov.uk/nisr/2007/4) and [S.R. 2011 No. 141](https://www.legislation.gov.uk/nisr/2011/141)
 
+[^c-cec001a732eaab8e418d097c0aa2d2d1]: Commencement: Art. 28 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-18a8b70509d644470a098d66bdfa6504]: Commencement: Art. 29 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-58ae2386998a05b39363ab018bd07a55]: Commencement: Art. 30 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-293548f223eaeb585c6b7090bc9faadd]: Commencement: Art. 31 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-f9618b8d224b2262ea809f34b0e129b9]: Commencement: Art. 32 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-aec250345139a36bf570e45f27c3bbfe]: Commencement: Art. 33 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
 [^f00009]: Footnote: [1970 c.25 (N.I.)](https://www.legislation.gov.uk/apni/1970/25)
 
+[^c-d39e01c66ff987efe75d619593047a52]: Commencement: Art. 34 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-f19afb66f9776a959af4110170dbf762]: Commencement: Art. 35 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-ef0a56412c7b65629b6d0347ce4dd60d]: Commencement: Art. 36 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-4fb1854f35e2938825bfb2bc51e6664b]: Commencement: Art. 37 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-ead9660ac06f023259d0ce5143ed4746]: Commencement: Art. 38 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-3f9c0bff54801643eb56bdb09c4d5ae9]: Commencement: Art. 39 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
 [^f00010]: Footnote: [S.R. 1997 No. 28](https://www.legislation.gov.uk/nisr/1997/28) regulations 13 and 14 as amended by [S.R. 2007 No. 5](https://www.legislation.gov.uk/nisr/2007/5)
+
+[^c-1d3627c51036449229ca8831a2134856]: Commencement: Art. 40 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-fd6d49108cbdc81377c3b6ad27ec27ed]: Commencement: Art. 41 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-29bfd3322cbe92ea14ca418be600e199]: Commencement: Art. 42 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-add59b0b4959370f2ca1b68f66dd5810]: Commencement: Art. 43 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
+
+[^c-527125f8502d08bdb8c68f16ecec24fd]: Commencement: Art. 44 not in operation at made date, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2026/206/article/1/3)
 
 [^f00011]: Footnote: [1983 No. 766 (N.I. 9)](https://www.legislation.gov.uk/nisi/1983/766)
 

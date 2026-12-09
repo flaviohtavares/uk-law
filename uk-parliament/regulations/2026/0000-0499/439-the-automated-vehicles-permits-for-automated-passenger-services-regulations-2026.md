@@ -208,7 +208,7 @@ before the end of the period of 14 days that begins with the day after the day o
   - (vii) as to the details specified in the permit in accordance with [section 82](https://www.legislation.gov.uk/ukpga/2024/10/section/82) [(4)](https://www.legislation.gov.uk/ukpga/2024/10/section/82) of [the 2024 Act](https://www.legislation.gov.uk/ukpga/2024/10/contents) (details that a permit must specify);
 - (b) the “**review period**” means the period that begins on the date of the relevant decision to be reviewed and ends when either of the following criteria is satisfied—
   - (i) the applicant or the permit holder has requested an internal review of that decision within the period in paragraph (2)(a) and the outcome of that internal review has been sent to the applicant or the permit holder;
-  - (ii) the applicant or the permit holder did not request an internal review within the period in paragraph (2)(b) and that period has passed;
+  - (ii) the applicant or the permit holder did not request an internal review within the period in paragraph (2)(a) and that period has passed;
 - (c) a reference to the permit holder in relation to a suspended or withdrawn permit is a reference to the person who was the permit holder immediately before the suspension or withdrawal took effect.
 
 ## 10. Disclosure and use of information

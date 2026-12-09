@@ -3,16 +3,16 @@ title: The Police Pension Fund Regulations 2007
 id: uksi/2007/1932
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-05'
-text_date: null
-extent: null
+text_date: '2007-08-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1932
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1932/pdfs/uksiem_20071932_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1932/pdfs/uksi_20071932_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1932/made/data.pdf
-pending_changes: 43
+- http://www.legislation.gov.uk/uksi/2007/1932/data.pdf
+pending_changes: 48
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Police Pension Fund Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (48).** Text as at 2007-08-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1932
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1932
 
@@ -46,7 +50,7 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 In accordance with section 1(1) of that Act, the Treasury[^f00002] have consented to the making of these Regulations and the Secretary of State has consulted with the Police Negotiating Board for the United Kingdom[^f00003].
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-546c7a29e5981e7181d3ca538069f33e]
 
 (1) These Regulations may be cited as the Police Pension Fund Regulations 2007.
 
@@ -59,7 +63,7 @@ In accordance with section 1(1) of that Act, the Treasury[^f00002] have consente
 
 (4) These Regulations extend to England and Wales.
 
-## 2. Interpretation
+## 2. Interpretation[^c-ea885b99bc2d5e72fcf29335b9f9d3cb]
 
 In these Regulations—
 
@@ -77,7 +81,7 @@ In these Regulations—
 - “relevant service” has the meaning given by section 97(1) of the 1996 Act; and
 - “serviceman” in relation to the 1987 Regulations has the meaning given by Schedule A to those Regulations; and in relation to the 2006 Regulations has the meaning given by Schedule 1 to those Regulations.
 
-## 3. Establishment, maintenance and operation of a police pension fund
+## 3. Establishment, maintenance and operation of a police pension fund[^c-0146dde209cc452e61385f26f5b206c6]
 
 (1) Every police authority shall establish a police pension fund.
 
@@ -99,7 +103,7 @@ In these Regulations—
 - (c) in accordance with regulations 6 and 7, the provisions of the Injury Benefit Regulations mentioned in regulation 6(3); and
 - (d) any other previous Regulations making provision for police pensions, in connection with rights acquired and liabilities incurred under such Regulations (including such rights and liabilities which have been transferred to a police authority).
 
-## 4. Particular payments into and out of the police pension fund
+## 4. Particular payments into and out of the police pension fund[^c-655d3153bd809cdf7f9efcaceb466c32]
 
 (1) Without prejudice to the generality of regulation 3(5), the following shall be receivable by a police authority into the police pension fund—
 
@@ -121,7 +125,7 @@ In these Regulations—
 - (e) transfer values payable under regulation F10 of the 1987 Regulations or regulation 78 of the 2006 Regulations; and
 - (f) amounts payable on behalf of a regular police officer under regulation 84 of the 2006 Regulations.
 
-## 5. Police authority contributions
+## 5. Police authority contributions[^c-f3836e91dce66c306dbc042b093de092]
 
 (1) In each financial year a police authority shall transfer from the police fund into the police pension fund contributions (referred to in these Regulations as police authority contributions) at the rate of 24.6% of the pensionable pay of a regular police officer in respect of any period during which pension contributions are paid by the officer under regulation G2(1) of the 1987 Regulations or regulation 7(1) of the 2006 Regulations or are treated as being so paid.
 
@@ -152,7 +156,7 @@ the police authority shall transfer from the police fund into the police pension
 
 (10) Where a police authority continues to pay a pension in whole or in part in a case where they have a discretion to withdraw the whole or any part of it under regulation K4 of the 1987 Regulations or regulation 52 of the 2006 Regulations, the police authority shall in a financial year transfer from the police fund into the police pension fund an amount equal to the amount of pension paid during that financial year to the regular police officer.
 
-## 6. Awards under the Police (Injury Benefit) Regulations 2006
+## 6. Awards under the Police (Injury Benefit) Regulations 2006[^c-4020cd03af64b2dcd519feaeb0ec67f1]
 
 (1) Subject to the following provisions of this regulation and regulation 7, awards payable under the Injury Benefit Regulations shall be paid out of the police fund.
 
@@ -167,7 +171,7 @@ the police authority shall transfer from the police fund into the police pension
 
 (4) In this regulation “the prevention of duplication provisions” means regulation E7 of the 1987 Regulations and regulation 27 of the Injury Benefit Regulations.
 
-**7.** (1) This paragraph applies where—
+**7.**[^c-8812e97bfc536d3fb76145a3c35a531d] (1) This paragraph applies where—
 
 - (a) a person would be entitled to receive, in respect of any particular period, payments on account of an award under the provisions of the Injury Benefit Regulations mentioned in regulation 6(3), and an award under the 1987 Regulations or the 2006 Regulations, in respect of the death of the same person, but for the prevention of duplication provisions; and
 - (b) the entitlement of that person to each of those awards arose on or after 1st April 2006.
@@ -190,7 +194,7 @@ the police authority shall transfer from the police fund into the police pension
 - (b) an award under the 1987 Regulations shall be construed as references to an award under those Regulations, other than under the provisions of those Regulations mentioned in regulation 6(3); and
 - (c) an award under the Injury Benefit Regulations shall be construed as references to an award under the provisions of the 1987 Regulations mentioned in regulation 6(3).
 
-## 8. Transfers between the police pension fund and the police fund
+## 8. Transfers between the police pension fund and the police fund[^c-d279eaf8fb3ae1adc5c922d734cc59cf]
 
 (1) Where, in respect of any financial year, the amount shown in the accounts of the police pension fund as expended (including transfers payable) exceeds the amount shown in those accounts as receivable (including transfers receivable), the police authority shall transfer from the police fund to the police pension fund an amount equal to the difference between those amounts.
 
@@ -198,7 +202,7 @@ the police authority shall transfer from the police fund into the police pension
 
 (3) For the purposes of this regulation, no account shall be taken of payments made by the Secretary of State or the police authority under regulation 9.
 
-## 9. Payments by the Secretary of State and by a police authority
+## 9. Payments by the Secretary of State and by a police authority[^c-d45fab9bc7b7ed3010cd804d76e085a7]
 
 (1) Where a police authority’s audited accounts show that the authority has transferred an amount into the police pension fund under regulation 8(1) the Secretary of State shall pay to the authority a sum not exceeding that amount out of moneys provided by Parliament.
 
@@ -208,7 +212,7 @@ the police authority shall transfer from the police fund into the police pension
 
 (4) Where, on the basis of information provided to the Secretary of State under regulation 10, the Secretary of State is of the opinion that a police authority is likely to make a transfer of an amount in respect of any financial year under regulation 8(2), the Secretary of State may require the authority to pay a sum not exceeding that amount into the Consolidated Fund.
 
-## 10. Provision of information
+## 10. Provision of information[^c-df76aab7e673ce1f645daae5cb58fe17]
 
 (1) The Secretary of State may by written notice to a police authority require the police authority to prepare and send to him such information, accounts and reports—
 
@@ -226,13 +230,13 @@ as he may specify.
 
 (4) A police authority shall respond to a notice under paragraph (1) within such period as the Secretary of State shall specify in that notice, or within such longer period as he may in any particular case allow.
 
-## 11. Further sums payable out of the police pension fund and the police fund
+## 11. Further sums payable out of the police pension fund and the police fund[^c-1614c2794c964b832a2e4dab1393dba3]
 
 (1) Subject to regulation 4(2)(f), any charge, interest or penalty payable by a police authority in connection with the Regulations mentioned in regulation 3(6) shall be payable out of the police fund.
 
 (2) Any administrative cost arising from administering pension arrangements under the 1987 Regulations, the 2006 Regulations, the Injury Benefit Regulations and any other previous Regulations making provision for police pensions shall be payable out of the police fund.
 
-## 12. Particular cases
+## 12. Particular cases[^c-009a9d3be0a42766ead09b488621bc09]
 
 (1) In the application of these Regulations to the Secretary of State as police authority in relation to an inspector of constabulary, these Regulations shall have effect subject to the following modifications.
 
@@ -244,13 +248,13 @@ as he may specify.
 
 (5) Regulations 3(4), 5(7), (8) and (9), 9 and 10 shall not apply.
 
-**13.** (1) All awards payable under the 1987 Regulations by the Secretary of State by reason that he is treated as the police authority in relation to an overseas policeman and a police officer engaged on relevant service shall be payable out of the police pension fund if they were payable immediately before 1st April 2006.
+**13.**[^c-ca0aee133b0d11d100dee12fdec0c95d] (1) All awards payable under the 1987 Regulations by the Secretary of State by reason that he is treated as the police authority in relation to an overseas policeman and a police officer engaged on relevant service shall be payable out of the police pension fund if they were payable immediately before 1st April 2006.
 
 (2) The police pension fund mentioned in paragraph (1) shall be the fund established and maintained by the Secretary of State as police authority in relation to an inspector of constabulary.
 
-**14.** There shall be payable out of moneys provided by Parliament any award under the regulations mentioned in regulation 3(6)(a) and (d) to or in respect of a person who last served as commissioner of police of the metropolis before 1st April 2006.
+**14.**[^c-7c91c949f9678c165c2bdd8590565b92] There shall be payable out of moneys provided by Parliament any award under the regulations mentioned in regulation 3(6)(a) and (d) to or in respect of a person who last served as commissioner of police of the metropolis before 1st April 2006.
 
-## 15. Amendment of the 1987 Regulations, the 2006 Regulations and the Injury Benefit Regulations
+## 15. Amendment of the 1987 Regulations, the 2006 Regulations and the Injury Benefit Regulations[^c-5d8aa9e93fc51255e05cc506c97c83a3]
 
 (1) Schedule 1 to these Regulations, which amends the 1987 Regulations, has effect.
 
@@ -280,9 +284,9 @@ Two of the Lords Commissioners of Her Majesty’s Treasury
 
 Regulation 15(1)
 
-**1.** The 1987 Regulations are amended as follows.
+**1.**[^c-6ef3bf2d44429135557c31c5af1a99d4] The 1987 Regulations are amended as follows.
 
-**2.** (1) Regulation A15 (alterations in police areas) is amended as follows.
+**2.**[^c-d451db9d14dfc75467c11392c5601453] (1) Regulation A15 (alterations in police areas) is amended as follows.
 
 (2) In paragraph (1)—
 
@@ -298,11 +302,11 @@ Regulation 15(1)
 
 (5) In paragraph 4(a), after the words “any reference to a”, insert “police pension fund or a”.
 
-**3.** Regulation L2 (funds out of which and into which payments are to be made) is revoked.
+**3.**[^c-1c22879c02c6e3ee18c9f3f95649398b] Regulation L2 (funds out of which and into which payments are to be made) is revoked.
 
-**4.** In regulation M19(1) (application of general regulations to pension credit benefits and pensions credit members), the words “Regulation L2 (funds out of which and into which payments are to be made)” are omitted.
+**4.**[^c-592ee23691ebde112ee760704d9aa3d8] In regulation M19(1) (application of general regulations to pension credit benefits and pensions credit members), the words “Regulation L2 (funds out of which and into which payments are to be made)” are omitted.
 
-**5.** In Schedule A (glossary of expressions), before the definition of “regular policeman” insert—
+**5.**[^c-5605750efbff00730872292b92f5f8d9] In Schedule A (glossary of expressions), before the definition of “regular policeman” insert—
 
 > “police pension fund” means a fund established and maintained in accordance with the Police Pension Fund Regulations 2007;
 
@@ -312,14 +316,14 @@ Regulation 15(1)
 
 Regulation 15(2)
 
-**1.** The 2006 Regulations are amended as follows.
+**1.**[^c-4c38a0313e9fa3ec4af9ceec00c3ac34] The 2006 Regulations are amended as follows.
 
-**2.** In regulation 86 (alterations in police areas)—
+**2.**[^c-506b991c08faf9ddd5336a1f5621940f] In regulation 86 (alterations in police areas)—
 
 - (a) after “police authority” (in both places) insert “, police pension fund”; and
 - (b) for “and fund” (in each place) substitute “pension fund and police fund”.
 
-**3.** In Schedule 1 (glossary of expressions), after the definition of “police force” insert—
+**3.**[^c-bee12a03df89883927a4cea1e5a5aa40] In Schedule 1 (glossary of expressions), after the definition of “police force” insert—
 
 > “police pension fund” means a fund established and maintained in accordance with the Police Pension Fund Regulations 2007;
 
@@ -329,9 +333,9 @@ Regulation 15(2)
 
 Regulation 15(3)
 
-**1.** The Injury Benefit Regulations are amended as follows.
+**1.**[^c-b8f48d98972e305b0cb4b2082cdacc25] The Injury Benefit Regulations are amended as follows.
 
-**2.** In regulation 42 (funds out of which and into which payments are to be made)—
+**2.**[^c-a70cebc6e9c2bdbe66c7e1eed6b16d0a] In regulation 42 (funds out of which and into which payments are to be made)—
 
 - (a) in paragraph (1), after “the following paragraphs” insert “and by the Police Pension Fund Regulations 2007”.
 - (b) in paragraph (2), after “police of the metropolis” insert “before 1st April 2006”.
@@ -358,7 +362,11 @@ The Regulations have effect from 1st April 2006, apart from regulation 15(2) and
 
 [^f00003]: Footnote: See section 61 of the Police Act 1996.
 
+[^c-546c7a29e5981e7181d3ca538069f33e]: Commencement: Reg. 1 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
 [^f00004]: Footnote: Retrospective effect is permitted by section 1(5) of the Police Pensions Act 1976.
+
+[^c-ea885b99bc2d5e72fcf29335b9f9d3cb]: Commencement: Reg. 2 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
 
 [^f00005]: Footnote: [S.I. 1987/257](https://www.legislation.gov.uk/uksi/1987/257).
 
@@ -368,6 +376,52 @@ The Regulations have effect from 1st April 2006, apart from regulation 15(2) and
 
 [^f00008]: Footnote: [S.I. 2006/932](https://www.legislation.gov.uk/uksi/2006/932).
 
+[^c-0146dde209cc452e61385f26f5b206c6]: Commencement: Reg. 3 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
 [^f00009]: Footnote: See section 21 of the Local Government Act [2003 (c. 26)](https://www.legislation.gov.uk/ukpga/2003/26) and, in particular, subsection (4)(e).
 
+[^c-655d3153bd809cdf7f9efcaceb466c32]: Commencement: Reg. 4 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
 [^f00010]: Footnote: [S.I. 1987/2215](https://www.legislation.gov.uk/uksi/1987/2215).
+
+[^c-f3836e91dce66c306dbc042b093de092]: Commencement: Reg. 5 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-4020cd03af64b2dcd519feaeb0ec67f1]: Commencement: Reg. 6 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-8812e97bfc536d3fb76145a3c35a531d]: Commencement: Reg. 7 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-d279eaf8fb3ae1adc5c922d734cc59cf]: Commencement: Reg. 8 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-d45fab9bc7b7ed3010cd804d76e085a7]: Commencement: Reg. 9 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-df76aab7e673ce1f645daae5cb58fe17]: Commencement: Reg. 10 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-1614c2794c964b832a2e4dab1393dba3]: Commencement: Reg. 11 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-009a9d3be0a42766ead09b488621bc09]: Commencement: Reg. 12 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-ca0aee133b0d11d100dee12fdec0c95d]: Commencement: Reg. 13 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-7c91c949f9678c165c2bdd8590565b92]: Commencement: Reg. 14 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-5d8aa9e93fc51255e05cc506c97c83a3]: Commencement: Reg. 15 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-6ef3bf2d44429135557c31c5af1a99d4]: Commencement: Sch. 1 para. 1 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-d451db9d14dfc75467c11392c5601453]: Commencement: Sch. 1 para. 2 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-1c22879c02c6e3ee18c9f3f95649398b]: Commencement: Sch. 1 para. 3 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-592ee23691ebde112ee760704d9aa3d8]: Commencement: Sch. 1 para. 4 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-5605750efbff00730872292b92f5f8d9]: Commencement: Sch. 1 para. 5 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-4c38a0313e9fa3ec4af9ceec00c3ac34]: Commencement: Sch. 2 para. 1 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-506b991c08faf9ddd5336a1f5621940f]: Commencement: Sch. 2 para. 2 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-bee12a03df89883927a4cea1e5a5aa40]: Commencement: Sch. 2 para. 3 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-b8f48d98972e305b0cb4b2082cdacc25]: Commencement: Sch. 3 para. 1 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)
+
+[^c-a70cebc6e9c2bdbe66c7e1eed6b16d0a]: Commencement: Sch. 3 para. 2 in force at 1.8.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/1932/regulation/1/2)

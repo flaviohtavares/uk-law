@@ -81,9 +81,7 @@ The Secretary of State for Work and Pensions, with the consent of the Treasury *
   - (i (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] showing the amount of payments it has made from 1st April to 30th September of that relevant year; and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
   - (ii (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] estimating the total amount of payments it believes it will make between 1st April and 31st March of that relevant year. *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 - (f (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] showing the amount of payments made during the relevant year, by *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7] 30th April[^c-2a6d521e887bb961fca3423e6a998382] *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7] in the following relevant year; and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-- (g (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] except where the claim is a non-audit claim,[^c-56980850fc2ca2f83fb3000a00c624e7] *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7] by 30th September in a relevant year— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-  - (i (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] showing the amount of payments made during the previous relevant year, and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-  - (ii (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] certified by the auditor of the relevant authority that the entries on the claim are fairly stated. *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
+- (g (Extent: E) (affected by repeal, see note))[^M_F_a03fc066-c09d-4fb1-e1b1-dea16a4c6c9c][^c-58d423a64ff3928a84737f90fea093f7] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
 (3 (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] Claims submitted by a relevant authority in accordance with paragraph (2) of this article shall be signed— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
@@ -92,21 +90,9 @@ The Secretary of State for Work and Pensions, with the consent of the Treasury *
 
 ## 4 (Extent: E) (affected by repeal, see note). Records and information provisions (Extent: E) (affected by repeal, see note)[^c-f9237b74954cf5a6cc394b668aff2a0e][^c-58d423a64ff3928a84737f90fea093f7][^c-58d423a64ff3928a84737f90fea093f7]
 
-(1 (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] A relevant authority shall, in relation to any relevant year— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
+(1 (Extent: E) (affected by repeal, see note))[^M_F_27520d15-614b-4ec9-ebdb-87bb66343427][^c-58d423a64ff3928a84737f90fea093f7] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
-- (a (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] keep such records as are likely to be required for the purpose described in paragraph (2), should there be a final claim by that authority in respect of that year; and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-- (b (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] where there is such a claim, on request— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-  - (i (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] produce such of those records, and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-  - (ii (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] provide such other information, *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-
-  as the auditor may require for the purpose described in paragraph (2). *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-
-(2 (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] The purpose referred to in paragraph (1) is the purpose of satisfying the auditor that— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-
-- (a (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] the entries on the claim form are correctly stated; and *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-- (b (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] expenditure on which the claim is based has been properly incurred, *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
-
-so that a final claim may be made by the date specified in article 3(2)(g). *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
+(2 (Extent: E) (affected by repeal, see note))[^M_F_27520d15-614b-4ec9-ebdb-87bb66343427][^c-58d423a64ff3928a84737f90fea093f7] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
 (3 (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] The relevant authority shall, in relation to any relevant year— *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
@@ -119,9 +105,9 @@ so that a final claim may be made by the date specified in article 3(2)(g). *(Ex
 
 (4 (Extent: E) (affected by repeal, see note))[^c-58d423a64ff3928a84737f90fea093f7] In paragraph (3), “in time” means no later than the end of the period of six weeks beginning with the day on which the request referred to in that paragraph is sent to the relevant authority. *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
-## 5 (Extent: E) (affected by repeal, see note). Audit provisions (Extent: E) (affected by repeal, see note)[^c-58d423a64ff3928a84737f90fea093f7][^c-58d423a64ff3928a84737f90fea093f7]
+## 5 (Extent: E) (affected by repeal, see note). Audit provisions (Extent: E) (affected by repeal, see note)[^M_F_80044ba3-88d6-4e00-ba93-2ee9bef32c54][^c-58d423a64ff3928a84737f90fea093f7][^c-58d423a64ff3928a84737f90fea093f7]
 
-A relevant authority shall procure that the final claim is audited by its auditor by 30th September in the year following the year to which that claim relates. *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . *(Extent: E)* *(affected by repeal, see note)*[^c-58d423a64ff3928a84737f90fea093f7]
 
 ## 6 (Extent: E) (affected by repeal, see note). Payment (Extent: E) (affected by repeal, see note)[^c-b69a055c7a4c02232132219f357539c0][^c-58d423a64ff3928a84737f90fea093f7][^c-58d423a64ff3928a84737f90fea093f7]
 
@@ -201,7 +187,7 @@ This Order does not impose a charge on business.
 
 [^c-2a6d521e887bb961fca3423e6a998382]: Textual amendment: Words in [art. 3(2)(f)](https://www.legislation.gov.uk/uksi/2001/2340/article/3/2/f) substituted (25.7.2014 with effect in accordance with art. 1(2)) by [The Income-related Benefits (Subsidy to Authorities) and Discretionary Housing Payments (Grants) Amendment Order 2014 (S.I. 2014/1667)](https://www.legislation.gov.uk/uksi/2014/1667), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2014/1667/article/1/1), [2(2)(a)](https://www.legislation.gov.uk/uksi/2014/1667/article/2/2/a)
 
-[^c-56980850fc2ca2f83fb3000a00c624e7]: Textual amendment: Words in art. 3(2) inserted (29.9.2004) by [Discretionary Housing Payments (Grants) Amendment Order 2004 (S.I. 2004/2329)](https://www.legislation.gov.uk/uksi/2004/2329), [arts. 1](https://www.legislation.gov.uk/uksi/2004/2329/article/1), [2(3)](https://www.legislation.gov.uk/uksi/2004/2329/article/2/3)
+[^M_F_a03fc066-c09d-4fb1-e1b1-dea16a4c6c9c]: Textual amendment: [Art. 3(2)(g)](https://www.legislation.gov.uk/uksi/2001/2340/article/3/2/g) omitted (22.5.2008 retrospective and with application in accordance with art. 1(3)) by virtue of [The Discretionary Housing Payments (Grants) Amendment Order 2008 (S.I. 2008/1167)](https://www.legislation.gov.uk/uksi/2008/1167), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2008/1167/article/1/1), [2(2)](https://www.legislation.gov.uk/uksi/2008/1167/article/2/2)
 
 [^c-bb064bf0d670347f48a36fd65bd5347f]: Textual amendment: Words in [art. 3(3)(a)](https://www.legislation.gov.uk/uksi/2001/2340/article/3/3/a) omitted (W.) (1.4.2026) by virtue of [The Discretionary Financial Assistance and Discretionary Housing Payments (Amendment and Revocation) Regulations 2026 (S.I. 2026/271)](https://www.legislation.gov.uk/uksi/2026/271), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/271/regulation/1/1), [3(2)](https://www.legislation.gov.uk/uksi/2026/271/regulation/3/2)
 
@@ -210,6 +196,10 @@ This Order does not impose a charge on business.
 [^c-e828d04fee0cc1e4116539150c4d616a]: Textual amendment: [Art. 3(3)(b)](https://www.legislation.gov.uk/uksi/2001/2340/article/3/3/b) omitted (with effect in accordance with art. 8(2) of the amending S.I.) by virtue of [The Income-related Benefits (Subsidy to Authorities) and Discretionary Housing Payments (Grants) Amendment Order 2021 (S.I. 2021/1031)](https://www.legislation.gov.uk/uksi/2021/1031), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2021/1031/article/1/1), [8(4)(b)](https://www.legislation.gov.uk/uksi/2021/1031/article/8/4/b)
 
 [^c-f9237b74954cf5a6cc394b668aff2a0e]: Textual amendment: [Art. 4](https://www.legislation.gov.uk/uksi/2001/2340/article/4) substituted (29.9.2004) by [Discretionary Housing Payments (Grants) Amendment Order 2004 (S.I. 2004/2329)](https://www.legislation.gov.uk/uksi/2004/2329), [arts. 1](https://www.legislation.gov.uk/uksi/2004/2329/article/1), [2(4)](https://www.legislation.gov.uk/uksi/2004/2329/article/2/4)
+
+[^M_F_27520d15-614b-4ec9-ebdb-87bb66343427]: Textual amendment: [Art. 4(1)(2)](https://www.legislation.gov.uk/uksi/2001/2340/article/4/1) omitted (22.5.2008 retrospective and with application in accordance with art. 1(3)) by virtue of [The Discretionary Housing Payments (Grants) Amendment Order 2008 (S.I. 2008/1167)](https://www.legislation.gov.uk/uksi/2008/1167), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2008/1167/article/1), [2(3)](https://www.legislation.gov.uk/uksi/2008/1167/article/2/3)
+
+[^M_F_80044ba3-88d6-4e00-ba93-2ee9bef32c54]: Textual amendment: [Art. 5](https://www.legislation.gov.uk/uksi/2001/2340/article/5) omitted (22.5.2008 retrospective and with application in accordance with art. 1(3) by virtue of [The Discretionary Housing Payments (Grants) Amendment Order 2008 (S.I. 2008/1167)](https://www.legislation.gov.uk/uksi/2008/1167), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2008/1167/article/1/1), [2(4)](https://www.legislation.gov.uk/uksi/2008/1167/article/2/4)
 
 [^c-b69a055c7a4c02232132219f357539c0]: Textual amendment: [Art. 6](https://www.legislation.gov.uk/uksi/2001/2340/article/6) substituted (with effect in accordance with art. 8(2) of the amending S.I.) by [The Income-related Benefits (Subsidy to Authorities) and Discretionary Housing Payments (Grants) Amendment Order 2021 (S.I. 2021/1031)](https://www.legislation.gov.uk/uksi/2021/1031), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2021/1031/article/1/1), [8(5)](https://www.legislation.gov.uk/uksi/2021/1031/article/8/5)
 

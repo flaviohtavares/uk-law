@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 28
 act: Health and Safety at Work etc. Act 1974
 section: '28'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W | S | N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 28
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales; Scotland; Northern Ireland (the versions of this text differ in extent).
 
-## 28. Restrictions on disclosure of information.[^c18894031][^c18894041][^c7810051][^c7810061][^c18894051][^c18894061][^c7810091][^c7809922][^c18581172][^c18930861][^c19678121][^c20459471][^c20955011][^c20954521][^c20955461][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30]
+## 28. Restrictions on disclosure of information.[^c18894031][^c18894041][^c7810051][^c7810061][^c18894051][^c18894061][^c7810091][^c7809922][^c18581172][^c18930861][^c19678121][^c20459471][^c20955011][^c20954521][^c20955461][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30][^c-2b878dc1321925f1bcbf91d00ca3673b]
 
 *Extent: E+W*
 
@@ -82,7 +82,7 @@ and, where an inspector does as aforesaid, he shall give the like information to
 
 (10)[^c7810271] The Broads Authority and every National Park authority shall be deemed to be local authorities for the purposes of this section.
 
-## 28. Restrictions on disclosure of information.[^c18897171][^c18897221][^c7810311][^c7810321][^c7810331][^c7810341][^c7810352][^c18582442][^c18930871][^c19678101][^c20459471][^c20955011][^c20954541][^c20955471][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30]
+## 28. Restrictions on disclosure of information.[^c18897171][^c18897221][^c7810311][^c7810321][^c7810331][^c7810341][^c7810352][^c18582442][^c18930871][^c19678101][^c20459471][^c20955011][^c20954541][^c20955471][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30][^c-2b878dc1321925f1bcbf91d00ca3673b]
 
 *Extent: S*
 
@@ -148,7 +148,7 @@ and, where an inspector does as aforesaid, he shall give the like information to
 
 (10)[^c7810491] For the purposes of this section the Broads Authority shall be treated as a local authority.
 
-## 28. Restrictions on disclosure of information.[^c7809861][^c7809871][^c7809881][^c7809891][^c7809901][^c7809911][^c7809922][^c18622891][^c20459471][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30]
+## 28. Restrictions on disclosure of information.[^c7809861][^c7809871][^c7809881][^c7809891][^c7809901][^c7809911][^c7809922][^c18622891][^c20459471][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-dc242bc46b7f2eeb7b6b308de78bf435][^c-bcd2a7213982d322744a5ee18f3e9064][^c-66a1f1072f7b26345e42d105a896132a][^c-c543e3f5dbf7d436748f23406c431b33][^c-4871700ce426829441a14f098b43202d][^c-92de69a433578ed643ba191af46e63e2][^c-241ca6584a5c0105241ffa860e67cf4c][^c-bf17d5b86ba5da1e3c27c13462069427][^c-8bdddd9a7824f1126fa684e3938b1c84][^c-0277d4a3c615f4416bf54ae2f7d35e57][^c-f4e58bbdcb6f535805bfd3991e401152][^c-cbbb0c5a7af8fed0183b6e69d7693a30][^c-2b878dc1321925f1bcbf91d00ca3673b]
 
 *Extent: N.I.*
 
@@ -289,6 +289,8 @@ and, where an inspector does as aforesaid, he shall give the like information to
 [^c-f4e58bbdcb6f535805bfd3991e401152]: Modification: [S. 28](https://www.legislation.gov.uk/ukpga/1974/37/section/28) applied (with modifications) (21.4.2018) by [The Personal Protective Equipment (Enforcement) Regulations 2018 (S.I. 2018/390)](https://www.legislation.gov.uk/uksi/2018/390), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/390/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/390/schedule/2) (with [reg. 2(1)-(3)](https://www.legislation.gov.uk/uksi/2018/390/regulation/2/1))
 
 [^c-cbbb0c5a7af8fed0183b6e69d7693a30]: Modification: [S. 28](https://www.legislation.gov.uk/ukpga/1974/37/section/28) applied (with modifications) (21.4.2018) by [The Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (S.I. 2018/389)](https://www.legislation.gov.uk/uksi/2018/389), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/389/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/389/schedule/2) (with [reg. 2](https://www.legislation.gov.uk/uksi/2018/389/regulation/2))
+
+[^c-2b878dc1321925f1bcbf91d00ca3673b]: Modification: [S. 28](https://www.legislation.gov.uk/ukpga/1974/37/section/28) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c-81628daf04c7e967672bebceaa783293]: Textual amendment: Words in s. 28(1)(a) inserted (1.4.2014) by [Energy Act 2013 (c. 32)](https://www.legislation.gov.uk/ukpga/2013/32), [s. 156(1)](https://www.legislation.gov.uk/ukpga/2013/32/section/156/1), [Sch. 12 para. 9(2)](https://www.legislation.gov.uk/ukpga/2013/32/schedule/12/paragraph/9/2); [S.I. 2014/251](https://www.legislation.gov.uk/uksi/2014/251), [art. 4](https://www.legislation.gov.uk/uksi/2014/251/article/4)
 

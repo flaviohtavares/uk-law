@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **SEA FISHERIES**. Re
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Sea Fish (Conservation) Act 1967](../uk-parliament/acts/public/1967/84-sea-fish-conservation-act-1967.md) — 210 regulations on this topic made under it
+- [Sea Fish (Conservation) Act 1967](../uk-parliament/acts/public/1967/84-sea-fish-conservation-act-1967.md) — 209 regulations on this topic made under it
 - [Fisheries Act 1981](../uk-parliament/acts/public/1981/29-fisheries-act-1981/README.md) *(changes pending)* — 143 regulations on this topic made under it
 - [Sea Fisheries (Shellfish) Act 1967](../uk-parliament/acts/public/1967/83-sea-fisheries-shellfish-act-1967.md) *(changes pending)* — 65 regulations on this topic made under it
 - [Inshore Fishing (Scotland) Act 1984](../uk-parliament/acts/public/1984/26-inshore-fishing-scotland-act-1984.md) — 30 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-611 in force.
+610 in force.
 
 **2026**
 
@@ -267,7 +267,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Order 2007](../scotland/regulations/2007/0000-0499/186-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-order-2007.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Revocation Order 2007](../scotland/regulations/2007/0000-0499/239-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-revocation-order.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Loch Creran) Order 2007](../scotland/regulations/2007/0000-0499/185-the-inshore-fishing-prohibited-methods-of-fishing-loch-creran-order-2007.md) *(as originally made)*
-- [The Sea Fish (Prohibited Methods of Fishing) (Firth of Clyde) Order 2007](../scotland/regulations/2007/0000-0499/63-the-sea-fish-prohibited-methods-of-fishing-firth-of-clyde-order-2007.md) *(changes pending)*
 - [The Sea Fishing (Enforcement of Community Quota and Third Country Fishing Measures) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/127-the-sea-fishing-enforcement-of-community-quota-and-third-country-fishing-measure.md) *(as originally made)*
 - [The Sea Fishing (Prohibition on the Removal of Shark Fins) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/39-the-sea-fishing-prohibition-on-the-removal-of-shark-fins-scotland-order-2007.md)
 - [The Undersized Bass (Revocation) Order 2007](../uk-parliament/regulations/2007/0500-0999/857-the-undersized-bass-revocation-order-2007.md) *(changes pending)*

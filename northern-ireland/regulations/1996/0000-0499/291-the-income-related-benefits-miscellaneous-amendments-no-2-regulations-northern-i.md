@@ -3,14 +3,14 @@ title: The Income-Related Benefits (Miscellaneous Amendments No. 2) Regulations 
 id: nisr/1996/291
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-07-17'
-text_date: null
-extent: null
+text_date: '1996-08-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/291
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/291/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/nisr/1996/291/data.pdf
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,11 @@ summary: ''
 
 # The Income-Related Benefits (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (4).** Text as at 1996-08-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/291
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 291
 
@@ -34,7 +38,7 @@ Coming into operation in accordance with regulation 1(1)
 
 The Department of Health and Social Services for Northern Ireland, in exercise of the powers conferred on it by sections 122(1), 129(2) and (4) and 132(3) and (4)(*b*) of the Social Security Contributions and Benefits (Northern Ireland) Act 1992[^f00001] and of all other powers enabling it in that behalf, with the consent of the Department of the Environment for Northern Ireland[^f00002] in so far as relates to regulation 2(*b*) of these Regulations, and after agreement by the Social Security Advisory Committee that proposals in respect of these Regulations should not be referred to it[^f00003]), hereby makes the following Regulations:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-1bbd6ced9cb8c0a7bfca43126e7c581b]
 
 (1) These Regulations may be cited as the Income-Related Benefits (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 1996 and shall come into operation as follows—
 
@@ -59,7 +63,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 (3) The Interpretation Act (Northern Ireland) 1954[^f00006] shall apply to these Regulations as it applies to a Measure of the Northern Ireland Assembly.
 
-## 2. Amendment to the calculation of a student’s grant income
+## 2. Amendment to the calculation of a student’s grant income[^c-0690fbae6b09f25a4d27f134c15dcefe][^c-432fa7caf886998993fcdce10742cc4a][^c-bde2426d321db7f15f31559c1a760ff6][^c-01bd83a551ada6b25bc7362fb7d74bad]
 
 In the following provisions (which all relate to the calculation of a student’s grant income) for “£278” in each place where it occurs there shall be substituted “£280”—
 
@@ -68,11 +72,15 @@ In the following provisions (which all relate to the calculation of a student’
 - (c) regulation 38(2)(*f*) of the Family Credit (General) Regulations (Northern Ireland) 1987[^f00007];
 - (d) regulation 42(2)(*e*) of the Disability Working Allowance (General) Regulations (Northern Ireland) 1992[^f00008].
 
-## 3. Amendment of regulation 51 of the Housing Benefit Regulations
+## 3. Amendment of regulation 51 of the Housing Benefit Regulations[^c-d7c858b590ee0c7563d7cf31a5662861]
+
+**Not yet in force.**
 
 In regulation 51(1) of the Housing Benefit Regulations (eligible rent) for “£17·40” there shall be substituted “£17·45”.
 
-## 4. Revocation
+## 4. Revocation[^c-514fbb0881cc3dc5fa7be1993574d2e8]
+
+**Not yet in force.**
 
 Regulations 3, 4 and 5 of the Social Security Benefits (Miscellaneous Amendments) Regulations (Northern Ireland) 1995[^f00009] are hereby revoked.
 
@@ -114,14 +122,28 @@ In so far as these Regulations are required, for the purposes of regulation 2(*b
 
 [^f00003]: Footnote: *See* section 150(1)(*b*) of the Social Security Administration (Northern Ireland) Act [1992 (c. 8)](https://www.legislation.gov.uk/ukpga/1992/8)
 
+[^c-1bbd6ced9cb8c0a7bfca43126e7c581b]: Commencement: Reg. 1 in operation at 1.8.1996, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1996/291/regulation/1/1/a)
+
 [^f00004]: Footnote: [S.R. 1987 No. 459](https://www.legislation.gov.uk/nisr/1987/459); relevant amending Regulations are [S.R. 1995 No. 280](https://www.legislation.gov.uk/nisr/1995/280)
 
 [^f00005]: Footnote: [S.R. 1987 No. 461](https://www.legislation.gov.uk/nisr/1987/461); relevant amending Regulations are [S.R. 1995 No. 280](https://www.legislation.gov.uk/nisr/1995/280)
 
 [^f00006]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
+[^c-0690fbae6b09f25a4d27f134c15dcefe]: Commencement: Reg. 2(a) comes into force in accordance with reg. 1(1)(b)
+
+[^c-432fa7caf886998993fcdce10742cc4a]: Commencement: Reg. 2(b) comes into force in accordance with reg. 1(1)(c)(i)(ii)
+
+[^c-bde2426d321db7f15f31559c1a760ff6]: Commencement: Reg. 2(c) comes into force in accordance with reg. 1(1)(d)(i)(ii)
+
+[^c-01bd83a551ada6b25bc7362fb7d74bad]: Commencement: Reg. 2(d) comes into force in accordance with reg. 1(1)(d)(i)(ii)
+
 [^f00007]: Footnote: [S.R. 1987 No. 463](https://www.legislation.gov.uk/nisr/1987/463); relevant amending Regulations are [S.R. 1995 No. 280](https://www.legislation.gov.uk/nisr/1995/280)
 
 [^f00008]: Footnote: [S.R. 1992 No. 78](https://www.legislation.gov.uk/nisr/1992/78); relevant amending Regulations are [S.R. 1995 No. 280](https://www.legislation.gov.uk/nisr/1995/280)
+
+[^c-d7c858b590ee0c7563d7cf31a5662861]: Commencement: Reg. 3 comes into force in accordance with reg. 1(1)(c)
+
+[^c-514fbb0881cc3dc5fa7be1993574d2e8]: Commencement: Reg. 4 in operation at 3.9.1996, see [reg. 1(1)(e)](https://www.legislation.gov.uk/nisr/1996/291/regulation/1/1/e)
 
 [^f00009]: Footnote: [S.R. 1995 No. 280](https://www.legislation.gov.uk/nisr/1995/280)

@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 19
 act: Health and Safety at Work etc. Act 1974
 section: '19'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 19
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 19. Appointment of inspectors.[^c18887031][^c18887061][^c18887131][^c7807461][^c7807471][^c18887141][^c18887151][^c18887161][^c18579981][^c19677701][^c20459361][^c20954891][^c20954381][^c20955341][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-0499e26a03538ea1d8eda6ceb2078669][^c-23fde049cf685cf3abea10f749317368][^c-e67da00bfbb68d9c9a6dd8bf67c0441f][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-ec168a840a406d01236d93e7f84e66aa][^c-66a1f1072f7b26345e42d105a896132a][^c-cf22fdc995210e439a41fbcfbac35ba8][^c-7271194b82074fcbd37965884f3cf752][^c-b81e4dc07840142fe59cdd8cbbbfdf4a][^c-4871700ce426829441a14f098b43202d][^c-531509502c0d62a1f5094e8082719ca8][^c-b300245b622b89a7ba0d00ace3227040][^c-b636e70b81740b31129a720a997c6f38][^c-2ca803e9a4b2c5e809471b7bc948f145][^c-dd06858cf3783332e41a7fda976ba961][^c-d49cac9f285f79eef3bfb72c359750b3][^c-ada57c878f01e837c00d54ee90419578][^c-ee06648219ef66777c6c429bd8de9f9c]
+## 19. Appointment of inspectors.[^c18887031][^c18887061][^c18887131][^c7807461][^c7807471][^c18887141][^c18887151][^c18887161][^c18579981][^c19677701][^c20459361][^c20954891][^c20954381][^c20955341][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-0499e26a03538ea1d8eda6ceb2078669][^c-23fde049cf685cf3abea10f749317368][^c-e67da00bfbb68d9c9a6dd8bf67c0441f][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-ec168a840a406d01236d93e7f84e66aa][^c-66a1f1072f7b26345e42d105a896132a][^c-cf22fdc995210e439a41fbcfbac35ba8][^c-7271194b82074fcbd37965884f3cf752][^c-b81e4dc07840142fe59cdd8cbbbfdf4a][^c-4871700ce426829441a14f098b43202d][^c-531509502c0d62a1f5094e8082719ca8][^c-b300245b622b89a7ba0d00ace3227040][^c-b636e70b81740b31129a720a997c6f38][^c-2ca803e9a4b2c5e809471b7bc948f145][^c-dd06858cf3783332e41a7fda976ba961][^c-d49cac9f285f79eef3bfb72c359750b3][^c-ada57c878f01e837c00d54ee90419578][^c-ee06648219ef66777c6c429bd8de9f9c][^c-af7b51b3cef0611cbee957108fc37d41]
 
 *Extent: E+W+S+N.I.*
 
@@ -122,5 +122,7 @@ summary: ''
 [^c-ada57c878f01e837c00d54ee90419578]: Modification: [S. 19](https://www.legislation.gov.uk/ukpga/1974/37/section/19) applied (with modifications) (21.4.2018) by [The Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (S.I. 2018/389)](https://www.legislation.gov.uk/uksi/2018/389), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/389/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/389/schedule/2) (with [reg. 2](https://www.legislation.gov.uk/uksi/2018/389/regulation/2))
 
 [^c-ee06648219ef66777c6c429bd8de9f9c]: Modification: Ss. 19-22 applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-af7b51b3cef0611cbee957108fc37d41]: Modification: [S. 19](https://www.legislation.gov.uk/ukpga/1974/37/section/19) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c7807511]: Modification: S. 19(2)(3) excluded (E.W.S.) (15.2.1999) by [1998 c. 17](https://www.legislation.gov.uk/ukpga/1998/17), [s. 8(2)(c)](https://www.legislation.gov.uk/ukpga/1998/17/section/8/2/c), (with s. 9(1)(2), Sch. 3 para. 5); [S.I. 1999/161](https://www.legislation.gov.uk/uksi/1999/161), [art. 2(1)(2)](https://www.legislation.gov.uk/uksi/1999/161/article/2/1/2)

@@ -3,15 +3,15 @@ title: The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) Ord
 id: uksi/2007/3138
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2007-10-30'
-text_date: null
-extent: null
+text_date: '2007-12-18'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/3138
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3138/pdfs/uksi_20073138_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3138/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/3138/data.pdf
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2007-12-18.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 3138  (C. 126)
 
@@ -33,13 +37,13 @@ Made
 
 The Secretary of State makes the following Order in exercise of the powers conferred by section 62 of the Immigration, Asylum and Nationality Act 2006[^f00001].
 
-## 1. Citation and interpretation
+## 1. Citation and interpretation[^c-279370cae77d615acc9925e4dfda3168]
 
 (1) This Order may be cited at the Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) Order 2007.
 
 (2) In this Order “the 2006 Act” means the Immigration, Asylum and Nationality Act 2006.
 
-## 2. Commencement
+## 2. Commencement[^c-5d95a1ee8ec40a4ab2107e92330866f4]
 
 The following provisions of the 2006 Act shall come into force on 5th November 2007—
 
@@ -53,7 +57,7 @@ The following provisions of the 2006 Act shall come into force on 5th November 2
 - (h) section 38 (disclosure of information for security purposes)[^f00005] for the purposes of making an order under subsection (4); and
 - (i) section 50(4) and (5) (amendment to nationality and immigration procedure).
 
-**3.** The following provisions of the 2006 Act shall come into force on 31st December 2007—
+**3.**[^c-f8c2a61ad8a65a04967fa8bc9be18b86] The following provisions of the 2006 Act shall come into force on 1st March 2008[^c-79afc0b649c380a0ac4a9dda263c347b] —
 
 - (a) sections 34 (offence: failure to provide information), 35 (power of Revenue and Customs to obtain information) and 39 (disclosure to law enforcement agencies);
 - (b) sections 31, 32, 36, 37 and 38 to the extent to which they are not already in force; and
@@ -77,7 +81,7 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 
 (This note is not part of the Order)
 
-| Provision | Date of Commencement | S.I. No. |
+| Provision | Date of Commencement | S.I.No. |
 | --- | --- | --- |
 | Section 1 (variation of leave to enter or remain) | 31.08.2006 | [2006/2226](https://www.legislation.gov.uk/uksi/2006/2226) |
 | Section 2 (removal) | 31.08.2006 | [2006/2226](https://www.legislation.gov.uk/uksi/2006/2226) |
@@ -130,6 +134,10 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 
 [^f00001]: Footnote: [2006 c. 13](https://www.legislation.gov.uk/ukpga/2006/13).
 
+[^c-279370cae77d615acc9925e4dfda3168]: Commencement: Art. 1 in force at made date
+
+[^c-5d95a1ee8ec40a4ab2107e92330866f4]: Commencement: Art. 2 in force at made date
+
 [^f00002]: Footnote: [1971 c. 77](https://www.legislation.gov.uk/ukpga/1971/77). Paragraph 27(2) of Schedule 2 to the Immigration Act 1971 has been substituted by section 31 of the 2006 Act. Paragraph 27B of Schedule 2 to the Immigration Act 1971 was inserted by section 18 of the Immigration and Asylum Act [1999 (c. 33)](https://www.legislation.gov.uk/ukpga/1999/33) and subsequently amended by section 16 of the Asylum and Immigration (Treatment of Claimants, etc.) Act [2004 (c. 19)](https://www.legislation.gov.uk/ukpga/2004/19) and section 31 of the 2006 Act.
 
 [^f00003]: Footnote: Section 32 of the 2006 Act has been amended by section 14 of, and Schedule 15 to, the Police and Justice Act [2006 (c. 48)](https://www.legislation.gov.uk/ukpga/2006/48) but that amendment is not yet in force.
@@ -137,3 +145,7 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 [^f00004]: Footnote: Section 36 of the 2006 Act has been amended by section 14 of, and Schedule 15 to, the Police and Justice Act 2006 but that amendment is not yet in force.
 
 [^f00005]: Footnote: Section 38 of the 2006 Act has been amended by section 14 of the Police and Justice Act 2006 but that amendment is not yet in force.
+
+[^c-f8c2a61ad8a65a04967fa8bc9be18b86]: Commencement: Art. 3 in force at made date
+
+[^c-79afc0b649c380a0ac4a9dda263c347b]: Textual amendment: Words in art. 3 substituted (18.12.2007) by [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) (Amendment) Order 2007 (S.I. 2007/3580)](https://www.legislation.gov.uk/uksi/2007/3580), [art. 2](https://www.legislation.gov.uk/uksi/2007/3580/article/2)

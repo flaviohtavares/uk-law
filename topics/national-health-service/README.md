@@ -38,7 +38,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4845 in force, by year:
+4844 in force, by year:
 
 | year | in force |
 |---|---|
@@ -59,7 +59,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2012](2012.md) | 49 |
 | [2011](2011.md) | 73 |
 | [2010](2010.md) | 78 |
-| [2009](2009.md) | 69 |
+| [2009](2009.md) | 68 |
 | [2008](2008.md) | 84 |
 | [2007](2007.md) | 77 |
 | [2006](2006.md) | 142 |

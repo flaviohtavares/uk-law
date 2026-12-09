@@ -94,7 +94,7 @@ The Welsh Ministers make the following Regulations in exercise of the powers con
 >
 > (12) In this regulation—
 >
-> - “**not-for-profit fostering services provider**” (“**darparwr gwasanaethau maethu nid-er-elw**”) means a service provider that meets the requirement in section 6A(1)(1) of the 2016 Act;
+> - “**not-for-profit fostering services provider**” (“**darparwr gwasanaethau maethu nid-er-elw**”) means a service provider that meets the requirement in section 6A(1) of the 2016 Act;
 > - “**responsible individual**” (“**unigolyn cyfrifol**”) has the meaning given in section 21(1) of the 2016 Act.
 
 ## 3. Revocation and saving

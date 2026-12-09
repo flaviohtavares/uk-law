@@ -11,7 +11,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-57 in force.
+56 in force.
 
 **2026**
 
@@ -109,10 +109,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Immigration and Nationality (Cost Recovery Fees) (No.2) Regulations 2010](../uk-parliament/regulations/2010/2000-2499/2226-the-immigration-and-nationality-cost-recovery-fees-no-2-regulations-2010.md) *(as originally made)*
 - [The Immigration and Nationality (Fees) (No.2) Regulations 2010](../uk-parliament/regulations/2010/2500-2999/2807-the-immigration-and-nationality-fees-no-2-regulations-2010.md) *(changes pending)*
-
-**2009**
-
-- [The Immigration and Nationality (Cost Recovery Fees) Regulations 2009](../uk-parliament/regulations/2009/0000-0499/421-the-immigration-and-nationality-cost-recovery-fees-regulations-2009.md) *(changes pending)*
 
 **2008**
 

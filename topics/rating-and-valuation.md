@@ -486,7 +486,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Non-Domestic Rating (Unoccupied Property) (Amendment) (Wales) Regulations 2007](../wales/regulations/2007/3000-3499/3354-the-non-domestic-rating-unoccupied-property-amendment-wales-regulations-2007.md) *(as originally made)*
 - [The Non-Domestic Rating Contributions (England) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3393-the-non-domestic-rating-contributions-england-amendment-regulations-2007.md) *(as originally made)*
 - [The Non-Domestic Rating Contributions (Wales) (Amendment) Regulations 2007](../wales/regulations/2007/3000-3499/3343-the-non-domestic-rating-contributions-wales-amendment-regulations-2007.md) *(as originally made)*
-- [The Rating Lists (Valuation Date) (Wales) Order 2007](../wales/regulations/2007/3000-3499/3153-the-rating-lists-valuation-date-wales-order-2007.md) *(as originally made)*
+- [The Rating Lists (Valuation Date) (Wales) Order 2007](../wales/regulations/2007/3000-3499/3153-the-rating-lists-valuation-date-wales-order-2007.md) *(changes pending)*
 - [The Valuation Appeal Committee (Electronic Communications) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/124-the-valuation-appeal-committee-electronic-communications-scotland-order-2007.md) *(as originally made)*
 - [The Valuation Appeal Panels and Committees (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/212-the-valuation-appeal-panels-and-committees-scotland-amendment-regulations-2007.md) *(as originally made)*
 

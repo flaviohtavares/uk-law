@@ -56,7 +56,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Bankruptcy (Applications and Decisions) (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/295-the-bankruptcy-applications-and-decisions-scotland-regulations-2016.md)
 - [The Bankruptcy (Scotland) Act 2016 (Commencement) Regulations 2016](../scotland/regulations/2016/0000-0499/294-the-bankruptcy-scotland-act-2016-commencement-regulations-2016.md) *(as originally made)*
 - [The Bankruptcy (Scotland) Act 2016 (Consequential Provisions and Modifications) Order 2016](../uk-parliament/regulations/2016/1000-1499/1034-the-bankruptcy-scotland-act-2016-consequential-provisions-and-modifications-orde.md)
-- [The Bankruptcy (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/397-the-bankruptcy-scotland-regulations-2016.md)
+- [The Bankruptcy (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/397-the-bankruptcy-scotland-regulations-2016.md) *(changes pending)*
 - [The Bankruptcy and Debt Advice (Scotland) Act 2014 (Consequential Provisions) Order 2016](../scotland/regulations/2016/0000-0499/140-the-bankruptcy-and-debt-advice-scotland-act-2014-consequential-provisions-order.md) *(as originally made)*
 - [The Protected Trust Deeds (Forms) (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/398-the-protected-trust-deeds-forms-scotland-regulations-2016.md)
 - [The Protected Trust Deeds (Scotland) Amendment Regulations 2016](../scotland/regulations/2016/0000-0499/399-the-protected-trust-deeds-scotland-amendment-regulations-2016.md) *(as originally made)*

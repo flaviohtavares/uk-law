@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **CUSTOMS**. Repealed
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Taxation (Cross-border Trade) Act 2018](../uk-parliament/acts/public/2018/22-taxation-cross-border-trade-act-2018/README.md) *(changes pending)* — 145 regulations on this topic made under it
+- [Taxation (Cross-border Trade) Act 2018](../uk-parliament/acts/public/2018/22-taxation-cross-border-trade-act-2018/README.md) *(changes pending)* — 146 regulations on this topic made under it
 - [Export Control Act 2002](../uk-parliament/acts/public/2002/28-export-control-act-2002.md) — 53 regulations on this topic made under it
 - [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 45 regulations on this topic made under it
 - [Finance Act 2003](../uk-parliament/acts/public/2003/14-finance-act-2003/README.md) *(changes pending)* — 23 regulations on this topic made under it
 
 ## Regulations
 
-288 in force.
+289 in force.
 
 **2026**
 
@@ -27,6 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Customs (Tariff and Miscellaneous Amendments) (No. 5) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/703-the-customs-tariff-and-miscellaneous-amendments-no-5-regulations-2026.md) *(as originally made)*
 - [The Customs (Tariff and Miscellaneous Amendments) (No. 6) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/984-the-customs-tariff-and-miscellaneous-amendments-no-6-regulations-2026.md) *(as originally made)*
 - [The Customs (Tariff and Miscellaneous Amendments) (No. 7) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1155-the-customs-tariff-and-miscellaneous-amendments-no-7-regulations-2026.md) *(as originally made)*
+- [The Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1288-the-customs-tariff-and-miscellaneous-amendments-no-8-regulations-2026.md) *(as originally made)*
 - [The Customs (Tariff and Miscellaneous Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/36-the-customs-tariff-and-miscellaneous-amendments-regulations-2026.md)
 - [The Customs Tariff (Suspension of Import Duty Rates) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/801-the-customs-tariff-suspension-of-import-duty-rates-amendment-regulations-2026.md) *(as originally made)*
 - [The Export Control (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1150-the-export-control-amendment-regulations-2026.md) *(as originally made)*

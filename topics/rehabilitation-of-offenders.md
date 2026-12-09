@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **REHABILITATION OF O
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Rehabilitation of Offenders Act 1974](../uk-parliament/acts/public/1974/53-rehabilitation-of-offenders-act-1974.md) *(changes pending)* — 39 regulations on this topic made under it
+- [Rehabilitation of Offenders Act 1974](../uk-parliament/acts/public/1974/53-rehabilitation-of-offenders-act-1974.md) *(changes pending)* — 38 regulations on this topic made under it
 - [Rehabilitation of Offenders (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1908-rehabilitation-of-offenders-northern-ireland-order-1978.md) *(changes pending)* — 14 regulations on this topic made under it
 
 ## Regulations
 
-59 in force.
+58 in force.
 
 **2026**
 
@@ -102,10 +102,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Rehabilitation of Offenders (Exceptions) (Amendment) Order (Northern Ireland) 2009](../northern-ireland/regulations/2009/0000-0499/173-rehabilitation-of-offenders-exceptions-amendment-order-northern-ireland-2009.md)
 - [The Judiciary and Courts (Scotland) Act 2008 (Consequential Modifications) Order 2009](../scotland/regulations/2009/0000-0499/334-the-judiciary-and-courts-scotland-act-2008-consequential-modifications-order-200.md)
 - [The Rehabilitation of Offenders Act 1974 (Exceptions) (Amendment) (England and Wales) Order 2009](../uk-parliament/regulations/2009/1500-1999/1818-the-rehabilitation-of-offenders-act-1974-exceptions-amendment-england-and-wales.md) *(as originally made)*
-
-**2007**
-
-- [The Rehabilitation of Offenders Act 1974 (Exclusions and Exceptions) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/75-the-rehabilitation-of-offenders-act-1974-exclusions-and-exceptions-scotland-amen.md) *(changes pending)*
 
 **2006**
 

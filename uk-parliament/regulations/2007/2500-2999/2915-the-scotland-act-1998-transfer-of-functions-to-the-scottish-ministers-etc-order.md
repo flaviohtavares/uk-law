@@ -3,16 +3,16 @@ title: The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers et
 id: uksi/2007/2915
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-10'
-text_date: null
-extent: null
+text_date: '2007-10-12'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2915
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2915/pdfs/uksien_20072915_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2915/pdfs/uksiem_20072915_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2915/pdfs/uksi_20072915_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2915/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2915/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -21,7 +21,11 @@ summary: ''
 
 # The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-12. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2915
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2915 (S. 6)
 
@@ -54,7 +58,7 @@ In accordance with section 115 of, and paragraphs 1 and 2 of Schedule 7 to, that
 
 Accordingly, Her Majesty, by and with the advice of Her Privy Council, makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-c7487a6029f6c56cab0a0c895b791a2d]
 
 (1) This Order may be cited as the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007 and, except as provided in paragraph (2) below, shall come into force on the second day after the day on which it is made.
 
@@ -69,7 +73,7 @@ Accordingly, Her Majesty, by and with the advice of Her Privy Council, makes the
 
 (4) Any word or expression used in this Order in referring to the 2000 Act and which is also used in the 2000 Act has the same meaning as it has in the 2000 Act.
 
-## 2. Functions to be treated as being, or not being, exercisable in or as regards Scotland
+## 2. Functions to be treated as being, or not being, exercisable in or as regards Scotland[^c-687df5a9cfb1646c5ddbd94ac78a67ba]
 
 (1) Schedule 1 to this Order (which makes provision for certain functions to be treated for the purposes of section 63 of the 1998 Act as being functions which are exercisable in or as regards Scotland) shall have effect.
 
@@ -81,7 +85,7 @@ Accordingly, Her Majesty, by and with the advice of Her Privy Council, makes the
 
 the functions of the Secretary of State under sections 5, 9(1)(b) and (3), 10(1)(a) and (2) and 15(1) of the 2000 Act (interception with a warrant, duration, cancellation, modification and renewal of warrants etc. and general safeguards) are, for the purposes of section 63 of the 1998 Act, to be treated as otherwise not being exercisable in or as regards Scotland[^f00005].
 
-## 3. Transfer of functions to the Scottish Ministers
+## 3. Transfer of functions to the Scottish Ministers[^c-58fb9b41986b5ee53771100866686624]
 
 (1) The functions which are conferred on a Minister of the Crown by the enactments specified in column 1 of Schedule 2 to this Order shall–
 
@@ -95,11 +99,11 @@ be exercisable by the Scottish Ministers instead of by the Minister of the Crown
 - (a) article 3 of, and Schedule 2 to, the 2000 Order; and
 - (b) article 3 of, and Schedule 2 to, the 2003 Order.
 
-## 4. Modification of the 2003 Order
+## 4. Modification of the 2003 Order[^c-09f894acb7cfbea7bd0ebf7e57e56e34]
 
 Article 2(2) of the 2003 Order is repealed.
 
-## 5. General modifications of enactments
+## 5. General modifications of enactments[^c-9ebd9d232aee0218465c1098678e8bcf]
 
 (1) Section 117 of the 1998 Act shall apply in relation to the exercise of functions by the Scottish Ministers by virtue of article 3 of this Order as it applies in relation to the exercise of functions by the Scottish Ministers within devolved competence.
 
@@ -107,7 +111,7 @@ Article 2(2) of the 2003 Order is repealed.
 
 (3) In the application of those sections by virtue of this article, any reference in them to a pre commencement enactment is to be read as if it were a reference to any enactment.
 
-## 6. Transitional and saving provision
+## 6. Transitional and saving provision[^c-eca7bcf2aef2d510d203479ab96d33f3]
 
 (1) The transfer, by virtue of this Order, of any function exercisable by a Minister of the Crown to the Scottish Ministers shall not affect the validity of anything done (or having effect as if done) by or in relation to a Minister of the Crown, for the purposes of or in connection with any such provision, before the date on which the transfer takes effect.
 
@@ -123,7 +127,7 @@ Clerk of the Privy Council
 
 Article 2
 
-### 1. Functions under the 2000 Act
+### 1. Functions under the 2000 Act[^c-6617a3bce140ee1d64e315542bb7d11b]
 
 (1) Without prejudice to paragraph 2 of Schedule 1 to the 2000 Order or paragraph 1 of Schedule 1 to the 2003 Order, the functions of the Secretary of State under section 5 of the 2000 Act (interception with a warrant) are, for the purposes of section 63 of the 1998 Act, to be treated as being exercisable in or as regards Scotland if they are exercisable in the class of case mentioned in sub paragraph (2) below.
 
@@ -134,14 +138,14 @@ Article 2
   - (i) the Director General of the Scottish Crime and Drug Enforcement Agency; or
   - (ii) the Director General of the Serious Organised Crime Agency for the purpose of preventing or detecting serious crime in Scotland.
 
-**2.** (1) Without prejudice to paragraph 3 of Schedule 1 to the 2000 Order or paragraph 2 of Schedule 1 to the 2003 Order, the functions of the Secretary of State under sections 9(1)(b) and (3), 10(1)(a) and (2) and 15(1) of the 2000 Act (duration, cancellation, modification and renewal of warrants etc. and general safeguards) are, for the purposes of section 63 of the 1998 Act, to be treated as being exercisable in or as regards Scotland if they are exercisable in the class of case mentioned in sub paragraph (2) below.
+**2.**[^c-2dfcad8ad9b63c4a2ca8928a2aa7401f] (1) Without prejudice to paragraph 3 of Schedule 1 to the 2000 Order or paragraph 2 of Schedule 1 to the 2003 Order, the functions of the Secretary of State under sections 9(1)(b) and (3), 10(1)(a) and (2) and 15(1) of the 2000 Act (duration, cancellation, modification and renewal of warrants etc. and general safeguards) are, for the purposes of section 63 of the 1998 Act, to be treated as being exercisable in or as regards Scotland if they are exercisable in the class of case mentioned in sub paragraph (2) below.
 
 (2) The class of case referred to in sub paragraph (1) constitutes any case where–
 
 - (a) the function is exercisable in relation to a warrant issued under section 5 of the 2000 Act; and
 - (b) the function of issuing such a warrant is, under paragraph 1 above, to be treated for the purposes of section 63 of the 1998 Act as a case where the function is, for those purposes, treated as being exercisable in or as regards Scotland.
 
-## SCHEDULE 2 — ENACTMENT CONFERRING FUNCTIONS TRANSFERRED TO SCOTTISH MINISTERS
+## SCHEDULE 2 — ENACTMENT CONFERRING FUNCTIONS TRANSFERRED TO SCOTTISH MINISTERS[^c-97e615b4c2b38672a4f1f482d2421a87]
 
 Article 3
 
@@ -171,10 +175,28 @@ Article 4 repeals part of the 2003 Order in consequence of this Order. Article 5
 
 [^f00001]: Footnote: [1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-c7487a6029f6c56cab0a0c895b791a2d]: Commencement: Art. 1 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
 [^f00002]: Footnote: [2000 c. 23](https://www.legislation.gov.uk/ukpga/2000/23).
 
 [^f00003]: Footnote: S.I. [2000/3253](https://www.legislation.gov.uk/uksi/2000/3253). The 2000 Order was amended by the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) (No. 2) Order 2003 (S.I. [2003/2617](https://www.legislation.gov.uk/uksi/2003/2617)). There are other amendments to the 2000 Order which are not relevant to this Order.
 
 [^f00004]: Footnote: S.I. [2003/2617](https://www.legislation.gov.uk/uksi/2003/2617).
 
+[^c-687df5a9cfb1646c5ddbd94ac78a67ba]: Commencement: Art. 2 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
 [^f00005]: Footnote: Certain functions of the Secretary of State under sections 5, 9, 10 and 15 of the Regulations of Investigatory Powers Act 2000 have already been transferred to the Scottish Ministers by S.I. [2000/3253](https://www.legislation.gov.uk/uksi/2000/3253) and [2003/2617](https://www.legislation.gov.uk/uksi/2003/2617).
+
+[^c-58fb9b41986b5ee53771100866686624]: Commencement: Art. 3 in force at 12.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/1)
+
+[^c-09f894acb7cfbea7bd0ebf7e57e56e34]: Commencement: Art. 4 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
+[^c-9ebd9d232aee0218465c1098678e8bcf]: Commencement: Art. 5 in force at 12.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/1)
+
+[^c-eca7bcf2aef2d510d203479ab96d33f3]: Commencement: Art. 6 in force at 12.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/1)
+
+[^c-6617a3bce140ee1d64e315542bb7d11b]: Commencement: Sch. 1 para. 1 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
+[^c-2dfcad8ad9b63c4a2ca8928a2aa7401f]: Commencement: Sch. 1 para. 2 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
+[^c-97e615b4c2b38672a4f1f482d2421a87]: Commencement: Sch. 2 in force at 12.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/1)

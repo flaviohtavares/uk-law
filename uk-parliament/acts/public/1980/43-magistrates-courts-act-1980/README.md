@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1980-08-01'
-text_date: '2026-10-29'
+text_date: '2026-11-25'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1980/43
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Magistrates’ Courts Act 1980
 
-> **Warning: changes not yet applied to this text (127).** Text as at 2026-10-29. See https://www.legislation.gov.uk/changes/affected/ukpga/1980/43
+> **Warning: changes not yet applied to this text (127).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1980/43
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

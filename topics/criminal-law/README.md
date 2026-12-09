@@ -11,7 +11,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Crime and Disorder Act 1998](../../uk-parliament/acts/public/1998/37-crime-and-disorder-act-1998/README.md) *(changes pending)* — 55 regulations on this topic made under it
 - [Prosecution of Offences Act 1985](../../uk-parliament/acts/public/1985/23-prosecution-of-offences-act-1985.md) *(changes pending)* — 52 regulations on this topic made under it
 - [Legal Aid, Sentencing and Punishment of Offenders Act 2012](../../uk-parliament/acts/public/2012/10-legal-aid-sentencing-and-punishment-of-offenders-act-2012/README.md) *(changes pending)* — 39 regulations on this topic made under it
-- [Sexual Offences Act 2003](../../uk-parliament/acts/public/2003/42-sexual-offences-act-2003/README.md) *(changes pending)* — 32 regulations on this topic made under it
+- [Sexual Offences Act 2003](../../uk-parliament/acts/public/2003/42-sexual-offences-act-2003/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Criminal Justice and Police Act 2001](../../uk-parliament/acts/public/2001/16-criminal-justice-and-police-act-2001/README.md) *(changes pending)* — 30 regulations on this topic made under it
 - [Criminal Justice (Scotland) Act 2003](../../scotland/acts/2003/7-criminal-justice-scotland-act-2003/README.md) *(changes pending)* — 29 regulations on this topic made under it
 - [Criminal Justice and Court Services Act 2000](../../uk-parliament/acts/public/2000/43-criminal-justice-and-court-services-act-2000/README.md) *(changes pending)* — 27 regulations on this topic made under it
@@ -75,7 +75,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1268 in force, by year:
+1267 in force, by year:
 
 | year | in force |
 |---|---|
@@ -98,7 +98,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 42 |
 | [2009](2009.md) | 60 |
 | [2008](2008.md) | 60 |
-| [2007](2007.md) | 54 |
+| [2007](2007.md) | 53 |
 | [2006](2006.md) | 40 |
 | [2005](2005.md) | 68 |
 | [2004](2004.md) | 63 |

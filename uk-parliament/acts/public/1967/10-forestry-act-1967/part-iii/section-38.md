@@ -12,7 +12,7 @@ summary: ''
 
 # Forestry Act 1967, section 38
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1967/10
+> **Warning: changes not yet applied to this text (31).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1967/10
 >
 > Extent: England, Wales, Scotland.
 

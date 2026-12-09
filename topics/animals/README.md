@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **ANIMALS**. Repealed
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Animal Health Act 1981](../../uk-parliament/acts/public/1981/22-animal-health-act-1981/README.md) *(changes pending)* — 555 regulations on this topic made under it
+- [Animal Health Act 1981](../../uk-parliament/acts/public/1981/22-animal-health-act-1981/README.md) *(changes pending)* — 556 regulations on this topic made under it
 - [The Diseases of Animals (Northern Ireland) Order 1981](../../northern-ireland/orders-in-council/1981/1115-the-diseases-of-animals-northern-ireland-order-1981/README.md) *(changes pending)* — 89 regulations on this topic made under it
 - [Animal Welfare Act 2006](../../uk-parliament/acts/public/2006/45-animal-welfare-act-2006/README.md) — 37 regulations on this topic made under it
 - [Animal Health and Welfare (Scotland) Act 2006](../../scotland/acts/2006/11-animal-health-and-welfare-scotland-act-2006/README.md) *(changes pending)* — 19 regulations on this topic made under it
@@ -26,11 +26,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1323 in force, by year:
+1324 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 14 |
+| [2026](2026.md) | 15 |
 | [2025](2025.md) | 16 |
 | [2024](2024.md) | 26 |
 | [2023](2023.md) | 28 |

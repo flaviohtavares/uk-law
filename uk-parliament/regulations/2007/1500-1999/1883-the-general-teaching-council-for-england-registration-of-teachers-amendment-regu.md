@@ -3,16 +3,16 @@ title: The General Teaching Council for England (Registration of Teachers) (Amen
 id: uksi/2007/1883
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-27'
-text_date: null
-extent: null
+text_date: '2007-06-27'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1883
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1883/pdfs/uksiem_20071883_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1883/pdfs/uksi_20071883_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1883/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1883/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The General Teaching Council for England (Registration of Teachers) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1883
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1883
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Secretary of State for Education and Skills has consulted the General Teaching Council for England in accordance with section 42(9) of the Teaching and Higher Education Act 1998[^f00001] and, in exercise of the powers conferred by sections 4(2)(ba), 4A and 42(6) of that Act, makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-9fe5e5b0e214c97322f3886b7fab7ebf]
 
 These Regulations may be cited as the General Teaching Council for England (Registration of Teachers) (Amendment) Regulations 2007 and come into force on 31<sup>st</sup> July 2007.
 
-## 2. Amendment of [S.I. 2000/2176](https://www.legislation.gov.uk/uksi/2000/2176)
+## 2. Amendment of [S.I. 2000/2176](https://www.legislation.gov.uk/uksi/2000/2176)[^c-3ef82dab378a29cfe76d5f4c5a07ed0c]
 
 After regulation 4 of the General Teaching Council for England (Registration of Teachers) Regulations 2000[^f00002] insert—
 
@@ -81,5 +87,9 @@ A full impact assessment has not been produced for this instrument as no direct 
 ## Annotations
 
 [^f00001]: Footnote: [1998 c. 30](https://www.legislation.gov.uk/ukpga/1998/30); section 4 was amended by paragraphs 1 and 4 of Schedule 12 to the Education Act [2002 (c. 32)](https://www.legislation.gov.uk/ukpga/2002/32), and section 4A was inserted by paragraphs 1 and 5 of Schedule 12 to that Act . There are other amendments to section 4 and amendments to section 42 not relevant to these Regulations.
+
+[^c-9fe5e5b0e214c97322f3886b7fab7ebf]: Commencement: Reg. 1 in force at 31.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1883/regulation/1)
+
+[^c-3ef82dab378a29cfe76d5f4c5a07ed0c]: Commencement: Reg. 2 in force at 31.7.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1883/regulation/1)
 
 [^f00002]: Footnote: [S.I. 2000/2176](https://www.legislation.gov.uk/uksi/2000/2176), as amended by [S.I. 2001/23](https://www.legislation.gov.uk/uksi/2001/23) and [2001/1267](https://www.legislation.gov.uk/uksi/2001/1267).

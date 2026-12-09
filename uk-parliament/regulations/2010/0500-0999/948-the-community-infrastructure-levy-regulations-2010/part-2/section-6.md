@@ -3,7 +3,7 @@ title: The Community Infrastructure Levy Regulations 2010, section 6
 act: The Community Infrastructure Levy Regulations 2010
 section: '6'
 status: revised
-text_date: '2026-10-30'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/948/section/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # The Community Infrastructure Levy Regulations 2010, section 6
 
-> Text as at 2026-10-30.
+> Text as at 2026-11-18.
 >
 > Extent: England, Wales.
 
-## 6. Meaning of “development”[^c-36c27d4f715adbc403303858600349eb][^c-06951eb30f62f6b6122943f345e8c3e4][^c-e6efb3a5cc2698945e91583635e0ff20][^c-bc1196e2fe758e8257c33f68f90a3977][^c-0a71c0756d8cc62df0b8d4d84859535a][^c-0c702a85a6b199c562458853a2d3b6f5][^c-a17ffa0babae2e888ef4cdaef76eba29][^c-c3c166f94917a7ca4a0842b7b1397a58]
+## 6. Meaning of “development”[^c-36c27d4f715adbc403303858600349eb][^c-06951eb30f62f6b6122943f345e8c3e4][^c-e6efb3a5cc2698945e91583635e0ff20][^c-bc1196e2fe758e8257c33f68f90a3977][^c-0a71c0756d8cc62df0b8d4d84859535a][^c-0c702a85a6b199c562458853a2d3b6f5][^c-a17ffa0babae2e888ef4cdaef76eba29][^c-c3c166f94917a7ca4a0842b7b1397a58][^c-63f84610c25a6ad213c19877fe856b9c]
 
 *Extent: E+W*
 
@@ -49,6 +49,8 @@ summary: ''
 [^c-a17ffa0babae2e888ef4cdaef76eba29]: Modification: Reg. 6 modified (30.7.2026) by [The One Earth Solar Farm Order 2026 (S.I. 2026/934)](https://www.legislation.gov.uk/uksi/2026/934), [arts. 1](https://www.legislation.gov.uk/uksi/2026/934/article/1), [6(4)](https://www.legislation.gov.uk/uksi/2026/934/article/6/4) (with [art. 47](https://www.legislation.gov.uk/uksi/2026/934/article/47))
 
 [^c-c3c166f94917a7ca4a0842b7b1397a58]: Modification: Reg. 6 modified (14.9.2026) by [The Beacon Fen Energy Park Order 2026 (S.I. 2026/1025)](https://www.legislation.gov.uk/uksi/2026/1025), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1025/article/1), [8(5)](https://www.legislation.gov.uk/uksi/2026/1025/article/8/5) (with [art. 39](https://www.legislation.gov.uk/uksi/2026/1025/article/39), [Sch. 11 para. 131](https://www.legislation.gov.uk/uksi/2026/1025/schedule/11/paragraph/131))
+
+[^c-63f84610c25a6ad213c19877fe856b9c]: Modification: [Reg. 6](https://www.legislation.gov.uk/uksi/2010/948/regulation/6) modified (18.11.2026) by [The Frodsham Solar Farm Order 2026 (S.I. 2026/1174)](https://www.legislation.gov.uk/uksi/2026/1174), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1174/article/1), [7(4)](https://www.legislation.gov.uk/uksi/2026/1174/article/7/4) (with [art. 44](https://www.legislation.gov.uk/uksi/2026/1174/article/44))
 
 [^c-604ff7e249a01c74e572b41ad0553cbe]: Modification: [Reg. 6(1)](https://www.legislation.gov.uk/uksi/2010/948/regulation/6/1) modified (30.10.2026) by [The Green Hill Solar Farm Order 2026 (S.I. 2026/1074)](https://www.legislation.gov.uk/uksi/2026/1074), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1074/article/1), [6(5)](https://www.legislation.gov.uk/uksi/2026/1074/article/6/5) (with [Sch. 15](https://www.legislation.gov.uk/uksi/2026/1074/schedule/15))
 

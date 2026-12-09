@@ -13,16 +13,16 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Finance Act 2002](../uk-parliament/acts/public/2002/23-finance-act-2002/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Corporation Tax Act 2010](../uk-parliament/acts/public/2010/4-corporation-tax-act-2010/README.md) *(changes pending)* — 27 regulations on this topic made under it
 - [Finance Act 2021](../uk-parliament/acts/public/2021/26-finance-act-2021/README.md) *(changes pending)* — 24 regulations on this topic made under it
-- [Income Tax Act 2007](../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 20 regulations on this topic made under it
+- [Income Tax Act 2007](../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 21 regulations on this topic made under it
 - [Finance Act 2005](../uk-parliament/acts/public/2005/7-finance-act-2005/README.md) — 18 regulations on this topic made under it
 - [Finance Act 1998](../uk-parliament/acts/public/1998/36-finance-act-1998/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Finance Act 2007](../uk-parliament/acts/public/2007/11-finance-act-2007/README.md) *(changes pending)* — 14 regulations on this topic made under it
-- [Finance (No. 2) Act 2005](../uk-parliament/acts/public/2005/22-finance-no-2-act-2005/README.md) *(changes pending)* — 12 regulations on this topic made under it
+- [Finance (No. 2) Act 2005](../uk-parliament/acts/public/2005/22-finance-no-2-act-2005/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Finance Act 2012](../uk-parliament/acts/public/2012/14-finance-act-2012/README.md) — 10 regulations on this topic made under it
 
 ## Regulations
 
-522 in force.
+523 in force.
 
 **2026**
 
@@ -34,6 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The International Controlled Transaction Reporting Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1156-the-international-controlled-transaction-reporting-regulations-2026.md) *(as originally made)*
 - [The Relief for Creative Industries (Additional Information Requirements and Miscellaneous Amendments) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/249-the-relief-for-creative-industries-additional-information-requirements-and-misce.md) *(as originally made)*
 - [The Taxation of Chargeable Gains (Gilt-edged Securities) Order 2026](../uk-parliament/regulations/2026/0500-0999/725-the-taxation-of-chargeable-gains-gilt-edged-securities-order-2026.md) *(as originally made)*
+- [The Taxation of Property Income (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1289-the-taxation-of-property-income-consequential-amendments-regulations-2026.md) *(as originally made)*
 
 **2025**
 

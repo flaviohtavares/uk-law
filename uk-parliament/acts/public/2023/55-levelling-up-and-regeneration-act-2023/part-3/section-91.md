@@ -3,7 +3,7 @@ title: Levelling-up and Regeneration Act 2023, section 91
 act: Levelling-up and Regeneration Act 2023
 section: '91'
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2023/55/section/91
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Levelling-up and Regeneration Act 2023, section 91
 
-> **Warning: changes not yet applied to this text (93).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
+> **Warning: changes not yet applied to this text (76).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -51,6 +51,7 @@ In this Chapter—
   - (c) a hazardous substances authority (within the meaning given in the Hazardous Substances Act) in relation to land in England,
   - (d) a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009,
   - (e) a combined county authority established under section 9 of this Act,
+  - (ea) a strategic planning authority (within the meaning given in section 12A of PCPA 2004),[^c-e2c061a11c346b5ec2dca1bcb7092dd0]
   - (f) the Greater London Authority,
   - (g) the Mayor of London,
   - (h) a Mayoral development corporation in relation to which a decision of the Mayor under any of subsections (2) to (5) of section 202 of the Localism Act 2011 has effect,
@@ -85,3 +86,5 @@ In this Chapter—
 [^c-7cdb7db3691af4dd5a5b2aca8baa6ce5]: Commencement: [S. 91](https://www.legislation.gov.uk/ukpga/2023/55/section/91) in force at 31.3.2024 by [S.I. 2024/389](https://www.legislation.gov.uk/uksi/2024/389), [reg. 2(f)](https://www.legislation.gov.uk/uksi/2024/389/regulation/2/f)
 
 [^c-1ae4f302ad00eaa6b0617660e77f9785]: Modification: [Pt. 3 Ch. 1](https://www.legislation.gov.uk/ukpga/2023/55/part/3/chapter/1): functions in part to be exercisable concurrently by the Secretary of State and the Scottish Ministers (6.2.2025) by [The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2025 (S.I. 2025/135)](https://www.legislation.gov.uk/uksi/2025/135), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2025/135/article/1/1), [3](https://www.legislation.gov.uk/uksi/2025/135/article/3) (with [art. 4(1)](https://www.legislation.gov.uk/uksi/2025/135/article/4/1))
+
+[^c-e2c061a11c346b5ec2dca1bcb7092dd0]: Textual amendment: Words in [s. 91](https://www.legislation.gov.uk/ukpga/2023/55/section/91) inserted (26.11.2026) by [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 7](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/7) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)

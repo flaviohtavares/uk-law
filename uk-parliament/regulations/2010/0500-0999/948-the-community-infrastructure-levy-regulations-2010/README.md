@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2010-03-23'
-text_date: '2026-10-30'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/948
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Community Infrastructure Levy Regulations 2010
 
-> Text as at 2026-10-30.
+> Text as at 2026-11-18.
 >
 > Extent: England, Wales.
 

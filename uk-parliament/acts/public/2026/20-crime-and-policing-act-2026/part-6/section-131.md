@@ -2,8 +2,8 @@
 title: Crime and Policing Act 2026, section 131
 act: Crime and Policing Act 2026
 section: '131'
-status: not-yet-in-force
-text_date: '2026-11-30'
+status: revised-with-pending-changes
+text_date: '2026-12-07'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/20/section/131
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Crime and Policing Act 2026, section 131
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-07. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
 >
 > Extent: England, Wales.
 
-## 131. Guidance about stalking[^c-43bdc77abd41a51018a78a592bed4b4f]
+## 131. Guidance about stalking[^c-43bdc77abd41a51018a78a592bed4b4f][^c-35b07b8d2469681fbed2e65747a70721]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 In the [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40/contents), after section 7 insert—
 
@@ -48,3 +46,5 @@ In the [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpg
 ## Annotations
 
 [^c-43bdc77abd41a51018a78a592bed4b4f]: Commencement: S. 131 not in force at Royal Assent, see [s. 255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1)
+
+[^c-35b07b8d2469681fbed2e65747a70721]: Commencement: [S. 131](https://www.legislation.gov.uk/ukpga/2026/20/section/131) in force at 7.12.2026 by [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 6(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/6/a)

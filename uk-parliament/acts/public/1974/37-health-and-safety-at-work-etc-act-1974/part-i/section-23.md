@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 23
 act: Health and Safety at Work etc. Act 1974
 section: '23'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W | N.I. | S
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/23
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 23
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales; Northern Ireland; Scotland (the versions of this text differ in extent).
 
-## 23. Provisions supplementary to ss. 21 and 22.[^c18891321][^c18891661][^c18891691][^c18893611][^c7807811][^c7807821][^c18891711][^c7807842][^c7807851][^c18763391][^c18763401][^c19677891][^c20459401][^c20954931][^c20954461][^c20955381][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-23fde049cf685cf3abea10f749317368][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-e3b912ba5798a3ea1bb6d053cb5e60bd][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43]
+## 23. Provisions supplementary to ss. 21 and 22.[^c18891321][^c18891661][^c18891691][^c18893611][^c7807811][^c7807821][^c18891711][^c7807842][^c7807851][^c18763391][^c18763401][^c19677891][^c20459401][^c20954931][^c20954461][^c20955381][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-23fde049cf685cf3abea10f749317368][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-e3b912ba5798a3ea1bb6d053cb5e60bd][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43][^c-e73617823fa88d29897438655067dda4]
 
 *Extent: E+W*
 
@@ -63,7 +63,7 @@ In this subsection fire and rescue authority, in relation to premises, means—[
 
   .
 
-## 23. Provisions supplementary to ss. 21 and 22.[^c18891131][^c18891151][^c18891161][^c18889871][^c7807811][^c18891181][^c18891211][^c18891222][^c18891231][^c18763391][^c18763401][^c20459401][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43]
+## 23. Provisions supplementary to ss. 21 and 22.[^c18891131][^c18891151][^c18891161][^c18889871][^c7807811][^c18891181][^c18891211][^c18891222][^c18891231][^c18763391][^c18763401][^c20459401][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43][^c-e73617823fa88d29897438655067dda4]
 
 *Extent: N.I.*
 
@@ -107,7 +107,7 @@ In this subsection “**fire authority**” has the meaning assigned by section 
 
   .
 
-## 23. Provisions supplementary to ss. 21 and 22.[^c18891321][^c18891861][^c7807791][^c7807801][^c18893581][^c7807811][^c7807821][^c7807831][^c7807842][^c7807851][^c18763391][^c18763401][^c19677961][^c20459401][^c20954931][^c20954471][^c20955391][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-23fde049cf685cf3abea10f749317368][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-e3b912ba5798a3ea1bb6d053cb5e60bd][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43]
+## 23. Provisions supplementary to ss. 21 and 22.[^c18891321][^c18891861][^c7807791][^c7807801][^c18893581][^c7807811][^c7807821][^c7807831][^c7807842][^c7807851][^c18763391][^c18763401][^c19677961][^c20459401][^c20954931][^c20954471][^c20955391][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-65bfb4fe3e68071da7d56f06062cb529][^c-23fde049cf685cf3abea10f749317368][^c-b77426c96be6d0eaa3921fcd5533a79c][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-9e47ba003e8fc07441cf79336a822f99][^c-66a1f1072f7b26345e42d105a896132a][^c-f58dbcf525031ae3f07fd720af634dce][^c-778723f284f4576f59851178daa996b9][^c-13e18499eeceb26cd2be163fe6acfa77][^c-4871700ce426829441a14f098b43202d][^c-57fb7ec46b91a08882b9ea7f94ea05f9][^c-e3b912ba5798a3ea1bb6d053cb5e60bd][^c-60cb19c4751a5de087cc949bfe5486da][^c-f3fc01474c1b62783e081f8bfbca39cf][^c-58de61ddb03c38e2af87d03f836134f2][^c-c5afe0af058eaab336f07c8fd81bf5a2][^c-911932d5e81b4f90395ead8c4e18613e][^c-25aaf956bffae30f9e41fe2032e1ab43][^c-e73617823fa88d29897438655067dda4]
 
 *Extent: S*
 
@@ -243,6 +243,8 @@ In this subsection “the relevant building”, in the case of a building, means
 [^c-911932d5e81b4f90395ead8c4e18613e]: Modification: [S. 23](https://www.legislation.gov.uk/ukpga/1974/37/section/23) applied (with modifications) (21.4.2018) by [The Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (S.I. 2018/389)](https://www.legislation.gov.uk/uksi/2018/389), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/389/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/389/schedule/2) (with [reg. 2](https://www.legislation.gov.uk/uksi/2018/389/regulation/2))
 
 [^c-25aaf956bffae30f9e41fe2032e1ab43]: Modification: [S. 23](https://www.legislation.gov.uk/ukpga/1974/37/section/23) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-e73617823fa88d29897438655067dda4]: Modification: [S. 23](https://www.legislation.gov.uk/ukpga/1974/37/section/23) applied in part (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c18892101]: Modification: S. 23(1) applied (with modifications) (9.1.1995) by [S.I. 1994/3260](https://www.legislation.gov.uk/uksi/1994/3260), [reg. 17(3)(5)](https://www.legislation.gov.uk/uksi/1994/3260/regulation/17/3/5)
 

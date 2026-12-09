@@ -3,7 +3,7 @@ title: The Criminal Procedure Rules 2025, section 48.9
 act: The Criminal Procedure Rules 2025
 section: '48.9'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-11-30'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/909/section/48.9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Criminal Procedure Rules 2025, section 48.9
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
+> **Warning: changes not yet applied to this text (17).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
 >
 > Extent: England, Wales.
 
@@ -23,7 +23,7 @@ summary: ''
 (1) This rule applies where—
 
 - (a) a party, or other person directly affected, alleges—
-  - (i) in the Crown Court, a failure to comply with an order to which applies rule 33.64 (compliance order, restraint order or ancillary order), rule 47.9 (certain investigation orders under the Police and Criminal Evidence Act 1984[^f01292], the Terrorism Act 2000[^f01293], the Proceeds of Crime Act 2002[^f01294], the Proceeds of Crime Act 2002 (External Investigations) Order 2014[^f01295] and the Extradition Act 2003[^f01296]), rule 47.41 (order for retention or return of property under section 59 of the Criminal Justice and Police Act 2001[^f01297]) or rule 47.58 (order for access under section 18A of the Criminal Appeal Act 1995[^f01298]),
+  - (i) in the Crown Court, a failure to comply with an order to which applies rule 33.64 (compliance order, restraint order or ancillary order), rule 47.9 (certain investigation orders under the Police and Criminal Evidence Act 1984[^f01292], the Terrorism Act 2000[^f01293], the Proceeds of Crime Act 2002[^f01294], the Proceeds of Crime Act 2002 (External Investigations) Order 2014[^f01295] and the Extradition Act 2003[^f01296]), rule 47.41 (order for retention or return of property under section 59 of the Criminal Justice and Police Act 2001[^f01297]) , rule 47.58 (order for access to documents, etc. under section 18A of the Criminal Appeal Act 1995), rule 47.68 (order for access to electronic data under the Crime (Overseas Production Orders) Act 2019) or rule 47.74 (suspension and non-disclosure orders under Schedule 18 to the Crime and Policing Act 2026)[^c-3fbcfe04d1e6bb614229f4ad3c69677f],
   - (ii) in the Court of Appeal or the Crown Court, any other conduct with which that court can deal as a civil contempt of court, or
   - (iii) in the Crown Court or a magistrates’ court, unauthorised use of disclosed prosecution material under section 17 of the Criminal Procedure and Investigations Act 1996[^f01299]; or
 - (b) the court deals on its own initiative with conduct to which paragraph (1)(a) applies.
@@ -84,7 +84,7 @@ summary: ''
 
 [^f01297]: Footnote: [2001 c. 16](https://www.legislation.gov.uk/ukpga/2001/16); section 59 was amended by section 82 of the Deregulation Act [2015 (c. 20)](https://www.legislation.gov.uk/ukpga/2015/20).
 
-[^f01298]: Footnote: [1995 c. 35](https://www.legislation.gov.uk/ukpga/1995/35); section 18A was inserted by section 1 of the Criminal Cases Review Commission (Information) Act [2016 (c. 17)](https://www.legislation.gov.uk/ukpga/2016/17).
+[^c-3fbcfe04d1e6bb614229f4ad3c69677f]: Textual amendment: Words in [rule 48.9(1)(a)(i)](https://www.legislation.gov.uk/uksi/2025/909/rule/48.9/1/a/i) substituted (30.11.2026) by [The Criminal Procedure (Amendment) (No. 2) Rules 2026 (S.I. 2026/721)](https://www.legislation.gov.uk/uksi/2026/721), [rules 2(d)(ii)](https://www.legislation.gov.uk/uksi/2026/721/rule/2/d/ii), [18(b)](https://www.legislation.gov.uk/uksi/2026/721/rule/18/b); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 5(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/5/b)
 
 [^f01299]: Footnote: [1996 c. 25](https://www.legislation.gov.uk/ukpga/1996/25); section 17 was amended by section 331 of, and paragraphs 20 and 33 of Schedule 36 to, the Criminal Justice Act [2003 (c. 44)](https://www.legislation.gov.uk/ukpga/2003/44).
 

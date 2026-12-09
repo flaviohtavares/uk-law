@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 26
 act: Health and Safety at Work etc. Act 1974
 section: '26'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 26
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 26. Power of enforcing authorities to indemnify their inspectors.[^c18892261][^c7808191][^c18892271][^c7808211][^c18892281][^c18892291][^c18892301][^c7808251][^c18581071][^c19678081][^c20459441][^c20954971][^c20954491][^c20955431][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-362b4047a83342de2f80f1181ece9416][^c-23fde049cf685cf3abea10f749317368][^c-bcd2a7213982d322744a5ee18f3e9064][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-460994e4b36a39a5bff88b0209c49060][^c-66a1f1072f7b26345e42d105a896132a][^c-ac1bb5a587b5467d6b00cecafb76db55][^c-1d600d614512fd20f774644ce903565b][^c-7106844b1f5f3b15ca82db78704c92cf][^c-4871700ce426829441a14f098b43202d][^c-e4d2de51b29f3f58ddaa78c925198c96][^c-b032069418273ec1aea4e3db7cfa5610][^c-db0a95745860e349290c6c17b6215ecd][^c-7cda8dad058a565f0b56d0392208a0bc][^c-69ed1f40e92bb1a5a88a24e8ef210727][^c-c3ff582228288b15f1912f467f57dc87][^c-50140311e81ff91ac130dcf6ca8d5ee7][^c-ae2645d9eb47b3914517729364d8c07a]
+## 26. Power of enforcing authorities to indemnify their inspectors.[^c18892261][^c7808191][^c18892271][^c7808211][^c18892281][^c18892291][^c18892301][^c7808251][^c18581071][^c19678081][^c20459441][^c20954971][^c20954491][^c20955431][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-362b4047a83342de2f80f1181ece9416][^c-23fde049cf685cf3abea10f749317368][^c-bcd2a7213982d322744a5ee18f3e9064][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-460994e4b36a39a5bff88b0209c49060][^c-66a1f1072f7b26345e42d105a896132a][^c-ac1bb5a587b5467d6b00cecafb76db55][^c-1d600d614512fd20f774644ce903565b][^c-7106844b1f5f3b15ca82db78704c92cf][^c-4871700ce426829441a14f098b43202d][^c-e4d2de51b29f3f58ddaa78c925198c96][^c-b032069418273ec1aea4e3db7cfa5610][^c-db0a95745860e349290c6c17b6215ecd][^c-7cda8dad058a565f0b56d0392208a0bc][^c-69ed1f40e92bb1a5a88a24e8ef210727][^c-c3ff582228288b15f1912f467f57dc87][^c-50140311e81ff91ac130dcf6ca8d5ee7][^c-ae2645d9eb47b3914517729364d8c07a][^c-f847429c5271dbe25571366ed65f0f28]
 
 *Extent: E+W+S+N.I.*
 
@@ -111,3 +111,5 @@ Where an action has been brought against an inspector in respect of an act done 
 [^c-50140311e81ff91ac130dcf6ca8d5ee7]: Modification: [S. 26](https://www.legislation.gov.uk/ukpga/1974/37/section/26) applied (with modifications) (21.4.2018) by [The Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (S.I. 2018/389)](https://www.legislation.gov.uk/uksi/2018/389), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/389/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/389/schedule/2) (with [reg. 2](https://www.legislation.gov.uk/uksi/2018/389/regulation/2))
 
 [^c-ae2645d9eb47b3914517729364d8c07a]: Modification: [S. 26](https://www.legislation.gov.uk/ukpga/1974/37/section/26) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-f847429c5271dbe25571366ed65f0f28]: Modification: [S. 26](https://www.legislation.gov.uk/ukpga/1974/37/section/26) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))

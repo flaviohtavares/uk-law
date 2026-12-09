@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2025-07-15'
-text_date: '2026-10-05'
+text_date: '2026-11-30'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/909
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/909/pdfs/uksiem_20250909_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2025/909/pdfs/uksi_20250909_en.pdf
 - http://www.legislation.gov.uk/uksi/2025/909/data.pdf
-pending_changes: 20
+pending_changes: 17
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Criminal Procedure Rules 2025
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
+> **Warning: changes not yet applied to this text (17).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
 >
 > Extent: England, Wales.
 
@@ -1250,6 +1250,15 @@ These Rules may be cited as the Criminal Procedure Rules 2025 and shall come int
 - [Section 47.67 — Application containing information withheld from a respondent or other person](part-47/section-47-67.md)
 - [Section 47.68 — Application to punish for contempt of court](part-47/section-47-68.md)
 
+#### SECTION 11: ORDERS FOR THE SUSPENSION OF INTERNET PROTOCOL ADDRESSES AND INTERNET DOMAIN NAMES UNDER THE CRIME AND POLICING ACT 2026[^c-ea1cdb898cd48a951d5883a057196803]
+
+- [Section 47.69 — When this Section applies](part-47/section-47-69.md)
+- [Section 47.70 — Exercise of court’s powers](part-47/section-47-70.md)
+- [Section 47.71 — Application for suspension order](part-47/section-47-71.md)
+- [Section 47.72 — Application to discharge, vary or extend](part-47/section-47-72.md)
+- [Section 47.73 — Application containing information withheld from a respondent or other person](part-47/section-47-73.md)
+- [Section 47.74 — Application to punish for contempt of court](part-47/section-47-74.md)
+
 ### PART 48 — CONTEMPT OF COURT
 
 *Extent: E+W*
@@ -2456,43 +2465,47 @@ These Rules may be cited as the Criminal Procedure Rules 2025 and shall come int
 | Application to extend retention period | rule 47.44 |
 | Appeal | rule 47.45 |
 |  |  |
-| Section 6: investigation anonymity orders |  |
-| under the Coroners and Justice Act 2009 |  |
+| Section 6: investigation anonymity orders under the Coroners and Justice Act 2009 |  |
 | When this Section applies | rule 47.46 |
 | Exercise of court’s powers | rule 47.47 |
 | Application for an investigation anonymity order | rule 47.48 |
 | Application to discharge an investigation anonymity order | rule 47.49 |
 | Appeal | rule 47.50 |
 |  |  |
-| Section 7: investigation approval orders |  |
-| under the Regulation of Investigatory Powers Act 2000 |  |
+| Section 7: investigation approval orders under the Regulation of Investigatory Powers Act 2000 |  |
 | When this Section applies | rule 47.51 |
 | Exercise of court’s powers | rule 47.52 |
 | Application for approval for authorisation [^c-3b2bdf1073f2711b7373fec6a9822f53]... | rule 47.53 |
 |  |  |
-| Section 8: orders for access to documents, etc. |  |
-| under the Criminal Appeal Act 1995 |  |
+| Section 8: orders for access to documents, etc. under the Criminal Appeal Act 1995 |  |
 | When this Section applies | rule 47.54 |
 | Exercise of court’s powers | rule 47.55 |
 | Application for an order | rule 47.56 |
 | Application containing information withheld from a respondent or other person | rule 47.57 |
 | Application to punish for contempt of court | rule 47.58 |
 |  |  |
-| Section 9: orders for the extension of a moratorium period |  |
-| under the Proceeds of Crime Act 2002 |  |
+| Section 9: orders for the extension of a moratorium period under the Proceeds of Crime Act 2002 |  |
 | When this Section applies | rule 47.59 |
 | Exercise of court’s powers | rule 47.60 |
 | Application for extension of moratorium period | rule 47.61 |
 | Application containing information withheld from a respondent | rule 47.62 |
 |  |  |
-| Section 10: orders for access to electronic data |  |
-| under the Crime (Overseas Production Orders) Act 2019 |  |
+| Section 10: orders for access to electronic data under the Crime (Overseas Production Orders) Act 2019 |  |
 | When this Section applies | rule 47.63 |
 | Exercise of court’s powers | rule 47.64 |
 | Application for order | rule 47.65 |
 | Application to vary or revoke an order | rule 47.66 |
 | Application containing information withheld from a respondent or other person | rule 47.67 |
 | Application to punish for contempt of court | rule 47.68 |
+|  |  |
+| **Section 11: Orders for the suspension of internet protocol addresses and internet domain names under the Crime and Policing Act 2026[^M_F_76f17934-ce47-4382-812c-e2997c0762f6]** |  |
+| When this Section applies | rule 47.69 |
+| Exercise of court’s powers | rule 47.70 |
+| Application for suspension order | rule 47.71 |
+| Application to discharge, vary or extend | rule 47.72 |
+| Application containing information withheld from a respondent or other person | rule 47.73 |
+| Application to punish for contempt of court | rule 47.74 |
+|  |  |
 
 *Extent: E+W*
 
@@ -2784,7 +2797,11 @@ These Rules come into force on 6th October 2025.
 
 [^f00039]: Footnote: [1981 c. 54](https://www.legislation.gov.uk/ukpga/1981/54).
 
+[^c-ea1cdb898cd48a951d5883a057196803]: Textual amendment: Pt. 47 Section 11 inserted (30.11.2026) by [The Criminal Procedure (Amendment) (No. 2) Rules 2026 (S.I. 2026/721)](https://www.legislation.gov.uk/uksi/2026/721), [rules 2(d)(i)](https://www.legislation.gov.uk/uksi/2026/721/rule/2/d/i), [17(b)](https://www.legislation.gov.uk/uksi/2026/721/rule/17/b); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 5(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/5/b)
+
 [^c-3b2bdf1073f2711b7373fec6a9822f53]: Textual amendment: Words in Pt. 47 Table of Contents omitted (6.4.2026) by virtue of [The Criminal Procedure (Amendment) Rules 2026 (S.I. 2026/47)](https://www.legislation.gov.uk/uksi/2026/47), [rules 3](https://www.legislation.gov.uk/uksi/2026/47/rule/3), [10(c)(i)](https://www.legislation.gov.uk/uksi/2026/47/rule/10/c/i)
+
+[^M_F_76f17934-ce47-4382-812c-e2997c0762f6]: Textual amendment: Words in Pt. 47 Table of Contents inserted (30.11.2026) by virtue of [The Criminal Procedure (Amendment) (No. 2) Rules 2026 (S.I. 2026/721)](https://www.legislation.gov.uk/uksi/2026/721), [rules 2(d)(i)](https://www.legislation.gov.uk/uksi/2026/721/rule/2/d/i), [17(c)](https://www.legislation.gov.uk/uksi/2026/721/rule/17/c); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 5(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/5/b)
 
 [^f01355]: Footnote: [2003 c. 41](https://www.legislation.gov.uk/ukpga/2003/41); sections 26 and 28 were amended by section 160 of the Anti-social Behaviour, Crime and Policing Act [2014 (c. 12)](https://www.legislation.gov.uk/ukpga/2014/12).
 

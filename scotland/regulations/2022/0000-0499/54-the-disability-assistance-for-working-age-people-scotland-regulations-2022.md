@@ -1246,19 +1246,7 @@ The Scottish Ministers must make a determination of an individual’s entitlemen
 
 ## PART 11 — Movement of individuals between Scotland and the rest of the United Kingdom
 
-### 52. Individuals in respect of whom Personal Independence Payment is paid in another part of the United Kingdom immediately before moving to Scotland[^c-0ce872df1522dc1bd2e2cd3d31ed2d45]
-
-(1)[^c-41744a64d698a17a219a605707dfeb62] Where an individual— *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-
-- (a) becomes resident in Scotland, *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-- (b) was resident in another part of the United Kingdom, and *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-- (c) was entitled to Personal Independence Payment immediately before the date of the move, *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-
-the Scottish Ministers are to make a determination without application of the individual’s entitlement to Adult Disability Payment. *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-
-(2) Entitlement to Adult Disability Payment under paragraph (1) begins on the day after the day on which the individual’s entitlement to Personal Independence Payment ends. *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
-
-(3) In this regulation, “the date of the move” is the date when the individual becomes resident in Scotland, as notified by the individual or otherwise communicated to the Scottish Ministers (whether the notification takes place before or after the date of the move). *(affected by repeal, see note)*[^c-41744a64d698a17a219a605707dfeb62]
+### 52. Individuals in respect of whom Personal Independence Payment is paid in another part of the United Kingdom immediately before moving to Scotland[^c-41744a64d698a17a219a605707dfeb62]
 
 (1) This regulation applies where an individual—
 
@@ -1281,7 +1269,7 @@ entitlement begins on the day on which the individual’s entitlement to Persona
 
 (6) The restrictions in paragraph (7) apply where the Scottish Ministers are under a duty to make a determination in relation to an application by an individual to whom this regulation applies where that individual is over the relevant age as defined in regulation 22(2) on the date of the move.
 
-(7)  The restrictions referred to in paragraph (6) are, where the previous award—
+(7) The restrictions referred to in paragraph (6) are, where the previous award—
 
 - (a) contains a mobility component award for the standard rate then, regardless of whether the award would otherwise have been for the enhanced rate, the Scottish Ministers—
   - (i) may only make an award for the standard rate of that component, and
@@ -2665,9 +2653,7 @@ Schedule 1 sets out the activities, descriptors and points to be applied when de
 
 [^c-7a1728c2c617caf8f2d07c824aa4a10f]: Commencement: [Reg. 51](https://www.legislation.gov.uk/ssi/2022/54/regulation/51) in force at 21.3.2022, see [reg. 1](https://www.legislation.gov.uk/ssi/2022/54/regulation/1)
 
-[^c-0ce872df1522dc1bd2e2cd3d31ed2d45]: Commencement: [Reg. 52](https://www.legislation.gov.uk/ssi/2022/54/regulation/52) in force at 21.3.2022, see [reg. 1](https://www.legislation.gov.uk/ssi/2022/54/regulation/1)
-
-[^c-41744a64d698a17a219a605707dfeb62]: Textual amendment: [Reg. 52](https://www.legislation.gov.uk/ssi/2022/54/regulation/52) substituted (6.11.2025) by [The Social Security (Cross-border Provision, Case Transfer and Miscellaneous Amendments) (Scotland) Regulations 2025 (S.S.I. 2025/336)](https://www.legislation.gov.uk/ssi/2025/336), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2025/336/regulation/1/2), [9(9)](https://www.legislation.gov.uk/ssi/2025/336/regulation/9/9) (with savings in [reg. 15(5)(6)](https://www.legislation.gov.uk/ssi/2025/336/regulation/15/5/6))
+[^c-41744a64d698a17a219a605707dfeb62]: Textual amendment: [Reg. 52](https://www.legislation.gov.uk/ssi/2022/54/regulation/52) substituted (6.11.2025) by [The Social Security (Cross-border Provision, Case Transfer and Miscellaneous Amendments) (Scotland) Regulations 2025 (S.S.I. 2025/336)](https://www.legislation.gov.uk/ssi/2025/336), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2025/336/regulation/1/2), [9(9)](https://www.legislation.gov.uk/ssi/2025/336/regulation/9/9) (with savings in [reg. 15(5)(6)](https://www.legislation.gov.uk/ssi/2025/336/regulation/15/5))
 
 [^c-849a44c73cc2676682b12e9bc494af88]: Textual amendment: [Regs. 52A](https://www.legislation.gov.uk/ssi/2022/54/regulation/52A), [52B](https://www.legislation.gov.uk/ssi/2022/54/regulation/52B) inserted (6.11.2025) by [The Social Security (Cross-border Provision, Case Transfer and Miscellaneous Amendments) (Scotland) Regulations 2025 (S.S.I. 2025/336)](https://www.legislation.gov.uk/ssi/2025/336), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2025/336/regulation/1/2), [9(10)](https://www.legislation.gov.uk/ssi/2025/336/regulation/9/10)
 

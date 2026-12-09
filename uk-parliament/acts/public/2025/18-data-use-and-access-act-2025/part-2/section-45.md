@@ -2,8 +2,8 @@
 title: Data (Use and Access) Act 2025, section 45
 act: Data (Use and Access) Act 2025
 section: '45'
-status: not-yet-in-force
-text_date: '2026-11-09'
+status: revised
+text_date: '2026-12-04'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2025/18/section/45
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Data (Use and Access) Act 2025, section 45
 
-> This provision is not yet in force.
+> Text as at 2026-12-04.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 45. Power of public authority to disclose information to registered person[^c-cafdf7fc4487094891469fc1b453bbeb]
+## 45. Power of public authority to disclose information to registered person[^c-cafdf7fc4487094891469fc1b453bbeb][^c-88df2f4401ce6ce09af3baa195cd4422]
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 (1) This section applies where—
 
@@ -55,3 +53,5 @@ summary: ''
 ## Annotations
 
 [^c-cafdf7fc4487094891469fc1b453bbeb]: Commencement: S. 45 not in force at Royal Assent, see [s. 142(1)](https://www.legislation.gov.uk/ukpga/2025/18/section/142/1)
+
+[^c-88df2f4401ce6ce09af3baa195cd4422]: Commencement: [S. 45](https://www.legislation.gov.uk/ukpga/2025/18/section/45) in force at 4.12.2026 for specified purposes by [S.I. 2026/1272](https://www.legislation.gov.uk/uksi/2026/1272), [reg. 2](https://www.legislation.gov.uk/uksi/2026/1272/regulation/2)

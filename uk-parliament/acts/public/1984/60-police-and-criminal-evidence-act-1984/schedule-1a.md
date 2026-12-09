@@ -3,7 +3,7 @@ title: Police and Criminal Evidence Act 1984, SCHEDULE 1A
 act: Police and Criminal Evidence Act 1984
 section: schedule-1a
 status: repealed
-text_date: '2026-04-29'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1984/60/schedule/1a
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

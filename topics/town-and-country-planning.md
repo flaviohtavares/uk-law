@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **TOWN AND COUNTRY PL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Town and Country Planning Act 1990](../uk-parliament/acts/public/1990/8-town-and-country-planning-act-1990/README.md) *(changes pending)* — 328 regulations on this topic made under it
+- [Town and Country Planning Act 1990](../uk-parliament/acts/public/1990/8-town-and-country-planning-act-1990/README.md) *(changes pending)* — 326 regulations on this topic made under it
 - [Town and Country Planning (Scotland) Act 1997](../uk-parliament/acts/public/1997/8-town-and-country-planning-scotland-act-1997/README.md) *(changes pending)* — 126 regulations on this topic made under it
 - [Planning and Compulsory Purchase Act 2004](../uk-parliament/acts/public/2004/5-planning-and-compulsory-purchase-act-2004/README.md) *(changes pending)* — 101 regulations on this topic made under it
 - [Planning (Listed Buildings and Conservation Areas) Act 1990](../uk-parliament/acts/public/1990/9-planning-listed-buildings-and-conservation-areas-act-1990/README.md) *(changes pending)* — 44 regulations on this topic made under it
@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-900 in force.
+898 in force.
 
 **2026**
 
@@ -559,8 +559,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Town and Country Planning (Determination of Appeal Procedure) (Prescribed Period) (England) Regulations 2009](../uk-parliament/regulations/2009/0000-0499/454-the-town-and-country-planning-determination-of-appeal-procedure-prescribed-perio.md) *(as originally made)*
 - [The Town and Country Planning (Determination of Appeals by Appointed Persons) (Prescribed Classes) (Amendment) (England) Regulations 2009](../uk-parliament/regulations/2009/0000-0499/380-the-town-and-country-planning-determination-of-appeals-by-appointed-persons-pres.md) *(as originally made)*
 - [The Town and Country Planning (Environmental Impact Assessment) (Undetermined Reviews of Old Mineral Permissions) (Wales) Regulations 2009](../wales/regulations/2009/3000-3499/3342-the-town-and-country-planning-environmental-impact-assessment-undetermined-revie.md)
-- [The Town and Country Planning (Fees for Applications and Deemed Applications) (Amendment) (Wales) Regulations 2009](../wales/regulations/2009/0500-0999/851-the-town-and-country-planning-fees-for-applications-and-deemed-applications-amen.md) *(changes pending)*
-- [The Town and Country Planning (General Development Procedure) (Amendment) (Wales) Order 2009](../wales/regulations/2009/1000-1499/1024-the-town-and-country-planning-general-development-procedure-amendment-wales-orde.md) *(changes pending)*
 - [The Town and Country Planning (General Permitted Development) (Amendment) (Wales) Order 2009](../wales/regulations/2009/2000-2499/2193-the-town-and-country-planning-general-permitted-development-amendment-wales-orde.md) *(as originally made)*
 - [The Town and Country Planning (General Permitted Development) (Domestic Microgeneration) (Scotland) Amendment Order 2009](../scotland/regulations/2009/0000-0499/34-the-town-and-country-planning-general-permitted-development-domestic-microgenera.md) *(as originally made)*
 - [The Town and Country Planning (Grounds for Declining to Follow Recommendations) (Scotland) Regulations 2009](../scotland/regulations/2009/0000-0499/53-the-town-and-country-planning-grounds-for-declining-to-follow-recommendations-sc.md) *(as originally made)*

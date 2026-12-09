@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **IMMIGRATION**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Immigration and Asylum Act 1999](../uk-parliament/acts/public/1999/33-immigration-and-asylum-act-1999/README.md) *(changes pending)* — 146 regulations on this topic made under it
+- [Immigration and Asylum Act 1999](../uk-parliament/acts/public/1999/33-immigration-and-asylum-act-1999/README.md) *(changes pending)* — 145 regulations on this topic made under it
 - [Immigration Act 1971](../uk-parliament/acts/public/1971/77-immigration-act-1971/README.md) *(changes pending)* — 118 regulations on this topic made under it
 - [Nationality, Immigration and Asylum Act 2002](../uk-parliament/acts/public/2002/41-nationality-immigration-and-asylum-act-2002/README.md) *(changes pending)* — 92 regulations on this topic made under it
 - [Immigration Act 2014](../uk-parliament/acts/public/2014/22-immigration-act-2014/README.md) *(changes pending)* — 91 regulations on this topic made under it
-- [Immigration, Asylum and Nationality Act 2006](../uk-parliament/acts/public/2006/13-immigration-asylum-and-nationality-act-2006.md) *(changes pending)* — 51 regulations on this topic made under it
+- [Immigration, Asylum and Nationality Act 2006](../uk-parliament/acts/public/2006/13-immigration-asylum-and-nationality-act-2006.md) *(changes pending)* — 50 regulations on this topic made under it
 - [Immigration Act 2016](../uk-parliament/acts/public/2016/19-immigration-act-2016/README.md) *(changes pending)* — 33 regulations on this topic made under it
 - [UK Borders Act 2007](../uk-parliament/acts/public/2007/30-uk-borders-act-2007.md) *(changes pending)* — 30 regulations on this topic made under it
 - [Immigration Act 1988](../uk-parliament/acts/public/1988/14-immigration-act-1988.md) *(changes pending)* — 14 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-602 in force.
+600 in force.
 
 **2026**
 
@@ -367,11 +367,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Criminal Justice and Immigration Act 2008 (Commencement No. 7) Order 2009](../uk-parliament/regulations/2009/0500-0999/860-the-criminal-justice-and-immigration-act-2008-commencement-no-7-order-2009.md) *(as originally made)*
 - [The Immigration (Biometric Registration) (Amendment No. 2) Regulations 2009](../uk-parliament/regulations/2009/3000-3499/3321-the-immigration-biometric-registration-amendment-no-2-regulations-2009.md) *(as originally made)*
 - [The Immigration (Biometric Registration) (Amendment) Regulations 2009](../uk-parliament/regulations/2009/0500-0999/819-the-immigration-biometric-registration-amendment-regulations-2009.md) *(as originally made)*
-- [The Immigration (Passenger Transit Visa) (Amendment) (No. 2) Order 2009](../uk-parliament/regulations/2009/1000-1499/1032-the-immigration-passenger-transit-visa-amendment-no-2-order-2009.md) *(changes pending)*
 - [The Immigration (Restrictions on Employment) (Amendment) Order 2009](../uk-parliament/regulations/2009/2500-2999/2908-the-immigration-restrictions-on-employment-amendment-order-2009.md) *(as originally made)*
 - [The Immigration Services Commissioner (Designated Professional Body) (Fees) Order 2009](../uk-parliament/regulations/2009/0000-0499/458-the-immigration-services-commissioner-designated-professional-body-fees-order-20.md) *(as originally made)*
 - [The Immigration and Asylum Act 1999 (Part V Exemption: Licensed Sponsors Tiers 2 and 4) Order 2009](../uk-parliament/regulations/2009/0500-0999/506-the-immigration-and-asylum-act-1999-part-v-exemption-licensed-sponsors-tiers-2-a.md) *(changes pending)*
-- [The Immigration and Nationality (Cost Recovery Fees) Regulations 2009](../uk-parliament/regulations/2009/0000-0499/421-the-immigration-and-nationality-cost-recovery-fees-regulations-2009.md) *(changes pending)*
 
 **2008**
 
@@ -424,9 +422,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 5) Order 2007](../uk-parliament/regulations/2007/0000-0499/467-the-immigration-asylum-and-nationality-act-2006-commencement-no-5-order-2007.md) *(as originally made)*
 - [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 6) Order 2007](../uk-parliament/regulations/2007/1000-1499/1109-the-immigration-asylum-and-nationality-act-2006-commencement-no-6-order-2007.md) *(as originally made)*
 - [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) (Amendment) Order 2007](../uk-parliament/regulations/2007/3500-3999/3580-the-immigration-asylum-and-nationality-act-2006-commencement-no-7-amendment-orde.md) *(as originally made)*
-- [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) Order 2007](../uk-parliament/regulations/2007/3000-3499/3138-the-immigration-asylum-and-nationality-act-2006-commencement-no-7-order-2007.md) *(as originally made)*
+- [The Immigration, Asylum and Nationality Act 2006 (Commencement No. 7) Order 2007](../uk-parliament/regulations/2007/3000-3499/3138-the-immigration-asylum-and-nationality-act-2006-commencement-no-7-order-2007.md)
 - [The Immigration, Asylum and Nationality Act 2006 (Data Sharing Code of Practice) (Revocation) Order 2007](../uk-parliament/regulations/2007/3000-3499/3447-the-immigration-asylum-and-nationality-act-2006-data-sharing-code-of-practice-re.md) *(as originally made)*
-- [The Integration Loans for Refugees and Others Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1598-the-integration-loans-for-refugees-and-others-regulations-2007.md) *(as originally made)*
+- [The Integration Loans for Refugees and Others Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1598-the-integration-loans-for-refugees-and-others-regulations-2007.md) *(changes pending)*
 - [The Legal Aid (Asylum and Immigration Appeals) (Northern Ireland) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1318-the-legal-aid-asylum-and-immigration-appeals-northern-ireland-regulations-2007.md) *(changes pending)*
 - [The Special Immigration Appeals Commission (Procedure) (Amendment No. 2) Rules 2007](../uk-parliament/regulations/2007/3000-3499/3370-the-special-immigration-appeals-commission-procedure-amendment-no-2-rules-2007.md) *(as originally made)*
 - [The Special Immigration Appeals Commission (Procedure) (Amendment) Rules 2007](../uk-parliament/regulations/2007/1000-1499/1285-the-special-immigration-appeals-commission-procedure-amendment-rules-2007.md) *(as originally made)*

@@ -968,7 +968,7 @@ Headings used on very few laws, often a variant spelling of a bigger topic. [All
 - [The Land Drainage (River Authorities) General Regulations 1965](../uk-parliament/regulations/1965/0000-0499/443-the-land-drainage-river-authorities-general-regulations-1965.md) *(as originally made)*
 
 ## Land Registration, Statutory Charges, Ground Rents, Registry of Deeds and Electronic Communication
-- [The Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/206-the-land-registration-statutory-charges-ground-rents-and-registry-of-deeds-elect.md) *(as originally made)*
+- [The Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/206-the-land-registration-statutory-charges-ground-rents-and-registry-of-deeds-elect.md)
 
 ## Land Settlement, Ireland
 - [The Irish Sailors and Soldiers Land Trust Act 1987 (Commencement) Order 1987](../uk-parliament/regulations/1987/1500-1999/1909-the-irish-sailors-and-soldiers-land-trust-act-1987-commencement-order-1987.md) *(as originally made)*

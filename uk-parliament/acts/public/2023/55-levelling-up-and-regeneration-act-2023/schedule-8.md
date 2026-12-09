@@ -3,7 +3,7 @@ title: Levelling-up and Regeneration Act 2023, Schedule 8
 act: Levelling-up and Regeneration Act 2023
 section: schedule-8
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2023/55/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Levelling-up and Regeneration Act 2023, Schedule 8
 
-> **Warning: changes not yet applied to this text (93).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
+> **Warning: changes not yet applied to this text (76).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -50,11 +50,7 @@ TCPA 1990 is amended as follows.
 
 (2) In subsection (1A)—
 
-- (a) before paragraph (a) insert—
-
-  > - (za) a public examination under section 15AC of the Planning and Compulsory Purchase Act 2004;
-
-  ;
+- (a)[^c-229ce535b12ef87057d8a85f2825dde2] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (b)[^c-a2d76a4d82713458ff54bc6a2b32928f] in paragraph (a), for “20, 21(5)(b), 27(3)(a)” substitute “15D, 15DB, 15H(3)(b), 15HA(6)(a)”.
 
 (3) In subsection (9A)—
@@ -188,7 +184,7 @@ PCPA 2004 is amended as follows.
 
 **21.**[^c-7458c4cf34c0bdd0124269de520b8048][^c-4d7099c61f0b8d098a1eaf50724e9203] In section 39 (sustainable development), in subsection (1)—
 
-- (a) in paragraph (b), for “local development documents” substituted “a joint spatial development strategy, local plan, minerals and waste plan or supplementary plan”;
+- (a) in paragraph (b), for “local development documents” substituted “a [^c-0265327cde9b90cc45dcbc6f3a32b5cf]... local plan, minerals and waste plan or supplementary plan”;
 - (b) after that paragraph insert—
 
   > - (ba) under section 38A to 38C in relation to a neighbourhood development plan.
@@ -220,7 +216,7 @@ PCPA 2004 is amended as follows.
 - (c) after that paragraph insert—
 
   > - (f) in the case of a spatial development strategy adopted by a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009, or any alteration or replacement of it, whichever provisions of (or applied by) an order under that Act give the combined authority powers in relation to such a strategy;
-  > - (g) sections 15A to 15AF above, in the case of a joint spatial development strategy or any alteration of it.
+  > - (g)[^c-58d5a7cd600f400ac1610e75992afd7e] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (4)[^c-8f88525362c3e2bb56d290a426dbc8b3] In subsection (11)—
 
@@ -233,7 +229,7 @@ PCPA 2004 is amended as follows.
 
 (5)[^c-1edad0c4f5508e49ea5c508c923cf0f3] After subsection (12) insert—
 
-> (13) In this section, “spatial development strategy”, “**spatial development strategy for London**” and “**joint spatial development strategy**” must be construed in accordance with section 15LH.
+> (13) In this section, “spatial development strategy” and “spatial development strategy for London”[^c-202824e800a86274164ce4d710a862d8] must be construed in accordance with section 15LH.
 
 **24.**[^c-f2a669d30010880bff2a6d8984a08d43][^c-2d3c80ea05360d48e1a0389e94037766] In section 116 (Isles of Scilly), in subsection (2)(b), after “local planning authority” insert “or minerals and waste planning authority”.
 
@@ -241,11 +237,11 @@ PCPA 2004 is amended as follows.
 
 - (a) in subsection (5), before paragraph (a) insert—
 
-  > - (za) regulations under section 15A(2)(c);
+  > - (za)[^c-d16f717d9171efeffac749cac842d612] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   > - (zb) regulations made under section 39A(3);
 
   ;
-- (b) in subsection (6), after “(5)” insert “(za), (zb),”.
+- (b) in subsection (6), after “(5)” insert “[^c-0ab7aa3787190a7abc5b6907f914f361]... (zb),”.
 
 **26.**[^c-5828527a1b6da0c7823058420cee44f9][^c-58ba166367785d662f5c1d8c8d1064bf] (1) Schedule A1 (default powers exercisable by Mayor of London, combined authority or county council) is amended as follows.
 
@@ -610,7 +606,7 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 
 > (6) In this regulation “**relevant joint plan**” means—
 >
-> - (a) a joint spatial development strategy, joint local plan or joint supplementary plan (within the meaning of Part 2 of the 2004 Planning Act),
+> - (a) a [^c-f8c1f0d4c3964939849a4dc8bd610ec1]..., joint local plan or joint supplementary plan (within the meaning of Part 2 of the 2004 Planning Act),
 > - (b) a document which is or forms part of a joint minerals and waste plan under sections 15I and 15IA of that Act (as applied by section 15CB(8) of that Act), or
 > - (c) a joint local development plan under section 72 of that Act.
 
@@ -619,7 +615,7 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 (2) In paragraph (1)—
 
 - (a)[^c-e98994904b097fba09d4266fb039aa86] in paragraph (b) of the definition of “land use plan”—
-  - (i) for “local development document as provided for in” substitute “joint spatial development strategy, local plan, document which is or forms part of a minerals and waste plan, supplementary plan or any revision of such a plan or document under”;
+  - (i) for “local development document as provided for in” substitute “[^c-deb1b9d7a0f94faa3711ae2d3b1b9022]... local plan, document which is or forms part of a minerals and waste plan, supplementary plan or any revision of such a plan or document under”;
   - (ii) omit the words from “other” to the end;
 - (b)[^c-52a23aa97e7593efe0a9735ea6d0e931] in paragraph (a) of the definition of “plan-making authority”, after “replacement)” insert “or section 15CC of the 2004 Planning Act (supplementary plans)”;
 - (c)[^c-52a23aa97e7593efe0a9735ea6d0e931] in paragraph (b) of the definition of “plan-making authority” omit “or an order under section 29(2) of the 2004 Planning Act (joint committees)”;
@@ -639,7 +635,7 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 
 - (a) for sub-paragraphs (a) and (b) substitute—
 
-  > - (aa) the adoption of a joint spatial development strategy under section 15AD of the 2004 Planning Act or of an alteration of such a strategy under section 15AF of that Act;
+  > - (aa)[^c-8137833eb1b928c5726f14f80ca75407] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   > - (ab) the adoption or approval of a local plan, document which is or forms part of a minerals and waste plan, supplementary plan or a revision of any such document or plan under Part 2 of the 2004 Planning Act;
 
   ;
@@ -674,6 +670,8 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 [^c-2afe003a7a7529649a4e7a0b7d59ea16]: Commencement: Sch. 8 para. 7 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
 [^c-a2d76a4d82713458ff54bc6a2b32928f]: Commencement: [Sch. 8 para. 7(1)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/7/1)[(2)(b)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/7/2/b)[(4)-(6)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/7/4) in force at 25.3.2026 by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(ii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/ii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
+
+[^c-229ce535b12ef87057d8a85f2825dde2]: Textual amendment: [Sch. 8 para. 7(2)(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/7/2/a) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(2)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/2) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
 
 [^c-aabd52035744a6630981fdc61306af2c]: Commencement: [Sch. 8 para. 7(3)(a)(i)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/7/3/a/i) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(ii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/ii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
@@ -729,6 +727,8 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 
 [^c-4d7099c61f0b8d098a1eaf50724e9203]: Commencement: [Sch. 8 para. 21](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/21) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(vi)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/vi) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
+[^c-0265327cde9b90cc45dcbc6f3a32b5cf]: Textual amendment: Words in [Sch. 8 para. 21(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/21/a) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(3)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/3) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
 [^c-8c83f828ce73976714e1ff3df4704f65]: Commencement: Sch. 8 para. 22 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
 [^c-228c22c624ea2a5aaf9e18447c637ecd]: Commencement: [Sch. 8 para. 22](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/22) in force at 25.3.2026 by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(vii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/vii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
@@ -739,6 +739,10 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 
 [^c-1edad0c4f5508e49ea5c508c923cf0f3]: Commencement: [Sch. 8 para. 23(3)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/3)[(5)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/5) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(viii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/viii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
+[^c-58d5a7cd600f400ac1610e75992afd7e]: Textual amendment: Words in [Sch. 8 para. 23(3)(c)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/3/c) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(4)(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/4/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-202824e800a86274164ce4d710a862d8]: Textual amendment: Words in [Sch. 8 para. 23(5)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/5) substituted (26.11.2026) by [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(4)(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/4/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
 [^c-f2a669d30010880bff2a6d8984a08d43]: Commencement: Sch. 8 para. 24 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
 [^c-2d3c80ea05360d48e1a0389e94037766]: Commencement: [Sch. 8 para. 24](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/24) in force at 25.3.2026 by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(ix)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/ix) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
@@ -746,6 +750,10 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 [^c-0c38de614b69ff5bebbf80ddd3b9211c]: Commencement: Sch. 8 para. 25 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
 [^c-7e03a05adbfa83085d862df337dec88b]: Commencement: [Sch. 8 para. 25](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/25) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(x)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/x) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
+
+[^c-d16f717d9171efeffac749cac842d612]: Textual amendment: Words in [Sch. 8 para. 25(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/25/a) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(5)(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/5/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-0ab7aa3787190a7abc5b6907f914f361]: Textual amendment: Words in [Sch. 8 para. 25(b)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/25/b) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(5)(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/5/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
 
 [^c-5828527a1b6da0c7823058420cee44f9]: Commencement: Sch. 8 para. 26 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
@@ -797,8 +805,14 @@ The Conservation of Habitats and Species Regulations 2017 are amended as follows
 
 [^c-92dd403ca0e4e3a4a6447e3456908e65]: Commencement: [Sch. 8 para. 39(6)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/39/6) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
+[^c-f8c1f0d4c3964939849a4dc8bd610ec1]: Textual amendment: Words in [Sch. 8 para. 39(6)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/39/6) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(6)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/6) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
 [^c-88b5babf58e700be8683d00ee0ca9b1b]: Commencement: Sch. 8 para. 40 not in force at Royal Assent, see [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b)
 
 [^c-52a23aa97e7593efe0a9735ea6d0e931]: Commencement: [Sch. 8 para. 40(1)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/1)[(2)(b)-(f)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/2/b) in force at 25.3.2026 by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiv)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiv) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
 [^c-e98994904b097fba09d4266fb039aa86]: Commencement: [Sch. 8 para. 40(2)(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/2/a)[(3)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/3) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(xiv)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/xiv) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
+
+[^c-deb1b9d7a0f94faa3711ae2d3b1b9022]: Textual amendment: Words in [Sch. 8 para. 40(2)(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/2/a) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(7)(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/7/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-8137833eb1b928c5726f14f80ca75407]: Textual amendment: Words in [Sch. 8 para. 40(3)(a)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/40/3/a) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(7)(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/7/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)

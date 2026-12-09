@@ -3,14 +3,14 @@ title: The Insolvency Regulations 1994
 id: uksi/1994/2507
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1994-09-26'
-text_date: '2011-10-01'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1994/2507
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1994/2507/data.pdf
-pending_changes: 15
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Insolvency Regulations 1994
 
-> **Warning: changes not yet applied to this text (15).** Text as at 2011-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/1994/2507
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales.
 
@@ -46,7 +46,7 @@ Coming into force
 
 24th October 1994
 
-The Secretary of State, in exercise of the powers conferred on him by Rule 12.1 of the Insolvency Rules 1986[^f00001] and sections 411 and 412 of, and paragraphs 27 of Schedule 8 and 30 of Schedule 9 to, the Insolvency Act 1986[^f00002] and of all other powers enabling him in that behalf, hereby makes the following Regulations:—[^c-3ee026098a4723ad7c0a65d37bf5d978][^c-419e507b023d65a462e064bb0ae8d291][^c-c8702b51bc35f6d45bfc62c61297e60e]
+The Secretary of State, in exercise of the powers conferred on him by Rule 12.1 of the Insolvency Rules 1986[^f00001] and sections 411 and 412 of, and paragraphs 27 of Schedule 8 and 30 of Schedule 9 to, the Insolvency Act 1986[^f00002] and of all other powers enabling him in that behalf, hereby makes the following Regulations:—[^c-3ee026098a4723ad7c0a65d37bf5d978][^c-419e507b023d65a462e064bb0ae8d291][^c-c8702b51bc35f6d45bfc62c61297e60e][^c-340477eb29786f4f6155f1c3c6de696e][^c-0acd9d12000a47cf1df20f96bac5f654]
 
 ## PART 1 — GENERAL
 
@@ -74,14 +74,14 @@ Subject to regulation 37 below, the Regulations listed in Schedule 1 to these Re
 - “local bank” means any bank in, or in the neighbourhood of, the insolvency district, or the district in respect of which the court has winding-up jurisdiction, in which the proceedings are taken, or in the locality in which any business of the company or, as the case may be, the bankrupt is carried on;
 - “local bank account” means, in the case of a winding up by the court, a current account opened with a local bank under regulation 6(2) below and, in the case of a bankruptcy, a current account opened with a local bank under regulation 21(1) below;
 - “payment instrument” means a cheque or payable order;
-- “the Rules” means the Insolvency Rules 1986; and
+- “the Rules” means The Insolvency (England and Wales) Rules 2016[^c-e9829e8a782ca86ef22349320db4bfb6]; and
 - “trustee”, subject to regulation 19(2) below, means trustee of a bankrupt’s estate including the official receiver when so acting;
 
 and other expressions used in these Regulations and defined by the Rules have the meanings which they bear in the Rules.
 
 (2) A Rule referred to in these Regulations by number means the Rule so numbered in the Rules.
 
-(3) Any application to be made to the Secretary of State or to the Department or anything required to be sent to the Secretary of State or to the Department under these Regulations shall be addressed to the Department for Business, Innovation and Skills[^c-42c4b90f3a0a33840b4690ad11a4085c], The Insolvency Service, PO Box 3690, Birmingham B2 4UY.
+(3) Any application to be made to the Secretary of State or to the Department or anything required to be sent to the Secretary of State or to the Department under these Regulations shall be addressed to the Department for Business, Innovation, Science and Trade[^c-bc9af3c60e6b4ee88733014a21b48f4a], The Insolvency Service, PO Box 3690, Birmingham B2 4UY.
 
 (4) Where a regulation makes provision for the use of a form obtainable from the Department, the Department may provide different forms for different cases arising under that regulation.
 
@@ -306,14 +306,9 @@ unless he delivers them to another liquidator who succeeds him in office.
 
 (1) The liquidator shall, if required by the Secretary of State at any time, send to the Secretary of State an account in relation to the company of the liquidator’s receipts and payments covering such period as the Secretary of State may direct and such account shall, if so required by the Secretary of State, be certified by the liquidator.
 
-(2) Where the liquidator in a winding up by the court vacates office prior to the holding of the final general meeting of creditors under section 146, he shall within 14 days of vacating office send to the Secretary of State an account of his receipts and payments as liquidator for any period not covered by an account previously so sent by him or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
+(2) Where the liquidator in a winding up by the court vacates office prior to sending the final account to creditors[^c-6030efc69baa6fa1e56b0a99c7ae8aee] under section 146, he shall within 14 days of vacating office send to the Secretary of State an account of his receipts and payments as liquidator for any period not covered by an account previously so sent by him or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
 
-(3) In the case of a winding up by the court, where:
-
-- (a) a final general meeting of creditors has been held pursuant to section 146, or
-- (b) a final general meeting is deemed to have been held by virtue of Rule 4.125(5),
-
-the liquidator shall send to the Secretary of State, in case (a), within 14 days of the holding of the final general meeting of creditors and, in case (b), within 14 days of his report to the court pursuant to Rule 4.125(5), an account of his receipts and payments as liquidator which are not covered by any previous account so sent by him, or if no such account has been sent an account of his receipts and payments in respect of the whole period of his office.
+(3)[^c-188caf83d9ad80eb56653ec1dd28308e] In the case of a winding up by the court, where an account has been sent pursuant to section 146(3)(a), the liquidator shall, within 14 days of sending the account, send to the Secretary of State an account of his receipts and payments as liquidator which are not covered by any previous account so sent by him, or if no such account has been sent an account of his receipts and payments in respect of the whole period of his office.
 
 (4) In the case of a winding up by the court, where a statement of affairs has been submitted under the Act, any account sent under this regulation shall be accompanied by a summary of that statement of affairs and shall show the amount of any assets realised and explain the reasons for any non-realisation of any assets not realised.
 
@@ -347,7 +342,7 @@ and any such demand may—
 
 ### 17. Voluntary liquidator to provide information to Secretary of State[^c-338a09f390eccb13bb1112be2e621f96]
 
-(1) In the case of a voluntary winding up, a liquidator or former liquidator, whether the winding up has been concluded under Rule 4.223 or not, shall, within 14 days of a request by the Secretary of State, give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company [^c-85e9ae0b04e106587311fff4bf21dd70]... as the Secretary of State may require for the purpose of ascertaining or getting in any money payable into the Insolvency Services Account.
+(1) In the case of a voluntary winding up, a liquidator or former liquidator, [^c-6168b0526ddb7c265f24b60e51f3b0f9]... shall, within 14 days of a request by the Secretary of State, give the Secretary of State particulars of any money in his hands or under his control representing unclaimed or undistributed assets of the company or dividends or other sums due to any person as a member or former member of the company [^c-85e9ae0b04e106587311fff4bf21dd70]... as the Secretary of State may require for the purpose of ascertaining or getting in any money payable into the Insolvency Services Account.
 
 (2)[^c-e4017db21fb46f461f77ae63df278ec5] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -510,14 +505,9 @@ unless he delivers them to another trustee who succeeds him in office.
 
 (1) The trustee shall, if required by the Secretary of State at any time, send to the Secretary of State an account of his receipts and payments as trustee of the bankrupt covering such period as the Secretary of State may direct and such account shall, if so required by the Secretary of State, be certified by the trustee.
 
-(2) Where the trustee vacates office prior to the holding of the final general meeting of creditors under section 331, he shall within 14 days of vacating office send to the Secretary of State an account of his receipts and payments as trustee for any period not covered by an account previously so sent by him, or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
+(2) Where the trustee vacates office prior to sending the final report to creditors[^c-9c14c0394ed99b092bec0463af9e57a9] under section 331, he shall within 14 days of vacating office send to the Secretary of State an account of his receipts and payments as trustee for any period not covered by an account previously so sent by him, or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
 
-(3) Where:
-
-- (a) a final general meeting of creditors has been held pursuant to section 331, or
-- (b) a final general meeting is deemed to have been held by virtue of Rule 6.137(5),
-
-the trustee shall send to the Secretary of State, in case (a), within 14 days of the holding of the final general meeting of creditors and, in case (b), within 14 days of his report to the court pursuant to Rule 6.137(5), an account of his receipts and payments as trustee which are not covered by any previous account so sent by him, or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
+(3)[^c-f1c357963a906e9a64021ceb80bf112a] Where a report has been sent pursuant to section 331(2A)(a), the trustee shall, within 14 days of sending the report, send to the Secretary of State an account of his receipts and payments as trustee which are not covered by any previous account so sent by him, or if no such account has been sent, an account of his receipts and payments in respect of the whole period of his office.
 
 (4) Where a statement of affairs has been submitted under the Act, any account sent under this regulation shall be accompanied by a summary of that statement of affairs and shall show the amount of any assets realised and explain the reasons for any non-realisation of any assets not realised.
 
@@ -644,37 +634,29 @@ Regulations 33 to 36
 
 **[^c-c8862d7b78c054a7ef6723af148b4564]...**
 
-**TABLE 2 –[^c-e0b25fe3411e80a4ad88b7df59ea3d63]**
+**TABLE 2 –[^c-9371893d09c8779627ee98721b48f689]**
 
 **London rates**
 
-| ***Grade according to the Insolvency Service grading structure/Status of Official*** | ***Total hourly rate £*** |
+| **Grade according to the Insolvency Service grading structure/Status of Official** | **Total hourly rate £** |
 | --- | --- |
-| D2/Official Receiver | 65 |
-| C2/Deputy or Assistant Official Receiver | 55 |
-| C1/Senior Examiner | 50 |
-| B3/Examiner | 40 |
-| B2/Administrator | 40 |
-| B1/Examiner | 35 |
-| B1/Administrator | 40 |
-| A2/Administrator | 35 |
-| A1/Administrator | 30 |
+| D/Official Receiver | 90 |
+| C/Deputy Official Receiver / Senior Examiner | 76 |
+| L/Examiner | 55 |
+| B/Administrator / Analyst / Tracer | 55 |
+| A/Administrator | 48 |
 
 **TABLE 3**
 
 **Provincial rates**
 
-| ***Grade according to the Insolvency Service grading structure/Status of Official*** | ***Total hourly rate £*** |
+| Grade according to the Insolvency Service grading structure/Status of Official | Total hourly rate £ |
 | --- | --- |
-| D2/Official Receiver | 60 |
-| C2/Deputy or Assistant Official Receiver | 50 |
-| C1/Senior Examiner | 45 |
-| B3/Examiner | 40 |
-| B2/Administrator | 37 |
-| B1/Examiner | 33 |
-| B1/Administrator | 36 |
-| A2/Administrator | 31 |
-| A1/Administrator | 27\. |
+| D/Official Receiver | 83 |
+| C/Deputy Official Receiver / Senior Examiner | 70 |
+| L/Examiner | 55 |
+| B/Administrator / Analyst / Tracer | 52 |
+| A/Administrator | 43 |
 
 ## SCHEDULE 3
 
@@ -798,6 +780,10 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-c8702b51bc35f6d45bfc62c61297e60e]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/1994/2507) applied (with modifications) (8.2.2011) by [The Investment Bank Special Administration Regulations 2011 (S.I. 2011/245)](https://www.legislation.gov.uk/uksi/2011/245), [reg. 1](https://www.legislation.gov.uk/uksi/2011/245/regulation/1), [Sch. 6 Pt. 1](https://www.legislation.gov.uk/uksi/2011/245/schedule/6/part/1) (with [reg. 27(a)](https://www.legislation.gov.uk/uksi/2011/245/regulation/27/a))
 
+[^c-340477eb29786f4f6155f1c3c6de696e]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/1994/2507) applied (with modifications) (2.1.2013) by [The Charitable Incorporated Organisations (Insolvency and Dissolution) Regulations 2012 (S.I. 2012/3013)](https://www.legislation.gov.uk/uksi/2012/3013), [reg. 1](https://www.legislation.gov.uk/uksi/2012/3013/regulation/1), [Sch. para. 2](https://www.legislation.gov.uk/uksi/2012/3013/schedule/paragraph/2)
+
+[^c-0acd9d12000a47cf1df20f96bac5f654]: Modification: Regulations applied (with modifications) (8.7.2021) by [The Payment and Electronic Money Institution Insolvency Regulations 2021 (S.I. 2021/716)](https://www.legislation.gov.uk/uksi/2021/716), [reg. 2](https://www.legislation.gov.uk/uksi/2021/716/regulation/2), [Sch. 3 paras. 2](https://www.legislation.gov.uk/uksi/2021/716/schedule/3/paragraph/2), [3](https://www.legislation.gov.uk/uksi/2021/716/schedule/3/paragraph/3) (with [reg. 5](https://www.legislation.gov.uk/uksi/2021/716/regulation/5) (as amended ([4](https://www.legislation.gov.uk/uksi/2021/716/regulation/4).[1](https://www.legislation.gov.uk/uksi/2021/716/regulation/1).[2024](https://www.legislation.gov.uk/uksi/2021/716/regulation/2024)) by [S.I. 2023/1399](https://www.legislation.gov.uk/uksi/2023/1399), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1399/regulation/1/2), [4](https://www.legislation.gov.uk/uksi/2023/1399/regulation/4)))
+
 [^c-9ae909b4e3867ec373ec2af49fcf6db5]: Commencement: Reg. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-db6c63806e1bdbfdcb03035dddcd3348]: Commencement: Reg. 2 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
@@ -808,7 +794,9 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-8b6cf02b40093b8b2c63f04edea5a28b]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/1) inserted (31.3.2000) by [The Insolvency (Amendment) Regulations 2000 (S.I. 2000/485)](https://www.legislation.gov.uk/uksi/2000/485), [reg. 1](https://www.legislation.gov.uk/uksi/2000/485/regulation/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/2000/485/schedule/paragraph/1)
 
-[^c-42c4b90f3a0a33840b4690ad11a4085c]: Textual amendment: Words in [reg. 3(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/3) substituted (13.11.2009) by [The Secretary of State for Business, Innovation and Skills Order 2009 (S.I. 2009/2748)](https://www.legislation.gov.uk/uksi/2009/2748), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/2748/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2009/2748/schedule/paragraph/17)
+[^c-e9829e8a782ca86ef22349320db4bfb6]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/1) substituted (6.4.2017) by [The Insolvency (England and Wales) Rules 2016 (Consequential Amendments and Savings) Rules 2017 (S.I. 2017/369)](https://www.legislation.gov.uk/uksi/2017/369), [rule 1](https://www.legislation.gov.uk/uksi/2017/369/rule/1), [Sch. 2 para. 4(2)](https://www.legislation.gov.uk/uksi/2017/369/schedule/2/paragraph/4/2)
+
+[^c-bc9af3c60e6b4ee88733014a21b48f4a]: Textual amendment: Words in [reg. 3(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/3) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 27](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/27) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-1796346aa906d39ec1486e2eae25b51e]: Textual amendment: Words in [reg. 3(5)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/3/5) inserted (1.4.2005) by [The Insolvency (Amendment) Regulations 2005 (S.I. 2005/512)](https://www.legislation.gov.uk/uksi/2005/512), [regs. 1](https://www.legislation.gov.uk/uksi/2005/512/regulation/1), [5(2)](https://www.legislation.gov.uk/uksi/2005/512/regulation/5/2)
 
@@ -878,11 +866,17 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-54caf7669ea563b18c7a5c34094bfdcb]: Commencement: Reg. 14 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-6030efc69baa6fa1e56b0a99c7ae8aee]: Textual amendment: Words in [reg. 14(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/14/2) substituted (8.12.2017) by [The Insolvency (England and Wales) and Insolvency (Scotland) (Miscellaneous and Consequential Amendments) Rules 2017 (S.I. 2017/1115)](https://www.legislation.gov.uk/uksi/2017/1115), [rules 1(1)](https://www.legislation.gov.uk/uksi/2017/1115/rule/1/1), [16(2)](https://www.legislation.gov.uk/uksi/2017/1115/rule/16/2)
+
+[^c-188caf83d9ad80eb56653ec1dd28308e]: Textual amendment: [Reg. 14(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/14/3) substituted (8.12.2017) by [The Insolvency (England and Wales) and Insolvency (Scotland) (Miscellaneous and Consequential Amendments) Rules 2017 (S.I. 2017/1115)](https://www.legislation.gov.uk/uksi/2017/1115), [rules 1(1)](https://www.legislation.gov.uk/uksi/2017/1115/rule/1/1), [16(3)](https://www.legislation.gov.uk/uksi/2017/1115/rule/16/3)
+
 [^c-3e7be24cc1d322e311a998a26854f9c8]: Commencement: Reg. 15 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-71331e62f2085e244d5c1832d9f2f0ac]: Commencement: Reg. 16 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-338a09f390eccb13bb1112be2e621f96]: Commencement: Reg. 17 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
+
+[^c-6168b0526ddb7c265f24b60e51f3b0f9]: Textual amendment: Words in [reg. 17(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/17/1) omitted (6.4.2017) by virtue of [The Insolvency (England and Wales) Rules 2016 (Consequential Amendments and Savings) Rules 2017 (S.I. 2017/369)](https://www.legislation.gov.uk/uksi/2017/369), [rule 1](https://www.legislation.gov.uk/uksi/2017/369/rule/1), [Sch. 2 para. 4(4)](https://www.legislation.gov.uk/uksi/2017/369/schedule/2/paragraph/4/4)
 
 [^c-85e9ae0b04e106587311fff4bf21dd70]: Textual amendment: Words in [reg. 17(1)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/17/1) omitted (1.10.2011) by virtue of [The Insolvency (Amendment) Regulations 2011 (S.I. 2011/2203)](https://www.legislation.gov.uk/uksi/2011/2203), [reg. 1](https://www.legislation.gov.uk/uksi/2011/2203/regulation/1), [Sch. para. 10](https://www.legislation.gov.uk/uksi/2011/2203/schedule/paragraph/10) (with [reg. 4](https://www.legislation.gov.uk/uksi/2011/2203/regulation/4))
 
@@ -930,6 +924,10 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-18b36d1fddee5eeb93a7bdf6e6bc6414]: Commencement: Reg. 28 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
+[^c-9c14c0394ed99b092bec0463af9e57a9]: Textual amendment: Words in [reg. 28(2)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/28/2) substituted (8.12.2017) by [The Insolvency (England and Wales) and Insolvency (Scotland) (Miscellaneous and Consequential Amendments) Rules 2017 (S.I. 2017/1115)](https://www.legislation.gov.uk/uksi/2017/1115), [rules 1(1)](https://www.legislation.gov.uk/uksi/2017/1115/rule/1/1), [17(2)](https://www.legislation.gov.uk/uksi/2017/1115/rule/17/2)
+
+[^c-f1c357963a906e9a64021ceb80bf112a]: Textual amendment: [Reg. 28(3)](https://www.legislation.gov.uk/uksi/1994/2507/regulation/28/3) substituted (8.12.2017) by [The Insolvency (England and Wales) and Insolvency (Scotland) (Miscellaneous and Consequential Amendments) Rules 2017 (S.I. 2017/1115)](https://www.legislation.gov.uk/uksi/2017/1115), [rules 1(1)](https://www.legislation.gov.uk/uksi/2017/1115/rule/1/1), [17(3)](https://www.legislation.gov.uk/uksi/2017/1115/rule/17/3)
+
 [^c-02f4bfda1fcd8ab42b01dbd6b630d961]: Commencement: Reg. 29 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 
 [^c-c269ea788346526d3ba7fadaae3e2813]: Commencement: Reg. 30 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
@@ -964,7 +962,7 @@ A Compliance Cost Assessment is available, copies of which have been placed in t
 
 [^c-c8862d7b78c054a7ef6723af148b4564]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1994/2507/schedule/2) Table 1 omitted (1.4.2004) by virtue of [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 6](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/6)
 
-[^c-e0b25fe3411e80a4ad88b7df59ea3d63]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1994/2507/schedule/2) Tables 2, 3 substituted (1.4.2004) by [The Insolvency (Amendment) Regulations 2004 (S.I. 2004/472)](https://www.legislation.gov.uk/uksi/2004/472), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2004/472/regulation/1/1), [Sch. para. 7](https://www.legislation.gov.uk/uksi/2004/472/schedule/paragraph/7)
+[^c-9371893d09c8779627ee98721b48f689]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1994/2507/schedule/2) Tables 1, 2 substituted (9.1.2025) by [The Insolvency (Amendment) Regulations 2024 (S.I. 2024/722)](https://www.legislation.gov.uk/uksi/2024/722), [regs. 1](https://www.legislation.gov.uk/uksi/2024/722/regulation/1), [3](https://www.legislation.gov.uk/uksi/2024/722/regulation/3) (with [reg. 2(2)](https://www.legislation.gov.uk/uksi/2024/722/regulation/2/2))
 
 [^c-16d5eaec4aa3be2125a11e1b85de6fc4]: Commencement: Sch. 3 para. 1 in force at 24.10.1994, see [reg. 1](https://www.legislation.gov.uk/uksi/1994/2507/regulation/1)
 

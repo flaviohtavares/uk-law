@@ -20,11 +20,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Tobacco and Primary Medical Services (Scotland) Act 2010](../../scotland/acts/2010/3-tobacco-and-primary-medical-services-scotland-act-2010.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Public Health etc. (Scotland) Act 2008](../../scotland/acts/2008/5-public-health-etc-scotland-act-2008/README.md) — 12 regulations on this topic made under it
 - [Coronavirus (Scotland) Act 2020](../../scotland/acts/2020/7-coronavirus-scotland-act-2020/README.md) — 9 regulations on this topic made under it
+- [Tobacco and Vapes Act 2026](../../uk-parliament/acts/public/2026/18-tobacco-and-vapes-act-2026/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [Health (Tobacco, Nicotine etc. and Care) (Scotland) Act 2016](../../scotland/acts/2016/14-health-tobacco-nicotine-etc-and-care-scotland-act-2016.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Health Protection Agency Act 2004](../../uk-parliament/acts/public/2004/17-health-protection-agency-act-2004.md) — 8 regulations on this topic made under it
 - [The Smoking (Northern Ireland) Order 2006](../../northern-ireland/orders-in-council/2006/2957-the-smoking-northern-ireland-order-2006.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Smoking, Health and Social Care (Scotland) Act 2005](../../scotland/acts/2005/13-smoking-health-and-social-care-scotland-act-2005.md) *(changes pending)* — 7 regulations on this topic made under it
-- [Tobacco and Vapes Act 2026](../../uk-parliament/acts/public/2026/18-tobacco-and-vapes-act-2026/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Certification of Death (Scotland) Act 2011](../../scotland/acts/2011/11-certification-of-death-scotland-act-2011.md) — 5 regulations on this topic made under it
 - [Public Health (Minimum Price for Alcohol) (Wales) Act 2018](../../wales/acts/2018/5-public-health-minimum-price-for-alcohol-wales-act-2018.md) — 5 regulations on this topic made under it
 - [Alcohol (Minimum Pricing) (Scotland) Act 2012](../../scotland/acts/2012/4-alcohol-minimum-pricing-scotland-act-2012.md) — 3 regulations on this topic made under it
@@ -32,11 +32,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1432 in force, by year:
+1434 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 18 |
+| [2026](2026.md) | 20 |
 | [2025](2025.md) | 11 |
 | [2024](2024.md) | 15 |
 | [2023](2023.md) | 11 |

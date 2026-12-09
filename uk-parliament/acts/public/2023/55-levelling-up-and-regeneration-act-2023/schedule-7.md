@@ -3,7 +3,7 @@ title: Levelling-up and Regeneration Act 2023, Schedule 7
 act: Levelling-up and Regeneration Act 2023
 section: schedule-7
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2023/55/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Levelling-up and Regeneration Act 2023, Schedule 7
 
-> **Warning: changes not yet applied to this text (93).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
+> **Warning: changes not yet applied to this text (76).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2023/55
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -26,298 +26,47 @@ Section 97
 
 In Part 2 of PCPA 2004 (local development) for sections 15 to 37 (and the heading before section 15) substitute—
 
-> **Joint spatial development strategies**
+> **...[^c-4473c556d3725e601c433373de0c459e]**
 >
-> **15A. Agreements to prepare joint spatial development strategy**
+> **15A. Agreements to prepare joint spatial development strategy[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (1) Two or more eligible local planning authorities may agree to prepare a joint spatial development strategy.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> (2) A local planning authority are eligible for the purposes of subsection (1) if—
+> **15AA. Contents of joint spatial development strategy[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> - (a) they are not a London borough council,
-> - (b) their area is not within, or the same as, the area of a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009,
-> - (c) they are not prescribed as ineligible for the purposes of subsection (1),
-> - (d) they are not already party to an agreement under subsection (1), and
-> - (e) either—
->   - (i) no joint spatial development strategy is operative in relation to the area of the authority, or
->   - (ii) such a strategy is operative in relation to the area but the authority wish to enter into an agreement under subsection (1) in anticipation of the existing strategy being withdrawn or the authority withdrawing from it.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> (3) The Secretary of State may prescribe an authority under subsection (2)(c) only if the Secretary of State considers it appropriate to do so because of an exercise, or a contemplated exercise, of the powers in section 16 of the Cities and Local Government Devolution Act 2016 or section 19 of the Levelling-up and Regeneration Act 2023 (powers to transfer etc public authority functions to certain local authorities).
+> **15AB. Consultation on draft strategy[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (4) In this section and sections 15AA to 15AI—
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> - “**the joint strategy area**”, in relation to a joint spatial development strategy, means the combined area of the participating authorities;
-> - “**the participating authorities**”—
->   - (a) in relation to a joint spatial development strategy that is being (or has been) prepared but has yet to become operative, means the local planning authorities that are for the time being party to the agreement to prepare it, and
->   - (b) in relation to a joint spatial development strategy that is operative, means the local planning authorities that have adopted it and not since withdrawn from it,
+> **15AC. Public examination[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
->   and, unless the context otherwise requires, means those authorities acting jointly under such arrangements as they put in place for the purpose;
-> - “**participating authority**” is to be read accordingly;
-> - “**preparation agreement**” means an agreement under subsection (1).
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> **15AA. Contents of joint spatial development strategy**
+> **15AD. Adoption of strategy[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (1) A joint spatial development strategy must include a statement of the policies (however expressed) of the participating authorities, in relation to the development and use of land in the joint strategy area, which are—
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> - (a) of strategic importance to that area, and
-> - (b) designed to achieve objectives that relate to the particular characteristics or circumstances of that area.
+> **15AE. Review and monitoring[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (2) A joint spatial development strategy may specify or describe infrastructure the provision of which the participating authorities consider to be of strategic importance to the joint strategy area for the purposes of—
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> - (a) supporting or facilitating development in that area,
-> - (b) mitigating, or adapting to, climate change, or
-> - (c) promoting or improving the economic, social or environmental well-being of that area.
+> **15AF. Alteration of strategy[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (3) A joint spatial development strategy may specify or describe affordable housing the provision of which the participating authorities consider to be of strategic importance to the joint strategy area.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> (4) For the purposes of subsections (1) to (3), a matter—
+> **15AG. Withdrawal before strategy becomes operative[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> - (a) may be of strategic importance to the joint strategy area if it does not affect the whole of that area, but
-> - (b) is not to be regarded as being of strategic importance to that area unless it is of strategic importance to the area of more than one of the participating authorities.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> (5) The Secretary of State may prescribe further matters the joint spatial development strategy may, or must, deal with.
+> **15AH. Withdrawal after strategy becomes operative[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (6) A joint spatial development strategy must contain such diagrams, illustrations or other descriptive or explanatory matter relating to its contents as may be prescribed.
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
-> (7) A joint spatial development strategy may make different provision for different cases or for different parts of the joint strategy area.
+> **15AI. Effect of creation of combined authority in joint strategy area[^c-ce7a60a0f679d4c56d10e379407c701c]**
 >
-> (8) A joint spatial development strategy must be designed to secure that the use and development of land in the joint strategy area contribute to the mitigation of, and adaptation to, climate change.
->
-> (9) A joint spatial development strategy must take account of any local nature recovery strategy that relates to any part of the joint strategy area, including in particular—
->
-> - (a) the areas identified in the strategy as areas which—
->   - (i) are, or could become, of particular importance for biodiversity, or
->   - (ii) are areas where the recovery or enhancement of biodiversity could make a particular contribution to other environmental benefits,
-> - (b) the priorities set out in the strategy for recovering or enhancing biodiversity, and
-> - (c) the proposals set out in the strategy as to potential measures relating to those priorities.
->
-> (10) A joint spatial development strategy must not—
->
-> - (a) include anything that is not permitted or required by or under the preceding provisions of this section,
-> - (b) specify particular sites where development should take place, or
-> - (c) be inconsistent with or (in substance) repeat any national development management policy.
->
-> **15AB. Consultation on draft strategy**
->
-> (1) Before any of the participating authorities adopt a joint spatial development strategy, the participating authorities must—
->
-> - (a) prepare a draft of their proposed strategy,
-> - (b) make copies available for inspection at such places as may be prescribed,
-> - (c) send a copy to each of the bodies and persons specified in subsection (2),
-> - (d) comply with any requirements imposed by regulations under section 15LE, and
-> - (e) consider any representations made in accordance with such regulations.
->
-> (2) The bodies and persons mentioned in subsection (1)(c) are—
->
-> - (a) the Secretary of State,
-> - (b) any county council that are not a participating authority but any part of whose area forms part of the joint strategy area,
-> - (c) the council of any county or district whose area adjoins the joint strategy area and is affected by the proposed strategy,
-> - (d) such other persons or bodies as may be prescribed, and
-> - (e) any other body to which, or person to whom, the participating authorities consider it appropriate to send a copy.
->
-> (3) In determining the bodies to which it is appropriate to send a copy of the strategy under subsection (2)(e) (if any), the bodies to whom the participating authorities consider sending a copy must include—
->
-> - (a) voluntary bodies some or all of whose activities benefit the whole or part of the joint strategy area,
-> - (b) bodies which represent the interests of different racial, ethnic or national groups in the joint strategy area,
-> - (c) bodies which represent the interests of different religious groups in the joint strategy area, and
-> - (d) bodies which represent the interests of different persons carrying on business in the joint strategy area.
->
-> (4) Each copy made available for inspection or sent under subsection (1) must be accompanied by a statement of the prescribed period within which representations may be made to the participating authorities.
->
-> (5) The persons who may make representations in accordance with the regulations include, in particular, the bodies and persons specified in subsection (2).
->
-> (6) In this section and sections 15AD and 15AG, “**representations made in accordance with the regulations**” means representations made—
->
-> - (a) in accordance with regulations made under this Part; and
-> - (b) within the prescribed period.
->
-> (7) In this section “**the prescribed period**” means such period as may be prescribed by, or determined in accordance with, regulations made by the Secretary of State.
->
-> **15AC. Public examination**
->
-> (1) Before any of the participating authorities adopt a joint spatial development strategy, the participating authorities must, unless the Secretary of State otherwise directs, cause an examination in public to be held in relation to the proposed strategy.
->
-> (2) The following provisions of this section have effect in relation to an examination in public under subsection (1).
->
-> (3) An examination in public is to be conducted by a person appointed by the Secretary of State for the purpose.
->
-> (4) The matters examined at an examination in public are to be such matters affecting the consideration of the joint spatial development strategy as the person conducting the examination in public may consider ought to be so examined.
->
-> (5) The person conducting an examination in public must make a report to the participating authorities.
->
-> (6) No person is to have a right to be heard at an examination in public.
->
-> (7) The following may take part in an examination in public—
->
-> - (a) the participating authorities, and
-> - (b) any person invited to do so by the person conducting the examination in public.
->
-> **15AD. Adoption of strategy**
->
-> (1) Subject to the following provisions of this section, each of the participating authorities may, by resolution, adopt the joint spatial development strategy prepared by them.
->
-> (2) The joint spatial development strategy adopted by the participating authorities must be in the form of the draft prepared under section 15AB(1)(a), either as originally prepared or as modified to take account of—
->
-> - (a) any representations made in accordance with the regulations (see section 15AB(6)),
-> - (b) any direction given under subsection (7) (and not withdrawn),
-> - (c) any report made under section 15AC by a person conducting an examination in public,
-> - (d) the withdrawal of a participating authority under section 15AG(3),
-> - (e) any national development management policies so far as material, or
-> - (f) any other material considerations.
->
-> (3) Subsection (2) is subject to the following provisions of this section.
->
-> (4) The joint spatial development strategy must not be adopted by any of the participating authorities until after—
->
-> - (a) the participating authorities have considered any representations made in accordance with the regulations, or
-> - (b) if no such representations are made, the expiry of the prescribed period;
->
-> and, in either case, until after the report of the person conducting the examination in public under section 15AC has been made (unless no such examination is to be held).
->
-> (5) The joint spatial development strategy may not be adopted by a participating authority in relation to whose area a joint spatial development strategy is already operative.
->
-> (6) If at any time it appears to the Secretary of State that it is expedient to do so for the purpose of avoiding—
->
-> - (a) any inconsistency with current national policies, or
-> - (b) any detriment to the interests of an area outside the joint strategy area,
->
-> the Secretary of State may, at any time before any of the participating authorities have adopted the joint spatial development strategy, give the participating authorities a direction under subsection (7).
->
-> (7) A direction under this subsection is a direction to the participating authorities not to adopt the joint spatial development strategy except in a form which includes modifications to the proposed joint spatial development strategy in such respects as are indicated in the direction, in order to—
->
-> - (a) remove the inconsistency mentioned in subsection (6)(a), or
-> - (b) avoid the detriment mentioned in subsection (6)(b).
->
-> (8) Where a direction under subsection (7) is given, none of the participating authorities may adopt the joint spatial development strategy unless—
->
-> - (a) the participating authorities satisfy the Secretary of State that they have made the modifications necessary to conform with the direction, or
-> - (b) the direction is withdrawn.
->
-> (9) A joint spatial development strategy becomes operative on the date on which, having been adopted by each participating authority, it is published by the participating authorities together with a statement that it has been so adopted.
->
-> (10) In this section “**the prescribed period**” means such period as may be prescribed by, or determined in accordance with, regulations made by the Secretary of State.
->
-> **15AE. Review and monitoring**
->
-> (1) This section applies if a joint spatial development strategy is operative.
->
-> (2) The participating authorities must keep under review the matters which may be expected to affect the development of the joint strategy area or the planning of its development or which are otherwise relevant to the content of the strategy.
->
-> (3) For the purpose of discharging their functions under subsection (2) of keeping under review any matters relating to the area of a local planning authority outside the joint strategy area, the participating authorities must consult that local planning authority about those matters.
->
-> (4) The participating authorities must review the strategy from time to time.
->
-> (5) If the Secretary of State so directs, the participating authorities must, within such time as may be specified in the direction, review the strategy or such part of it as may be specified in the direction.
->
-> (6) The participating authorities must—
->
-> - (a) monitor the implementation of the strategy, and
-> - (b) monitor, and collect information about, matters relevant to the review, alteration or implementation of the strategy.
->
-> **15AF. Alteration of strategy**
->
-> (1) If a joint spatial development strategy is operative, the participating authorities may at any time prepare and adopt alterations of the strategy.
->
-> (2) The Secretary of State may direct the participating authorities to exercise the power in subsection (1) in such manner and within such time as are specified in the direction.
->
-> (3) Sections 15AB to 15AD apply in relation to the preparation and adoption of an alteration under subsection (1) as they apply in relation to the preparation and adoption of a joint spatial development strategy; and the strategy as altered must still conform to section 15AA.
->
-> (4) But sections 15AB and 15AC do not apply in relation to an alteration if—
->
-> - (a) the alteration is made in response to the withdrawal of a participating authority under section 15AH(2), and
-> - (b) the strategy as altered will have substantially the same effect in relation to the joint strategy area (as it stands following the withdrawal) as it had in relation to that area before the alteration.
->
-> **15AG. Withdrawal before strategy becomes operative**
->
-> (1) This section applies if a preparation agreement is in force but the joint spatial development strategy to which the agreement relates (“the proposed strategy”) has not become operative.
->
-> (2) A participating authority may withdraw from the agreement before the proposed strategy is published for consultation.
->
-> (3) A participating authority may withdraw from the agreement after the proposed strategy is published for consultation if they have given at least 12 weeks’ notice to each other participating authority of their intention to do so.
->
-> (4) A participating authority that have adopted the strategy under section 15AD(1) may not withdraw from the agreement under subsection (3) unless they have first rescinded the resolution adopting the strategy.
->
-> (5) A withdrawal under subsection (2) or (3) is effected by notice given to each other participating authority.
->
-> (6) The participating authorities may cancel the agreement at any time.
->
-> (7) If the withdrawal of a participating authority under subsection (2) or (3) means that there are no longer two or more participating authorities, the agreement is deemed to be cancelled under subsection (6).
->
-> (8) The participating authorities may, and if the agreement is cancelled must, withdraw the proposed strategy if it has been published for consultation.
->
-> (9) On the withdrawal of the proposed strategy, the participating authorities must—
->
-> - (a) withdraw the copies made available for inspection under section 15AB(1)(b), and
-> - (b) give notice of the withdrawal to—
->   - (i) each body or person to whom a copy was sent under section 15AB(1)(c), and
->   - (ii) any other body or person who made representations in accordance with the regulations (see section 15AB(6));
->
-> and any participating authority that have adopted the strategy are deemed to rescind the resolution by which they did so.
->
-> (10) In the application of subsections (8) and (9) where the agreement has been cancelled, the “participating authorities” are to be taken to be the authorities that were the participating authorities immediately before the cancellation.
->
-> (11) If—
->
-> - (a) a participating authority withdraw from the agreement under subsection (3),
-> - (b) the agreement is not cancelled under subsection (6), and
-> - (c) but for this subsection, the remaining participating authorities would, in response to the withdrawal, modify the proposed strategy so that it would have a substantially different effect on the joint strategy area (as it stands following the withdrawal) from that which the version published for consultation would have had on that area,
->
-> the participating authorities must, instead of modifying the proposed strategy, withdraw it under subsection (8).
->
-> (12) For the purposes of this section and section 15AI, a proposed strategy is “published for consultation” when a draft of it is made available for inspection under section 15AB(1)(b) or sent to any person under section 15AB(1)(c).
->
-> (13) If a proposed strategy is withdrawn under subsection (8), the fact that the strategy was published for consultation is to be disregarded for the purposes of subsections (2) and (3).
->
-> **15AH. Withdrawal after strategy becomes operative**
->
-> (1) This section applies if a joint spatial development strategy is operative.
->
-> (2) A participating authority may withdraw from the strategy if—
->
-> - (a) the period of five years beginning with the day on which the strategy became operative has elapsed, and
-> - (b) the authority have given at least 12 weeks’ notice to the other participating authorities of their intention to do so.
->
-> (3) A withdrawal under subsection (2) is effected by notice given to each other participating authority.
->
-> (4) The participating authorities may withdraw the strategy at any time.
->
-> (5) If the withdrawal of a participating authority under subsection (2) means that there are no longer two or more participating authorities, the joint spatial development strategy is to be treated as having been withdrawn under subsection (4).
->
-> (6) The Secretary of State may direct the participating authorities to withdraw the strategy if the Secretary of State thinks that the strategy is unsatisfactory.
->
-> (7) If a participating authority withdraw from the strategy, the other participating authorities must consider whether to alter the strategy under section 15AF or withdraw it under subsection (4).
->
-> (8) If a participating authority withdraw from the strategy, the strategy ceases to be operative in relation to the area of that authority (irrespective of whether it is altered under section 15AF).
->
-> **15AI. Effect of creation of combined authority in joint strategy area**
->
-> (1) This section applies if an order is made under section 103 of the Local Democracy, Economic Development and Construction Act 2009 establishing a combined authority the area of which includes, or is the same as, the area of a participating authority.
->
-> (2) Subsection (3) or (4) applies if the order is made before the proposed joint spatial development strategy is published for consultation (see section 15AG(12)).
->
-> (3) If the areas of at least two of the participating authorities are outside the area of the combined authority, each participating authority whose area is within the area of the combined authority are deemed, on the making of the order, to withdraw from the preparation agreement under section 15AG(2).
->
-> (4) If the area of none or only one of the participating authorities is outside the area of the combined authority, the preparation agreement is deemed, on the making of the order, to be cancelled under section 15AG(6).
->
-> (5) Subsection (6) or (7) applies if the order is made after the proposed joint spatial development strategy is published for consultation but before the joint spatial development strategy becomes operative.
->
-> (6) If the areas of at least two of the participating authorities are outside the area of the combined authority, each participating authority whose area is within the area of the combined authority are deemed, on the making of the order—
->
-> - (a) to withdraw from the preparation agreement under section 15AG(3) (despite not having given notice as required by that provision), and
-> - (b) to rescind any resolution adopting the strategy.
->
-> (7) If the area of none or only one of the participating authorities is outside the area of the combined authority, the preparation agreement is deemed, on the making of the order, to be cancelled under section 15AG(6).
->
-> (8) Subsection (9) or (10) applies if—
->
-> - (a) the joint spatial development strategy is operative, and
-> - (b) the combined authority adopts a spatial development strategy for its area.
->
-> (9) If the areas of at least two of the participating authorities are outside the area of the combined authority, each participating authority whose area is within the area of the combined authority is deemed, on the adoption of the strategy by the combined authority, to withdraw from the joint spatial development strategy under section 15AH(2) (even if the conditions in that provision are not met).
->
-> (10) If the area of none or only one of the participating authorities is outside the area of the combined authority, the joint spatial development strategy is deemed, on the adoption of the strategy by the combined authority, to be withdrawn under section 15AH(4).
->
-> (11) If a proposed strategy is withdrawn under section 15AG(8), the fact that the strategy was published for consultation is to be disregarded for the purposes of subsections (2) and (5).
+> . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 >
 > **Plan timetables**
 >
@@ -1290,9 +1039,9 @@ In Part 2 of PCPA 2004 (local development) for sections 15 to 37 (and the headin
 >
 > (2) The regulations may, in particular, include provision as to—
 >
-> - (a) the form and content of a joint spatial development strategy;
-> - (b) the documents (if any) which must accompany a joint spatial development strategy;
-> - (c) the procedure to be followed in connection with the preparation, adoption, publication, review, alteration or withdrawal of a joint spatial development strategy or in connection with any review under section 15AE(2);
+> - (a)[^c-054f8895ad6e494c354451dc7cc1521a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+> - (b)[^c-054f8895ad6e494c354451dc7cc1521a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+> - (c)[^c-054f8895ad6e494c354451dc7cc1521a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 > - (d) the procedure to be followed in the preparation, adoption, review, revision or withdrawal of local plans or supplementary plans;
 > - (e) requirements about the giving of notice and publicity;
 > - (f) requirements about inspection by the public of a local plan, supplementary plan or any other document;
@@ -1393,7 +1142,7 @@ In Part 2 of PCPA 2004 (local development) for sections 15 to 37 (and the headin
 > - “**joint local plan**” must be construed in accordance with section 15I(1);
 > - “**joint local plan agreement**” must be construed in accordance with section 15I(2);
 > - “**joint local plan direction**” must be construed in accordance with section 15I(3);
-> - “**joint spatial development strategy**” means a strategy adopted by local planning authorities under section 15AD or, as the context requires, a strategy in preparation further to an agreement under section 15A(1);
+> - [^c-2d38addb48db342617f0305ad90e1f92]...
 > - “**joint supplementary plan**” must be construed in accordance with section 15IC;
 > - “**local nature recovery strategy**” means a local nature recovery strategy under section 104 of the Environment Act 2021;
 > - “**local plan**” must be construed in accordance with section 15C;
@@ -1409,7 +1158,7 @@ In Part 2 of PCPA 2004 (local development) for sections 15 to 37 (and the headin
 > - “**spatial development strategy**” means (except in the context of more specific expressions)—
 >   - (a) the spatial development strategy for London,
 >   - (b) a spatial development strategy adopted by a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009, or
->   - (c) a joint spatial development strategy;
+>   - (c) [^c-1747c8fa56b7cadf1855c64786b978de]...
 > - “**spatial development strategy for London**” means the strategy adopted by the Mayor of London under Part 8 of the Greater London Authority Act 1999;
 > - “**supplementary plan**” must be construed in accordance with section 15CC.
 
@@ -1419,4 +1168,14 @@ In Part 2 of PCPA 2004 (local development) for sections 15 to 37 (and the headin
 
 [^c-255331e9f6ce9d6c1ef2bf1b36b7bb4d]: Commencement: [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) in force at 3.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 2](https://www.legislation.gov.uk/uksi/2026/169/regulation/2)
 
-[^c-b33842727cf2655d91a651260c0661c4]: Commencement: [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/b) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2026/169/schedule/2)) (as amended by S.I. 2026/333, [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/333/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2026/333/regulation/2))
+[^c-b33842727cf2655d91a651260c0661c4]: Commencement: [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) in force at 25.3.2026 for specified purposes by [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/b) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2026/169/schedule/2)) (as amended by [S.I. 2026/333](https://www.legislation.gov.uk/uksi/2026/333), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/333/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2026/333/regulation/2))
+
+[^c-4473c556d3725e601c433373de0c459e]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 10(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/10/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-ce7a60a0f679d4c56d10e379407c701c]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 10(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/10/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-054f8895ad6e494c354451dc7cc1521a]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 10(c)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/10/c) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-2d38addb48db342617f0305ad90e1f92]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 10(d)(i)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/10/d/i) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-1747c8fa56b7cadf1855c64786b978de]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2023/55/schedule/7) omitted (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 10(d)(ii)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/10/d/ii) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)

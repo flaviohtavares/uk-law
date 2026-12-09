@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-613 in force.
+614 in force.
 
 **2026**
 
@@ -32,6 +32,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Health and Safety at Work etc. Act 1974 (Application outside Great Britain) (Variation) Order 2026](../uk-parliament/regulations/2026/0000-0499/184-the-health-and-safety-at-work-etc-act-1974-application-outside-great-britain-var.md) *(as originally made)*
 - [The Justification Decision (Generation of Power by the RR SMR) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/839-the-justification-decision-generation-of-power-by-the-rr-smr-regulations-2026.md) *(as originally made)*
 - [The REACH (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/849-the-reach-amendment-no-2-regulations-2026.md) *(as originally made)*
+- [The REACH (Amendment) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1285-the-reach-amendment-no-3-regulations-2026.md) *(as originally made)*
 - [The REACH (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/195-the-reach-amendment-regulations-2026.md) *(as originally made)*
 - [The Supply of Machinery (Safety) (Amendment etc.) and the EU Machinery Regulation (Enforcement etc. in Northern Ireland) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/867-the-supply-of-machinery-safety-amendment-etc-and-the-eu-machinery-regulation-enf.md) *(as originally made)*
 - [The Treatment of Conformity Assessment Bodies (Comprehensive Economic and Trade Agreement between the Government of Great Britain and Northern Ireland and the Government of the Republic of India) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/40-the-treatment-of-conformity-assessment-bodies-comprehensive-economic-and-trade-a.md)
@@ -307,7 +308,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [Construction (Use of Explosives) (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/299-construction-use-of-explosives-amendment-regulations-northern-ireland-2007.md) *(as originally made)*
-- [The Adventure Activities (Licensing) (Designation) Order 2007](../uk-parliament/regulations/2007/0000-0499/447-the-adventure-activities-licensing-designation-order-2007.md) *(as originally made)*
+- [The Adventure Activities (Licensing) (Designation) Order 2007](../uk-parliament/regulations/2007/0000-0499/447-the-adventure-activities-licensing-designation-order-2007.md) *(changes pending)*
 - [The Adventure Activities Licensing (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/446-the-adventure-activities-licensing-amendment-regulations-2007.md) *(as originally made)*
 - [The Biocidal Products (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/190-the-biocidal-products-amendment-regulations-northern-ireland-2007.md)
 - [The Blood Safety and Quality (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/604-the-blood-safety-and-quality-amendment-regulations-2007.md) *(as originally made)*

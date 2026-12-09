@@ -3,15 +3,15 @@ title: The Whole of Government Accounts (Designation of Bodies) Order 2007
 id: uksi/2007/1492
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-05-21'
-text_date: null
-extent: null
+text_date: '2007-06-11'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1492
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1492/pdfs/uksiem_20071492_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1492/pdfs/uksi_20071492_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1492/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1492/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Whole of Government Accounts (Designation of Bodies) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-06-11. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1492
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1492
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Treasury, in exercise of the powers conferred by section 10(1) of the Government Resources and Accounts Act 2000[^f00001], and having consulted the National Assembly for Wales where they have thought it appropriate, make the following Order:
 
-## 1. Title and Commencement
+## 1. Title and Commencement[^c-b7c5aa197a0c70ea38b69f137119132d]
 
 This Order may be cited as the Whole of Government Accounts (Designation of Bodies) Order 2007 and shall come into force on 11th June 2007.
 
-## 2. Designation
+## 2. Designation[^c-094c208ef833c21b5500c44ef02310a0]
 
 The bodies listed in the Schedule to this Order are designated in respect of the financial year ending on 31st March 2007 for the purposes of section 10 of the Government Resources and Accounts Act 2000.
 
@@ -873,3 +877,7 @@ This Order designates the bodies listed in the Schedule in relation to the finan
 ## Annotations
 
 [^f00001]: Footnote: [2000 c. 20](https://www.legislation.gov.uk/ukpga/2000/20)
+
+[^c-b7c5aa197a0c70ea38b69f137119132d]: Commencement: Art. 1 in force at 11.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1492/article/1)
+
+[^c-094c208ef833c21b5500c44ef02310a0]: Commencement: Art. 2 in force at 11.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1492/article/1)

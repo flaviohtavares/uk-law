@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1988/52
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1988/52/pdfs/ukpga_19880052_en.pdf
 - http://www.legislation.gov.uk/ukpga/1988/52/data.pdf
-pending_changes: 261
+pending_changes: 262
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Road Traffic Act 1988
 
-> **Warning: changes not yet applied to this text (261).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1988/52
+> **Warning: changes not yet applied to this text (262).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1988/52
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

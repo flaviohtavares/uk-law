@@ -2,8 +2,8 @@
 title: Crime and Policing Act 2026, section 143
 act: Crime and Policing Act 2026
 section: '143'
-status: not-yet-in-force
-text_date: '2026-11-30'
+status: revised-with-pending-changes
+text_date: '2026-12-07'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/20/section/143
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Crime and Policing Act 2026, section 143
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-07. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
 >
 > Extent: England, Wales.
 
-## 143. Guidance about honour-based abuse[^c-d380d5816f1bb944e20858c5ca2a997d]
+## 143. Guidance about honour-based abuse[^c-d380d5816f1bb944e20858c5ca2a997d][^c-ee387c6b2643489ba260d285cf6fd59e]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 (1) The Secretary of State may issue guidance about honour-based abuse to such public authorities as the Secretary of State considers appropriate.
 
@@ -46,3 +44,5 @@ summary: ''
 ## Annotations
 
 [^c-d380d5816f1bb944e20858c5ca2a997d]: Commencement: S. 143 not in force at Royal Assent, see [s. 255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1)
+
+[^c-ee387c6b2643489ba260d285cf6fd59e]: Commencement: [S. 143](https://www.legislation.gov.uk/ukpga/2026/20/section/143) in force at 7.12.2026 by [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 6(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/6/b)

@@ -3,7 +3,7 @@ title: Police and Criminal Evidence Act 1984, section 64ZL
 act: Police and Criminal Evidence Act 1984
 section: 64ZL
 status: not-yet-in-force
-text_date: '2026-04-29'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1984/60/section/64ZL
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

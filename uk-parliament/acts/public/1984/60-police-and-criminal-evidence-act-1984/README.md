@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1984-10-31'
-text_date: '2026-04-29'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1984/60
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Police and Criminal Evidence Act 1984
 
-> **Warning: changes not yet applied to this text (67).** Text as at 2026-04-29. See https://www.legislation.gov.uk/changes/affected/ukpga/1984/60
+> **Warning: changes not yet applied to this text (67).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/1984/60
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

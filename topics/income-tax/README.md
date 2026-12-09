@@ -15,7 +15,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Income Tax (Trading and Other Income) Act 2005](../../uk-parliament/acts/public/2005/5-income-tax-trading-and-other-income-act-2005/README.md) *(changes pending)* — 74 regulations on this topic made under it
 - [Finance Act 1989](../../uk-parliament/acts/public/1989/26-finance-act-1989/README.md) — 73 regulations on this topic made under it
 - [Taxes Management Act 1970](../../uk-parliament/acts/public/1970/9-taxes-management-act-1970/README.md) *(changes pending)* — 69 regulations on this topic made under it
-- [Income Tax Act 2007](../../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 57 regulations on this topic made under it
+- [Income Tax Act 2007](../../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 58 regulations on this topic made under it
 - [Finance Act 1999](../../uk-parliament/acts/public/1999/16-finance-act-1999/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Finance Act 2002](../../uk-parliament/acts/public/2002/23-finance-act-2002/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Finance Act 1993](../../uk-parliament/acts/public/1993/34-finance-act-1993/README.md) *(changes pending)* — 36 regulations on this topic made under it
@@ -33,9 +33,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Finance Act 2016](../../uk-parliament/acts/public/2016/24-finance-act-2016/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Finance Act 2007](../../uk-parliament/acts/public/2007/11-finance-act-2007/README.md) *(changes pending)* — 10 regulations on this topic made under it
 - [Corporation Tax Act 2010](../../uk-parliament/acts/public/2010/4-corporation-tax-act-2010/README.md) *(changes pending)* — 9 regulations on this topic made under it
+- [Finance (No. 2) Act 2005](../../uk-parliament/acts/public/2005/22-finance-no-2-act-2005/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [Finance Act 1967](../../uk-parliament/acts/public/1967/54-finance-act-1967.md) — 9 regulations on this topic made under it
 - [Finance Act 2011](../../uk-parliament/acts/public/2011/11-finance-act-2011/README.md) *(changes pending)* — 9 regulations on this topic made under it
-- [Finance (No. 2) Act 2005](../../uk-parliament/acts/public/2005/22-finance-no-2-act-2005/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Finance Act 1976](../../uk-parliament/acts/public/1976/40-finance-act-1976.md) — 8 regulations on this topic made under it
 - [Finance Act 2019](../../uk-parliament/acts/public/2019/1-finance-act-2019/README.md) — 8 regulations on this topic made under it
 - [Finance Act 1982](../../uk-parliament/acts/public/1982/39-finance-act-1982/README.md) — 7 regulations on this topic made under it
@@ -53,11 +53,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1667 in force, by year:
+1668 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 27 |
+| [2026](2026.md) | 28 |
 | [2025](2025.md) | 29 |
 | [2024](2024.md) | 34 |
 | [2023](2023.md) | 20 |

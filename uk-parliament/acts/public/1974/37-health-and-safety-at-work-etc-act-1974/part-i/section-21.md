@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 21
 act: Health and Safety at Work etc. Act 1974
 section: '21'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/21
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 21
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 21. Improvement notices.[^c18887311][^c7807621][^c18888591][^c18888601][^c7807651][^c18887371][^c18887361][^c18887351][^c18592821][^c19677751][^c20459381][^c20954911][^c20954421][^c20955361][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-f6cd46e37e0027acb99ebdb3eac29c9a][^c-23fde049cf685cf3abea10f749317368][^c-c23d5d969c01bdd3d7ffdcc287606540][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-ec168a840a406d01236d93e7f84e66aa][^c-66a1f1072f7b26345e42d105a896132a][^c-cf22fdc995210e439a41fbcfbac35ba8][^c-7271194b82074fcbd37965884f3cf752][^c-5ba9e16092d7a86c96920820a3f63a56][^c-4871700ce426829441a14f098b43202d][^c-49851563368fa56c7628209ccdaafdc4][^c-556196c0cf6de1cc8abf002b5dd4660c][^c-f4a6f91fafc1c2fadc1316be241d15ba][^c-971bc9f9d59709942b72fb8edd3b0578][^c-2a6b6c8a2f6b89592f83b2932bb52597][^c-d3e368867ed27b60f50e96b8ba735f7d][^c-45f297180d8cecb74a06954b591160a8][^c-ee06648219ef66777c6c429bd8de9f9c]
+## 21. Improvement notices.[^c18887311][^c7807621][^c18888591][^c18888601][^c7807651][^c18887371][^c18887361][^c18887351][^c18592821][^c19677751][^c20459381][^c20954911][^c20954421][^c20955361][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-f6cd46e37e0027acb99ebdb3eac29c9a][^c-23fde049cf685cf3abea10f749317368][^c-c23d5d969c01bdd3d7ffdcc287606540][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-ec168a840a406d01236d93e7f84e66aa][^c-66a1f1072f7b26345e42d105a896132a][^c-cf22fdc995210e439a41fbcfbac35ba8][^c-7271194b82074fcbd37965884f3cf752][^c-5ba9e16092d7a86c96920820a3f63a56][^c-4871700ce426829441a14f098b43202d][^c-49851563368fa56c7628209ccdaafdc4][^c-556196c0cf6de1cc8abf002b5dd4660c][^c-f4a6f91fafc1c2fadc1316be241d15ba][^c-971bc9f9d59709942b72fb8edd3b0578][^c-2a6b6c8a2f6b89592f83b2932bb52597][^c-d3e368867ed27b60f50e96b8ba735f7d][^c-45f297180d8cecb74a06954b591160a8][^c-ee06648219ef66777c6c429bd8de9f9c][^c-59f48badd90f4a4e455b6849e16259b0]
 
 *Extent: E+W+S+N.I.*
 
@@ -122,3 +122,5 @@ he may serve on him a notice (in this Part referred to as “**an improvement no
 [^c-45f297180d8cecb74a06954b591160a8]: Modification: [S. 21](https://www.legislation.gov.uk/ukpga/1974/37/section/21) applied (with modifications) (21.4.2018) by [The Personal Protective Equipment (Enforcement) Regulations 2018 (S.I. 2018/390)](https://www.legislation.gov.uk/uksi/2018/390), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/390/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/390/schedule/2) (with [reg. 2(1)-(3)](https://www.legislation.gov.uk/uksi/2018/390/regulation/2/1))
 
 [^c-ee06648219ef66777c6c429bd8de9f9c]: Modification: Ss. 19-22 applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-59f48badd90f4a4e455b6849e16259b0]: Modification: [S. 21](https://www.legislation.gov.uk/ukpga/1974/37/section/21) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))

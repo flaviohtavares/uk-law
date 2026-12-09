@@ -2,8 +2,8 @@
 title: Crime and Policing Act 2026, section 144
 act: Crime and Policing Act 2026
 section: '144'
-status: not-yet-in-force
-text_date: '2026-11-30'
+status: revised-with-pending-changes
+text_date: '2026-12-07'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/20/section/144
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Crime and Policing Act 2026, section 144
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-12-07. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/20
 >
 > Extent: England, Wales.
 
-## 144. Meaning of “honour-based abuse”[^c-5201bb944b67f5f44b98f0daccdb0e0d]
+## 144. Meaning of “honour-based abuse”[^c-5201bb944b67f5f44b98f0daccdb0e0d][^c-37924032ae3a02c06d4b07d6844d5684]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 (1) For the purposes of section 143 “honour-based abuse” occurs where—
 
@@ -79,3 +77,5 @@ and it does not matter whether the behaviour consists of a single incident or a 
 ## Annotations
 
 [^c-5201bb944b67f5f44b98f0daccdb0e0d]: Commencement: S. 144 not in force at Royal Assent, see [s. 255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1)
+
+[^c-37924032ae3a02c06d4b07d6844d5684]: Commencement: [S. 144](https://www.legislation.gov.uk/ukpga/2026/20/section/144) in force at 7.12.2026 by [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 6(c)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/6/c)

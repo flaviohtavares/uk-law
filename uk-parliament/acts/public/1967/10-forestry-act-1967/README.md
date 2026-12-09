@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1967/10
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1967/10/pdfs/ukpga_19670010_en.pdf
 - http://www.legislation.gov.uk/ukpga/1967/10/data.pdf
-pending_changes: 30
+pending_changes: 31
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Forestry Act 1967
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1967/10
+> **Warning: changes not yet applied to this text (31).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1967/10
 >
 > Extent: England, Wales, Scotland.
 

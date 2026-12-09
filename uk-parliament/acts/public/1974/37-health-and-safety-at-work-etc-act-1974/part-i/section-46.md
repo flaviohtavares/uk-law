@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 46
 act: Health and Safety at Work etc. Act 1974
 section: '46'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/46
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 46
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 46. Service of notices.[^c18895671][^c7812981][^c18585341][^c19678741][^c20459651][^c20955161][^c20954861][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-074f220d977436907b56880ad2704218][^c-bc66518531975e4f3175816c1c829e6d][^c-651abe3f6e18e023e2b095dd74701a4a][^c-da1fd0ff5e309ee9dcbc647bbe8911d3][^c-9d1238a8f15ba1e1501785e57e4e1abb][^c-e7294dca4d75cba999cd802287726b57]
+## 46. Service of notices.[^c18895671][^c7812981][^c18585341][^c19678741][^c20459651][^c20955161][^c20954861][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-074f220d977436907b56880ad2704218][^c-bc66518531975e4f3175816c1c829e6d][^c-651abe3f6e18e023e2b095dd74701a4a][^c-da1fd0ff5e309ee9dcbc647bbe8911d3][^c-9d1238a8f15ba1e1501785e57e4e1abb][^c-68bb5f92951b32cdff2a1d9c7c8b6114][^c-e7294dca4d75cba999cd802287726b57]
 
 *Extent: E+W+S+N.I.*
 
@@ -77,6 +77,8 @@ and for the purposes of this subsection the principal office of a company regist
 [^c-da1fd0ff5e309ee9dcbc647bbe8911d3]: Modification: S. 46 applied (with modifications) by S.I. 2014/1638, Sch. 12 paras. 5-7 (as substituted (E.W.S.) (20.4.2016) by [The Explosives Regulations 2014 (Amendment) Regulations 2016 (S.I. 2016/315)](https://www.legislation.gov.uk/uksi/2016/315), [reg. 1](https://www.legislation.gov.uk/uksi/2016/315/regulation/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2016/315/schedule/1) (with [regs. 2(1)](https://www.legislation.gov.uk/uksi/2016/315/regulation/2/1), [15](https://www.legislation.gov.uk/uksi/2016/315/regulation/15)))
 
 [^c-9d1238a8f15ba1e1501785e57e4e1abb]: Modification: [S. 46](https://www.legislation.gov.uk/ukpga/1974/37/section/46) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-68bb5f92951b32cdff2a1d9c7c8b6114]: Modification: [S. 46](https://www.legislation.gov.uk/ukpga/1974/37/section/46) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c-e7294dca4d75cba999cd802287726b57]: Modification: Pt. 1 modified (1.1.2018) by [The Ionising Radiations Regulations 2017 (S.I. 2017/1075)](https://www.legislation.gov.uk/uksi/2017/1075), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2017/1075/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2017/1075/regulation/2/3) (with [regs. 2(5)](https://www.legislation.gov.uk/uksi/2017/1075/regulation/2/5), [3](https://www.legislation.gov.uk/uksi/2017/1075/regulation/3), [Sch. 8](https://www.legislation.gov.uk/uksi/2017/1075/schedule/8))
 

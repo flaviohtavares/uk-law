@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 33
 act: Health and Safety at Work etc. Act 1974
 section: '33'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/33
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 33
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 33. Offences[^c7810631][^c7810651][^c7810661][^c7810671][^c7810682][^c18594851][^c20459491][^c20461871][^c20955551][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-af065517f7c09749b7fba44f7592a251][^c-41b156a53449b4ee62b2055a8c7761f8][^c-e9c2b41b36679f231ef5adbb8605f312][^c-bacfb4a51a31437c8222f6c9a4a8e9d4][^c-ea6bea5aa286ebb3cc7cd8ca62a7d14c][^c-035982209783d07fc96f7b11c8d2f945][^c-e0920e399cf476e9a96f728f0988387a][^c-69e5f273eecee9a293eb402fd81df4de][^c-132fba7031b505f2df781ca43301b585][^c-011ca0fa477b4f246d9ddc33fbe3161e][^c-546e84e2259de41b2d2c63dbb722ad63][^c-2a3cc73a83739af6b7874eb9eaf94aac][^c-12a66ec53e44bbcc12153324f85bb475][^c-ac6aecc7623fb974c032e9937cae28ee][^c-4b575bd71b037cde495f58610f70cf56][^c-511f4d91bc91efcbb9657e247452d086][^c-d16cf6c2d591ba52489979d1680fcd39][^c-b59168feec642ae44db471b8e3603b75][^c-5aa73723ee275073d8e94488812c9179][^c-b59168feec642ae44db471b8e3603b75][^c-5aa73723ee275073d8e94488812c9179][^c-d499d3f2217efc530f5a11f2380036b3][^c-5aa73723ee275073d8e94488812c9179]
+## 33. Offences[^c7810631][^c7810651][^c7810661][^c7810671][^c7810682][^c18594851][^c20459491][^c20461871][^c20955551][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-af065517f7c09749b7fba44f7592a251][^c-41b156a53449b4ee62b2055a8c7761f8][^c-e9c2b41b36679f231ef5adbb8605f312][^c-bacfb4a51a31437c8222f6c9a4a8e9d4][^c-ea6bea5aa286ebb3cc7cd8ca62a7d14c][^c-035982209783d07fc96f7b11c8d2f945][^c-e0920e399cf476e9a96f728f0988387a][^c-69e5f273eecee9a293eb402fd81df4de][^c-132fba7031b505f2df781ca43301b585][^c-011ca0fa477b4f246d9ddc33fbe3161e][^c-546e84e2259de41b2d2c63dbb722ad63][^c-2a3cc73a83739af6b7874eb9eaf94aac][^c-12a66ec53e44bbcc12153324f85bb475][^c-ac6aecc7623fb974c032e9937cae28ee][^c-4b575bd71b037cde495f58610f70cf56][^c-511f4d91bc91efcbb9657e247452d086][^c-d16cf6c2d591ba52489979d1680fcd39][^c-b59168feec642ae44db471b8e3603b75][^c-5aa73723ee275073d8e94488812c9179][^c-b59168feec642ae44db471b8e3603b75][^c-5aa73723ee275073d8e94488812c9179][^c-d499d3f2217efc530f5a11f2380036b3][^c-5aa73723ee275073d8e94488812c9179][^c-4bd860a6f6c5bf27df73fb79521d4fe1]
 
 *Extent: E+W+S+N.I.*
 
@@ -121,6 +121,8 @@ summary: ''
 [^c-5aa73723ee275073d8e94488812c9179]: Modification: S. 33(1)(e)-(o) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
 
 [^c-d499d3f2217efc530f5a11f2380036b3]: Modification: S. 33(1)(c) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21](https://www.legislation.gov.uk/uksi/2018/816/regulation/21) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-4bd860a6f6c5bf27df73fb79521d4fe1]: Modification: [S. 33](https://www.legislation.gov.uk/ukpga/1974/37/section/33) applied in part (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c7810691]: Modification: S. 33(1)(c) restricted (12.4.1999) by [S.I. 1999/743](https://www.legislation.gov.uk/uksi/1999/743), [reg. 20(2)](https://www.legislation.gov.uk/uksi/1999/743/regulation/20/2)
 

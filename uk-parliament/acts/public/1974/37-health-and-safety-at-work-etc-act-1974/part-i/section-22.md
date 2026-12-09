@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 22
 act: Health and Safety at Work etc. Act 1974
 section: '22'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/22
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 22
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 22. Prohibition notices.[^c18888611][^c18888621][^c18888631][^c18888641][^c7807731][^c7807741][^c18592851][^c20310771][^c20459391][^c20954921][^c20954431][^c20955371][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-fb2baf73e201259e2d6606ff96f49f67][^c-23fde049cf685cf3abea10f749317368][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-66a1f1072f7b26345e42d105a896132a][^c-7271194b82074fcbd37965884f3cf752][^c-72e8080365900d7d75741f9accf6aebf][^c-7182b555f9fe393475fb45ee75114556][^c-4871700ce426829441a14f098b43202d][^c-2792efe11e434a8ca9751355c17f2298][^c-83e6c4a25b11678a94ecb822fd2d90d3][^c-ba64f44faea41cc33d4b30ee3df6d607][^c-598b77f89c9f3e856286818c3e78199b][^c-da85365b55685ceaba063e4bd14ae956][^c-dc11db2ca9e0a78c80a928829db055d0][^c-2b229c28179dc27f96e2fd3c8a4dd712][^c-ee06648219ef66777c6c429bd8de9f9c]
+## 22. Prohibition notices.[^c18888611][^c18888621][^c18888631][^c18888641][^c7807731][^c7807741][^c18592851][^c20310771][^c20459391][^c20954921][^c20954431][^c20955371][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-fb2baf73e201259e2d6606ff96f49f67][^c-23fde049cf685cf3abea10f749317368][^c-2efaa75a9f67da686fec016a584e2dea][^c-61af3d0fef48fd4f2eca1f7d1ad490ea][^c-66a1f1072f7b26345e42d105a896132a][^c-7271194b82074fcbd37965884f3cf752][^c-72e8080365900d7d75741f9accf6aebf][^c-7182b555f9fe393475fb45ee75114556][^c-4871700ce426829441a14f098b43202d][^c-2792efe11e434a8ca9751355c17f2298][^c-83e6c4a25b11678a94ecb822fd2d90d3][^c-ba64f44faea41cc33d4b30ee3df6d607][^c-598b77f89c9f3e856286818c3e78199b][^c-da85365b55685ceaba063e4bd14ae956][^c-dc11db2ca9e0a78c80a928829db055d0][^c-2b229c28179dc27f96e2fd3c8a4dd712][^c-ee06648219ef66777c6c429bd8de9f9c][^c-b751c9350eccc138582c0bd78c58e1aa]
 
 *Extent: E+W+S+N.I.*
 
@@ -119,6 +119,8 @@ summary: ''
 [^c-2b229c28179dc27f96e2fd3c8a4dd712]: Modification: [S. 22](https://www.legislation.gov.uk/ukpga/1974/37/section/22) applied (with modifications) (21.4.2018) by [The Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (S.I. 2018/389)](https://www.legislation.gov.uk/uksi/2018/389), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2018/389/regulation/1/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2018/389/schedule/2) (with [reg. 2](https://www.legislation.gov.uk/uksi/2018/389/regulation/2))
 
 [^c-ee06648219ef66777c6c429bd8de9f9c]: Modification: Ss. 19-22 applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-b751c9350eccc138582c0bd78c58e1aa]: Modification: [S. 22](https://www.legislation.gov.uk/ukpga/1974/37/section/22) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c7807751]: Textual amendment: Word substituted by [Consumer Protection Act 1987 (c. 43, SIF 109:1)](https://www.legislation.gov.uk/ukpga/1987/43), [s. 36](https://www.legislation.gov.uk/ukpga/1987/43/section/36), [Sch. 3 para. 2(a)](https://www.legislation.gov.uk/ukpga/1987/43/schedule/3/paragraph/2/a)
 

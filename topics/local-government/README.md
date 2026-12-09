@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **LOCAL GOVERNMENT**.
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Local Government Act 1992](../../uk-parliament/acts/public/1992/19-local-government-act-1992.md) — 618 regulations on this topic made under it
-- [Local Democracy, Economic Development and Construction Act 2009](../../uk-parliament/acts/public/2009/20-local-democracy-economic-development-and-construction-act-2009/README.md) *(changes pending)* — 417 regulations on this topic made under it
+- [Local Democracy, Economic Development and Construction Act 2009](../../uk-parliament/acts/public/2009/20-local-democracy-economic-development-and-construction-act-2009/README.md) *(changes pending)* — 418 regulations on this topic made under it
 - [Local Government Act 1972](../../uk-parliament/acts/public/1972/70-local-government-act-1972/README.md) *(changes pending)* — 403 regulations on this topic made under it
 - [Local Government Act 1988](../../uk-parliament/acts/public/1988/9-local-government-act-1988/README.md) *(changes pending)* — 241 regulations on this topic made under it
 - [Local Government Act 2000](../../uk-parliament/acts/public/2000/22-local-government-act-2000/README.md) *(changes pending)* — 212 regulations on this topic made under it
@@ -47,20 +47,20 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Local Government (Contracts) Act 1997](../../uk-parliament/acts/public/1997/65-local-government-contracts-act-1997.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Public Audit (Wales) Act 2004](../../uk-parliament/acts/public/2004/23-public-audit-wales-act-2004/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Inner Urban Areas Act 1978](../../uk-parliament/acts/public/1978/50-inner-urban-areas-act-1978.md) *(changes pending)* — 5 regulations on this topic made under it
+- [Interpretation Act 1978](../../uk-parliament/acts/public/1978/30-interpretation-act-1978.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Local Government Act 1986](../../uk-parliament/acts/public/1986/10-local-government-act-1986.md) — 5 regulations on this topic made under it
 - [Local Government Byelaws (Wales) Act 2012](../../wales/acts/2012/2-local-government-byelaws-wales-act-2012.md) *(changes pending)* — 5 regulations on this topic made under it
 - [The Local Government (Miscellaneous Provisions) (Northern Ireland) Order 1992](../../northern-ireland/orders-in-council/1992/810-the-local-government-miscellaneous-provisions-northern-ireland-order-1992.md) — 5 regulations on this topic made under it
-- [Interpretation Act 1978](../../uk-parliament/acts/public/1978/30-interpretation-act-1978.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Local Government Finance Act 1982](../../uk-parliament/acts/public/1982/32-local-government-finance-act-1982.md) — 4 regulations on this topic made under it
 - [Sustainable Communities Act 2007](../../uk-parliament/acts/public/2007/23-sustainable-communities-act-2007.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-3610 in force, by year:
+3611 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 56 |
+| [2026](2026.md) | 57 |
 | [2025](2025.md) | 42 |
 | [2024](2024.md) | 52 |
 | [2023](2023.md) | 73 |

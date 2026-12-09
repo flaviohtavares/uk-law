@@ -3,16 +3,16 @@ title: The Traffic Signs Regulations and General Directions 2016
 id: uksi/2016/362
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2016-03-16'
-text_date: '2026-10-31'
+text_date: '2026-11-18'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2016/362
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2016/362/pdfs/uksiem_20160362_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/362/pdfs/uksi_20160362_en.pdf
 - http://www.legislation.gov.uk/uksi/2016/362/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Traffic Signs Regulations and General Directions 2016
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/uksi/2016/362
+> Text as at 2026-11-18.
 >
 > Extent: England, Wales, Scotland.
 
@@ -53,7 +53,7 @@ The Secretary of State gives the General Directions in Part 2 of this Instrument
 
 In accordance with article 4 of, and Schedule 3 to, the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 1999[^f00010], the Secretary of State has consulted with the Scottish Ministers.
 
-In relation to the Regulations in Part 1 of this Instrument, the Secretary of State has, in accordance with section 134(2) of the 1984 Act and section 195(2) of the 1988 Act, consulted with such representative organisations as he thought fit.[^c-4a8f60ab74930b8e5001c4263983327f][^c-2c518a255dfdb9754d0d1f4075d214a8][^c-7bad344ac58efb5d8a207cf07a664fcc][^c-75e4e1eea610183a1470165d85f47486][^c-13d0163422683a1009907b927a7cfd75][^c-8675bdc3348d330e4dceaa6666acce6c][^c-de7743c339fbd1df42af5add6d3a96ae][^c-47e18688b2050d5d9888cafb096662ec][^c-69d1ea46990c0eaa8e13e6fc0f056fd4][^c-e19d41e45005e06e67edea2ecbfcedc7][^c-2609cba5eb8b4aaaf4ba1748e59b176d][^c-12d2d8a2b8fceffec929f156c1b4c7c0]
+In relation to the Regulations in Part 1 of this Instrument, the Secretary of State has, in accordance with section 134(2) of the 1984 Act and section 195(2) of the 1988 Act, consulted with such representative organisations as he thought fit.[^c-4a8f60ab74930b8e5001c4263983327f][^c-2c518a255dfdb9754d0d1f4075d214a8][^c-7bad344ac58efb5d8a207cf07a664fcc][^c-75e4e1eea610183a1470165d85f47486][^c-13d0163422683a1009907b927a7cfd75][^c-8675bdc3348d330e4dceaa6666acce6c][^c-de7743c339fbd1df42af5add6d3a96ae][^c-47e18688b2050d5d9888cafb096662ec][^c-69d1ea46990c0eaa8e13e6fc0f056fd4][^c-e19d41e45005e06e67edea2ecbfcedc7][^c-2609cba5eb8b4aaaf4ba1748e59b176d][^c-12d2d8a2b8fceffec929f156c1b4c7c0][^c-3a008a1f99a85e9ea29e72d91641469d]
 
 ## Contents
 
@@ -249,3 +249,5 @@ These Regulations have been notified in draft to the European Commission in acco
 [^c-2609cba5eb8b4aaaf4ba1748e59b176d]: Modification: [Instrument](https://www.legislation.gov.uk/uksi/2016/362) modified (30.10.2026) by [The Green Hill Solar Farm Order 2026 (S.I. 2026/1074)](https://www.legislation.gov.uk/uksi/2026/1074), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1074/article/1), [16(2)](https://www.legislation.gov.uk/uksi/2026/1074/article/16/2) (with [Sch. 15](https://www.legislation.gov.uk/uksi/2026/1074/schedule/15))
 
 [^c-12d2d8a2b8fceffec929f156c1b4c7c0]: Modification: [Instrument](https://www.legislation.gov.uk/uksi/2016/362) modified (31.10.2026) by [The Steeple Renewables Project Order 2026 (S.I. 2026/1086)](https://www.legislation.gov.uk/uksi/2026/1086), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1086/article/1), [14(1)](https://www.legislation.gov.uk/uksi/2026/1086/article/14/1) (with [Sch. 10](https://www.legislation.gov.uk/uksi/2026/1086/schedule/10))
+
+[^c-3a008a1f99a85e9ea29e72d91641469d]: Modification: [Instrument](https://www.legislation.gov.uk/uksi/2016/362) modified (18.11.2026) by [The Frodsham Solar Farm Order 2026 (S.I. 2026/1174)](https://www.legislation.gov.uk/uksi/2026/1174), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1174/article/1), [16(2)](https://www.legislation.gov.uk/uksi/2026/1174/article/16/2) (with [art. 44](https://www.legislation.gov.uk/uksi/2026/1174/article/44))

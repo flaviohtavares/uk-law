@@ -3,7 +3,7 @@ title: Transport (Scotland) Act 2001, section 39
 act: Transport (Scotland) Act 2001
 section: '39'
 status: revised-with-pending-changes
-text_date: '2025-10-27'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2001/2/section/39
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Transport (Scotland) Act 2001, section 39
 
-> **Warning: changes not yet applied to this text (29).** Text as at 2025-10-27. See https://www.legislation.gov.uk/changes/affected/asp/2001/2
+> **Warning: changes not yet applied to this text (27).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/asp/2001/2
 >
 > Extent: Scotland.
 
@@ -27,6 +27,7 @@ summary: ''
 - (ba)[^c-bbf2b1b808e88433f4db40d3af52552b] failed to comply with a requirement under section 6ZA of the 1985 Act,
 - (bb)[^c-cebd195892f88043f7239e93fa5b6904] failed to comply with a requirement to provide information (including a requirement to provide it within a specified time or in a specified form) under section 3K(2) or 13R(2),
 - (c) failed to comply with section 32(1) or 34(3) of this Act ; or[^c-a8f940345e96b75ed93c64ee656dbf1c]
+- (ca)[^c-4f5acc2cfd88f9ff5c97387a6853e551] failed to comply with a requirement imposed by regulations made under section 35A(1)(a) or (b),
 - (d) failed to comply with a requirement of regulations made under section 181A of the Equality Act 2010,
 
 the commissioner may impose a penalty on the operator.
@@ -89,6 +90,8 @@ multiplied by the total number of vehicles which the operator is licensed to use
 [^c-cebd195892f88043f7239e93fa5b6904]: Textual amendment: S. 39(1)(bb) inserted (4.12.2023) by [Transport (Scotland) Act 2019 (asp 17)](https://www.legislation.gov.uk/asp/2019/17), [s. 130(2)](https://www.legislation.gov.uk/asp/2019/17/section/130/2), [sch. para. 3(4)(b)](https://www.legislation.gov.uk/asp/2019/17/schedule/paragraph/3/4/b) (with [s. 126](https://www.legislation.gov.uk/asp/2019/17/section/126)) (as amended (27.11.2023) by [S.S.I. 2023/347](https://www.legislation.gov.uk/ssi/2023/347), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2023/347/regulation/1/1), [2(7)(a)](https://www.legislation.gov.uk/ssi/2023/347/regulation/2/7/a)); [S.S.I. 2023/250](https://www.legislation.gov.uk/ssi/2023/250), [sch.](https://www.legislation.gov.uk/ssi/2023/250/schedule)
 
 [^c-a8f940345e96b75ed93c64ee656dbf1c]: Textual amendment: S. 39(1)(d) and word inserted (26.6.2018) by [Bus Services Act 2017 (c. 21)](https://www.legislation.gov.uk/ukpga/2017/21), [ss. 17(6)(b)](https://www.legislation.gov.uk/ukpga/2017/21/section/17/6/b), [26(2)](https://www.legislation.gov.uk/ukpga/2017/21/section/26/2); [S.I. 2018/758](https://www.legislation.gov.uk/uksi/2018/758), [reg. 2](https://www.legislation.gov.uk/uksi/2018/758/regulation/2)
+
+[^c-4f5acc2cfd88f9ff5c97387a6853e551]: Textual amendment: [S. 39(1)(ca)](https://www.legislation.gov.uk/asp/2001/2/section/39/1/ca) inserted (27.11.2026) by [Transport (Scotland) Act 2019 (asp 17)](https://www.legislation.gov.uk/asp/2019/17), [ss. 40(3)](https://www.legislation.gov.uk/asp/2019/17/section/40/3), [130(2)](https://www.legislation.gov.uk/asp/2019/17/section/130/2) (with [s. 126](https://www.legislation.gov.uk/asp/2019/17/section/126)); [S.S.I. 2026/326](https://www.legislation.gov.uk/ssi/2026/326), [reg. 2](https://www.legislation.gov.uk/ssi/2026/326/regulation/2)
 
 [^c-e1d6fdd2bf80305161aded4141d203d9]: Textual amendment: S. 39(5A)-(5G) inserted (2.12.2024) by [The Upper Tribunal for Scotland (Transfer of Functions of the Transport Tribunal) Regulations 2024 (S.S.I. 2024/337)](https://www.legislation.gov.uk/ssi/2024/337), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2024/337/regulation/1/1), [sch. 2 para. 1(2)(a)](https://www.legislation.gov.uk/ssi/2024/337/schedule/2/paragraph/1/2/a)
 

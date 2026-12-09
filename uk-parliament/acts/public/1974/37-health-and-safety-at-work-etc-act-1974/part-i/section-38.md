@@ -3,7 +3,7 @@ title: Health and Safety at Work etc. Act 1974, section 38
 act: Health and Safety at Work etc. Act 1974
 section: '38'
 status: revised-with-pending-changes
-text_date: '2026-07-16'
+text_date: '2026-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1974/37/section/38
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Health and Safety at Work etc. Act 1974, section 38
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-07-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-02. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/37
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 38. Restrictions on institution of proceedings in England and Wales.[^c18895481][^c7812301][^c7812311][^c7812321][^c7812331][^c7812341][^c7812351][^c18583931][^c18595011][^c19678541][^c20459561][^c20461951][^c20955111][^c20954771][^c20955661][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-1042df548d92686831b8d5ea87d283dc][^c-af065517f7c09749b7fba44f7592a251][^c-41b156a53449b4ee62b2055a8c7761f8][^c-40e58aa72be1fbd23896057684f01d7e][^c-bacfb4a51a31437c8222f6c9a4a8e9d4][^c-ea6bea5aa286ebb3cc7cd8ca62a7d14c][^c-035982209783d07fc96f7b11c8d2f945][^c-e0920e399cf476e9a96f728f0988387a][^c-69e5f273eecee9a293eb402fd81df4de][^c-10ffce4feb257359ca9da257f68d9440][^c-e42099514746ae0087ac44a94db66d30]
+## 38. Restrictions on institution of proceedings in England and Wales.[^c18895481][^c7812301][^c7812311][^c7812321][^c7812331][^c7812341][^c7812351][^c18583931][^c18595011][^c19678541][^c20459561][^c20461951][^c20955111][^c20954771][^c20955661][^c-0fe72d9a6077d9cfd7b83aac041509d3][^c-1042df548d92686831b8d5ea87d283dc][^c-af065517f7c09749b7fba44f7592a251][^c-41b156a53449b4ee62b2055a8c7761f8][^c-40e58aa72be1fbd23896057684f01d7e][^c-bacfb4a51a31437c8222f6c9a4a8e9d4][^c-ea6bea5aa286ebb3cc7cd8ca62a7d14c][^c-035982209783d07fc96f7b11c8d2f945][^c-e0920e399cf476e9a96f728f0988387a][^c-69e5f273eecee9a293eb402fd81df4de][^c-10ffce4feb257359ca9da257f68d9440][^c-e42099514746ae0087ac44a94db66d30][^c-f4a038862bcfe497ae452bc0ee34e187]
 
 *Extent: E+W+S+N.I.*
 
@@ -101,6 +101,8 @@ Proceedings for an offence under any of the relevant statutory provisions shall 
 [^c-10ffce4feb257359ca9da257f68d9440]: Modification: S. 38 applied (with modifications) by S.I. 2014/1638, Sch. 12 paras. 5-7 (as substituted (E.W.S.) (20.4.2016) by [The Explosives Regulations 2014 (Amendment) Regulations 2016 (S.I. 2016/315)](https://www.legislation.gov.uk/uksi/2016/315), [reg. 1](https://www.legislation.gov.uk/uksi/2016/315/regulation/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2016/315/schedule/1) (with [regs. 2(1)](https://www.legislation.gov.uk/uksi/2016/315/regulation/2/1), [15](https://www.legislation.gov.uk/uksi/2016/315/regulation/15)))
 
 [^c-e42099514746ae0087ac44a94db66d30]: Modification: [Ss. 34-42](https://www.legislation.gov.uk/ukpga/1974/37/section/34) applied (with modifications) (30.7.2018) by [The Cableway Installations Regulations 2018 (S.I. 2018/816)](https://www.legislation.gov.uk/uksi/2018/816), [regs. 1](https://www.legislation.gov.uk/uksi/2018/816/regulation/1), [21(1)-(3)](https://www.legislation.gov.uk/uksi/2018/816/regulation/21/1) (with [reg. 4](https://www.legislation.gov.uk/uksi/2018/816/regulation/4))
+
+[^c-f4a038862bcfe497ae452bc0ee34e187]: Modification: [Ss. 37-41](https://www.legislation.gov.uk/ukpga/1974/37/section/37) applied (with modifications) (2.12.2026) by [The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026 (S.I. 2026/1197)](https://www.legislation.gov.uk/uksi/2026/1197), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1197/regulation/1/1), [47](https://www.legislation.gov.uk/uksi/2026/1197/regulation/47) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1197/regulation/3), [32](https://www.legislation.gov.uk/uksi/2026/1197/regulation/32), [51](https://www.legislation.gov.uk/uksi/2026/1197/regulation/51))
 
 [^c-f02b19e2c544a3b9fa2befb9b5f7c6ef]: Textual amendment: Words in s. 38 substituted (1.4.2013) by [The Natural Resources Body for Wales (Functions) Order 2013 (No. 755)](https://www.legislation.gov.uk/wsi/2013/755), [art. 1(2)](https://www.legislation.gov.uk/wsi/2013/755/article/1/2), [Sch. 2 para. 113](https://www.legislation.gov.uk/wsi/2013/755/schedule/2/paragraph/113) (with [Sch. 7](https://www.legislation.gov.uk/wsi/2013/755/schedule/7))
 

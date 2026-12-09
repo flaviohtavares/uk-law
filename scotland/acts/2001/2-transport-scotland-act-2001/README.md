@@ -5,14 +5,14 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2001-01-25'
-text_date: '2025-10-27'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2001/2
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2001/2/pdfs/aspen_20010002_en.pdf
 - http://www.legislation.gov.uk/asp/2001/2/pdfs/asp_20010002_en.pdf
 - http://www.legislation.gov.uk/asp/2001/2/data.pdf
-pending_changes: 29
+pending_changes: 27
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Transport (Scotland) Act 2001
 
-> **Warning: changes not yet applied to this text (29).** Text as at 2025-10-27. See https://www.legislation.gov.uk/changes/affected/asp/2001/2
+> **Warning: changes not yet applied to this text (27).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/asp/2001/2
 >
 > Extent: Scotland.
 
@@ -146,6 +146,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 - [Section 33 — Information about bus services](part-2/section-33.md)
 - [Section 34 — Duty of authority to make information available](part-2/section-34.md)
 - [Section 35 — Bus information: supplementary](part-2/section-35.md)
+- [Section 35A — Power to require information about local services](part-2/section-35a.md)
 
 ##### Zero-emission vehicles[^c-c6b4198171b4ca3aab21b3e5bd4e5a86]
 

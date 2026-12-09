@@ -147,7 +147,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Regulation of Investigatory Powers (Authorisations Extending to Scotland) Order 2007](../uk-parliament/regulations/2007/0500-0999/934-the-regulation-of-investigatory-powers-authorisations-extending-to-scotland-orde.md) *(changes pending)*
 - [The Regulation of Investigatory Powers (Investigation of Protected Electronic Information: Code of Practice) Order 2007](../uk-parliament/regulations/2007/2000-2499/2200-the-regulation-of-investigatory-powers-investigation-of-protected-electronic-inf.md) *(as originally made)*
 - [The Regulation of Investigatory Powers Act 2000 (Commencement No. 4) Order 2007](../uk-parliament/regulations/2007/2000-2499/2196-the-regulation-of-investigatory-powers-act-2000-commencement-no-4-order-2007.md) *(as originally made)*
-- [The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007](../uk-parliament/regulations/2007/2500-2999/2915-the-scotland-act-1998-transfer-of-functions-to-the-scottish-ministers-etc-order.md) *(as originally made)*
+- [The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007](../uk-parliament/regulations/2007/2500-2999/2915-the-scotland-act-1998-transfer-of-functions-to-the-scottish-ministers-etc-order.md) *(changes pending)*
 
 **2006**
 

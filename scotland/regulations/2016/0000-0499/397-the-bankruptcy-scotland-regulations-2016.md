@@ -3,16 +3,16 @@ title: The Bankruptcy (Scotland) Regulations 2016
 id: ssi/2016/397
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised
+status: revised-with-pending-changes
 made_date: '2016-11-24'
-text_date: '2025-06-25'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2016/397
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2016/397/pdfs/ssipn_20160397_en.pdf
 - http://www.legislation.gov.uk/ssi/2016/397/pdfs/ssi_20160397_en.pdf
 - http://www.legislation.gov.uk/ssi/2016/397/data.pdf
-pending_changes: 0
+pending_changes: 13
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Bankruptcy (Scotland) Regulations 2016
 
-> Text as at 2025-06-25.
+> **Warning: changes not yet applied to this text (13).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ssi/2016/397
 >
 > Extent: Scotland.
 
@@ -58,7 +58,7 @@ These Regulations may be cited as the Bankruptcy (Scotland) Regulations 2016 and
 
 - “**the Act**” means the Bankruptcy (Scotland) Act 2016;
 - “**AiB**” means the Accountant in Bankruptcy (with the meaning given by section 199 of the Act);
-- “**Common Financial Statement**” means the style and format for income and expenditure categories under that title (and, where relevant, related spread sheets, budget sheets, trigger figures, guidance materials and notes) published by the Money Advice Trust [^c23277651];
+- “**Common Financial Statement**” means the style and format for income and expenditure categories under that title (and, where relevant, related spread sheets, budget sheets, trigger figures, guidance materials and notes) published by AiB[^c-df7b075831106e8f0950af65df25777a];
 - “**common financial tool**” has the meaning given by section 89(1) of the Act (see regulations 15 to 17);
 - “**debtor's contribution**” has the meaning given by section 89(1) of the Act; and
 - “**the Keeper**” means the Keeper of the Registers of Scotland.
@@ -105,7 +105,7 @@ Subject to regulation 5, the following classes of persons are prescribed for the
 - (d) a person convicted of an offence involving theft, fraud or other dishonesty;
 - (e) a person subject to a bankruptcy restrictions order (including an interim order) under section 155 or 160 of the Act [^c23277731] or subject to a bankruptcy restrictions order, or bound by a bankruptcy restrictions undertaking, under schedule 4A of the Insolvency Act 1986 [^c23277741];
 - (f) a person in respect of whom a court has made a disqualification order under section 1, or who has had a disqualification undertaking accepted under section 1A, of the Company Directors Disqualification Act 1986 [^c23277751];
-- (g) persons without a licence from the Money Advice Trust [^c23277761] to use the Common Financial Statement; or
+- (g) persons without a licence from AiB[^c-31cdab4e7a4c0eda87488565bea40d4e] to use the Common Financial Statement; or
 - (h) persons whose approval is revoked or suspended under paragraph (2).
 
 (2) AiB may revoke or suspend the approval of a money adviser who fails without good cause—
@@ -272,9 +272,9 @@ The amount of £2,000 is prescribed for the purposes of paragraph 2(5)(a) of sch
 
 (4) Any statement for the purposes of assessment by the common financial tool that there has been a change in the debtor's financial circumstances must be accompanied by evidence that the debtor's circumstances were not as they were when last assessed for those purposes.
 
-### 18. Money Advice Trust licence requirements: report
+### 18. Money Advice Trust licence requirements: report[^c-aeaaa91f7c5875cf5918c7456e2a0678]
 
-Where it appears to AiB that in using the Common Financial Statement to advise on completion of a debtor application a money adviser has contravened a licence requirement imposed by the Money Advice Trust, AiB may notify the Trust of that matter.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 19. Debtor contribution orders
 
@@ -851,7 +851,7 @@ A Business and Regulatory Impact Assessment has been prepared for these Regulati
 
 [^c23277641]: Marginal citation: [Section 62(4)](https://www.legislation.gov.uk/ssi/2016/397/section/62/4) was amended by the 2014 Act, schedule 3, paragraph 38(b) and has been modified by paragraph 5(2) of schedule 3 to the [Interpretation and Legislative Reform (Scotland) Act 2010 (asp 10)](https://www.legislation.gov.uk/asp/2010/10) (“**the 2010 Act**”). The powers to make these Regulations are exercised together by virtue of section 33(2) and (3) of the 2010 Act.
 
-[^c23277651]: Marginal citation: The Money Advice Trust is a company registered in England and Wales with registered number 4741583, registered charity in England and Wales registration number 1099506. Available at www.cfs.moneyadvicetrust.org.
+[^c-df7b075831106e8f0950af65df25777a]: Textual amendment: Word in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2016/397/regulation/2/1) substituted (27.11.2026) by [The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/356)](https://www.legislation.gov.uk/ssi/2026/356), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/356/regulation/1/2), [7(2)](https://www.legislation.gov.uk/ssi/2026/356/regulation/7/2)
 
 [^c23277661]: Marginal citation: [2000 c.7](https://www.legislation.gov.uk/ukpga/2000/7). Section 15(1) was amended by the [Communications Act 2003 (c.21)](https://www.legislation.gov.uk/ukpga/2003/21), section 406 and schedule 17, paragraph 158.
 
@@ -879,7 +879,7 @@ A Business and Regulatory Impact Assessment has been prepared for these Regulati
 
 [^c23277751]: Marginal citation: [1986 c.46](https://www.legislation.gov.uk/ukpga/1986/46), amended by the [Insolvency Act 2000 (c.39)](https://www.legislation.gov.uk/ukpga/2000/39), sections 5 and 6 and schedule 4, paragraph 2; the [Enterprise Act 2002 (c.40)](https://www.legislation.gov.uk/ukpga/2002/40), section 204(3) and the [Small Business, Enterprise and Employment Act 2015 (c.26)](https://www.legislation.gov.uk/ukpga/2015/26), schedule 7, paragraph 2.
 
-[^c23277761]: Marginal citation: The Money Advice Trust is a company registered in England and Wales with registered number 4741583, registered charity in England and Wales registration number 1099506.
+[^c-31cdab4e7a4c0eda87488565bea40d4e]: Textual amendment: Word in [reg. 5(1)(g)](https://www.legislation.gov.uk/ssi/2016/397/regulation/5/1/g) substituted (27.11.2026) by [The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/356)](https://www.legislation.gov.uk/ssi/2026/356), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/356/regulation/1/2), [7(3)](https://www.legislation.gov.uk/ssi/2026/356/regulation/7/3)
 
 [^c23277771]: Marginal citation: Referred to in section 3(2) of the Act and section 10(5) of the [Debt Arrangement and Attachment (Scotland) Act 2002 (asp 17)](https://www.legislation.gov.uk/asp/2002/17).
 
@@ -906,6 +906,8 @@ A Business and Regulatory Impact Assessment has been prepared for these Regulati
 [^c23277881]: Marginal citation: [1991 c.48](https://www.legislation.gov.uk/ukpga/1991/48).
 
 [^c23277891]: Marginal citation: Form 1 in schedule 1; Form 2A in the [Protected Trust Deeds (Forms) (Scotland) Regulations 2016 (S.S.I. 2016/398)](https://www.legislation.gov.uk/ssi/2016/398); and Form 1 of the [Debt Arrangement Scheme (Scotland) Regulations 2011 (S.S.I. 2011/141)](https://www.legislation.gov.uk/ssi/2011/141), as amended by [S.S.I. 2014/294](https://www.legislation.gov.uk/ssi/2014/294).
+
+[^c-aeaaa91f7c5875cf5918c7456e2a0678]: Textual amendment: [Reg. 18](https://www.legislation.gov.uk/ssi/2016/397/regulation/18) omitted (27.11.2026) by virtue of [The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/356)](https://www.legislation.gov.uk/ssi/2026/356), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/356/regulation/1/2), [7(4)](https://www.legislation.gov.uk/ssi/2026/356/regulation/7/4)
 
 [^c23277901]: Marginal citation: [1987 c.18](https://www.legislation.gov.uk/ukpga/1987/18). A sum was specified in [S.S.I. 2006/116](https://www.legislation.gov.uk/ssi/2006/116).
 

@@ -12,7 +12,7 @@ summary: ''
 
 # Road Traffic Regulation Act 1984, section 46A
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1984/27
+> **Warning: changes not yet applied to this text (17).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1984/27
 >
 > Extent: England, Wales, Scotland.
 

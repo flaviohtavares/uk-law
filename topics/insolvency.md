@@ -175,7 +175,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Bankruptcy (Applications and Decisions) (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/295-the-bankruptcy-applications-and-decisions-scotland-regulations-2016.md)
 - [The Bankruptcy (Scotland) Act 2016 (Commencement) Regulations 2016](../scotland/regulations/2016/0000-0499/294-the-bankruptcy-scotland-act-2016-commencement-regulations-2016.md) *(as originally made)*
-- [The Bankruptcy (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/397-the-bankruptcy-scotland-regulations-2016.md)
+- [The Bankruptcy (Scotland) Regulations 2016](../scotland/regulations/2016/0000-0499/397-the-bankruptcy-scotland-regulations-2016.md) *(changes pending)*
 - [The Compensation Orders (Disqualified Directors) Proceedings (England and Wales) Rules 2016](../uk-parliament/regulations/2016/0500-0999/890-the-compensation-orders-disqualified-directors-proceedings-england-and-wales-rul.md)
 - [The Debt Relief Act (Northern Ireland) 2010 (Consequential Amendments) Order (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/108-the-debt-relief-act-northern-ireland-2010-consequential-amendments-order-norther.md) *(as originally made)*
 - [The Deregulation Act 2015 (Commencement No. 6 and Savings Provision) Order 2016](../uk-parliament/regulations/2016/1000-1499/1016-the-deregulation-act-2015-commencement-no-6-and-savings-provision-order-2016.md) *(as originally made)*
@@ -472,7 +472,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Civil Courts (Amendment No. 4) Order 1994](../uk-parliament/regulations/1994/2500-2999/2893-the-civil-courts-amendment-no-4-order-1994.md) *(as originally made)*
 - [The Insolvency Fees (Amendment) Order 1994](../uk-parliament/regulations/1994/2500-2999/2541-the-insolvency-fees-amendment-order-1994.md) *(as originally made)*
-- [The Insolvency Regulations 1994](../uk-parliament/regulations/1994/2500-2999/2507-the-insolvency-regulations-1994.md) *(changes pending)*
+- [The Insolvency Regulations 1994](../uk-parliament/regulations/1994/2500-2999/2507-the-insolvency-regulations-1994.md)
 - [The Insolvent Partnerships Order 1994](../uk-parliament/regulations/1994/2000-2499/2421-the-insolvent-partnerships-order-1994/README.md)
 
 **1993**

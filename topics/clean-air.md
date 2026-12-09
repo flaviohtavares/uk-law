@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **CLEAN AIR**. Repeal
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Clean Air Act 1993](../uk-parliament/acts/public/1993/11-clean-air-act-1993/README.md) — 46 regulations on this topic made under it
+- [Clean Air Act 1993](../uk-parliament/acts/public/1993/11-clean-air-act-1993/README.md) — 45 regulations on this topic made under it
 - [Clean Air (Northern Ireland) Order 1981](../northern-ireland/orders-in-council/1981/158-clean-air-northern-ireland-order-1981.md) — 5 regulations on this topic made under it
 
 ## Regulations
 
-99 in force.
+98 in force.
 
 **2019**
 
@@ -45,10 +45,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Smoke Control Areas (Authorised Fuels) (England) Regulations 2008](../uk-parliament/regulations/2008/0500-0999/514-the-smoke-control-areas-authorised-fuels-england-regulations-2008.md) *(changes pending)*
 - [The Smoke Control Areas (Authorised Fuels) (Wales) Regulations 2008](../wales/regulations/2008/3000-3499/3100-the-smoke-control-areas-authorised-fuels-wales-regulations-2008.md) *(as originally made)*
 - [The Smoke Control Areas (Exempted Fireplaces) (Wales) Order 2008](../wales/regulations/2008/3000-3499/3101-the-smoke-control-areas-exempted-fireplaces-wales-order-2008/README.md) *(as originally made)*
-
-**2007**
-
-- [The Smoke Control Areas (Authorised Fuels) (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/56-the-smoke-control-areas-authorised-fuels-scotland-amendment-regulations-2007.md) *(changes pending)*
 
 **2006**
 

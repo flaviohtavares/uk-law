@@ -6,7 +6,7 @@ category: secondary
 status: revised-with-pending-changes
 made_date: '2007-09-11'
 text_date: '2007-10-01'
-extent: E+W+S
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2708
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2708/pdfs/uksi_20072708_en.pdf
@@ -21,9 +21,9 @@ summary: ''
 
 > **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2708
 >
-> Extent: England, Wales, Scotland.
+> Extent: England, Wales.
 
-*Extent: E+W+S*
+*Extent: E+W*
 
 2007 No. 2708
 
@@ -43,13 +43,13 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by section 8(3) and (7) of the Pests Act 1954[^f00001] and now vested in him[^f00002], makes the following Order:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-15629218a8dcd55bb110998ce39397c2]
 
 (1) This Order may be cited as the Spring Traps Approval (Variation) (England) Order 2007 and shall come into force on 1st October 2007.
 
 (2) This Order applies in relation to England only[^f00003].
 
-## 2. Variation of principal Order
+## 2. Variation of principal Order[^c-96bba1a3e4be1937ca0154cd23b656a4]
 
 In the Spring Traps Approval Order 1995[^f00004]—
 
@@ -103,7 +103,11 @@ A full impact assessment has not been produced for this instrument as it has no 
 
 [^f00002]: Footnote: The functions of the Minister of Food were transferred to the Minister of Agriculture and Fisheries (and that Minister was given the title “Minister of Agriculture, Fisheries and Food”) by [S.I. 1955/554](https://www.legislation.gov.uk/uksi/1955/554). The functions of the Minister of Agriculture, Fisheries and Food were transferred to the Secretary of State by [S.I. 2002/794](https://www.legislation.gov.uk/uksi/2002/794).
 
+[^c-15629218a8dcd55bb110998ce39397c2]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2708/article/1/1)
+
 [^f00003]: Footnote: The powers under section 8(3) and (7) of the Pests Act 1954 are devolved, in relation to Wales, to the Welsh Ministers; see the reference to the Pests Act 1954 in Schedule 1 to the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)), and paragraphs 30 and 32 of Schedule 11 to the Government of Wales Act [2006 (c.32)](https://www.legislation.gov.uk/ukpga/2006/32).
+
+[^c-96bba1a3e4be1937ca0154cd23b656a4]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2708/article/1/1)
 
 [^f00004]: Footnote: [S.I. 1995/2427](https://www.legislation.gov.uk/uksi/1995/2427).
 

@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2018-11-29'
-text_date: '2026-10-01'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2018/1249
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Customs (Special Procedures and Outward Processing) (EU Exit) Regulations 2018
 
-> Text as at 2026-10-01.
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -1302,7 +1302,7 @@ Goods must not be declared for an outward processing procedure where their expor
 
 (1) The uses to which goods are to be subject for the purposes of paragraph 13 of Schedule 2 to the Act are any uses identified as authorised uses in the authorised use document*.*
 
-(2) In this regulation “**the authorised use document**” means the document entitled “Authorised Use: Eligible Goods and Authorised Uses,[^c-7cbbd52c7216c632138e19429f00d8cb] version 2.26”, dated 1st September 2026[^c-867a850f37d03ed612de93d285ea6ad7].
+(2) In this regulation “**the authorised use document**” means the document entitled “Authorised Use: Eligible Goods and Authorised Uses,[^c-7cbbd52c7216c632138e19429f00d8cb] version 2.27”, dated 27th October 2026[^c-ee66f4bac8683d53021018d500846186].
 
 #### 33. Authorisation to declare goods for an authorised use procedure[^c-dbcf51be364fe1506df01afaeb855355]
 
@@ -2194,7 +2194,7 @@ This instrument is one of a group of instruments covered by a single overarching
 
 [^c-7cbbd52c7216c632138e19429f00d8cb]: Textual amendment: Words in reg. 32(2) substituted (27.4.2025) by [The Customs (Tariff and Miscellaneous Amendments) Regulations 2025 (S.I. 2025/417)](https://www.legislation.gov.uk/uksi/2025/417), [regs. 1(b)](https://www.legislation.gov.uk/uksi/2025/417/regulation/1/b), [2](https://www.legislation.gov.uk/uksi/2025/417/regulation/2)
 
-[^c-867a850f37d03ed612de93d285ea6ad7]: Textual amendment: Words in [reg. 32(2)](https://www.legislation.gov.uk/uksi/2018/1249/regulation/32/2) substituted (1.10.2026) by [The Customs (Tariff and Miscellaneous Amendments) (No. 6) Regulations 2026 (S.I. 2026/984)](https://www.legislation.gov.uk/uksi/2026/984), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2026/984/regulation/1/2/b), [4](https://www.legislation.gov.uk/uksi/2026/984/regulation/4)
+[^c-ee66f4bac8683d53021018d500846186]: Textual amendment: Words in reg. 32(2) substituted (26.11.2026) by [The Customs (Tariff and Miscellaneous Amendments) (No. 7) Regulations 2026 (S.I. 2026/1155)](https://www.legislation.gov.uk/uksi/2026/1155), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1155/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2026/1155/regulation/2)
 
 [^c-11f8adfadacdc0f50223b12818103101]: Modification: Reg. 33(3)(a) modified (31.12.2020) by [The Customs (Crown Dependencies Customs Union) (EU Exit) Regulations 2019 (S.I. 2019/385)](https://www.legislation.gov.uk/uksi/2019/385), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2019/385/regulation/1/2), [4(7)](https://www.legislation.gov.uk/uksi/2019/385/regulation/4/7) (with [reg. 2](https://www.legislation.gov.uk/uksi/2019/385/regulation/2)); [S.I. 2020/1643](https://www.legislation.gov.uk/uksi/2020/1643), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1643/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/2020/1643/schedule) (as amended by [S.I. 2020/1605](https://www.legislation.gov.uk/uksi/2020/1605), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/1605/regulation/1/1), [40(4)(c)](https://www.legislation.gov.uk/uksi/2020/1605/regulation/40/4/c); [S.I. 2020/1643](https://www.legislation.gov.uk/uksi/2020/1643), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1643/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/2020/1643/schedule))
 

@@ -3,7 +3,7 @@ title: Crime and Policing Act 2026, section 175
 act: Crime and Policing Act 2026
 section: '175'
 status: not-yet-in-force
-text_date: '2026-11-30'
+text_date: '2026-12-07'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/20/section/175
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -44,7 +44,7 @@ summary: ''
   | an officer of Revenue and Customs | an officer of Revenue and Customs of at least the grade of higher officer |
   | a member of the Serious Fraud Office | a member of the Serious Fraud Office of grade 7 or above |
   | a person appointed as an immigration officer under paragraph 1 of Schedule 2 to the Immigration Act 1971 | an immigration officer of at least the rank of chief immigration officer |
-  | an officer of the department of the Secretary of State for Business and Trade, so far as relating to the Insolvency Service | an officer of the department of the Secretary of State for Business and Trade, so far as relating to the Insolvency Service, of grade 7 or above |
+  | an officer of the department of the Secretary of State for Business, Innovation, Science and Trade[^c-dc7ca31b34bb8264c7389c97904443cb], so far as relating to the Insolvency Service | an officer of the department of the Secretary of State for Business, Innovation, Science and Trade, so far as relating to the Insolvency Service, of grade 7 or above |
   | an officer of the department of the Secretary of State for Health and Social Care authorised to conduct investigations on behalf of the Secretary of State | an officer of the department of the Secretary of State for Health and Social Care authorised to conduct investigations on behalf of the Secretary of State of grade 7 or above |
   | an officer of the NHS Counter Fraud Authority | an officer of the NHS Counter Fraud Authority of at least pay band 8b |
 
@@ -78,3 +78,5 @@ summary: ''
 ## Annotations
 
 [^c-65d11a149f98415aedb9f301ec1a4cb0]: Commencement: S. 175 not in force at Royal Assent, see [s. 255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1)
+
+[^c-dc7ca31b34bb8264c7389c97904443cb]: Textual amendment: Words in s. 175(1) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 19](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/19) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
