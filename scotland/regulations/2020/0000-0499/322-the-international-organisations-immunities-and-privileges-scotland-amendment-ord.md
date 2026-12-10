@@ -3,15 +3,15 @@ title: The International Organisations (Immunities and Privileges) (Scotland) Am
 id: ssi/2020/322
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2020-10-14'
-text_date: null
-extent: null
+text_date: '2021-01-15'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2020/322
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2020/322/pdfs/ssipn_20200322_en.pdf
 - http://www.legislation.gov.uk/ssi/2020/322/pdfs/ssi_20200322_en.pdf
-- http://www.legislation.gov.uk/ssi/2020/322/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2020/322/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-01-15.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2020 No. 322
 
@@ -46,7 +50,7 @@ In accordance with section 10(1) of that Act, a draft of this instrument has bee
 
 Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council, to order as follows.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-55b0abe30d6624f8cc641643b05cc648]
 
 (1) This Order may be cited as the International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2020.
 
@@ -55,7 +59,7 @@ Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council
 - (a) the day after the day on which it is made, or
 - (b) the day on which the Convention establishing the Square Kilometre Array Observatory done in Rome on 12 March 2019[^f00003] enters into force in accordance with Article 19(2) of the Convention[^f00004].
 
-## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009
+## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009[^c-a66da31df19739a7324590bd15425ab4]
 
 (1) The International Organisations (Immunities and Privileges) (Scotland) Order 2009[^f00005] is amended as follows.
 
@@ -65,7 +69,7 @@ Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE
+## SCHEDULE[^c-b01ad60fece97676dd3ba3404f321238]
 
 Article 2
 
@@ -157,11 +161,17 @@ The Order gives effect to the Articles of Annex A (Protocol on Privileges and Im
 
 [^f00002]: Footnote: The function of approving a draft of an Order in Council under section 10 of that Act has transferred to the Scottish Parliament under section 118 of the Scotland Act [1998 (c.46)](https://www.legislation.gov.uk/ukpga/1998/46) in so far as the function is exercisable within devolved competence. Section 118(4) of that Act provides that any reference in a pre-commencement enactment to a requirement for a draft instrument to be approved by either or both Houses of Parliament (as specified in section 118(2)) is to be taken to be, in relation to the exercise of a devolved function by a person other than a Minister of the Crown, a member of the Scottish Government or a Scottish public authority with mixed functions or no reserved functions, a reference to the Scottish Parliament. Section 118(4) accordingly includes the powers exercisable by Her Majesty in Council.
 
+[^c-55b0abe30d6624f8cc641643b05cc648]: Commencement: [Art. 1](https://www.legislation.gov.uk/ssi/2020/322/article/1) in force at 15.1.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/322/article/1/2)
+
 [^f00003]: Footnote: CP154.
 
 [^f00004]: Footnote: The United Kingdom will become a member of the Observatory in accordance with Article 6(1) of the Convention when the Convention enters into force for the United Kingdom. The date on which the Convention enters into force for the United Kingdom will be published on the relevant page of UK Treaties Online which can be found at this link: https://www.gov.uk/uk-treaties.
 
+[^c-a66da31df19739a7324590bd15425ab4]: Commencement: [Art. 2](https://www.legislation.gov.uk/ssi/2020/322/article/2) in force at 15.1.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/322/article/1/2)
+
 [^f00005]: Footnote: [S.S.I. 2009/44](https://www.legislation.gov.uk/ssi/2009/44), amended by [S.S.I. 2010/186](https://www.legislation.gov.uk/ssi/2010/186), [S.S.I. 2015/421](https://www.legislation.gov.uk/ssi/2015/421), [S.S.I. 2017/431](https://www.legislation.gov.uk/ssi/2017/431) and [S.S.I. 2017/447](https://www.legislation.gov.uk/ssi/2017/447).
+
+[^c-b01ad60fece97676dd3ba3404f321238]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2020/322/schedule) in force at 15.1.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/322/article/1/2)
 
 [^f00006]: Footnote: [1964 c.81](https://www.legislation.gov.uk/ukpga/1964/81).
 

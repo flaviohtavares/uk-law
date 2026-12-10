@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, SCHEDULE 5
 act: The Insolvency Rules 1986
 section: schedule-5
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, SCHEDULE 5
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## SCHEDULE 5 — PUNISHMENT OF OFFENCES UNDER THE RULES[^c-ec9e89b693d3712dea14acf71ba7f6cf]
+## SCHEDULE 5 — PUNISHMENT OF OFFENCES UNDER THE RULES[^c-ec9e89b693d3712dea14acf71ba7f6cf][^c-624017be5d048dc749080d14f83e0bc2][^c-5987edeabecf142b02cd101abfb80151]
 
 *Extent: E+W*
 
@@ -38,6 +38,10 @@ Rule 12.21
 ## Annotations
 
 [^c-ec9e89b693d3712dea14acf71ba7f6cf]: Commencement: [Sch. 5](https://www.legislation.gov.uk/uksi/1986/1925/schedule/5) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-624017be5d048dc749080d14f83e0bc2]: Modification: [Sch. 5](https://www.legislation.gov.uk/uksi/1986/1925/schedule/5) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rule 1](https://www.legislation.gov.uk/uksi/2009/356/rule/1), [Sch. para. 1(b)](https://www.legislation.gov.uk/uksi/2009/356/schedule/paragraph/1/b) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/rule/3))
+
+[^c-5987edeabecf142b02cd101abfb80151]: Modification: [Sch. 5](https://www.legislation.gov.uk/uksi/1986/1925/schedule/5) applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/rule/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61)
 
 [^c-dd86bbd5e1755b81437b26ee2a963e98]: Textual amendment: Words in [Sch. 5](https://www.legislation.gov.uk/uksi/1986/1925/schedule/5) deleted (1.1.2003) by [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/rule/1/1), [rule 9](https://www.legislation.gov.uk/uksi/2002/2712/rule/9)
 

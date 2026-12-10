@@ -3,15 +3,15 @@ title: The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Ame
 id: nisr/2026/214
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-12-03'
-text_date: null
-extent: null
+text_date: '2026-12-03'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/214
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/214/pdfs/nisrem_20260214_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/214/pdfs/nisr_20260214_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/214/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/214/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,13 @@ summary: ''
 
 # The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-03.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 214
 
@@ -38,21 +44,21 @@ Coming into operation
 
 The Department of Health[^f00001] makes the following Regulations in exercise of the powers conferred by Article 4D(4) of the Health and Personal Social Services (Northern Ireland) Order 1978[^f00002] and section 171 of the Tobacco and Vapes Act 2026[^f00003].
 
-## 1. Citation and Commencement
+## 1. Citation and Commencement[^c-6a2aff6d3ab1573bbef419eecb6edf8e]
 
 (1) These Regulations may be cited as The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026.
 
 (2) These Regulations come into operation on 1<sup>st</sup> January 2027.
 
-## 2. Age of sale notice at point of sale: minimum size
+## 2. Age of sale notice at point of sale: minimum size[^c-5494f0b8d807c696802bd26b6f8e2a33]
 
 The size of the notice to be displayed in accordance with Article 4D(4) of the Health and Personal Social Services (Northern Ireland) Order 1978 (Age of sale notice at point of sale) must be a minimum of 297 millimetres by 420 millimetres.
 
-## 3. Age of sale notice at point of sale: size of statement
+## 3. Age of sale notice at point of sale: size of statement[^c-c3d0fb3c179659a1e9481cd196971e42]
 
 The size of the statement to be displayed on the notice referred to in regulation 2 must be such that each character is a minimum of 21 millimetres high.
 
-## 4. Amendment of The Tobacco Advertising and Promotion (Display) Regulations (Northern Ireland) 2012
+## 4. Amendment of The Tobacco Advertising and Promotion (Display) Regulations (Northern Ireland) 2012[^c-df96d83fe36412f7066d02e2a2bc0177]
 
 (1) The Tobacco Advertising and Promotion (Display) Regulations (Northern Ireland) 2012[^f00004] are amended as follows.
 
@@ -63,7 +69,7 @@ The size of the statement to be displayed on the notice referred to in regulatio
 - (a) in paragraph (2)(b), for “under the age of 18” substitute “born on or after 1st January 2009”;
 - (b) in paragraph (3), for “36” substitute “21”.
 
-## 5. Amendment of The Tobacco Advertising and Promotion (Display of Prices) Regulations (Northern Ireland) 2012
+## 5. Amendment of The Tobacco Advertising and Promotion (Display of Prices) Regulations (Northern Ireland) 2012[^c-b246b148a65f9d2914c6f3c2b80b70b9]
 
 (1) The Tobacco Advertising and Promotion (Display of Prices) Regulations (Northern Ireland) 2012[^f00005] are amended as follows.
 
@@ -76,7 +82,7 @@ The size of the statement to be displayed on the notice referred to in regulatio
   - (ii) in sub-paragraph (a), for “aged under 18” substitute “born on or after 1st January 2009”;
   - (iii) in sub-paragraph (b), for “age” substitute “date of birth”.
 
-## 6. Revocation
+## 6. Revocation[^c-c44ad3992c5c37c78ff5aa9f217a691c]
 
 The Protection from Tobacco (Display of Warning Statements) Regulations (Northern Ireland) 1993[^f00006] are revoked.
 
@@ -112,8 +118,20 @@ A full impact assessment has not been produced for this instrument as no impact 
 
 [^f00003]: Footnote: [2026 c. 18](https://www.legislation.gov.uk/ukpga/2026/18)
 
+[^c-6a2aff6d3ab1573bbef419eecb6edf8e]: Commencement: Reg. 1 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
+
+[^c-5494f0b8d807c696802bd26b6f8e2a33]: Commencement: Reg. 2 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
+
+[^c-c3d0fb3c179659a1e9481cd196971e42]: Commencement: Reg. 3 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
+
+[^c-df96d83fe36412f7066d02e2a2bc0177]: Commencement: Reg. 4 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
+
 [^f00004]: Footnote: [S.R. 2012 No. 246](https://www.legislation.gov.uk/nisr/2012/246)
 
+[^c-b246b148a65f9d2914c6f3c2b80b70b9]: Commencement: Reg. 5 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
+
 [^f00005]: Footnote: [S.R. 2012 No. 341](https://www.legislation.gov.uk/nisr/2012/341)
+
+[^c-c44ad3992c5c37c78ff5aa9f217a691c]: Commencement: Reg. 6 in operation at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/214/regulation/1/2)
 
 [^f00006]: Footnote: [S.R. 1993 No. 35](https://www.legislation.gov.uk/nisr/1993/35)

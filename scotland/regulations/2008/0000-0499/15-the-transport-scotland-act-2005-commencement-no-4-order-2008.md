@@ -3,15 +3,15 @@ title: The Transport (Scotland) Act 2005 (Commencement No. 4) Order 2008
 id: ssi/2008/15
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-01-22'
-text_date: '2008-01-22'
+text_date: '2008-03-05'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/15
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/15/pdfs/ssi_20080015_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/15/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Transport (Scotland) Act 2005 (Commencement No. 4) Order 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-01-22. See https://www.legislation.gov.uk/changes/affected/ssi/2008/15
+> Text as at 2008-03-05.
 >
 > Extent: Scotland.
 
@@ -53,6 +53,36 @@ The Scottish Ministers make the following Order in exercise of the powers confer
 (2) The provisions of the Act specified in column 1 of Schedule 1 (the subject matter of which is described in column 2 of that Schedule), in so far as not already in force, come into force on 1st April 2008.
 
 (3) The provisions of the Act specified in column 1 of Schedule 2 (the subject matter of which is described in column 2 of that Schedule) come into force on 1st October 2008.
+
+## 3. Transitional provisions[^c-12a1c09900b7f51be3af862fe01a3d80]
+
+(1) Where an undertaker proposing to execute road works has given notice pursuant to section 113 of the 1991 Act (advance notice of certain works) prior to 1st April 2008, nothing in–
+
+- (a) the modifications made to section 113 of the 1991 Act by section 19(3) of the Act; or
+- (b) any regulations under section 113 of the 1991 Act which are made so as to come into force on or after 1st April 2008,
+
+shall require a further notice to be given pursuant to section 113 of the 1991 Act in relation to the road works in question.
+
+(2) Where an undertaker proposing to begin to execute road works has given notice pursuant to section 114 of the 1991 Act (notice of starting date of works) prior to 1st April 2008, nothing in–
+
+- (a) the modifications made to section 114 of the 1991 Act by sections 19(4) and 22(2) of the Act; or
+- (b) any regulations under section 114 of the 1991 Act which are made so as to come into force on or after 1st April 2008,
+
+shall require a further notice to be given pursuant to section 114 of the 1991 Act in relation to the road works in question.
+
+(3) Notwithstanding the coming into force of section 19(1) of the Act nothing in section 112B(1) of the 1991 Act (duty to enter certain information in the Scottish Road Works Register) shall require a road works authority to enter in the SRWR any particulars of a road, which are not in the SRWR on 1st April 2008, until 1st October 2008.
+
+(4) Notwithstanding the coming into force of section 19(1) of the Act nothing in–
+
+- (a) section 112B(2) of the 1991 Act; or
+- (b) any regulations under section 112B(2) of the 1991 Act,
+
+applies in relation to any proposal by a road works authority to execute works in a road which has not been designated as a traffic-sensitive road pursuant to section 123 of the 1991 Act, provided the start of the works in question occurs prior to 1st October 2008.
+
+(5) In this article–
+
+- “the 1991 Act” means the New Roads and Street Works Act 1991; and
+- “road”, “road works”, “road works authority”, “SRWR” and “undertaker” have the same meaning as in Part 4 of the 1991 Act (road works in Scotland).
 
 STEWART STEVENSON
 
@@ -145,6 +175,8 @@ The following provisions of the Act have been brought into force by commencement
 [^c-8f99527859dccd40d089abaa6a489758]: Commencement: Art. 2 in force at made date
 
 [^f00002]: Footnote: [1991 c. 22](https://www.legislation.gov.uk/ukpga/1991/22).
+
+[^c-12a1c09900b7f51be3af862fe01a3d80]: Textual amendment: Art. 3 inserted (5.3.2008) by [The Transport (Scotland) Act 2005 (Commencement No. 4) Amendment Order 2008 (S.S.I. 2008/90)](https://www.legislation.gov.uk/ssi/2008/90), [art. 2](https://www.legislation.gov.uk/ssi/2008/90/article/2)
 
 [^c-4033dac725f92e5d73f99aca2432a8ac]: Commencement: Sch. 1 in force at made date
 

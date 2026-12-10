@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 31
 act: The Virgin Islands Constitution Order 2007
 section: '31'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/31
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 31
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 31. Enforcement of protective provisions
+## 31. Enforcement of protective provisions[^c-9b67b1cdc914dcb7038f13d2497a9975]
+
+*Extent: E+W+S+N.I.*
 
 (1) If any person alleges that any of the foregoing provisions of this Chapter has been, is being or is likely to be contravened in relation to him or her (or, in the case of a person who is detained, if any other person alleges such a contravention in relation to the detained person), then, without prejudice to any other action with respect to the same matter that is lawfully available, that person (or that other person) may apply to the High Court for redress.
 
@@ -48,3 +52,7 @@ and may make such declarations and orders, issue such writs and give such direct
 - (c) of other courts in relation to references to the High Court under subsection (7),
 
 including provision with respect to the time within which any application, reference or appeal shall or may be made or brought.
+
+## Annotations
+
+[^c-9b67b1cdc914dcb7038f13d2497a9975]: Commencement: Art. 31 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

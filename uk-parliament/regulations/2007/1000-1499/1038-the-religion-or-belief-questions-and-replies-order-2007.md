@@ -3,16 +3,16 @@ title: The Religion or Belief (Questions and Replies) Order 2007
 id: uksi/2007/1038
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-27'
-text_date: null
-extent: null
+text_date: '2007-03-27'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1038
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1038/pdfs/uksiem_20071038_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1038/pdfs/uksi_20071038_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1038/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1038/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Religion or Belief (Questions and Replies) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-03-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1038
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 1038
 
@@ -44,20 +50,20 @@ Coming into force
 
 The Secretary of State makes this Order in exercise of the power conferred by section 70(2) of the Equality Act 2006[^f00001]—
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-cc33c287cc114dfb75e898986f5762d9]
 
 (1) This Order may be cited as the Religion or Belief (Questions and Replies) Order 2007 and shall come into force on 30th April 2007.
 
 (2) This Order does not extend to Northern Ireland.
 
-## 2. Forms for questions and replies
+## 2. Forms for questions and replies[^c-a428d7faeae3e5d2c7d100ce1a080d31]
 
 The forms set out in Schedules 1 and 2 to this Order are, respectively, prescribed as forms—
 
 - (a) by which a claimant or potential claimant may question a respondent or potential respondent as mentioned in subsection (2)(a) of section 70 of the Equality Act 2006;
 - (b) by which a respondent or potential respondent may reply (if he wishes) as mentioned in subsection (2)(b) of that section.
 
-## 3. Manner of service of questions and replies
+## 3. Manner of service of questions and replies[^c-e0950b58f1b034867e5303d7e68a158a]
 
 A question may be served on a respondent or potential respondent and a reply may be served on a claimant or potential claimant, whether or not the question or reply is in the prescribed form—
 
@@ -77,11 +83,11 @@ Department for Communities and Local Government
 
 27th March 2007
 
-## SCHEDULE 1 — The Equality Act 2006, section 70(2)(a) Form of Questions by Claimant or Potential Claimant
+## SCHEDULE 1 — The Equality Act 2006, section 70(2)(a) Form of Questions by Claimant or Potential Claimant[^c-2489dc516f6bc1dd07eaebcd15c79d96]
 
 Article 2
 
-## SCHEDULE 2 — The Equality Act 2006, section 70(2)(b) Form of Reply by Respondent or Potential Respondent
+## SCHEDULE 2 — The Equality Act 2006, section 70(2)(b) Form of Reply by Respondent or Potential Respondent[^c-fe6d9e3145f301c470264171105a4043]
 
 Article 2
 
@@ -103,4 +109,14 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2006 c. 3](https://www.legislation.gov.uk/ukpga/2006/3).
 
+[^c-cc33c287cc114dfb75e898986f5762d9]: Commencement: Art. 1 in force at 30.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1038/article/1/1)
+
+[^c-a428d7faeae3e5d2c7d100ce1a080d31]: Commencement: Art. 2 in force at 30.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1038/article/1/1)
+
+[^c-e0950b58f1b034867e5303d7e68a158a]: Commencement: Art. 3 in force at 30.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1038/article/1/1)
+
 [^f00002]: Footnote: [1992 c. 52](https://www.legislation.gov.uk/ukpga/1992/52).
+
+[^c-2489dc516f6bc1dd07eaebcd15c79d96]: Commencement: Sch. 1 in force at 30.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1038/article/1/1)
+
+[^c-fe6d9e3145f301c470264171105a4043]: Commencement: Sch. 2 in force at 30.4.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/1038/article/1/1)

@@ -24,11 +24,11 @@ summary: ''
 
 (1) In this Order—
 
-- “the appointed day” means such day as may be prescribed by the Governor, acting in his or her discretion, by proclamation published in the Gazette;
-- “the Constitution” means the Constitution set out in the Schedule;
-- “the former Constitution” means the Constitution set out in Schedule 1 to the Falkland Islands Constitution Order 1985[^f00002];
-- “Legislative Assembly” means the Legislative Assembly established by the Constitution;
-- “Legislative Council” means the Legislative Council established by the former Constitution.
+- “**the appointed day**” means such day as may be prescribed by the Governor, acting in his or her discretion, by proclamation published in the Gazette;
+- “**the Constitution**” means the Constitution set out in the Schedule;
+- “**the former Constitution**” means the Constitution set out in Schedule 1 to the Falkland Islands Constitution Order 1985[^f00002];
+- “**Legislative Assembly**” means the Legislative Assembly established by the Constitution;
+- “**Legislative Council**” means the Legislative Council established by the former Constitution.
 
 (2) Sections 98 to 100 of the Constitution shall apply for the purposes of interpreting sections 1 to 11 of this Order and otherwise in relation to those sections as they apply for the purpose of interpreting and in relation to the Constitution.
 

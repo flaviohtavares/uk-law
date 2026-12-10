@@ -3,15 +3,15 @@ title: The Social Security Contributions (Managed Service Companies) Regulations
 id: uksi/2007/2070
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-08-06'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2070
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2070/pdfs/uksiem_20072070_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2070/pdfs/uksi_20072070_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2070/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2070/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Social Security Contributions (Managed Service Companies) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2070
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2070
 
@@ -48,11 +52,11 @@ The powers exercised by the Commissioners for Her Majesty’s Revenue and Custom
 
 The Secretary of State and the Department for Social Development[^f00005] concur in the making of these Regulations.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-cb4f169ccb2dbc599d6e6fe63497e6b6]
 
 These Regulations may be cited as the Social Security Contributions (Managed Service Companies) Regulations 2007 and shall come into force on 6th August 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-2c9ceee1230fc343314981413e7c0a60]
 
 (1) In these Regulations “ITEPA” means the Income Tax (Earnings and Pensions) Act 2003, and the following expressions have the same meaning as they have for the purposes of Chapter 9 of Part 2 of that Act—
 
@@ -71,7 +75,7 @@ These Regulations may be cited as the Social Security Contributions (Managed Ser
 
 (3) In the application of these Regulations to Northern Ireland a reference to an enactment applying to Great Britain is to be read as a reference to the corresponding enactment applying in Northern Ireland.
 
-## 3. Payments and benefits received by workers treated as earnings
+## 3. Payments and benefits received by workers treated as earnings[^c-daec673210f78aafce86c78adc23f8f7]
 
 (1) This regulation applies if—
 
@@ -89,7 +93,7 @@ These Regulations may be cited as the Social Security Contributions (Managed Ser
 
 (6) Any issue whether the circumstances are such as are mentioned in paragraph (1) is an issue relating to contributions that is prescribed for the purposes of section 8(1)(m) of the Social Security Contributions (Transfer of Functions, etc.) Act 1999 (decision by officer of Revenue and Customs).
 
-## 4. Deemed employed earner’s employment
+## 4. Deemed employed earner’s employment[^c-5ad690e9272ba4f7f6863f52283568d9]
 
 Where regulation 3 applies—
 
@@ -98,7 +102,7 @@ Where regulation 3 applies—
 
 and Parts 1 to 5 of SSCBA have effect accordingly.
 
-## 5. Amendment of SSCR
+## 5. Amendment of SSCR[^c-a657a8d80099ed12f8d8cd5ecd74e1b1]
 
 In regulation 1(2) of SSCR (interpretation) in the definition of “secondary contributor” for “a second Class 1 contribution” substitute “a secondary Class 1 contribution”.
 
@@ -166,10 +170,20 @@ A full Regulatory Impact Assessment in respect of the proposals on managed servi
 
 [^f00005]: Footnote: The functions of the Department of Health and Social Services for Northern Ireland under the 1992 Northern Ireland Act were transferred to the Department for Social Development by Article 8(b) of, and Part 2 of Schedule 6 to, the Departments (Transfer and Assignment of Functions) Order (Northern Ireland) 1999 ([S.R. 1999 No. 481](https://www.legislation.gov.uk/nisr/1999/481)).
 
+[^c-cb4f169ccb2dbc599d6e6fe63497e6b6]: Commencement: Reg. 1 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
+
+[^c-2c9ceee1230fc343314981413e7c0a60]: Commencement: Reg. 2 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
+
 [^f00006]: Footnote: [S.I. 2001/1005](https://www.legislation.gov.uk/uksi/2001/1005): there are amendments, but none are relevant for present purposes.
+
+[^c-daec673210f78aafce86c78adc23f8f7]: Commencement: Reg. 3 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
 
 [^f00007]: Footnote: Section 61E was inserted by paragraph 4 of Schedule 3 to the Finance Act [2007 (c.11)](https://www.legislation.gov.uk/ukpga/2007/11).
 
 [^f00008]: Footnote: Section 61F was inserted by paragraph 4 of Schedule 3 to the Finance Act 2007.
 
 [^f00009]: Footnote: Regulation 3 has been amended, and partly revoked, by [S.I. 2002/2366](https://www.legislation.gov.uk/uksi/2002/2366).
+
+[^c-5ad690e9272ba4f7f6863f52283568d9]: Commencement: Reg. 4 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
+
+[^c-a657a8d80099ed12f8d8cd5ecd74e1b1]: Commencement: Reg. 5 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)

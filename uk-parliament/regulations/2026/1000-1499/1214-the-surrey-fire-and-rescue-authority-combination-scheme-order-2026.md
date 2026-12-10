@@ -9,6 +9,7 @@ text_date: null
 extent: null
 source_url: https://www.legislation.gov.uk/uksi/2026/1214
 pdf_urls:
+- http://www.legislation.gov.uk/uksi/2026/1214/pdfs/uksiem_20261214_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/1214/pdfs/uksi_20261214_en.pdf
 - http://www.legislation.gov.uk/uksi/2026/1214/made/data.pdf
 pending_changes: 0
@@ -306,7 +307,7 @@ Explanatory Note
 
 (This note is not part of the Order)
 
-This Order makes a scheme which combines the areas of the East Surrey and West Surrey Councils (“**the Councils**”) into a combined area and creates a fire and rescue authority for that area. Under the Fire and Rescue Services Act 2004, the Councils become the fire and rescue authorities for their respective areas when Surrey County Council is abolished under the Surrey (Structural Changes) Order 2026 ([S.I. 2026/564](https://www.legislation.gov.uk/uksi/2026/564)) on 1st April 2027. For the purposes of this Order, they are treated as though they are already the fire and rescue authority for their respective areas. The Scheme comes into force on 15th December 2026 for transitional purposes, prior to it coming fully into operation on 1st April 2027. The fire and rescue authority for the combined area is to be known as the Surrey Combined Fire and Rescue Authority (“**the Authority**”). The Scheme provides for the appointment and terms of office of its members, and for meetings of the Authority. The Scheme also provides for the transfer of staff, property, rights and liabilities from the Surrey Fire and Rescue Authority to the Authority. A full regulatory impact assessment has not been prepared for this instrument as no, or no significant, impact on the private, public or voluntary sectors is foreseen.
+This Order makes a scheme which combines the areas of the East Surrey and West Surrey Councils (“**the Councils**”) into a combined area and creates a fire and rescue authority for that area. Under the Fire and Rescue Services Act 2004, the Councils become the fire and rescue authorities for their respective areas when Surrey County Council is abolished under the Surrey (Structural Changes) Order 2026 ([S.I. 2026/264](https://www.legislation.gov.uk/uksi/2026/264)) on 1st April 2027. For the purposes of this Order, they are treated as though they are already the fire and rescue authority for their respective areas. The Scheme comes into force on 15th December 2026 for transitional purposes, prior to it coming fully into operation on 1st April 2027. The fire and rescue authority for the combined area is to be known as the Surrey Combined Fire and Rescue Authority (“**the Authority**”). The Scheme provides for the appointment and terms of office of its members, and for meetings of the Authority. The Scheme also provides for the transfer of staff, property, rights and liabilities from the Surrey Fire and Rescue Authority to the Authority. A full regulatory impact assessment has not been prepared for this instrument as no, or no significant, impact on the private, public or voluntary sectors is foreseen.
 
 ## Annotations
 

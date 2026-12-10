@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 70
 act: The Virgin Islands Constitution Order 2007
 section: '70'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/70
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 70
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 70. Leader of the Opposition
+## 70. Leader of the Opposition[^c-32404f70d690ed389696003968a271b5]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to this section, the Governor may appoint a Leader of the Opposition.
 
@@ -33,3 +37,7 @@ summary: ''
 (5) In this section “opposition party” means a group of members of the House of Assembly in opposition to the Government who are prepared to support one of their number as their leader.
 
 (6) In the exercise of his or her functions under this section the Governor shall act in his or her discretion.
+
+## Annotations
+
+[^c-32404f70d690ed389696003968a271b5]: Commencement: Art. 70 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

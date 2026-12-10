@@ -3,16 +3,16 @@ title: The Housing Benefit (Local Housing Allowance, Miscellaneous and Consequen
 id: uksi/2007/2870
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2007-10-02'
-text_date: null
-extent: null
+text_date: '2008-04-07'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2870
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2870/pdfs/uksiem_20072870_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2870/pdfs/uksi_20072870_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2870/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/2870/data.pdf
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Housing Benefit (Local Housing Allowance, Miscellaneous and Consequential) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2008-04-07.
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
 
 2007 No. 2870
 
@@ -44,7 +48,7 @@ This instrument contains only regulations made by virtue of, or consequential up
 
 In accordance with section 176(1) of the Social Security Administration Act 1992, the Secretary of State has consulted with organisations appearing to him to be representative of the authorities concerned.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-29dcc1cfae5db1200f113687b16dcb14]
 
 (1) These Regulations may be cited as the Housing Benefit (Local Housing Allowance, Miscellaneous and Consequential) Amendment Regulations 2007.
 
@@ -74,14 +78,14 @@ and in this paragraph “relevant authority” means an authority administering 
 - “the Housing Benefit (State Pension Credit) Regulations” means the Housing Benefit (persons who have attained the qualifying age for state pension credit) Regulations 2006 as in force immediately before the coming into force of regulations 4 to 19 of the Housing Benefit (State Pension Credit) (Local Housing Allowance and Information Sharing) Amendment Regulations 2007 in that case;
 - “the Consequential Provisions Regulations” means the Housing Benefit and Council Tax Benefit (Consequential Provisions) Regulations 2006 as in force immediately before the coming into force of regulations 2 to 6 of these regulations in that case.
 
-## 2. Amendment of the Social Security (Claims and Payments) Regulations 1987
+## 2. Amendment of the Social Security (Claims and Payments) Regulations 1987[^c-e0fd4316c292289b57ffffba8a5d7261]
 
 Schedule 9 to the Social Security (Claims and Payments) Regulation 1987[^f00008] shall be amended as follows—
 
 - (a) in paragraph 4A(4) for “regulation 12(6)” substitute “regulation 12B(5)”;
 - (b) in paragraph 5(3)(a) and (7) for “regulation 12(3)” substitute “regulation 12B(2)”.
 
-## 3. Amendment of the Housing Renewal Grants Regulations 1996
+## 3. Amendment of the Housing Renewal Grants Regulations 1996[^c-02e5d96b48f0de2ec1bf590da7391e50]
 
 (1) The Housing Renewal Grants Regulations 1996[^f00009] shall be amended as follows.
 
@@ -131,7 +135,7 @@ Schedule 9 to the Social Security (Claims and Payments) Regulation 1987[^f00008]
 
 .
 
-## 4. Amendment of the Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001
+## 4. Amendment of the Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001[^c-9409463b4b100d2fffe9d55f4ab02715]
 
 (1) The Housing Benefit and Council Tax Benefit (Decisions and Appeals) Regulations 2001[^f00012] shall be amended as follows.
 
@@ -146,7 +150,7 @@ Schedule 9 to the Social Security (Claims and Payments) Regulation 1987[^f00008]
 >
 > (1) The prescribed cases and circumstances in which a decision must be made under paragraph 4 of Schedule 7 to the Act (decisions superseding earlier decisions) are set out in paragraphs (2) to (4).
 >
-> (2) The appropriate relevant authority must make a decision superseding an earlier decision where it is required to determine a maximum rent (LHA) in accordance with regulation 13C of the Housing Benefit Regulations and regulation 13C of the Housing Benefit (State Pension Credit) Regulations (when a maximum rent (LHA) is to be determined).
+> (2) The appropriate relevant authority must make a decision superseding an earlier decision where it is required to determine a maximum rent (LHA) in accordance with regulation 13C(3)[^c-6476d1db3630ce7e4fe3aff8b0a1ddf1] of the Housing Benefit Regulations and regulation 13C(3) of the Housing Benefit (State Pension Credit) Regulations (when a maximum rent (LHA) is to be determined).
 >
 > (3) The appropriate relevant authority must make a decision superseding an earlier decision in any case to which regulation 14(1)(f) or (g) or the Housing Benefit Regulations or regulation 14(1)(f) or (g) of the Housing Benefit (State Pension Credit) Regulations (requirement to refer to rent officers) applies.
 >
@@ -159,11 +163,14 @@ Schedule 9 to the Social Security (Claims and Payments) Regulation 1987[^f00008]
 - (a) in paragraph (6A) for “regulation 7(2ZA)” substitute “regulation 7A(3)”;
 - (b) for paragraph (15) substitute—
 
-  > (15) A decision to which regulation 7A(2) applies shall take effect from the first day of the benefit week in which the determination in accordance with regulation 13C of the Housing Benefit Regulations or regulation 13C of the Housing Benefit (State Pension Credit) Regulations (when maximum rent (LHA) is to be determined) was made.
+  > (15)[^c-15628bbb0ae52bd18531d003df78b2bd] A decision to which regulation 7A(2) applies shall take effect—
+  >
+  > - (a) on the day of decision, where the determination in accordance with regulation 13C(3) of the Housing Benefit Regulations or regulation 13C(3) of the Housing Benefit (State Pension Credit) Regulations (when maximum rent (LHA) is to be determined) was made on the first day of the benefit week; and
+  > - (b) in any other case, on the first day of the benefit week following the week in which the determination in accordance with regulation 13C(3) of the Housing Benefit Regulations or regulation 13C(3) of the Housing Benefit (State Pension Credit) Regulations (when maximum rent (LHA) is to be determined) was made.
 
   .
 
-## 5. Amendment of the Discretionary Financial Assistance Regulations 2001
+## 5. Amendment of the Discretionary Financial Assistance Regulations 2001[^c-7bd59801e087d194a56638b6bfe3f4ef]
 
 For regulation 4(a) (limit on the amount of the discretionary housing payment that may be made) of the Discretionary Financial Assistance Regulations 2001[^f00013] substitute—
 
@@ -173,7 +180,7 @@ For regulation 4(a) (limit on the amount of the discretionary housing payment th
 
 .
 
-## 6. Amendment of Housing Benefit and Council Tax Benefit (Consequential Provisions) Regulations 2006
+## 6. Amendment of Housing Benefit and Council Tax Benefit (Consequential Provisions) Regulations 2006[^c-4b8341641d1a770aaa32c5157ea03003]
 
 (1) Schedules 3 and 4 to the Housing Benefit and Council Tax Benefit (Consequential Provisions) Regulations 2006 shall be amended as follows.
 
@@ -486,13 +493,19 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00004]: Footnote: [2007 c.5](https://www.legislation.gov.uk/ukpga/2007/5).
 
+[^c-29dcc1cfae5db1200f113687b16dcb14]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1) in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
+
 [^f00005]: Footnote: [2006/213](https://www.legislation.gov.uk/uksi/2006/213). Relevant amending instruments are [S.I. 2007/1356](https://www.legislation.gov.uk/uksi/2007/1356) and [2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
 [^f00006]: Footnote: [2006/214](https://www.legislation.gov.uk/uksi/2006/214). Relevant amending instruments are [S.I. 2007/1356](https://www.legislation.gov.uk/uksi/2007/1356) and [2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
 [^f00007]: Footnote: [2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
+[^c-e0fd4316c292289b57ffffba8a5d7261]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2007/2870/regulation/2) in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
+
 [^f00008]: Footnote: [S.I. 1987/1968](https://www.legislation.gov.uk/uksi/1987/1968); relevant amending instruments are [S.I. 1991/2284](https://www.legislation.gov.uk/uksi/1991/2284), [1992/2595](https://www.legislation.gov.uk/uksi/1992/2595), [1996/1460](https://www.legislation.gov.uk/uksi/1996/1460), [1999/3178](https://www.legislation.gov.uk/uksi/1999/3178), [2002/3019](https://www.legislation.gov.uk/uksi/2002/3019), [2006/217](https://www.legislation.gov.uk/uksi/2006/217) and [2006/237](https://www.legislation.gov.uk/uksi/2006/237).
+
+[^c-02e5d96b48f0de2ec1bf590da7391e50]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2007/2870/regulation/3) in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
 
 [^f00009]: Footnote: [S.I. 1996/2890](https://www.legislation.gov.uk/uksi/1996/2890).
 
@@ -500,9 +513,19 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00011]: Footnote: Paragraph 58 was inserted by [S.I 2000/531](https://www.legislation.gov.uk/uksi/2000/531) in relation to England and in relation to Wales by [S.I. 2000/973](https://www.legislation.gov.uk/uksi/2000/973).
 
+[^c-9409463b4b100d2fffe9d55f4ab02715]: Commencement: Reg. 4 in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
+
 [^f00012]: Footnote: [S.I. 2001/1002](https://www.legislation.gov.uk/uksi/2001/1002); relevant amending instruments are [S.I. 2002/490](https://www.legislation.gov.uk/uksi/2002/490), [2002/1703](https://www.legislation.gov.uk/uksi/2002/1703), [2003/325](https://www.legislation.gov.uk/uksi/2003/325), [2003/1050](https://www.legislation.gov.uk/uksi/2003/1050), [2003/1338](https://www.legislation.gov.uk/uksi/2003/1338), [2003/2275](https://www.legislation.gov.uk/uksi/2003/2275), [2003/2399](https://www.legislation.gov.uk/uksi/2003/2399), [2004/14](https://www.legislation.gov.uk/uksi/2004/14), [2005/2267](https://www.legislation.gov.uk/uksi/2005/2267) and [2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
+[^c-6476d1db3630ce7e4fe3aff8b0a1ddf1]: Textual amendment: Words in reg. 4(3) substituted (7.4.2008) by [The Housing Benefit (Local Housing Allowance, Information Sharing and Miscellaneous) Amendment Regulations 2008 (S.I. 2008/586)](https://www.legislation.gov.uk/uksi/2008/586), [regs. 1](https://www.legislation.gov.uk/uksi/2008/586/regulation/1), [6(2)(a)](https://www.legislation.gov.uk/uksi/2008/586/regulation/6/2/a)
+
+[^c-15628bbb0ae52bd18531d003df78b2bd]: Textual amendment: Words in reg. 4(4)(b) substituted (7.4.2008) by [The Housing Benefit (Local Housing Allowance, Information Sharing and Miscellaneous) Amendment Regulations 2008 (S.I. 2008/586)](https://www.legislation.gov.uk/uksi/2008/586), [regs. 1](https://www.legislation.gov.uk/uksi/2008/586/regulation/1), [6(2)(b)](https://www.legislation.gov.uk/uksi/2008/586/regulation/6/2/b)
+
+[^c-7bd59801e087d194a56638b6bfe3f4ef]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2007/2870/regulation/5) in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
+
 [^f00013]: Footnote: [S.I. 2001/1167](https://www.legislation.gov.uk/uksi/2001/1167) as amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
+
+[^c-4b8341641d1a770aaa32c5157ea03003]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2007/2870/regulation/6) in force at 7.4.2008 except in relation to specified cases which will come into force in accordance with reg. 1(4) or otherwise 6.4.2009 at the latest, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/2)[(4)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/4)[(5)](https://www.legislation.gov.uk/uksi/2007/2870/regulation/1/5)
 
 [^f00014]: Footnote: [1995 c. 18](https://www.legislation.gov.uk/ukpga/1995/18).
 

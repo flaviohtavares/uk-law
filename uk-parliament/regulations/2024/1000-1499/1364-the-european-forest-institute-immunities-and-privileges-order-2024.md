@@ -3,15 +3,15 @@ title: The European Forest Institute (Immunities and Privileges) Order 2024
 id: uksi/2024/1364
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-12-18'
-text_date: null
-extent: null
+text_date: '2025-03-19'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2024/1364
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/1364/pdfs/uksiem_20241364_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/1364/pdfs/uksi_20241364_en.pdf
-- http://www.legislation.gov.uk/uksi/2024/1364/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2024/1364/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The European Forest Institute (Immunities and Privileges) Order 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2025-03-19.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2024 No. 1364
 
@@ -46,7 +50,7 @@ Accordingly, His Majesty, in exercise of the powers conferred on Him by section 
 
 ## PART 1 — General
 
-### 1. Citation, commencement, extent and application
+### 1. Citation, commencement, extent and application[^c-46b9df36524560e58fd37bc9315ecedc]
 
 (1) This Order may be cited as the European Forest Institute (Immunities and Privileges) Order 2024.
 
@@ -56,7 +60,7 @@ Accordingly, His Majesty, in exercise of the powers conferred on Him by section 
 
 (4) In Scotland, articles 3 to 14 of this Order do not apply in so far as they would, if included in an Act of the Scottish Parliament, be within the legislative competence of that Parliament.
 
-### 2. Interpretation
+### 2. Interpretation[^c-0b7e13f2c6a5d494e0ec7f33d542693a]
 
 In this Order—
 
@@ -73,7 +77,7 @@ In this Order—
 
 ## PART 2 — Immunities, privileges, reliefs and exemptions of the EFI
 
-### 3. Immunity from jurisdiction
+### 3. Immunity from jurisdiction[^c-c49d5a4c3f6c3164bee1c787b59dd0d4]
 
 (1) Within the scope of its Official Activities, the EFI has immunity from suit and legal process.
 
@@ -90,7 +94,7 @@ In this Order—
 - (a) in respect of a final judgment or arbitral award issued by a court or arbitral tribunal which has jurisdiction over the EFI in accordance with paragraph (2)(d) or (e), or
 - (b) where the EFI has provided express prior agreement.
 
-### 4. Inviolability of premises
+### 4. Inviolability of premises[^c-8c7b609640b18d3200617a06de975088]
 
 (1) The premises of the EFI have the like inviolability as, in accordance with the 1961 Convention Articles[^f00004], is accorded in respect of the premises of a diplomatic mission.
 
@@ -103,19 +107,19 @@ In this Order—
 - (a) “**Head of Premises**” means an EFI staff member designated as Head of Premises by the Head of Office;
 - (b) “**premises of the EFI**” means the buildings or parts of buildings and the land ancillary thereto used for the official purposes of the EFI, and located within the United Kingdom.
 
-### 5. Inviolability of archives
+### 5. Inviolability of archives[^c-d7090d9d7a707698be7be24738da68ea]
 
 (1) The archives of the EFI have the like inviolability as, in accordance with the 1961 Convention Articles, is accorded in respect of the official archives of a diplomatic mission.
 
 (2) For the purposes of this article, “**archives of the EFI**” includes but is not limited to all records, correspondence, documents, manuscripts, still and moving pictures and films, sound recordings, computer programmes and written materials, video tapes or discs, and discs or tapes containing data belonging to, or held by, the EFI.
 
-### 6. Taxes, rates, etc.
+### 6. Taxes, rates, etc.[^c-74a75a91bd20e63ee6698c6486fc7d9b]
 
 (1) Within the scope of its Official Activities, the EFI is exempt from all direct taxation on its assets, property, income, gains, operations and transactions, except for the proportion of any business rates charged for specific public services rendered.
 
 (2) The EFI shall have relief under arrangements made by the Secretary of State by way of refund on value added tax paid on the purchase of any goods or services which are of substantial value and which are used for the Official Activities of the EFI, such relief to be subject to compliance with such conditions as may be imposed in accordance with the arrangements.
 
-### 7. Customs treatment
+### 7. Customs treatment[^c-902ec0bf0752e163c6546474f4a336c2]
 
 (1) The EFI is exempt from duties (whether of customs or excise) and taxes on the importation of—
 
@@ -129,7 +133,7 @@ In this Order—
 
 ## PART 3 — Immunities, privileges, reliefs and exemptions of representatives, officials etc.
 
-### 8. Board members and representatives of Members
+### 8. Board members and representatives of Members[^c-1c8540de97ffe26109bf5031ab8fdb9d]
 
 (1) Board members and representatives of Members have the following privileges and immunities while carrying out Official Activities and throughout their journey to or from the place where a meeting is held by the EFI—
 
@@ -141,7 +145,7 @@ In this Order—
 
 (3) This article does not apply to a representative of the United Kingdom.
 
-### 9. The Director and EFI staff members
+### 9. The Director and EFI staff members[^c-6c39bfb61bf0c03e2bee70686b7f39ad]
 
 (1) The Director and EFI staff members have the following privileges and immunities while carrying out Official Activities and throughout their journey to or from the place where a meeting is held by the EFI—
 
@@ -151,7 +155,7 @@ In this Order—
 
 (2) The immunity granted under paragraph (1)(a) continues to apply to the Director or an EFI staff member after they cease to be the Director or an EFI staff member (as the case may be).
 
-### 10. The Head of Office and other EFI staff members assigned to work in the United Kingdom
+### 10. The Head of Office and other EFI staff members assigned to work in the United Kingdom[^c-8157d7cb6260d4487b1d318b8da73c5e]
 
 (1) In addition to the privileges and immunities granted under article 9, the Head of Office and other EFI staff members assigned to work in the United Kingdom are exempt from—
 
@@ -173,7 +177,7 @@ In this Order—
 - (b) is regularly performing their functions in the United Kingdom in accordance with their letter of approval of secondment or their letter of appointment, and
 - (c) has been notified to the Secretary of State prior to taking up their post.
 
-### 11. Road traffic offences etc.
+### 11. Road traffic offences etc.[^c-7166dd6a59d6f7cde99705a97f7eb6a0]
 
 (1) No immunity conferred on a person by a relevant provision of this Part applies in relation to—
 
@@ -185,7 +189,7 @@ In this Order—
 - (a) article 8(1)(a) (functional immunity of Board members and representatives of a Member), or
 - (b) article 9(1)(a) (functional immunity of the Director and EFI staff members).
 
-### 12. British nationals and permanent residents
+### 12. British nationals and permanent residents[^c-fd0122b666ecef5aeac0afaaf2d7b84f]
 
 The privileges and immunities referred to in the following provisions do not apply to a person if that person is a British citizen, British overseas territories citizen, British Overseas citizen, British National (Overseas) or a permanent resident of the United Kingdom—
 
@@ -193,7 +197,7 @@ The privileges and immunities referred to in the following provisions do not app
 - (b) article 10(1)(b) (income tax privilege of the Head of Office and other EFI staff members assigned to work in the United Kingdom);
 - (c) article 10(3) (social security privilege).
 
-### 13. Disapplication in respect of official staff or family members
+### 13. Disapplication in respect of official staff or family members[^c-21532464b817fcf8f97be2ade044067d]
 
 Part 4 of Schedule 1 to the International Organisations Act 1968 does not operate so as to confer any privilege or immunity on—
 
@@ -203,7 +207,7 @@ Part 4 of Schedule 1 to the International Organisations Act 1968 does not operat
 
 ## PART 4 — Waiver
 
-### 14. Waiver
+### 14. Waiver[^c-ae60e39b3d06aff11567d9b0d629d581]
 
 (1) The Head of Office may waive any privilege or immunity granted under this Order, except any privilege or immunity granted to them under article 9 or 10 or a representative of a Member under article 8.
 
@@ -231,8 +235,36 @@ An Impact Assessment has not been prepared for this Order as no, or no significa
 
 [^f00001]: Footnote: [1968 c. 48](https://www.legislation.gov.uk/ukpga/1968/48). Section 1 was amended by the International Organisations Act [1981 (c. 9)](https://www.legislation.gov.uk/ukpga/1981/9), section 1(1); and by the Civil Partnership Act 2004 (International Immunities and Privileges, Companies and Adoption) Order 2005 ([S.I. 2005/3542](https://www.legislation.gov.uk/uksi/2005/3542)), article 2(1).
 
+[^c-46b9df36524560e58fd37bc9315ecedc]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2024/1364/article/1) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-0b7e13f2c6a5d494e0ec7f33d542693a]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2024/1364/article/2) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
 [^f00002]: Footnote: Available at https://assets.publishing.service.gov.uk/media/65fc61d4f1d3a0001d32ad65/MS\_5.2024\_UK\_European\_Forest\_Institute\_Host\_Country\_Agreement.pdf.
 
 [^f00003]: Footnote: Available at https://assets.publishing.service.gov.uk/media/5a7caecae5274a38e57561e8/8310.pdf.
 
+[^c-c49d5a4c3f6c3164bee1c787b59dd0d4]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2024/1364/article/3) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-8c7b609640b18d3200617a06de975088]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2024/1364/article/4) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
 [^f00004]: Footnote: Section 11(1) of the International Organisations Act 1968 defines “the 1961 Convention Articles” as the Articles (being certain Articles of the Vienna Convention on Diplomatic Relations signed in 1961) which are set out in Schedule 1 to the Diplomatic Privileges Act 1964.
+
+[^c-d7090d9d7a707698be7be24738da68ea]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2024/1364/article/5) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-74a75a91bd20e63ee6698c6486fc7d9b]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2024/1364/article/6) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-902ec0bf0752e163c6546474f4a336c2]: Commencement: [Art. 7](https://www.legislation.gov.uk/uksi/2024/1364/article/7) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-1c8540de97ffe26109bf5031ab8fdb9d]: Commencement: [Art. 8](https://www.legislation.gov.uk/uksi/2024/1364/article/8) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-6c39bfb61bf0c03e2bee70686b7f39ad]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/2024/1364/article/9) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-8157d7cb6260d4487b1d318b8da73c5e]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2024/1364/article/10) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-7166dd6a59d6f7cde99705a97f7eb6a0]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2024/1364/article/11) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-fd0122b666ecef5aeac0afaaf2d7b84f]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/2024/1364/article/12) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-21532464b817fcf8f97be2ade044067d]: Commencement: [Art. 13](https://www.legislation.gov.uk/uksi/2024/1364/article/13) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)
+
+[^c-ae60e39b3d06aff11567d9b0d629d581]: Commencement: [Art. 14](https://www.legislation.gov.uk/uksi/2024/1364/article/14) in force at 19.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/1364/article/1/2)

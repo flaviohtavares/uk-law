@@ -207,7 +207,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Air Passenger Duty (Rate) (Qualifying Territories) Order 2007](../uk-parliament/regulations/2007/0000-0499/22-the-air-passenger-duty-rate-qualifying-territories-order-2007.md) *(as originally made)*
-- [The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 2007](../uk-parliament/regulations/2007/2000-2499/2152-the-betting-and-gaming-duties-act-1981-bingo-monetary-amounts-order-2007.md) *(as originally made)*
+- [The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 2007](../uk-parliament/regulations/2007/2000-2499/2152-the-betting-and-gaming-duties-act-1981-bingo-monetary-amounts-order-2007.md) *(changes pending)*
 - [The Biofuels and Hydrocarbon Oil Duties (Miscellaneous Amendments) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3307-the-biofuels-and-hydrocarbon-oil-duties-miscellaneous-amendments-regulations-200.md) *(as originally made)*
 - [The Biofuels and Other Fuel Substitutes (Payment of Excise Duties etc) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1640-the-biofuels-and-other-fuel-substitutes-payment-of-excise-duties-etc-amendment-r.md) *(as originally made)*
 - [The Cider and Perry and Wine and Made-wine (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/4-the-cider-and-perry-and-wine-and-made-wine-amendment-regulations-2007.md) *(as originally made)*

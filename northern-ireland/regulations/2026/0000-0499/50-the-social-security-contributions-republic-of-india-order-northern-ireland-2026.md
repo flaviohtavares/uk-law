@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2026-03-09'
-text_date: '2026-07-09'
+text_date: '2026-07-15'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/50
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Social Security (Contributions) (Republic of India) Order (Northern Ireland) 2026
 
-> Text as at 2026-07-09.
+> Text as at 2026-07-15.
 >
 > Extent: Northern Ireland.
 
@@ -39,15 +39,13 @@ Coming into operation in accordance with article 1(1)
 
 The Secretary of State makes the following Order in exercise of the powers conferred by section 155(1)(a) and (2) of the Social Security Administration (Northern Ireland) Act 1992[^f00001].
 
-**Not yet in force.**
-
-## 1. Citation, commencement and interpretation[^c-e047c4051e2c7c899157f682dc8856c1]
+## 1. Citation, commencement and interpretation[^c-ed31835146eed3fa10598eab6d85a531]
 
 (1) This Order may be cited as the Social Security (Contributions) (Republic of India) Order (Northern Ireland) 2026 and shall come into operation on the day after the date on which the States exchange written notifications that they have complied with all statutory and constitutional requirements in accordance with Article 26 of the Agreement set out in the Schedule to this Order[^f00002].
 
 (2) In this Order “**the Agreement**” means the Agreement on Social Security relating to Social Security Contributions between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of India[^f00003], which was signed on behalf of those Governments at New Delhi on 10th February 2026.
 
-## 2. Modification of Acts[^c-aef1be6575bf97bf8e603a51973f9a2d]
+## 2. Modification of Acts[^c-de61f821b3508446083d0cc771f3144b]
 
 The Social Security Administration (Northern Ireland) Act 1992 and the Social Security Contributions and Benefits (Northern Ireland) Act 1992[^f00004] are modified to such extent as may be required to give effect to the provisions contained in the Agreement set out in the Schedule to this Order, so far as those provisions relate to Northern Ireland.
 
@@ -57,9 +55,7 @@ Secretary of State for Work and Pensions
 
 9th March 2026
 
-**Not yet in force.**
-
-## SCHEDULE[^c-24c825d0ee2708d9a6f0a23a1f70442b]
+## SCHEDULE[^c-d7080097555cadf2f4316b1e31bce6fb]
 
 Articles 1 and 2
 
@@ -631,16 +627,16 @@ A Tax Information and Impact Note has not been prepared for this instrument as i
 
 [^f00001]: Footnote: [1992 c. 8](https://www.legislation.gov.uk/ukpga/1992/8).
 
-[^c-e047c4051e2c7c899157f682dc8856c1]: Commencement: Art. 1 not in operation at made date, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/50/article/1/1)
+[^c-ed31835146eed3fa10598eab6d85a531]: Commencement: [Art. 1](https://www.legislation.gov.uk/nisr/2026/50/article/1) in operation at 15.7.2026, see [art. 1](https://www.legislation.gov.uk/nisr/2026/50/article/1)
 
 [^f00002]: Footnote: The date on which the Agreement comes into operation will be published on the relevant page on UK Treaties Online which can be found at https://www.gov.uk/guidance/uk-treaties.
 
 [^f00003]: Footnote: 2026 CP 1513.
 
-[^c-aef1be6575bf97bf8e603a51973f9a2d]: Commencement: Art. 2 not in operation at made date, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/50/article/1/1)
+[^c-de61f821b3508446083d0cc771f3144b]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2026/50/article/2) in operation at 15.7.2026, see [art. 1](https://www.legislation.gov.uk/nisr/2026/50/article/1)
 
 [^f00004]: Footnote: [1992 c. 7](https://www.legislation.gov.uk/ukpga/1992/7).
 
-[^c-24c825d0ee2708d9a6f0a23a1f70442b]: Commencement: Sch. not in operation at made date, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/50/article/1/1)
+[^c-d7080097555cadf2f4316b1e31bce6fb]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2026/50/schedule) in operation at 15.7.2026, see [art. 1](https://www.legislation.gov.uk/nisr/2026/50/article/1)
 
-[^c-1ea7bc9b78ef32269c99932d55737b24]: Textual amendment: Words in [Sch.](https://www.legislation.gov.uk/nisr/2026/50/schedule) substituted (coming into operation in accordance with art. 1 of the amending Rule) by [The Social Security (Contributions) (Republic of India) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/148)](https://www.legislation.gov.uk/nisr/2026/148), [arts. 1](https://www.legislation.gov.uk/nisr/2026/148/article/1), [2](https://www.legislation.gov.uk/nisr/2026/148/article/2)
+[^c-1ea7bc9b78ef32269c99932d55737b24]: Textual amendment: Words in [Sch.](https://www.legislation.gov.uk/nisr/2026/50/schedule) substituted (15.7.2026) by [The Social Security (Contributions) (Republic of India) (Amendment) Order (Northern Ireland) 2026 (S.R. 2026/148)](https://www.legislation.gov.uk/nisr/2026/148), [arts. 1](https://www.legislation.gov.uk/nisr/2026/148/article/1), [2](https://www.legislation.gov.uk/nisr/2026/148/article/2)

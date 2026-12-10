@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 26
 act: The Virgin Islands Constitution Order 2007
 section: '26'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 26
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 26. Protection from discrimination
+## 26. Protection from discrimination[^c-1ffe2fdea9261defba2f4d87de0f0277]
+
+*Extent: E+W+S+N.I.*
 
 (1) In this section, the expressions—
 
@@ -42,3 +46,7 @@ summary: ''
 - (b) the provision and the restriction imposed under it are reasonably justifiable in a democratic society.
 
 (8) Nothing in subsection (3) shall affect any discretion relating to the institution, conduct or discontinuance of civil or criminal proceedings in any court that is vested in any person by or under this Constitution or any other law.
+
+## Annotations
+
+[^c-1ffe2fdea9261defba2f4d87de0f0277]: Commencement: Art. 26 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

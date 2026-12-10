@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2018-06-27'
-text_date: '2024-03-14'
+text_date: '2024-03-19'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2018/787
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The European Organization for Astronomical Research in the Southern Hemisphere and the European Space Agency (Immunities and Privileges) (Amendment) Order 2018
 
-> Text as at 2024-03-14.
+> Text as at 2024-03-19.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -209,7 +209,7 @@ Article 4(3) amends article 16 of the ESA Order to provide that all officers hav
 
 [^f00004]: Footnote: [S.I. 2009/1748](https://www.legislation.gov.uk/uksi/2009/1748).
 
-[^c-026405185eb359991626746990c694c5]: Commencement: Art. 4 comes into force in accordance with art. 1(3)
+[^c-026405185eb359991626746990c694c5]: Commencement: Art. 4 in force at 19.3.20214, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2018/787/article/1/3)
 
 [^f00005]: Footnote: [S.I. 1978/1105](https://www.legislation.gov.uk/uksi/1978/1105). The instrument entered into force on 30th October 1980. The relevant amending instrument is [S.I. 1980/1086](https://www.legislation.gov.uk/uksi/1980/1086).
 

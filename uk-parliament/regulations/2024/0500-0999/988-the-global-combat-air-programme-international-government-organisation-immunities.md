@@ -3,15 +3,15 @@ title: The Global Combat Air Programme International Government Organisation (Im
 id: uksi/2024/988
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-10-02'
-text_date: null
-extent: null
+text_date: '2024-12-10'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2024/988
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/988/pdfs/uksiem_20240988_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/988/pdfs/uksi_20240988_en.pdf
-- http://www.legislation.gov.uk/uksi/2024/988/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2024/988/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Global Combat Air Programme International Government Organisation (Immunities and Privileges) Order 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2024-12-10.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2024 No. 988
 
@@ -46,7 +50,7 @@ Accordingly, His Majesty, in exercise of the powers conferred on Him by section 
 
 ## Part 1 — General
 
-### 1. Citation, commencement, extent and application
+### 1. Citation, commencement, extent and application[^c-82a35747cd66b66c7953f26ee74a9598]
 
 (1) This Order may be cited as the Global Combat Air Programme International Government Organisation (Immunities and Privileges) Order 2024.
 
@@ -56,7 +60,7 @@ Accordingly, His Majesty, in exercise of the powers conferred on Him by section 
 
 (4) In Scotland, articles 3 to 15 of this Order do not apply in so far as they would, if included in an Act of the Scottish Parliament, be within the legislative competence of that Parliament.
 
-### 2. Interpretation
+### 2. Interpretation[^c-630ad8618b8b1ba9e12b6c618e7897dd]
 
 (1) In this Order—
 
@@ -80,17 +84,17 @@ Accordingly, His Majesty, in exercise of the powers conferred on Him by section 
 
 ## Part 2 — The GIGO
 
-### 3. Membership of the GIGO
+### 3. Membership of the GIGO[^c-4920ecc8cb4bb3f6149d66fcad93d2ca]
 
 The GIGO is an organisation of which the United Kingdom and other sovereign Powers are members.
 
-### 4. Legal personality
+### 4. Legal personality[^c-46b8d1b0bf91a713aa6a71f461d55682]
 
 The GIGO has the legal capacities of a body corporate.
 
 ## Part 3 — Immunities, privileges, reliefs and exemptions of the GIGO
 
-### 5. Immunity of the GIGO
+### 5. Immunity of the GIGO[^c-9a3a24661954cbf0f06225f86b8e39f6]
 
 (1) The GIGO has immunity from suit and legal process.
 
@@ -103,7 +107,7 @@ The GIGO has the legal capacities of a body corporate.
 
 (3) The property, funds and assets of the GIGO, wheresoever located in the United Kingdom and by whomsoever held, are immune from suit and legal process in respect of all forms of search, requisition, confiscation, expropriation and any other form of interference, whether by executive, administrative, judicial or legislative action.
 
-### 6. Inviolability of premises
+### 6. Inviolability of premises[^c-22404aa1cd92614126328b764a7beefa]
 
 (1) The premises of the GIGO have the like inviolability as, in accordance with the 1961 Convention Articles[^f00003], is accorded in respect of the premises of a diplomatic mission.
 
@@ -113,13 +117,13 @@ The GIGO has the legal capacities of a body corporate.
 
 (4) For the purpose of paragraph (2), permission may be presumed in the event of a fire or other emergency that requires prompt protective action, or where a public authority has reason to believe that such a fire or other emergency has occurred, or is about to occur, in the premises of the GIGO.
 
-### 7. Inviolability of archives
+### 7. Inviolability of archives[^c-1fe99a198c1d51373c0ed10919f6503b]
 
 (1) The archives of the GIGO have the like inviolability as, in accordance with the 1961 Convention Articles, is accorded in respect of the official archives of a diplomatic mission.
 
 (2) In this article, the “**archives of the GIGO**” includes all records, correspondence, documents, manuscripts, photographs, films and recordings belonging to or held by the GIGO and all the information contained therein.
 
-### 8. Taxes, rates, duties and customs treatment
+### 8. Taxes, rates, duties and customs treatment[^c-c78610aa58961538cac493a071a4f22e]
 
 (1) Within the scope of its Official Activities the GIGO is exempt from all direct taxation on its assets, property and income except for the proportion of any business rates charged for public services rendered.
 
@@ -131,7 +135,7 @@ The GIGO has the legal capacities of a body corporate.
 
 ## Part 4 — Immunities, privileges, reliefs and exemptions of representatives and agency personnel
 
-### 9. Representatives of the Parties
+### 9. Representatives of the Parties[^c-7d5ac40b7bf8cecaa805f56188c5f6d3]
 
 (1) A representative of a Party has the following privileges and immunities while exercising their functions and throughout their journey to and from where a meeting is held by the GIGO—
 
@@ -143,7 +147,7 @@ The GIGO has the legal capacities of a body corporate.
 
 (3) This article does not apply to any person as the representative of the United Kingdom, or of His Majesty’s Government in the United Kingdom.
 
-### 10. Agency Personnel
+### 10. Agency Personnel[^c-e93bca72fb7b1257a024171b87a3430a]
 
 (1) A member of Agency Personnel has the following privileges and immunities—
 
@@ -154,7 +158,7 @@ The GIGO has the legal capacities of a body corporate.
 
 (2) The immunity granted under paragraph (1)(a) continues to apply to the person after they cease to be a member of Agency Personnel.
 
-### 11. Social security and welfare
+### 11. Social security and welfare[^c-d14b6d2a33aaab922f588e3920222f82]
 
 (1) For the purposes of enactments relating to social security, including enactments in force in Northern Ireland—
 
@@ -165,7 +169,7 @@ The GIGO has the legal capacities of a body corporate.
 
 (3) A member of Agency Personnel is not entitled to any benefits paid by domestic social security bodies for so long as they enjoy the exemption referred to in paragraph (1).
 
-### 12. Road traffic offences etc.
+### 12. Road traffic offences etc.[^c-81e4cb4c657737a51ec26eea3dedf868]
 
 (1) No immunity conferred on a person by a relevant provision of this Part applies in relation to—
 
@@ -177,7 +181,7 @@ The GIGO has the legal capacities of a body corporate.
 - (a) article 9(1)(b) (the immunity of a Representative of a Party from suit and legal process); or
 - (b) article 10(1)(a) (the immunity of a member of Agency Personnel from suit and legal process).
 
-### 13. British nationals and permanent residents
+### 13. British nationals and permanent residents[^c-06108bb4622042aa08243b60e64255f6]
 
 The privileges and immunities referred to in the following provisions do not apply to a person if that person is a British citizen, British overseas territories citizen, British Overseas citizen, British National (Overseas) or a permanent resident of the United Kingdom—
 
@@ -188,7 +192,7 @@ The privileges and immunities referred to in the following provisions do not app
 - (e) article 11(1) (social security exceptions for a member of Agency Personnel);
 - (f) article 11(2) (social security exceptions for members of the family forming part of the household of a member of Agency Personnel).
 
-### 14. Disapplication in respect of official staff or family members
+### 14. Disapplication in respect of official staff or family members[^c-2bee20f123e6861696071f24fee1fc94]
 
 Part 4 of Schedule 1 to the International Organisations Act 1968 does not operate so as to confer any privileges or immunity on—
 
@@ -198,7 +202,7 @@ Part 4 of Schedule 1 to the International Organisations Act 1968 does not operat
 
 ## Part 5 — Waiver
 
-### 15. Waiver
+### 15. Waiver[^c-e58c1d89ce867719cb9006accff36d42]
 
 (1) Subject to paragraph (4), the Chief Executive may waive any privilege or immunity granted under this Order—
 
@@ -234,6 +238,36 @@ An Impact Assessment has not been prepared for this Order as no, or no significa
 
 [^f00001]: Footnote: [1968 c. 48](https://www.legislation.gov.uk/ukpga/1968/48). Section 1 was amended by the International Organisations Act [1981 (c. 9)](https://www.legislation.gov.uk/ukpga/1981/9), section 1(1); and by [S.I. 2005/3542](https://www.legislation.gov.uk/uksi/2005/3542).
 
+[^c-82a35747cd66b66c7953f26ee74a9598]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2024/988/article/1) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-630ad8618b8b1ba9e12b6c618e7897dd]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2024/988/article/2) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
 [^f00002]: Footnote: CP 1101, available at https://assets.publishing.service.gov.uk/media/657b1171095987001295e109/GIGO\_treaty.pdf.
 
+[^c-4920ecc8cb4bb3f6149d66fcad93d2ca]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2024/988/article/3) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-46b8d1b0bf91a713aa6a71f461d55682]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2024/988/article/4) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-9a3a24661954cbf0f06225f86b8e39f6]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2024/988/article/5) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-22404aa1cd92614126328b764a7beefa]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2024/988/article/6) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
 [^f00003]: Footnote: Section 11(1) of the International Organisations Act 1968 defines “the 1961 Convention Articles” as the Articles (being certain Articles of the Vienna Convention on Diplomatic Relations signed in 1961) which are set out in Schedule 1 to the Diplomatic Privileges Act 1964.
+
+[^c-1fe99a198c1d51373c0ed10919f6503b]: Commencement: [Art. 7](https://www.legislation.gov.uk/uksi/2024/988/article/7) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-c78610aa58961538cac493a071a4f22e]: Commencement: [Art. 8](https://www.legislation.gov.uk/uksi/2024/988/article/8) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-7d5ac40b7bf8cecaa805f56188c5f6d3]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/2024/988/article/9) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-e93bca72fb7b1257a024171b87a3430a]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2024/988/article/10) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-d14b6d2a33aaab922f588e3920222f82]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2024/988/article/11) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-81e4cb4c657737a51ec26eea3dedf868]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/2024/988/article/12) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-06108bb4622042aa08243b60e64255f6]: Commencement: [Art. 13](https://www.legislation.gov.uk/uksi/2024/988/article/13) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-2bee20f123e6861696071f24fee1fc94]: Commencement: [Art. 14](https://www.legislation.gov.uk/uksi/2024/988/article/14) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)
+
+[^c-e58c1d89ce867719cb9006accff36d42]: Commencement: [Art. 15](https://www.legislation.gov.uk/uksi/2024/988/article/15) in force at 10.12.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/988/article/1/2)

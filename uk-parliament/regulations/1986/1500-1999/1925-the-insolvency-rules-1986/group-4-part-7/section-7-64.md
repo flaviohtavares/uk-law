@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 7.64
 act: The Insolvency Rules 1986
 section: '7.64'
 status: repealed
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/7.64
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk

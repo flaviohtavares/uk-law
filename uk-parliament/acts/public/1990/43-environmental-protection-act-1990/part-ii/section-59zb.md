@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 59ZB
 act: Environmental Protection Act 1990
 section: 59ZB
 status: revised-with-pending-changes
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/59ZB
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Environmental Protection Act 1990, section 59ZB
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales.
 
@@ -74,4 +74,4 @@ except such of the cost as the occupier or that person shows was incurred unnece
 
 [^c-bc65007e51aa76b772e7f299e2ea5257]: Textual amendment: Ss. 59ZB, 59ZC inserted (E.W.) (9.5.2018) by [The Waste Enforcement (England and Wales) Regulations 2018 (S.I. 2018/369)](https://www.legislation.gov.uk/uksi/2018/369), [reg. 1(3)](https://www.legislation.gov.uk/uksi/2018/369/regulation/1/3), [Sch. 1 para. 2](https://www.legislation.gov.uk/uksi/2018/369/schedule/1/paragraph/2) (with [reg. 4(2)](https://www.legislation.gov.uk/uksi/2018/369/regulation/4/2))
 
-[^c-ebcb55fd990459b4b23b61468e2246a5]: Textual amendment: Words in [s. 59ZB(10)](https://www.legislation.gov.uk/ukpga/1990/43/section/59ZB/10) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 119](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/119) (with [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+[^c-ebcb55fd990459b4b23b61468e2246a5]: Textual amendment: Words in s. 59ZB(10) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 119](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/119) (with [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)

@@ -3,7 +3,7 @@ title: Town and Country Planning Act 1990, section 262
 act: Town and Country Planning Act 1990
 section: '262'
 status: revised-with-pending-changes
-text_date: '2026-11-05'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1990/8/section/262
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Town and Country Planning Act 1990, section 262
 
-> **Warning: changes not yet applied to this text (805).** Text as at 2026-11-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/8
+> **Warning: changes not yet applied to this text (805).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/8
 >
 > Extent: England, Wales.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c18813681][^c-9fc7e37a98d94b845d0cdc63b0094e12] Subject to the following provisions of this section, in this Act “**statutory undertakers**” means persons authorised by any enactment to carry on any railway, light railway, tramway, road transport, water transport, canal, inland navigation, dock, harbour, pier or lighthouse undertaking or any undertaking for the supply of hydraulic power and a relevant airport operator (within the meaning of Part V of the [^c14028561]Airports Act 1986).
+(1)[^c18813681][^c-9fc7e37a98d94b845d0cdc63b0094e12][^c-e0bd0d99d94ccd8a4238611a7ca26262] Subject to the following provisions of this section, in this Act “**statutory undertakers**” means persons authorised by any enactment to carry on any railway, light railway, tramway, road transport, water transport, canal, inland navigation, dock, harbour, pier or lighthouse undertaking or any undertaking for the supply of hydraulic power and a relevant airport operator (within the meaning of Part V of the [^c14028561]Airports Act 1986).
 
 (2) Subject to the following provisions of this section, in this Act “**statutory undertaking**” shall be construed in accordance with subsection (1) and, in relation to a relevant airport operator (within the meaning of that Part), means an airport to which that Part of that Act applies.
 
@@ -79,6 +79,8 @@ summary: ''
     S. 262(1) modified (13.12.2006) by [The Luton Dunstable Translink Order 2006 (S.I. 2006/3118)](https://www.legislation.gov.uk/uksi/2006/3118), [art. 18(4)](https://www.legislation.gov.uk/uksi/2006/3118/article/18/4)
 
 [^c-9fc7e37a98d94b845d0cdc63b0094e12]: Modification: S. 262(1) modified (9.1.2014) by [The Ashton Vale to Temple Meads and Bristol City Centre Rapid Transit Order 2013 (S.I. 2013/3244)](https://www.legislation.gov.uk/uksi/2013/3244), [arts. 1](https://www.legislation.gov.uk/uksi/2013/3244/article/1), [19(2)](https://www.legislation.gov.uk/uksi/2013/3244/article/19/2) (with [arts. 57](https://www.legislation.gov.uk/uksi/2013/3244/article/57), [58](https://www.legislation.gov.uk/uksi/2013/3244/article/58), [Sch. 11 para. 19](https://www.legislation.gov.uk/uksi/2013/3244/schedule/11/paragraph/19))
+
+[^c-e0bd0d99d94ccd8a4238611a7ca26262]: Modification: [S. 262(1)](https://www.legislation.gov.uk/ukpga/1990/8/section/262/1) modified (26.11.2026) by [The Cambourne to Cambridge Order 2026 (S.I. 2026/1227)](https://www.legislation.gov.uk/uksi/2026/1227), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1227/article/1), [20(3)](https://www.legislation.gov.uk/uksi/2026/1227/article/20/3) (with [arts. 54](https://www.legislation.gov.uk/uksi/2026/1227/article/54), [60](https://www.legislation.gov.uk/uksi/2026/1227/article/60), [Sch. 12](https://www.legislation.gov.uk/uksi/2026/1227/schedule/12))
 
 [^c14028561]: Marginal citation: [1986 c. 31](https://www.legislation.gov.uk/ukpga/1986/31).
 

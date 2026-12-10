@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **TRIBUNALS AND INQUI
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Tribunals, Courts and Enforcement Act 2007](../uk-parliament/acts/public/2007/15-tribunals-courts-and-enforcement-act-2007/README.md) *(changes pending)* — 131 regulations on this topic made under it
+- [Tribunals, Courts and Enforcement Act 2007](../uk-parliament/acts/public/2007/15-tribunals-courts-and-enforcement-act-2007/README.md) *(changes pending)* — 130 regulations on this topic made under it
 - [Tribunals (Scotland) Act 2014](../scotland/acts/2014/10-tribunals-scotland-act-2014/README.md) *(changes pending)* — 82 regulations on this topic made under it
 - [Housing and Planning Act 1986](../uk-parliament/acts/public/1986/63-housing-and-planning-act-1986/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024](../scotland/acts/2024/1-united-nations-convention-on-the-rights-of-the-child-incorporation-scotland-act/README.md) *(changes pending)* — 4 regulations on this topic made under it
 
 ## Regulations
 
-354 in force.
+353 in force.
 
 **2026**
 
@@ -347,8 +347,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Administrative Justice and Tribunals Council (Listed Tribunals) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/436-the-administrative-justice-and-tribunals-council-listed-tribunals-scotland-order.md) *(as originally made)*
-- [The Administrative Justice and Tribunals Council (Listed Tribunals) (Wales) Order 2007](../wales/regulations/2007/2500-2999/2876-the-administrative-justice-and-tribunals-council-listed-tribunals-wales-order-20.md) *(as originally made)*
-- [The Administrative Justice and Tribunals Council (Listed Tribunals) Order 2007](../uk-parliament/regulations/2007/2500-2999/2951-the-administrative-justice-and-tribunals-council-listed-tribunals-order-2007.md) *(changes pending)*
+- [The Administrative Justice and Tribunals Council (Listed Tribunals) (Wales) Order 2007](../wales/regulations/2007/2500-2999/2876-the-administrative-justice-and-tribunals-council-listed-tribunals-wales-order-20.md) *(changes pending)*
 - [The Compulsory Purchase (Inquiries Procedure) Rules 2007](../uk-parliament/regulations/2007/3500-3999/3617-the-compulsory-purchase-inquiries-procedure-rules-2007.md) *(as originally made)*
 - [The Electricity Generating Stations and Overhead Lines (Inquiries Procedure) (England and Wales) Rules 2007](../uk-parliament/regulations/2007/0500-0999/841-the-electricity-generating-stations-and-overhead-lines-inquiries-procedure-engla.md) *(as originally made)*
 - [The Local Inquiries, Qualifying Inquiries and Qualifying Procedures (Standard Daily Amount) (Wales) Regulations 2007](../wales/regulations/2007/0500-0999/728-the-local-inquiries-qualifying-inquiries-and-qualifying-procedures-standard-dail.md) *(as originally made)*

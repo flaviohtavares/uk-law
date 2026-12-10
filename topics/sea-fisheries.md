@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Sea Fisheries (Amendment and Transitional Provision) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1142-the-sea-fisheries-amendment-and-transitional-provision-regulations-2026.md) *(as originally made)*
 - [The Sea Fisheries (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/105-the-sea-fisheries-amendment-regulations-2026.md) *(as originally made)*
 - [The Sea Fishing (Technical Measures) (Amendment) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/362-the-sea-fishing-technical-measures-amendment-scotland-regulations-2026.md) *(as originally made)*
-- [The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/207-the-shellfish-gathering-conservation-no-2-regulations-northern-ireland-2026.md) *(as originally made)*
+- [The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/207-the-shellfish-gathering-conservation-no-2-regulations-northern-ireland-2026.md) *(changes pending)*
 - [The Shellfish Gathering (Conservation) (Revocation) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/15-the-shellfish-gathering-conservation-revocation-regulations-northern-ireland-202.md)
 
 **2025**

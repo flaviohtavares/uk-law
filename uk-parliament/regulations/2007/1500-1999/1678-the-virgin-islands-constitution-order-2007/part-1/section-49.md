@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 49
 act: The Virgin Islands Constitution Order 2007
 section: '49'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/49
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 49
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 49. Proceedings in the Cabinet
+## 49. Proceedings in the Cabinet[^c-4670739567e99bc6a9ee3a9be0b64617]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Governor shall, so far as practicable, attend and preside at meetings of the Cabinet.
 
@@ -29,3 +33,7 @@ summary: ''
 (6) The Attorney General shall not be entitled to vote in the Cabinet.
 
 (7) Subject to subsection (3), the Cabinet shall not be disqualified for the transaction of business by reason of any vacancy in its membership (including any vacancy not filled when the Cabinet is first constituted or is reconstituted at any time), and the validity of the transaction of business in the Cabinet shall not be affected by reason only of the fact that some person who was not entitled to do so took part in the proceedings.
+
+## Annotations
+
+[^c-4670739567e99bc6a9ee3a9be0b64617]: Commencement: Art. 49 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

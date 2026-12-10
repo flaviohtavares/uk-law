@@ -3,15 +3,15 @@ title: The Secretary of State for Justice Order 2007
 id: uksi/2007/2128
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-08-22'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2128
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2128/pdfs/uksiem_20072128_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2128/pdfs/uksi_20072128_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2128/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2128/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Secretary of State for Justice Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2128
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 2128
 
@@ -48,20 +52,20 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in pursuance of sections 1 and 2 of the Ministers of the Crown Act 1975[^f00001], is pleased, by and with the advice of Her Privy Council, to order, and it is ordered, as follows:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-7e37f6b70645aa651772feca78fcadf5]
 
 (1) This Order may be cited as the Secretary of State for Justice Order 2007.
 
 (2) This Order comes into force on 22nd August 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-482163c73468cd18ad1edbaa80021dfa]
 
 In this Order—
 
 - (a) “instrument” includes, in particular, Royal Charters, Royal Warrants, Orders in Council, Letters Patent, judgments, decrees, orders, rules, regulations, schemes, bye-laws, awards, contracts and other agreements, memoranda and articles of association, certificates, deeds and other documents;
 - (b) a reference to the functions of a Minister under an enactment includes a reference to the functions of that Minister under an instrument having effect under that enactment.
 
-## 3. Incorporation of the Secretary of State for Justice
+## 3. Incorporation of the Secretary of State for Justice[^c-701f8d00e6d129b72b1472c1f6c9de3d]
 
 (1) The person who at the coming into force of this Order is the Secretary of State for Justice and any successor to that person is by that name a corporation sole.
 
@@ -90,7 +94,7 @@ was so made or issued is conclusive evidence of that fact.
 - (a) as if references to regulations and orders included references to any document, and
 - (b) as if the officers mentioned in column 2 of the Schedule included any officer authorised to act on behalf of the Secretary of State.
 
-## 4. Transfer of functions from Secretary of State etc.
+## 4. Transfer of functions from Secretary of State etc.[^c-db4fdbcf7d271ef913ef72f718a5a819]
 
 (1) The functions of the Secretary of State under the following enactments are transferred to the Lord Chancellor—
 
@@ -105,7 +109,7 @@ was so made or issued is conclusive evidence of that fact.
 
 (3) The function of the Secretary of State for the Home Department under paragraph 1 of Schedule 1 to the Church Commissioners Measure 1947[^f00007] is transferred to the Lord Chancellor.
 
-## 5. Transfer of functions from Lord Chancellor
+## 5. Transfer of functions from Lord Chancellor[^c-05f9a7454d2b63cc3257e5ac568a0ac5]
 
 (1) The function of the Lord Chancellor under section 167(1)(c) of the Criminal Justice Act 2003 is transferred to the Secretary of State.
 
@@ -114,7 +118,7 @@ was so made or issued is conclusive evidence of that fact.
 - (a) in the Domestic Violence, Crime and Victims Act 2004, sections 33, 48, 49, 53, 54 and 55;
 - (b) in Schedule 8 to that Act, paragraphs 1, 2, 8 and 9.
 
-## 6. Transfer of property etc. to Secretary of State for Justice
+## 6. Transfer of property etc. to Secretary of State for Justice[^c-67e9d2fe2aff418a01a076e9df7711bc]
 
 (1) There are transferred to the Secretary of State for Justice—
 
@@ -128,7 +132,7 @@ was so made or issued is conclusive evidence of that fact.
 
 (3) There are transferred to the Secretary of State for Justice all property, rights and liabilities to which the Secretary of State for Constitutional Affairs is entitled or subject at the coming into force of this Order.
 
-## 7. Supplementary
+## 7. Supplementary[^c-f6300d557b6ff49550a36fd8adef75ae]
 
 (1) This article applies to—
 
@@ -166,7 +170,7 @@ was so made or issued is conclusive evidence of that fact.
 
 (7) Any enactment or instrument passed or made before the coming into force of this Order has effect, so far as is necessary for the purposes of or in consequence of the transfer or entrusting to the transferee of anything to which this article applies, as if references to (and references which are to be read as references to) the transferor, or to the department or an officer of the transferor, were or included references to the transferee, or to the department or an officer of the transferee (as appropriate).
 
-## 8. Consequential amendments
+## 8. Consequential amendments[^c-6012d554dfd0fceb3742d2beb19054a6]
 
 The Schedule (consequential amendments) has effect.
 
@@ -180,11 +184,11 @@ Article 8
 
 ### PART 1 — ACTS AND MEASURES
 
-#### 1. Church Commissioners Measure [1947 (No. 2)](https://www.legislation.gov.uk/ukcm/1947/2)
+#### 1. Church Commissioners Measure [1947 (No. 2)](https://www.legislation.gov.uk/ukcm/1947/2)[^c-05fe15dd2670951eea5f0873adf6ca64]
 
 In paragraph 1(a) of Schedule 1 to the Church Commissioners Measure 1947[^f00009], for “Secretary of State for the Home Department” substitute “Lord Chancellor”.
 
-#### 2. Prison Act [1952 (c. 52)](https://www.legislation.gov.uk/ukpga/1952/52)
+#### 2. Prison Act [1952 (c. 52)](https://www.legislation.gov.uk/ukpga/1952/52)[^c-fcc454e749cb8c926df2a414e850777a]
 
 (1) Section 35 of the Prison Act 1952[^f00010] is amended as follows.
 
@@ -192,11 +196,11 @@ In paragraph 1(a) of Schedule 1 to the Church Commissioners Measure 1947[^f00009
 
 (3) Omit subsections (2) to (4).
 
-#### 3. Public Records Act [1958 (c. 51)](https://www.legislation.gov.uk/ukpga/1958/51)
+#### 3. Public Records Act [1958 (c. 51)](https://www.legislation.gov.uk/ukpga/1958/51)[^c-1badde5ba735c14aa3d1f652f8f94586]
 
 In Schedule 1 to the Public Records Act 1958, in Part 1 of the Table at the end of paragraph 3[^f00011], for “Department for Constitutional Affairs” substitute “Ministry of Justice”.
 
-#### 4. Parliamentary Commissioner Act [1967 (c. 13)](https://www.legislation.gov.uk/ukpga/1967/13)
+#### 4. Parliamentary Commissioner Act [1967 (c. 13)](https://www.legislation.gov.uk/ukpga/1967/13)[^c-992b7dd0ff006852b0116d1b1db9c19c]
 
 (1) The Parliamentary Commissioner Act 1967 is amended as follows.
 
@@ -213,15 +217,15 @@ In Schedule 1 to the Public Records Act 1958, in Part 1 of the Table at the end 
   >
   > The reference to the Ministry of Justice includes the Public Trustee.
 
-#### 5. Magistrates’ Courts Act [1980 (c. 43)](https://www.legislation.gov.uk/ukpga/1980/43)
+#### 5. Magistrates’ Courts Act [1980 (c. 43)](https://www.legislation.gov.uk/ukpga/1980/43)[^c-a90d346a33c4b9651a46e8d5f89794a8]
 
 In section 125A(3)(a) of the Magistrates’ Courts Act 1980[^f00014], omit “and the Secretary of State, acting jointly”.
 
-#### 6. Criminal Justice and Public Order Act [1994 (c. 33)](https://www.legislation.gov.uk/ukpga/1994/33)
+#### 6. Criminal Justice and Public Order Act [1994 (c. 33)](https://www.legislation.gov.uk/ukpga/1994/33)[^c-0e2a190883615efaeafb09ba1869abd6]
 
 In section 100(4) of the Criminal Justice and Public Order Act 1994, after “Secretary of State” (in both places) insert “for Justice”.
 
-#### 7. Regulation of Investigatory Powers Act [2000 (c. 23)](https://www.legislation.gov.uk/ukpga/2000/23)
+#### 7. Regulation of Investigatory Powers Act [2000 (c. 23)](https://www.legislation.gov.uk/ukpga/2000/23)[^c-8c1ec66d7fbbfb6b9e0f971c10da5f39]
 
 In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f00015], before paragraph 13A insert—
 
@@ -229,7 +233,7 @@ In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f000
 
 .
 
-#### 8. Courts Act [2003 (c. 39)](https://www.legislation.gov.uk/ukpga/2003/39)
+#### 8. Courts Act [2003 (c. 39)](https://www.legislation.gov.uk/ukpga/2003/39)[^c-b45d0075749950c98f7c3c0e88b2172b]
 
 (1) The Courts Act 2003 is amended as follows.
 
@@ -244,7 +248,7 @@ In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f000
 
 (5) In section 73(1)[^f00019], omit “with the concurrence of the Secretary of State and”.
 
-#### 9. Criminal Justice Act [2003 (c. 44)](https://www.legislation.gov.uk/ukpga/2003/44)
+#### 9. Criminal Justice Act [2003 (c. 44)](https://www.legislation.gov.uk/ukpga/2003/44)[^c-afe2d10725f33ce8aa56d3ad0d84c677]
 
 (1) The Criminal Justice Act 2003 is amended as follows.
 
@@ -266,7 +270,7 @@ In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f000
 - (a) in subsections (1) and (3), for “Ministers” substitute “Lord Chancellor”;
 - (b) in subsection (5), omit the definition of “the Ministers”.
 
-#### 10. Domestic Violence, Crime and Victims Act [2004 (c. 28)](https://www.legislation.gov.uk/ukpga/2004/28)
+#### 10. Domestic Violence, Crime and Victims Act [2004 (c. 28)](https://www.legislation.gov.uk/ukpga/2004/28)[^c-a9b3f4be532725a5c03780d8d5f26cba]
 
 (1) The Domestic Violence, Crime and Victims Act 2004 is amended as follows.
 
@@ -286,7 +290,7 @@ In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f000
 
   > **8A.** The Ministry of Justice.
 
-#### 11. Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4)
+#### 11. Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4)[^c-06a51b360a56de49290895dbca77830d]
 
 In Schedule 7 to the Constitutional Reform Act 2005[^f00023], under the entry for the Courts Act 2003, insert at the appropriate place—
 
@@ -296,11 +300,11 @@ In Schedule 7 to the Constitutional Reform Act 2005[^f00023], under the entry fo
 
 ### PART 2 — SUBORDINATE LEGISLATION
 
-#### 12. Courts-Martial Appeal Rules 1968 ([S.I. 1968/1071](https://www.legislation.gov.uk/uksi/1968/1071))
+#### 12. Courts-Martial Appeal Rules 1968 ([S.I. 1968/1071](https://www.legislation.gov.uk/uksi/1968/1071))[^c-82ba95030a89e15752edccfd36455741]
 
 In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home Department” substitute “Justice”.
 
-#### 13. Income Support (General) Regulations 1987 ([S.I. 1987/1967](https://www.legislation.gov.uk/uksi/1987/1967))
+#### 13. Income Support (General) Regulations 1987 ([S.I. 1987/1967](https://www.legislation.gov.uk/uksi/1987/1967))[^c-1206b96403b048d9e8aa1320395927ed]
 
 (1) The Income Support (General) Regulations 1987[^f00025] are amended as follows.
 
@@ -308,7 +312,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In Schedule 10, in paragraph 40[^f00027], for “the Home Department” substitute “Justice”.
 
-#### 14. Family Credit (General) Regulations 1987 ([S.I. 1987/1973](https://www.legislation.gov.uk/uksi/1987/1973))
+#### 14. Family Credit (General) Regulations 1987 ([S.I. 1987/1973](https://www.legislation.gov.uk/uksi/1987/1973))[^c-597b1f49bf61a77fb1ccfe5b3cd123eb]
 
 (1) The Family Credit (General) Regulations 1987[^f00028] are amended as follows.
 
@@ -316,7 +320,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In Schedule 3, in paragraph 42[^f00030], for “the Home Department” substitute “Justice”.
 
-#### 15. Disability Working Allowance (General) Regulations 1991 ([S.I. 1991/2887](https://www.legislation.gov.uk/uksi/1991/2887))
+#### 15. Disability Working Allowance (General) Regulations 1991 ([S.I. 1991/2887](https://www.legislation.gov.uk/uksi/1991/2887))[^c-4a000c7875540e8c96cadd253b70e93f]
 
 (1) The Disability Working Allowance (General) Regulations 1991[^f00031] are amended as follows.
 
@@ -324,7 +328,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In Schedule 4, in paragraph 41, for “the Home Department” substitute “Justice”.
 
-#### 16. Jobseeker’s Allowance Regulations 1996 ([S.I. 1996/207](https://www.legislation.gov.uk/uksi/1996/207))
+#### 16. Jobseeker’s Allowance Regulations 1996 ([S.I. 1996/207](https://www.legislation.gov.uk/uksi/1996/207))[^c-286775b0232aa0fb6fac8e23ae06f8df]
 
 (1) The Jobseeker’s Allowance Regulations 1996[^f00032] are amended as follows.
 
@@ -332,7 +336,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In Schedule 8, in paragraph 38, for “the Home Department” substitute “Justice”.
 
-#### 17. Housing Renewal Grants Regulations 1996 ([S.I. 1996/2890](https://www.legislation.gov.uk/uksi/1996/2890))
+#### 17. Housing Renewal Grants Regulations 1996 ([S.I. 1996/2890](https://www.legislation.gov.uk/uksi/1996/2890))[^c-b449e6d12c84176755165b05c1920a4e]
 
 (1) The Housing Renewal Grants Regulations 1996[^f00033] are amended as follows.
 
@@ -340,7 +344,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In Schedule 4, in paragraph 41, for “the Home Department” substitute “Justice”.
 
-#### 18. Regulation of Investigatory Powers (Designation of Public Authorities for the Purposes of Intrusive Surveillance) Order 2001 ([S.I. 2001/1126](https://www.legislation.gov.uk/uksi/2001/1126))
+#### 18. Regulation of Investigatory Powers (Designation of Public Authorities for the Purposes of Intrusive Surveillance) Order 2001 ([S.I. 2001/1126](https://www.legislation.gov.uk/uksi/2001/1126))[^c-d3d0592603ec1430196def2ac9328612]
 
 (1) The Regulation of Investigatory Powers (Designation of Public Authorities for the Purposes of Intrusive Surveillance) Order 2001 is amended as follows.
 
@@ -348,7 +352,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 
 (3) In article 3(1), for “Home Office” (in both places) substitute “Ministry of Justice”.
 
-#### 19. Regulation of Investigatory Powers (Directed Surveillance and Covert Human Intelligence Sources) Order 2003 ([S.I. 2003/3171](https://www.legislation.gov.uk/uksi/2003/3171))
+#### 19. Regulation of Investigatory Powers (Directed Surveillance and Covert Human Intelligence Sources) Order 2003 ([S.I. 2003/3171](https://www.legislation.gov.uk/uksi/2003/3171))[^c-486b3cba20222abaf6fe5e9cf9daba3c]
 
 (1) Part I of the Schedule to the Regulation of Investigatory Powers (Directed Surveillance and Covert Human Intelligence Sources) Order 2003[^f00034] is amended as follows.
 
@@ -360,7 +364,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 > | --- | --- | --- | --- |
 > | The Ministry of Justice | Operational manager responsible for security and operations in a directly managed prison | Duty Governor in a directly managed prison | (b)(d) |
 
-#### 20. Regulation of Investigatory Powers (Communications Data) Order 2003 ([S.I. 2003/3172](https://www.legislation.gov.uk/uksi/2003/3172))
+#### 20. Regulation of Investigatory Powers (Communications Data) Order 2003 ([S.I. 2003/3172](https://www.legislation.gov.uk/uksi/2003/3172))[^c-a17ce89e9f0737c719a4aa6380119288]
 
 (1) Part I of Schedule 2 to the Regulation of Investigatory Powers (Communications Data) Order 2003[^f00036] is amended as follows.
 
@@ -372,7 +376,7 @@ In rule 17(iv) of the Courts-Martial Appeal Rules 1968[^f00024], for “the Home
 > | --- | --- | --- | --- |
 > | The Ministry of Justice | Senior operational manager in a directly managed prison | — | (b)(d) |
 
-#### 21. Damages (Government and Health Service Bodies) Order 2005 ([S.I. 2005/474](https://www.legislation.gov.uk/uksi/2005/474))
+#### 21. Damages (Government and Health Service Bodies) Order 2005 ([S.I. 2005/474](https://www.legislation.gov.uk/uksi/2005/474))[^c-65975eef3798e4fe132159cfee6d853f]
 
 In Part 1 of the Schedule to the Damages (Government and Health Service Bodies) Order 2005—
 
@@ -383,7 +387,7 @@ In Part 1 of the Schedule to the Damages (Government and Health Service Bodies) 
 
   .
 
-#### 22. Disability Discrimination (Public Authorities) (Statutory Duties) Regulations 2005 ([S.I. 2005/2966](https://www.legislation.gov.uk/uksi/2005/2966))
+#### 22. Disability Discrimination (Public Authorities) (Statutory Duties) Regulations 2005 ([S.I. 2005/2966](https://www.legislation.gov.uk/uksi/2005/2966))[^c-331d36649c1d11a1ee15e3c6cca96a5f]
 
 (1) Schedule 2 to the Disability Discrimination (Public Authorities) (Statutory Duties) Regulations 2005[^f00038] is amended as follows.
 
@@ -395,7 +399,7 @@ In Part 1 of the Schedule to the Damages (Government and Health Service Bodies) 
 
 .
 
-#### 23. Housing Benefit Regulations 2006 ([S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213))
+#### 23. Housing Benefit Regulations 2006 ([S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213))[^c-ba74f1663297d67e24c82e90d0f39e50]
 
 (1) The Housing Benefit Regulations 2006[^f00039] are amended as follows.
 
@@ -403,7 +407,7 @@ In Part 1 of the Schedule to the Damages (Government and Health Service Bodies) 
 
 (3) In Schedule 6, in paragraph 42, for “the Home Office” substitute “Justice”.
 
-#### 24. Council Tax Benefit Regulations 2006 ([S.I. 2006/215](https://www.legislation.gov.uk/uksi/2006/215))
+#### 24. Council Tax Benefit Regulations 2006 ([S.I. 2006/215](https://www.legislation.gov.uk/uksi/2006/215))[^c-50f65a1e89f96e830edfdaf0d92dc560]
 
 (1) The Council Tax Benefit Regulations 2006[^f00040] are amended as follows.
 
@@ -437,7 +441,15 @@ Nothing in this Order alters the functions of the National Assembly for Wales, t
 
 [^f00001]: Footnote: [1975 c. 26](https://www.legislation.gov.uk/ukpga/1975/26); section 1 was amended by section 20 of the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4).
 
+[^c-7e37f6b70645aa651772feca78fcadf5]: Commencement: Art. 1 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-482163c73468cd18ad1edbaa80021dfa]: Commencement: Art. 2 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-701f8d00e6d129b72b1472c1f6c9de3d]: Commencement: Art. 3 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00002]: Footnote: [1868 c. 37](https://www.legislation.gov.uk/ukpga/1868/37).
+
+[^c-db4fdbcf7d271ef913ef72f718a5a819]: Commencement: Art. 4 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00003]: Footnote: [1980 c. 43](https://www.legislation.gov.uk/ukpga/1980/43).
 
@@ -449,21 +461,45 @@ Nothing in this Order alters the functions of the National Assembly for Wales, t
 
 [^f00007]: Footnote: [1947 No. 2](https://www.legislation.gov.uk/ukcm/1947/2).
 
+[^c-05f9a7454d2b63cc3257e5ac568a0ac5]: Commencement: Art. 5 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-67e9d2fe2aff418a01a076e9df7711bc]: Commencement: Art. 6 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00008]: Footnote: [1952 c. 52](https://www.legislation.gov.uk/ukpga/1952/52).
+
+[^c-f6300d557b6ff49550a36fd8adef75ae]: Commencement: Art. 7 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-6012d554dfd0fceb3742d2beb19054a6]: Commencement: Art. 8 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-05fe15dd2670951eea5f0873adf6ca64]: Commencement: Sch. para. 1 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00009]: Footnote: Paragraph 1 was substituted by the National Institutions Measure [1998 (No. 1)](https://www.legislation.gov.uk/ukcm/1998/1), Sched. 4, para. 8(a); paragraph 1(a) was subsequently amended by [S.I. 2006/1640](https://www.legislation.gov.uk/uksi/2006/1640), Sched. 1, para. 2; other amendments have been made to paragraph 1 which are not relevant to this Order.
 
+[^c-fcc454e749cb8c926df2a414e850777a]: Commencement: Sch. para. 2 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00010]: Footnote: Section 35 was substituted by [S.I. 1963/597](https://www.legislation.gov.uk/uksi/1963/597), Sched. 1.
 
+[^c-1badde5ba735c14aa3d1f652f8f94586]: Commencement: Sch. para. 3 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00011]: Footnote: An entry relating to the Lord Chancellor’s Department was inserted in Part 1 of the Table by the Legal Aid Act [1988 (c. 34)](https://www.legislation.gov.uk/ukpga/1988/34), Sched. 5, para. 1, and amended by the Access to Justice Act [1999 (c. 22)](https://www.legislation.gov.uk/ukpga/1999/22), Sched. 4, para. 1; the reference to the Department for Constitutional Affairs was substituted for the reference to the Lord Chancellor’s Department in that entry by [S.I. 2003/1887](https://www.legislation.gov.uk/uksi/2003/1887), Sched. 2, para. 1; other amendments have been made to Schedule 1 which are not relevant to this Order.
+
+[^c-992b7dd0ff006852b0116d1b1db9c19c]: Commencement: Sch. para. 4 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00012]: Footnote: Section 5(6) was inserted by section 110(1) of the Courts and Legal Services Act [1990 (c. 41)](https://www.legislation.gov.uk/ukpga/1990/41); and amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 17, para. 6(2); other amendments have been made to section 5 which are not relevant to this Order.
 
 [^f00013]: Footnote: Schedule 2 was substituted by [S.I. 2005/3430](https://www.legislation.gov.uk/uksi/2005/3430), Sched.; the note relating to the Department for Constitutional Affairs was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 17, para. 6(3); other amendments have been made to Schedule 2 which are not relevant to this Order.
 
+[^c-a90d346a33c4b9651a46e8d5f89794a8]: Commencement: Sch. para. 5 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00014]: Footnote: Section 125A was inserted by section 92 of the Access to Justice Act [1999 (c. 22)](https://www.legislation.gov.uk/ukpga/1999/22); an amendment has been made to section 125A which is not relevant to this Order.
 
+[^c-0e2a190883615efaeafb09ba1869abd6]: Commencement: Sch. para. 6 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-8c1ec66d7fbbfb6b9e0f971c10da5f39]: Commencement: Sch. para. 7 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00015]: Footnote: Paragraph 13A was inserted by [S.I. 2003/3171](https://www.legislation.gov.uk/uksi/2003/3171), art. 2(3); other amendments have been made to Part 1 of Schedule 1 which are not relevant to this Order.
+
+[^c-b45d0075749950c98f7c3c0e88b2172b]: Commencement: Sch. para. 8 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00016]: Footnote: Section 70 was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 4, para. 333; other amendments have been made to section 70 which are not relevant to this Order.
 
@@ -473,15 +509,25 @@ Nothing in this Order alters the functions of the National Assembly for Wales, t
 
 [^f00019]: Footnote: Section 73 was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 4, para. 337.
 
+[^c-afe2d10725f33ce8aa56d3ad0d84c677]: Commencement: Sch. para. 9 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00020]: Footnote: Section 167 was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 4, para. 357.
 
 [^f00021]: Footnote: Section 168 was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 4, para. 358.
 
+[^c-a9b3f4be532725a5c03780d8d5f26cba]: Commencement: Sch. para. 10 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00022]: Footnote: Amendments have been made to Schedule 9 which are not relevant to this Order.
+
+[^c-06a51b360a56de49290895dbca77830d]: Commencement: Sch. para. 11 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00023]: Footnote: Amendments have been made to Schedule 7 which are not relevant to this Order.
 
+[^c-82ba95030a89e15752edccfd36455741]: Commencement: Sch. para. 12 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00024]: Footnote: Amendments have been made to [S.I. 1968/1071](https://www.legislation.gov.uk/uksi/1968/1071) which are not relevant to this Order.
+
+[^c-1206b96403b048d9e8aa1320395927ed]: Commencement: Sch. para. 13 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00025]: Footnote: Amendments have been made to [S.I. 1987/1967](https://www.legislation.gov.uk/uksi/1987/1967) which (apart from the amendments referred to in footnotes below) are not relevant to this Order.
 
@@ -489,28 +535,50 @@ Nothing in this Order alters the functions of the National Assembly for Wales, t
 
 [^f00027]: Footnote: Paragraph 40 of Schedule 10 was inserted by [S.I. 1990/1776](https://www.legislation.gov.uk/uksi/1990/1776), reg. 11(d).
 
+[^c-597b1f49bf61a77fb1ccfe5b3cd123eb]: Commencement: Sch. para. 14 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00028]: Footnote: Amendments have been made to [S.I. 1987/1973](https://www.legislation.gov.uk/uksi/1987/1973) which (apart from the amendments referred to in footnotes below) are not relevant to this Order.
 
 [^f00029]: Footnote: Paragraph 46 of Schedule 2 was inserted by [S.I. 1990/1774](https://www.legislation.gov.uk/uksi/1990/1774), reg. 4.
 
 [^f00030]: Footnote: Paragraph 42 of Schedule 3 was inserted by [S.I. 1990/1774](https://www.legislation.gov.uk/uksi/1990/1774), reg. 5(c).
 
+[^c-4a000c7875540e8c96cadd253b70e93f]: Commencement: Sch. para. 15 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00031]: Footnote: Amendments have been made to [S.I. 1991/2887](https://www.legislation.gov.uk/uksi/1991/2887) which are not relevant to this Order.
+
+[^c-286775b0232aa0fb6fac8e23ae06f8df]: Commencement: Sch. para. 16 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00032]: Footnote: Amendments have been made to [S.I. 1996/207](https://www.legislation.gov.uk/uksi/1996/207) which are not relevant to this Order.
 
+[^c-b449e6d12c84176755165b05c1920a4e]: Commencement: Sch. para. 17 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00033]: Footnote: Amendments have been made to [S.I. 1996/2890](https://www.legislation.gov.uk/uksi/1996/2890) which are not relevant to this Order.
+
+[^c-d3d0592603ec1430196def2ac9328612]: Commencement: Sch. para. 18 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-486b3cba20222abaf6fe5e9cf9daba3c]: Commencement: Sch. para. 19 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00034]: Footnote: Amendments have been made to [S.I. 2003/3171](https://www.legislation.gov.uk/uksi/2003/3171) which (apart from the amendment referred to in the footnote below) are not relevant to this Order.
 
 [^f00035]: Footnote: The entry for the Home Office was amended by [S.I. 2006/1874](https://www.legislation.gov.uk/uksi/2006/1874), Sched., para. 3.
 
+[^c-a17ce89e9f0737c719a4aa6380119288]: Commencement: Sch. para. 20 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00036]: Footnote: Amendments have been made to [S.I. 2003/3172](https://www.legislation.gov.uk/uksi/2003/3172) which (apart from the amendment referred to in the footnote below) are not relevant to this Order.
 
 [^f00037]: Footnote: The entry for the Home Office was inserted by [S.I. 2006/1878](https://www.legislation.gov.uk/uksi/2006/1878), art. 7.
 
+[^c-65975eef3798e4fe132159cfee6d853f]: Commencement: Sch. para. 21 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-331d36649c1d11a1ee15e3c6cca96a5f]: Commencement: Sch. para. 22 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00038]: Footnote: Amendments have been made to [S.I. 2005/2966](https://www.legislation.gov.uk/uksi/2005/2966) which are not relevant to this Order.
 
+[^c-ba74f1663297d67e24c82e90d0f39e50]: Commencement: Sch. para. 23 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
 [^f00039]: Footnote: Amendments have been made to [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213) which are not relevant to this Order.
+
+[^c-50f65a1e89f96e830edfdaf0d92dc560]: Commencement: Sch. para. 24 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
 
 [^f00040]: Footnote: Amendments have been made to [S.I. 2006/215](https://www.legislation.gov.uk/uksi/2006/215) which are not relevant to this Order.

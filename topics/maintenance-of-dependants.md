@@ -24,7 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Reciprocal Enforcement of Maintenance Orders (United States of America) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/354-the-reciprocal-enforcement-of-maintenance-orders-united-states-of-america-scotla.md) *(as originally made)*
 - [The Reciprocal Enforcement of Maintenance Orders (United States of America) Order 2007](../uk-parliament/regulations/2007/2000-2499/2005-the-reciprocal-enforcement-of-maintenance-orders-united-states-of-america-order.md) *(as originally made)*
 - [The Recovery of Maintenance (United States of America) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/355-the-recovery-of-maintenance-united-states-of-america-scotland-order-2007.md) *(as originally made)*
-- [The Recovery of Maintenance (United States of America) Order 2007](../uk-parliament/regulations/2007/2000-2499/2006-the-recovery-of-maintenance-united-states-of-america-order-2007.md) *(as originally made)*
+- [The Recovery of Maintenance (United States of America) Order 2007](../uk-parliament/regulations/2007/2000-2499/2006-the-recovery-of-maintenance-united-states-of-america-order-2007.md) *(changes pending)*
 
 **2002**
 

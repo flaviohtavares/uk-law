@@ -3,15 +3,15 @@ title: Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004
 id: nisr/2004/63
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2004-02-24'
-text_date: '2016-08-01'
+text_date: '2026-11-30'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2004/63
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2004/63/pdfs/nisr_20040063_en.pdf
 - http://www.legislation.gov.uk/nisr/2004/63/data.pdf
-pending_changes: 10
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2016-08-01. See https://www.legislation.gov.uk/changes/affected/nisr/2004/63
+> Text as at 2026-11-30.
 >
 > Extent: Northern Ireland.
 
@@ -112,8 +112,12 @@ These Regulations may be cited as the Gas Safety (Installation and Use) Regulati
 - (b) a mine within the meaning of section 156(1) of the Mines Act (Northern Ireland) 1969[^f00009], or a quarry within the meaning of regulation 3 of the Quarries Regulations (Northern Ireland) 2006[^c-1ff21c821189f21c99ddd1e99c372d19] [^f00010] or any place deemed to form part of a mine or quarry for the purposes of that Act or those Regulations respectively;
 - (c) agricultural premises, being agricultural land, including land being or forming part of a market garden, and any building thereon which is used in connection with agricultural operations;
 - (d) temporary installations used in connection with any construction work within the meaning assigned to that phrase by regulation 2(1) of the Construction (Design and Management) Regulations (Northern Ireland) 2016[^c-6812409568491e30b9452f84ac64ee5e] ;
-- (e) premises used for the testing of gas fittings; or
-- (f) premises used for the treatment of sewage,
+- (e) premises used for the testing of gas fittings; [^c-35a576cd3275b29cf8d8cbf07e196903]...
+- (f) premises used for the treatment of sewage ; or[^c-21aca6c16069685e5171a2f29c43b907]
+- (g)[^c-d1b241a957f4aa4e86be1967fd59c013] installations downstream of an isolation valve which—
+  - (i) form a system exclusively used for the compression of gas;
+  - (ii) are primarily used to supply compressed gas to vehicles; and
+  - (iii) incorporate at least one gas compressor which has an electronic motor input power rating exceeding 5 kilowatts,
 
 but they shall apply in relation to such premises or part thereof used for domestic or residential purposes or as sleeping accommodation.
 
@@ -461,7 +465,8 @@ In this Part –
 
 - (a) the effectiveness of any flue;
 - (b) the supply of combustion air;
-- (c) its operating pressure or heat input or, where necessary, both;
+- (c) subject to sub-paragraph (ca),[^c-536de2be9e37fba246bfa86c4327496e] its operating pressure or heat input or, where necessary, both;
+- (ca)[^c-2e0da8b833d489f1c6d9029fc6a0dbc0] if it is not reasonably practicable to examine its operating pressure or heat input (or, where necessary, both), its combustion performance;
 - (d) its operation so as to ensure its safe functioning,
 
 and forthwith take all reasonable practicable steps to notify any defect to the responsible person and, where different, the owner of the premises in which the appliance is situated or, where neither is reasonably practicable, in the case of an appliance supplied with liquefied petroleum gas, the supplier of gas to the appliance, or, in any other case, the transporter.
@@ -596,14 +601,14 @@ so as to prevent the risk of injury to any person in lawful occupation of releva
 
 (3) Without prejudice to the generality of paragraph (2), a landlord shall –
 
-- (a) ensure that each appliance and flue to which that duty extends is checked for safety within twelve months of being installed and at intervals of not more than twelve months since it was last checked for safety (whether such check was made pursuant to these Regulations or not);
-- (b) in the case of a lease commencing after the coming into operation of these Regulations, ensure that each appliance and flue to which the duty extends has been checked for safety within a period of twelve months before the lease commences or has been or is so checked within twelve months after the appliance or flue has been installed, whichever is later; and
-- (c) ensure that a record in respect of any appliance or flue so checked is made and retained for a period of two years from the date of that check, which record shall include the following information –
+- (a) ensure that each appliance and flue to which that duty extends is checked for safety within twelve months of being installed and at intervals of not more than twelve months since it was last checked for safety (whether such check was made pursuant to these Regulations or not ; and see regulation 36A[^c-c88e91ed7012b74933754b27ce728408]);
+- (b) in the case of a lease commencing after the coming into operation of these Regulations, ensure that each appliance and flue to which the duty extends has been checked for safety within a period of twelve months before the lease commences or has been or is so checked within twelve months after the appliance or flue has been installed, whichever is later (and see regulation 36A)[^c-4a31f609391d85c3aa25223bd89f5e8d]; and
+- (c) ensure that a record in respect of any appliance or flue so checked is made and retained until there have been two further checks of the appliance or flue under this paragraph or, in respect of an appliance or flue that is removed from the premises, for a period of two years from the date of the last check of that appliance or flue[^c-8866b7bdc99ab9395c7f7711b31dcfc5], which record shall include the following information –
   - (i) the date on which the appliance or flue was checked;
   - (ii) the address of the premises at which the appliance or flue is installed;
   - (iii) the name and address of the landlord of the premises (or, where appropriate, his agent) at which the appliance or flue is installed;
   - (iv) a description of and the location of each appliance or flue checked;
-  - (v) any defect identified;
+  - (v) any safety[^c-7e75df8db3353e3db6076b376df009ae] defect identified;
   - (vi) any remedial action taken;
   - (vii) confirmation that the check undertaken complies with the requirements of paragraph (9);
   - (viii) the name and signature of the individual carrying out the check; and
@@ -629,6 +634,19 @@ so as to prevent the risk of injury to any person in lawful occupation of releva
 (11) Every landlord shall ensure that in any room occupied or to be occupied as sleeping accommodation by a tenant in relevant premises there is not fitted a relevant gas fitting of a type the installation of which would contravene regulation 30(2) or (3).
 
 (12) Paragraph (11) shall not apply in relation to a room which since before the coming into operation of these Regulations has been occupied or intended to be occupied as sleeping accommodation.
+
+### 36A. Determination of date when next safety check due under regulation 36(3)[^c-75f71074ef7817435efef03fe5f4eb40]
+
+(1) Where a safety check of an appliance or a flue made in accordance with regulation 36(3)(a) or (b) is or was completed within the period of two months ending with the deadline date, that check is to be treated for the purposes of regulation 36(3)(a) and (b) as having been made on the deadline date.
+
+(2) Subject to paragraph (3), the landlord may ensure that an appliance or flue is checked for safety within the two month period beginning with the deadline date, instead of checking it within the twelve month period ending with that date.
+
+(3) The discretion conferred by paragraph (2) may be exercised—
+
+- (a) only once in relation to each appliance or flue in the relevant premises; and
+- (b) only in order to align the deadline date in relation to the next safety check of that appliance or flue with the deadline date in relation to the next safety check of any other appliance or flue in the same relevant premises.
+
+(4) In this regulation “**the deadline date**”, in relation to a safety check for an appliance or flue, means the last day of the twelve month period within which the check is or was required to be made under regulation 36(3)(a) or (b).
 
 ## PART VII — MISCELLANEOUS
 
@@ -764,6 +782,12 @@ Department of Enterprise, Trade and Investment
 
 [^c-6812409568491e30b9452f84ac64ee5e]: Textual amendment: Words in [reg. 2(4)(d)](https://www.legislation.gov.uk/nisr/2004/63/regulation/2/4/d) substituted (1.8.2016) by [The Construction (Design and Management) Regulations (Northern Ireland) 2016 (S.R. 2016/146)](https://www.legislation.gov.uk/nisr/2016/146), [reg. 1](https://www.legislation.gov.uk/nisr/2016/146/regulation/1), [Sch. 6](https://www.legislation.gov.uk/nisr/2016/146/schedule/6)
 
+[^c-35a576cd3275b29cf8d8cbf07e196903]: Textual amendment: Word in [reg. 2(4)(e)](https://www.legislation.gov.uk/nisr/2004/63/regulation/2/4/e) omitted (30.11.2026) by virtue of [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(2)(a)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/2/a)
+
+[^c-21aca6c16069685e5171a2f29c43b907]: Textual amendment: [Reg. 2(4)(f)](https://www.legislation.gov.uk/nisr/2004/63/regulation/2/4/f): word substituted for comma (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(2)(b)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/2/b)
+
+[^c-d1b241a957f4aa4e86be1967fd59c013]: Textual amendment: [Reg. 2(4)(g)](https://www.legislation.gov.uk/nisr/2004/63/regulation/2/4/g) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(2)(c)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/2/c)
+
 [^c-08f7524c42fc021ae82694340a3fb286]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/2004/63/regulation/3) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
 
 [^c-c87f8d0842437c615815bff2acbeb806]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/2004/63/regulation/4) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
@@ -812,6 +836,10 @@ Department of Enterprise, Trade and Investment
 
 [^c-54cb44fa84dd81f5bccc39804d2f3373]: Commencement: [Reg. 26](https://www.legislation.gov.uk/nisr/2004/63/regulation/26) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
 
+[^c-536de2be9e37fba246bfa86c4327496e]: Textual amendment: Words in [reg. 26(9)(c)](https://www.legislation.gov.uk/nisr/2004/63/regulation/26/9/c) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(3)(a)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/3/a)
+
+[^c-2e0da8b833d489f1c6d9029fc6a0dbc0]: Textual amendment: [Reg. 26(9)(ca)](https://www.legislation.gov.uk/nisr/2004/63/regulation/26/9/ca) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(3)(b)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/3/b)
+
 [^c-7bda7b065e270ce829263a575cebc271]: Commencement: [Reg. 27](https://www.legislation.gov.uk/nisr/2004/63/regulation/27) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
 
 [^c-b70df7f0e8752f9615d5f617c5423ff6]: Commencement: [Reg. 28](https://www.legislation.gov.uk/nisr/2004/63/regulation/28) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
@@ -833,6 +861,16 @@ Department of Enterprise, Trade and Investment
 [^c-56c13a717809a828f8dc32b116917b56]: Commencement: [Reg. 36](https://www.legislation.gov.uk/nisr/2004/63/regulation/36) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
 
 [^f00012]: Footnote: [S.I. 1978/1050 (N.I. 20)](https://www.legislation.gov.uk/nisi/1978/1050) to which there are amendments not relevant to these Regulations
+
+[^c-c88e91ed7012b74933754b27ce728408]: Textual amendment: Words in [reg. 36(3)(a)](https://www.legislation.gov.uk/nisr/2004/63/regulation/36/3/a) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(4)(a)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/4/a)
+
+[^c-4a31f609391d85c3aa25223bd89f5e8d]: Textual amendment: Words in [reg. 36(3)(b)](https://www.legislation.gov.uk/nisr/2004/63/regulation/36/3/b) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(4)(b)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/4/b)
+
+[^c-8866b7bdc99ab9395c7f7711b31dcfc5]: Textual amendment: Words in [reg. 36(3)(c)](https://www.legislation.gov.uk/nisr/2004/63/regulation/36/3/c) substituted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(4)(c)(i)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/4/c/i)
+
+[^c-7e75df8db3353e3db6076b376df009ae]: Textual amendment: Word in [reg. 36(3)(c)(v)](https://www.legislation.gov.uk/nisr/2004/63/regulation/36/3/c/v) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(4)(c)(ii)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/4/c/ii)
+
+[^c-75f71074ef7817435efef03fe5f4eb40]: Textual amendment: [Reg. 36A](https://www.legislation.gov.uk/nisr/2004/63/regulation/36A) inserted (30.11.2026) by [The Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026 (S.R. 2026/178)](https://www.legislation.gov.uk/nisr/2026/178), [regs. 1](https://www.legislation.gov.uk/nisr/2026/178/regulation/1), [2(5)](https://www.legislation.gov.uk/nisr/2026/178/regulation/2/5)
 
 [^c-de31f1e715a05dbed9ea117e93b7dcf1]: Commencement: [Reg. 37](https://www.legislation.gov.uk/nisr/2004/63/regulation/37) in operation at 29.3.2004, see [reg. 1](https://www.legislation.gov.uk/nisr/2004/63/regulation/1)
 

@@ -3,15 +3,15 @@ title: The Plant Health Fees (Scotland) Amendment Regulations 2007
 id: ssi/2007/314
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: as-enacted
 made_date: '2007-06-05'
-text_date: '2007-07-01'
-extent: S
+text_date: null
+extent: null
 source_url: https://www.legislation.gov.uk/ssi/2007/314
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/314/pdfs/ssien_20070314_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/314/pdfs/ssi_20070314_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/314/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/314/made/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,11 +20,7 @@ summary: ''
 
 # The Plant Health Fees (Scotland) Amendment Regulations 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-07-01. See https://www.legislation.gov.uk/changes/affected/ssi/2007/314
->
-> Extent: Scotland.
-
-*Extent: S*
+> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
 
 2007 No. 314
 
@@ -46,15 +42,15 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by section 2(2) of the European Communities Act 1972[^f00001] and all other powers enabling them to do so.
 
-## 1. Citation and commencement[^c-82b302e2cf8a9968ea70d72078c46623]
+## 1. Citation and commencement
 
 These Regulations may be cited as the Plant Health Fees (Scotland) Amendment Regulations 2007 and shall come into force on 1st July 2007.
 
-## 2. Amendment to the Plant Health Fees (Scotland) Regulations 1996[^c-bf76f4940843a9ccdc12280078015a8d]
+## 2. Amendment to the Plant Health Fees (Scotland) Regulations 1996
 
 The Plant Health Fees (Scotland) Regulations 1996[^f00002] are amended in accordance with regulation 3.
 
-## 3. Amendment of regulation 2[^c-0fda44121cd7cb6dc036a6e532e86205]
+## 3. Amendment of regulation 2
 
 In regulation 2(1) (interpretation)–
 
@@ -76,7 +72,7 @@ In regulation 2(1) (interpretation)–
 
   .
 
-RICHARD LOCHHEAD
+RICHARD LOCKHEAD
 
 A member of the Scottish Executive
 
@@ -100,13 +96,7 @@ No regulatory impact assessment has been carried out in respect of these Regulat
 
 [^f00001]: Footnote: [1972 c. 68](https://www.legislation.gov.uk/ukpga/1972/68). Section 2(2) was amended by the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46), Schedule 8, paragraph 15(3). The functions conferred upon the Minister of the Crown under section 2(2) of the European Communities Act 1972, in so far as within devolved competence, were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act 1998.
 
-[^c-82b302e2cf8a9968ea70d72078c46623]: Commencement: Reg. 1 in force at 1.7.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/314/regulation/1)
-
-[^c-bf76f4940843a9ccdc12280078015a8d]: Commencement: Reg. 2 in force at 1.7.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/314/regulation/1)
-
 [^f00002]: Footnote: S.I. [1996/1784 (S148)](https://www.legislation.gov.uk/uksi/1996/1784) as amended by [S.S.I. 2004/249](https://www.legislation.gov.uk/ssi/2004/249) and [S.S.I. 2005/555](https://www.legislation.gov.uk/ssi/2005/555).
-
-[^c-0fda44121cd7cb6dc036a6e532e86205]: Commencement: Reg. 3 in force at 1.7.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/314/regulation/1)
 
 [^f00003]: Footnote: [S.S.I. 2004/488](https://www.legislation.gov.uk/ssi/2004/488).
 

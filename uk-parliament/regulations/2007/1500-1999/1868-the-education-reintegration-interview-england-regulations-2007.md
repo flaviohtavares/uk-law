@@ -3,16 +3,16 @@ title: The Education (Reintegration Interview) (England) Regulations 2007
 id: uksi/2007/1868
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-27'
-text_date: null
-extent: null
+text_date: '2007-06-27'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1868
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1868/pdfs/uksiem_20071868_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1868/pdfs/uksi_20071868_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1868/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1868/data.pdf
+pending_changes: 6
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Reintegration Interview) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (6).** Text as at 2007-06-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1868
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1868
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State for Education and Skills, in exercise of the powers conferred by sections 102 and 181 of the Education and Inspections Act 2006[^f00001] makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-1a0d9e25a3e0aed66492a1e6ab21a538]
 
 (1) These Regulations may be cited as the Education (Reintegration Interview) (England) Regulations 2007 and come into force on 1st September 2007.
 
@@ -50,7 +56,7 @@ The Secretary of State for Education and Skills, in exercise of the powers confe
 
 (3) These Regulations only apply to a temporary exclusion imposed on or after 1st September 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-e70ab242df72d134f3ec7fb3bbd690f5]
 
 (1) In these Regulations—
 
@@ -62,7 +68,7 @@ The Secretary of State for Education and Skills, in exercise of the powers confe
 - (a) where a pupil is excluded during the course of a school day but before the beginning of any afternoon session on that day, that day is to be treated for these purposes as the first day to which the exclusion relates,
 - (b) a school which provides both primary and secondary education is regarded as a primary school if the temporarily excluded pupil receives primary education and otherwise as a secondary school.
 
-## 3. Duty to request a reintegration interview
+## 3. Duty to request a reintegration interview[^c-d1ea4dac7de3e24dc3ba75c3524209a9]
 
 (1) The head teacher of a relevant school must request a parent of a temporarily excluded pupil, being an individual who resides with the pupil, to attend a reintegration interview in the cases prescribed by paragraph (2).
 
@@ -76,7 +82,7 @@ The Secretary of State for Education and Skills, in exercise of the powers confe
 - (a) the first day to which the exclusion relates falls within the last ten school days of the last term in any school year, or
 - (b) the head teacher expects the pupil to cease to attend the school within the period described in regulation 4(2) for a reason unconnected with his behaviour.
 
-## 4. Form of request and timing of interview
+## 4. Form of request and timing of interview[^c-7f5b403640f5494c68e59fdb0cfa8c5e]
 
 (1) Where the duty in regulation 3 applies the head teacher must give notice in writing to the parent of the following matters—
 
@@ -95,7 +101,7 @@ The Secretary of State for Education and Skills, in exercise of the powers confe
 
 (5) The notice must be given no later than six school days before the date of the reintegration interview.
 
-## 5. Combination of notices
+## 5. Combination of notices[^c-ba466f72c4ca713734047fff9a5b7ed2]
 
 A notice relating to a reintegration interview given pursuant to regulation 4 may be combined with a notice given to the parent—
 
@@ -130,6 +136,16 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40). For the meaning of “prescribed” and “regulations”, *see* section 102(4).
 
+[^c-1a0d9e25a3e0aed66492a1e6ab21a538]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1868/regulation/1/1)
+
 [^f00002]: Footnote: Section 111 defines a “relevant school” as a maintained school, an Academy, a city technology college or a city college for the technology of the arts. “Maintained school” is defined in the same section.
 
+[^c-e70ab242df72d134f3ec7fb3bbd690f5]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1868/regulation/1/1)
+
+[^c-d1ea4dac7de3e24dc3ba75c3524209a9]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1868/regulation/1/1)
+
+[^c-7f5b403640f5494c68e59fdb0cfa8c5e]: Commencement: Reg. 4 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1868/regulation/1/1)
+
 [^f00003]: Footnote: [2003 c 38](https://www.legislation.gov.uk/ukpga/2003/38); as amended by section 99 of [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
+
+[^c-ba466f72c4ca713734047fff9a5b7ed2]: Commencement: Reg. 5 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1868/regulation/1/1)

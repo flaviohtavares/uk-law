@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 34ZA
 act: Environmental Protection Act 1990
 section: 34ZA
 status: revised-with-pending-changes
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/34ZA
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Environmental Protection Act 1990, section 34ZA
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales.
 

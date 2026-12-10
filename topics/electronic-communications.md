@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **ELECTRONIC COMMUNIC
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 114 regulations on this topic made under it
+- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 117 regulations on this topic made under it
 - [Communications Act 2003](../uk-parliament/acts/public/2003/21-communications-act-2003/README.md) *(changes pending)* — 109 regulations on this topic made under it
 - [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Office of Communications Act 2002](../uk-parliament/acts/public/2002/11-office-of-communications-act-2002.md) — 9 regulations on this topic made under it
@@ -15,7 +15,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-354 in force.
+357 in force.
 
 **2026**
 
@@ -43,6 +43,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Exemption) (Amendment) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1133-the-wireless-telegraphy-exemption-amendment-no-3-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy (Exemption) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/203-the-wireless-telegraphy-exemption-amendment-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy (Licence Award) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1256-the-wireless-telegraphy-licence-award-regulations-2026.md) *(as originally made)*
+- [The Wireless Telegraphy (Limitation of Number of Licences) Order 2026](../uk-parliament/regulations/2026/1000-1499/1277-the-wireless-telegraphy-limitation-of-number-of-licences-order-2026.md) *(as originally made)*
+- [The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1283-the-wireless-telegraphy-mobile-spectrum-trading-amendment-regulations-2026.md) *(as originally made)*
+- [The Wireless Telegraphy (Register) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1284-the-wireless-telegraphy-register-amendment-regulations-2026.md) *(as originally made)*
 - [The Wireless Telegraphy Act 2006 (Directions to OFCOM) (Revocation) Order 2026](../uk-parliament/regulations/2026/0500-0999/838-the-wireless-telegraphy-act-2006-directions-to-ofcom-revocation-order-2026.md) *(as originally made)*
 
 **2025**
@@ -331,7 +334,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Communications (Television Licensing) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/718-the-communications-television-licensing-amendment-regulations-2007.md) *(as originally made)*
 - [The Digital Switchover (Disclosure of Information) (Isle of Man) Order 2007](../uk-parliament/regulations/2007/3000-3499/3472-the-digital-switchover-disclosure-of-information-isle-of-man-order-2007.md) *(as originally made)*
-- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md) *(as originally made)*
+- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md) *(changes pending)*
 - [The Electronic Commerce Directive (Terrorism Act 2006) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1550-the-electronic-commerce-directive-terrorism-act-2006-regulations-2007.md)
 - [The Wireless Telegraphy (Isle of Man) Order 2007](../uk-parliament/regulations/2007/0000-0499/278-the-wireless-telegraphy-isle-of-man-order-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Licence Award) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/847-the-wireless-telegraphy-licence-award-amendment-regulations-2007.md) *(as originally made)*

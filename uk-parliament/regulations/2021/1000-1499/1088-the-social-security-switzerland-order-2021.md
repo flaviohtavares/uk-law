@@ -116,15 +116,15 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00002]: Footnote: 2021 CP 530.
 
-[^c-efa233dd33cbabafba6eabe8f0c96355]: Commencement: Art. 1 coming into force in accordance with [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
+[^c-efa233dd33cbabafba6eabe8f0c96355]: Commencement: Art. 1 in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
 
 [^f00003]: Footnote: The date from which the Convention is provisionally applied will be published on the relevant page on GOV.UK which can be found at: https://www.gov.uk/
 
 [^f00004]: Footnote: The date on which the Convention enters into force will be published on the relevant page on UK Treaties Online which can be found at: https://www.gov.uk/guidance/uk-treaties
 
-[^c-6525c715b3770f3ff14cf7f9cd3ce4d1]: Commencement: Art. 2 coming into force in accordance with [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
+[^c-6525c715b3770f3ff14cf7f9cd3ce4d1]: Commencement: Art. 2 in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
 
-[^c-0c3d12e2be48df96e3134e09cc47a532]: Modification: [Art. 2(1)](https://www.legislation.gov.uk/uksi/2021/1088/article/2/1)[(2)](https://www.legislation.gov.uk/uksi/2021/1088/article/2/2) applied (coming into force in accordance with art. 1 of the amending S.S.I.) by [The Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021 (S.S.I. 2021/345)](https://www.legislation.gov.uk/ssi/2021/345), [art. 2](https://www.legislation.gov.uk/ssi/2021/345/article/2)
+[^c-0c3d12e2be48df96e3134e09cc47a532]: Modification: [Art. 2(1)(2)](https://www.legislation.gov.uk/uksi/2021/1088/article/2/1/2) applied (1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023)) by [The Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021 (S.S.I. 2021/345)](https://www.legislation.gov.uk/ssi/2021/345), [arts. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1), [2](https://www.legislation.gov.uk/ssi/2021/345/article/2)
 
 [^f00005]: Footnote: No modifications are made in respect of community charge benefits, payments out of the social fund, Christmas bonus, statutory sick pay, or statutory maternity pay because section 179(4)(b)(i)-(v) of the Social Security Administration Act 1992 excludes these benefits from the scope of the power to modify.
 
@@ -154,10 +154,10 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00017]: Footnote: [S.I. 1999/671](https://www.legislation.gov.uk/uksi/1999/671).
 
-[^c-38286bebfa0024b07b4c89f182badb4f]: Commencement: Art. 3 coming into force in accordance with [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
+[^c-38286bebfa0024b07b4c89f182badb4f]: Commencement: Art. 3 in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
 
-[^c-190a81444fda991ca1ade9a5c6aaed38]: Modification: [Art. 3](https://www.legislation.gov.uk/uksi/2021/1088/article/3) applied (coming into force in accordance with art. 1 of the amending S.S.I.) by [The Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021 (S.S.I. 2021/345)](https://www.legislation.gov.uk/ssi/2021/345), [art. 3](https://www.legislation.gov.uk/ssi/2021/345/article/3)
+[^c-190a81444fda991ca1ade9a5c6aaed38]: Modification: [Art. 3](https://www.legislation.gov.uk/uksi/2021/1088/article/3) applied (1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023)) by [The Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021 (S.S.I. 2021/345)](https://www.legislation.gov.uk/ssi/2021/345), [arts. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1), [3](https://www.legislation.gov.uk/ssi/2021/345/article/3)
 
 [^f00018]: Footnote: [S.I. 1969/384](https://www.legislation.gov.uk/uksi/1969/384). Relevant amending instruments are [S.I. 1976/225](https://www.legislation.gov.uk/uksi/1976/225), [1976/963](https://www.legislation.gov.uk/uksi/1976/963), [1979/290](https://www.legislation.gov.uk/uksi/1979/290), [1988/591](https://www.legislation.gov.uk/uksi/1988/591), [1995/767](https://www.legislation.gov.uk/uksi/1995/767), [2001/407](https://www.legislation.gov.uk/uksi/2001/407), [2005/2765](https://www.legislation.gov.uk/uksi/2005/2765) and [2016/158](https://www.legislation.gov.uk/uksi/2016/158).
 
-[^c-5c7da1bb2809cbfac6db37f093503968]: Commencement: Sch. coming into force in accordance with [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)
+[^c-5c7da1bb2809cbfac6db37f093503968]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2021/1088/schedule) in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/uksi/2021/1088/article/1)

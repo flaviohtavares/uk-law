@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 79
 act: The Virgin Islands Constitution Order 2007
 section: '79'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/79
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 79
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 79. Assent to Bills
+## 79. Assent to Bills[^c-f692c95c72ac505b8475ba302f365f54]
+
+*Extent: E+W+S+N.I.*
 
 (1) A Bill passed by the House of Assembly shall become a law when—
 
@@ -26,3 +30,7 @@ summary: ''
 - (a) to be inconsistent with any obligation of Her Majesty or of Her Majesty’s Government in the United Kingdom towards any other state or power or any international organisation;
 - (b) to be likely to prejudice the Royal prerogative; or
 - (c) to be in any way repugnant to or inconsistent with this Constitution.
+
+## Annotations
+
+[^c-f692c95c72ac505b8475ba302f365f54]: Commencement: Art. 79 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

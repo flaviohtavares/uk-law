@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 15
 act: The Virgin Islands Constitution Order 2007
 section: '15'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/15
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 15
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 15. Protection of right to personal liberty
+## 15. Protection of right to personal liberty[^c-e3c8406c45e6d4e7c0c1c76dee978527]
+
+*Extent: E+W+S+N.I.*
 
 (1) Every person has the right to liberty and security of the person.
 
@@ -42,3 +46,7 @@ and who is not released, within the period prescribed by law, shall be brought p
 (6) If any person arrested or detained as mentioned in subsection (5)(b) is not charged within the period or extended period prescribed by law, then, without prejudice to any further proceedings, he or she shall be released either unconditionally or on reasonable conditions, including such conditions as are reasonably necessary to ensure that he or she appears later for trial or for proceedings preliminary to trial.
 
 (7) For the purpose of subsection (2)(a), a person charged with a criminal offence in respect of whom a special verdict has been returned that he or she was guilty of the act or omission charged but was insane when he or she did the act or made the omission shall be regarded as a person who has been convicted of a criminal offence, and the detention of that person in consequence of such a verdict shall be regarded as detention in execution of the order of a court.
+
+## Annotations
+
+[^c-e3c8406c45e6d4e7c0c1c76dee978527]: Commencement: Art. 15 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

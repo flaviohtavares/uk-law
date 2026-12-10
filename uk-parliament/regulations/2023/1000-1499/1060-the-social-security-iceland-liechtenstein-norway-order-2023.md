@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2023-10-11'
-text_date: '2023-10-12'
+text_date: '2024-01-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2023/1060
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Social Security (Iceland) (Liechtenstein) (Norway) Order 2023
 
-> Text as at 2023-10-12.
+> Text as at 2024-01-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -69,7 +69,7 @@ In order to give effect to the Convention, therefore, His Majesty, in exercise o
 - (a) “the Depositary” is to be interpreted in accordance with Article 73(2) (Authentic text and depositary) of the Convention set out in the Schedule to this Order; and
 - (b) “**EEA EFTA State**” has the meaning given to it in Article 1(o) (Definitions) of the Convention set out in the Schedule to this Order.
 
-## 2. Modification of legislation[^c-449336c11cc8ec51c1cc9842f17e050b][^M_C_85f18657-912c-41e3-eadd-aa4f1a67586f]
+## 2. Modification of legislation[^c-a72106bafa1d9e1eb6a55b8032331d03][^M_C_85f18657-912c-41e3-eadd-aa4f1a67586f]
 
 (1) The legislation to which this paragraph applies is modified to the extent required to give effect to the provisions contained in the Convention set out in the Schedule to this Order, so far as they relate to England, Wales and Scotland.
 
@@ -93,7 +93,7 @@ In order to give effect to the Convention, therefore, His Majesty, in exercise o
 
 (4) Paragraph (1) also applies to Part 3 of the Social Security Contributions (Transfer of Functions, etc.) (Northern Ireland) Order 1999[^f00015] so far as such provision relates to Northern Ireland.
 
-## 3. Variation of Orders[^c-61209483b9cd2d65312bfee6432a6e0d]
+## 3. Variation of Orders[^c-4edd8d6c727bbc7ba5072e8fc2103936]
 
 The Social Security (Iceland) Order 1985[^f00016] and the Social Security (Norway) Order 1991[^f00017] are varied in accordance with Article 78 (Relationship with pre-existing Social Security Coordination Agreements) of the Convention set out in the Schedule to this Order, so far as they relate to England, Wales and Scotland.
 
@@ -109,11 +109,13 @@ The Social Security (Iceland) Order 1985[^f00016] and the Social Security (Norwa
 - (a) In Article 2(3), omit “, unless regulation 3 of the Scotland Act 2016 (Transitional) Regulations 2017 applies to functions conferred on a Minister of the Crown in respect of that devolved competence”.
 - (b) In Article 2(4), for “Part 2”, substitute “Part 3”.
 
+**No longer in force (ended 2023-10-12).**
+
 Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE — Convention on Social Security Coordination between Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the United Kingdom of Great Britain and Northern Ireland[^c-37c9381b40fb55e99f7877f8be62b5db]
+## SCHEDULE — Convention on Social Security Coordination between Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the United Kingdom of Great Britain and Northern Ireland[^c-488deafe5a100d32f7ae661461b467c0]
 
 Articles 1, 2 and 3
 
@@ -201,6 +203,8 @@ For the purposes of this Convention, the following definitions apply:
   |  |
   | --- |
   | ARTICLE 2<br>**Persons Covered** |
+
+[^c-488deafe5a100d32f7ae661461b467c0]
 
 This Convention applies to persons, including stateless persons and refugees, who are or have been subject to the legislation of one or more States, as well as to the members of their families and their survivors.
 
@@ -2608,9 +2612,9 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00003]: Footnote: The date on which the Convention enters into force will be published on the relevant page on UK Treaties Online which can be found at: https://www.gov.uk/guidance/uk-treaties.
 
-[^c-449336c11cc8ec51c1cc9842f17e050b]: Commencement: Art. 2 comes into force in accordance with art. 1(3)
+[^c-a72106bafa1d9e1eb6a55b8032331d03]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2023/1060/article/2) in force at 1.1.2024, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2023/1060/article/1/3)
 
-[^M_C_85f18657-912c-41e3-eadd-aa4f1a67586f]: Modification: Art. 2(1)(2) extended (S.) in so far as it does not already so extend (coming into force in accordance with art. 1(1) of the amending S.S.I.) by [The Social Security (Iceland) (Liechtenstein) (Norway) (Further provision in respect of Scotland) Order 2023 (S.S.I. 2023/282)](https://www.legislation.gov.uk/ssi/2023/282), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2023/282/article/1/1), [2](https://www.legislation.gov.uk/ssi/2023/282/article/2)
+[^M_C_85f18657-912c-41e3-eadd-aa4f1a67586f]: Modification: Art. 2(1)(2) extended (S.) in so far as it does not already so extend (1.1.2024) by [The Social Security (Iceland) (Liechtenstein) (Norway) (Further provision in respect of Scotland) Order 2023 (S.S.I. 2023/282)](https://www.legislation.gov.uk/ssi/2023/282), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2023/282/article/1/1), [2](https://www.legislation.gov.uk/ssi/2023/282/article/2)
 
 [^f00004]: Footnote: No modifications are made in respect of community charge benefits, payments out of the social fund, Christmas bonus, statutory sick pay, or statutory maternity pay because section 179(4)(b)(i) to (v) of the Social Security Administration Act 1992 excludes these benefits from the scope of the power to modify.
 
@@ -2636,7 +2640,7 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00015]: Footnote: [S.I. 1999/671](https://www.legislation.gov.uk/uksi/1999/671).
 
-[^c-61209483b9cd2d65312bfee6432a6e0d]: Commencement: Art. 3 comes into force in accordance with art. 1(3)
+[^c-4edd8d6c727bbc7ba5072e8fc2103936]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2023/1060/article/3) in force at 1.1.2024, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2023/1060/article/1/3)
 
 [^f00016]: Footnote: [S.I. 1985/1202](https://www.legislation.gov.uk/uksi/1985/1202). Amending instruments are [S.I. 1988/591](https://www.legislation.gov.uk/uksi/1988/591), [1992/3211](https://www.legislation.gov.uk/uksi/1992/3211), [1995/767](https://www.legislation.gov.uk/uksi/1995/767), [1996/1928](https://www.legislation.gov.uk/uksi/1996/1928), [2001/407](https://www.legislation.gov.uk/uksi/2001/407), [2005/2765](https://www.legislation.gov.uk/uksi/2005/2765) and [2016/158](https://www.legislation.gov.uk/uksi/2016/158).
 
@@ -2648,4 +2652,4 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00019]: Footnote: [S.I. 2021/1088](https://www.legislation.gov.uk/uksi/2021/1088).
 
-[^c-37c9381b40fb55e99f7877f8be62b5db]: Commencement: Sch. comes into force in accordance with art. 1(3)
+[^c-488deafe5a100d32f7ae661461b467c0]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2023/1060/schedule) in force at 1.1.2024, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2023/1060/article/1/3)

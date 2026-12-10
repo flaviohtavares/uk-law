@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 67
 act: The Virgin Islands Constitution Order 2007
 section: '67'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/67
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 67
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 67. Tenure of seats of members of House of Assembly
+## 67. Tenure of seats of members of House of Assembly[^c-971c9790b749a13eea64fde3e5c915d7]
+
+*Extent: E+W+S+N.I.*
 
 (1) Every elected member of the House of Assembly shall vacate his or her seat in the House at the next dissolution of the House after his or her election.
 
@@ -39,3 +43,7 @@ summary: ''
 (8) Any request by an elected member for exemption under subsection (7) shall be made by way of motion, which shall be placed on the Order Paper for a decision of the House of Assembly.
 
 (9) In any case in which the House of Assembly, under subsection (7), decides not to exempt an elected member from vacating his or her seat, the member may appeal to the High Court against the decision, and subsections (4), (5) and (6) shall apply in the same manner as they do in the circumstances there specified.
+
+## Annotations
+
+[^c-971c9790b749a13eea64fde3e5c915d7]: Commencement: Art. 67 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

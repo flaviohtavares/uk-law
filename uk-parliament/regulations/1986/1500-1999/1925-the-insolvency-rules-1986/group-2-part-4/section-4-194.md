@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.194
 act: The Insolvency Rules 1986
 section: '4.194'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.194
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.194
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.194. Application for exercise of court's powers under s. 181[^c-5d8f3e5c85e19222d5be1dba7b713ac9]
+## 4.194. Application for exercise of court's powers under s. 181[^c-5d8f3e5c85e19222d5be1dba7b713ac9][^c-94a6ad2ff3252aef0ec9ad37daa0ab3a]
 
 *Extent: E+W*
 
@@ -43,3 +43,5 @@ This paragraph does not apply if, at the time when the order is issued, other ap
 ## Annotations
 
 [^c-5d8f3e5c85e19222d5be1dba7b713ac9]: Commencement: [Rule 4.194](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.194) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-94a6ad2ff3252aef0ec9ad37daa0ab3a]: Modification: [Rule 4.194](https://www.legislation.gov.uk/uksi/1986/1925/article/4.194) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [152](https://www.legislation.gov.uk/uksi/2009/356/rule/152) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))

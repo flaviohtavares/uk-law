@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 40
 act: The Virgin Islands Constitution Order 2007
 section: '40'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/40
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 40
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 40. Exercise of Governor’s functions
+## 40. Exercise of Governor’s functions[^c-9515d145ecd108589454dcd67c4462fd]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to this section, the Governor shall consult with the Cabinet in the exercise of all functions conferred on him or her by this Constitution or any other law for the time being in force in the Virgin Islands, except—
 
@@ -39,3 +43,7 @@ but in any case falling within paragraph (c) the Governor shall, as soon as prac
 (5) Whenever the Governor, in pursuance of subsection (3), acts contrary to the advice given by the Cabinet, he or she shall, as soon as practicable, report his or her action and the reasons for it to a Secretary of State.
 
 (6) Where the Governor is directed by this Constitution to exercise any function in accordance with the advice of, or after consultation with, any person or authority, the question whether he or she has so exercised that function shall not be enquired into in any court.
+
+## Annotations
+
+[^c-9515d145ecd108589454dcd67c4462fd]: Commencement: Art. 40 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

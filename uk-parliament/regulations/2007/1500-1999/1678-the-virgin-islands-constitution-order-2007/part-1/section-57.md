@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 57
 act: The Virgin Islands Constitution Order 2007
 section: '57'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 57
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 57. National Security Council
+## 57. National Security Council[^c-a980c3b2a367bb1b235dfa91522e610c]
+
+*Extent: E+W+S+N.I.*
 
 (1) There shall be in and for the Virgin Islands a National Security Council which shall consist of—
 
@@ -44,3 +48,7 @@ summary: ''
 (7) Subject to this section, the National Security Council may regulate its own procedure.
 
 (8) The Cabinet Secretary shall be the Secretary to the National Security Council.
+
+## Annotations
+
+[^c-a980c3b2a367bb1b235dfa91522e610c]: Commencement: Art. 57 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 12.3
 act: The Insolvency Rules 1986
 section: '12.3'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/12.3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 12.3
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 12.3. Provable debts[^c-816539e3b909b83f5b0e96d053b3165d]
+## 12.3. Provable debts[^c-816539e3b909b83f5b0e96d053b3165d][^c-11efe826b6c0e4323ea6691a34d9afe2]
 
 *Extent: E+W*
 
@@ -40,9 +40,11 @@ summary: ''
 
 [^c-816539e3b909b83f5b0e96d053b3165d]: Commencement: Rule 12.3 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
+[^c-11efe826b6c0e4323ea6691a34d9afe2]: Modification: Rules 12.1-12.6 applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
+
 [^c-ec1f964b1078b798a1df77fa78253a35]: Textual amendment: Words in rule 12.3(1) substituted (15.9.2003) by [The Insolvency (Amendment) Rules 2003 (S.I. 2003/1730)](https://www.legislation.gov.uk/uksi/2003/1730), [rule 1(2)](https://www.legislation.gov.uk/uksi/2003/1730/article/1/2), [Sch. 1 para. 62(a)](https://www.legislation.gov.uk/uksi/2003/1730/schedule/1/part/9/paragraph/62/a)
 
-[^c-fd23c71e6610a9989f3af709e7056c26]: Textual amendment: Words in [rule 12.3(2)(a)](https://www.legislation.gov.uk/uksi/1986/1925/article/12.3/2/a) inserted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [44](https://www.legislation.gov.uk/uksi/2005/527/rule/44) (with [rule 3(1)](https://www.legislation.gov.uk/uksi/2005/527/article/3/1))
+[^c-fd23c71e6610a9989f3af709e7056c26]: Textual amendment: Words in rule 12.3(2)(a) inserted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [44](https://www.legislation.gov.uk/uksi/2005/527/rule/44) (with [rule 3(1)](https://www.legislation.gov.uk/uksi/2005/527/article/3/1))
 
 [^c-65e18858ba2bef8bc659536b5e4917cf]: Textual amendment: Words in rule 12.3(2)(a) omitted (5.4.1993) by [The Insolvency (Amendment) Rules 1993 (S.I. 1993/602)](https://www.legislation.gov.uk/uksi/1993/602), [rule 1](https://www.legislation.gov.uk/uksi/1993/602/article/1), [Sch. para. 2](https://www.legislation.gov.uk/uksi/1993/602/rule/2)
 

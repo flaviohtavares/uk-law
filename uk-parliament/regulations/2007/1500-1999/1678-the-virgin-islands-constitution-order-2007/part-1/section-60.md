@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 60
 act: The Virgin Islands Constitution Order 2007
 section: '60'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/60
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 60
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 60. Governor’s special responsibilities
+## 60. Governor’s special responsibilities[^c-1ff43e5d9239033d45a94bda1ed237ca]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Governor shall be responsible for the conduct (subject to this Constitution and any other law) of any business of the Government of the Virgin Islands, including the administration of any department of government, with respect to the following matters—
 
@@ -53,3 +57,7 @@ and the Governor shall keep the Premier fully informed concerning the general co
 (7) In the event of any disagreement regarding the exercise of any delegated authority under subsection (4), the matter shall be referred to a Secretary of State whose decision on the matter shall be final and whose directions shall be complied with.
 
 (8) Where the Governor, acting in his or her discretion, determines that the exercise of any function conferred on any other person or authority (other than the House of Assembly) would involve or affect any matter mentioned in subsection (1), the Governor may, acting after consultation with the Premier, give directions as to the exercise of that function, and the person or authority concerned shall exercise the function in accordance with those directions.
+
+## Annotations
+
+[^c-1ff43e5d9239033d45a94bda1ed237ca]: Commencement: Art. 60 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

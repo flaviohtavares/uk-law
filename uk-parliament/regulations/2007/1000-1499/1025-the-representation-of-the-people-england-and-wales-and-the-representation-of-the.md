@@ -3,15 +3,15 @@ title: The Representation of the People (England and Wales) and the Representati
 id: uksi/2007/1025
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-26'
-text_date: null
-extent: null
+text_date: '2007-04-09'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1025
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1025/pdfs/uksiem_20071025_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1025/pdfs/uksi_20071025_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1025/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1025/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Representation of the People (England and Wales) and the Representation of the People (Combination of Polls) (England and Wales) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-04-09. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1025
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1025
 
@@ -42,7 +46,7 @@ In accordance with section 201(2) of the Representation of the People Act 1983, 
 
 Accordingly, the Secretary of State makes the following Regulations:
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-3af61b498b020397a831ef4405d1d648]
 
 (1) These Regulations may be cited as the Representation of the People (England and Wales) and the Representation of the People (Combination of Polls) (England and Wales) (Amendment) Regulations 2007.
 
@@ -52,7 +56,7 @@ Accordingly, the Secretary of State makes the following Regulations:
 
 (4) These Regulations do not extend to Scotland or Northern Ireland.
 
-## 2. Amendment to the Representation of the People (England and Wales) Regulations 2001
+## 2. Amendment to the Representation of the People (England and Wales) Regulations 2001[^c-b3c22b9266d2e5dd4ac910309b20b18f]
 
 (1) In this regulation, any reference to a numbered regulation or Schedule is a reference to the regulation or Schedule bearing that number in the Representation of the People (England and Wales) Regulations 2001[^f00007].
 
@@ -81,7 +85,7 @@ Fees relating to the supply of marked registers and lists
 
 (7) In regulation 120[^f00010] for “paragraph (3)” substitute “paragraph (4)”.
 
-## 3. Amendment to the Representation of the People (Combination of Polls) (England and Wales) Regulations 2004
+## 3. Amendment to the Representation of the People (Combination of Polls) (England and Wales) Regulations 2004[^c-2cde663234099b67c9d788d66f252ff1]
 
 In paragraph 28 of Schedule 2 to the Representation of the People (Combination of Polls) Regulations 2004[^f00011], in the text to be substituted, delete paragraph 1 of the Guidance for Voters at Combined Polls and renumber the remaining paragraphs accordingly.
 
@@ -95,7 +99,7 @@ Department for Constitutional Affairs
 
 26th March 2007
 
-## SCHEDULE — Forms
+## SCHEDULE — Forms[^c-92513716dd695b0260ccd37cc610eed4]
 
 Regulation 2
 
@@ -123,6 +127,10 @@ The remaining provisions of regulation 2 correct drafting errors introduced by t
 
 [^f00006]: Footnote: [2000 c. 41](https://www.legislation.gov.uk/ukpga/2000/41).
 
+[^c-3af61b498b020397a831ef4405d1d648]: Commencement: Reg. 1 in force at 9.4.2007, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2007/1025/regulation/1/2/3)
+
+[^c-b3c22b9266d2e5dd4ac910309b20b18f]: Commencement: Reg. 2 in force at 9.4.2007, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2007/1025/regulation/1/2/3)
+
 [^f00007]: Footnote: [S.I. 2001/341](https://www.legislation.gov.uk/uksi/2001/341), amended by [S.I. 2001/1700](https://www.legislation.gov.uk/uksi/2001/1700), [2003/1871](https://www.legislation.gov.uk/uksi/2003/1871), [2004/226](https://www.legislation.gov.uk/uksi/2004/226), [2006/752](https://www.legislation.gov.uk/uksi/2006/752) and [2006/2910](https://www.legislation.gov.uk/uksi/2006/2910).
 
 [^f00008]: Footnote: Regulation 63A was inserted by [S.I. 2006/2910](https://www.legislation.gov.uk/uksi/2006/2910).
@@ -131,4 +139,8 @@ The remaining provisions of regulation 2 correct drafting errors introduced by t
 
 [^f00010]: Footnote: Regulation 120 was inserted by [S.I. 2006/2910](https://www.legislation.gov.uk/uksi/2006/2910).
 
+[^c-2cde663234099b67c9d788d66f252ff1]: Commencement: Reg. 3 in force at 9.4.2007, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2007/1025/regulation/1/2/3)
+
 [^f00011]: Footnote: [S.I. 2004/294](https://www.legislation.gov.uk/uksi/2004/294), amended by [S.I. 2006/3278](https://www.legislation.gov.uk/uksi/2006/3278).
+
+[^c-92513716dd695b0260ccd37cc610eed4]: Commencement: Sch. in force at 9.4.2007, see [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2007/1025/regulation/1/2/3)

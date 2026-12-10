@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 98
 act: The Virgin Islands Constitution Order 2007
 section: '98'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/98
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 98
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 98. Legislation regarding Commissions
+## 98. Legislation regarding Commissions[^c-c08956a5f37eb558e03ed1d87927cd88]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Legislature may by law make provision for—
 
@@ -25,3 +29,7 @@ summary: ''
 - (e) conferring on a Commission other related functions, without prejudice to the functions conferred on such Commission by this Constitution.
 
 (2) In this section “Commission” means the Public Service Commission, the Teaching Service Commission, the Judicial and Legal Services Commission or the Police Service Commission.
+
+## Annotations
+
+[^c-c08956a5f37eb558e03ed1d87927cd88]: Commencement: Art. 98 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

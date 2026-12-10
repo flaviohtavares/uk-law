@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 94
 act: The Virgin Islands Constitution Order 2007
 section: '94'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/94
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 94
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 94. Judicial and Legal Services Commission
+## 94. Judicial and Legal Services Commission[^c-a46ae4087bc19110e505cdcad7acc439]
+
+*Extent: E+W+S+N.I.*
 
 (1) There shall be in and for the Virgin Islands a Judicial and Legal Services Commission which shall consist of—
 
@@ -42,3 +46,7 @@ summary: ''
 
 - (a) shall not be subject to the direction or control of any other person or authority; and
 - (b) may regulate its own procedure.
+
+## Annotations
+
+[^c-a46ae4087bc19110e505cdcad7acc439]: Commencement: Art. 94 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

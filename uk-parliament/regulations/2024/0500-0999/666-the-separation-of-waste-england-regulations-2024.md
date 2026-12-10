@@ -13,7 +13,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/666/pdfs/uksiem_20240666_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/666/pdfs/uksi_20240666_en.pdf
 - http://www.legislation.gov.uk/uksi/2024/666/data.pdf
-pending_changes: 1
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -21,7 +21,7 @@ summary: ''
 
 # The Separation of Waste (England) Regulations 2024
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2024/666
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2024/666
 >
 > Extent: England, Wales.
 
@@ -247,9 +247,9 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^c-7aef9ed864d078dce3d162d6290ab352]: Commencement: [Sch. 1 para. 3](https://www.legislation.gov.uk/uksi/2024/666/schedule/1/paragraph/3) in force at 30.6.2024, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/2)
 
-[^c-b46ecce111e1f17ae242044e6cd165b5]: Commencement: [Sch. 1 para. 4(1)(a)-(d)](https://www.legislation.gov.uk/uksi/2024/666/schedule/1/paragraph/4/1/a), [(2)](https://www.legislation.gov.uk/uksi/2024/666/schedule/1/paragraph/4/2)[(3)](https://www.legislation.gov.uk/uksi/2024/666/schedule/1/paragraph/4/3) in force at 30.6.2024, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/2)
+[^c-b46ecce111e1f17ae242044e6cd165b5]: Commencement: Sch. 1 para. 4(1)(a)-(d) (2)(3) in force at 30.6.2024, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/2)
 
-[^c-62757a7599c84847d9c63514860c7873]: Commencement: Sch. 1 para. 4(1)(e) in force at 31.3.2027, see [reg. 1(5)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/5)
+[^c-62757a7599c84847d9c63514860c7873]: Commencement: Sch. 1 para. 4(1)(e) in force at 1.4.2030, see [reg. 1(5)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/5) (as amended (31.12.2026) by [S.I. 2026/1269](https://www.legislation.gov.uk/uksi/2026/1269), [reg. 2](https://www.legislation.gov.uk/uksi/2026/1269/regulation/2))
 
 [^c-4fb7023c06de9521797109c9467b5720]: Commencement: [Sch. 1 para. 5](https://www.legislation.gov.uk/uksi/2024/666/schedule/1/paragraph/5) in force at 30.6.2024, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/666/regulation/1/2)
 

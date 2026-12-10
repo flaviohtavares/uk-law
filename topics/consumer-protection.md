@@ -9,8 +9,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Consumer Protection Act 1987](../uk-parliament/acts/public/1987/43-consumer-protection-act-1987/README.md) *(changes pending)* — 95 regulations on this topic made under it
 - [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 34 regulations on this topic made under it
 - [Consumer Rights Act 2015](../uk-parliament/acts/public/2015/15-consumer-rights-act-2015/README.md) *(changes pending)* — 14 regulations on this topic made under it
+- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Tobacco Advertising and Promotion Act 2002](../uk-parliament/acts/public/2002/36-tobacco-advertising-and-promotion-act-2002.md) *(changes pending)* — 11 regulations on this topic made under it
-- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 10 regulations on this topic made under it
 - [Consumer Safety Act 1978](../uk-parliament/acts/public/1978/38-consumer-safety-act-1978.md) *(as originally made)* — 8 regulations on this topic made under it
 - [Consumers, Estate Agents and Redress Act 2007](../uk-parliament/acts/public/2007/17-consumers-estate-agents-and-redress-act-2007/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Financial Guidance and Claims Act 2018](../uk-parliament/acts/public/2018/10-financial-guidance-and-claims-act-2018/README.md) — 8 regulations on this topic made under it
@@ -20,11 +20,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-366 in force.
+368 in force.
 
 **2026**
 
 - [The Batteries (Placing on the Market) (Northern Ireland) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1053-the-batteries-placing-on-the-market-northern-ireland-regulations-2026.md) *(as originally made)*
+- [The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1275-the-consumer-subscription-contracts-cancellation-and-information-regulations-202.md) *(as originally made)*
 - [The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/109-the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substan.md) *(as originally made)*
 - [The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/23-the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substan.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/259-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
@@ -33,6 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Information) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/293-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 3 and Transitional Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1040-the-digital-markets-competition-and-consumers-act-2024-commencement-no-3-and-tra.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 3 and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/284-the-digital-markets-competition-and-consumers-act-2024-commencement-no-3-and-tra.md)
+- [The Digital Markets, Competition and Consumers Act 2024 (Subscription Contracts) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1279-the-digital-markets-competition-and-consumers-act-2024-subscription-contracts-co.md) *(as originally made)*
 - [The Enterprise Act 2002 (Bodies Designated to make Super-complaints) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/257-the-enterprise-act-2002-bodies-designated-to-make-super-complaints-amendment-ord.md) *(as originally made)*
 - [The Package Travel and Linked Travel Arrangements (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/455-the-package-travel-and-linked-travel-arrangements-amendment-regulations-2026.md) *(as originally made)*
 - [The Plugs and Sockets etc. (Safety) Regulations 1994 and Electricity Safety, Quality and Continuity Regulations 2002 (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/848-the-plugs-and-sockets-etc-safety-regulations-1994-and-electricity-safety-quality.md) *(as originally made)*
@@ -268,7 +270,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Compensation Act 2006 (Commencement No. 3) Order 2007](../uk-parliament/regulations/2007/0500-0999/922-the-compensation-act-2006-commencement-no-3-order-2007.md) *(as originally made)*
 - [The Consumers, Estate Agents and Redress Act 2007 (Commencement No. 2) Order 2007](../uk-parliament/regulations/2007/3500-3999/3546-the-consumers-estate-agents-and-redress-act-2007-commencement-no-2-order-2007.md) *(as originally made)*
 - [The Dangerous Substances and Preparations (Safety) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/386-the-dangerous-substances-and-preparations-safety-amendment-regulations-2007.md) *(changes pending)*
-- [The Enterprise Act 2002 (Disclosure of Information for Civil Proceedings etc.) Order 2007](../uk-parliament/regulations/2007/2000-2499/2193-the-enterprise-act-2002-disclosure-of-information-for-civil-proceedings-etc-orde.md) *(as originally made)*
+- [The Enterprise Act 2002 (Disclosure of Information for Civil Proceedings etc.) Order 2007](../uk-parliament/regulations/2007/2000-2499/2193-the-enterprise-act-2002-disclosure-of-information-for-civil-proceedings-etc-orde.md) *(changes pending)*
 - [The Enterprise Act 2002 (EEA State) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/528-the-enterprise-act-2002-eea-state-amendment-regulations-2007.md) *(as originally made)*
 - [The Enterprise Act 2002 (Part 9 Restrictions on Disclosure of Information) (Amendment and Specification) Order 2007](../uk-parliament/regulations/2007/2500-2999/2977-the-enterprise-act-2002-part-9-restrictions-on-disclosure-of-information-amendme.md) *(as originally made)*
 - [The Medical Devices (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/400-the-medical-devices-amendment-regulations-2007.md) *(as originally made)*

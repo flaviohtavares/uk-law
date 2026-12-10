@@ -684,7 +684,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Scottish Statutory Instruments
 
-7612 in force, by year:
+7609 in force, by year:
 
 | year | in force |
 |---|---|
@@ -695,7 +695,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2022](../scotland/regulations/2022/) | 208 |
 | [2021](../scotland/regulations/2021/) | 273 |
 | [2020](../scotland/regulations/2020/) | 278 |
-| [2019](../scotland/regulations/2019/) | 237 |
+| [2019](../scotland/regulations/2019/) | 236 |
 | [2018](../scotland/regulations/2018/) | 180 |
 | [2017](../scotland/regulations/2017/) | 250 |
 | [2016](../scotland/regulations/2016/) | 278 |
@@ -706,7 +706,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2011](../scotland/regulations/2011/) | 282 |
 | [2010](../scotland/regulations/2010/) | 259 |
 | [2009](../scotland/regulations/2009/) | 248 |
-| [2008](../scotland/regulations/2008/) | 257 |
+| [2008](../scotland/regulations/2008/) | 255 |
 | [2007](../scotland/regulations/2007/) | 386 |
 | [2006](../scotland/regulations/2006/) | 397 |
 | [2005](../scotland/regulations/2005/) | 440 |

@@ -3,15 +3,15 @@ title: The Contaminants in Food (England) (Amendment) (No.2) Regulations 2007
 id: uksi/2007/2983
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-16'
-text_date: null
-extent: null
+text_date: '2007-11-14'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2983
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2983/pdfs/uksiem_20072983_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2983/pdfs/uksi_20072983_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2983/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2983/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Contaminants in Food (England) (Amendment) (No.2) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-14. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2983
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 This Statutory Instrument has been made in consequence of a defect in [S.I. 2007/2938](https://www.legislation.gov.uk/uksi/2007/2938) and is being issued free of charge to all known recipients of that Statutory Instrument.
 
@@ -48,11 +52,11 @@ In accordance with section 48(4A) of that Act, he has had regard to relevant adv
 
 As required by Article 9 of Regulation (EC) No. 178/2002 of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00003], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
 
-## 1. Title and commencement
+## 1. Title and commencement[^c-1becd77387ba9f45147e894019ddcc30]
 
 These Regulations may be cited as the Contaminants in Food (England) (Amendment) (No.2) Regulations 2007 and come into force on 14th November 2007.
 
-## 2. Amendment of the Contaminants in Food (England) Regulations 2007
+## 2. Amendment of the Contaminants in Food (England) Regulations 2007[^c-b8c9bf78ca4b17594654476cdf639496]
 
 (1) The Contaminants in Food (England) Regulations 2007[^f00004] are amended in accordance with paragraph (2).
 
@@ -62,7 +66,7 @@ These Regulations may be cited as the Contaminants in Food (England) (Amendment)
 
 .
 
-## 3. Revocation of the Contaminants in Food (England) (Amendment) Regulations 2007
+## 3. Revocation of the Contaminants in Food (England) (Amendment) Regulations 2007[^c-d0f26b512dd2fe81b12a5750f0549d35]
 
 The Contaminants in Food (England) (Amendment) Regulations 2007[^f00007] are revoked.
 
@@ -96,10 +100,16 @@ EXPLANATORY NOTE
 
 [^f00003]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended by Commission Regulation (EC) No. 575/2006 (OJ No. L100, 8.4.2006, p.3).
 
+[^c-1becd77387ba9f45147e894019ddcc30]: Commencement: Reg. 1 in force at 14.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2983/regulation/1)
+
+[^c-b8c9bf78ca4b17594654476cdf639496]: Commencement: Reg. 2 in force at 14.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2983/regulation/1)
+
 [^f00004]: Footnote: [S.I. 2007/210](https://www.legislation.gov.uk/uksi/2007/210)
 
 [^f00005]: Footnote: OJ No. L364, 20.12.2006, p.5.
 
 [^f00006]: Footnote: OJ No. L255, 29.9.2007, p.14.
+
+[^c-d0f26b512dd2fe81b12a5750f0549d35]: Commencement: Reg. 3 in force at 14.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2983/regulation/1)
 
 [^f00007]: Footnote: [S.I. 2007/2938](https://www.legislation.gov.uk/uksi/2007/2938).

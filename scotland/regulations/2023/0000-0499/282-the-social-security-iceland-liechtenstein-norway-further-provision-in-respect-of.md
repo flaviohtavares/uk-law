@@ -26,6 +26,8 @@ summary: ''
 
 *Extent: S*
 
+**Not yet in force.**
+
 2023 No. 282
 
 Social Security
@@ -100,12 +102,12 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00002]: Footnote: 2023 CP 889.
 
-[^c-d3cc8a67c949a100ae578d86d9077e09]: Commencement: Art. 1 comes into force in accordance with art. 1
+[^c-d3cc8a67c949a100ae578d86d9077e09]: Commencement: Art. 1 in force at 1.1.2024, see [art. 1](https://www.legislation.gov.uk/ssi/2023/282/article/1)
 
 [^f00003]: Footnote: The date on which the Convention enters into force will be published on the relevant page on UK Treaties Online which can be found at https://www.gov.uk/guidance/uk-treaties.
 
 [^f00004]: Footnote: [S.I. 2023/1060](https://www.legislation.gov.uk/uksi/2023/1060).
 
-[^c-417e036389bb5bef063803f33cf5010a]: Commencement: Art. 2 comes into force in accordance with [art. 1](https://editorial.legislation.gov.uk/ssi/2023/282/article/1)
+[^c-417e036389bb5bef063803f33cf5010a]: Commencement: Art. 2 in force at 1.1.2024, see [art. 2](https://www.legislation.gov.uk/ssi/2023/282/article/2)
 
 [^c-8ef0b784b29ee18198486b5b9dee1e3f]: Textual amendment: [Art. 3](https://www.legislation.gov.uk/ssi/2023/282/article/3) inserted (11.3.2024) by [The Social Security (Gibraltar) (Iceland) (Liechtenstein) (Norway) (Further provision in respect of Scotland) Order 2024 (S.S.I. 2024/62)](https://www.legislation.gov.uk/ssi/2024/62), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2024/62/article/1/2), [4(2)](https://www.legislation.gov.uk/ssi/2024/62/article/4/2)

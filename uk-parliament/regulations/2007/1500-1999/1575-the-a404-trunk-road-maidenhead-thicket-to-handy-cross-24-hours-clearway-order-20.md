@@ -3,15 +3,15 @@ title: The A404 Trunk Road (Maidenhead Thicket to Handy Cross) (24 Hours Clearwa
 id: uksi/2007/1575
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-05-24'
-text_date: '2007-06-09'
+text_date: '2017-12-28'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1575
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1575/pdfs/uksi_20071575_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1575/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The A404 Trunk Road (Maidenhead Thicket to Handy Cross) (24 Hours Clearway) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-06-09. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1575
+> Text as at 2017-12-28.
 >
 > Extent: England, Wales, Scotland.
 
@@ -63,7 +63,7 @@ The Secretary of State for Transport in exercise of the powers conferred by sect
   - (i) any building operation or demolition;
   - (ii) the removal of any obstruction to traffic;
   - (iii) the maintenance, improvement or reconstruction of the road;
-  - (iv) the laying, erection, inspection, maintenance, alteration, repair, renewal or removal in or near the road of any sewer, main, pipe, conduit, wire, cable or other apparatus for the supply of gas, water, electricity or any telecommunications apparatus as defined in Schedule 2 of the Telecommunications Act 1984[^f00004]
+  - (iv) the laying, erection, inspection, maintenance, alteration, repair, renewal or removal in or near the road of any sewer, main, pipe, conduit, wire, cable or other apparatus for the supply of gas, water, electricity or any electronic communications apparatus within the meaning given in paragraph 5 of the electronic communications code set out in Schedule 3A to the Communications Act 2003[^c-6220fccbd1eb61f30804f03c7abd6a22]
 - (b) in relation to a vehicle being used—
   - (i) for police, ambulance, fire brigade or traffic officer purposes;
   - (ii) in the services of a local authority or a water authority in pursuance of statutory powers or duties;
@@ -100,7 +100,7 @@ Department for Transport
 
 [^c-e36d08b82cc2a8433d5f4a3beea6d957]: Commencement: Art. 4 in force at 9.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1575/article/1)
 
-[^f00004]: Footnote: [1984 c. 12](https://www.legislation.gov.uk/ukpga/1984/12).
+[^c-6220fccbd1eb61f30804f03c7abd6a22]: Textual amendment: Words in [art. 4(a)(iv)](https://www.legislation.gov.uk/uksi/2007/1575/article/4/a/iv) substituted (28.12.2017) by [The Communications Act 2003 and the Digital Economy Act 2017 (Consequential Amendments to Secondary Legislation) Regulations 2017 (S.I. 2017/1011)](https://www.legislation.gov.uk/uksi/2017/1011), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2017/1011/regulation/1/1), [Sch. 2 para. 1](https://www.legislation.gov.uk/uksi/2017/1011/schedule/2/paragraph/1), [Sch. 2 Pt. 3](https://www.legislation.gov.uk/uksi/2017/1011/schedule/2/part/3)
 
 [^c-4b4c3c6fec6cae5ec90d1f57b7fd365a]: Commencement: Art. 5 in force at 9.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1575/article/1)
 

@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.218
 act: The Insolvency Rules 1986
 section: '4.218'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.218
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.218
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.218. General rule as to priority[^c-9763a97c738baab244f55de8333e1889][^c-c85c7e85346774a5a2d0cdc98bba843f][^c-815b8f8c10e9c1758ead04c0a9c673a2][^c-4ba0970d073059483a8034d7e1544190]
+## 4.218. General rule as to priority[^c-9763a97c738baab244f55de8333e1889][^c-c85c7e85346774a5a2d0cdc98bba843f][^c-815b8f8c10e9c1758ead04c0a9c673a2][^c-4ba0970d073059483a8034d7e1544190][^c-0a38414570ef3beafc96811ca6719ae8]
 
 *Extent: E+W*
 
@@ -59,6 +59,8 @@ summary: ''
 [^c-815b8f8c10e9c1758ead04c0a9c673a2]: Modification: Rule 4.218 applied (18.2.2004) by [The Insurers (Reorganisation and Winding Up) Regulations 2004 (S.I. 2004/353)](https://www.legislation.gov.uk/uksi/2004/353), [regs. 1](https://www.legislation.gov.uk/uksi/2004/353/regulation/1), [30(1)](https://www.legislation.gov.uk/uksi/2004/353/regulation/30/1)
 
 [^c-4ba0970d073059483a8034d7e1544190]: Modification: Rule 4.218 modified (6.3.2008) by [The Regulated Covered Bonds Regulations 2008 (S.I. 2008/346)](https://www.legislation.gov.uk/uksi/2008/346), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/346/regulation/1/1), [Sch. para. 7(2)](https://www.legislation.gov.uk/uksi/2008/346/schedule/paragraph/7/2)
+
+[^c-0a38414570ef3beafc96811ca6719ae8]: Modification: Rule 4.218 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/rule/1), [170](https://www.legislation.gov.uk/uksi/2009/356/rule/170) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-096fb365556f4d970d28c1fe1a80409f]: Textual amendment: Rule 4.218(1)(a) substituted (1.1.2003) by [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/article/1/1), [Sch. para. 23(a)](https://www.legislation.gov.uk/uksi/2002/2712/schedule/part/2/paragraph/23/a) (with [rule 4(2)](https://www.legislation.gov.uk/uksi/2002/2712/article/4/2))
 

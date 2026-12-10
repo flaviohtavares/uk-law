@@ -3,15 +3,15 @@ title: The Virgin Islands Constitution Order 2007
 id: uksi/2007/1678
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-13'
-text_date: null
-extent: null
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1678/pdfs/uksiem_20071678_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1678/pdfs/uksi_20071678_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1678/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1678/data.pdf
 pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1678
 
@@ -52,7 +56,11 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 ### THE CONSTITUTION OF THE VIRGIN ISLANDS
 
+*Extent: E+W+S+N.I.*
+
 #### CHAPTER 1 — INTERPRETATION
+
+*Extent: E+W+S+N.I.*
 
 - [Section 2 — Interpretation](part-1/section-2.md)
 - [Section 3 — References to public office](part-1/section-3.md)
@@ -63,6 +71,8 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 - [Section 8 — Power to amend or revoke instruments](part-1/section-8.md)
 
 #### CHAPTER 2 — FUNDAMENTAL RIGHTS AND FREEDOMS OF THE INDIVIDUAL
+
+*Extent: E+W+S+N.I.*
 
 - [Section 9 — Fundamental rights and freedoms of the individual](part-1/section-9.md)
 - [Section 10 — Interpretation of Chapter 2](part-1/section-10.md)
@@ -93,6 +103,8 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 #### CHAPTER 3 — THE GOVERNOR
 
+*Extent: E+W+S+N.I.*
+
 - [Section 35 — Governor](part-1/section-35.md)
 - [Section 36 — Deputy Governor](part-1/section-36.md)
 - [Section 37 — Acting Governor](part-1/section-37.md)
@@ -106,6 +118,8 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 - [Section 45 — The public seal](part-1/section-45.md)
 
 #### CHAPTER 4 — THE EXECUTIVE
+
+*Extent: E+W+S+N.I.*
 
 - [Section 46 — Executive authority of the Virgin Islands](part-1/section-46.md)
 - [Section 47 — Cabinet](part-1/section-47.md)
@@ -126,7 +140,11 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 #### CHAPTER 5 — THE LEGISLATURE
 
+*Extent: E+W+S+N.I.*
+
 ##### Composition
+
+*Extent: E+W+S+N.I.*
 
 - [Section 62 — Composition of Legislature](part-1/section-62.md)
 - [Section 63 — House of Assembly](part-1/section-63.md)
@@ -139,6 +157,8 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 - [Section 70 — Leader of the Opposition](part-1/section-70.md)
 
 ##### Powers and Procedure
+
+*Extent: E+W+S+N.I.*
 
 - [Section 71 — Power to make laws](part-1/section-71.md)
 - [Section 72 — Standing Orders](part-1/section-72.md)
@@ -155,6 +175,8 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 ##### Miscellaneous
 
+*Extent: E+W+S+N.I.*
+
 - [Section 83 — Sessions of House of Assembly](part-1/section-83.md)
 - [Section 84 — Prorogation and dissolution](part-1/section-84.md)
 - [Section 85 — Recalling dissolved House of Assembly in case of emergency](part-1/section-85.md)
@@ -164,12 +186,18 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 #### CHAPTER 6 — THE JUDICATURE
 
+*Extent: E+W+S+N.I.*
+
 - [Section 89 — Eastern Caribbean Supreme Court](part-1/section-89.md)
 - [Section 90 — Subordinate courts and tribunals](part-1/section-90.md)
 
 #### CHAPTER 7 — THE PUBLIC SERVICE
 
+*Extent: E+W+S+N.I.*
+
 ##### Public Service - General
+
+*Extent: E+W+S+N.I.*
 
 - [Section 91 — Public Service Commission](part-1/section-91.md)
 - [Section 92 — Power to appoint, etc, to public office](part-1/section-92.md)
@@ -182,11 +210,15 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 ##### Pensions
 
+*Extent: E+W+S+N.I.*
+
 - [Section 99 — Applicability of pension law](part-1/section-99.md)
 - [Section 100 — Pensions, etc, charged on Consolidated Fund or Pension Fund](part-1/section-100.md)
 - [Section 101 — Grant and withholding of pensions, etc](part-1/section-101.md)
 
 #### CHAPTER 8 — FINANCE
+
+*Extent: E+W+S+N.I.*
 
 - [Section 102 — Consolidated Fund](part-1/section-102.md)
 - [Section 103 — Withdrawal of money from Consolidated Fund or other public funds](part-1/section-103.md)
@@ -199,11 +231,15 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 
 #### CHAPTER 9 — THE COMPLAINTS COMMISSIONER AND REGISTER OF INTERESTS
 
+*Extent: E+W+S+N.I.*
+
 - [Section 110 — The Complaints Commissioner](part-1/section-110.md)
 - [Section 111 — Functions of Complaints Commissioner](part-1/section-111.md)
 - [Section 112 — Registration of interests](part-1/section-112.md)
 
 #### CHAPTER 10 — TRANSITIONAL AND MISCELLANEOUS
+
+*Extent: E+W+S+N.I.*
 
 - [Section 113 — Meaning of the appointed day](part-1/section-113.md)
 - [Section 114 — Revocations](part-1/section-114.md)
@@ -216,27 +252,49 @@ Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of
 - [SCHEDULE 1](schedule-1.md)
 - [SCHEDULE 2](schedule-2.md)
 
+*Extent: E+W+S+N.I.*
+
 Whereas the people of the territory of the Virgin Islands have over centuries evolved with a distinct cultural identity which is the essence of a Virgin Islander;
+
+*Extent: E+W+S+N.I.*
 
 Acknowledging that the society of the Virgin Islands is based upon certain moral, spiritual and democratic values including a belief in God, the dignity of the human person, the freedom of the individual and respect for fundamental rights and freedoms and the rule of law;
 
+*Extent: E+W+S+N.I.*
+
 Mindful that the people of the Virgin Islands have expressed a desire for their Constitution to reflect who they are as a people and a country and their quest for social justice, economic empowerment and political advancement;
+
+*Extent: E+W+S+N.I.*
 
 Recognising that the people of the Virgin Islands have a free and independent spirit, and have developed themselves and their country based on qualities of honesty, integrity, mutual respect, self-reliance and the ownership of the land engendering a strong sense of belonging to and kinship with those Islands;
 
+*Extent: E+W+S+N.I.*
+
 Recalling that because of historical, economic and other reasons many of the people of the Virgin Islands reside elsewhere but have and continue to have an ancestral connection and bond with those Islands;
+
+*Extent: E+W+S+N.I.*
 
 Accepting that the Virgin Islands should be governed based on adherence to well-established democratic principles and institutions;
 
+*Extent: E+W+S+N.I.*
+
 Affirming that the people of the Virgin Islands have generally expressed their desire to become a self-governing people and to exercise the highest degree of control over the affairs of their country at this stage of its development; and
+
+*Extent: E+W+S+N.I.*
 
 Noting that the United Kingdom, the administering power for the time being, has articulated a desire to enter into a modern partnership with the Virgin Islands based on the principles of mutual respect and self-determination;
 
+*Extent: E+W+S+N.I.*
+
 Now, therefore, the following provisions have effect as the Constitution of the Virgin Islands.
+
+*Extent: E+W+S+N.I.*
 
 Meriel McCullagh
 
 Deputy Clerk of the Privy Council
+
+*Extent: E+W+S+N.I.*
 
 EXPLANATORY NOTE
 

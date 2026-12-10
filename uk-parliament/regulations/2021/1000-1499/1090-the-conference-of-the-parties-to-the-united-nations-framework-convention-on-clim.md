@@ -3,15 +3,15 @@ title: The Conference of the Parties to the United Nations Framework Convention 
 id: uksi/2021/1090
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2021-09-29'
-text_date: null
-extent: null
+text_date: '2021-10-12'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2021/1090
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2021/1090/pdfs/uksiem_20211090_en.pdf
 - http://www.legislation.gov.uk/uksi/2021/1090/pdfs/uksi_20211090_en.pdf
-- http://www.legislation.gov.uk/uksi/2021/1090/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2021/1090/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) Order 2021
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-10-12.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2021 No. 1090
 
@@ -44,7 +48,7 @@ In accordance with section 10(1) of the International Organisations Act 1968[^f0
 
 Accordingly, Her Majesty, in exercise of the powers conferred on Her by sections 1 and 5A of that Act, is pleased, by and with the advice of Her Privy Council, to order as follows:
 
-## 1. Citation, commencement, extent and application
+## 1. Citation, commencement, extent and application[^c-38d29ad74b63b49829e818b39d20c4d3]
 
 (1) This Order may be cited as the Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) Order 2021.
 
@@ -61,7 +65,7 @@ Accordingly, Her Majesty, in exercise of the powers conferred on Her by sections
 
 (6) In Scotland, articles 4 to 10 do not apply in so far as they would, if included in an Act of the Scottish Parliament, be within the legislative competence of that Parliament.
 
-## 2. Interpretation
+## 2. Interpretation[^c-90a8c84a37869a3a218722924e02f046]
 
 (1) In this Order, “the Conference” means the conference convened by the COP comprising—
 
@@ -78,11 +82,11 @@ Accordingly, Her Majesty, in exercise of the powers conferred on Her by sections
 - “the UNFCCC” means the United Nations Framework Convention on Climate Change, adopted in New York on 9th May 1992[^f00005];
 - “the UNFCCC secretariat” means the secretariat of the UNFCCC, the Kyoto Protocol and the Paris Agreement established under Article 8 of the UNFCCC.
 
-## 3. The Conference of the Parties to the United Nations Framework Convention on Climate Change
+## 3. The Conference of the Parties to the United Nations Framework Convention on Climate Change[^c-848e3be0aff89a02b497a720e9b87149]
 
 The Conference of the Parties to the UNFCCC (“the COP”) is an organisation of which the United Kingdom and another sovereign Power are members.
 
-## 4. Immunities and privileges for representatives of parties to the UNFCCC, Kyoto Protocol and Paris Agreement
+## 4. Immunities and privileges for representatives of parties to the UNFCCC, Kyoto Protocol and Paris Agreement[^c-370ed8f152ebb8d2cce7176417148588]
 
 (1) Except in so far as in any particular case any privilege or immunity is expressly waived by the respective party, representatives of parties to the UNFCCC, parties to the Kyoto Protocol and parties to the Paris Agreement who are, or are to be, representatives at the Conference enjoy—
 
@@ -95,7 +99,7 @@ The Conference of the Parties to the UNFCCC (“the COP”) is an organisation o
 
 (2) Where the incidence of any form of taxation depends upon residence, a representative referred to in paragraph (1) is deemed not to be resident in the United Kingdom during any period when the representative is present in the United Kingdom for the exercise of their official functions in connection with the Conference.
 
-## 5. Immunities and privileges for representatives of observer states
+## 5. Immunities and privileges for representatives of observer states[^c-dc0e411bc70b57311344a12cb9c80b0f]
 
 (1) Except in so far as in any particular case any privilege or immunity is expressly waived by the respective observer state, representatives of observer states, who are, or are to be, representatives at the Conference, enjoy—
 
@@ -114,11 +118,11 @@ The Conference of the Parties to the UNFCCC (“the COP”) is an organisation o
 - (b) paragraph 8 of Article 13 of the Kyoto Protocol; or
 - (c) paragraph 8 of Article 16 of the Paris Agreement.
 
-## 6. Immunity from suit and legal process for representatives of the Executive Board of the Clean Development Mechanism
+## 6. Immunity from suit and legal process for representatives of the Executive Board of the Clean Development Mechanism[^c-1aea5d58ae863c2dc6c1e882a8b42957]
 
 Except in so far as in any particular case such immunity is expressly waived by the Secretary General of the United Nations, representatives of the Executive Board of the Clean Development Mechanism, who are, or are to be, representatives at a meeting hosted by the Executive Board forming part of the Conference, enjoy immunity from suit and legal process in respect of things done or omitted to be done by them while exercising their official functions in connection with the meeting.
 
-## 7. Immunities and privileges for officials of the specialized agencies of the United Nations
+## 7. Immunities and privileges for officials of the specialized agencies of the United Nations[^c-54a61279742d25c5e925506c7f22b695]
 
 (1) Except in so far as in any particular case any privilege or immunity is waived by or on behalf of the specialized agency concerned, the executive heads of the specialized agencies of the United Nations, who are, or are to be, representatives at the Conference and are participating in or performing functions in relation to the Conference enjoy in connection with the Conference—
 
@@ -166,7 +170,7 @@ Except in so far as in any particular case such immunity is expressly waived by 
 - (n) the World Meteorological Organization;
 - (o) the World Tourism Organization.
 
-## 8. Immunity from suit and legal process for other representatives
+## 8. Immunity from suit and legal process for other representatives[^c-1f9b9c32d843798a06eaecb8899e5179]
 
 (1) Except in so far as in any particular case such immunity is expressly waived by the Secretary General of the United Nations, core officials of the Adaptation Fund, the Green Climate Fund or the Global Environment Facility who are, or are to be, representatives at the Conference, enjoy immunity from suit and legal process in respect of things done or omitted to be done by them while exercising their official functions in connection with the Conference.
 
@@ -176,7 +180,7 @@ Except in so far as in any particular case such immunity is expressly waived by 
 - (b) the 16th session of the Conference of the Parties serving as the meeting of the Parties to the Kyoto Protocol; or
 - (c) the third session of the Conference of the Parties serving as the meeting of the Parties to the Paris Agreement.
 
-## 9. Disapplication in respect of members of the official staffs and families of persons referred to in articles 4 to 8
+## 9. Disapplication in respect of members of the official staffs and families of persons referred to in articles 4 to 8[^c-b96032bb4206267982171310c62e33de]
 
 Part 4 of Schedule 1 to the International Organisations Act 1968 does not operate so as to confer any privilege or immunity on—
 
@@ -184,7 +188,7 @@ Part 4 of Schedule 1 to the International Organisations Act 1968 does not operat
 - (b) the family of any person referred to in articles 4 to 8; or
 - (c) the family of a member of the official staff of any person referred to in articles 4 to 8.
 
-## 10. Disapplication in respect of representatives of the United Kingdom, members of official staff and citizens and permanent residents of the United Kingdom
+## 10. Disapplication in respect of representatives of the United Kingdom, members of official staff and citizens and permanent residents of the United Kingdom[^c-ebdeb6ecbafcbbaefca0778461c18d1a]
 
 Neither this Order nor Part 4 of Schedule 1 to the International Organisations Act 1968 operate so as to confer any privilege or immunity—
 
@@ -205,7 +209,11 @@ This Order confers immunities and privileges in relation to the Conference of th
 
 [^f00001]: Footnote: [1968 c. 48](https://www.legislation.gov.uk/ukpga/1968/48). Section 5A was inserted by section 3 of the International Organisations Act [1981 (c. 9)](https://www.legislation.gov.uk/ukpga/1981/9). Section 6 was amended by section 1(3) of that Act.
 
+[^c-38d29ad74b63b49829e818b39d20c4d3]: Commencement: Art. 1 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
 [^f00002]: Footnote: The text of the draft Host Country Agreement is published as CP 454.
+
+[^c-90a8c84a37869a3a218722924e02f046]: Commencement: Art. 2 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
 
 [^f00003]: Footnote: Cm. 6485.
 
@@ -213,4 +221,20 @@ This Order confers immunities and privileges in relation to the Conference of th
 
 [^f00005]: Footnote: Cm. 2833.
 
+[^c-848e3be0aff89a02b497a720e9b87149]: Commencement: Art. 3 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-370ed8f152ebb8d2cce7176417148588]: Commencement: Art. 4 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-dc0e411bc70b57311344a12cb9c80b0f]: Commencement: Art. 5 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-1aea5d58ae863c2dc6c1e882a8b42957]: Commencement: Art. 6 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-54a61279742d25c5e925506c7f22b695]: Commencement: Art. 7 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
 [^f00006]: Footnote: [1979 c. 5](https://www.legislation.gov.uk/ukpga/1979/5).
+
+[^c-1f9b9c32d843798a06eaecb8899e5179]: Commencement: Art. 8 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-b96032bb4206267982171310c62e33de]: Commencement: Art. 9 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)
+
+[^c-ebdeb6ecbafcbbaefca0778461c18d1a]: Commencement: Art. 10 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1090/article/1/2)

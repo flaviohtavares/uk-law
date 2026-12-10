@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 7.62
 act: The Insolvency Rules 1986
 section: '7.62'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/7.62
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 7.62
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -51,9 +51,9 @@ summary: ''
 
 ## Annotations
 
-[^c-16fd771a09d8a64cf56cbbab6540c11d]: Modification: [Rule 7.62](https://www.legislation.gov.uk/uksi/1986/1925/rule/7.62) applied (with modifications) (18.2.2004) by [The Insurers (Reorganisation and Winding Up) Regulations 2004 (S.I. 2004/353)](https://www.legislation.gov.uk/uksi/2004/353), [regs. 1](https://www.legislation.gov.uk/uksi/2004/353/regulation/1), [7](https://www.legislation.gov.uk/uksi/2004/353/regulation/7)
+[^c-16fd771a09d8a64cf56cbbab6540c11d]: Modification: Rule 7.62 applied (with modifications) (18.2.2004) by [The Insurers (Reorganisation and Winding Up) Regulations 2004 (S.I. 2004/353)](https://www.legislation.gov.uk/uksi/2004/353), [regs. 1](https://www.legislation.gov.uk/uksi/2004/353/regulation/1), [7](https://www.legislation.gov.uk/uksi/2004/353/regulation/7)
 
-[^c-416d0975a2e9a224e9693e8fda70386e]: Modification: [Rule 7.62](https://www.legislation.gov.uk/uksi/1986/1925/rule/7.62) applied (with modifications) (5.5.2004) by [The Credit Institutions (Reorganisation and Winding up) Regulations 2004 (S.I. 2004/1045)](https://www.legislation.gov.uk/uksi/2004/1045), [regs. 1](https://www.legislation.gov.uk/uksi/2004/1045/regulation/1), [6(1)](https://www.legislation.gov.uk/uksi/2004/1045/regulation/6/1)[(2)](https://www.legislation.gov.uk/uksi/2004/1045/regulation/6/2)
+[^c-416d0975a2e9a224e9693e8fda70386e]: Modification: Rule 7.62 applied (with modifications) (5.5.2004) by [The Credit Institutions (Reorganisation and Winding up) Regulations 2004 (S.I. 2004/1045)](https://www.legislation.gov.uk/uksi/2004/1045), [regs. 1](https://www.legislation.gov.uk/uksi/2004/1045/regulation/1), [6(1)](https://www.legislation.gov.uk/uksi/2004/1045/regulation/6/1)[(2)](https://www.legislation.gov.uk/uksi/2004/1045/regulation/6/2)
 
 [^c-f71bd373b87d3753c5c1943b00046733]: Textual amendment: Pt. 7 Chs. 10, 11 inserted (31.5.2002) by [The Insolvency (Amendment) Rules 2002 (S.I. 2002/1307)](https://www.legislation.gov.uk/uksi/2002/1307), [rules 1](https://www.legislation.gov.uk/uksi/2002/1307/rule/1), [9(1)](https://www.legislation.gov.uk/uksi/2002/1307/rule/9/1) (with [rule 3](https://www.legislation.gov.uk/uksi/2002/1307/rule/3))
 

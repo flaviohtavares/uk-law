@@ -153,7 +153,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Broadcasting Act 1990 (Independent Radio Services Exceptions) Order 2007](../uk-parliament/regulations/2007/0000-0499/272-the-broadcasting-act-1990-independent-radio-services-exceptions-order-2007.md) *(as originally made)*
 - [The Communications (Television Licensing) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/718-the-communications-television-licensing-amendment-regulations-2007.md) *(as originally made)*
 - [The Digital Switchover (Disclosure of Information) (Isle of Man) Order 2007](../uk-parliament/regulations/2007/3000-3499/3472-the-digital-switchover-disclosure-of-information-isle-of-man-order-2007.md) *(as originally made)*
-- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md) *(as originally made)*
+- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md) *(changes pending)*
 - [The Wireless Telegraphy (Isle of Man) Order 2007](../uk-parliament/regulations/2007/0000-0499/278-the-wireless-telegraphy-isle-of-man-order-2007.md) *(as originally made)*
 
 **2006**

@@ -3,16 +3,16 @@ title: The Rent Officers (Housing Benefit Functions) Amendment Order 2007
 id: uksi/2007/2871
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-10-02'
-text_date: '2007-10-02'
+text_date: '2008-04-07'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2871
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2871/pdfs/uksiem_20072871_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2871/pdfs/uksi_20072871_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2871/data.pdf
-pending_changes: 26
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Rent Officers (Housing Benefit Functions) Amendment Order 2007
 
-> **Warning: changes not yet applied to this text (26).** Text as at 2007-10-02. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2871
+> Text as at 2008-04-07.
 >
 > Extent: England, Wales, Scotland.
 
 *Extent: E+W+S*
-
-**Not yet in force.**
 
 2007 No. 2871
 
@@ -108,7 +106,7 @@ The Rent Officers Order shall be amended in accordance with the following provis
   ;
 - (d) after paragraph (3) insert—
 
-  > (3A) Any broad rental market area determination made in accordance with paragraph (1A), or local housing allowance determination made in accordance with paragraph (2A) before 7th April 2008, shall take effect on 7th April 2008 and any subsequent determination shall take effect on the first working day of the month which begins after the day on which the determination is made.
+  > (3A) Any broad rental market area determination made in accordance with paragraph (1A), or local housing allowance determination made in accordance with paragraph (2A) before 7th April 2008, shall take effect on 7th April 2008 and any subsequent determination shall take effect on the first [^c-8aa965ea46245ae907d790d451de1418]... day of the month which begins after the day on which the determination is made.
 
   ;
 - (e) after paragraph (5) insert—
@@ -285,8 +283,11 @@ The Rent Officers Order shall be amended in accordance with the following provis
   .
 - (c) in paragraph (5)—
   - (i) in sub-paragraph (a) for “pathfinder authority” substitute “local authority”;
-  - (ii) in sub-paragraph (b) after “relevant date falls” insert “, except that no such determination can have effect before 7th April 2008”;
-  - (iii) in sub-paragraph (c) after “sub-paragraph (a)” insert “, except that no such determination can have effect before 7th April 2008”.
+  - (ii)[^c-59a4090b5afd7ef215ea21acbcf9afda] for sub-paragraphs (b) and (c) substitute—
+
+    > - (b) any local housing allowance determination made in accordance with paragraph (4) shall take effect for the month in which the relevant date falls, except that no such determination can have effect before 7th April 2008; and
+    > - (c) any local housing allowance determination made in accordance with paragraph (4A) shall take effect for the month in which notice is given in accordance with sub-paragraph (a), except that no such determination can have effect before 7th April 2008.
+  - (iii)[^c-aabea012a963213713fb0e2ef9edeeef] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (5) For article 4C(1) and (2)[^f00017] (board and attendance determinations and notifications) substitute—
 
@@ -478,7 +479,7 @@ The Rent Officers (Scotland) Order shall be amended in accordance with the follo
   ;
 - (d) after paragraph (3) insert—
 
-  > (3A) Any broad rental market area determination made in accordance with paragraph (1A), or local housing allowance determination made in accordance with paragraph (2A) before 7th April 2008, shall take effect on 7th April 2008 and any subsequent determination shall take effect on the first working day of the month which begins after the day on which the determination is made.
+  > (3A) Any broad rental market area determination made in accordance with paragraph (1A), or local housing allowance determination made in accordance with paragraph (2A) before 7th April 2008, shall take effect on 7th April 2008 and any subsequent determination shall take effect on the first [^c-d6b4408f3e3c784a299b5fc2d25bd51d]... day of the month which begins after the day on which the determination is made.
 
   ;
 - (e) after paragraph (5) insert—
@@ -655,8 +656,11 @@ The Rent Officers (Scotland) Order shall be amended in accordance with the follo
   .
 - (c) in paragraph (5)—
   - (i) in sub-paragraph (a) for “pathfinder authority” substitute “local authority”;
-  - (ii) in sub-paragraph (b) after “relevant date falls” insert “, except that no such determination can have effect before 7th April 2008”;
-  - (iii) in sub-paragraph (c) after “sub-paragraph (a)” insert “, except that no such determination can have effect before 7th April 2008”.
+  - (ii)[^c-906a334148284764eb06d2cf25c05568] for sub-paragraphs (b) and (c) substitute—
+
+    > - (b) any local housing allowance determination made in accordance with paragraph (4) shall take effect for the month in which the relevant date falls, except that no such determination can have effect before 7th April 2008; and
+    > - (c) any local housing allowance determination made in accordance with paragraph (4A) shall take effect for the month in which notice is given in accordance with sub-paragraph (a), except that no such determination can have effect before 7th April 2008.
+  - (iii)[^c-ed3c7109dcb04e29e0c50d98d45e162f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (5) For article 4C(1) and (2)[^f00049] (board and attendance determinations and notifications) substitute—
 
@@ -871,7 +875,7 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00001]: Footnote: [1996 c. 52](https://www.legislation.gov.uk/ukpga/1996/52). Section 122 was amended by sections 40 and 67 of and Schedule 5, paragraph 12 and Schedule 8 to the Welfare Reform Act [2007 (c. 5)](https://www.legislation.gov.uk/ukpga/2007/5).
 
-[^c-bc0c720bf78a04ce6f3f331341c7f5bc]: Commencement: Art. 1 in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-bc0c720bf78a04ce6f3f331341c7f5bc]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2007/2871/article/1) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
 
 [^f00002]: Footnote: [1992 c. 5](https://www.legislation.gov.uk/ukpga/1992/5).
 
@@ -879,11 +883,11 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00004]: Footnote: [S.I. 1997/1995](https://www.legislation.gov.uk/uksi/1997/1995).
 
-[^c-f568f6f3a8cf6b7d4df9b0bbacb630fb]: Commencement: Art. 2 in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-f568f6f3a8cf6b7d4df9b0bbacb630fb]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2007/2871/article/2) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
 
-[^c-caddd47061e4ffa470d8ef4390785677]: Commencement: Art. 3 in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-caddd47061e4ffa470d8ef4390785677]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2007/2871/article/3) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
 
-[^c-43a3536d5ee0bca470d367512e9050e7]: Commencement: Art. 4 in force at 20.3.2008, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/3)
+[^c-43a3536d5ee0bca470d367512e9050e7]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2007/2871/article/4) in force at 20.3.2008, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/3)
 
 [^f00005]: Footnote: The definitions of “broad rental market area”, “broad rental market area determination” and “local housing allowance determination” were inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
@@ -891,17 +895,19 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00007]: Footnote: Article 4B was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
+[^c-8aa965ea46245ae907d790d451de1418]: Textual amendment: Word in art. 4(2)(d) omitted (7.4.2008) by virtue of [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(2)](https://www.legislation.gov.uk/uksi/2008/587/article/2/2)
+
 [^f00008]: Footnote: Article 7A was inserted by [S.I. 2000/1](https://www.legislation.gov.uk/uksi/2000/1) and amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
 [^f00009]: Footnote: Schedule 3A was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-64b78d121e4ac99ce83aea6482534a7f]: Commencement: Art. 5 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-64b78d121e4ac99ce83aea6482534a7f]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2007/2871/article/5) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00010]: Footnote: Article 3(2)(a) was amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
 [^f00011]: Footnote: Paragraph (6) of article 4B is inserted by article 4(2)(e) of this Order.
 
-[^c-7c0466420a80a2900b05c1d4f014ae79]: Commencement: Art. 6 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-7c0466420a80a2900b05c1d4f014ae79]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2007/2871/article/6) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00012]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213). Regulation 13A was inserted into the Regulations, as they applied to pathfinder authorities, by regulation 122 of and Schedule 10 to those Regulations.
 
@@ -913,11 +919,15 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00016]: Footnote: Regulation 13D is inserted by regulation 7 of [S.I. 2007/2869](https://www.legislation.gov.uk/uksi/2007/2869).
 
+[^c-59a4090b5afd7ef215ea21acbcf9afda]: Textual amendment: Art. 6(4)(c)(ii) substituted (7.4.2008) by [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(3)(a)](https://www.legislation.gov.uk/uksi/2008/587/article/2/3/a)
+
+[^c-aabea012a963213713fb0e2ef9edeeef]: Textual amendment: Art. 6(4)(c)(iii) omitted (7.4.2008) by virtue of [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(3)(b)](https://www.legislation.gov.uk/uksi/2008/587/article/2/3/b)
+
 [^f00017]: Footnote: Article 4C was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
 [^f00018]: Footnote: Articles 4D and 4E were inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398). Article 4E was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-109565effb83379a4311f9ad669313ed]: Commencement: Art. 7 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-109565effb83379a4311f9ad669313ed]: Commencement: [Art. 7](https://www.legislation.gov.uk/uksi/2007/2871/article/7) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00019]: Footnote: Regulation 114A is inserted by [S.I. 2007/2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
@@ -927,7 +937,7 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00022]: Footnote: Paragraph 7 of Schedule 1 was substituted by [S.I. 2000/1](https://www.legislation.gov.uk/uksi/2000/1). Sub-paragraph (1)(a) was substituted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217) and sub-paragraph (1)(b) was amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398). Sub-paragraph (3) was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-d7ab3c3bceb56877dab73e176fff92e3]: Commencement: Art. 8 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-d7ab3c3bceb56877dab73e176fff92e3]: Commencement: [Art. 8](https://www.legislation.gov.uk/uksi/2007/2871/article/8) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00023]: Footnote: [S.I. 2007/ 2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
@@ -937,13 +947,13 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00026]: Footnote: Regulation 12B is inserted by regulation 5 of [S.I. 2007/2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
-[^c-9f10ab25e24b987e37e981c8272f3649]: Commencement: Art. 9 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-9f10ab25e24b987e37e981c8272f3649]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/2007/2871/article/9) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00027]: Footnote: Paragraph 6 of Schedule 1 was substituted by [S.I. 2000/1](https://www.legislation.gov.uk/uksi/2000/1).
 
 [^f00028]: Footnote: Paragraph 9(1) of Schedule 1 was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-962131335d520cc692e2f305347eb798]: Commencement: Art. 10 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-962131335d520cc692e2f305347eb798]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2007/2871/article/10) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00029]: Footnote: The definitions of “hostel” and “rent” were substituted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217) and the definitions of “Housing Benefit Regulations” and “Housing Benefit (State Pension Credit) Regulations” were inserted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
@@ -961,11 +971,11 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00036]: Footnote: Schedule 3A was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-d6a177d0c4c4171ad27012b48e91a9f3]: Commencement: Art. 11 in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-d6a177d0c4c4171ad27012b48e91a9f3]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2007/2871/article/11) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
 
-[^c-4d05812b9b22106427d5ef86746d8e13]: Commencement: Art. 12 in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-4d05812b9b22106427d5ef86746d8e13]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/2007/2871/article/12) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
 
-[^c-be078231dbe16d1e1b7e60697a543d83]: Commencement: Art. 13 in force at 20.3.2008, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/3)
+[^c-be078231dbe16d1e1b7e60697a543d83]: Commencement: [Art. 13](https://www.legislation.gov.uk/uksi/2007/2871/article/13) in force at 20.3.2008, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/3)
 
 [^f00037]: Footnote: The definitions of “broad rental market area”, “broad rental market area determination” and “local housing allowance determination” were inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
@@ -973,17 +983,19 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00039]: Footnote: Article 4B was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
+[^c-d6b4408f3e3c784a299b5fc2d25bd51d]: Textual amendment: Word in art. 13(2)(d) omitted (7.4.2008) by virtue of [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(4)](https://www.legislation.gov.uk/uksi/2008/587/article/2/4)
+
 [^f00040]: Footnote: Article 7A was inserted by [S.I. 2000/3](https://www.legislation.gov.uk/uksi/2000/3) and amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
 [^f00041]: Footnote: Schedule 3A was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-a93899edc6f40661639435020c27fe65]: Commencement: Art. 14 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-a93899edc6f40661639435020c27fe65]: Commencement: [Art. 14](https://www.legislation.gov.uk/uksi/2007/2871/article/14) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00042]: Footnote: Article 3(2)(a) was amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398).
 
 [^f00043]: Footnote: Paragraph (6) of article 4B is inserted by article 13(2)(e) of this Order.
 
-[^c-49d23e2c78d39c4a7ef36b75090cec8b]: Commencement: Art. 15 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-49d23e2c78d39c4a7ef36b75090cec8b]: Commencement: [Art. 15](https://www.legislation.gov.uk/uksi/2007/2871/article/15) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00044]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213). Regulation 13A was inserted into the Regulations, as they applied to pathfinder authorities, by regulation 122 of and Schedule 10 to those Regulations.
 
@@ -995,11 +1007,15 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00048]: Footnote: Regulation 13D is inserted by [S.I. 2007/2869](https://www.legislation.gov.uk/uksi/2007/2869).
 
+[^c-906a334148284764eb06d2cf25c05568]: Textual amendment: Art. 15(4)(c)(ii) substituted (7.4.2008) by [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(5)(a)](https://www.legislation.gov.uk/uksi/2008/587/article/2/5/a)
+
+[^c-ed3c7109dcb04e29e0c50d98d45e162f]: Textual amendment: Art. 15(4)(c)(iii) omitted (7.4.2008) by virtue of [The Rent Officers (Housing Benefit Functions) Amendment Order 2008 (S.I. 2008/587)](https://www.legislation.gov.uk/uksi/2008/587), [arts. 1](https://www.legislation.gov.uk/uksi/2008/587/article/1), [2(5)(b)](https://www.legislation.gov.uk/uksi/2008/587/article/2/5/b)
+
 [^f00049]: Footnote: Article 4C was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
 [^f00050]: Footnote: Articles 4D and 4E were inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398). Article 4E was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-98265156fd549e1e99daa54f4747b33e]: Commencement: Art. 16 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-98265156fd549e1e99daa54f4747b33e]: Commencement: [Art. 16](https://www.legislation.gov.uk/uksi/2007/2871/article/16) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00051]: Footnote: Regulation 114A is inserted by [S.I. 2007/2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
@@ -1009,19 +1025,19 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00054]: Footnote: Paragraph 7 of Schedule 1 was substituted by [S.I. 2000/3](https://www.legislation.gov.uk/uksi/2000/3). Sub-paragraph (1)(a) was substituted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217) and sub-paragraph (1)(b) was amended by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398). Sub-paragraph (3) was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-e4de9883a68d46a58632bd741ac301d5]: Commencement: Art. 17 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-e4de9883a68d46a58632bd741ac301d5]: Commencement: [Art. 17](https://www.legislation.gov.uk/uksi/2007/2871/article/17) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00055]: Footnote: [S.I. 2007/2868](https://www.legislation.gov.uk/uksi/2007/2868).
 
 [^f00056]: Footnote: [S.I. 2007/ 2869](https://www.legislation.gov.uk/uksi/2007/2869).
 
-[^c-c044b91f9935342b08066bdf7b3b2cff]: Commencement: Art. 18 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-c044b91f9935342b08066bdf7b3b2cff]: Commencement: [Art. 18](https://www.legislation.gov.uk/uksi/2007/2871/article/18) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00057]: Footnote: Paragraph 6 of Schedule 1 was substituted by [S.I. 2000/3](https://www.legislation.gov.uk/uksi/2000/3).
 
 [^f00058]: Footnote: Paragraph 9(1) of Schedule 1 was amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-995feed3d5e7ecee69531de148d33540]: Commencement: Art. 19 in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
+[^c-995feed3d5e7ecee69531de148d33540]: Commencement: [Art. 19](https://www.legislation.gov.uk/uksi/2007/2871/article/19) in force at 7.4.2008, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/4)
 
 [^f00059]: Footnote: The definitions of “hostel” and “rent” were substituted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217) and the definitions of “Housing Benefit Regulations” and “Housing Benefit (State Pension Credit) Regulations” were inserted by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
@@ -1039,4 +1055,4 @@ A full regulatory impact assessment has not been published for this instrument a
 
 [^f00066]: Footnote: Schedule 3A was inserted by [S.I. 2003/2398](https://www.legislation.gov.uk/uksi/2003/2398) and amended by [S.I. 2006/217](https://www.legislation.gov.uk/uksi/2006/217).
 
-[^c-744b477d49c1bb2e6baed3a94c17df6b]: Commencement: Sch. in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)
+[^c-744b477d49c1bb2e6baed3a94c17df6b]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2007/2871/schedule) in force at 20.3.2008, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2871/article/1/2)

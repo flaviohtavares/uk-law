@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 87
 act: The Virgin Islands Constitution Order 2007
 section: '87'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/87
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 87
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 87. Determination of questions as to membership
+## 87. Determination of questions as to membership[^c-13a14564016efa37e53571a81b109aea]
+
+*Extent: E+W+S+N.I.*
 
 (1) The High Court shall have jurisdiction to hear and determine an appeal under section 67(9) and any question whether—
 
@@ -45,3 +49,7 @@ summary: ''
 (7) No appeal shall lie from any decision of the Court of Appeal in exercise of the jurisdiction conferred by subsection (6), and no appeal shall lie from any decision of the High Court in proceedings under this section other than a final decision determining such a question as is referred to in subsection (1).
 
 (8) In the exercise of the powers conferred on him or her by this section, the Attorney General shall not be subject to the direction or control of any other person or authority.
+
+## Annotations
+
+[^c-13a14564016efa37e53571a81b109aea]: Commencement: Art. 87 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 34
 act: The Virgin Islands Constitution Order 2007
 section: '34'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/34
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 34
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 34. Establishment of a Human Rights Commission
+## 34. Establishment of a Human Rights Commission[^c-4672ad2def68a08be60033c70bf059fe]
+
+*Extent: E+W+S+N.I.*
 
 (1) There may be established by law a human rights commission (in this section referred to as “the commission”).
 
@@ -32,3 +36,7 @@ summary: ''
 
 - (a) oblige a person to refer any complaint of a breach or infringement of any right or freedom referred to in this Chapter to the commission; or
 - (b) prevent a person from seeking redress directly from the court in relation to any breach or infringement of a right or freedom referred to in this Chapter, and the fact that such person had previously sought the assistance of the commission with respect to such breach or infringement shall not be a bar.
+
+## Annotations
+
+[^c-4672ad2def68a08be60033c70bf059fe]: Commencement: Art. 34 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

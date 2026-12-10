@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 69
 act: The Virgin Islands Constitution Order 2007
 section: '69'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/69
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 69
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 69. Speaker and Deputy Speaker
+## 69. Speaker and Deputy Speaker[^c-1b73bd8ba394b4073a160921c7830091]
+
+*Extent: E+W+S+N.I.*
 
 (1) When the House of Assembly first meets after any general election and before it proceeds to the despatch of any other business it shall elect a person to be the Speaker of the House.
 
@@ -44,3 +48,7 @@ summary: ''
 
 - (a) he or she ceases to be a member of the House of Assembly for any reason other than a dissolution of the House; or
 - (b) by virtue of section 67(4), he or she is required to cease to perform his or her functions as a member of the House.
+
+## Annotations
+
+[^c-1b73bd8ba394b4073a160921c7830091]: Commencement: Art. 69 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

@@ -6,13 +6,13 @@ Laws in force under the legislation.gov.uk subject heading **DATA PROTECTION**. 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Data Protection Act 2018](../uk-parliament/acts/public/2018/12-data-protection-act-2018/README.md) *(changes pending)* — 17 regulations on this topic made under it
+- [Data Protection Act 2018](../uk-parliament/acts/public/2018/12-data-protection-act-2018/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [Data Protection Act 1998](../uk-parliament/acts/public/1998/29-data-protection-act-1998/README.md) *(changes pending)* — 12 regulations on this topic made under it
 - [Data (Use and Access) Act 2025](../uk-parliament/acts/public/2025/18-data-use-and-access-act-2025/README.md) — 7 regulations on this topic made under it
 
 ## Regulations
 
-65 in force.
+66 in force.
 
 **2026**
 
@@ -20,6 +20,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1015-the-data-use-and-access-act-2025-commencement-no-9-and-transitional-and-saving-p.md) *(as originally made)*
 - [The Data (Use and Access) Act 2025 (Consequential Amendments and Transitional Provision) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/386-the-data-use-and-access-act-2025-consequential-amendments-and-transitional-provi.md) *(as originally made)*
 - [The Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/425-the-data-protection-act-2018-code-of-practice-on-artificial-intelligence-and-aut.md) *(as originally made)*
+- [The Data Protection Act 2018 (Competent Authorities) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1291-the-data-protection-act-2018-competent-authorities-regulations-2026.md) *(as originally made)*
 - [The Victims and Prisoners Act 2024 (Commencement No. 10) and Data (Use and Access) Act 2025 (Commencement No. 8) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/317-the-victims-and-prisoners-act-2024-commencement-no-10-and-data-use-and-access-ac.md) *(as originally made)*
 
 **2025**

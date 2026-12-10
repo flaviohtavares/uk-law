@@ -3,16 +3,16 @@ title: The Corporation Tax (Taxation of Films) (Transitional Provisions) Regulat
 id: uksi/2007/1050
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-28'
-text_date: null
-extent: null
+text_date: '2007-03-28'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1050
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1050/pdfs/uksiem_20071050_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1050/pdfs/uksi_20071050_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1050/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1050/data.pdf
+pending_changes: 14
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Corporation Tax (Taxation of Films) (Transitional Provisions) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (14).** Text as at 2007-03-28. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1050
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 1050
 
@@ -40,31 +46,31 @@ A draft of this instrument was laid before and approved by a resolution of the H
 
 ## Preliminary
 
-### 1. Citation, commencement and effect
+### 1. Citation, commencement and effect[^c-2684efdda026b403bc77cba16e40d99a]
 
 (1) These Regulations may be cited as the Corporation Tax (Taxation of Films) (Transitional Provisions) Regulations 2007 and shall come into force on the day after the day on which they are made.
 
 (2) The provisions of Chapter 3 of Part 3 of the Finance Act 2006 (films and sound recordings) applied by these Regulations shall have effect as if they had been in force at all material times.
 
-### 2. Interpretation
+### 2. Interpretation[^c-637b0214c2d4dc61977743c165dbabfb]
 
 In these Regulations a reference to a “Chapter”, “Part”, “section” or “Schedule” without more is a reference to a Chapter, Part, section or Schedule of the Finance Act 2006, unless the context otherwise requires.
 
-### 3. Application of enactments
+### 3. Application of enactments[^c-b9d3bf4cb3a41165d37342bf6dd51c37]
 
 The provisions of Chapter 3 of Part 3, the enactments amended by that Chapter and the Corporation Tax Acts apply with the modifications provided in regulations 4 to 12 in relation to films that commenced principal photography before 1st January 2007 but are not completed before that date.
 
 ## Modifications to the Finance Act 2006
 
-### 4. Modification of section 32 (meaning of “film production company”)
+### 4. Modification of section 32 (meaning of “film production company”)[^c-fc58228c8b47feb3fd1392177394f7ef]
 
 In section 32 (meaning of “film production company”), in subsection (3), in relation to a film that commenced principal photography before 1st April 2006, omit “pre-production,” in both places.
 
-### 5. Modification of section 40 (conditions of relief: British film)
+### 5. Modification of section 40 (conditions of relief: British film)[^c-70cdbc0b17e485d7efcd8dbb5c57d304]
 
 In section 40 (conditions of relief: British film) at the end insert “for the purposes of film tax relief”.
 
-### 6. Modification of section 46 (films: withdrawal of existing reliefs (corporation tax))
+### 6. Modification of section 46 (films: withdrawal of existing reliefs (corporation tax))[^c-89126a643cb721216197a2144e807332]
 
 (1) Modify section 46 (films: withdrawal of existing reliefs (corporation tax))[^f00002] as follows.
 
@@ -79,7 +85,7 @@ The provisions are—
 
 (3) In subsections (1)(b)(ii) and (3)(b)(ii) for “1st October 2007” substitute “31st March 2008”.
 
-### 7. Modification of section 47 (films: withdrawal of existing reliefs (income tax))
+### 7. Modification of section 47 (films: withdrawal of existing reliefs (income tax))[^c-da35ea11c6db391e746dfb8f10964fa5]
 
 (1) Modify section 47 (films: withdrawal of existing reliefs (income tax))[^f00004]as follows.
 
@@ -94,7 +100,7 @@ The provisions are—
 
 (3) In subsections (1)(b)(ii) and (3)(b)(ii) for “1st October 2007” substitute “31st March 2008”.
 
-### 8. Modification of section 51 (supplementary provisions)
+### 8. Modification of section 51 (supplementary provisions)[^c-fa7ea400d691a1ca336032b97aaf2133]
 
 (1) In the substitution made by section 51(1) (supplementary provisions) for paragraph 80 (exclusion of films and sound recordings) of Schedule 29 to the Finance Act 2002 (corporation tax: gains and losses from intangible fixed assets)[^f00005] modify substituted paragraph 80A(2)[^f00006] as follows.
 
@@ -102,11 +108,11 @@ The provisions are—
 
 (3) In paragraph (b) for “1st October 2007” substitute “31st March 2008”.
 
-### 9. Modification of Schedule 4 (taxation of activities of film production company)
+### 9. Modification of Schedule 4 (taxation of activities of film production company)[^c-d5ee06c8ca463f7abcd070ec46b9d1bd]
 
 In Schedule 4 (taxation of activities of film production company), in paragraph 1 (films to which this Schedule applies)[^f00007] for the words “commence principal photography on or after 1st January 2007” substitute “are certified by the Secretary of State under Schedule 1 to the Films Act 1985 as British films for the purposes of film tax relief and are intended for theatrical release at the time principal photography commences”.
 
-### 10. Modifications of Schedule 5 (film tax relief: further provisions)
+### 10. Modifications of Schedule 5 (film tax relief: further provisions)[^c-ff892da39bd5f12594eb1b6aefc0645f]
 
 (1) Modify Schedule 5 (film tax relief: further provisions) as follows.
 
@@ -585,7 +591,7 @@ In Schedule 4 (taxation of activities of film production company), in paragraph 
 
 ## Modification of other enactments
 
-### 11. Modification of the Finance (No. 2) Act 1992
+### 11. Modification of the Finance (No. 2) Act 1992[^c-b9ab7f891dae40f6de66f9ca7a760010]
 
 (1) Modify the Finance (No. 2) Act 1992[^f00015] as follows.
 
@@ -599,7 +605,7 @@ In Schedule 4 (taxation of activities of film production company), in paragraph 
 - (a) for “Schedule 1” substitute “Schedule 1A”; and
 - (b) at the end insert “or certified by the Secretary of State under paragraph 3 of Schedule 1 to that Act as a British film for the purposes of film tax relief”.
 
-### 12. Modification of ITTOIA 2005
+### 12. Modification of ITTOIA 2005[^c-c7fec77ecc13fc6427b0c3ed8abe2a8a]
 
 In section 132 (meaning of “original master version” and “certified master version”) of ITTOIA 2005[^f00018], in subsection (3)[^f00019]—
 
@@ -608,7 +614,7 @@ In section 132 (meaning of “original master version” and “certified master
 
 ## Consequential provision
 
-### 13. Returns, amendments to returns and assessments
+### 13. Returns, amendments to returns and assessments[^c-83c094fc5906b5203ab0ad55f37e4ad3]
 
 (1) Where the provisions of Chapter 3 of Part 3, of the enactments amended by that Chapter and the Corporation Tax Acts apply in accordance with these Regulations, returns must be made or amended, and assessments may be made in relation to past accounting periods or tax years (whether before or after the commencement of that Chapter) in accordance with those provisions as modified by these Regulations.
 
@@ -658,17 +664,37 @@ A regulatory impact analysis has been prepared in relation to the provisions of 
 
 [^f00001]: Footnote: [2006 c. 25](https://www.legislation.gov.uk/ukpga/2006/25); section 52 was amended by [S.I. 2006/3265](https://www.legislation.gov.uk/uksi/2006/3265).
 
+[^c-2684efdda026b403bc77cba16e40d99a]: Commencement: Reg. 1 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
+[^c-637b0214c2d4dc61977743c165dbabfb]: Commencement: Reg. 2 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
+[^c-b9d3bf4cb3a41165d37342bf6dd51c37]: Commencement: Reg. 3 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
+[^c-fc58228c8b47feb3fd1392177394f7ef]: Commencement: Reg. 4 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
+[^c-70cdbc0b17e485d7efcd8dbb5c57d304]: Commencement: Reg. 5 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
+[^c-89126a643cb721216197a2144e807332]: Commencement: Reg. 6 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
 [^f00002]: Footnote: Section 46 was amended by [S.I. 2006/3265](https://www.legislation.gov.uk/uksi/2006/3265).
 
 [^f00003]: Footnote: [1985 c. 21](https://www.legislation.gov.uk/ukpga/1985/21); Schedule 1 was amended by section 578 of, and paragraph 9(1) and (2) of Schedule 2 to, the Capital Allowances Act [2001 (c. 2)](https://www.legislation.gov.uk/ukpga/2001/2), sections 882 and 883 of, and paragraphs 397 and 399 of Part 2 of Schedule 1 to, the Income Tax (Trading and Other Income) Act [2005 (c. 5)](https://www.legislation.gov.uk/ukpga/2005/5), [S.I. 1999/2386](https://www.legislation.gov.uk/uksi/1999/2386), [S.I. 2000/756](https://www.legislation.gov.uk/uksi/2000/756), [S.I. 2006/643](https://www.legislation.gov.uk/uksi/2006/643), [S.I. 2006/3430](https://www.legislation.gov.uk/uksi/2006/3430).
 
+[^c-da35ea11c6db391e746dfb8f10964fa5]: Commencement: Reg. 7 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
 [^f00004]: Footnote: Section 47 was amended by [S.I. 2006/3265](https://www.legislation.gov.uk/uksi/2006/3265).
+
+[^c-fa7ea400d691a1ca336032b97aaf2133]: Commencement: Reg. 8 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
 
 [^f00005]: Footnote: [2002 c.23](https://www.legislation.gov.uk/ukpga/2002/23).
 
 [^f00006]: Footnote: Substituted paragraph 80A(2) was amended by [S.I. 2006/3265](https://www.legislation.gov.uk/uksi/2006/3265).
 
+[^c-d5ee06c8ca463f7abcd070ec46b9d1bd]: Commencement: Reg. 9 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
 [^f00007]: Footnote: Paragraph 1 was amended by [S.I. 2006/3265](https://www.legislation.gov.uk/uksi/2006/3265).
+
+[^c-ff892da39bd5f12594eb1b6aefc0645f]: Commencement: Reg. 10 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
 
 [^f00008]: Footnote: [1992 c. 48](https://www.legislation.gov.uk/ukpga/1992/48); section 40D was inserted by section 578 of, and paragraph 82 of Schedule 2 to, the Capital Allowances Act [2001 (c. 2)](https://www.legislation.gov.uk/ukpga/2001/2).
 
@@ -684,12 +710,18 @@ A regulatory impact analysis has been prepared in relation to the provisions of 
 
 [^f00014]: Footnote: [S.I. 2006/3281](https://www.legislation.gov.uk/uksi/2006/3281).
 
+[^c-b9ab7f891dae40f6de66f9ca7a760010]: Commencement: Reg. 11 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
 [^f00015]: Footnote: [1992 c. 48](https://www.legislation.gov.uk/ukpga/1992/48).
 
 [^f00016]: Footnote: Section 40D and section 43 are repealed by section 178 to, and Part 3(4) of Schedule 26 to the Finance Act 2006 but have effect in relation to films to which these Regulations apply by virtue of the modifications to section 46 of that Act by regulation 6.
 
 [^f00017]: Footnote: The definition of “qualifying film” was amended by sections 578 and 580 to, and paragraph 85 of Schedule 2 to, the Capital Allowances Act 2001 and sections 59 and 104 of, and paragraphs 24 and 31(3) of Schedule 3 and Part 2(3) of Schedule 11 to, the Finance Act [2005 (c. 7)](https://www.legislation.gov.uk/ukpga/2005/7).
 
+[^c-c7fec77ecc13fc6427b0c3ed8abe2a8a]: Commencement: Reg. 12 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)
+
 [^f00018]: Footnote: [2005 c. 5](https://www.legislation.gov.uk/ukpga/2005/5).
 
 [^f00019]: Footnote: Section 132(3) is repealed by section 178 to, and Part 3(4) of Schedule 26 to the Finance Act 2006 but have effect in relation to films to which these Regulations apply by virtue of the modifications to section 47 of that Act by regulation 7.
+
+[^c-83c094fc5906b5203ab0ad55f37e4ad3]: Commencement: Reg. 13 in force at 29.3.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1050/regulation/1/1)

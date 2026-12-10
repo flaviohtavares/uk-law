@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 9
 act: The Virgin Islands Constitution Order 2007
 section: '9'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 9. Fundamental rights and freedoms of the individual
+## 9. Fundamental rights and freedoms of the individual[^c-189e166e29a766399c7c80a69502feab]
+
+*Extent: E+W+S+N.I.*
 
 Whereas every person in the Virgin Islands is entitled to the fundamental rights and freedoms of the individual;
 
@@ -27,3 +31,7 @@ Whereas it is recognised that those fundamental rights and freedoms apply, subje
 - (c) protection for private and family life, the privacy of the home and other property and from deprivation of property save in the public interest and on payment of fair compensation;
 
 Now, therefore, it is declared that the subsequent provisions of this Chapter shall have effect for the purpose of affording protection to the aforesaid rights and freedoms, and to related rights and freedoms, subject to such limitations of that protection as are contained in those provisions, being limitations designed to ensure that the enjoyment of the protected rights and freedoms by any individual does not prejudice the rights and freedoms of others or the public interest.
+
+## Annotations
+
+[^c-189e166e29a766399c7c80a69502feab]: Commencement: Art. 9 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

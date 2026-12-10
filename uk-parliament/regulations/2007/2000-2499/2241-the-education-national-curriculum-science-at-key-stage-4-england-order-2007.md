@@ -3,16 +3,16 @@ title: The Education (National Curriculum) (Science at Key Stage 4) (England) Or
 id: uksi/2007/2241
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-26'
-text_date: null
-extent: null
+text_date: '2007-07-26'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2241
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2241/pdfs/uksiem_20072241_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2241/pdfs/uksi_20072241_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2241/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2241/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (National Curriculum) (Science at Key Stage 4) (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-07-26. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2241
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 2241
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State makes the following Order in exercise of the powers conferred by section 85(3A)(b)[^f00001] of the Education Act 2002[^f00002]:
 
-## 1. Citation, commencement, interpretation and application
+## 1. Citation, commencement, interpretation and application[^c-736d0fa281149047420959a464cb545e]
 
 (1) This Order may be cited as the Education (National Curriculum) (Science at Key Stage 4) (England) Order 2007 and comes into force on 1st September 2007.
 
@@ -50,7 +56,7 @@ The Secretary of State makes the following Order in exercise of the powers confe
 
 (3) This Order applies to maintained schools in England.
 
-## 2. Specification of sets of qualifications
+## 2. Specification of sets of qualifications[^c-2df37c3b3fbeb81ffe2d8ae283828736]
 
 The following are specified as sets of qualifications for the purposes of section 85(3A)(b) of the Education Act 2002—
 
@@ -76,3 +82,7 @@ Section 85(3A) of the Education Act 2002 entitles a pupil in the fourth key stag
 [^f00001]: Footnote: Section 85(3A) was inserted by section 74(4)(b) of the [Education and Inspections Act 2006, c. 40](https://www.legislation.gov.uk/ukpga/2006/40). Section 74(4) was commenced by article 5(k) of [S.I. 2007/935](https://www.legislation.gov.uk/uksi/2007/935), and has effect until section 74(1) is commenced, which will substitute a new section 85 of the Education Act 2002. By section 74(5) of the 2006 Act an order made by virtue of subsection (4) under section 85(3A) of the 2002 Act has effect, following commencement of the new section 85, as if made under subsection (5) of the new section 85.
 
 [^f00002]: Footnote: [2002 c. 32](https://www.legislation.gov.uk/ukpga/2002/32). Section 85 is prospectively substituted by section 74 of the [Education and Inspections Act 2006, c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
+
+[^c-736d0fa281149047420959a464cb545e]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)
+
+[^c-2df37c3b3fbeb81ffe2d8ae283828736]: Commencement: Art. 2 in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)

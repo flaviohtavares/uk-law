@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 27
 act: The Virgin Islands Constitution Order 2007
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 27. Provisions for periods of public emergency
+## 27. Provisions for periods of public emergency[^c-95867d01621ef0a8c517ec680ae569f8]
+
+*Extent: E+W+S+N.I.*
 
 (1) A period of public emergency may be declared by the Governor, by proclamation published in the manner provided in subsection (2), when—
 
@@ -47,3 +51,7 @@ summary: ''
 
 - (a) meeting whenever practicable in accordance with its Standing Orders; and
 - (b) directing that reports relating to the emergency, including the implementation of any emergency regulations, be prepared and presented in such manner and within such periods to the House of Assembly as the House may determine.
+
+## Annotations
+
+[^c-95867d01621ef0a8c517ec680ae569f8]: Commencement: Art. 27 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

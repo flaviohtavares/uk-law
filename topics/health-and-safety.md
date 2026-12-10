@@ -366,7 +366,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2004**
 
-- [Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004](../northern-ireland/regulations/2004/0000-0499/63-gas-safety-installation-and-use-regulations-northern-ireland-2004.md) *(changes pending)*
+- [Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004](../northern-ireland/regulations/2004/0000-0499/63-gas-safety-installation-and-use-regulations-northern-ireland-2004.md)
 - [Pressure Systems Safety Regulations (Northern Ireland) 2004](../northern-ireland/regulations/2004/0000-0499/222-pressure-systems-safety-regulations-northern-ireland-2004.md)
 - [Reporting of Injuries, Diseases and Dangerous Occurrences (Amendment) Regulations (Northern Ireland) 2004](../northern-ireland/regulations/2004/0000-0499/196-reporting-of-injuries-diseases-and-dangerous-occurrences-amendment-regulations-n.md) *(as originally made)*
 - [The Adventure Activities (Enforcing Authority) Regulations 2004](../uk-parliament/regulations/2004/1000-1499/1359-the-adventure-activities-enforcing-authority-regulations-2004.md) *(as originally made)*

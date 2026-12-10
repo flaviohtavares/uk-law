@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 3
 act: The Virgin Islands Constitution Order 2007
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 3. References to public office
+## 3. References to public office[^c-3f4e747efc1b65e6c37238b5611e43d8]
+
+*Extent: E+W+S+N.I.*
 
 (1) For the purposes of this Constitution, a person shall not be considered to hold a public office by reason only that—
 
@@ -27,3 +31,7 @@ summary: ''
 
 - (a) the office of a member of any board, committee or other similar body (whether incorporated or not) established by any law in force in the Virgin Islands; or
 - (b) any office of emolument under any local government council or authority in the Virgin Islands.
+
+## Annotations
+
+[^c-3f4e747efc1b65e6c37238b5611e43d8]: Commencement: Art. 3 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

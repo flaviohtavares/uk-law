@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 63
 act: The Virgin Islands Constitution Order 2007
 section: '63'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 63
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 63. House of Assembly
+## 63. House of Assembly[^c-d456bad07195bb799bda47b4c109b244]
+
+*Extent: E+W+S+N.I.*
 
 (1) The House of Assembly shall consist of a Speaker elected as provided in section 69, thirteen elected members, and one non-voting *ex officio* member, namely the Attorney General.
 
@@ -26,3 +30,7 @@ summary: ''
 (3) For its enactment a Bill for a law made in pursuance of subsection (2) shall require the support of two-thirds of the elected members of the House of Assembly.
 
 (4) A law made in pursuance of subsection (2) shall provide for the quorum in the House of Assembly and the Cabinet.
+
+## Annotations
+
+[^c-d456bad07195bb799bda47b4c109b244]: Commencement: Art. 63 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

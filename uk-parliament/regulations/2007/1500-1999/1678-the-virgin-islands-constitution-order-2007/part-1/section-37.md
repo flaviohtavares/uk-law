@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 37
 act: The Virgin Islands Constitution Order 2007
 section: '37'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/37
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 37
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 37. Acting Governor
+## 37. Acting Governor[^c-325e7d3a283e743851c83c0ed06b2041]
+
+*Extent: E+W+S+N.I.*
 
 (1) During any period when the office of Governor is vacant or the Governor is absent from the Virgin Islands or is for any other reason unable to perform the functions of his or her office—
 
@@ -34,3 +38,7 @@ shall, during Her Majesty’s pleasure, act in the office of Governor and shall 
 - (c) by reason of absence from the Virgin Islands for a period not exceeding forty-eight hours for the purpose of visiting the United States Virgin Islands.
 
 (5) In this section “the Governor” means the person holding the office of Governor and “the Deputy Governor” means the means the person holding the office of Deputy Governor.
+
+## Annotations
+
+[^c-325e7d3a283e743851c83c0ed06b2041]: Commencement: Art. 37 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

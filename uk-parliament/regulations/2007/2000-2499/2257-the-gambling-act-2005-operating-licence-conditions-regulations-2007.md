@@ -3,16 +3,16 @@ title: The Gambling Act 2005 (Operating Licence Conditions) Regulations 2007
 id: uksi/2007/2257
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-27'
-text_date: null
-extent: null
+text_date: '2007-07-27'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2257
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2257/pdfs/uksiem_20072257_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2257/pdfs/uksi_20072257_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2257/made/data.pdf
-pending_changes: 5
+- http://www.legislation.gov.uk/uksi/2007/2257/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Gambling Act 2005 (Operating Licence Conditions) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-07-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2257
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 2257
 
@@ -38,7 +44,7 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 In accordance with section 355(4) of that Act, a draft of this instrument was laid before Parliament and approved by resolution of each House.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-1e242f3d7459d7e7e2bba1f901cb91d9]
 
 (1) These Regulations may be cited as the Gambling Act 2005 (Operating Licence Conditions) Regulations 2007 and shall come into force on whichever is the later of 1st September 2007 or the day after the day on which these Regulations are made.
 
@@ -47,7 +53,7 @@ In accordance with section 355(4) of that Act, a draft of this instrument was la
 - “the 2005 Act” means the Gambling Act 2005; and
 - “licensed bingo premises” means premises in respect of which a bingo premises licence for the time being has effect.
 
-## 2. Condition to be attached to casino operating licences
+## 2. Condition to be attached to casino operating licences[^c-402a98550e6f7f820169519f44eb8ceb]
 
 (1) The condition specified in this regulation shall be attached to each casino operating licence.
 
@@ -55,7 +61,7 @@ In accordance with section 355(4) of that Act, a draft of this instrument was la
 
 (3) In this regulation “wholly automated gaming table” means equipment that would fall within the definition of a gaming machine in section 235 of the 2005 Act but for its exclusion from that definition by subsection (2)(i) of that section.
 
-## 3. Condition to be attached to bingo operating licences in respect of prize gaming
+## 3. Condition to be attached to bingo operating licences in respect of prize gaming[^c-4bb3a3cfcc79549d23e9b2b565d9e0b8]
 
 (1) The condition specified in this regulation shall be attached to each bingo operating licence.
 
@@ -106,5 +112,11 @@ A full Regulatory Impact Assessment of the costs and benefits of these Regulatio
 ## Annotations
 
 [^f00001]: Footnote: [2005 c.19](https://www.legislation.gov.uk/ukpga/2005/19).
+
+[^c-1e242f3d7459d7e7e2bba1f901cb91d9]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2257/regulation/1/1)
+
+[^c-402a98550e6f7f820169519f44eb8ceb]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2257/regulation/1/1)
+
+[^c-4bb3a3cfcc79549d23e9b2b565d9e0b8]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/2257/regulation/1/1)
 
 [^f00002]: Footnote: See section 344 of the Gambling Act 2005 for the meaning of “participation fee”.

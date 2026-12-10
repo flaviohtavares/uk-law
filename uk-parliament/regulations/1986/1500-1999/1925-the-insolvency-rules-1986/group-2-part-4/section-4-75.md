@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.75
 act: The Insolvency Rules 1986
 section: '4.75'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.75
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.75
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.75. Contents of proof[^c-83a3bb2ed35b49f7672d9cf44229965d]
+## 4.75. Contents of proof[^c-83a3bb2ed35b49f7672d9cf44229965d][^c-d78e36d9a6de53bcf78f58983ef2a90e]
 
 *Extent: E+W*
 
@@ -39,5 +39,7 @@ summary: ''
 ## Annotations
 
 [^c-83a3bb2ed35b49f7672d9cf44229965d]: Commencement: Rule 4.75 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-d78e36d9a6de53bcf78f58983ef2a90e]: Modification: [Rule 4.75](https://www.legislation.gov.uk/uksi/1986/1925/article/4.75) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [59](https://www.legislation.gov.uk/uksi/2009/356/rule/59) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-117095b9363b526b4d6bd2050f26a36e]: Textual amendment: Rule 4.75(1) substituted (1.4.2004) by [The Insolvency (Amendment) Rules 2004 (S.I. 2004/584)](https://www.legislation.gov.uk/uksi/2004/584), [rules 1(2)](https://www.legislation.gov.uk/uksi/2004/584/article/1/2), [10](https://www.legislation.gov.uk/uksi/2004/584/article/10)

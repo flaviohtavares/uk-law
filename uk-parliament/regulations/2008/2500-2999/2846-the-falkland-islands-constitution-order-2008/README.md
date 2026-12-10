@@ -12,7 +12,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/2846/pdfs/uksiem_20082846_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/2846/pdfs/uksi_20082846_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/2846/data.pdf
-pending_changes: 113
+pending_changes: 131
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Falkland Islands Constitution Order 2008
 
-> **Warning: changes not yet applied to this text (113).** Text as at 2008-11-05. See https://www.legislation.gov.uk/changes/affected/uksi/2008/2846
+> **Warning: changes not yet applied to this text (131).** Text as at 2008-11-05. See https://www.legislation.gov.uk/changes/affected/uksi/2008/2846
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

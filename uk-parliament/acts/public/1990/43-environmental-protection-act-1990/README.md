@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1990-11-01'
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1990/43
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1990/43/pdfs/ukpga_19900043_en.pdf
 - http://www.legislation.gov.uk/ukpga/1990/43/data.pdf
-pending_changes: 25
+pending_changes: 18
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Environmental Protection Act 1990
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -172,6 +172,7 @@ An Act to make provision for the improved control of pollution arising from cert
 
 *Extent: S*
 
+- [Section 44ZZA — Code of practice on household waste recycling](part-ii/section-44zza.md)
 - [Section 44ZA — Duty to prepare integrated waste management plan](part-ii/section-44za.md)
 - [Section 44ZB — Approval of integrated waste management plan](part-ii/section-44zb.md)
 - [Section 44ZC — Implementation of integrated waste management plan](part-ii/section-44zc.md)
@@ -210,6 +211,7 @@ An Act to make provision for the improved control of pollution arising from cert
 - [Section 47ZA — Fixed penalty notices for offences under sections 46 and 47](part-ii/section-47za.md)
 - [Section 47ZB — Amount of fixed penalty under section 47ZA](part-ii/section-47zb.md)
 - [Section 47A — Recycling and composting: duty to report to Parliament](part-ii/section-47a.md)
+- [Section 47B — Targets for local authorities relating to household waste recycling](part-ii/section-47b.md)
 - [Section 48 — Duties of waste collection authorities as respects disposal of waste collected.](part-ii/section-48.md)
 - [Section 49 — Waste recycling plans by collection authorities.](part-ii/section-49.md)
 - [Section 50 — . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .](part-ii/section-50.md)
@@ -629,7 +631,7 @@ SCHEDULES[^c13739731]
 
 [^c-e9fb44406be9356e97de49139e5ae0c8]: Textual amendment: [Ss. 34CA](https://www.legislation.gov.uk/ukpga/1990/43/section/34CA), [34CB](https://www.legislation.gov.uk/ukpga/1990/43/section/34CB) and cross-heading inserted (9.1.2022) by [Environment Act 2021 (c. 30)](https://www.legislation.gov.uk/ukpga/2021/30), [ss. 58(2)](https://www.legislation.gov.uk/ukpga/2021/30/section/58/2), [147(2)(g)](https://www.legislation.gov.uk/ukpga/2021/30/section/147/2/g) (with [s. 144](https://www.legislation.gov.uk/ukpga/2021/30/section/144))
 
-[^c18879831]: Textual amendment: Ss. 44ZA-44ZD and preceding cross-heading inserted (S.) (1.4.2003) by Local Government in [Scotland Act 2003 (asp 1)](https://www.legislation.gov.uk/asp/2003/1), [ss. 34(1)](https://www.legislation.gov.uk/asp/2003/1/section/34/1), [62(2)](https://www.legislation.gov.uk/asp/2003/1/section/62/2); [S.S.I. 2003/134](https://www.legislation.gov.uk/ssi/2003/134), [art. 2(1)](https://www.legislation.gov.uk/ssi/2003/134/article/2/1), [Sch.](https://www.legislation.gov.uk/ssi/2003/134/schedule)
+[^c18879831]: Textual amendment: [Ss. 44ZA-44ZD](https://www.legislation.gov.uk/ukpga/1990/43/section/44ZA) and cross-heading inserted (S.) (1.4.2003) by Local Government in [Scotland Act 2003 (asp 1)](https://www.legislation.gov.uk/asp/2003/1), [ss. 34(1)](https://www.legislation.gov.uk/asp/2003/1/section/34/1), [62(2)](https://www.legislation.gov.uk/asp/2003/1/section/62/2); [S.S.I. 2003/134](https://www.legislation.gov.uk/ssi/2003/134), [art. 2(1)](https://www.legislation.gov.uk/ssi/2003/134/article/2/1), [Sch.](https://www.legislation.gov.uk/ssi/2003/134/schedule)
 
 [^c19922921]: Textual amendment: S. 60A inserted (prospectively in accordance with ss. 72-75 of the amending Act) (E.W.) by [Climate Change Act 2008 (c. 27)](https://www.legislation.gov.uk/ukpga/2008/27), [ss. 71](https://www.legislation.gov.uk/ukpga/2008/27/section/71), [100](https://www.legislation.gov.uk/ukpga/2008/27/section/100), [Sch. 5 para. 1](https://www.legislation.gov.uk/ukpga/2008/27/schedule/5/paragraph/1) and which amending provisions repealed (never in force) (15.1.2012) by [Localism Act 2011 (c. 20)](https://www.legislation.gov.uk/ukpga/2011/20), [ss. 47](https://www.legislation.gov.uk/ukpga/2011/20/section/47), [240(1)(e)](https://www.legislation.gov.uk/ukpga/2011/20/section/240/1), [Sch. 25 Pt. 8](https://www.legislation.gov.uk/ukpga/2011/20/schedule/25/part/8)
 

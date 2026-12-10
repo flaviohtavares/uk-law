@@ -159,7 +159,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Whole of Government Accounts (Designation of Bodies) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/260-the-whole-of-government-accounts-designation-of-bodies-order-northern-ireland-20.md)
-- [The Whole of Government Accounts (Designation of Bodies) Order 2007](../uk-parliament/regulations/2007/1000-1499/1492-the-whole-of-government-accounts-designation-of-bodies-order-2007.md) *(changes pending)*
+- [The Whole of Government Accounts (Designation of Bodies) Order 2007](../uk-parliament/regulations/2007/1000-1499/1492-the-whole-of-government-accounts-designation-of-bodies-order-2007.md)
 
 **2006**
 

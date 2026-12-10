@@ -3,15 +3,15 @@ title: The Conference of the Parties to the United Nations Framework Convention 
 id: ssi/2021/346
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2021-09-29'
-text_date: null
-extent: null
+text_date: '2021-10-12'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2021/346
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2021/346/pdfs/ssipn_20210346_en.pdf
 - http://www.legislation.gov.uk/ssi/2021/346/pdfs/ssi_20210346_en.pdf
-- http://www.legislation.gov.uk/ssi/2021/346/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2021/346/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) (Scotland) Order 2021
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-10-12.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2021 No. 346
 
@@ -46,7 +50,7 @@ In accordance with section 10(1) of that Act, a draft of this instrument has bee
 
 Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council, to order as follows.
 
-## 1. Citation, commencement, extent and application
+## 1. Citation, commencement, extent and application[^c-286acdaa76fb7061da1311ef9389170d]
 
 (1) This Order may be cited as the Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) (Scotland) Order 2021.
 
@@ -59,7 +63,7 @@ Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council
 
 (4) This Order applies only to the extent that the privileges and immunities conferred by it are not conferred by any other enactment.
 
-## 2. Interpretation
+## 2. Interpretation[^c-8070fdc86ad91883d962cf87d25c32d3]
 
 In this Order—
 
@@ -76,7 +80,7 @@ In this Order—
 - “the UNFCCC” means the United Nations Framework Convention on Climate Change, adopted in New York on 9 May 1992[^f00009],
 - “the UNFCCC secretariat” means the secretariat of the UNFCCC, the Kyoto Protocol and the Paris Agreement established under Article 8 of the UNFCCC.
 
-## 3. Immunities and privileges for representatives of parties to the UNFCCC, Kyoto Protocol and Paris Agreement
+## 3. Immunities and privileges for representatives of parties to the UNFCCC, Kyoto Protocol and Paris Agreement[^c-7855ff194b18531ba2cee349aeb390dc]
 
 (1) Except in so far as in any particular case any privilege or immunity is expressly waived by the respective party, representatives of parties to the UNFCCC, parties to the Kyoto Protocol and parties to the Paris Agreement who are, or are to be, representatives at the Conference enjoy—
 
@@ -89,7 +93,7 @@ In this Order—
 
 (2) Where the incidence of any form of devolved or local tax depends upon residence, a representative referred to in paragraph (1) is deemed not to be resident in the United Kingdom during any period when the representative is present in the United Kingdom for the exercise of their official functions in connection with the Conference.
 
-## 4. Immunities and privileges for representatives of observer states
+## 4. Immunities and privileges for representatives of observer states[^c-0dbdc6a01fc38591e395fc48bce3e76b]
 
 (1) Except in so far as in any particular case any privilege or immunity is expressly waived by the respective observer state, representatives of observer states, who are, or are to be, representatives at the Conference, enjoy—
 
@@ -108,11 +112,11 @@ In this Order—
 - (b) paragraph 8 of Article 13 of the Kyoto Protocol, or
 - (c) paragraph 8 of Article 16 of the Paris Agreement.
 
-## 5. Immunity from suit and legal process for representatives of the Executive Board of the Clean Development Mechanism
+## 5. Immunity from suit and legal process for representatives of the Executive Board of the Clean Development Mechanism[^c-a2074c5b453cb6b97024bfeee3aced7f]
 
 Except in so far as in any particular case such immunity is expressly waived by the Secretary General of the United Nations, representatives of the Executive Board of the Clean Development Mechanism, who are, or are to be, representatives at a meeting hosted by the Executive Board forming part of the Conference, enjoy immunity from suit and legal process in respect of things done or omitted to be done by them while exercising their official functions in connection with the meeting.
 
-## 6. Immunities and privileges for officials of the specialized agencies of the United Nations
+## 6. Immunities and privileges for officials of the specialized agencies of the United Nations[^c-c2bc9bba678a88b046af156c943cdb77]
 
 (1) Except in so far as in any particular case any privilege or immunity is waived by or on behalf of the specialized agency concerned, the executive heads of the specialized agencies of the United Nations, who are, or are to be, representatives at the Conference and are participating in or performing functions in relation to the Conference enjoy in connection with the Conference—
 
@@ -150,7 +154,7 @@ Except in so far as in any particular case such immunity is expressly waived by 
 - (n) the World Meteorological Organization,
 - (o) the World Tourism Organization.
 
-## 7. Immunity from suit and legal process for other representatives
+## 7. Immunity from suit and legal process for other representatives[^c-f6dfa97a09e29ccef34881d7244ef523]
 
 (1) Except in so far as in any particular case such immunity is expressly waived by the Secretary General of the United Nations, core officials of the Adaptation Fund, the Green Climate Fund or the Global Environment Facility who are, or are to be, representatives at the Conference, enjoy immunity from suit and legal process in respect of things done by them or omitted to be done by them while exercising their official functions in connection with the Conference.
 
@@ -160,7 +164,7 @@ Except in so far as in any particular case such immunity is expressly waived by 
 - (b) the 16th session of the Conference of the Parties serving as the meeting of the Parties to the Kyoto Protocol, or
 - (c) the third session of the Conference of the Parties serving as the meeting of the Parties to the Paris Agreement.
 
-## 8. Disapplication in respect of members of the official staffs and families of persons referred to in articles 3 to 7
+## 8. Disapplication in respect of members of the official staffs and families of persons referred to in articles 3 to 7[^c-04b6c86ebef133afa64d155166e28e55]
 
 Part 4 of schedule 1 of the International Organisations Act 1968[^f00010] does not operate so as to confer any privilege or immunity on—
 
@@ -168,7 +172,7 @@ Part 4 of schedule 1 of the International Organisations Act 1968[^f00010] does n
 - (b) the family of any person referred to in articles 3 to 7, or
 - (c) the family of a member of the official staff of any person referred to in articles 3 to 7.
 
-## 9. Disapplication in respect of representatives of the United Kingdom, members of official staff and citizens and permanent residents of the United Kingdom
+## 9. Disapplication in respect of representatives of the United Kingdom, members of official staff and citizens and permanent residents of the United Kingdom[^c-203429c348fd34d0422aca3cdc930b09]
 
 Neither this Order nor Part 4 of schedule 1 of the International Organisations Act 1968 operates so as to confer any privilege or immunity—
 
@@ -195,7 +199,11 @@ These privileges and immunities are conferred in accordance with a Host Country 
 
 [^f00002]: Footnote: The function of approving a draft of an Order in Council under section 10 of that Act has transferred to the Scottish Parliament under section 118 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) in so far as the function is exercisable within devolved competence. Section 118(4) of that Act provides that any reference in a pre-commencement enactment to a requirement for a draft instrument to be approved by either or both Houses of Parliament (as specified in section 118(2)) is to be taken to be, in relation to the exercise of a devolved function by a person other than a Minister of the Crown, a member of the Scottish Government or a Scottish public authority with mixed functions or no reserved functions, a reference to the Scottish Parliament. Section 118(4) accordingly includes the powers exercisable by Her Majesty in Council.
 
+[^c-286acdaa76fb7061da1311ef9389170d]: Commencement: Art. 1 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
 [^f00003]: Footnote: The text of the draft Host Country Agreement is published as CP 454 and can be accessed on UK Treaties Online at this link: http://www.gov.uk/uk-treaties.
+
+[^c-8070fdc86ad91883d962cf87d25c32d3]: Commencement: Art. 2 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
 
 [^f00004]: Footnote: [1964 c. 81](https://www.legislation.gov.uk/ukpga/1964/81). Schedule 1 was amended by the Diplomatic and Consular Premises Act [1987 (c. 46)](https://www.legislation.gov.uk/ukpga/1987/46).
 
@@ -209,4 +217,18 @@ These privileges and immunities are conferred in accordance with a Host Country 
 
 [^f00009]: Footnote: The UNFCCC is published as Cm. 2833 on UK Treaties Online.
 
+[^c-7855ff194b18531ba2cee349aeb390dc]: Commencement: Art. 3 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
+[^c-0dbdc6a01fc38591e395fc48bce3e76b]: Commencement: Art. 4 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
+[^c-a2074c5b453cb6b97024bfeee3aced7f]: Commencement: Art. 5 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
+[^c-c2bc9bba678a88b046af156c943cdb77]: Commencement: Art. 6 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
+[^c-f6dfa97a09e29ccef34881d7244ef523]: Commencement: Art. 7 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
+[^c-04b6c86ebef133afa64d155166e28e55]: Commencement: Art. 8 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)
+
 [^f00010]: Footnote: [1968 c. 48](https://www.legislation.gov.uk/ukpga/1968/48). Part 4 of schedule 1 was amended by paragraph 90 of schedule 3(3) of the Finance (No. 2) Act [1992 (c. 48)](https://www.legislation.gov.uk/ukpga/1992/48), paragraph 103 of schedule 8(2) of the Taxation (Cross-border Trade) Act [2018 (c. 22)](https://www.legislation.gov.uk/ukpga/2018/22) and [S.I. 1988/1298](https://www.legislation.gov.uk/uksi/1988/1298), [S.I. 1988/1299](https://www.legislation.gov.uk/uksi/1988/1299) and [S.I. 1991/757](https://www.legislation.gov.uk/uksi/1991/757).
+
+[^c-203429c348fd34d0422aca3cdc930b09]: Commencement: Art. 9 in force at 12.10.2021, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2021/346/article/1/2)

@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 22
 act: The Virgin Islands Constitution Order 2007
 section: '22'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/22
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 22
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 22. Protection of the right to education
+## 22. Protection of the right to education[^c-b514a6d38d7747f3c87204f22b741882]
+
+*Extent: E+W+S+N.I.*
 
 (1) This section is without prejudice to section 21.
 
@@ -28,3 +32,7 @@ summary: ''
 
 - (a) such minimum educational standards (including standards relating to the qualifications of teaching staff and other staff) as may be prescribed by or under any law; and
 - (b) such minimum standards imposed in the interests of public order, public morality or public health as may be so prescribed.
+
+## Annotations
+
+[^c-b514a6d38d7747f3c87204f22b741882]: Commencement: Art. 22 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

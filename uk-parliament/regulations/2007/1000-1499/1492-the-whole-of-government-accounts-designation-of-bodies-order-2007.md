@@ -3,16 +3,16 @@ title: The Whole of Government Accounts (Designation of Bodies) Order 2007
 id: uksi/2007/1492
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-05-21'
-text_date: '2007-06-11'
+text_date: '2013-03-22'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1492
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1492/pdfs/uksiem_20071492_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1492/pdfs/uksi_20071492_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1492/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Whole of Government Accounts (Designation of Bodies) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-06-11. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1492
+> Text as at 2013-03-22.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -62,11 +62,11 @@ Two of the Lords Commissioners of Her Majesty’s Treasury
 
 21st May 2007
 
-## SCHEDULE — Designated bodies for 2006 – 2007
+## SCHEDULE — Designated bodies for 2006 – 2007[^c-7c6025009f15cf8535a94fd75f352a35]
 
 Article 2
 
-### Central government, Public corporations etc
+### Central government, Public corporations etc[^c-75ea151950e931a8ca77069f6bfea259]
 
 - Adult Learning Inspectorate
 - Advantage - West Midlands
@@ -91,7 +91,7 @@ Article 2
 - British Museum
 - British Nuclear Fuels plc
 - British Potato Council
-- British Shipbuilders
+- [^c-75ea151950e931a8ca77069f6bfea259]...
 - British Transport Police
 - British Waterways Board
 - Cabinet Office
@@ -881,3 +881,7 @@ This Order designates the bodies listed in the Schedule in relation to the finan
 [^c-b7c5aa197a0c70ea38b69f137119132d]: Commencement: Art. 1 in force at 11.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1492/article/1)
 
 [^c-094c208ef833c21b5500c44ef02310a0]: Commencement: Art. 2 in force at 11.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1492/article/1)
+
+[^c-7c6025009f15cf8535a94fd75f352a35]: Commencement: Sch. in force at 11.6.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1492/article/1)
+
+[^c-75ea151950e931a8ca77069f6bfea259]: Textual amendment: Sch. entry revoked (22.3.2013) by [The Public Bodies (Abolition of British Shipbuilders) Order 2013 (S.I. 2013/687)](https://www.legislation.gov.uk/uksi/2013/687), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/687/article/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2013/687/schedule/2)

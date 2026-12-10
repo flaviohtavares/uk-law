@@ -3,34 +3,36 @@ title: The Individual Learning Account (Scotland) Amendment Regulations 2008
 id: ssi/2008/1
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2008-01-08'
-text_date: '2008-01-31'
+text_date: '2011-04-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/1
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/1/pdfs/ssien_20080001_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/1/pdfs/ssi_20080001_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/1/data.pdf
-pending_changes: 1
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Individual Learning Account (Scotland) Amendment Regulations 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-01-31. See https://www.legislation.gov.uk/changes/affected/ssi/2008/1
+> This law has been repealed or revoked.
 >
 > Extent: Scotland.
 
 *Extent: S*
 
+**No longer in force.**
+
 2008 No. 1
 
 EDUCATION
 
-The Individual Learning Account (Scotland) Amendment Regulations 2008
+The Individual Learning Account (Scotland) Amendment Regulations 2008 (revoked)[^c-425927b0e5e3cb268941686a59464763]
 
 Made
 
@@ -44,50 +46,28 @@ Coming into force
 
 31st January 2008
 
-The Scottish Ministers make the following Regulations in exercise of the powers conferred by sections 1 and 3(2) of the Education and Training (Scotland) Act 2000[^f00001] and all other powers enabling them to do so.
+[^c-425927b0e5e3cb268941686a59464763]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement[^c-2989165c97b93c4e36585e7514c2cbb6]
+**No longer in force.**
 
-These Regulations may be cited as the Individual Learning Account (Scotland) Amendment Regulations 2008 and shall come into force on 31st January 2008.
+## 1. Citation and commencement[^c-425927b0e5e3cb268941686a59464763]
 
-## 2. Amendment of the Individual Learning Account (Scotland) Regulations 2004[^c-2fd5b328a75f64af25a18be74e899b46]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Individual Learning Account (Scotland) Regulations 2004[^f00002] are amended in accordance with regulation 3.
+## 2. Amendment of the Individual Learning Account (Scotland) Regulations 2004[^c-425927b0e5e3cb268941686a59464763]
 
-**3.**[^c-f987361993f192973479e54120278a8a] In regulation 11 (amount of grant), for paragraph (2) substitute–
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> (2) The Scottish Ministers may determine that the amount of grant for which a learning account holder shall be eligible in an account holder’s year may be either the same or differing amounts, such amounts to be from time to time determined by the Scottish Ministers, depending upon–
->
-> - (a) whether the learning account holder as a qualifying person is entering the qualifying arrangements named “ILA Scotland Universal Arrangements”, or is entering the qualifying arrangements named “ILA Scotland Targeted Arrangements”, in accordance with regulation 3(1) and (2);
-> - (b) the kind of approved learning undertaken by the learning account holder;
-> - (c) the amount of time spent by the learning account holder in the approved learning in that account holder’s year.
+## 3.[^c-425927b0e5e3cb268941686a59464763]
 
-.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-FIONA HYSLOP
+[^c-425927b0e5e3cb268941686a59464763]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-A member of the Scottish Executive
+**May not be in force at this date. Check the source.**
 
-St Andrew’s House,
-
-Edinburgh
-
-8th January 2008
-
-(This note is not part of the Regulations)
-
-These Regulations, which come into force on 31st January 2008 amend the Individual Learning Account (Scotland) Regulations 2004 (“the principal regulations”). The principal regulations specify arrangements which qualify under section 2 of the Education and Training (Scotland) Act 2000 and provide for the payment of grants in respect of persons who are parties to the qualifying arrangements.
-
-Regulation 11 of the principal regulations provides that the Scottish Ministers may determine the amounts of grant payable under the learning account scheme and in so doing may provide for differing amounts to be payable depending upon whether the qualifying arrangements are “ILA Scotland Universal Arrangements” or “ILA Scotland Targeted Arrangements”. Regulation 3 amends regulation 11 of the principal regulations to provide that the amount as from time to time determined by the Scottish Ministers may either be the same or different depending on the kind of approved learning in respect of which the grant is payable and on the amount of time spent by the learning account holder in the approved learning.
+[^c-425927b0e5e3cb268941686a59464763]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [2000 asp 8](https://www.legislation.gov.uk/asp/2000/8). Section 1 was amended by [S.S.I. 2000/292](https://www.legislation.gov.uk/ssi/2000/292).
-
-[^c-2989165c97b93c4e36585e7514c2cbb6]: Commencement: Reg. 1 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)
-
-[^c-2fd5b328a75f64af25a18be74e899b46]: Commencement: Reg. 2 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)
-
-[^f00002]: Footnote: [S.S.I. 2004/83](https://www.legislation.gov.uk/ssi/2004/83) as amended by [S.S.I. 2004/270](https://www.legislation.gov.uk/ssi/2004/270) and [469](https://www.legislation.gov.uk/ssi/2004/469) and [2007/164](https://www.legislation.gov.uk/ssi/2007/164).
-
-[^c-f987361993f192973479e54120278a8a]: Commencement: Reg. 3 in force at 31.1.2008, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/1/regulation/1)
+[^c-425927b0e5e3cb268941686a59464763]: Textual amendment: [Regulations](https://www.legislation.gov.uk/ssi/2008/1) revoked (1.4.2011) by [The Individual Learning Account (Scotland) Regulations 2011 (S.S.I. 2011/107)](https://www.legislation.gov.uk/ssi/2011/107), [reg. 1(1)](https://www.legislation.gov.uk/ssi/2011/107/regulation/1/1), [sch.](https://www.legislation.gov.uk/ssi/2011/107/schedule) (with [reg. 14](https://www.legislation.gov.uk/ssi/2011/107/regulation/14))

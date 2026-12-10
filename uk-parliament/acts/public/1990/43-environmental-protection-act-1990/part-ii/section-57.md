@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 57
 act: Environmental Protection Act 1990
 section: '57'
 status: revised-with-pending-changes
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W | S
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/57
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Environmental Protection Act 1990, section 57
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales; Scotland (the versions of this text differ in extent).
 
@@ -125,7 +125,7 @@ summary: ''
 
 [^c-cd4d5b3b655660dc19d383f57b3913a7]: Textual amendment: Words in s. 57(8) substituted (E.W.) (20.3.2019) by [The Waste (Miscellaneous Amendments) (EU Exit) Regulations 2019 (S.I. 2019/620)](https://www.legislation.gov.uk/uksi/2019/620), [regs. 1(2)(a)](https://www.legislation.gov.uk/uksi/2019/620/regulation/1/2/a), [2(4)](https://www.legislation.gov.uk/uksi/2019/620/regulation/2/4)
 
-[^c-ed3d1d12158095e2caa8f88b119213ab]: Textual amendment: Words in [s. 57(8)](https://www.legislation.gov.uk/ukpga/1990/43/section/57/8) inserted (E.W.) (31.12.2020) by [The Waste (Miscellaneous Amendments) (EU Exit) Regulations 2019 (S.I. 2019/620)](https://www.legislation.gov.uk/uksi/2019/620), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2019/620/regulation/1/2/b), [5(2)](https://www.legislation.gov.uk/uksi/2019/620/regulation/5/2); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
+[^c-ed3d1d12158095e2caa8f88b119213ab]: Textual amendment: Words in s. 57(8) inserted (E.W.) (31.12.2020) by [The Waste (Miscellaneous Amendments) (EU Exit) Regulations 2019 (S.I. 2019/620)](https://www.legislation.gov.uk/uksi/2019/620), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2019/620/regulation/1/2/b), [5(2)](https://www.legislation.gov.uk/uksi/2019/620/regulation/5/2); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c18970881]: Extent: This version of this provision extends to Scotland only; a separate version has been created for England and Wales only
 

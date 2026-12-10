@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 39
 act: The Virgin Islands Constitution Order 2007
 section: '39'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/39
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 39
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 39. Deputy to Governor
+## 39. Deputy to Governor[^c-e19859bf43882200be6b9a9d6c01231b]
+
+*Extent: E+W+S+N.I.*
 
 (1) Whenever the Governor—
 
@@ -27,3 +31,7 @@ the Governor may, acting in his or her discretion, by instrument under the publi
 (2) The power and authority of the Governor shall not be affected by the appointment of a deputy under this section, and a deputy shall comply with such instructions as the Governor, acting in his or her discretion, may from time to time address to the deputy; but the question whether or not a deputy has in any matter complied with any such instructions shall not be enquired into in any court.
 
 (3) A person appointed as a deputy under this section shall hold that appointment for such period as may be specified in the instrument by which he or she is appointed, and the appointment may be revoked at any time by Her Majesty by instructions given through a Secretary of State or by the Governor, acting in his or her discretion.
+
+## Annotations
+
+[^c-e19859bf43882200be6b9a9d6c01231b]: Commencement: Art. 39 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

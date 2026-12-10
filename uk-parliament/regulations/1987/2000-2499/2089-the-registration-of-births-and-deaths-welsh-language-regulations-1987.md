@@ -5,13 +5,13 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1987-11-26'
-text_date: '1989-04-01'
+text_date: '1995-04-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1987/2089
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1987/2089/pdfs/uksi_19872089_en.pdf
 - http://www.legislation.gov.uk/uksi/1987/2089/data.pdf
-pending_changes: 95
+pending_changes: 77
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Registration of Births and Deaths (Welsh Language) Regulations 1987
 
-> **Warning: changes not yet applied to this text (95).** Text as at 1989-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/1987/2089
+> **Warning: changes not yet applied to this text (77).** Text as at 1995-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/1987/2089
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -60,7 +60,7 @@ The Registrar General in exercise of the powers conferred on her by Schedule 1 t
 
 Subject to the provisions of regulation 6(2) of these Regulations, in relation to births and deaths occurring in Wales–
 
-- (a) forms 1 to 16 in Schedule 2 to these Regulations shall be the prescribed forms in place of the corresponding forms (“the English forms”), that is to say forms 1 to 6, 9 to 11, 13 to 18 and 20, in Schedule 2 to the principal Regulations;
+- (a) forms 1 to 16 in Schedule 2 to these Regulations shall be the prescribed forms in place of the corresponding forms (“the English forms”), that is to say forms 1 to 6B[^c-92a61314e5545c8d1ecb338f78b2e8b0], 9 to 11, 13 to 18 and 20, in Schedule 2 to the principal Regulations;
 - (b) references to any of the English forms in the principal Regulations shall have effect as referring instead to the corresponding form in Schedule 2 to these Regulations.
 
 ## 3. Prescribed words[^c-4d91e01db18ac215df07defc23fb208d]
@@ -163,9 +163,9 @@ form 18 shall be the prescribed form in place of form 22 in Schedule 2 to the pr
 
 (3) Where a short certificate of birth is compiled from an entry, or a certified copy of an entry, which pursuant to these Regulations contains a Welsh version of the particulars entered, the certificate shall likewise include particulars in Welsh as well as in English.
 
-## 9. Discrepancies[^c-c8e79246697537b5700a9d07e7d7acf0]
+## 9. Discrepancies[^c-da1acfae5ea4d3d9562bea18b37ec124]
 
-In the case of any discrepancy between an English text and a Welsh text permitted by these Regulations, the English text shall prevail.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 10. Certified copies[^c-201b8553c27181579f317ae033a667f1]
 
@@ -241,6 +241,8 @@ CONTENTS
 | 4 | Certificate that name was given other than in baptism | The Act, section 13(1) | 4 |
 | 5 | Statement by parent for re-registration of birth | The Act, sections 9(5) and 10A(1)(a) | 5 |
 | 6 | Statement by mother for re-registration of birth | The Act, section 9(5) | 6 |
+| 6A[^c-a149c779746bf02d3d891836b244fa6c] | Declaration by parent on request for the registration of a birth | the Act, section 10(1)(d) to (g) | 6A |
+| 6B | Declaration by parent on request for the re-registration of a birth | the Act, section 10A(1)(d) to (g) | 6B |
 | 7 | Particulars of still-birth | The Act, sections 1(1) and 5 | 9 |
 | 8 | Medical certificate of still-birth | The Act, section 11(1)(a) | 10 |
 | 9 | Declaration as to still-birth | The Act, section 11(1)(b) | 11 |
@@ -254,13 +256,13 @@ CONTENTS
 | 17 | Short certificate of birth issued by superintendent registrar/registrar | The Act, section 33 | 21 |
 | 18 | Short certificate of birth issued by Registrar General | The Act, section 33 | 22 |
 
-### FORM 1 — PARTICULARS OF BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
+### FORM 1 — PARTICULARS OF BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-e2645d5c3a613faa6acb8e5e8a38494f]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_001)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_010.gif)
 
-### FORM 2 — DECLARATION/STATEMENT FOR THE REGISTRATION/RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-f68599d7a7b81256f91b12ecd2d31c40]
+### FORM 2 — DECLARATION/STATEMENT FOR THE REGISTRATION/RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-c8ccbe5095a5ccd16b266273455b7a7d]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_004.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_011.gif)
 
 ### FORM 3 — CERTIFICATE THAT NAME WAS GIVEN IN BAPTISM[^c-68f9197f13bd68156781af92611fa3eb]
 
@@ -270,25 +272,33 @@ CONTENTS
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_004)
 
-### FORM 5 — STATEMENT BY PARENT FOR THE RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
+### FORM 5 — STATEMENT FOR THE RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-63c54ce1772510fe8e9d695af9c30271]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_005)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_012.gif)
 
-### FORM 6 — STATEMENT BY MOTHER FOR THE RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-15a1080691637cd31d840f88d1b3cfb9]
+### FORM 6 — STATEMENT BY PARENT FOR THE RE-REGISTRATION OF A BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-e3a1221fb4f1ca1fea71cb1063906338]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_005.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_013.gif)
 
-### FORM 7 — PARTICULARS OF STILL-BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
+### FORM 6A — DECLARATION BY PARENT ON REQUEST FOR THE REGISTRATION OF A BIRTH — Births and Deaths Registration Act 1953: s.10(1)(d) - (g)[^c-0d270dc39e0ebf30aed41047715a4729]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_007)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_008.gif)
+
+### FORM 6B — DECLARATION BY PARENT ON REQUEST FOR THE RE-REGISTRATION OF A BIRTH — Births and Deaths Registration Act 1953: s.10A(1)(d) - (g)[^c-0d270dc39e0ebf30aed41047715a4729]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_009.gif)
+
+### FORM 7 — PARTICULARS OF STILL-BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-139e98f5321e4b11003b6892cfd41139]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_014.gif)
 
 ### FORM 8 — MEDICAL CERTIFICATE OF STILL-BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_008)
 
-### FORM 9 — DECLARATION AS TO STILL-BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
+### FORM 9 — DECLARATION AS TO STILL-BIRTH[^c-68f9197f13bd68156781af92611fa3eb][^c-fea0764654a07a1cb515e769f0b4bf16]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_009)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_015.gif)
 
 ### FORM 10 — PARTICULARS OF DEATH[^c-68f9197f13bd68156781af92611fa3eb]
 
@@ -343,20 +353,32 @@ Regulation 3
 <tr><td>Reg. 9(5)(c)</td><td>now</td><td>nawr</td></tr>
 <tr><td>Reg. 9(6)(a)</td><td>now</td><td>nawr</td></tr>
 <tr><td></td><td>afterwards</td><td>wedyn</td></tr>
-<tr><td>Reg. 10(b)(ii) and (iii)</td><td>Statutory declaration made by … on …</td><td>Datganiad statudol a wnaethpwyd gan … ar y …</td></tr>
-<tr><td>Reg. 10(b) (iv)</td><td>Pursuant to section 10(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(d) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 10(1)(b)(ii) and Reg. 10(1)(b)(iii)</td><td>Statutory declaration made by … on …</td><td>Datganiad statudol a wnaethpwyd gan … ar y …</td></tr>
+<tr><td>Reg. 10(1)(b)(iv)</td><td>Pursuant to section 10(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(d) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 10(1)(b)(v)</td><td>Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(e) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 10(1)(b)(vi)</td><td>Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(f) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 10(1)(b)(vii)</td><td>Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(g) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 12(4)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 13(4)(b)(i)</td><td>by declaration dated …</td><td>trwy ddatganiad dyddiedig y …</td></tr>
 <tr><td>Reg. 13(4)(b)(ii)</td><td>Statutory declaration made by … on …</td><td>Datganiad statudol a wnaethpwyd gan … ar y …</td></tr>
 <tr><td>Reg. 13(4)(b)(ii)</td><td>Pursuant to section 10(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(d) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(e) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(f) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(g) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 13(5)(c)(iii)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 14(2)(a)</td><td>by baptism on …</td><td>trwy fedydd ar y …</td></tr>
 <tr><td>Reg. 14(2)(b)</td><td>on certificate of naming dated …</td><td>ar dystysgrif enwi dyddiedig y …</td></tr>
 <tr><td>Reg. 17(2)(b)(i) and (ii)</td><td>Statutory declaration made by … on …</td><td>Datganiad statudol a wnaethpwyd gan … ar y …</td></tr>
 <tr><td>Reg. 17(2)(b) (iii)</td><td>Pursuant to section 10A(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(d) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 17(2)(b)(iv)</td><td>Pursuant to section 10A(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(e) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 17(2)(b)(v)</td><td>Pursuant to section 10A(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(f) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg. 17(2)(b)(vi)</td><td>Pursuant to section 10A(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(g) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(2)(c)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 17(4)(b)(i)</td><td>by declaration dated …</td><td>trwy ddatganiad dyddiedig y …</td></tr>
 <tr><td>Reg. 17(4)(b)(ii)</td><td>Pursuant to section 10A(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(d) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10A(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(e) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10A(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(f) Births and Deaths Registration Act 1953</td></tr>
+<tr><td></td><td>Pursuant to section 10A(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(g) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(4)(c)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 18</td><td>Re-registered under section 10A of the Births and Deaths Registration Act 1953 on …</td><td>Ail-gofrestrwyd dan adran 10A Births and Deaths Registration Act 1953 ar y …</td></tr>
 <tr><td>Reg. 20(3)(b)</td><td>father</td><td>tad</td></tr>
@@ -402,7 +424,7 @@ Regulation 3
 </tbody>
 </table>
 
-[^c-c0ba314f1548d1619c182b707c3b0c03][^c-c2560f495d62587213bf10fabd247e97][^c-f69bacf446a58b7eee37d9bf06864d2a][^c-85508304a22825805503d3288d5bd859][^c-82d12b0db1683f25bf53066f01dcf5e4][^c-a4d30c64bece51afe0b60b376180697e][^c-086a1caec0a3c94a2851c2a6dc3b4ba7][^c-d0906e716b6be0ea8c7230d37ac5a053][^c-9202315fea59890e278a16c1cddb4f5a]
+[^c-e498c7212dd977f4d7fe09155e14c8f0][^c-c0ba314f1548d1619c182b707c3b0c03][^c-6cd9f418a9e8190de31736842faa1aef][^c-b0e8fb2a440b19eeb86b38b642cceff7][^c-f69bacf446a58b7eee37d9bf06864d2a][^c-1a2a7fb17a9a049f46d42dbb3f59b29e][^c-85508304a22825805503d3288d5bd859][^c-d1a964b6e8ed7f4d1c6f9900704156de][^c-82d12b0db1683f25bf53066f01dcf5e4][^c-a4d30c64bece51afe0b60b376180697e][^c-086a1caec0a3c94a2851c2a6dc3b4ba7][^c-189c660e84a5d31438f5328623249526][^c-d0906e716b6be0ea8c7230d37ac5a053][^c-85ca6bf90b008ca434178858cd4044e1][^c-9202315fea59890e278a16c1cddb4f5a]
 
 ## SCHEDULE 4 — REVOCATIONS[^c-7da025aa5d36227aa20420326d557780]
 
@@ -443,6 +465,8 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-5132fb896a574594da723c88c9da4a55]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/1987/2089/regulation/2) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
+[^c-92a61314e5545c8d1ecb338f78b2e8b0]: Textual amendment: Words in [reg. 2(a)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/2/a) substituted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1992/1504/regulation/2)
+
 [^c-4d91e01db18ac215df07defc23fb208d]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/1987/2089/regulation/3) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
 [^c-0910e2a53be9c7cd52af132d44969853]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/1987/2089/regulation/4) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
@@ -459,7 +483,7 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-7831e60c8bebcbee26cd64d74c452744]: Commencement: [Reg. 8](https://www.legislation.gov.uk/uksi/1987/2089/regulation/8) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
-[^c-c8e79246697537b5700a9d07e7d7acf0]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/1987/2089/regulation/9) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
+[^c-da1acfae5ea4d3d9562bea18b37ec124]: Textual amendment: [Reg. 9](https://www.legislation.gov.uk/uksi/1987/2089/regulation/9) revoked (1.4.1995) by virtue of [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/1995/818/regulation/3)
 
 [^c-201b8553c27181579f317ae033a667f1]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/1987/2089/regulation/10) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
@@ -491,19 +515,39 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-68f9197f13bd68156781af92611fa3eb]: Commencement: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
-[^c-f68599d7a7b81256f91b12ecd2d31c40]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 2 substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1989/511/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1989/511/schedule)
+[^c-a149c779746bf02d3d891836b244fa6c]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [3(a)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/3/a)
 
-[^c-15a1080691637cd31d840f88d1b3cfb9]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 6 substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1989/511/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1989/511/schedule)
+[^c-e2645d5c3a613faa6acb8e5e8a38494f]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 1 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
+
+[^c-c8ccbe5095a5ccd16b266273455b7a7d]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 2 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
+
+[^c-63c54ce1772510fe8e9d695af9c30271]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 5 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
+
+[^c-e3a1221fb4f1ca1fea71cb1063906338]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 6 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
+
+[^c-0d270dc39e0ebf30aed41047715a4729]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Forms 6A, 6B inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [3(c)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/3/c), [Sch. Pt. 2](https://www.legislation.gov.uk/uksi/1992/1504/schedule/part/II)
+
+[^c-139e98f5321e4b11003b6892cfd41139]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 7 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
+
+[^c-fea0764654a07a1cb515e769f0b4bf16]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 9 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
 
 [^c-f51e34b35f3367176f39ff3406c54fb2]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
+[^c-e498c7212dd977f4d7fe09155e14c8f0]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(a)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/a)
+
 [^c-c0ba314f1548d1619c182b707c3b0c03]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) added (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(a)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/a)
 
-[^c-c2560f495d62587213bf10fabd247e97]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(b)(i)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/b/i)
+[^c-6cd9f418a9e8190de31736842faa1aef]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.8.1992) by virtue of [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(b)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/b)
+
+[^c-b0e8fb2a440b19eeb86b38b642cceff7]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(c)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/c)
 
 [^c-f69bacf446a58b7eee37d9bf06864d2a]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(b)(ii)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/b/ii)
 
+[^c-1a2a7fb17a9a049f46d42dbb3f59b29e]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(d)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/d)
+
 [^c-85508304a22825805503d3288d5bd859]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(c)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/c)
+
+[^c-d1a964b6e8ed7f4d1c6f9900704156de]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(e)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/e)
 
 [^c-82d12b0db1683f25bf53066f01dcf5e4]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) added (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(d)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/d)
 
@@ -511,7 +555,11 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-086a1caec0a3c94a2851c2a6dc3b4ba7]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(e)(ii)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/e/ii)
 
+[^c-189c660e84a5d31438f5328623249526]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(f)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/f)
+
 [^c-d0906e716b6be0ea8c7230d37ac5a053]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(f)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/f)
+
+[^c-85ca6bf90b008ca434178858cd4044e1]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(g)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/g)
 
 [^c-9202315fea59890e278a16c1cddb4f5a]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (4.4.1988) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1988 (S.I. 1988/687)](https://www.legislation.gov.uk/uksi/1988/687), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1988/687/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/1988/687/regulation/3)
 

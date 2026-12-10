@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 59
 act: The Virgin Islands Constitution Order 2007
 section: '59'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/59
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 59
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 59. Director of Public Prosecutions
+## 59. Director of Public Prosecutions[^c-bf931691d91bec0ee9cc7ed824372605]
+
+*Extent: E+W+S+N.I.*
 
 (1) There shall be a Director of Public Prosecutions, whose office shall be a public office and who shall be appointed in accordance with section 95.
 
@@ -31,3 +35,7 @@ summary: ''
 (5) For the purposes of this section, any appeal from any determination in any criminal proceedings before any court, or any case stated or question of law reserved for the purpose of any such proceedings, to any other court or to Her Majesty in Council shall be deemed to be part of those proceedings.
 
 (6) In the exercise of the powers conferred on him or her by this section and section 88(2) the Director of Public Prosecutions shall not be subject to the direction or control of any other person or authority.
+
+## Annotations
+
+[^c-bf931691d91bec0ee9cc7ed824372605]: Commencement: Art. 59 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

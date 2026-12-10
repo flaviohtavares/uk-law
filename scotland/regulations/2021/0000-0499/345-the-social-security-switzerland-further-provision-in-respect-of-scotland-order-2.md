@@ -3,15 +3,15 @@ title: The Social Security (Switzerland) (Further provision in respect of Scotla
 id: ssi/2021/345
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2021-09-29'
-text_date: null
-extent: null
+text_date: '2021-11-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2021/345
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2021/345/pdfs/ssipn_20210345_en.pdf
 - http://www.legislation.gov.uk/ssi/2021/345/pdfs/ssi_20210345_en.pdf
-- http://www.legislation.gov.uk/ssi/2021/345/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2021/345/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-11-01.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2021 No. 345
 
@@ -52,7 +56,7 @@ Article 72 of the Convention provides that the Convention shall enter into force
 
 In order to give effect to the Convention, therefore, Her Majesty, in exercise of the powers conferred on Her by section 179(1)(a) and (2) of the Social Security Administration Act 1992 and of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order as follows:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-a7f411f651ab74c0bd78fe0af18b2385]
 
 (1) This Order may be cited as the Social Security (Switzerland) (Further provision in respect of Scotland) Order 2021 and comes into force on—
 
@@ -61,14 +65,14 @@ In order to give effect to the Convention, therefore, Her Majesty, in exercise o
 
 (2) In this Order “the 2021 Order” means the Social Security (Switzerland) Order 2021[^f00005].
 
-## 2. Application of article 2 of the 2021 Order
+## 2. Application of article 2 of the 2021 Order[^c-88b1cc0f6356f60e3475f903e1ab8b45]
 
 Paragraphs (1) and (2) of article 2 of the 2021 Order (modification of legislation) apply insofar as—
 
 - (a) it is within the legislative competence of the Scottish Parliament to make the modification paragraph (1) describes, and
 - (b) the 2021 Order does not make that modification.
 
-## 3. Application of article 3 of the 2021 Order
+## 3. Application of article 3 of the 2021 Order[^c-47956448511ef3ba22ef7d31543b6739]
 
 Article 3 of the 2021 Order (variation of order) applies insofar as—
 
@@ -97,8 +101,14 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00002]: Footnote: 2021 CP 530.
 
+[^c-a7f411f651ab74c0bd78fe0af18b2385]: Commencement: [Art. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1) in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1)
+
 [^f00003]: Footnote: The date from which the Convention is provisionally applied will be published on the relevant page on GOV.UK which can be found at: https://www.gov.uk/.
 
 [^f00004]: Footnote: The date on which the Convention enters into force will be published on the relevant page on UK Treaties Online which can be found at: https://www.gov.uk/guidance/uk-treaties.
 
 [^f00005]: Footnote: [S.I. 2021/1088](https://www.legislation.gov.uk/uksi/2021/1088).
+
+[^c-88b1cc0f6356f60e3475f903e1ab8b45]: Commencement: [Art. 2](https://www.legislation.gov.uk/ssi/2021/345/article/2) in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1)
+
+[^c-47956448511ef3ba22ef7d31543b6739]: Commencement: [Art. 3](https://www.legislation.gov.uk/ssi/2021/345/article/3) in force at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/ssi/2021/345/article/1)

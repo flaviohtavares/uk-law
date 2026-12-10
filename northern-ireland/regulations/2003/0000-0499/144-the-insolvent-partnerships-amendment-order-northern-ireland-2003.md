@@ -5,13 +5,13 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised-with-pending-changes
 made_date: '2003-03-03'
-text_date: '2003-04-01'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2003/144
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2003/144/pdfs/nisr_20030144_en.pdf
 - http://www.legislation.gov.uk/nisr/2003/144/data.pdf
-pending_changes: 2
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvent Partnerships (Amendment) Order (Northern Ireland) 2003
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2003-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2003/144
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nisr/2003/144
 >
 > Extent: Northern Ireland.
 
@@ -90,11 +90,7 @@ In Article 7(1) of the 1995 Order (winding up of insolvent partnership as unregi
 
 .
 
-(2) In paragraph 8 of Schedule 4 to the 1995 Order (Articles 104 and 238: Applications to wind up insolvent partnership and to wind up or bankrupt member) in paragraph (2) of modified Articles 104 and 238 after the words “may be presented by” insert the following words –
-
-> - a liquidator (within the meanings of Article 2(b) of the EC Regulation) appointed in proceedings by virtue of Article 3(1) of the EC Regulation, a temporary administrator (within the meaning of Article 38 of the EC Regulation) or
-
-.
+(2)[^c-bf4cdc3deb41195d8d957c1c249c63df] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 6. Amendments to Schedule 9 to the Insolvent Partnerships Order (Northern Ireland) 1995[^c-8067646846be405c212d932b4d24a8fc]
 
@@ -249,6 +245,8 @@ The amendments made by this Order are –
 [^c-e6b8e11228f9cd8e1b2e6952dd047862]: Commencement: Art. 4 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
 
 [^c-d7fb23caf294238d4a88d5cdb1719ba2]: Commencement: Art. 5 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
+
+[^c-bf4cdc3deb41195d8d957c1c249c63df]: Textual amendment: [Art. 5(2)](https://www.legislation.gov.uk/nisr/2003/144/article/5/2) omitted (16.10.2026) by virtue of [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 4 para. 42(2)](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/42/2); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxii)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxii)
 
 [^c-8067646846be405c212d932b4d24a8fc]: Commencement: Art. 6 in operation at 1.4.2003, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2003/144/article/1/1)
 

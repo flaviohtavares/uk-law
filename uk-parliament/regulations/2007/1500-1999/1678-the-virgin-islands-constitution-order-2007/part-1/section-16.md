@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 16
 act: The Virgin Islands Constitution Order 2007
 section: '16'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 16
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 16. Provisions to secure protection of law
+## 16. Provisions to secure protection of law[^c-98f0184d644f7efca92e9d5cc04ff872]
+
+*Extent: E+W+S+N.I.*
 
 (1) If any person is charged with a criminal offence, then, unless the charge is withdrawn, the case shall be afforded a fair hearing within a reasonable time by an independent and impartial court established by law.
 
@@ -59,3 +63,7 @@ and except with that person’s own consent the trial shall not take place in hi
 - (a) subsection (2)(a), to the extent that the law in question imposes on any person charged with a criminal offence the burden of proving particular facts;
 - (b) subsection (2)(e), to the extent that the law in question imposes reasonable conditions that must be satisfied if witnesses called to testify on behalf of an accused person are to be paid their expenses out of public funds; or
 - (c) subsection (4), to the extent that the law in question authorises a court to try a member of a disciplined force for a criminal offence notwithstanding any trial and conviction or acquittal of that member under the disciplinary law of that force; but any court so trying and convicting such a member shall in imposing any sentence take into account any punishment imposed on that member under that disciplinary law.
+
+## Annotations
+
+[^c-98f0184d644f7efca92e9d5cc04ff872]: Commencement: Art. 16 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

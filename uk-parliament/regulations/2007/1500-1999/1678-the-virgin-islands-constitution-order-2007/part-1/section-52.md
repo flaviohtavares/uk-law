@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 52
 act: The Virgin Islands Constitution Order 2007
 section: '52'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/52
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 52
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 52. Appointment of Ministers
+## 52. Appointment of Ministers[^c-eff12e181b568555e2291eabcf49d3fd]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Premier shall be appointed by the Governor as follows—
 
@@ -30,3 +34,7 @@ summary: ''
 (5) If occasion arises for making an appointment of any Minister between a dissolution of the House of Assembly and the polling in the next following general election, a person who was an elected member of the House immediately before the dissolution may be appointed as if he or she were still a member of the House.
 
 (6) Appointments made under this section shall be made by instrument under the public seal.
+
+## Annotations
+
+[^c-eff12e181b568555e2291eabcf49d3fd]: Commencement: Art. 52 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

@@ -474,7 +474,7 @@ OATHS AND AFFIRMATIONS
 
 ### CHAPTER I — PROTECTION OF FUNDAMENTAL RIGHTS AND FREEDOMS OF THE INDIVIDUAL
 
-#### 1. Fundamental rights and freedoms of the individual[^c-d3a5d06bd05e1c1b63a90e9cc7ef156f]
+#### 1. Fundamental rights and freedoms of the individual[^c-1e02753276c4f747b98ca2b817ed484d]
 
 Whereas—
 
@@ -487,7 +487,7 @@ Whereas—
 
 the subsequent provisions of this Chapter shall have effect for the purpose of affording protection to the aforesaid individual rights and freedoms, and to related rights and freedoms, subject to such limitations on that protection as are contained in those provisions, being limitations designed to ensure that the enjoyment of the said rights and freedoms by any individual does not prejudice the rights and freedoms of others or the public interest.
 
-#### 2. Protection of right to life[^c-e00a2bdf5b8eeb1a0481016ca20bea3e]
+#### 2. Protection of right to life[^c-872e59bb61c19be99fb99ad662fb7496]
 
 (1) No person shall be deprived intentionally of his or her life.
 
@@ -499,24 +499,24 @@ the subsequent provisions of this Chapter shall have effect for the purpose of a
 
 or if he or she dies as the result of a lawful act of war.
 
-#### 3. Protection from inhuman treatment[^c-6669397098a2fad8eeb0ad6694442b01]
+#### 3. Protection from inhuman treatment[^c-17f9f867c3a00596f9887806c2cab1fb]
 
 No person shall be subjected to torture or to inhuman or degrading treatment or punishment.
 
-#### 4. Protection from slavery and forced labour[^c-ec3dded7eadb4152c3b4bd05a58f3db8]
+#### 4. Protection from slavery and forced labour[^c-02ea75edc09592dfcde6a189f11f6dba]
 
 (1) No person shall be held in slavery or servitude.
 
 (2) No person shall be required to perform forced labour.
 
-(3) For the purposes of this section, “forced labour” does not include—
+(3) For the purposes of this section, “**forced labour**” does not include—
 
 - (a) any labour required in consequence of the sentence or order of a court;
 - (b) any labour required of a member of a disciplined force in pursuance of his or her duties as such or, in the case of a person who has conscientious objections to service in a naval, military or air force, any labour that that person is required by law to perform in place of such service;
 - (c) any labour required of any person while he or she is lawfully detained that is reasonably necessary in the interests of hygiene or for the maintenance of the place in which he or she is detained; or
 - (d) any labour required during a period of public emergency or in the event of any other emergency or calamity that threatens the life or well-being of the community, to the extent that the requiring of such labour is reasonably justifiable, in the circumstances of any situation arising or existing during that period or as a result of that other emergency or calamity, for the purpose of dealing with that situation.
 
-#### 5. Protection of right to personal liberty[^c-dc48dcb124c197ff81f1d51c23a5fefa]
+#### 5. Protection of right to personal liberty[^c-af8b476e57087e19532605ebb68ab748]
 
 (1) Every person has the right to liberty and security of person.
 
@@ -553,7 +553,7 @@ and who is not released, shall be brought promptly before a court.
 
 (9) For the purposes of subsection (2)(b), a person charged with a criminal offence in respect of whom a special verdict has been returned that he or she was guilty of the act or omission charged but was insane when he or she did the act or made the omission shall be regarded as a person who has been convicted of a criminal offence, and the detention of that person in consequence of such a verdict shall be regarded as detention in execution of the order of a court.
 
-#### 6. Provisions to secure protection of law[^c-1bb52045e1f0a87007c92a347a8e2c2a]
+#### 6. Provisions to secure protection of law[^c-b1cdbba84f9a3d2d794d8151dd41d6b9]
 
 (1) If any person is charged with a criminal offence, then, unless the charge is withdrawn, he or she shall have the right to a fair hearing within a reasonable time by an independent and impartial court established by law.
 
@@ -599,7 +599,7 @@ and who is not released, shall be brought promptly before a court.
 - (b) subsection (2)(e), to the extent that the law in question imposes reasonable conditions that must be satisfied if witnesses called to testify on behalf of an accused person are to be paid their expenses out of public funds; or
 - (c) subsection (6), to the extent that the law in question authorises a court to try a member of a disciplined force for a criminal offence notwithstanding any trial and conviction or acquittal of that member under the disciplinary law of that force, but any court so trying such member and convicting him or her shall in sentencing him or her to any punishment take into account any punishment imposed on him or her under that disciplinary law.
 
-#### 7. Protection of rights of prisoners to humane treatment[^c-66a2159bd675ce100c17a252dccf2add]
+#### 7. Protection of rights of prisoners to humane treatment[^c-304d4ed1294bd24f5b8b5deca8999a19]
 
 All persons deprived of their liberty have the right to be treated with humanity and with respect for the inherent dignity of the human person.
 
@@ -752,7 +752,7 @@ except so far as that provision or, as the case may be, the thing done under its
 
 (2) Subject to subsections (6) and (7), no person shall be treated in a discriminatory manner by any person acting by virtue of any written law or in the performance of the functions of any public office or any public authority.
 
-(3) In this section, the expression “discriminatory” means affording different treatment to different persons on any grounds such as sex, sexual orientation, race, colour, language, religion, political or other opinion, national or social origin, association with a national minority, property, birth or other status.
+(3) In this section, the expression “**discriminatory**” means affording different treatment to different persons on any grounds such as sex, sexual orientation, race, colour, language, religion, political or other opinion, national or social origin, association with a national minority, property, birth or other status.
 
 (4) Subsection (1) shall not apply to any law so far as the law makes provision—
 
@@ -808,7 +808,7 @@ and to make such declarations and orders, issue such writs and give such directi
 
 - (a) In determining any question which has arisen in connection with the interpretation or application of any of the foregoing provisions of this Chapter, every court shall take into account any—
   - (i) judgment, decision, declaration or advisory opinion of the European Court of Human Rights;
-  - (ii) opinion of the European Commission of Human Rights (“the Commission”) given in a report adopted under Article 31 of the Convention;
+  - (ii) opinion of the European Commission of Human Rights (“**the Commission**”) given in a report adopted under Article 31 of the Convention;
   - (iii) decision of the Commission in connection with Article 26 or 27(2) of the Convention;
   - (iv) decision of the Committee of Ministers of the Council of Europe (“the Committee of Ministers”) taken under Article 46 of the Convention;
   - (v) judgment, decision or declaration of a superior court in the United Kingdom on the interpretation or application of the Convention,
@@ -819,7 +819,7 @@ whenever made or given, so far as, in the opinion of the court, it is relevant t
   - (i) the references in subparagraphs (ii) and (iii) of paragraph (a) to Articles 31, 26 and 27(2) are references to those Articles as they respectively had effect immediately before the coming into force of the Eleventh Protocol;
   - (ii) the reference in subparagraph (iv) of paragraph (a) to Article 46 includes a reference to Articles 32 and 54 as they had effect immediately before the coming into force of the Eleventh Protocol; and
   - (iii) the references in paragraph (a) to a report or decision of the Commission or a decision of the Committee of Ministers include references to a report or decision made as provided by paragraphs 3, 4 and 6 of Article 5 of the Eleventh Protocol (transitional provisions).
-- (c) In this subsection “the Convention” means the European Convention on Human Rights; “the Eleventh Protocol” means the protocol to the Convention (restructuring the control machinery established by it) agreed at Strasbourg on 11 May 1994; and “a superior court in the United Kingdom” means any of the following—
+- (c) In this subsection “**the Convention**” means the European Convention on Human Rights; “**the Eleventh Protocol**” means the protocol to the Convention (restructuring the control machinery established by it) agreed at Strasbourg on 11 May 1994; and “**a superior court in the United Kingdom**” means any of the following—
   - (i) the High Court or the Court of Appeal in England;
   - (ii) the High Court of Justiciary or the Court of Session in Scotland;
   - (iii) the High Court or the Court of Appeal in Northern Ireland;
@@ -846,7 +846,7 @@ If a court’s determination of any question arising under this Chapter might af
 
 (1) This section applies if a court is considering whether to grant any relief which, if granted, might affect the exercise of the right to freedom of expression as defined and protected by section 13.
 
-(2) If the person against whom the application for the relief is made (“the respondent”) is neither present nor represented, no such relief shall be granted unless the court is satisfied—
+(2) If the person against whom the application for the relief is made (“**the respondent**”) is neither present nor represented, no such relief shall be granted unless the court is satisfied—
 
 - (a) that the applicant has taken all available steps to notify the respondent; or
 - (b) that there are compelling reasons why the respondent should not be notified.
@@ -864,22 +864,22 @@ If a court’s determination of any question arising under this Chapter might af
 
 (1) In this Chapter, unless the contrary intention appears—
 
-- “contravention” in relation to any requirement includes a failure to comply with that requirement, and cognate expressions shall be construed accordingly;
-- “court” means any court of law or tribunal having jurisdiction in the Falkland Islands, including Her Majesty in Council but excepting a court constituted by or under disciplinary law;
-- “disciplinary law” means a law regulating the discipline of any disciplined force;
-- “disciplined force” means—
+- “**contravention**” in relation to any requirement includes a failure to comply with that requirement, and cognate expressions shall be construed accordingly;
+- “**court**” means any court of law or tribunal having jurisdiction in the Falkland Islands, including Her Majesty in Council but excepting a court constituted by or under disciplinary law;
+- “**disciplinary law**” means a law regulating the discipline of any disciplined force;
+- “**disciplined force**” means—
   - (a) a naval, military or air force;
   - (b) any police force of the Falkland Islands;
   - (c) the prison service of the Falkland Islands;
-- “legal representative” means a person entitled to be in or to enter the Falkland Islands and to practise there before a court;
-- “member” in relation to a disciplined force includes any person who, under the law regulating the discipline of that force, is subject to that discipline; and
-- “minor” means a person who has not attained the age of eighteen years or such other age as may be prescribed for this purpose by any law.
+- “**legal representative**” means a person entitled to be in or to enter the Falkland Islands and to practise there before a court;
+- “**member**” in relation to a disciplined force includes any person who, under the law regulating the discipline of that force, is subject to that discipline; and
+- “**minor**” means a person who has not attained the age of eighteen years or such other age as may be prescribed for this purpose by any law.
 
 (2) In relation to any person who is a member of a disciplined force raised under a law enacted, or having effect as if enacted, by the Legislature, nothing contained in or done under the authority of the disciplinary law of that force shall be held to be inconsistent with or in contravention of the provisions of this Chapter other than sections 2, 3 and 4.
 
 (3) In relation to any person who is a member of a disciplined force raised otherwise than as aforesaid and lawfully present in the Falkland Islands, nothing contained in or done under the authority of the disciplinary law of that force shall be held to be inconsistent with or in contravention of any of the provisions of this Chapter.
 
-(4) In this Chapter “period of public emergency” means any period during which—
+(4) In this Chapter “**period of public emergency**” means any period during which—
 
 - (a) Her Majesty is at war; or
 - (b) the provisions of Part II of the Emergency Powers Order in Council 1939[^f00006], or emergency regulations made under any Ordinance, are in operation in the Falkland Islands.
@@ -907,7 +907,7 @@ If a court’s determination of any question arising under this Chapter might af
 
 and if an applicant referred to in this subsection is not granted Falkland Islands status, he or she shall, subject to section 9(2), be granted a permanent right to remain in the Falkland Islands.
 
-(8) For the purposes of subsection (5), “citizen” means a person who is a British citizen, a British overseas territories citizen or a British Overseas citizen; or who was, at the material time, a citizen of the United Kingdom and Colonies, a British Dependent Territories citizen or a British subject.
+(8) For the purposes of subsection (5), “**citizen**” means a person who is a British citizen, a British overseas territories citizen or a British Overseas citizen; or who was, at the material time, a citizen of the United Kingdom and Colonies, a British Dependent Territories citizen or a British subject.
 
 ### CHAPTER II — THE GOVERNOR
 
@@ -997,7 +997,7 @@ Subject to section 29, any person who has attained the age of eighteen years and
 - (e) if any circumstances arise that, if he or she were not a member of the Legislative Assembly, would cause him or her to be disqualified for election to the Assembly by virtue of paragraph (a), (b), (c), (d), (e), (g) or (h) of section 29(1); or
 - (f) in the circumstances specified in section 31.
 
-(2) In this section, “Falkland Islands status” has the meaning defined in section 22(5).
+(2) In this section, “**Falkland Islands status**” has the meaning defined in section 22(5).
 
 #### 31. Vacation of seat on sentence[^c-74ffde331a9c7001bc1ae5c20be98980]
 
@@ -1033,9 +1033,9 @@ and, in either case, he or she was resident in the Falkland Islands on the quali
 
 (5) In this section—
 
-- (a) “citizen” means a British citizen, a British overseas territories citizen or a British Overseas citizen;
-- (b) “Falkland Islands status” has the meaning defined in section 22(5);
-- (c) “qualifying date” and “qualifying period” means such date or period as may be prescribed by or under any Ordinance as the date or period with reference to which the qualifications of persons for registration as electors for elections of members of the Legislative Assembly are to be ascertained; and a different qualifying period may be prescribed in respect of persons not born in the Falkland Islands;
+- (a) “**citizen**” means a British citizen, a British overseas territories citizen or a British Overseas citizen;
+- (b) “**Falkland Islands status**” has the meaning defined in section 22(5);
+- (c) “qualifying date” and “**qualifying period**” means such date or period as may be prescribed by or under any Ordinance as the date or period with reference to which the qualifications of persons for registration as electors for elections of members of the Legislative Assembly are to be ascertained; and a different qualifying period may be prescribed in respect of persons not born in the Falkland Islands;
 - (d) “resident” has such meaning as may be prescribed by or under any Ordinance.
 
 #### 33. General elections and filling vacant seats[^c-866b086a09110b33f05d5b97e6bfaa89]
@@ -1517,7 +1517,7 @@ The Governor may, in Her Majesty’s name and on Her Majesty’s behalf, constit
 
 (2) The Governor shall be informed of any disciplinary or other management action that is likely to lead to removal from public office, demotion or significant financial penalty, or that is likely to have any adverse consequence as regards the payment of any gratuity or pension to a public officer; and a final decision resulting from any such action may be appealed to the Governor by a public officer who is the subject of the decision.
 
-(3) In this section “Management Code” means a code for the management of the public service issued by the Governor with the approval of a Secretary of State and with the agreement of the Executive Council; and any amendment of the Management Code that affects the discipline or removal of public officers shall require the prior approval of a Secretary of State.
+(3) In this section “**Management Code**” means a code for the management of the public service issued by the Governor with the approval of a Secretary of State and with the agreement of the Executive Council; and any amendment of the Management Code that affects the discipline or removal of public officers shall require the prior approval of a Secretary of State.
 
 (4) This section shall not apply to—
 
@@ -1586,7 +1586,7 @@ the Governor, acting in his or her discretion but whenever possible after consul
 
 (1) Subject to subsections (4) and (7), a person holding the office of Chief Justice, President of the Court of Appeal, Justice of Appeal or Senior Magistrate shall vacate his or her office on the expiration of such period as may be specified in the instrument of his or her appointment to that office; but a Chief Justice, a President of the Court of Appeal or a Justice of Appeal may, unless he or she has been removed from office under subsection (4), sit after the date on which he or she vacates his or her office under this subsection as an acting judge of the Supreme Court or, as the case may be, of the Court of Appeal for such period as may be necessary to enable him or her to deliver judgment or to do any other thing in relation to any proceedings commenced before him or her before that date.
 
-(2) In subsections (3), (4), (5) and (7) “judge” means the Chief Justice, the President of the Court of Appeal, a Justice of Appeal, or an acting judge of the Supreme Court or of the Court of Appeal.
+(2) In subsections (3), (4), (5) and (7) “**judge**” means the Chief Justice, the President of the Court of Appeal, a Justice of Appeal, or an acting judge of the Supreme Court or of the Court of Appeal.
 
 (3) A judge or the Senior Magistrate may be removed from office only for inability to discharge the functions of his or her office (whether arising from infirmity of body or mind or any other cause) or for misbehaviour, and shall not be so removed except in accordance with subsection (4).
 
@@ -1687,26 +1687,26 @@ The Governor shall cause to be kept and used a public seal for the Falkland Isla
 
 (1) In this Constitution, unless the context otherwise requires—
 
-- “Commander British Forces” means the Officer for the time being commanding Her Majesty’s Forces in the Falkland Islands;
-- “financial year” means any period of twelve months beginning on 1 July in any year or such other date as may be prescribed by Ordinance;
-- “the Gazette” means the Falkland Islands Government Gazette;
-- “the Government” means the Government of the Falkland Islands;
-- “the Governor”, in relation to any power conferred on the Governor, means the Governor acting in accordance with the advice of the Executive Council when the Governor has consulted the Council, except where this Constitution specifies that the Governor—
+- “**Commander British Forces**” means the Officer for the time being commanding Her Majesty’s Forces in the Falkland Islands;
+- “**financial year**” means any period of twelve months beginning on 1 July in any year or such other date as may be prescribed by Ordinance;
+- “**the Gazette**” means the Falkland Islands Government Gazette;
+- “**the Government**” means the Government of the Falkland Islands;
+- “**the Governor**”, in relation to any power conferred on the Governor, means the Governor acting in accordance with the advice of the Executive Council when the Governor has consulted the Council, except where this Constitution specifies that the Governor—
   - (a) acts on instructions given by or through a Secretary of State; or
   - (b) acts in his or her discretion or judgement; or
   - (c) acts after consultation with, or in accordance with the advice of, any person or authority other than the Executive Council; or
   - (d) may act against the advice of the Executive Council in accordance with section 67;
-- “law” means any law in force in the Falkland Islands or any part of them, including any instrument having the force of law and any unwritten rule of law, and “lawful” and “lawfully” shall be construed accordingly;
-- “the Legislature” means the Governor acting with the advice and consent of the Legislative Assembly and includes the Governor acting in exercise of the powers conferred on him or her by section 55;
-- “mineral” means any substance, other than water, and whether that substance is in a solid, liquid or gaseous form, which has been formed by or is subject to geological process and any naturally occurring inorganic substance beneath or at the surface of the earth, and whether or not any such substance is under water;
-- “oath” includes affirmation;
-- “oath of allegiance” means the oath of allegiance set out in Annex B to this Constitution;
-- “oath of office” means, in relation to any office, the oath for the due execution of that office set out in Annex B to this Constitution;
-- “oath of secrecy” means the oath of secrecy set out in Annex B to this Constitution;
-- “public office” means any office of emolument in the public service;
-- “public officer” means a person holding or acting in any public office:
-- “the public service” means, subject to subsections (2) and (3), the service of the Crown in a civil capacity in respect of the government of the Falkland Islands, and includes the Police Force and the Falkland Islands Defence Force;
-- “sitting” means, in relation to the Legislative Assembly, the period during which the Assembly is sitting continuously without adjournment and includes any period during which it is in committee.
+- “**law**” means any law in force in the Falkland Islands or any part of them, including any instrument having the force of law and any unwritten rule of law, and “**lawful**” and “**lawfully**” shall be construed accordingly;
+- “**the Legislature**” means the Governor acting with the advice and consent of the Legislative Assembly and includes the Governor acting in exercise of the powers conferred on him or her by section 55;
+- “**mineral**” means any substance, other than water, and whether that substance is in a solid, liquid or gaseous form, which has been formed by or is subject to geological process and any naturally occurring inorganic substance beneath or at the surface of the earth, and whether or not any such substance is under water;
+- “**oath**” includes affirmation;
+- “**oath of allegiance**” means the oath of allegiance set out in Annex B to this Constitution;
+- “**oath of office**” means, in relation to any office, the oath for the due execution of that office set out in Annex B to this Constitution;
+- “**oath of secrecy**” means the oath of secrecy set out in Annex B to this Constitution;
+- “**public office**” means any office of emolument in the public service;
+- “**public officer**” means a person holding or acting in any public office:
+- “**the public service**” means, subject to subsections (2) and (3), the service of the Crown in a civil capacity in respect of the government of the Falkland Islands, and includes the Police Force and the Falkland Islands Defence Force;
+- “**sitting**” means, in relation to the Legislative Assembly, the period during which the Assembly is sitting continuously without adjournment and includes any period during which it is in committee.
 
 (2) In this Constitution, unless the context otherwise requires, references to an office in the public service shall not be construed as including references to the office of—
 
@@ -1737,23 +1737,23 @@ The Governor shall cause to be kept and used a public seal for the Falkland Isla
 
 ### ANNEX A TO THE CONSTITUTION — RULES FOR THE ENACTMENT OF LAWS
 
-**1.**[^c-d3a5d06bd05e1c1b63a90e9cc7ef156f] Matters having no proper relation to each other shall not be provided for by the same law; no law shall contain anything foreign to what the title of the law imparts; and no provision having indefinite duration shall be included in any law expressed to have limited duration.
+**1.**[^c-1be6e16e3df1a8b74dac1af11b2a20d8] Matters having no proper relation to each other shall not be provided for by the same law; no law shall contain anything foreign to what the title of the law imparts; and no provision having indefinite duration shall be included in any law expressed to have limited duration.
 
-**2.**[^c-e00a2bdf5b8eeb1a0481016ca20bea3e] All laws shall be distinguished by titles, and shall be divided into successive sections consecutively numbered, and to every section there shall be annexed a short indication of its contents.
+**2.**[^c-45cfd3cc33e1726750472042b4b01de4] All laws shall be distinguished by titles, and shall be divided into successive sections consecutively numbered, and to every section there shall be annexed a short indication of its contents.
 
-**3.**[^c-6669397098a2fad8eeb0ad6694442b01] All laws shall be numbered consecutively in a separate series for each year commencing in each year with the number one so that—
+**3.**[^c-422a8e158c9aacfe1e4fdf45376cc966] All laws shall be numbered consecutively in a separate series for each year commencing in each year with the number one so that—
 
 - (a) a law assented to by the Governor is included in the series for the year in which it is passed or deemed to have been passed by the Legislative Assembly; and its position in such series is determined by reference to the day on which the Governor gave his or her assent to it;
 - (b) a law assented to by Her Majesty through a Secretary of State is included in the series for the year in which the Governor signified such assent by proclamation in the Gazette; and its position in such series is determined by reference to the day on which assent was so signified.
 
-**4.**[^c-ec3dded7eadb4152c3b4bd05a58f3db8] Copies of all laws shall be printed and each law shall bear the following—
+**4.**[^c-619cfcbfb5167a314292152835ced098] Copies of all laws shall be printed and each law shall bear the following—
 
 - (a) in the case of a law assented to by the Governor, particulars of the date on which he or she gave such assent;
 - (b) in the case of a law assented to by Her Majesty through a Secretary of State, particulars of the day on which the Governor signified such assent to it by proclamation in the Gazette;
 - (c) particulars of the day on which the law was published in the Gazette; and
 - (d) particulars of the day on which the law came into operation or, if that day shall not have been determined, a reference to the provision in the law or otherwise whereby it may be determined.
 
-**5.**[^c-dc48dcb124c197ff81f1d51c23a5fefa] The Governor shall not, without having previously obtained instructions through a Secretary of State, assent to any Bill within any of the following classes, unless such Bill contains a clause suspending its operation until the signification of Her Majesty’s pleasure on the Bill, that is to say—
+**5.**[^c-38bc29b76e424b0b51a5963f7f16e17a] The Governor shall not, without having previously obtained instructions through a Secretary of State, assent to any Bill within any of the following classes, unless such Bill contains a clause suspending its operation until the signification of Her Majesty’s pleasure on the Bill, that is to say—
 
 - (a) any Bill whereby any grant of land or money, or other donation or gratuity may be made to the Governor;
 - (b) any Bill affecting the currency of the Falkland Islands or relating to the issue of banknotes;
@@ -1769,45 +1769,45 @@ The Governor shall cause to be kept and used a public seal for the Falkland Isla
 
 but the Governor may, without such instructions as aforesaid and although the Bill contains no such clause as aforesaid, assent to any such Bill (except a Bill the provisions of which appear to the Governor to be inconsistent with obligations imposed on the United Kingdom by treaty) if the Governor shall have satisfied himself or herself that an urgent necessity exists requiring that the Bill be brought into immediate operation; but in any such case the Governor shall forthwith transmit a copy of the law to a Secretary of State together with his or her reasons for assenting to it.
 
-**6.**[^c-1bb52045e1f0a87007c92a347a8e2c2a] (1) Every Bill (not being a Government measure) intended to affect or benefit some particular person, association or corporate body, shall contain a clause saving the rights of Her Majesty, Her Heirs and Successors, all bodies politic and corporate, and all others except such as are mentioned in the Bill and those claiming by, from or under them.
+**6.**[^c-3991aa0f54955101470a133c996cd2c3] (1) Every Bill (not being a Government measure) intended to affect or benefit some particular person, association or corporate body, shall contain a clause saving the rights of Her Majesty, Her Heirs and Successors, all bodies politic and corporate, and all others except such as are mentioned in the Bill and those claiming by, from or under them.
 
 (2) No such Bill shall be introduced in the Legislative Assembly until due notice has been given by not less than three successive publications of the Bill in the Gazette; and the Governor shall not assent to the Bill in Her Majesty’s name unless it has been so published; and a certificate under the hand of the Governor signifying that such publication has been made shall be transmitted to Her Majesty through a Secretary of State with the Bill.
 
-**7.**[^c-66a2159bd675ce100c17a252dccf2add] When any law has been enacted, the Governor shall at the earliest convenient opportunity transmit through a Secretary of State, for the signification of Her Majesty’s pleasure, a transcript in duplicate of the law duly authenticated under the public seal and by his or her own signature, together with an explanation of the reasons and occasion for the enactment of the law.
+**7.**[^c-1619538653f918da1095933a0a687efa] When any law has been enacted, the Governor shall at the earliest convenient opportunity transmit through a Secretary of State, for the signification of Her Majesty’s pleasure, a transcript in duplicate of the law duly authenticated under the public seal and by his or her own signature, together with an explanation of the reasons and occasion for the enactment of the law.
 
 ### ANNEX B TO THE CONSTITUTION — OATHS AND AFFIRMATIONS
 
-**1.**[^c-d3a5d06bd05e1c1b63a90e9cc7ef156f] Oath (or affirmation) of allegiance
+**1.**[^c-8de662d4071980338da0550a779bbc66] Oath (or affirmation) of allegiance
 
 I, ……………………….., do swear (or solemnly affirm) that I will faithfully bear true allegiance to Her Majesty Queen Elizabeth the Second, Her Heirs and Successors, according to law. So help me God. (To be omitted in affirmation)
 
-**2.**[^c-e00a2bdf5b8eeb1a0481016ca20bea3e] Oath (or affirmation) for due execution of office
+**2.**[^c-5510bf1cd6e1a8ffdc11953e8a97f7a9] Oath (or affirmation) for due execution of office
 
 I,…………………………, do swear (or solemnly affirm) that I will well and truly serve Her Majesty Queen Elizabeth the Second, Her Heirs and Successors, and the people of the Falkland Islands, and will uphold the Constitution and other laws in force in the Falkland Islands, in the office of (here insert description of the office). So help me God. (To be omitted in affirmation).
 
-**3.**[^c-6669397098a2fad8eeb0ad6694442b01] Oath (or affirmation) of Secrecy
+**3.**[^c-9afa79285794dd44033d59b5a085551e] Oath (or affirmation) of Secrecy
 
 I,………………………….,do swear (or solemnly affirm) that I will be a true and faithful Councillor and that I will not, except in the course of my duties as a Councillor or with the authority of the Governor, reveal the business or proceedings of the Executive Council at any meeting of the Council or the nature or contents of any document or any other matter communicated to me in my capacity as a Councillor or for the purposes of any such meeting. So help me God. (To be omitted in affirmation).
 
-**4.**[^c-ec3dded7eadb4152c3b4bd05a58f3db8] Judicial Oath (or affirmation)
+**4.**[^c-23a74dc626f39d1c00d8efdde0f82523] Judicial Oath (or affirmation)
 
 I,…………………………., do swear (or solemnly affirm) that I will well and truly serve Her Majesty Queen Elizabeth the Second, Her Heirs and Successors, in the office of (here insert description of the office) and will do right to all manner of people according to the Constitution and other laws in force in the Falkland Islands, without fear or favour, affection or ill will. So help me God. (To be omitted in affirmation).
 
 ## Annotations
 
-[^c-d3a5d06bd05e1c1b63a90e9cc7ef156f]: Commencement: Sch. para. 1 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-1e02753276c4f747b98ca2b817ed484d]: Commencement: Sch. Pt. 1 para. 1 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-e00a2bdf5b8eeb1a0481016ca20bea3e]: Commencement: Sch. para. 2 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-872e59bb61c19be99fb99ad662fb7496]: Commencement: Sch. Pt. 1 para. 2 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-6669397098a2fad8eeb0ad6694442b01]: Commencement: Sch. para. 3 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-17f9f867c3a00596f9887806c2cab1fb]: Commencement: Sch. Pt. 1 para. 3 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-ec3dded7eadb4152c3b4bd05a58f3db8]: Commencement: Sch. para. 4 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-02ea75edc09592dfcde6a189f11f6dba]: Commencement: Sch. Pt. 1 para. 4 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-dc48dcb124c197ff81f1d51c23a5fefa]: Commencement: Sch. para. 5 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-af8b476e57087e19532605ebb68ab748]: Commencement: Sch. Pt. 1 para. 5 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-1bb52045e1f0a87007c92a347a8e2c2a]: Commencement: Sch. para. 6 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-b1cdbba84f9a3d2d794d8151dd41d6b9]: Commencement: Sch. Pt. 1 para. 6 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
-[^c-66a2159bd675ce100c17a252dccf2add]: Commencement: Sch. para. 7 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-304d4ed1294bd24f5b8b5deca8999a19]: Commencement: Sch. Pt. 1 para. 7 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
 [^c-d820d9ed0948ed320479b23783750c1d]: Commencement: Sch. para. 8 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
@@ -2002,3 +2002,25 @@ I,…………………………., do swear (or solemnly affirm) that I will wel
 [^c-f9329963249e4db7d9def79da5422249]: Commencement: Sch. para. 100 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
 
 [^f00009]: Footnote: [1978 c.30](https://www.legislation.gov.uk/ukpga/1978/30).
+
+[^c-1be6e16e3df1a8b74dac1af11b2a20d8]: Commencement: Sch. Pt. 11 para. 1 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-45cfd3cc33e1726750472042b4b01de4]: Commencement: Sch. Pt. 11 para. 2 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-422a8e158c9aacfe1e4fdf45376cc966]: Commencement: Sch. Pt. 11 para. 3 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-619cfcbfb5167a314292152835ced098]: Commencement: Sch. Pt. 11 para. 4 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-38bc29b76e424b0b51a5963f7f16e17a]: Commencement: Sch. Pt. 11 para. 5 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-3991aa0f54955101470a133c996cd2c3]: Commencement: Sch. Pt. 11 para. 6 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-1619538653f918da1095933a0a687efa]: Commencement: Sch. Pt. 11 para. 7 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-8de662d4071980338da0550a779bbc66]: Commencement: Sch. Pt. 12 para. 1 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-5510bf1cd6e1a8ffdc11953e8a97f7a9]: Commencement: Sch. Pt. 12 para. 2 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-9afa79285794dd44033d59b5a085551e]: Commencement: Sch. Pt. 12 para. 3 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+
+[^c-23a74dc626f39d1c00d8efdde0f82523]: Commencement: Sch. Pt. 12 para. 4 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)

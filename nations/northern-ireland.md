@@ -1357,7 +1357,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Northern Ireland Statutory Rules
 
-7292 in force, by year:
+7289 in force, by year:
 
 | year | in force |
 |---|---|
@@ -1386,10 +1386,10 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2004](../northern-ireland/regulations/2004/) | 269 |
 | [2003](../northern-ireland/regulations/2003/) | 307 |
 | [2002](../northern-ireland/regulations/2002/) | 220 |
-| [2001](../northern-ireland/regulations/2001/) | 212 |
+| [2001](../northern-ireland/regulations/2001/) | 211 |
 | [2000](../northern-ireland/regulations/2000/) | 179 |
 | [1999](../northern-ireland/regulations/1999/) | 229 |
-| [1998](../northern-ireland/regulations/1998/) | 189 |
+| [1998](../northern-ireland/regulations/1998/) | 187 |
 | [1997](../northern-ireland/regulations/1997/) | 324 |
 | [1996](../northern-ireland/regulations/1996/) | 440 |
 | [1995](../northern-ireland/regulations/1995/) | 44 |

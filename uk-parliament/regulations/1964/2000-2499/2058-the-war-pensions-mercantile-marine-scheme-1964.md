@@ -457,6 +457,8 @@ The cases in which a salvage worker who has sustained a qualifying injury, or su
 
 ## SCHEDULE 3 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE MERCHANT NAVY AND THE SEA FISHING SERVICE[^c-d488ae8befdca99bef7c5b6f555cfa25]
 
+[^c-d488ae8befdca99bef7c5b6f555cfa25]
+
 For the purposes of this Schedule—
 
 - (a) a British ship (not being a ship to which Table VI, VII or VIII applies) which is a self-propelled salvage vessel shall be treated—
@@ -697,6 +699,8 @@ ROYAL AIR FORCE AUXILIARY VESSELS
 
 ## SCHEDULE 4 — EQUIVALENT NAVAL RANKS OF MEMBERS OF THE LIGHT VESSEL SERVICE[^c-16cd3c417ae44fd6fc02eb6ba9843cae]
 
+[^c-16cd3c417ae44fd6fc02eb6ba9843cae]
+
 In this Schedule “**certificated**” , in relation to the service of a person in any grade in a tender, means that the person holds a valid certificate of competency under the Merchant Shipping Act 1894 of that grade or of a higher grade.
 
 TABLE I
@@ -751,6 +755,8 @@ LIGHTHOUSE TENDERS AND LIGHTSHIP TENDERS
 
 ## SCHEDULE 5 — EQUIVALENT NAVAL RANKS OF SALVAGE WORKERS[^c-48258273b09df26a06c8bacf95605cf0]
 
+[^c-48258273b09df26a06c8bacf95605cf0]
+
 In this Schedule “**certificated**” means:—
 
 - (a) in relation to the grade of chief motor engineer, the holding of a first class motor certificate of competency or of a first class combined steam and motor certificate of competency; and
@@ -778,6 +784,8 @@ being in either case a certificate issued by the Minister of Transport or any Mi
 | Carpenter | Chief Petty Officer. |
 
 ## SCHEDULE 6[^c-1bd64c7073d20f1226504f937e27a5f9]
+
+[^c-1bd64c7073d20f1226504f937e27a5f9]
 
 The provisions of the Naval Order shall be modified for the purposes of their application to members of the Merchant Navy in the following respects:—
 
@@ -817,63 +825,63 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 
 ## Annotations
 
-[^c-ee51858759f48c95c819289d4b99f127]: Commencement: Art. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-ee51858759f48c95c819289d4b99f127]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-ababfe1c95e3f083f11a52080fcf6b73]: Commencement: Art. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-ababfe1c95e3f083f11a52080fcf6b73]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/1964/2058/article/2) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-2215553a6eb38ea4a3c11f101f98bee9]: Commencement: Art. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-2215553a6eb38ea4a3c11f101f98bee9]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/1964/2058/article/3) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-8f2cfad632f39939a5e9c3763059dcc8]: Commencement: Art. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-8f2cfad632f39939a5e9c3763059dcc8]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/1964/2058/article/4) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-7ce7bed19cdb7708c36fcc5c343b2128]: Commencement: Art. 5 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-7ce7bed19cdb7708c36fcc5c343b2128]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/1964/2058/article/5) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-1daff4ca1eaef3838cb33c4c1a91b9a9]: Commencement: Art. 6 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-1daff4ca1eaef3838cb33c4c1a91b9a9]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/1964/2058/article/6) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-9704123d2ca85bf247f4dcf7bf2e12af]: Commencement: Art. 7 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-9704123d2ca85bf247f4dcf7bf2e12af]: Commencement: [Art. 7](https://www.legislation.gov.uk/uksi/1964/2058/article/7) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-417ff73c07e223745aaab99d968bcc5c]: Commencement: Art. 8 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-417ff73c07e223745aaab99d968bcc5c]: Commencement: [Art. 8](https://www.legislation.gov.uk/uksi/1964/2058/article/8) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-a9098306165af42a1f4bb719f939dc7d]: Commencement: Art. 9 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-a9098306165af42a1f4bb719f939dc7d]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/1964/2058/article/9) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-ea7912c79124edaa78597b87d805ae04]: Commencement: Art. 10 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-ea7912c79124edaa78597b87d805ae04]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/1964/2058/article/10) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-d501c4c1a7b35a5baea3a94efdfee76f]: Commencement: Art. 11 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-d501c4c1a7b35a5baea3a94efdfee76f]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/1964/2058/article/11) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-dc9467257bff8233272b02fad587d9d9]: Commencement: Art. 12 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-dc9467257bff8233272b02fad587d9d9]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/1964/2058/article/12) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-214af637cbf087e00a55ec345790552c]: Commencement: Art. 13 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-214af637cbf087e00a55ec345790552c]: Commencement: [Art. 13](https://www.legislation.gov.uk/uksi/1964/2058/article/13) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-16f8f1a05f94a4e2e211544ca22fe631]: Commencement: Art. 14 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-16f8f1a05f94a4e2e211544ca22fe631]: Commencement: [Art. 14](https://www.legislation.gov.uk/uksi/1964/2058/article/14) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-b500c41812b1ea83032e38e3866234db]: Commencement: Art. 15 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-b500c41812b1ea83032e38e3866234db]: Commencement: [Art. 15](https://www.legislation.gov.uk/uksi/1964/2058/article/15) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-efe4a8c11b9207e469715604205bab16]: Commencement: Art. 16 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-efe4a8c11b9207e469715604205bab16]: Commencement: [Art. 16](https://www.legislation.gov.uk/uksi/1964/2058/article/16) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-5e92dcdb9fe03c95665e82748aab186d]: Commencement: Art. 17 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-5e92dcdb9fe03c95665e82748aab186d]: Commencement: [Art. 17](https://www.legislation.gov.uk/uksi/1964/2058/article/17) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-24b99d5abe3b1e83e3409d9913df045d]: Commencement: Art. 18 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-24b99d5abe3b1e83e3409d9913df045d]: Commencement: [Art. 18](https://www.legislation.gov.uk/uksi/1964/2058/article/18) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-9f9959f06ea8592d25ad56595e5f2b7e]: Commencement: Art. 19 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-9f9959f06ea8592d25ad56595e5f2b7e]: Commencement: [Art. 19](https://www.legislation.gov.uk/uksi/1964/2058/article/19) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-a6a791504427f3e881dd5466dd82a831]: Commencement: Art. 20 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-a6a791504427f3e881dd5466dd82a831]: Commencement: [Art. 20](https://www.legislation.gov.uk/uksi/1964/2058/article/20) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-8a6f6db23790c8227b8bc8196443db27]: Commencement: Art. 21 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-8a6f6db23790c8227b8bc8196443db27]: Commencement: [Art. 21](https://www.legislation.gov.uk/uksi/1964/2058/article/21) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-90ff558aa8dc400bf9bffd1bcda55e2c]: Commencement: Art. 22 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-90ff558aa8dc400bf9bffd1bcda55e2c]: Commencement: [Art. 22](https://www.legislation.gov.uk/uksi/1964/2058/article/22) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-91edf477c5c86d2b2f2f3ce8afdee8ac]: Commencement: Art. 23 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-91edf477c5c86d2b2f2f3ce8afdee8ac]: Commencement: [Art. 23](https://www.legislation.gov.uk/uksi/1964/2058/article/23) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-58f494a2b7cdce450561852d32221594]: Commencement: Art. 24 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-58f494a2b7cdce450561852d32221594]: Commencement: [Art. 24](https://www.legislation.gov.uk/uksi/1964/2058/article/24) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-6369fb05b6b0700b8ca0f26b03d3dbdd]: Commencement: Art. 25 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-6369fb05b6b0700b8ca0f26b03d3dbdd]: Commencement: [Art. 25](https://www.legislation.gov.uk/uksi/1964/2058/article/25) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-3c07d8e312919afb3f46476f89830b8d]: Commencement: Art. 26 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-3c07d8e312919afb3f46476f89830b8d]: Commencement: [Art. 26](https://www.legislation.gov.uk/uksi/1964/2058/article/26) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-aaffb26831bcc47c3ab42bd295a289b7]: Commencement: Art. 27 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-aaffb26831bcc47c3ab42bd295a289b7]: Commencement: [Art. 27](https://www.legislation.gov.uk/uksi/1964/2058/article/27) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-9c16d7bca04c1d41c7ed6d413f7a5d12]: Commencement: Art. 28 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-9c16d7bca04c1d41c7ed6d413f7a5d12]: Commencement: [Art. 28](https://www.legislation.gov.uk/uksi/1964/2058/article/28) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-d6240bfae50aaca430492d5526fc213b]: Commencement: Art. 29 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-d6240bfae50aaca430492d5526fc213b]: Commencement: [Art. 29](https://www.legislation.gov.uk/uksi/1964/2058/article/29) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
 [^f00001]: Footnote: (1949 I, p. 3204).
 
@@ -885,23 +893,23 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 
 [^f00005]: Footnote: (1948 I, p. 3348).
 
-[^c-8a2c4cf08fb065b5b2bbd34f1bcb032b]: Commencement: Sch. 1 para. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-8a2c4cf08fb065b5b2bbd34f1bcb032b]: Commencement: [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/1964/2058/schedule/1/paragraph/1) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-f981c637b25257639c0d3156bf2f0024]: Commencement: Sch. 1 para. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-f981c637b25257639c0d3156bf2f0024]: Commencement: [Sch. 1 para. 2](https://www.legislation.gov.uk/uksi/1964/2058/schedule/1/paragraph/2) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-fb058d49cba05c16f7182e344b2ee73a]: Commencement: Sch. 1 para. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-fb058d49cba05c16f7182e344b2ee73a]: Commencement: [Sch. 1 para. 3](https://www.legislation.gov.uk/uksi/1964/2058/schedule/1/paragraph/3) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-72d96f8859eeadbaa611f0e290dc8d1e]: Commencement: Sch. 1 para. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-72d96f8859eeadbaa611f0e290dc8d1e]: Commencement: [Sch. 1 para. 4](https://www.legislation.gov.uk/uksi/1964/2058/schedule/1/paragraph/4) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-b282fe76fa8a04adfb692cd630255139]: Commencement: Sch. 2 Pt. I in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-b282fe76fa8a04adfb692cd630255139]: Commencement: [Sch. 2 Pt. I](https://www.legislation.gov.uk/uksi/1964/2058/schedule/2/part/I) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-9869db92acb9a227983218435db74de3]: Commencement: Sch. 2 para. 1 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-9869db92acb9a227983218435db74de3]: Commencement: [Sch. 2 para. 1](https://www.legislation.gov.uk/uksi/1964/2058/schedule/2/paragraph/1) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-7bbf0acb2a901cc1b36bb1dd294c2e22]: Commencement: Sch. 2 para. 2 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-7bbf0acb2a901cc1b36bb1dd294c2e22]: Commencement: [Sch. 2 para. 2](https://www.legislation.gov.uk/uksi/1964/2058/schedule/2/paragraph/2) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-3945f3d2b4a5a801b3659d88701013c9]: Commencement: Sch. 2 Pt. III in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-3945f3d2b4a5a801b3659d88701013c9]: Commencement: [Sch. 2 Pt. III](https://www.legislation.gov.uk/uksi/1964/2058/schedule/2/part/III) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-d488ae8befdca99bef7c5b6f555cfa25]: Commencement: Sch. 3 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-d488ae8befdca99bef7c5b6f555cfa25]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/1964/2058/schedule/3) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
 [^f00006]: Footnote: In the case of a home trade passenger ship of under 2,501 tons, of a speed of 15 knots or over, navigating and engineer officers in receipt of “speed money”, also the master, shall be treated as holding the equivalent naval rank which would be appropriate if the ship were of a tonnage of 2,501 to 10,000 tons inclusive.
 
@@ -911,8 +919,8 @@ The Scheme, in applying the 1964 Order in Council with modifications, provides f
 
 [^f00009]: Footnote: If certificated—Sub-Lieutenant.
 
-[^c-16cd3c417ae44fd6fc02eb6ba9843cae]: Commencement: Sch. 4 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-16cd3c417ae44fd6fc02eb6ba9843cae]: Commencement: [Sch. 4](https://www.legislation.gov.uk/uksi/1964/2058/schedule/4) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-48258273b09df26a06c8bacf95605cf0]: Commencement: Sch. 5 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-48258273b09df26a06c8bacf95605cf0]: Commencement: [Sch. 5](https://www.legislation.gov.uk/uksi/1964/2058/schedule/5) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
 
-[^c-1bd64c7073d20f1226504f937e27a5f9]: Commencement: Sch. 6 in force at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)
+[^c-1bd64c7073d20f1226504f937e27a5f9]: Commencement: [Sch. 6](https://www.legislation.gov.uk/uksi/1964/2058/schedule/6) in operation at 1.1.1965, see [art. 1](https://www.legislation.gov.uk/uksi/1964/2058/article/1)

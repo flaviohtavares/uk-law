@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 92
 act: The Virgin Islands Constitution Order 2007
 section: '92'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/92
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 92
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 92. Power to appoint, etc, to public office
+## 92. Power to appoint, etc, to public office[^c-d9867a2100ef5ff984a6068f0403174e]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to this section and to the other provisions of this Constitution, power to make appointments to public offices and to remove and to exercise disciplinary control over persons holding or acting in such offices shall vest in the Governor, acting in accordance with the advice of the Public Service Commission; but the Governor, acting in his or her discretion, may act otherwise than in accordance with that advice if he or she determines that compliance with that advice would prejudice Her Majesty’s service.
 
@@ -38,3 +42,7 @@ summary: ''
 
 - (a) any office to which section 95 applies; or
 - (b) any office in the Police Force.
+
+## Annotations
+
+[^c-d9867a2100ef5ff984a6068f0403174e]: Commencement: Art. 92 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

@@ -3,14 +3,14 @@ title: The Social Security (Gibraltar) Order 2024
 id: uksi/2024/149
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-02-21'
-text_date: null
-extent: null
+text_date: '2024-06-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2024/149
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/149/pdfs/uksi_20240149_en.pdf
-- http://www.legislation.gov.uk/uksi/2024/149/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2024/149/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Social Security (Gibraltar) Order 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2024-06-01.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2024 No. 149
 
@@ -41,7 +45,7 @@ The King’s Most Excellent Majesty in Council
 
 His Majesty, in pursuance of the powers in section 179(1)(a) and (2) of the Social Security Administration Act 1992[^f00001] and of all other powers enabling Him to do so, is pleased, by and with the advice of His Privy Council, to order as follows:
 
-## 1. Citation, commencement, extent and interpretation
+## 1. Citation, commencement, extent and interpretation[^c-c5efd5fb5e9511a3f9e1a0371b08494a]
 
 (1) This Order may be cited as the Social Security (Gibraltar) Order 2024.
 
@@ -53,7 +57,7 @@ His Majesty, in pursuance of the powers in section 179(1)(a) and (2) of the Soci
 
 (5) In this Order “**the Agreement**” means the agreement in the Schedule to this Order as set out in the Exchange of Letters between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar dated 25th January 2024 and 26th January 2024, respectively.
 
-## 2. Modification of legislation
+## 2. Modification of legislation[^c-e56d7ea56703cbc819d57c2447f56fb8]
 
 (1) The legislation to which this paragraph applies is modified to the extent required to give effect to the provisions contained in the Agreement so far as such legislation relates to England and Wales and Scotland.
 
@@ -77,7 +81,7 @@ His Majesty, in pursuance of the powers in section 179(1)(a) and (2) of the Soci
 
 (4) Paragraph (1) also applies to Part 3 of the Social Security Contributions (Transfer of Functions, etc.) (Northern Ireland) Order 1999[^f00014] so far as such provision relates to Northern Ireland.
 
-## 3. Variation of Order
+## 3. Variation of Order[^c-b7e2ce90e379397d1d9b2cb646208b18]
 
 The Family Allowances, National Insurance and Industrial Injuries (Gibraltar) Order 1974[^f00015] is varied in accordance with Article 65 of the Agreement (relationship with the 1974 Exchange of Letters), so far as the Order relates to England and Wales and Scotland.
 
@@ -85,7 +89,7 @@ Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE — Exchange of Letters between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar for the agreement on social security between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar
+## SCHEDULE — Exchange of Letters between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar for the agreement on social security between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar[^c-7429738d97ac0f52d99e9217c8e3bbaa]
 
 Articles 1, 2 and 3
 
@@ -109,7 +113,11 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00001]: Footnote: [1992 c. 5](https://www.legislation.gov.uk/ukpga/1992/5). There are amendments to section 179 but none are relevant to this instrument.
 
+[^c-c5efd5fb5e9511a3f9e1a0371b08494a]: Commencement: Art. 1 in force at 22.2.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/149/article/1/2)
+
 [^f00002]: Footnote: Upon the parties having notified each other that their respective domestic procedures for entry into force have been completed, in accordance with Article 61 of the Agreement, a notice will be published in The Gazette by the Department for Work and Pensions.
+
+[^c-e56d7ea56703cbc819d57c2447f56fb8]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2024/149/article/2) in force at 1.6.2024, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2024/149/article/1/3)
 
 [^f00003]: Footnote: No modifications are made in respect of payments out of the social fund, Christmas bonus, statutory sick pay, or statutory maternity pay because section 179(4)(b)(ii) to (v) of the Social Security Administration Act 1992 excludes these benefits from the scope of the power to modify.
 
@@ -135,4 +143,8 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00014]: Footnote: [S.I. 1999/671](https://www.legislation.gov.uk/uksi/1999/671).
 
+[^c-b7e2ce90e379397d1d9b2cb646208b18]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2024/149/article/3) in force at 1.6.2024, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2024/149/article/1/3)
+
 [^f00015]: Footnote: [S.I. 1974/555](https://www.legislation.gov.uk/uksi/1974/555).
+
+[^c-7429738d97ac0f52d99e9217c8e3bbaa]: Commencement: Sch. in force at 22.2.2024, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/149/article/1/2)

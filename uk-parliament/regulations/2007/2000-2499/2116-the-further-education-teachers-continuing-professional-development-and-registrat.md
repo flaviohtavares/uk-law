@@ -3,16 +3,16 @@ title: The Further Education Teachers’ Continuing Professional Development and
 id: uksi/2007/2116
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-20'
-text_date: null
-extent: null
+text_date: '2007-07-20'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2116
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2116/pdfs/uksiem_20072116_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2116/pdfs/uksi_20072116_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2116/made/data.pdf
-pending_changes: 7
+- http://www.legislation.gov.uk/uksi/2007/2116/data.pdf
+pending_changes: 12
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Further Education Teachers’ Continuing Professional Development and Registration (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (12).** Text as at 2007-07-20. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2116
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 2116
 
@@ -42,17 +48,17 @@ Coming into force
 
 The Secretary of State for Innovation, Universities and Skills makes the following Regulations in exercise of the powers conferred by sections 136(c) and 210(7) of the Education Act 2002[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-d38ae8af91251ac05f41e6e40adf84bf]
 
 These Regulations may be cited as The Further Education Teachers’ Continuing Professional Development and Registration (England) Regulations 2007 and come into force on 1<sup>st</sup> September 2007.
 
-## 2. Application
+## 2. Application[^c-a8f57cef172c6446696d6fb0c16db4f8]
 
 (1) These Regulations apply only in relation to England.
 
 (2) These Regulations do not apply to any person employed as a teacher to teach on courses of higher education only.
 
-## 3. Interpretation
+## 3. Interpretation[^c-154057442a3865ed31d7dbd75829115a]
 
 (1) In these Regulations—
 
@@ -69,7 +75,7 @@ These Regulations may be cited as The Further Education Teachers’ Continuing P
 
 (2) Any reference in these Regulations to a part-time teacher includes a principal or other member of the management staff who spends only part of his time teaching.
 
-## 4. Continuing professional development of teachers
+## 4. Continuing professional development of teachers[^c-0bf8da201e07db18e71e13b068e77e39]
 
 (1) Subject to paragraph (4), every full-time teacher must complete at least 30 hours of CPD each year.
 
@@ -93,7 +99,7 @@ the CPD requirement for that teacher is reduced accordingly, on a pro-rata basis
 
 (6) Every teacher, other than one who is employed solely in a sixth form college and is registered with the GTC(E), must provide the IfL with a record of the CPD which he has undertaken each year, by 31<sup>st</sup> August, for monitoring purposes.
 
-## 5. Registration of teachers
+## 5. Registration of teachers[^c-c68e06ed92bad27331ce6888e502c48a]
 
 (1) Subject to paragraphs (2) and (3), every teacher must—
 
@@ -133,10 +139,20 @@ A full impact assessment has not been produced for this instrument as no impact 
 
 [^f00001]: Footnote: [2002 c.32](https://www.legislation.gov.uk/ukpga/2002/32).
 
+[^c-d38ae8af91251ac05f41e6e40adf84bf]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2116/regulation/1)
+
+[^c-a8f57cef172c6446696d6fb0c16db4f8]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2116/regulation/1)
+
+[^c-154057442a3865ed31d7dbd75829115a]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2116/regulation/1)
+
 [^f00002]: Footnote: [1996 c.18](https://www.legislation.gov.uk/ukpga/1996/18). Part VIII was substituted by Part I of Schedule 4 to the Employment Relations Act [1999 (c. 26)](https://www.legislation.gov.uk/ukpga/1999/26).
+
+[^c-0bf8da201e07db18e71e13b068e77e39]: Commencement: Reg. 4 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2116/regulation/1)
 
 [^f00003]: Footnote: Sections 71 and 73 were both amended by section 17 of the Employment Act [2002 (c.22)](https://www.legislation.gov.uk/ukpga/2002/22) and further amended by paragraphs 31 and 32 of Schedule 1 to the Work and Families Act [2006 (c.18)](https://www.legislation.gov.uk/ukpga/2006/18) respectively.
 
 [^f00004]: Footnote: Sections 80A and 80B were inserted by section 1 of [2002 c.22](https://www.legislation.gov.uk/ukpga/2002/22) and sections 80AA and 80BB (which have not, at the time of making these Regulations, been commenced, were inserted by sections 3 and 4 respectively of [2006 c.18](https://www.legislation.gov.uk/ukpga/2006/18).
 
 [^f00005]: Footnote: Sections 75A and 75B were inserted by section 3 of [2002 c. 22](https://www.legislation.gov.uk/ukpga/2002/22) and amended by paragraphs 33 and 34 of Schedule 1 to [2006 c. 18](https://www.legislation.gov.uk/ukpga/2006/18) respectively.
+
+[^c-c68e06ed92bad27331ce6888e502c48a]: Commencement: Reg. 5 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2116/regulation/1)

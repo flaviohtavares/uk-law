@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.65
 act: The Insolvency Rules 1986
 section: '4.65'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.65
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.65
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.65. Suspension and adjournment[^c-0f276f861049238188fb276b565170e0]
+## 4.65. Suspension and adjournment[^c-0f276f861049238188fb276b565170e0][^c-14691d4324c39480470e1b2aa8b0aad0]
 
 *Extent: E+W*
 
@@ -41,6 +41,8 @@ Failing agreement, the adjournment shall be to the same time and place in the ne
 ## Annotations
 
 [^c-0f276f861049238188fb276b565170e0]: Commencement: [Rule 4.65](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.65) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-14691d4324c39480470e1b2aa8b0aad0]: Modification: [Rule 4.65](https://www.legislation.gov.uk/uksi/1986/1925/article/4.65) applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [52](https://www.legislation.gov.uk/uksi/2009/356/rule/52) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-48172e7d83e47ee6e97d9b8478c490d4]: Textual amendment: Words in [rule 4.65(3)](https://www.legislation.gov.uk/uksi/1986/1925/article/4.65/3) inserted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/article/1), [Sch. para. 55(1)](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/55/1)
 

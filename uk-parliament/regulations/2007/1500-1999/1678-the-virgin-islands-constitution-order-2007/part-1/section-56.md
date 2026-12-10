@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 56
 act: The Virgin Islands Constitution Order 2007
 section: '56'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/56
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 56
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 56. Assignment of responsibilities to Ministers
+## 56. Assignment of responsibilities to Ministers[^c-a790124a07d3ab0003a3465a473920af]
+
+*Extent: E+W+S+N.I.*
 
 (1) The Governor shall, acting in accordance with the advice of the Premier, by directions in writing, assign to any Minister responsibility for the conduct (subject to this Constitution and any other law) of any business of the Government of the Virgin Islands, including responsibility for the administration of any department of government.
 
@@ -29,3 +33,7 @@ summary: ''
 (6) A Minister assigned responsibility for any matter under this section shall exercise his or her responsibility in accordance with the policies of the Government of the Virgin Islands as determined by the Cabinet and in accordance with the collective responsibility of the members of the Cabinet for the policies and decisions of the Government.
 
 (7) The Governor, acting in his or her discretion, may at any time request from a Minister any official papers or seek any official information or advice available to that Minister with respect to a matter for which that Minister is responsible under this section, and shall inform the Premier of any such request.
+
+## Annotations
+
+[^c-a790124a07d3ab0003a3465a473920af]: Commencement: Art. 56 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

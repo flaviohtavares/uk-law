@@ -63,7 +63,7 @@ The Secretary of State makes the following Order in exercise of the power confer
   > - (hb) an offence under section 4 (putting people in fear of violence) or section 4A (stalking involving fear of violence or serious alarm or distress) of the Protection from Harassment Act 1997[^f00005];
 
   ;
-- (c) in sub-paragraph (i) for “to” substitute “, 30, 31(a), 31(b) and”;
+- (c) in sub-paragraph (i) for “to” substitute “, 30, 31(1)(a), 31(1)(b) and”;
 - (d) after sub-paragraph (k) insert—
 
   > - (ka) an offence under section 76 of the Serious Crime Act 2015 (controlling or coercive behaviour in an intimate or family relationship)[^f00006]

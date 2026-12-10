@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **ANIMALS**. Repealed
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Animal Health Act 1981](../../uk-parliament/acts/public/1981/22-animal-health-act-1981/README.md) *(changes pending)* — 556 regulations on this topic made under it
+- [Animal Health Act 1981](../../uk-parliament/acts/public/1981/22-animal-health-act-1981/README.md) *(changes pending)* — 555 regulations on this topic made under it
 - [The Diseases of Animals (Northern Ireland) Order 1981](../../northern-ireland/orders-in-council/1981/1115-the-diseases-of-animals-northern-ireland-order-1981/README.md) *(changes pending)* — 89 regulations on this topic made under it
 - [Animal Welfare Act 2006](../../uk-parliament/acts/public/2006/45-animal-welfare-act-2006/README.md) — 37 regulations on this topic made under it
 - [Animal Health and Welfare (Scotland) Act 2006](../../scotland/acts/2006/11-animal-health-and-welfare-scotland-act-2006/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Destructive Imported Animals Act 1932](../../uk-parliament/acts/public/geo5-22-23/12-destructive-imported-animals-act-1932.md) — 18 regulations on this topic made under it
 - [Agriculture (Miscellaneous Provisions) Act 1968](../../uk-parliament/acts/public/1968/34-agriculture-miscellaneous-provisions-act-1968.md) *(changes pending)* — 16 regulations on this topic made under it
 - [Animals (Scientific Procedures) Act 1986](../../uk-parliament/acts/public/1986/14-animals-scientific-procedures-act-1986/README.md) *(changes pending)* — 16 regulations on this topic made under it
-- [Pests Act 1954](../../uk-parliament/acts/public/eliz2-2-3/68-pests-act-1954.md) — 11 regulations on this topic made under it
+- [Pests Act 1954](../../uk-parliament/acts/public/eliz2-2-3/68-pests-act-1954.md) — 10 regulations on this topic made under it
 - [Animal Health and Welfare Act 1984](../../uk-parliament/acts/public/1984/40-animal-health-and-welfare-act-1984.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Agriculture (Miscellaneous Provisions) Act 1954](../../uk-parliament/acts/public/eliz2-2-3/39-agriculture-miscellaneous-provisions-act-1954.md) — 5 regulations on this topic made under it
 - [Artificial Reproduction of Animals (Northern Ireland) Order 1975](../../northern-ireland/orders-in-council/1975/1834-artificial-reproduction-of-animals-northern-ireland-order-1975.md) *(changes pending)* — 5 regulations on this topic made under it
@@ -26,7 +26,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1324 in force, by year:
+1322 in force, by year:
 
 | year | in force |
 |---|---|
@@ -49,7 +49,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 32 |
 | [2009](2009.md) | 30 |
 | [2008](2008.md) | 29 |
-| [2007](2007.md) | 87 |
+| [2007](2007.md) | 85 |
 | [2006](2006.md) | 52 |
 | [2005](2005.md) | 38 |
 | [2004](2004.md) | 23 |

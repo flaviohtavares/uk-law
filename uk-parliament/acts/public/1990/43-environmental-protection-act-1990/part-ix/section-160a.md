@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 160A
 act: Environmental Protection Act 1990
 section: 160A
 status: revised-with-pending-changes
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/160A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Environmental Protection Act 1990, section 160A
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -36,6 +36,7 @@ summary: ''
 | 45AZC (separation of waste)[^c-9101bf52a5a08306c41a13c02171d881] | any regulations under that section. |
 | 45AA(10) (separate collection of waste: Wales) | any regulations under that section. |
 | 46ZC(1) (civil penalty charges under section 46ZA: procedure and amount) *(Extent: S)*[^c-bb4ee283b92f054ccaadc57cf4c6bc6c] | any regulations under that subsection. *(Extent: S)* |
+| section 47B(1) (targets for local authorities relating to household waste recycling)[^c-c144e4cce90ef09b803ba8cf66ef3d2e] | any regulations under that subsection. |
 | 62ZA (regulation of hazardous waste in England and Wales)[^c-f46fbee944dda024dd3cb6fcb0fdf47b] | regulations that—<br>- (a) provide for conduct to be a criminal offence which is not a criminal offence under existing regulations made by the relevant national authority (within the meaning given by section 62ZA(11)) under section 62ZA,<br>- (b) increase the maximum penalty for a criminal offence under existing regulations made by that authority under that section, or<br>- (c) provide for conduct to be subject to a civil sanction (within the meaning given by section 62ZA(4)) which is not subject to a civil sanction under existing regulations made by that authority under that section. |
 | 78M(4) (offences of not complying with a remediation notice) | any order under that section. |
 | 79(1ZA) (statutory nuisance) | any regulations under that section. |
@@ -74,11 +75,13 @@ summary: ''
 
 [^c-9101bf52a5a08306c41a13c02171d881]: Textual amendment: Words in s. 160A(2) inserted (17.5.2024) by [Environment Act 2021 (c. 30)](https://www.legislation.gov.uk/ukpga/2021/30), [ss. 57(7)](https://www.legislation.gov.uk/ukpga/2021/30/section/57/7), [147(3)](https://www.legislation.gov.uk/ukpga/2021/30/section/147/3) (with [s. 144](https://www.legislation.gov.uk/ukpga/2021/30/section/144)); [S.I. 2024/639](https://www.legislation.gov.uk/uksi/2024/639), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2024/639/regulation/2/a)
 
-[^c-bb4ee283b92f054ccaadc57cf4c6bc6c]: Textual amendment: Words in [s. 160A(2)](https://www.legislation.gov.uk/ukpga/1990/43/section/160A) inserted (S.) (1.8.2025 for specified purposes) by [Circular Economy (Scotland) Act 2024 (asp 13)](https://www.legislation.gov.uk/asp/2024/13), [ss. 15(3)](https://www.legislation.gov.uk/asp/2024/13/section/15/3), [27(2)](https://www.legislation.gov.uk/asp/2024/13/section/27/2); [S.S.I. 2025/170](https://www.legislation.gov.uk/ssi/2025/170), [reg. 2](https://www.legislation.gov.uk/ssi/2025/170/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/170/schedule)
+[^c-bb4ee283b92f054ccaadc57cf4c6bc6c]: Textual amendment: Words in [s. 160A](https://www.legislation.gov.uk/ukpga/1990/43/section/160A) inserted (S.) (1.8.2025 for specified purposes, 4.12.2026 for specified purposes) by [Circular Economy (Scotland) Act 2024 (asp 13)](https://www.legislation.gov.uk/asp/2024/13), [ss. 15(3)](https://www.legislation.gov.uk/asp/2024/13/section/15/3), [27(2)](https://www.legislation.gov.uk/asp/2024/13/section/27/2); [S.S.I. 2025/170](https://www.legislation.gov.uk/ssi/2025/170), [reg. 2](https://www.legislation.gov.uk/ssi/2025/170/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/170/schedule); [S.S.I. 2026/344](https://www.legislation.gov.uk/ssi/2026/344), [reg. 2](https://www.legislation.gov.uk/ssi/2026/344/regulation/2)
+
+[^c-c144e4cce90ef09b803ba8cf66ef3d2e]: Textual amendment: Words in s. 160A(2) inserted (S.) (4.12.2026) by [Circular Economy (Scotland) Act 2024 (asp 13)](https://www.legislation.gov.uk/asp/2024/13), [ss. 17(3)](https://www.legislation.gov.uk/asp/2024/13/section/17/3), [27(2)](https://www.legislation.gov.uk/asp/2024/13/section/27/2); [S.S.I. 2026/344](https://www.legislation.gov.uk/ssi/2026/344), [reg. 2(1)(c)](https://www.legislation.gov.uk/ssi/2026/344/regulation/2/1/c)
 
 [^c-f46fbee944dda024dd3cb6fcb0fdf47b]: Textual amendment: Words in s. 160A(2) inserted (24.1.2022 for E., 7.3.2022 for W.) by [Environment Act 2021 (c. 30)](https://www.legislation.gov.uk/ukpga/2021/30), [s. 60(4)](https://www.legislation.gov.uk/ukpga/2021/30/section/60/4) (with [s. 144](https://www.legislation.gov.uk/ukpga/2021/30/section/144)); [S.I. 2022/48](https://www.legislation.gov.uk/uksi/2022/48), [reg. 2(j)](https://www.legislation.gov.uk/uksi/2022/48/regulation/2/j); [S.I. 2022/223](https://www.legislation.gov.uk/wsi/2022/223), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2022/223/regulation/1/2), [2(b)](https://www.legislation.gov.uk/wsi/2022/223/regulation/2/b)
 
-[^c-f34cde9225869e78dd151e7310495ea6]: Textual amendment: Words in [s. 160A(2)](https://www.legislation.gov.uk/ukpga/1990/43/section/160A/2) inserted (S.) (1.8.2025 for specified purposes) by [Circular Economy (Scotland) Act 2024 (asp 13)](https://www.legislation.gov.uk/asp/2024/13), [ss. 18(3)](https://www.legislation.gov.uk/asp/2024/13/section/18/3), [27(2)](https://www.legislation.gov.uk/asp/2024/13/section/27/2); [S.S.I. 2025/170](https://www.legislation.gov.uk/ssi/2025/170), [reg. 2](https://www.legislation.gov.uk/ssi/2025/170/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/170/schedule)
+[^c-f34cde9225869e78dd151e7310495ea6]: Textual amendment: Words in s. 160A(2) inserted (S.) (1.8.2025 for specified purposes) by [Circular Economy (Scotland) Act 2024 (asp 13)](https://www.legislation.gov.uk/asp/2024/13), [ss. 18(3)](https://www.legislation.gov.uk/asp/2024/13/section/18/3), [27(2)](https://www.legislation.gov.uk/asp/2024/13/section/27/2); [S.S.I. 2025/170](https://www.legislation.gov.uk/ssi/2025/170), [reg. 2](https://www.legislation.gov.uk/ssi/2025/170/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/170/schedule)
 
 [^c-953d919bd2b24fdbb1b5e44b9335cd34]: Textual amendment: Words in s. 160A(2) inserted (24.1.2022) by [Environment Act 2021 (c. 30)](https://www.legislation.gov.uk/ukpga/2021/30), [ss. 62(9)](https://www.legislation.gov.uk/ukpga/2021/30/section/62/9), [147(3)](https://www.legislation.gov.uk/ukpga/2021/30/section/147/3) (with [s. 144](https://www.legislation.gov.uk/ukpga/2021/30/section/144)); [S.I. 2022/48](https://www.legislation.gov.uk/uksi/2022/48), [reg. 2(k)](https://www.legislation.gov.uk/uksi/2022/48/regulation/2/k)
 

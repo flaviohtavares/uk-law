@@ -3,14 +3,14 @@ title: The Administrative Justice and Tribunals Council (Listed Tribunals) (Wale
 id: wsi/2007/2876
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-03'
-text_date: null
-extent: null
+text_date: '2007-11-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/2876
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/2876/pdfs/wsi_20072876_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/2876/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/2876/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Administrative Justice and Tribunals Council (Listed Tribunals) (Wales) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/2876
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2876 (W.250)
 
@@ -41,11 +45,11 @@ Coming into force
 
 The Welsh Ministers make the following Order in exercise of the powers conferred on them by paragraph 25(2) of Schedule 7 to the Tribunals, Courts and Enforcement Act 2007[^f00001]:
 
-## 1. Title, application and commencement
+## 1. Title, application and commencement[^c-ef629e7e9262bd7b08f44245d9e11b5d]
 
 The title of this Order is the Administrative Justice and Tribunals Council (Listed Tribunals) (Wales) Order 2007; it applies in relation to Wales and comes into force on 1 November 2007.
 
-## 2. List of tribunals
+## 2. List of tribunals[^c-08f646e89e7fea6e4aebef5bb853df87]
 
 The tribunals shown in the Schedule to this Order are listed tribunals for the purposes of Schedule 7 to the Tribunals, Courts and Enforcement Act 2007.
 
@@ -55,7 +59,7 @@ First Minister for Wales, one of the Welsh Ministers
 
 3 October 2007
 
-## SCHEDULE — LISTED TRIBUNALS
+## SCHEDULE — LISTED TRIBUNALS[^c-d6bbfd2dfa31b5d472589950b9270a3a]
 
 | *Tribunal* | *Legislation* |
 | --- | --- |
@@ -91,6 +95,12 @@ Broadly speaking, paragraph 27 of Schedule 7 provides that the Welsh Ministers a
 ## Annotations
 
 [^f00001]: Footnote: [2007 c. 15](https://www.legislation.gov.uk/ukpga/2007/15).
+
+[^c-ef629e7e9262bd7b08f44245d9e11b5d]: Commencement: Art. 1 in force at 1.11.2007, see [art. 1](https://www.legislation.gov.uk/wsi/2007/2876/article/1)
+
+[^c-08f646e89e7fea6e4aebef5bb853df87]: Commencement: Art. 2 in force at 1.11.2007, see [art. 1](https://www.legislation.gov.uk/wsi/2007/2876/article/1)
+
+[^c-d6bbfd2dfa31b5d472589950b9270a3a]: Commencement: Sch. in force at 1.11.2007, see [art. 1](https://www.legislation.gov.uk/wsi/2007/2876/article/1)
 
 [^f00002]: Footnote: Functions under the Forestry Act 1967 were transferred to the National Assembly for Wales constituted by the Government of Wales Act [1998 (c. 38)](https://www.legislation.gov.uk/ukpga/1998/38) by the National Assembly for Wales (Transfer of Functions) Order 1999 (S.I. [1999/672](https://www.legislation.gov.uk/uksi/1999/672)), article 2 and Schedule 1, and have been transferred to the Welsh Ministers by the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32), Schedule 11 paragraph 30.
 

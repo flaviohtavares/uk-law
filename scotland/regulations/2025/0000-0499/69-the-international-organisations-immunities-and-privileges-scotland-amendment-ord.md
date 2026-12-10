@@ -3,15 +3,15 @@ title: The International Organisations (Immunities and Privileges) (Scotland) Am
 id: ssi/2025/69
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2025-03-12'
-text_date: null
-extent: null
+text_date: '2025-03-19'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2025/69
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2025/69/pdfs/ssipn_20250069_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2025/69/pdfs/ssi_20250069_en.pdf
-- http://www.legislation.gov.uk/ssi/2025/69/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2025/69/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2025-03-19.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2025 No. 69
 
@@ -46,7 +50,7 @@ In accordance with section 10(1) of that Act, a draft of this instrument has bee
 
 Accordingly, His Majesty is pleased, by and with the advice of His Privy Council, to order as follows.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-8276702330f3da28f43ad6764299ee7b][^c-8276702330f3da28f43ad6764299ee7b]
 
 (1) This Order may be cited as the International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2025.
 
@@ -57,22 +61,22 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 - (a) the day after the day on which this Order is made, or
 - (b) the day on which the Host Country Agreement between the Government of the United Kingdom of Great Britain and Northen Ireland and the European Forest Institute[^f00003] enters into force for the United Kingdom.
 
-## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009
+## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009[^c-8bd1c64a0d47ef1814e63b065d2e8c6c][^c-41afdd9556c04f3addccb6ebd9e623e8][^c-8bd1c64a0d47ef1814e63b065d2e8c6c]
 
-(1) The International Organisations (Immunities and Privileges) (Scotland) Order 2009[^f00004] is amended as follows.
+(1)[^c-8bd1c64a0d47ef1814e63b065d2e8c6c] The International Organisations (Immunities and Privileges) (Scotland) Order 2009[^f00004] is amended as follows.
 
-(2) In schedule 15 (European Organisation for Astronomical Research in the Southern Hemisphere)[^f00005], paragraph 7(5) (high officers), for “to (c)” substitute “and (b)”.
+(2)[^c-8bd1c64a0d47ef1814e63b065d2e8c6c] In schedule 15 (European Organisation for Astronomical Research in the Southern Hemisphere)[^f00005], paragraph 7(5) (high officers), for “to (c)” substitute “and (b)”.
 
 (3) After schedule 20 (International Criminal Police Organization)[^f00006], insert—
 
-- (a) schedule 21 (European Forest Institute) set out in in schedule 1 of this Order,
-- (b) schedule 22 (Global Combat Air Programme International Government Organisation) set out in schedule 2 of this Order.
+- (a)[^c-41afdd9556c04f3addccb6ebd9e623e8] schedule 21 (European Forest Institute) set out in in schedule 1 of this Order,
+- (b)[^c-8bd1c64a0d47ef1814e63b065d2e8c6c] schedule 22 (Global Combat Air Programme International Government Organisation) set out in schedule 2 of this Order.
 
 Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE 1
+## SCHEDULE 1[^c-e6b73a4e243def69eba5ddeb9324981e]
 
 Article 2(3)(a)
 
@@ -218,7 +222,7 @@ Article 2(3)(a)
 >
 > (3) A Member may waive any privilege or immunity granted to their representative under paragraph 7.
 
-## SCHEDULE 2
+## SCHEDULE 2[^c-83dd04e79cf870b6edd02fe73163d7d3][^c-83dd04e79cf870b6edd02fe73163d7d3]
 
 Article 2(3)(b)
 
@@ -387,13 +391,21 @@ Article 2(2) amends paragraph 7(5) of schedule 15 of the 2009 Order to correct a
 
 [^f00002]: Footnote: The function of approving a draft of an Order in Council under section 10 of the 1968 Act has transferred to the Scottish Parliament under section 118 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) in so far as the function is exercisable within devolved competence. Section 118(4) of that Act provides that any reference in a pre-commencement enactment to a requirement for a draft instrument to be approved by either or both Houses of Parliament (as specified in section 118(2)) is to be taken to be a reference to the Scottish Parliament, in relation to the exercise of a devolved function by a person other than a Minister of the Crown, a member of the Scottish Government or a Scottish public authority with mixed functions or no reserved functions. Section 118(4) accordingly includes the powers exercisable by His Majesty in Council.
 
+[^c-8276702330f3da28f43ad6764299ee7b]: Commencement: Art. 1 in force at 13.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2025/69/article/1/2)
+
 [^f00003]: Footnote: Available at https://assets.publishing.service.gov.uk/media/65fc61d4f1d3a0001d32ad65/MS\_5.2024\_UK\_European\_Forest\_Institute\_Host\_Country\_Agreement.pdf.
+
+[^c-8bd1c64a0d47ef1814e63b065d2e8c6c]: Commencement: Art. 2(1)(2)(3)(b) in force at 13.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2025/69/article/1/2)
+
+[^c-41afdd9556c04f3addccb6ebd9e623e8]: Commencement: Art. 2(3)(a) in force at 19.3.2025, see [art. 1(3)](https://www.legislation.gov.uk/ssi/2025/69/article/1/3)
 
 [^f00004]: Footnote: [S.S.I. 2009/44](https://www.legislation.gov.uk/ssi/2009/44); relevantly amended by [S.S.I. 2010/186](https://www.legislation.gov.uk/ssi/2010/186), [S.S.I. 2023/208](https://www.legislation.gov.uk/ssi/2023/208) and [S.S.I. 2024/158](https://www.legislation.gov.uk/ssi/2024/158).
 
 [^f00005]: Footnote: Schedule 15 was inserted by [S.S.I. 2010/186](https://www.legislation.gov.uk/ssi/2010/186) and relevantly amended by [S.S.I. 2024/158](https://www.legislation.gov.uk/ssi/2024/158).
 
 [^f00006]: Footnote: Schedule 20 was inserted by [S.S.I. 2023/208](https://www.legislation.gov.uk/ssi/2023/208).
+
+[^c-e6b73a4e243def69eba5ddeb9324981e]: Commencement: Sch. 1 in force at 19.3.2025, see [art. 1(3)](https://www.legislation.gov.uk/ssi/2025/69/article/1/3)
 
 [^f00007]: Footnote: [1964 c. 81](https://www.legislation.gov.uk/ukpga/1964/81). Schedule 1 was amended by paragraph 1 of schedule 2 of the Diplomatic and Consular Premises [Act 1987 (c. 46)](https://www.legislation.gov.uk/ukpga/1987/46).
 
@@ -402,6 +414,8 @@ Article 2(2) amends paragraph 7(5) of schedule 15 of the 2009 Order to correct a
 [^f00009]: Footnote: [1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46). Section A1 was amended by section 23(5) of the Scotland Act [2012 (c. 11)](https://www.legislation.gov.uk/ukpga/2012/11).
 
 [^f00010]: Footnote: [1968 c. 48](https://www.legislation.gov.uk/ukpga/1968/48).
+
+[^c-83dd04e79cf870b6edd02fe73163d7d3]: Commencement: Sch. 2 in force at 13.3.2025, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2025/69/article/1/2)
 
 [^f00011]: Footnote: [1964 c. 81](https://www.legislation.gov.uk/ukpga/1964/81). Schedule 1 was amended by paragraph 1 of schedule 2 of the Diplomatic and Consular Premises [Act 1987 (c. 46)](https://www.legislation.gov.uk/ukpga/1987/46).
 

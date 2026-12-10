@@ -3,7 +3,7 @@ title: Regulation (EU) No 575/2013 of the European Parliament and of the Council
 act: Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (Text with EEA relevance)
 section: Article 497
 status: revised-with-pending-changes
-text_date: '2026-01-01'
+text_date: '2026-12-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/eur/2013/575/section/Article 497
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Contains material from the European Union, re-used under Commission Decision 2011/833/EU. The EU does not endorse this repository.
@@ -12,7 +12,7 @@ summary: ''
 
 # Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (Text with EEA relevance), section Article 497
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-01-01. See https://www.legislation.gov.uk/changes/affected/eur/2013/575
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/eur/2013/575
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -23,7 +23,7 @@ summary: ''
 1. Where a third-country CCP applies for recognition in accordance with Article 25 of Regulation (EU) No 648/2012, institutions may consider that CCP as a QCCP from the date on which it submitted its application for recognition to the Bank[^c-dd0aff293a8f225fa6ebf59612105b7c] and until one of the following dates:
 
 - (a) where the Treasury have made regulations under[^c-dc5555242b8d596efeb128e47a46832c] Article 25(6) of Regulation (EU) No 648/2012 in relation to the third country in which the CCP is established and that implementing act has entered into force, two years after the date of submission of the application;
-- (b)[^M_C_3bccc871-4f79-4f3e-fb95-d16162a7be8b][^c-62cc358e791377030a04eeb643002758][^c-1ae2ccfe4db7713945e36cea7415d11e][^c-68c3dee80a4e26287e4b421624cf3395] where the Treasury have not yet made regulations under[^c-ffe2d9461bf50b7fb3bc22055a7fefe0] Article 25(6) of Regulation (EU) No 648/2012 in relation to the third country in which the CCP is established or where that implementing act has not yet entered into force, the earlier of the following dates:
+- (b)[^M_C_3bccc871-4f79-4f3e-fb95-d16162a7be8b][^c-62cc358e791377030a04eeb643002758][^c-1ae2ccfe4db7713945e36cea7415d11e][^c-68c3dee80a4e26287e4b421624cf3395] where the [^c-4776db29cd28a5cdfc3ed172cff9777f]Treasury have not yet made regulations under[^c-ffe2d9461bf50b7fb3bc22055a7fefe0] Article 25(6) of Regulation (EU) No 648/2012 in relation to the third country in which the CCP is established or where that implementing act has not yet entered into force, the earlier of the following dates:
   - ((i)) two years after the date of entry into force of the regulations[^c-7ceca580d6629993ebfbb1c191e096cd];
   - ((ii)) for CCPs that submitted the application after 27 June 2019, two years after the date of submission of the application;
   - ((iii)) for those CCPs that submitted the application before 27 June 2019, 28 June 2021.
@@ -77,6 +77,8 @@ the total amount of initial margin communicated to the institution by the CCP in
 [^c-1ae2ccfe4db7713945e36cea7415d11e]: Modification: Art. 497(1)(b)(ii): transitional period extended by 12 months so that it ends five years after the date of the submission of the application (29.11.2024) by [The Central Counterparties (Transitional Provision) (Extension and Amendment) Regulations 2024 (S.I. 2024/923)](https://www.legislation.gov.uk/uksi/2024/923), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/923/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2024/923/regulation/2)
 
 [^c-68c3dee80a4e26287e4b421624cf3395]: Modification: Art. 497(1)(b)(ii): transitional period extended by 12 months so that it ends six years after the date of the submission of the application (28.11.2025) by the [Central Counterparties (Transitional Provision) (Extension and Amendment) Regulations 2025 (S.I. 2025/1030)](https://www.legislation.gov.uk/uksi/2025/1030), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1030/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2025/1030/regulation/2)
+
+[^c-4776db29cd28a5cdfc3ed172cff9777f]: Modification: Art. 497(1)(b)(ii): transitional period extended by 12 months so that it ends seven years after the date of the submission of the application (1.12.2026) by [The Central Counterparties (Transitional Provision) (Extension and Amendment) Regulations 2026 (S.I. 2026/1010)](https://www.legislation.gov.uk/uksi/2026/1010), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1010/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2026/1010/regulation/2)
 
 [^c-ffe2d9461bf50b7fb3bc22055a7fefe0]: Textual amendment: Words in Art. 497(1)(b) substituted (31.12.2020) by [The Capital Requirements (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/1232)](https://www.legislation.gov.uk/uksi/2019/1232), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2019/1232/regulation/1/3), [77(2)(c)(i)](https://www.legislation.gov.uk/uksi/2019/1232/regulation/77/2/c/i); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 

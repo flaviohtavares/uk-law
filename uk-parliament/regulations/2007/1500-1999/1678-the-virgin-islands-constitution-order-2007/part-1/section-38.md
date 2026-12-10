@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 38
 act: The Virgin Islands Constitution Order 2007
 section: '38'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/38
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 38
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 38. Functions of Deputy Governor
+## 38. Functions of Deputy Governor[^c-08a3d8c8ff20642191a3d55c18c59f0c]
+
+*Extent: E+W+S+N.I.*
 
 (1) Subject to subsection (2), the Deputy Governor shall—
 
@@ -32,3 +36,7 @@ summary: ''
 
 - (a) the functions conferred on the Governor by this section; or
 - (b) any functions conferred on the Governor by any Act of the Parliament of the United Kingdom or by any Order of Her Majesty in Council or other instrument made under any such Act other than this Order.
+
+## Annotations
+
+[^c-08a3d8c8ff20642191a3d55c18c59f0c]: Commencement: Art. 38 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

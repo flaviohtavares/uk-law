@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 12.19
 act: The Insolvency Rules 1986
 section: '12.19'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/12.19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 12.19
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -40,6 +40,6 @@ section 184 or (as the case may be) 346 is deemed satisfied as regards the requi
 
 [^c-7acd720672e4e8dc7b01b54d29679dbb]: Commencement: [Rule 12.19](https://www.legislation.gov.uk/uksi/1986/1925/rule/12.19) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-a542159f6cd2f2abc7041fc065acc85b]: Textual amendment: Words in [rule 12.19(1)](https://www.legislation.gov.uk/uksi/1986/1925/article/12.19/1) substituted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [48(a)](https://www.legislation.gov.uk/uksi/2005/527/rule/48/a)
+[^c-a542159f6cd2f2abc7041fc065acc85b]: Textual amendment: Words in rule 12.19(1) substituted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [48(a)](https://www.legislation.gov.uk/uksi/2005/527/rule/48/a)
 
-[^c-c9e5a9172bb0ca8013dc72fc7f43572a]: Textual amendment: Words in [rule 12.19(2)](https://www.legislation.gov.uk/uksi/1986/1925/article/12.19/2) substituted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [48(b)](https://www.legislation.gov.uk/uksi/2005/527/rule/48/b)
+[^c-c9e5a9172bb0ca8013dc72fc7f43572a]: Textual amendment: Words in rule 12.19(2) substituted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [48(b)](https://www.legislation.gov.uk/uksi/2005/527/rule/48/b)

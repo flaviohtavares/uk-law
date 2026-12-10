@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 95
 act: The Virgin Islands Constitution Order 2007
 section: '95'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/95
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 95
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 95. Power to appoint, etc, to legal offices
+## 95. Power to appoint, etc, to legal offices[^c-cc42309728d96436da614c83aae19547]
+
+*Extent: E+W+S+N.I.*
 
 (1) Power to make appointments to the offices to which this section applies, and to remove and to exercise disciplinary control over persons holding or acting in such offices, shall vest in the Governor, acting in accordance with the advice of the Judicial and Legal Services Commission; but the Governor, acting in his or her discretion, may act otherwise than in accordance with that advice if he or she determines that compliance with that advice would prejudice Her Majesty’s service.
 
@@ -42,3 +46,7 @@ and to such other offices in the public service, for appointment to which person
 (9) A person holding the office of Attorney General, Director of Public Prosecutions or Magistrate may only be removed from office for inability to discharge the functions of his or her office (whether arising from infirmity of body or mind or any other cause) or for misbehaviour.
 
 (10) Where the issue of the removal of the Director of Public Prosecutions from office has been referred to the Judicial and Legal Services Commission, the Governor shall suspend the Director of Public Prosecutions from performing the functions of his or her office pending the outcome of the referral.
+
+## Annotations
+
+[^c-cc42309728d96436da614c83aae19547]: Commencement: Art. 95 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

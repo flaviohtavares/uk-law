@@ -3,15 +3,15 @@ title: The European Union and European Atomic Energy Community (Immunities and P
 id: uksi/2021/881
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2021-07-21'
-text_date: null
-extent: null
+text_date: '2021-07-22'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2021/881
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2021/881/pdfs/uksiem_20210881_en.pdf
 - http://www.legislation.gov.uk/uksi/2021/881/pdfs/uksi_20210881_en.pdf
-- http://www.legislation.gov.uk/uksi/2021/881/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2021/881/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The European Union and European Atomic Energy Community (Immunities and Privileges) Order 2021
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-07-22.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2021 No. 881
 
@@ -46,7 +50,7 @@ Accordingly, Her Majesty, in exercise of the powers conferred by section 4B[^f00
 
 ## PART 1 — General
 
-### 1. Citation, commencement, extent and application
+### 1. Citation, commencement, extent and application[^c-aa605bd9328ddc685a6032092d5dafa6]
 
 (1) This Order may cited as the European Union and European Atomic Energy Community (Immunities and Privileges) Order 2021.
 
@@ -56,7 +60,7 @@ Accordingly, Her Majesty, in exercise of the powers conferred by section 4B[^f00
 
 (4) In Scotland, articles 3 to 36 of this Order do not apply in so far as they would, if included in an Act of Scottish Parliament, be within the legislative competence of that Parliament.
 
-### 2. Interpretation
+### 2. Interpretation[^c-9331e583a507b90ff0bf4eaac40d55ae]
 
 In this Order—
 
@@ -78,15 +82,15 @@ In this Order—
 
 ## PART 2 — The European Union and Euratom
 
-### 3. Legal personality
+### 3. Legal personality[^c-1ea4d63e1b4f3baa617c43ad64d3d41b]
 
 The European Union and Euratom shall each have the legal capacities of a body corporate.
 
-### 4. Immunity from jurisdiction
+### 4. Immunity from jurisdiction[^c-801e150422576ec2d78bc1f27c8bcd62]
 
 Within the scope of the Delegation’s Official Activities, the European Union and Euratom shall have immunity from criminal, civil and administrative jurisdiction in the United Kingdom.
 
-### 5. Inviolability of the premises
+### 5. Inviolability of the premises[^c-72a2ed2ee8381fe81bd6c7ab90e652a6]
 
 (1) The Premises shall be inviolable.
 
@@ -96,41 +100,41 @@ Within the scope of the Delegation’s Official Activities, the European Union a
 
 (4) Any person who has entered the Premises with the presumed permission of the Head of Delegation or other designated Staff Member shall, if so requested by the Head of Delegation or other designated Staff Member, leave the Premises immediately.
 
-### 6. Inviolability of archives
+### 6. Inviolability of archives[^c-13e6e6b78e143f997582666f32e72960]
 
 The Archives of the Delegation shall be inviolable.
 
-### 7. Immunity of property
+### 7. Immunity of property[^c-58114b25c70246fdc17513d7d3e5c962]
 
 The property and assets of the Delegation, wheresoever located in the United Kingdom and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation and any other form of interference or taking or foreclosure by executive or legislative action.
 
-### 8. Taxes and duty
+### 8. Taxes and duty[^c-ba282e876781b64be3f7c9c6f413b489]
 
 The Delegation shall be exempt from all direct taxation on its assets, property, income, gains, operations and transactions, except in respect of charges for necessary public services, including fire protection and street lighting.
 
-**9.** The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund on value added tax paid on the purchase of any goods or services which are of substantial value and which are used for official purposes of the Delegation and which are strictly necessary for the exercise of the Delegation’s Official Activities.
+**9.**[^c-b8bff564f89182b7895453be439a01a7][^c-ba282e876781b64be3f7c9c6f413b489] The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund on value added tax paid on the purchase of any goods or services which are of substantial value and which are used for official purposes of the Delegation and which are strictly necessary for the exercise of the Delegation’s Official Activities.
 
-**10.** The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund on insurance premium tax, paid in the course of activities in pursuit of the Delegation’s official purposes and which activities are strictly necessary for the exercise of the Delegation’s Official Activities.
+**10.**[^c-e43475a75587cc3c8b86a69663bf0ba5][^c-ba282e876781b64be3f7c9c6f413b489] The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund on insurance premium tax, paid in the course of activities in pursuit of the Delegation’s official purposes and which activities are strictly necessary for the exercise of the Delegation’s Official Activities.
 
-**11.** The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund of duty (whether customs or excise) paid on imported hydrocarbon oil (within the meaning of the Hydrocarbon Oil Duties Act 1979[^f00008]) or value added tax paid on the importation of such oil which is bought in the United Kingdom and which is used for the official purposes of the Delegation, and which is strictly necessary for its Official Activities.
+**11.**[^c-51857f71665b220a0e42c5a617dcd6fb][^c-ba282e876781b64be3f7c9c6f413b489] The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund of duty (whether customs or excise) paid on imported hydrocarbon oil (within the meaning of the Hydrocarbon Oil Duties Act 1979[^f00008]) or value added tax paid on the importation of such oil which is bought in the United Kingdom and which is used for the official purposes of the Delegation, and which is strictly necessary for its Official Activities.
 
-**12.** (1) The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs from all import and export duties and taxes and from all import or export prohibitions and restrictions on goods (including publications), materials and equipment imported or exported by the Delegation, which are necessary for the exercise of its Official Activities.
+**12.**[^c-d6e9432d96a3b8abf01754483531f13f][^c-ba282e876781b64be3f7c9c6f413b489] (1) The Delegation shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs from all import and export duties and taxes and from all import or export prohibitions and restrictions on goods (including publications), materials and equipment imported or exported by the Delegation, which are necessary for the exercise of its Official Activities.
 
 (2) If the Delegation sells or gives away the goods, materials or equipment imported with relief from duties and taxes under the terms of paragraph (1), it shall provide the Commissioners for Her Majesty’s Revenue and Customs with the respective import declarations and pay the applicable taxes and duties.
 
 (3) In paragraph (2) the value of the goods, materials or equipment to be declared is the value of such goods, materials and equipment at the time of their disposal.
 
-**13.** The exemptions and reliefs granted in articles 8 to12 of this Order are to be subject to compliance with such conditions as the Commissioners for Her Majesty’s Revenue and Customs may prescribe for the protection of the Revenue.
+**13.**[^c-0c95dd5425bbab54a1f2e24cec59612b][^c-ba282e876781b64be3f7c9c6f413b489] The exemptions and reliefs granted in articles 8 to12 of this Order are to be subject to compliance with such conditions as the Commissioners for Her Majesty’s Revenue and Customs may prescribe for the protection of the Revenue.
 
 ## PART 3 — Staff Members, Diplomatic Agents and their Family Members
 
-### 14. Immunity from jurisdiction
+### 14. Immunity from jurisdiction[^c-c7ea56ce4bd44be064539d3e0e1d23b4]
 
 (1) Staff Members who discharge their functions in the United Kingdom shall enjoy immunity from criminal, civil and administrative jurisdiction in respect of the exercise of their functions within the scope of Official Activities during their appointment to the Delegation.
 
 (2) The immunity provided for in paragraph (1) shall extend to words written and spoken.
 
-**15.** (1) Diplomatic Agents, and their Family Members, shall have immunity from criminal, civil and administrative jurisdiction including any measures of execution.
+**15.**[^c-e170c3a9511fa17fc911e120b773aed9][^c-c7ea56ce4bd44be064539d3e0e1d23b4] (1) Diplomatic Agents, and their Family Members, shall have immunity from criminal, civil and administrative jurisdiction including any measures of execution.
 
 (2) The immunity provided for in paragraph (1) shall not apply in respect of—
 
@@ -138,12 +142,12 @@ The Delegation shall be exempt from all direct taxation on its assets, property,
 - (b) an action relating to succession in which the Diplomatic Agent or Family Member is involved as executor, administrator, heir or legatee as a private person and not on behalf of the European Union; or
 - (c) an action relating to any professional or commercial activity exercised by the Diplomatic Agent or Family Member outside their Official Activities.
 
-**16.** No immunity conferred on a person by this Order applies in relation to—
+**16.**[^c-2a182da02dd80c43fb58351ccc7ed998][^c-c7ea56ce4bd44be064539d3e0e1d23b4] No immunity conferred on a person by this Order applies in relation to—
 
 - (a) a road traffic offence, including an alleged road traffic offence; or
 - (b) a civil action brought against the person by a third party for damages resulting from an accident caused by a motor vehicle belonging to, or operated by or on behalf of, the person.
 
-### 17. The giving of evidence as a witness
+### 17. The giving of evidence as a witness[^c-9cddb18a4f762b7ecf825fc4323fa359]
 
 (1) Diplomatic Agents and their Family Members shall not be obliged to give evidence as a witness.
 
@@ -152,7 +156,7 @@ The Delegation shall be exempt from all direct taxation on its assets, property,
 - (a) a road traffic offence, including an alleged road traffic offence; or
 - (b) a civil action brought against the person by a third party for damages resulting from an accident caused by a motor vehicle belonging to, or operated by or on behalf of, the person.
 
-### 18. Inviolability
+### 18. Inviolability[^c-71a7534c7aed99a820fb5711ef725e93]
 
 (1) Staff Members enjoy the like immunity from personal arrest or detention as is accorded to a diplomatic agent under the Diplomatic Privileges Act 1964[^f00009].
 
@@ -163,60 +167,60 @@ The Delegation shall be exempt from all direct taxation on its assets, property,
 - (a) a road traffic offence, including an alleged road traffic offence; or
 - (b) a civil action brought against the person by a third party for damages resulting from an accident caused by a motor vehicle belonging to, or operated by or on behalf of, the person.
 
-**19.** Staff Members enjoy the like inviolability, in respect of papers and correspondence related to their Official Activities, as is accorded to a diplomatic agent under the Diplomatic Privileges Act 1964.
+**19.**[^c-0658d6827fe5fac49b85488dc4040024][^c-71a7534c7aed99a820fb5711ef725e93] Staff Members enjoy the like inviolability, in respect of papers and correspondence related to their Official Activities, as is accorded to a diplomatic agent under the Diplomatic Privileges Act 1964.
 
-**20.** Diplomatic Agents enjoy the like inviolability of their residence as is accorded to a diplomatic agent under the Diplomatic Privileges Act 1964.
+**20.**[^c-b801625ea68ccd5f7e532f1a440c4859][^c-71a7534c7aed99a820fb5711ef725e93] Diplomatic Agents enjoy the like inviolability of their residence as is accorded to a diplomatic agent under the Diplomatic Privileges Act 1964.
 
-**21.** (1) The personal baggage of Diplomatic Agents and their Family Members shall be exempt from inspection, unless there are serious grounds for presuming that it contains articles other than those for their personal use or the official use of the Delegation, including articles intended for their establishment, or articles the import or export of which is prohibited by the law of the United Kingdom or controlled by its quarantine regulations.
+**21.**[^c-9ef5bca26bc438a04104db93330c26d5][^c-71a7534c7aed99a820fb5711ef725e93] (1) The personal baggage of Diplomatic Agents and their Family Members shall be exempt from inspection, unless there are serious grounds for presuming that it contains articles other than those for their personal use or the official use of the Delegation, including articles intended for their establishment, or articles the import or export of which is prohibited by the law of the United Kingdom or controlled by its quarantine regulations.
 
 (2) Such inspection shall be conducted only in the presence of the Diplomatic Agent or Family Member concerned, or their authorised representative.
 
-### 22. Immigration
+### 22. Immigration[^c-8eed683cdd436f1984f31a56014e13c4]
 
 Staff Members who discharge their functions in the United Kingdom, together with their Family Members, shall be exempt from any provision of the Immigration Act 1971[^f00010] relating to those who are not patrial except any provision relating to deportation.
 
-### 23. Relief from Duties
+### 23. Relief from Duties[^c-42d8dfca0ef7003bb6b468810ef535d0]
 
 (1) At the time of taking up their appointment, a Staff Member shall have relief from customs duties on the importation of furniture and personal effects, including at least one motor vehicle, that such items are for the personal use of the Staff Member or their Family Members. They shall also have the right to export such furniture and personal effects on the terminations of the Staff Member’s functions.
 
 (2) The right to relief provided for in paragraph (1) is subject to the conditions governing the disposal of goods imported into the United Kingdom under relief and to general restrictions applied in the United Kingdom to imports and exports.
 
-**24.** In addition to the relief granted in article 23 of this Order, Diplomatic Agents and their Family Members shall have relief from duties (whether of customs or excise) and taxes, and related charges other than charges for storage, cartage and similar services, on the importation of articles for his or her personal use, including articles intended for their establishment.
+**24.**[^c-8fb344137eb21498d55c9be5b598f409][^c-42d8dfca0ef7003bb6b468810ef535d0] In addition to the relief granted in article 23 of this Order, Diplomatic Agents and their Family Members shall have relief from duties (whether of customs or excise) and taxes, and related charges other than charges for storage, cartage and similar services, on the importation of articles for his or her personal use, including articles intended for their establishment.
 
-### 25. Income Tax
+### 25. Income Tax[^c-c8a6adff395f0d071ab8590bf60a6b38]
 
 Provided that the persons concerned are liable to pay tax for the benefit of the European Union on their salaries and emoluments paid to them by the European Union, Staff Members shall be exempt from national taxation on salaries and emoluments paid by the European Union.
 
-### 26. Compulsory contributions
+### 26. Compulsory contributions[^c-30f696bef45e3ea6fc269e329faf79b4]
 
 (1) Staff Members shall be exempt with respect to their employment with the Delegation from all compulsory contributions to domestic social security bodies.
 
 (2) Staff Members shall not be entitled to any benefits paid by domestic social security bodies from the date of their appointment to the Delegation.
 
-### 27. Capital Gains Tax
+### 27. Capital Gains Tax[^c-bb5d82a85aeee2e984645e244acba5b0]
 
 Diplomatic Agents and their Family Members shall be exempt from capital gains tax, except in respect of such tax imposed in respect of—
 
 - (a) immovable property not occupied by them as a principal residence; and
 - (b) investments in commercial undertakings in the United Kingdom.
 
-### 28. Council Tax
+### 28. Council Tax[^c-bad3fe58feae3203fb4dcad475efe588]
 
 Staff Members who discharge their functions in the United Kingdom shall be accorded the same relief from council tax, as is accorded to or in respect of the head of a diplomatic mission under the Diplomatic Privileges Act 1964.
 
-### 29. Motor vehicles
+### 29. Motor vehicles[^c-df5782fb7c569d2489f14de2b4db5f0e]
 
 Diplomatic Agents and their Family Members shall have relief from motor vehicle tax and Value Added Tax in respect of the purchase of new motor vehicles, under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs.
 
-### 30. Relief in respect of oil
+### 30. Relief in respect of oil[^c-caded61d5f9b68731187935df0efad0a]
 
 Diplomatic Agents and their Family Members shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund of duty (whether customs or excise) paid on imported hydrocarbon oil (within the meaning of the Hydrocarbon Oil Duties Act 1979) or value added tax paid on the importation of such oil which is bought in the United Kingdom by or on behalf of the Diplomatic Agent or their Family Member.
 
-### 31. Relief from VAT for the Head of Delegation
+### 31. Relief from VAT for the Head of Delegation[^c-064020ab79887e33c07848e37b5a5b4e]
 
 Unless they are a British nationals or permanent residents of the United Kingdom, the Head of Delegation will have relief from value added tax on the supply of fine quality goods of United Kingdom manufacture purchased on a substantial scale for the furnishing of their principal residence as is accorded by the United Kingdom to or in respect of the head of a diplomatic mission.
 
-### 32. British Nationals and Permanent Residents
+### 32. British Nationals and Permanent Residents[^c-8b0adaeeed739676b3b8dadf1488e31f]
 
 (1) The privileges and immunities referred to in article 22 of this Order shall not apply to any Staff Member or Family Member if they are a British citizen, British overseas territories citizen, British Overseas citizen, British National (Overseas) or a permanent resident of the United Kingdom.
 
@@ -232,7 +236,7 @@ Unless they are a British nationals or permanent residents of the United Kingdom
 - (a) a British citizen, British overseas territories citizen, British Overseas citizen, British National (Overseas), unless they are also a national of a European Union state and not resident in the UK at the time of notification in accordance with Article 24 of the Agreement; or
 - (b) a permanent resident of the United Kingdom.
 
-### 33. Commencement and termination of functions
+### 33. Commencement and termination of functions[^c-5b7fe8d1f115f056094079e886e9e339]
 
 (1) Every person notified to the Foreign, Commonwealth and Development Office in accordance with Article 24 of the Agreement and who is entitled to privileges and immunities pursuant to this Order shall enjoy such privileges and immunities from the moment they enter the territory of the United Kingdom for the purpose of taking up of functions, or if already in its territory, from the moment when they are so notified.
 
@@ -251,7 +255,7 @@ Unless they are a British nationals or permanent residents of the United Kingdom
 
 ## PART 4 — Waiver
 
-**34.** (1) The privileges and immunities provided for in this Order may be waived by the European Union upon request from the relevant United Kingdom authorities, whose request will be transmitted by the Foreign, Commonwealth and Development Office to the Delegation.
+**34.**[^c-a3cea2c3bc5e43934356f3946f5223b6] (1) The privileges and immunities provided for in this Order may be waived by the European Union upon request from the relevant United Kingdom authorities, whose request will be transmitted by the Foreign, Commonwealth and Development Office to the Delegation.
 
 (2) A waiver under paragraph (1) must be express.
 
@@ -261,14 +265,14 @@ Unless they are a British nationals or permanent residents of the United Kingdom
 
 ## PART 5 — Cessation and Saving of Retained EU Rights
 
-**35.** Subject to article 36 of this Order, any rights, powers, liabilities, obligations, restrictions, remedies and procedures which—
+**35.**[^c-e61041c2ceedd0441e9bcc6beb8dd23d] Subject to article 36 of this Order, any rights, powers, liabilities, obligations, restrictions, remedies and procedures which—
 
 - (a) continue by virtue of sections 4(1) or 7A of the European Union (Withdrawal) Act 2018[^f00011]; and
 - (b) are derived from Articles 10, 11, 12 and 13 of Protocol (No 7) on the privileges and immunities of the European Union attached to the Treaty on the Functioning of the European Union;
 
 which would, but for this article, accrue to or apply to a person to whom this Order applies, cease to be recognised and available in domestic law (and to be enforced, allowed and followed accordingly), in respect of such persons, from the time the person enjoys privileges and immunities under this Order until the time specified in articles 33(3)(a), 33(3)(b), 33(4), or 33(5) of this Order.
 
-**36.** Nothing in article 35 of this Order shall affect any right to immunity derived from Articles 10 or 11(a) of Protocol 7 of the Treaty on the Functioning of the European Union, which is recognised and available in domestic law, with respect to acts performed by a person in their official capacity prior to the time the person began to enjoy privileges and immunities under this Order.
+**36.**[^c-d3e84c5e6db7d10fa697a2603af6f09b] Nothing in article 35 of this Order shall affect any right to immunity derived from Articles 10 or 11(a) of Protocol 7 of the Treaty on the Functioning of the European Union, which is recognised and available in domestic law, with respect to acts performed by a person in their official capacity prior to the time the person began to enjoy privileges and immunities under this Order.
 
 Ceri King
 
@@ -300,6 +304,10 @@ An impact assessment has not been produced for this Order as no, or no significa
 
 [^f00002]: Footnote: Section 4B was inserted by section 5 of the International Organisations Act [2005 (c. 20)](https://www.legislation.gov.uk/ukpga/2005/20) and amended by section 27 of the European Union (Future Relationship) Act [2020 (c. 29)](https://www.legislation.gov.uk/ukpga/2020/29).
 
+[^c-aa605bd9328ddc685a6032092d5dafa6]: Commencement: Art. 1 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-9331e583a507b90ff0bf4eaac40d55ae]: Commencement: Art. 2 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
 [^f00003]: Footnote: The Agreement will be published on the relevant page on UK Treaties Online which can be found at this link http://www.gov.uk/uk-treaties.
 
 [^f00004]: Footnote: OJ No. C 326, 26.10.2012, pp.13-390.
@@ -310,10 +318,78 @@ An impact assessment has not been produced for this Order as no, or no significa
 
 [^f00007]: Footnote: OJ No. C 327, 26.10.2012, pp.1-107.
 
+[^c-1ea4d63e1b4f3baa617c43ad64d3d41b]: Commencement: Art. 3 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-801e150422576ec2d78bc1f27c8bcd62]: Commencement: Art. 4 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-72a2ed2ee8381fe81bd6c7ab90e652a6]: Commencement: Art. 5 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-13e6e6b78e143f997582666f32e72960]: Commencement: Art. 6 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-58114b25c70246fdc17513d7d3e5c962]: Commencement: Art. 7 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-ba282e876781b64be3f7c9c6f413b489]: Commencement: Art. 8 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-b8bff564f89182b7895453be439a01a7]: Commencement: Art. 9 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-e43475a75587cc3c8b86a69663bf0ba5]: Commencement: Art. 10 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-51857f71665b220a0e42c5a617dcd6fb]: Commencement: Art. 11 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
 [^f00008]: Footnote: [1979 c. 5](https://www.legislation.gov.uk/ukpga/1979/5).
+
+[^c-d6e9432d96a3b8abf01754483531f13f]: Commencement: Art. 12 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-0c95dd5425bbab54a1f2e24cec59612b]: Commencement: Art. 13 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-c7ea56ce4bd44be064539d3e0e1d23b4]: Commencement: Art. 14 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-e170c3a9511fa17fc911e120b773aed9]: Commencement: Art. 15 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-2a182da02dd80c43fb58351ccc7ed998]: Commencement: Art. 16 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-9cddb18a4f762b7ecf825fc4323fa359]: Commencement: Art. 17 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-71a7534c7aed99a820fb5711ef725e93]: Commencement: Art. 18 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
 
 [^f00009]: Footnote: [1964 c. 81](https://www.legislation.gov.uk/ukpga/1964/81).
 
+[^c-0658d6827fe5fac49b85488dc4040024]: Commencement: Art. 19 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-b801625ea68ccd5f7e532f1a440c4859]: Commencement: Art. 20 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-9ef5bca26bc438a04104db93330c26d5]: Commencement: Art. 21 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-8eed683cdd436f1984f31a56014e13c4]: Commencement: Art. 22 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
 [^f00010]: Footnote: [1971 c. 77](https://www.legislation.gov.uk/ukpga/1971/77).
 
+[^c-42d8dfca0ef7003bb6b468810ef535d0]: Commencement: Art. 23 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-8fb344137eb21498d55c9be5b598f409]: Commencement: Art. 24 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-c8a6adff395f0d071ab8590bf60a6b38]: Commencement: Art. 25 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-30f696bef45e3ea6fc269e329faf79b4]: Commencement: Art. 26 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-bb5d82a85aeee2e984645e244acba5b0]: Commencement: Art. 27 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-bad3fe58feae3203fb4dcad475efe588]: Commencement: Art. 28 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-df5782fb7c569d2489f14de2b4db5f0e]: Commencement: Art. 29 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-caded61d5f9b68731187935df0efad0a]: Commencement: Art. 30 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-064020ab79887e33c07848e37b5a5b4e]: Commencement: Art. 31 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-8b0adaeeed739676b3b8dadf1488e31f]: Commencement: Art. 32 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-5b7fe8d1f115f056094079e886e9e339]: Commencement: Art. 33 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-a3cea2c3bc5e43934356f3946f5223b6]: Commencement: Art. 34 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
+[^c-e61041c2ceedd0441e9bcc6beb8dd23d]: Commencement: Art. 35 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)
+
 [^f00011]: Footnote: [2018 c. 16](https://www.legislation.gov.uk/ukpga/2018/16). Section 4 is amended, and section 7A added, by the European Union (Withdrawal Agreement) Act [2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1).
+
+[^c-d3e84c5e6db7d10fa697a2603af6f09b]: Commencement: Art. 36 in force at 22.7.2021, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/881/article/1/2)

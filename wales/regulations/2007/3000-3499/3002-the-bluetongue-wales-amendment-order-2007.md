@@ -3,14 +3,14 @@ title: The Bluetongue (Wales) (Amendment) Order 2007
 id: wsi/2007/3002
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-18'
-text_date: null
-extent: null
+text_date: '2007-10-18'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3002
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3002/pdfs/wsi_20073002_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3002/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3002/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Bluetongue (Wales) (Amendment) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-18. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3002
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3002 (W. 259)
 
@@ -41,7 +45,7 @@ This Order makes provision for a purpose mentioned in section 2(2) of the Europe
 
 The Welsh Ministers make the following Order in exercise of the powers conferred by paragraph 1A of Schedule 2 to the European Communities Act 1972[^f00003] and sections 1, 8(1), 17(1) and 35 of the Animal Health Act 1981[^f00004] and now vested in them[^f00005].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-75702f9d5fbfbcffba37d71f8a4fb02d]
 
 This Order—
 
@@ -49,7 +53,7 @@ This Order—
 - (b) applies in relation to Wales; and
 - (c) comes into force at 4:45p.m. on 18 October 2007.
 
-## 2. Amendment
+## 2. Amendment[^c-a0b868a6726596d7cd9aa2f02c3c3822]
 
 The Bluetongue (Wales) Order 2003 is amended in accordance with the Schedule.
 
@@ -63,15 +67,15 @@ First Minister for Wales, one of the Welsh Ministers
 
 Article 2
 
-**1.** In article 2 in the definition of “Chief Veterinary Officer” (“*Prif Swyddog Milfeddygol*”) substitute for the words “of the Department for Environment, Food and Rural Affairs” the words “appointed by the Welsh Ministers”.
+**1.**[^c-c659049a882528902f2bfa6a8043137f] In article 2 in the definition of “Chief Veterinary Officer” (“*Prif Swyddog Milfeddygol*”) substitute for the words “of the Department for Environment, Food and Rural Affairs” the words “appointed by the Welsh Ministers”.
 
-**2.** Omit article 8(2)(c).
+**2.**[^c-c0e782172f999d6ee7e75487dfc608ff] Omit article 8(2)(c).
 
-**3.** In paragraph 9(1)(d) replace “.” at the end of the subparagraph with “;” and insert new subparagraph (e) as follows—
+**3.**[^c-bf086023ba63c319269704fa552604ff] In paragraph 9(1)(d) replace “.” at the end of the subparagraph with “;” and insert new subparagraph (e) as follows—
 
 > - (e) require the slaughter of any animal which is affected by disease or which he or she suspects may be affected by disease or have been exposed to infection.
 
-**4.** For articles 10, 11 and 12 substitute—
+**4.**[^c-a6e9aff6cc710ed62ea023a7fdaec79d] For articles 10, 11 and 12 substitute—
 
 > **10. Measures when disease is confirmed**
 >
@@ -149,7 +153,7 @@ Article 2
 
 .
 
-**5.** For article 14 substitute——
+**5.**[^c-719f8779f770e18badf3429f86b254a8] For article 14 substitute——
 
 > **14. General duties of occupiers and keepers**
 >
@@ -197,3 +201,17 @@ No regulatory impact assessment has been prepared for this Order as no impact on
 [^f00004]: Footnote: [1981 c. 22](https://www.legislation.gov.uk/ukpga/1981/22).
 
 [^f00005]: Footnote: Functions transferred to the National Assembly for Wales by [SI 1999/672](https://www.legislation.gov.uk/uksi/1999/672) and [SI 2004/3044](https://www.legislation.gov.uk/uksi/2004/3044). By virtue of paragraph 30 of Schedule 11 to the Government of Wales Act 2006, these functions are now exercisable by the Welsh Ministers.
+
+[^c-75702f9d5fbfbcffba37d71f8a4fb02d]: Commencement: Art. 1 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-a0b868a6726596d7cd9aa2f02c3c3822]: Commencement: Art. 2 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-c659049a882528902f2bfa6a8043137f]: Commencement: Sch. para. 1 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-c0e782172f999d6ee7e75487dfc608ff]: Commencement: Sch. para. 2 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-bf086023ba63c319269704fa552604ff]: Commencement: Sch. para. 3 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-a6e9aff6cc710ed62ea023a7fdaec79d]: Commencement: Sch. para. 4 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)
+
+[^c-719f8779f770e18badf3429f86b254a8]: Commencement: Sch. para. 5 in force at 18.10.2007 at 4:45 p.m., see [art. 1(c)](https://www.legislation.gov.uk/wsi/2007/3002/article/1/c)

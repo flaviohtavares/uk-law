@@ -5,13 +5,13 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1986-11-10'
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1986/1925/pdfs/uksi_19861925_en.pdf
 - http://www.legislation.gov.uk/uksi/1986/1925/data.pdf
-pending_changes: 1414
+pending_changes: 1191
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvency Rules 1986
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -1798,6 +1798,6 @@ The Arrangement of Rules at the beginning of the statutory instrument lists the 
 
 [^c-c5eaab65272188f4ce7782597f0c6150]: Textual amendment: Pt. 7 Ch. 6 substituted (26.4.1999) by [The Insolvency (Amendment) (No. 2) Rules 1999 (S.I. 1999/1022)](https://www.legislation.gov.uk/uksi/1999/1022), [rule 1](https://www.legislation.gov.uk/uksi/1999/1022/rule/1), [Sch. para. 3](https://www.legislation.gov.uk/uksi/1999/1022/schedule/paragraph/3)
 
-[^c-34ba70ac6891607a7f4663a3c96683ff]: Textual amendment: [Ch. 7 Pt. 7](https://www.legislation.gov.uk/uksi/1986/1925/chapter/7/part/7) heading substituted (1.10.2007) by [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 1 para. 12(4)](https://www.legislation.gov.uk/uksi/2007/1898/schedule/1/paragraph/12/4)
+[^c-34ba70ac6891607a7f4663a3c96683ff]: Textual amendment: Ch. 7 Pt. 7 heading substituted (1.10.2007) by [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 1 para. 12(4)](https://www.legislation.gov.uk/uksi/2007/1898/schedule/1/paragraph/12/4)
 
 [^c-f71bd373b87d3753c5c1943b00046733]: Textual amendment: Pt. 7 Chs. 10, 11 inserted (31.5.2002) by [The Insolvency (Amendment) Rules 2002 (S.I. 2002/1307)](https://www.legislation.gov.uk/uksi/2002/1307), [rules 1](https://www.legislation.gov.uk/uksi/2002/1307/rule/1), [9(1)](https://www.legislation.gov.uk/uksi/2002/1307/rule/9/1) (with [rule 3](https://www.legislation.gov.uk/uksi/2002/1307/rule/3))

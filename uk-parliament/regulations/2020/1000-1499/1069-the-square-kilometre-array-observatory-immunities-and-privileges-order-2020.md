@@ -3,15 +3,15 @@ title: The Square Kilometre Array Observatory (Immunities and Privileges) Order 
 id: uksi/2020/1069
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2020-10-14'
-text_date: null
-extent: null
+text_date: '2021-01-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2020/1069
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2020/1069/pdfs/uksiem_20201069_en.pdf
 - http://www.legislation.gov.uk/uksi/2020/1069/pdfs/uksi_20201069_en.pdf
-- http://www.legislation.gov.uk/uksi/2020/1069/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2020/1069/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Square Kilometre Array Observatory (Immunities and Privileges) Order 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-01-15.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2020 No. 1069
 
@@ -48,7 +52,7 @@ Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council
 
 ## PART 1 — General
 
-### 1. Citation, commencement, extent and application
+### 1. Citation, commencement, extent and application[^c-49d74db0f28afcb8b241fa1a4e7864a7]
 
 (1) This Order may be cited as the Square Kilometre Array Observatory (Immunities and Privileges) Order 2020 and comes into force on the day on which the Convention comes into force in accordance with Article 19(2) of the Convention[^f00003].
 
@@ -61,7 +65,7 @@ Accordingly, Her Majesty is pleased, by and with the advice of Her Privy Council
 - (a) articles 5, 6, 14, 15 and 16 do not apply in so far as they would, if included in an Act of the Scottish Parliament, be within the legislative competence of that Parliament;
 - (b) article 7 and, to the extent that it applies to article 7, article 13 do not apply to devolved taxes or local taxes to fund local authority expenditure (within the meaning of the exceptions to Section A1 (fiscal, economic and monetary policy) of Part 2 of Schedule 5 to the Scotland Act 1998)[^f00005].
 
-### 2. Interpretation
+### 2. Interpretation[^c-ac995a01f4e5f9ce02765e42a9ac5827]
 
 In this Order—
 
@@ -74,13 +78,13 @@ In this Order—
 
 ## PART 2 — The Observatory
 
-**3.** The Observatory is an organisation of which the United Kingdom and other sovereign Powers are members.
+**3.**[^c-92e77363e32301b7746b3561ccf5e900] The Observatory is an organisation of which the United Kingdom and other sovereign Powers are members.
 
-**4.** The Observatory has the legal capacities of a body corporate.
+**4.**[^c-d1b1c307f102ae914e83f4873816259f] The Observatory has the legal capacities of a body corporate.
 
 ## PART 3 — Immunities, privileges, reliefs and exemptions of the Observatory
 
-### 5. Immunity of the Observatory
+### 5. Immunity of the Observatory[^c-24023b02792089e073e91dd1472ed321]
 
 Within the scope of its official activities, the Observatory has immunity from suit and legal process except—
 
@@ -90,29 +94,31 @@ Within the scope of its official activities, the Observatory has immunity from s
 - (d) in the event of an attachment order, pursuant to a decision by the administrative or judicial authorities, of the salaries, wages and emoluments owed by the Observatory to a member of staff; and
 - (e) in respect of a counterclaim relating directly to a main claim brought by the Observatory.
 
-### 6. Archives and premises
+### 6. Archives and premises[^c-b7a298b5edc270a218c8adf10b1ef2e7]
 
 The official archives and the premises of the Observatory shall have the like inviolability as, in accordance with the 1961 Convention Articles, is accorded in respect of the official archives and premises of a diplomatic mission.
 
-### 7. Taxes and duties
+### 7. Taxes and duties[^c-6afe692c52639c955200997340b98989]
 
 Within the scope of its official activities, the Observatory shall be exempt from all direct taxation and enjoys the exemptions and reliefs set out in articles 8 to 11.
 
-**8.** The Observatory shall have the like relief from non-domestic rates on the premises of the Observatory as, in accordance with Article 23 of the 1961 Convention Articles, is accorded in respect of the premises of a diplomatic mission.
+*Extent: E+W+N.I.*
 
-**9.** The Observatory shall be exempt from duties (whether of customs or excise) and taxes on the importation of goods or publications of the Observatory of substantial value imported by or on behalf of the Observatory for its official use in the United Kingdom.
+**8.**[^c-99ab66e9ffe08f772d6e5ba174eaa359] The Observatory shall have the like relief from non-domestic rates on the premises of the Observatory as, in accordance with Article 23 of the 1961 Convention Articles, is accorded in respect of the premises of a diplomatic mission.
 
-**10.** The Observatory shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund of duty (whether customs or excise) paid on imported hydrocarbon oil (within the meaning of the Hydrocarbon Oil Duties Act 1979[^f00007]) or value added tax paid on the importation of such oil which is bought in the United Kingdom and is used for its official activities.
+**9.**[^c-fe6488f2885c10d00a6ed53c27477a50] The Observatory shall be exempt from duties (whether of customs or excise) and taxes on the importation of goods or publications of the Observatory of substantial value imported by or on behalf of the Observatory for its official use in the United Kingdom.
 
-**11.** The Observatory shall have relief under arrangements made by the Secretary of State by way of refund of car tax paid on any vehicle used for its official purposes and value added tax paid on the supply of any goods or services of substantial value which are supplied for its official activities, such relief to be subject to compliance with such conditions as may be imposed in accordance with the arrangements.
+**10.**[^c-5b652fa153042acb847727132f331818] The Observatory shall have relief under arrangements made by the Commissioners for Her Majesty’s Revenue and Customs by way of refund of duty (whether customs or excise) paid on imported hydrocarbon oil (within the meaning of the Hydrocarbon Oil Duties Act 1979[^f00007]) or value added tax paid on the importation of such oil which is bought in the United Kingdom and is used for its official activities.
 
-**12.** The exemption and reliefs granted in articles 9 and 10 are to be subject to compliance with such conditions as the Commissioners for Her Majesty’s Revenue and Customs may prescribe for the protection of the Revenue.
+**11.**[^c-5467476f7b616a217cfbfd508d7acd6d] The Observatory shall have relief under arrangements made by the Secretary of State by way of refund of car tax paid on any vehicle used for its official purposes and value added tax paid on the supply of any goods or services of substantial value which are supplied for its official activities, such relief to be subject to compliance with such conditions as may be imposed in accordance with the arrangements.
 
-**13.** The exemption and reliefs granted in articles 7, 9, 10 and 11 do not apply to the disposal or hiring out of goods acquired or imported in circumstances where their acquisition or importation benefitted from an exemption or relief under any of those articles.
+**12.**[^c-dc66a19ef173a7af50cd4905b520d318] The exemption and reliefs granted in articles 9 and 10 are to be subject to compliance with such conditions as the Commissioners for Her Majesty’s Revenue and Customs may prescribe for the protection of the Revenue.
+
+**13.**[^c-ea8aa637ce25fbe65c4e18713e138abe] The exemption and reliefs granted in articles 7, 9, 10 and 11 do not apply to the disposal or hiring out of goods acquired or imported in circumstances where their acquisition or importation benefitted from an exemption or relief under any of those articles.
 
 ## PART 4 — Privileges and immunities of members of staff including the Director-General
 
-**14.** (1) The Director-General and members of staff have the privileges and immunities set out in this article except where, in the case of an immunity, it is waived—
+**14.**[^c-33db699e7e6bbba686e30b33587694f0] (1) The Director-General and members of staff have the privileges and immunities set out in this article except where, in the case of an immunity, it is waived—
 
 - (a) in the case of the Director-General, by the Council, and
 - (b) in the case of a member of staff, by the Director-General.
@@ -138,7 +144,7 @@ and they shall enjoy the like privilege as to the importation of such articles a
 
 ## PART 5 — Privileges and immunities of representatives
 
-**15.** (1) A representative of a member of the Observatory has the privileges and immunities set out in this article except where they are waived by the government of that member.
+**15.**[^c-e60ea0256e5307c941b9b01ced135146] (1) A representative of a member of the Observatory has the privileges and immunities set out in this article except where they are waived by the government of that member.
 
 (2) A representative has immunity from suit and legal process in respect of things done by them or omitted to be done in the course of the performance of official duties, except in relation to road traffic offences and damage resulting from a vehicle driven by them.
 
@@ -152,7 +158,7 @@ and they shall enjoy the like privilege as to the importation of such articles a
 
 ## PART 6 — Privileges and immunities of experts
 
-**16.** (1) An expert has the privileges and immunities set out in this article except where they are waived by the Director-General.
+**16.**[^c-d33250eb8f9fa2cf2ef9369bf3eb3714] (1) An expert has the privileges and immunities set out in this article except where they are waived by the Director-General.
 
 (2) An expert enjoys the like exemption and privileges in respect of their personal baggage, to the extent necessary to protect official papers and documents which relate to the exercise of their functions within the scope of the official activities of the Observatory as, in accordance with paragraph 2 of Article 36 of the 1961 Convention Articles, are accorded to a diplomatic agent.
 
@@ -174,12 +180,44 @@ This Order gives effect to the Articles of Annex A (Protocol on Privileges and I
 
 [^f00002]: Footnote: The function of approving a draft of an Order in Council under section 10 of that Act has been transferred from both Houses of Parliament to the Scottish Parliament under section 118 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) as amended by section 12 of the Scotland Act [2012 (c.11)](https://www.legislation.gov.uk/ukpga/2012/11) insofar as the function is exercisable within devolved competence.
 
+[^c-49d74db0f28afcb8b241fa1a4e7864a7]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2020/1069/article/1) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
 [^f00003]: Footnote: The United Kingdom will become a member of the Observatory in accordance with Article 6(1) of the Convention when the Convention enters into force for the United Kingdom. The date on which the Convention enters into force for the United Kingdom will be published on the relevant page on UK Treaties Online which can be found at this link: https//www.gov.uk/uk-treaties.
 
 [^f00004]: Footnote: The setting of non-domestic rates is within the legislative competence of the Scottish Parliament by exemption to Section A1 of Schedule 5 of the Scotland Act [1998 c.46](https://www.legislation.gov.uk/ukpga/1998/46). Section A1 was amended by section 23(5) of the Scotland Act [2012 (c.11)](https://www.legislation.gov.uk/ukpga/2012/11).
 
 [^f00005]: Footnote: [1998 c.46](https://www.legislation.gov.uk/ukpga/1998/46). Section A1 was amended by section 23(5) of the Scotland Act [2012 (c.11)](https://www.legislation.gov.uk/ukpga/2012/11).
 
+[^c-ac995a01f4e5f9ce02765e42a9ac5827]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2020/1069/article/2) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
 [^f00006]: Footnote: CP154.
 
+[^c-92e77363e32301b7746b3561ccf5e900]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2020/1069/article/3) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-d1b1c307f102ae914e83f4873816259f]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2020/1069/article/4) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-24023b02792089e073e91dd1472ed321]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2020/1069/article/5) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-b7a298b5edc270a218c8adf10b1ef2e7]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2020/1069/article/6) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-6afe692c52639c955200997340b98989]: Commencement: [Art. 7](https://www.legislation.gov.uk/uksi/2020/1069/article/7) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-99ab66e9ffe08f772d6e5ba174eaa359]: Commencement: [Art. 8](https://www.legislation.gov.uk/uksi/2020/1069/article/8) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-fe6488f2885c10d00a6ed53c27477a50]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/2020/1069/article/9) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-5b652fa153042acb847727132f331818]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2020/1069/article/10) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
 [^f00007]: Footnote: [1979 c.5](https://www.legislation.gov.uk/ukpga/1979/5).
+
+[^c-5467476f7b616a217cfbfd508d7acd6d]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2020/1069/article/11) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-dc66a19ef173a7af50cd4905b520d318]: Commencement: [Art. 12](https://www.legislation.gov.uk/uksi/2020/1069/article/12) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-ea8aa637ce25fbe65c4e18713e138abe]: Commencement: [Art. 13](https://www.legislation.gov.uk/uksi/2020/1069/article/13) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-33db699e7e6bbba686e30b33587694f0]: Commencement: [Art. 14](https://www.legislation.gov.uk/uksi/2020/1069/article/14) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-e60ea0256e5307c941b9b01ced135146]: Commencement: [Art. 15](https://www.legislation.gov.uk/uksi/2020/1069/article/15) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)
+
+[^c-d33250eb8f9fa2cf2ef9369bf3eb3714]: Commencement: [Art. 16](https://www.legislation.gov.uk/uksi/2020/1069/article/16) in force at 15.1.2021, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2020/1069/article/1/1)

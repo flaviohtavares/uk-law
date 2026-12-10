@@ -30,7 +30,7 @@ summary: ''
 
 (4) This section is without prejudice to any powers conferred by the Constitution or by any other law on any person or authority to make provision for any matter, including the alteration of any existing law.
 
-(5) For the purposes of this section “existing law” means any Ordinance, rule, regulation, order or other instrument made in pursuance of or continued in force by or under the former Constitution and having effect as part of the law of the Falkland Islands immediately before the appointed day, but does not include any Act of Parliament of the United Kingdom or Order in Council or other instrument made under any such Act.
+(5) For the purposes of this section “**existing law**” means any Ordinance, rule, regulation, order or other instrument made in pursuance of or continued in force by or under the former Constitution and having effect as part of the law of the Falkland Islands immediately before the appointed day, but does not include any Act of Parliament of the United Kingdom or Order in Council or other instrument made under any such Act.
 
 ## Annotations
 

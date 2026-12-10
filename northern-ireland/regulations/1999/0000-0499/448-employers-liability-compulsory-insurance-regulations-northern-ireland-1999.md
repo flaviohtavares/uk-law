@@ -5,13 +5,13 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised-with-pending-changes
 made_date: '1999-11-09'
-text_date: '1999-11-09'
+text_date: '2009-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1999/448
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1999/448/pdfs/nisr_19990448_en.pdf
 - http://www.legislation.gov.uk/nisr/1999/448/data.pdf
-pending_changes: 44
+pending_changes: 6
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # Employer’s Liability (Compulsory Insurance) Regulations (Northern Ireland) 1999
 
-> **Warning: changes not yet applied to this text (44).** Text as at 1999-11-09. See https://www.legislation.gov.uk/changes/affected/nisr/1999/448
+> **Warning: changes not yet applied to this text (6).** Text as at 2009-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/1999/448
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 1999 No. 448
 
@@ -99,9 +97,9 @@ the first amount of any claim or any aggregation of claims.
 - (a) the amount in excess of which insurance cover is provided by the policy; and
 - (b) the maximum amount of that cover.
 
-(4) An employer shall retain each certificate issued to him under this regulation, or a copy of each such certificate, for a period of 40 years beginning on the date on which the insurance to which it relates commences or is renewed.
+(4)[^c-2d1e2f69385d31367526001dcec4e38d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(5) Where the employer is a company, retaining in any eye readable form a copy of a certificate in any one of the ways authorised by Articles 671 and 672 of the Companies (Northern Ireland) Order 1986 shall count as keeping a copy of it for the purposes of paragraph (4).
+(5)[^c-2d1e2f69385d31367526001dcec4e38d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (6) In any case where it is intended that a contract of insurance for the purposes of the 1972 Order is to be effective, not only in Northern Ireland, but also—
 
@@ -112,9 +110,9 @@ the form set out in Schedule 1 may be modified by a reference to the relevant la
 
 ## 5. Display and production of copies of certificates of insurance[^c-45fc3ff54943167274e7286f7dc54b0c]
 
-(1) Subject to paragraph (4), an employer who has been issued with a certificate in accordance with regulation 4 shall display one or more copies of it, in accordance with paragraphs (2) and (3), at each place of business at which he employs any relevant employee of the class or description to which such certificate relates.
+(1)[^c-12bd49eae68e0f953dddc6819f2c17dc] An employer who has been issued with a certificate under regulation 4 must display one or more copies of it at each place of business at which he employs any relevant employee of the class or description to which such certificate relates.
 
-(2) Any relevant certificate which is required to be displayed in accordance with paragraph (1), shall be displayed in such number and in such positions and be of such size and legibility that they may be easily seen and read by any relevant employees, and shall be reasonably protected from being defaced or damaged.
+(2) The requirements in paragraph (1) will be satisfied if the certificate is made available in electronic form and each relevant employee to whom it relates has reasonable access to it in that form.
 
 (3) Copies of a certificate which are required to be displayed in accordance with paragraph (1) shall be kept on display until the date of expiry or earlier termination of the approved policy mentioned in the certificate.
 
@@ -125,7 +123,7 @@ the form set out in Schedule 1 may be modified by a reference to the relevant la
 An employer who is required by a written notice issued by an inspector to do so shall produce or send to any person specified in the notice, at the address and within the time specified in the notice—
 
 - (a) either the original or a copy of every certificate issued to him under regulation 4 which relates to a period of insurance current at the date of issue of the notice;
-- (b) either the original or a copy of every certificate issued to him under regulation 4 and retained by him in accordance with regulation 4(4).
+- (b) either the original or a copy of every certificate issued to him under regulation 4 [^c-5b471d554738b2adea0cfe0345a9770e]....
 
 ## 7. Inspection of policies of insurance[^c-7ab1ffc177296e7a8a9ed187f9fdcc66]
 
@@ -142,7 +140,7 @@ Any inspector shall, if so required when visiting any premises for the purposes 
 
 (1) The employers specified in Schedule 2 are exempted from the requirement of the 1972 Order to insure and maintain insurance.
 
-(2) The exemption applies to all cases to which that requirement would otherwise apply, except that for the employers specified in paragraph 2 of Schedule 2 it applies only so far as is mentioned in that paragraph.
+(2)[^c-e556fe04a985a6897b39eaad1d3efdc5] The exemption applies to all cases to which that requirement would otherwise apply, except that for the employers specified in paragraph 3 of Schedule 2 it applies only so far as is mentioned in that paragraph
 
 ## 10. Revocations and transitional[^c-4ac1fc634a560d3e629a2dd4b131f1c1]
 
@@ -175,46 +173,78 @@ Regulation 4
 
 > [image: see source](https://www.legislation.gov.uk/nisr/1999/448/images/nisr_19990448_en_001)
 
-## SCHEDULE 2 — Employers exempted from insurance
+## SCHEDULE 2 — EMPLOYERS EXEMPTED FROM INSURANCE[^c-135c48d9757f1966f3eb0c3c2c491006]
 
 Regulation 9
 
-**1.**[^c-c85966b4b35c0dab0d05bdea61f460b8] Any subsidiary of any such body as is mentioned in Article 7(*b*) of the 1972 Order (which exempts any body corporate established by or under any statutory provision for the carrying on of any industry or part of an industry, or of any undertaking, under public ownership or control) and any company of which two or more such bodies are members and which would, if these bodies were a single body corporate, be a subsidiary of that body corporate.
+**1.** Any district council.
 
-**2.**[^c-410e244eb97fc61226b43ddc5969f3ec] Any employer to the extent that he is required by paragraph (1) of Article 5 of the 1972 Order to insure and maintain insurance against liability for personal injury suffered by his employee when the employee is—
+**2.** Any Education and Library Board established under Article 3 of the Education and Libraries (Northern Ireland) Order 1986.
+
+**3.** Any employer to the extent that he is required by paragraph (1) of Article 5 of the 1972 Order to insure and maintain insurance against liability for personal injury suffered by his employee when the employee is—
 
 - (i) carried in or upon a motor vehicle; or
 - (ii) entering or getting on to, or alighting from, a motor vehicle,
 
-in the circumstances specified in that paragraph and where that personal injury is caused by, or arises out of, the use by the employer of a motor vehicle on a road; and the expressions “road” and “motor vehicle” have the same meanings as in Part I of the Road Traffic (Northern Ireland) Order 1995[^f00010].
+in the circumstances specified in that paragraph and where that personal injury is caused by, or arises out of, the use by the employer of a motor vehicle on a road; and the expressions “road” and “motor vehicle” have the same meanings as in Part 1 of the Road Traffic (Northern Ireland) Order 1995.
 
-**3.**[^c-1054d84f2422f1e7d6b1bc88b4224fe1] The Northern Ireland Local Government Officers' Superannuation Committee.
+**4.** Any employer which is a company that has only one employee and that employee also owns fifty per cent or more of the issued share capital in that company.
 
-**4.**[^c-09f907ac70fff3fa586b8a55363ace59] The Local Government Staff Commission for Northern Ireland.
+**5.** Any subsidiary of any such body as is mentioned in Article 7(b) of the 1972 Order (which exempts any body corporate established by or under any statutory provision for the carrying on of any industry or part of an industry, or of any undertaking, under public ownership or control) and any company of which two or more such bodies are members and which would, if these bodies were a single body corporate, be a subsidiary of that body corporate.
 
-**5.**[^c-b9d01046c2c2a76c3d7c4844b3b9073b] The Northern Ireland Council for the Curriculum, Examinations and Assessment.
+**6.** Economic Research Institute of Northern Ireland Limited.
 
-**6.**[^c-ec98e3b7a60e950b8e3a2aefd4a52e33] The Staffs Council for Health and Personal Social Services.
+**7.** General Consumer Council for Northern Ireland.
 
-**7.**[^c-f90cb7f0c86079dfdae7942da7f7a254] The Northern Ireland Council for Postgraduate Medical and Dental Education.
+**8.** Ilex Urban Regeneration Company Limited.
 
-**8.**[^c-ea01a06441d550cc6feae519e4085916] Any district council.
+**9.** Invest Northern Ireland.
 
-**9.**[^c-5ffbcfa5890ee9ed3dc338e21a1d8880] Planning Appeals Commission.
+**10.** Northern Ireland Judicial Appointments Commission.
 
-**10.**[^c-22419c9e98ed72fb455689ff895f09a3] Any Education and Library Board established under Article 3 of the Education and Libraries (Northern Ireland) Order 1986[^f00011].
+**11.** Northern Ireland Legal Services Commission.
 
-**11.**[^c-8307d2458280ab2363d488e157c3af33] Any Health and Social Services Board established under Article 16 of the Health and Personal Social Services (Northern Ireland) Order 1972[^f00012].
+**12.** Northern Ireland Medical and Dental Training Agency.
 
-**12.**[^c-650f85c80c7ddaf0b76472430095dc01] The Guardian Ad Litem Special Agency.
+**13.** Northern Ireland Tourist Board.
 
-**13.**[^c-3f806a618b3d987e7e2fc5feee47f064] The Regional Medical Physics Agency.
+**14.** Planning Appeals Commission.
 
-**14.**[^c-8089aa725e87bc470be89ccf8f5ed727] The Northern Ireland Blood Transfusion Service Special Agency.
+**15.** Strategic Investment Board.
 
-**15.**[^c-ac4c01b7aca81d15787fd1b92d8fca39] The Northern Ireland Central Services Agency.
+**16.** The Agri-food and Biosciences Institute.
 
-**16.**[^c-0c346ee9700621f139a7bb6804d01934] The National Board for Nursing, Midwifery and Health Visiting for Northern Ireland.
+**17.** The Charity Commission for Northern Ireland.
+
+**18.** The Guardian Ad Litem Special Agency.
+
+**19.** The Health and Social Care Regulation and Quality Improvement Authority.
+
+**20.** The Local Government Staff Commission for Northern Ireland.
+
+**21.** The Northern Ireland Blood Transfusion Service Special Agency.
+
+**22.** The Northern Ireland Council for the Curriculum, Examinations and Assessment.
+
+**23.** The Northern Ireland Fire and Rescue Service Board.
+
+**24.** The Northern Ireland Library Authority.
+
+**25.** The Northern Ireland Local Government Officers’ Superannuation Committee.
+
+**26.** The Northern Ireland Practice and Education Council For Nursing and Midwifery.
+
+**27.** The Northern Ireland Social Care Council.
+
+**28.** The Patient and Client Council.
+
+**29.** The Regional Agency for Public Health and Social Well-being.
+
+**30.** The Regional Business Services Organisation.
+
+**31.** The Regional Health and Social Care Board.
+
+**32.** The Regional Medical Physics Agency.
 
 ## SCHEDULE 3 — Revocations of Regulations[^c-134680a4a45302b5ad2ff49c234d27eb]
 
@@ -258,7 +288,7 @@ In Great Britain the corresponding Regulations are the Employers' Liability (Com
 
 [^f00004]: Footnote: By [S.R. & O. (N.I.) 1973 No. 504](https://www.legislation.gov.uk/nisro/1973/504), Article 6 and Schedule 3
 
-[^c-72151182c2d227e417a1f14eba55e047]: Commencement: Reg. 1 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-72151182c2d227e417a1f14eba55e047]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/1999/448/regulation/1) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
 [^f00005]: Footnote: [S.I. 1986/1032 (N.I. 6)](https://www.legislation.gov.uk/nisi/1986/1032)
 
@@ -266,66 +296,38 @@ In Great Britain the corresponding Regulations are the Employers' Liability (Com
 
 [^f00007]: Footnote: Article 4 of [S.I. 1986/1032 (N.I. 6)](https://www.legislation.gov.uk/nisi/1986/1032) was substituted by Article 62 of [S.I. 1990/1504 (N.I. 10)](https://www.legislation.gov.uk/nisi/1990/1504)
 
-[^c-121eb341499529facb2bb39157561d52]: Commencement: Reg. 2 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-121eb341499529facb2bb39157561d52]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/1999/448/regulation/2) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
 [^f00008]: Footnote: *See* the definition of “approved policy” in Article 5(3)(*a*) of the 1972 Order
 
-[^c-34bc53bcb408472eae61dc08f358fa27]: Commencement: Reg. 3 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-34bc53bcb408472eae61dc08f358fa27]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/1999/448/regulation/3) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
-[^c-39a425514a7ffc5e78f1e69b49eaaabb]: Commencement: Reg. 4 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-39a425514a7ffc5e78f1e69b49eaaabb]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/1999/448/regulation/4) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
-[^c-45fc3ff54943167274e7286f7dc54b0c]: Commencement: Reg. 5 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-2d1e2f69385d31367526001dcec4e38d]: Textual amendment: [Reg. 4(4)](https://www.legislation.gov.uk/nisr/1999/448/regulation/4/4)[(5)](https://www.legislation.gov.uk/nisr/1999/448/regulation/4/5) omitted (1.4.2009) by virtue of [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2009 (S.R. 2009/85)](https://www.legislation.gov.uk/nisr/2009/85), [regs. 1](https://www.legislation.gov.uk/nisr/2009/85/regulation/1), [3(2)](https://www.legislation.gov.uk/nisr/2009/85/regulation/3/2)
 
-[^c-6c9c855a2e99499c279c6168664e55a6]: Commencement: Reg. 6 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-45fc3ff54943167274e7286f7dc54b0c]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/1999/448/regulation/5) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
-[^c-7ab1ffc177296e7a8a9ed187f9fdcc66]: Commencement: Reg. 7 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-12bd49eae68e0f953dddc6819f2c17dc]: Textual amendment: [Reg. 5(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/5/1)[(2)](https://www.legislation.gov.uk/nisr/1999/448/regulation/5/2) substituted (1.4.2009) by [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2009 (S.R. 2009/85)](https://www.legislation.gov.uk/nisr/2009/85), [regs. 1](https://www.legislation.gov.uk/nisr/2009/85/regulation/1), [3(3)](https://www.legislation.gov.uk/nisr/2009/85/regulation/3/3)
 
-[^c-069a5af1bb00eeda26ba63871c97dbaf]: Commencement: Reg. 8 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-6c9c855a2e99499c279c6168664e55a6]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/1999/448/regulation/6) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
-[^c-f0246dcbf61959bbe5aeac13bafa3147]: Commencement: Reg. 9 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-5b471d554738b2adea0cfe0345a9770e]: Textual amendment: Words in [reg. 6(b)](https://www.legislation.gov.uk/nisr/1999/448/regulation/6/b) omitted (1.4.2009) by virtue of [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2009 (S.R. 2009/85)](https://www.legislation.gov.uk/nisr/2009/85), [regs. 1](https://www.legislation.gov.uk/nisr/2009/85/regulation/1), [3(4)](https://www.legislation.gov.uk/nisr/2009/85/regulation/3/4)
 
-[^c-4ac1fc634a560d3e629a2dd4b131f1c1]: Commencement: Reg. 10 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-7ab1ffc177296e7a8a9ed187f9fdcc66]: Commencement: [Reg. 7](https://www.legislation.gov.uk/nisr/1999/448/regulation/7) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+
+[^c-069a5af1bb00eeda26ba63871c97dbaf]: Commencement: [Reg. 8](https://www.legislation.gov.uk/nisr/1999/448/regulation/8) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+
+[^c-f0246dcbf61959bbe5aeac13bafa3147]: Commencement: [Reg. 9](https://www.legislation.gov.uk/nisr/1999/448/regulation/9) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+
+[^c-e556fe04a985a6897b39eaad1d3efdc5]: Textual amendment: [Reg. 9(2)](https://www.legislation.gov.uk/nisr/1999/448/regulation/9/2) substituted (28.8.2006) by [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2006 (S.R. 2006/298)](https://www.legislation.gov.uk/nisr/2006/298), [regs. 1](https://www.legislation.gov.uk/nisr/2006/298/regulation/1), [3(2)](https://www.legislation.gov.uk/nisr/2006/298/regulation/3)
+
+[^c-4ac1fc634a560d3e629a2dd4b131f1c1]: Commencement: [Reg. 10](https://www.legislation.gov.uk/nisr/1999/448/regulation/10) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
 [^f00009]: Footnote: [S.R. 1975 No. 231](https://www.legislation.gov.uk/nisr/1975/231) as amended by [S.R. 1995 No. 50](https://www.legislation.gov.uk/nisr/1995/50)
 
-[^c-1a33442a037bd00e03233cecbd53fc86]: Commencement: Sch. 1 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-1a33442a037bd00e03233cecbd53fc86]: Commencement: [Sch. 1](https://www.legislation.gov.uk/nisr/1999/448/schedule/1) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
 
-[^c-c85966b4b35c0dab0d05bdea61f460b8]: Commencement: Sch. 2 para. 1 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-135c48d9757f1966f3eb0c3c2c491006]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/nisr/1999/448/schedule/2) substituted (1.4.2009) by [The Employer’s Liability (Compulsory Insurance) (Amendment) Regulations (Northern Ireland) 2009 (S.R. 2009/85)](https://www.legislation.gov.uk/nisr/2009/85), [regs. 1](https://www.legislation.gov.uk/nisr/2009/85/regulation/1), [3(5)](https://www.legislation.gov.uk/nisr/2009/85/regulation/3/5), [Sch.](https://www.legislation.gov.uk/nisr/2009/85/schedule)
 
-[^c-410e244eb97fc61226b43ddc5969f3ec]: Commencement: Sch. 2 para. 2 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^f00010]: Footnote: [S.I. 1995/2994 (N.I. 18)](https://www.legislation.gov.uk/nisi/1995/2994)
-
-[^c-1054d84f2422f1e7d6b1bc88b4224fe1]: Commencement: Sch. 2 para. 3 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-09f907ac70fff3fa586b8a55363ace59]: Commencement: Sch. 2 para. 4 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-b9d01046c2c2a76c3d7c4844b3b9073b]: Commencement: Sch. 2 para. 5 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-ec98e3b7a60e950b8e3a2aefd4a52e33]: Commencement: Sch. 2 para. 6 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-f90cb7f0c86079dfdae7942da7f7a254]: Commencement: Sch. 2 para. 7 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-ea01a06441d550cc6feae519e4085916]: Commencement: Sch. 2 para. 8 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-5ffbcfa5890ee9ed3dc338e21a1d8880]: Commencement: Sch. 2 para. 9 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-22419c9e98ed72fb455689ff895f09a3]: Commencement: Sch. 2 para. 10 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^f00011]: Footnote: [S.I. 1986/594 (N.I. 3)](https://www.legislation.gov.uk/nisi/1986/594)
-
-[^c-8307d2458280ab2363d488e157c3af33]: Commencement: Sch. 2 para. 11 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^f00012]: Footnote: [S.I. 1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265)
-
-[^c-650f85c80c7ddaf0b76472430095dc01]: Commencement: Sch. 2 para. 12 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-3f806a618b3d987e7e2fc5feee47f064]: Commencement: Sch. 2 para. 13 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-8089aa725e87bc470be89ccf8f5ed727]: Commencement: Sch. 2 para. 14 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-ac4c01b7aca81d15787fd1b92d8fca39]: Commencement: Sch. 2 para. 15 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-0c346ee9700621f139a7bb6804d01934]: Commencement: Sch. 2 para. 16 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
-
-[^c-134680a4a45302b5ad2ff49c234d27eb]: Commencement: Sch. 3 in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)
+[^c-134680a4a45302b5ad2ff49c234d27eb]: Commencement: [Sch. 3](https://www.legislation.gov.uk/nisr/1999/448/schedule/3) in operation at 1.1.2000, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1999/448/regulation/1/1)

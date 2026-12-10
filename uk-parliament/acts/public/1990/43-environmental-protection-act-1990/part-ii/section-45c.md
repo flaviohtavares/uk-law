@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 45C
 act: Environmental Protection Act 1990
 section: 45C
 status: revised-with-pending-changes
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: S
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/45C
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Environmental Protection Act 1990, section 45C
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-12-04. See https://www.legislation.gov.uk/changes/affected/ukpga/1990/43
 >
 > Extent: Scotland.
 
@@ -58,4 +58,4 @@ summary: ''
 
 [^c-21c5861341a989f3414d575309341aa1]: Textual amendment: S. 45C inserted (S.) (17.5.2012) by [The Waste (Scotland) Regulations 2012 (S.S.I. 2012/148)](https://www.legislation.gov.uk/ssi/2012/148), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2012/148/regulation/1/1), [2(5)](https://www.legislation.gov.uk/ssi/2012/148/regulation/2/5)
 
-[^c-8470d3f96562d9e01e30211d7a64f437]: Textual amendment: [S. 45C(4)](https://www.legislation.gov.uk/ukpga/1990/43/section/45C/4) substituted (4.12.2020) by [The Waste (Miscellaneous Amendments) (Scotland) Regulations 2020 (S.S.I. 2020/314)](https://www.legislation.gov.uk/ssi/2020/314), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/314/regulation/1/1), [2(4)](https://www.legislation.gov.uk/ssi/2020/314/regulation/2/4)
+[^c-8470d3f96562d9e01e30211d7a64f437]: Textual amendment: S. 45C(4) substituted (4.12.2020) by [The Waste (Miscellaneous Amendments) (Scotland) Regulations 2020 (S.S.I. 2020/314)](https://www.legislation.gov.uk/ssi/2020/314), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/314/regulation/1/1), [2(4)](https://www.legislation.gov.uk/ssi/2020/314/regulation/2/4)

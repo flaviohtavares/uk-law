@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 2.85
 act: The Insolvency Rules 1986
 section: '2.85'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/2.85
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 2.85
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 2.85. Mutual credit and set-off[^c-c87bd3b983ebc283c6987bd443616dae][^c-bac887a0c800ebfb3e0f18ce383ae4ea]
+## 2.85. Mutual credit and set-off[^c-c87bd3b983ebc283c6987bd443616dae][^c-8715608603f6d1a85b600dda03d30999][^c-bac887a0c800ebfb3e0f18ce383ae4ea]
 
 *Extent: E+W*
 
@@ -64,5 +64,7 @@ summary: ''
 ## Annotations
 
 [^c-c87bd3b983ebc283c6987bd443616dae]: Modification: [Rule 2.85](https://www.legislation.gov.uk/uksi/1986/1925/rule/2.85) applied (10.8.2005) by [The Insurers (Reorganisation and Winding Up) (Lloyd's) Regulations 2005 (S.I. 2005/1998)](https://www.legislation.gov.uk/uksi/2005/1998), [regs. 1](https://www.legislation.gov.uk/uksi/2005/1998/regulation/1), [22(2)](https://www.legislation.gov.uk/uksi/2005/1998/regulation/22/2) (with [reg. 22(1)](https://www.legislation.gov.uk/uksi/2005/1998/regulation/22/1))
+
+[^c-8715608603f6d1a85b600dda03d30999]: Modification: [Rules 2.66-2.105](https://www.legislation.gov.uk/uksi/1986/1925/rule/2.66) applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [art. 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [rule 58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
 
 [^c-bac887a0c800ebfb3e0f18ce383ae4ea]: Textual amendment: [Rule 2.85](https://www.legislation.gov.uk/uksi/1986/1925/rule/2.85) substituted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [9](https://www.legislation.gov.uk/uksi/2005/527/rule/9) (with [rule 3(1)](https://www.legislation.gov.uk/uksi/2005/527/article/3/1))

@@ -54,7 +54,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2008**
 
-- [The Book of Scottish Connections Regulations 2008](../scotland/regulations/2008/0000-0499/386-the-book-of-scottish-connections-regulations-2008.md) *(changes pending)*
+- [The Book of Scottish Connections Regulations 2008](../scotland/regulations/2008/0000-0499/386-the-book-of-scottish-connections-regulations-2008.md)
 - [The Local Electoral Administration and Registration Services (Scotland) Act 2006 (Commencement No. 4) Order 2008](../scotland/regulations/2008/0000-0499/405-the-local-electoral-administration-and-registration-services-scotland-act-2006-c.md) *(as originally made)*
 - [The National Health Service Central Register (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/358-the-national-health-service-central-register-scotland-amendment-regulations-2008.md) *(as originally made)*
 

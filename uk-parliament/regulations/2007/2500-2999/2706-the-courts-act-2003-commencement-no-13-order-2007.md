@@ -3,15 +3,15 @@ title: The Courts Act 2003 (Commencement No. 13) Order 2007
 id: uksi/2007/2706
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-09-05'
-text_date: '2007-09-05'
+text_date: '2010-12-08'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2706
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2706/pdfs/uksi_20072706_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2706/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Courts Act 2003 (Commencement No. 13) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-09-05. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2706
+> Text as at 2010-12-08.
 >
 > Extent: England, Wales.
 
@@ -36,6 +36,8 @@ Made
 5th September 2007
 
 The Lord Chancellor makes the following Order in exercise of the powers conferred by section 110 of the Courts Act 2003[^f00001]:
+
+**A1.**[^c-6f6d462d90f0a894770ebd98c1722f8c] This Order may be cited as the Courts Act 2003 (Commencement No.13) Order 2007.
 
 **1.**[^c-9f27fa1e0c7fba6ef6c430620c8406d5] Subsections (2) and (3) of section 50 of the Courts Act 2003 (youth courts) shall come into force.
 
@@ -156,5 +158,7 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 ## Annotations
 
 [^f00001]: Footnote: [2003 c.39](https://www.legislation.gov.uk/ukpga/2003/39).
+
+[^c-6f6d462d90f0a894770ebd98c1722f8c]: Textual amendment: Art. A1 inserted (8.12.2010) by [The Courts Act 2003 (Commencement No. 14) Order 2010 (S.I. 2010/2921)](https://www.legislation.gov.uk/uksi/2010/2921), [art. 4](https://www.legislation.gov.uk/uksi/2010/2921/article/4)
 
 [^c-9f27fa1e0c7fba6ef6c430620c8406d5]: Commencement: Art. 1 in force at made date

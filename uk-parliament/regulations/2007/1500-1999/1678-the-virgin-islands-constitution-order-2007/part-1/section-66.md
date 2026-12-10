@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 66
 act: The Virgin Islands Constitution Order 2007
 section: '66'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/66
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 66
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 66. Disqualifications for elected membership
+## 66. Disqualifications for elected membership[^c-bc2d912e245c36659799579fab50b7ee]
+
+*Extent: E+W+S+N.I.*
 
 (1) No person shall be qualified to be elected as a member of the House of Assembly who—
 
@@ -29,3 +33,7 @@ summary: ''
 
 - (a) two or more sentences of imprisonment that are required to be served consecutively shall be regarded as separate sentences if none of those sentences exceeds twelve months, but if any one of such sentences exceeds that term they shall be regarded as one sentence; and
 - (b) no account shall be taken of a sentence of imprisonment imposed as an alternative to or in default of the payment of a fine.
+
+## Annotations
+
+[^c-bc2d912e245c36659799579fab50b7ee]: Commencement: Art. 66 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

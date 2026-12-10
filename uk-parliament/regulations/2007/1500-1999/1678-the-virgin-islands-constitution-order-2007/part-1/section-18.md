@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 18
 act: The Virgin Islands Constitution Order 2007
 section: '18'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 18. Protection of freedom of movement
+## 18. Protection of freedom of movement[^c-7aa0b19d3ef35f24af24ee6430dea981]
+
+*Extent: E+W+S+N.I.*
 
 (1) A person shall not be deprived of his or her freedom of movement, that is to say, the right to move freely throughout the Virgin Islands, the right to reside in any part of the Virgin Islands, the right of a person who belongs to the Virgin Islands or on whom residence status has been conferred by law to enter and leave the Virgin Islands, and immunity from expulsion from the Virgin Islands.
 
@@ -41,3 +45,7 @@ summary: ''
 - (d) that person has the right, save as aforesaid, to be represented for the purposes of paragraphs (b) and (c) before the competent authority or some other person or authority designated by the competent authority.
 
 (5) For the purposes of subsection (3)(e), “law” in subsection (3) includes directions in writing regarding the conduct of public officers generally or any class of public officer issued by the Government of the Virgin Islands.
+
+## Annotations
+
+[^c-7aa0b19d3ef35f24af24ee6430dea981]: Commencement: Art. 18 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

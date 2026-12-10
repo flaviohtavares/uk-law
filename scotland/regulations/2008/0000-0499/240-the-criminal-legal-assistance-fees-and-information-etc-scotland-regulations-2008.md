@@ -5,14 +5,14 @@ type: ScottishStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2008-06-06'
-text_date: '2008-06-30'
+text_date: '2023-11-15'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/240
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssien_20080240_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssi_20080240_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/240/data.pdf
-pending_changes: 24
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008
 
-> **Warning: changes not yet applied to this text (24).** Text as at 2008-06-30. See https://www.legislation.gov.uk/changes/affected/ssi/2008/240
+> **Warning: changes not yet applied to this text (15).** Text as at 2023-11-15. See https://www.legislation.gov.uk/changes/affected/ssi/2008/240
 >
 > Extent: Scotland.
 
@@ -53,6 +53,13 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 (2) Regulations 2, 3, 6, 7 and 8(1) apply only in relation to a case where the criminal legal assistance concerned is granted or made available on or after 30th June 2008.
 
 (3) Regulation 4 applies only in relation to a case where the criminal legal assistance concerned is made available on or after 30th June 2008.
+
+## 1A. Interpretation[^c-b5473cc17b5d0e72b913fa7cdc4c7cc5]
+
+In these Regulations—
+
+- “**court holiday**” means a day prescribed as such (including an additional court holiday) in accordance with section 8(2) of the Criminal Procedure (Scotland) Act 1995; and
+- “**holiday court sitting**” means a sitting of a sheriff court on a court holiday, a Saturday or a Sunday by virtue of an order under section 28 or 29 of the Courts Reform (Scotland) Act 2014.
 
 ## Fees etc.
 
@@ -368,8 +375,18 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 (5) However, paragraphs (3) and (4) do not affect any entitlement to separate payment in respect of–
 
-- (a) attendance at a police station in relation to the provision of advice or assistance to, or representation of, the assisted person which (along with reasonable (and proportionate as compared to the amount of time involved in the attendance) time for travel to and from the police station) takes more than 2 hours;
-- (b) an appeal under section 174(1) of the Criminal Procedure (Scotland) Act 1995.
+- (a)[^c-8b41e50d1f7ee0771ccc4c8ce0988f2b] the provision of advice and assistance to a person to whom section 32 (right to have solicitor present) of the Criminal Justice (Scotland) Act 2016 applies;
+- (aa) the provision of assistance by way of representation to a person who:
+  - (i) applies for a review of conditions under section 19 of the Criminal Justice (Scotland) Act 2016;
+  - (ii) applies for a review of a condition of an undertaking under section 30 of the Criminal Justice (Scotland) Act 2016; or
+  - (iii) is the subject of an application for authorisation for questioning by a prosecutor under 36(1)(a) of the Criminal Justice (Scotland) Act 2016;
+- (ab)[^c-e08635818977e9778123711133d045db] the provision of advice and assistance to a person to whom:
+  - (i) paragraph 16(6) of schedule 8 of the Terrorism Act 2000 applies;
+  - (ii) paragraph 37(6) of schedule 3 of the Counter-Terrorism and Border Security Act 2019 applies;
+  - (iii)[^c-18b92fec6b7286da276a04336812d098] paragraph 15(6) of schedule 6 of the National Security Act 2023 applies,
+- (ac) the provision of assistance by way of representation in proceedings in connection with an application for a warrant of further detention, or for an extension of such a warrant, under paragraph 29 or 36 of Schedule 8 to the Terrorism Act 2000 “, or under paragraph 37 or 44 of schedule 6 of the National Security Act 2023[^c-a0e1bef9c80113237c8cd48b1c1771c5];
+- (b) an appeal under section 174(1) of the Criminal Procedure (Scotland) Act 1995 ,[^c-fe8b23044b215dc864694fc09130128f]
+- (c) any supplementary fee payable to a solicitor for a holiday court sitting under regulation 6 or schedule 1 of the Criminal Legal Aid (Scotland) (Fees) Regulations 1989, schedule 3 of the Advice and Assistance (Scotland) Regulations 1996 or schedule 1B of the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999.
 
 (6) Accordingly–
 
@@ -402,6 +419,8 @@ Edinburgh
 ## SCHEDULE[^c-e6bae748f50709872d4c2b779d338369]
 
 Regulation 2(10)
+
+[^c-e6bae748f50709872d4c2b779d338369]
 
 After Schedule 1 to the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999 insert–
 
@@ -478,6 +497,8 @@ They make provision to allow for a single (consolidated) payment where different
 
 [^c-9f4c94c92beb7cdc78b5cbf96c2ee2f0]: Commencement: Reg. 1 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
+[^c-b5473cc17b5d0e72b913fa7cdc4c7cc5]: Textual amendment: Reg. 1A inserted (1.4.2022) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) Regulations 2022 (S.S.I. 2022/30)](https://www.legislation.gov.uk/ssi/2022/30), [regs. 1](https://www.legislation.gov.uk/ssi/2022/30/regulation/1), [8(2)](https://www.legislation.gov.uk/ssi/2022/30/regulation/8/2) (with [reg. 2(1)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/1)[(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/3))
+
 [^c-305a31e5de66bdd7f6d28d919cb5888d]: Commencement: Reg. 2 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
 [^f00002]: Footnote: S.I. [1999/491](https://www.legislation.gov.uk/uksi/1999/491).
@@ -497,6 +518,16 @@ They make provision to allow for a single (consolidated) payment where different
 [^c-2f38520cbccd7e498b35317df4544fcc]: Commencement: Reg. 6 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
 [^c-1dd0519e0a6d3af64f928343df8c4cff]: Commencement: Reg. 7 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-8b41e50d1f7ee0771ccc4c8ce0988f2b]: Textual amendment: Reg. 7(5)(a)(aa) substituted for reg. 7(5)(a)(ab) (25.1.2018) by [The Criminal Legal Assistance (Miscellaneous Amendments) (Scotland) Regulations 2017 (S.S.I. 2017/466)](https://www.legislation.gov.uk/ssi/2017/466), [regs. 1](https://www.legislation.gov.uk/ssi/2017/466/regulation/1), [8](https://www.legislation.gov.uk/ssi/2017/466/regulation/8)
+
+[^c-e08635818977e9778123711133d045db]: Textual amendment: Reg. 7(5)(ab)(ac) inserted (17.2.2021) by [The Criminal Legal Aid and Advice and Assistance (Counter-Terrorism and Border Security) (Scotland) Regulations 2021 (S.S.I. 2021/55)](https://www.legislation.gov.uk/ssi/2021/55), [regs. 1](https://www.legislation.gov.uk/ssi/2021/55/regulation/1), [4](https://www.legislation.gov.uk/ssi/2021/55/regulation/4)
+
+[^c-18b92fec6b7286da276a04336812d098]: Textual amendment: Reg. 7(5)(ab)(iii) inserted (15.11.2023) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) (No. 4) Regulations 2023 (S.S.I. 2023/313)](https://www.legislation.gov.uk/ssi/2023/313), [regs. 1](https://www.legislation.gov.uk/ssi/2023/313/regulation/1), [8(a)](https://www.legislation.gov.uk/ssi/2023/313/regulation/8/a)
+
+[^c-a0e1bef9c80113237c8cd48b1c1771c5]: Textual amendment: Words in [reg. 7(5)(ac)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/5/ac) inserted (15.11.2023) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) (No. 4) Regulations 2023 (S.S.I. 2023/313)](https://www.legislation.gov.uk/ssi/2023/313), [regs. 1](https://www.legislation.gov.uk/ssi/2023/313/regulation/1), [8(b)](https://www.legislation.gov.uk/ssi/2023/313/regulation/8/b)
+
+[^c-fe8b23044b215dc864694fc09130128f]: Textual amendment: Reg. 7(5)(c) inserted (1.4.2022) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) Regulations 2022 (S.S.I. 2022/30)](https://www.legislation.gov.uk/ssi/2022/30), [regs. 1](https://www.legislation.gov.uk/ssi/2022/30/regulation/1), [8(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/8/3) (with [reg. 2(1)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/1)[(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/3))
 
 [^c-0733953233131348d5c1e0e325fda7cf]: Commencement: Reg. 8 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 

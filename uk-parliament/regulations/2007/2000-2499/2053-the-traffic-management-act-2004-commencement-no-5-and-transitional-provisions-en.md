@@ -3,14 +3,14 @@ title: The Traffic Management Act 2004 (Commencement No. 5 and Transitional Prov
 id: uksi/2007/2053
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-17'
-text_date: null
-extent: null
+text_date: '2007-07-17'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2053
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2053/pdfs/uksi_20072053_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2053/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2053/data.pdf
 pending_changes: 34
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Traffic Management Act 2004 (Commencement No. 5 and Transitional Provisions) (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (34).** Text as at 2007-07-17. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2053
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2053 (C.78)
 
@@ -33,7 +37,7 @@ Made
 
 The Secretary of State for Transport makes the following Order, in exercise of the powers conferred by section 99(1), (2) and (4) of the Traffic Management Act 2004[^f00001].
 
-## 1. Citation and interpretation
+## 1. Citation and interpretation[^c-e532b3f7450e007be256c5a31d2fc799]
 
 (1) This Order may be cited as the Traffic Management Act 2004 (Commencement No. 5 and Transitional Provisions) (England) Order 2007.
 
@@ -42,7 +46,7 @@ The Secretary of State for Transport makes the following Order, in exercise of t
 - “the first appointed day” means 23rd July 2007; and
 - “the second appointed day” means 31st March 2008.
 
-**2.** (1) The provisions of the Traffic Management Act 2004 specified in paragraph (2) shall come into force as respects England on the first appointed day.
+**2.**[^c-4b82aebc25a07a9a1a6d5fbaa7b92b4c] (1) The provisions of the Traffic Management Act 2004 specified in paragraph (2) shall come into force as respects England on the first appointed day.
 
 (2) The provisions are—
 
@@ -56,7 +60,7 @@ The Secretary of State for Transport makes the following Order, in exercise of t
 - (h) sections 92 and 93; and
 - (i) in Schedule 11, paragraph 3 to the extent that it inserts section 101B into the Road Traffic Regulation Act 1984[^f00002].
 
-**3.** (1) The provisions of the Traffic Management Act 2004 specified in paragraph (2) shall come into force as respects England on the second appointed day.
+**3.**[^c-6da1ea799e168892ef6d726cbb547440] (1) The provisions of the Traffic Management Act 2004 specified in paragraph (2) shall come into force as respects England on the second appointed day.
 
 (2) The provisions are—
 
@@ -98,7 +102,7 @@ The Secretary of State for Transport makes the following Order, in exercise of t
   - (vi) in the London Local Authorities Act 2000[^f00007], the definition of “special parking area” in section 3(1) and sections 4 to 14;
   - (vii) in the London Local Authorities Act 2003[^f00008], sections 14 and 15.
 
-## 4. Transitional provisions
+## 4. Transitional provisions[^c-f42b04575ee52ed81b93b2451cb5fe5b]
 
 (1) None of the provisions of Part 6 of the Traffic Management Act 2004 or of any regulations or orders made thereunder shall have effect in relation to a parking contravention which occurred before the second appointed day and action may be taken, or if begun continued, by an enforcement authority, an adjudicator or a county court in relation to such a contravention as if none of the provisions of Part 6 had been brought into force.
 
@@ -163,7 +167,13 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 
 [^f00001]: Footnote: [2004 c. 18](https://www.legislation.gov.uk/ukpga/2004/18).
 
+[^c-e532b3f7450e007be256c5a31d2fc799]: Commencement: Art. 1 in force at made date
+
+[^c-4b82aebc25a07a9a1a6d5fbaa7b92b4c]: Commencement: Art. 2 in force at made date
+
 [^f00002]: Footnote: [c. 27](https://www.legislation.gov.uk/ukpga/1984/27).
+
+[^c-6da1ea799e168892ef6d726cbb547440]: Commencement: Art. 3 in force at made date
 
 [^f00003]: Footnote: [1991 c. 52](https://www.legislation.gov.uk/ukpga/1991/52).
 
@@ -176,6 +186,8 @@ NOTE AS TO EARLIER COMMENCEMENT ORDERS
 [^f00007]: Footnote: [2000 c. 38](https://www.legislation.gov.uk/ukpga/2000/38).
 
 [^f00008]: Footnote: [2003 c. iii](https://www.legislation.gov.uk/ukla/2003/3).
+
+[^c-f42b04575ee52ed81b93b2451cb5fe5b]: Commencement: Art. 4 in force at made date
 
 [^f00009]: Footnote: [1978 c. 30](https://www.legislation.gov.uk/ukpga/1978/30).
 

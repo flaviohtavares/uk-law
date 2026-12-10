@@ -3,16 +3,16 @@ title: The Integration Loans for Refugees and Others Regulations 2007
 id: uksi/2007/1598
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-06-04'
-text_date: '2007-06-11'
+text_date: '2019-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1598
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1598/pdfs/uksiem_20071598_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1598/pdfs/uksi_20071598_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1598/data.pdf
-pending_changes: 5
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Integration Loans for Refugees and Others Regulations 2007
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2007-06-11. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1598
+> Text as at 2019-12-02.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -135,14 +135,14 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 ## 9. Repayment of an integration loan[^c-cb2edc700c30b69a9cc23f4a0e5033e0]
 
-(1) Where the recipient of an integration loan is in receipt of a specified benefit within the meaning of paragraph 1 of Schedule 9 to the Social Security (Claims and Payments) Regulations 1987[^f00004], or of paragraph 1 of Schedule 8A to the Social Security (Claims and Payments) Regulations (Northern Ireland) 1987[^f00005], the terms of repayment may be set in accordance with paragraph (3).
+(1) Where the recipient of an integration loan is in receipt of a specified benefit within the meaning of paragraph 1 of Schedule 9 to the Social Security (Claims and Payments) Regulations 1987[^f00004], or of paragraph 1 of Schedule 8A to the Social Security (Claims and Payments) Regulations (Northern Ireland) 1987[^f00005] or is in receipt of universal credit as provided for in Part 1 of the Welfare Reform Act 2012[^c-2868484a634b2990791d943164208423] or Part 2 of the Welfare Reform (Northern Ireland) Order 2015[^c-ebe8022d6104b45af94fecae2cc7a3fb], the terms of repayment may be set in accordance with paragraph (3).
 
 (2) Where the terms of repayment are not set in accordance with paragraph (3) they must be set in accordance with paragraph (4).
 
 (3) Terms of repayment set under this paragraph must specify—
 
 - (a) when recovery will commence;
-- (b) that recovery shall be made by way of deductions from benefit in accordance with Schedule 9 to the Social Security (Claims and Payments) Regulations 1987 or, as the case may be, Schedule 8A to the Social Security (Claims and Payments) Regulations (Northern Ireland) 1987.
+- (b) that recovery shall be made by way of deductions from benefit in accordance with Schedule 9 to the Social Security (Claims and Payments) Regulations 1987 or, as the case may be, Schedule 8A to the Social Security (Claims and Payments) Regulations (Northern Ireland) 1987 or, as the case may be, by way of deductions from universal credit in accordance with Schedule 6 to the Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations 2013[^c-0a8a92cfdc83d0352957bbd8b65933d6] or Schedule 5 to the Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations (Northern Ireland) 2016[^c-52a31bc8c15aaac144f21a076426e1e8].
 
 (4) Terms of repayment set under this paragraph must specify—
 
@@ -167,10 +167,8 @@ The Secretary of State may specify (and vary from time to time) a minimum and a 
 
 (1) Two people may make a joint application for an integration loan if—
 
-- (a) they are married to each other and are members of the same household;
-- (b) they are not married to each other but are living together as husband and wife;
-- (c) they are civil partners and members of the same household;
-- (d) they are two people of the same sex who are not civil partners but are living together as if they were.
+- (a)[^c-139fafa0bbfc7811c3a26bc309ec5f4c] they are married to, or civil partners of, each other and are members of the same household;
+- (b) they are not married to, or civil partners of, each other but are living together as if they were a married couple or civil partners.
 
 (2) Both parties to a joint application for an integration loan must satisfy the eligibility criteria set out in regulation 4 and must make a declaration in accordance with regulation 5(1)(d).
 
@@ -184,7 +182,7 @@ Home Office
 
 4th June 2007
 
-## SCHEDULE
+## SCHEDULE[^c-677fe7f3212e9aec3bf6c439cfda5c70]
 
 Regulation 5
 
@@ -262,6 +260,18 @@ Regulation 11 makes provision for spouses and civil partners, and those who are 
 
 [^f00005]: Footnote: [SR. 1987/465](https://www.legislation.gov.uk/nisr/1987/465); Schedule 8A was inserted by [SR 1988 No 67](https://www.legislation.gov.uk/nisr/1988/67). Schedule 8A was amended by [SR 1994 No 456](https://www.legislation.gov.uk/nisr/1994/456); [SR1996 No 354](https://www.legislation.gov.uk/nisr/1996/354); SR 1996; and [SR 2003 No 191](https://www.legislation.gov.uk/nisr/2003/191); No 622.
 
+[^c-2868484a634b2990791d943164208423]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/2007/1598/regulation/9/1) inserted (E.W.S.) (8.4.2013 for specified purposes, 29.4.2013 for specified purposes) by [The Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations 2013 (S.I. 2013/380)](https://www.legislation.gov.uk/uksi/2013/380), [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2013/380/regulation/1/2/3), [Sch. 3 para. 4(2)](https://www.legislation.gov.uk/uksi/2013/380/schedule/3/paragraph/4/2)
+
+[^c-ebe8022d6104b45af94fecae2cc7a3fb]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/2007/1598/regulation/9/1) inserted (N.I) (coming into force in accordance with reg. 1(3)) by [The Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations (Northern Ireland) 2016 (S.R. 2016/220)](https://www.legislation.gov.uk/nisr/2016/220), [reg. 1(3)](https://www.legislation.gov.uk/nisr/2016/220/regulation/1/3), [Sch. 2 para. 3(a)](https://www.legislation.gov.uk/nisr/2016/220/schedule/2/paragraph/3/a)
+
+[^c-0a8a92cfdc83d0352957bbd8b65933d6]: Textual amendment: Words in [reg. 9(3)(b)](https://www.legislation.gov.uk/uksi/2007/1598/regulation/9/3/b) inserted (E.W.S.) (8.4.2013 for specified purposes, 29.4.2013 for specified purposes) by [The Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations 2013 (S.I. 2013/380)](https://www.legislation.gov.uk/uksi/2013/380), [reg. 1(2)(3)](https://www.legislation.gov.uk/uksi/2013/380/regulation/1/2/3), [Sch. 3 para. 4(3)](https://www.legislation.gov.uk/uksi/2013/380/schedule/3/paragraph/4/3)
+
+[^c-52a31bc8c15aaac144f21a076426e1e8]: Textual amendment: Words in [reg. 9(3)(b)](https://www.legislation.gov.uk/uksi/2007/1598/regulation/9/3/b) inserted (N.I) (coming into force in accordance with reg. 1(3)) by [The Universal Credit, Personal Independence Payment, Jobseeker's Allowance and Employment and Support Allowance (Claims and Payments) Regulations (Northern Ireland) 2016 (S.R. 2016/220)](https://www.legislation.gov.uk/nisr/2016/220), [reg. 1(3)](https://www.legislation.gov.uk/nisr/2016/220/regulation/1/3), [Sch. 2 para. 3(b)](https://www.legislation.gov.uk/nisr/2016/220/schedule/2/paragraph/3/b)
+
 [^c-4069710e88d82db9bee33a825a38d68d]: Commencement: Reg. 10 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
 
 [^c-86be548f7326b5e40f7ac3f0c8eb1bb1]: Commencement: Reg. 11 in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)
+
+[^c-139fafa0bbfc7811c3a26bc309ec5f4c]: Textual amendment: [Reg. 11(1)(a)(b)](https://www.legislation.gov.uk/uksi/2007/1598/regulation/11/1/a/b) substituted for reg. 11(1)(a)-(d) (2.12.2019) by [The Civil Partnership (Opposite-sex Couples) Regulations 2019 (S.I. 2019/1458)](https://www.legislation.gov.uk/uksi/2019/1458), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/1/2), [Sch. 3 para. 88](https://www.legislation.gov.uk/uksi/2019/1458/schedule/3/paragraph/88)
+
+[^c-677fe7f3212e9aec3bf6c439cfda5c70]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2007/1598/schedule) in force at 11.6.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/1598/regulation/1)

@@ -56,11 +56,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3611 in force, by year:
+3612 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 57 |
+| [2026](2026.md) | 58 |
 | [2025](2025.md) | 42 |
 | [2024](2024.md) | 52 |
 | [2023](2023.md) | 73 |

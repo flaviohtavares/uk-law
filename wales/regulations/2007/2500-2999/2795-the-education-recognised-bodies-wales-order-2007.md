@@ -3,14 +3,14 @@ title: The Education (Recognised Bodies) (Wales) Order 2007
 id: wsi/2007/2795
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-19'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/2795
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/2795/pdfs/wsi_20072795_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/2795/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/2795/data.pdf
 pending_changes: 17
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Education (Recognised Bodies) (Wales) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (17).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/2795
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2795 (W.235)
 
@@ -37,17 +41,17 @@ Coming into force
 
 The Welsh Ministers, in exercise of the powers conferred upon the Secretary of State by section 216(1) of the Education Reform Act 1988[^f00001] and now vested in them[^f00002], make the following Order:
 
-## 1. Title, commencement and application
+## 1. Title, commencement and application[^c-9eb68761c3774b845f254ef4a7271ace]
 
 (1) The title of this Order is the Education (Recognised Bodies) (Wales) Order 2007 and it comes into force on 1 October 2007.
 
 (2) This Order applies to Wales.
 
-## 2. Recognised Bodies
+## 2. Recognised Bodies[^c-8d0a9f682035d392eee0cb92e87a39a6]
 
 The bodies that are specified in the Schedule to this Order are designated as bodies that appear to the Welsh Ministers to be recognised bodies.
 
-## 3. Revocation
+## 3. Revocation[^c-badb8f1e7b568f99a6e64ef3f2d353d8]
 
 The Education (Recognised Bodies) (Wales) Order 2005[^f00003] is revoked.
 
@@ -57,7 +61,7 @@ Minister for Children, Education, Lifelong Learning and Skills, one of the Welsh
 
 19 September 2007
 
-## SCHEDULE
+## SCHEDULE[^c-e938839d79548f652410a779cdc9406f]
 
 Article 2
 
@@ -225,6 +229,14 @@ This Order updates and replaces the list of bodies contained in the Education (R
 
 [^f00002]: Footnote: By virtue of the National Assembly for Wales (Transfer of Functions) Order 1999, ([SI 1999/672](https://www.legislation.gov.uk/uksi/1999/672)) and paragraph 30(1) and (2)(a) of Schedule 11 to the Government of Wales Act 2006.
 
+[^c-9eb68761c3774b845f254ef4a7271ace]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2795/article/1/1)
+
+[^c-8d0a9f682035d392eee0cb92e87a39a6]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2795/article/1/1)
+
+[^c-badb8f1e7b568f99a6e64ef3f2d353d8]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2795/article/1/1)
+
 [^f00003]: Footnote: S.I. [2005/3287](https://www.legislation.gov.uk/uksi/2005/3287).
+
+[^c-e938839d79548f652410a779cdc9406f]: Commencement: Sch. in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2795/article/1/1)
 
 [^f00004]: Footnote: The Institute of Education is a constituent college of the University of London

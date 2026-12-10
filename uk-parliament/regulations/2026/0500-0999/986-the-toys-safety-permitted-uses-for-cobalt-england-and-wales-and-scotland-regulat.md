@@ -42,7 +42,7 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by regulation 39D(2), regulation 39D(3)(a) to (c) and regulation 39D(4) of the Toys (Safety) Regulations 2011 (“**the Toys Regulations**”)[^f00001].
 
-In accordance with regulation 39D(3)(a) of the Toys Regulations, the Secretary of State considers there is sufficient scientific evidence to demonstrate that the presence of cobalt in toys and toy components for uses specified in the Schedule to these Regulations is safe for use in toys, particular in view of exposure.
+In accordance with regulation 39D(3)(a) of the Toys Regulations, the Secretary of State considers there is sufficient scientific evidence to demonstrate that the presence of cobalt in toys and toy components for uses specified in the Schedule to these Regulations is safe for use in toys, particularly in view of exposure.
 
 In accordance with regulation 39D(3)(b) of the Toys Regulations, cobalt is not a substance prohibited for use in consumer articles by Regulation [(EC) No 1907/2006](https://www.legislation.gov.uk/european/regulation/2006/1907)[^f00002].
 
@@ -60,7 +60,9 @@ In accordance with regulation 39D(3)(c) of the Toys Regulations, the Secretary o
 
 (2) In regulation 3, for the definition of “the Directive” substitute—
 
-- ““**The Directive**” means [Directive 2009/48/EC](https://www.legislation.gov.uk/european/directive/2009/0048) of the European Parliament and of the Council of 18th June 2009 on the safety of toys”[^f00003].
+> - “**The Directive**” means [Directive 2009/48/EC](https://www.legislation.gov.uk/european/directive/2009/0048) of the European Parliament and of the Council of 18th June 2009 on the safety of toys[^f00003];
+
+.
 
 (3) In Schedule 2 (particular safety requirements), at the end of the table in Appendix A (list of CMR substances and their permitted uses in accordance with points 4, 5 and 6 of Part 3), insert the entry set out in the Schedule to these Regulations[^f00004].
 
@@ -94,10 +96,10 @@ An Impact Assessment has not been prepared for this instrument because the impac
 
 ## Annotations
 
-[^f00001]: Footnote: [S.I. 2011/1881](https://www.legislation.gov.uk/uksi/2011/1881). The instrument was made in part under section 2(2) of the European Communities Act (c. 68) and saved by virtue of section 2(1) of the European Union (Withdrawal) Act [2018 (c. 16)](https://www.legislation.gov.uk/ukpga/2018/16), as that section was amended by section 25(1) of the European Union (Withdrawal) Act [2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1). The powers provided for in regulation 39D were inserted by regulation 18 of and paragraphs 1 and 27 of Schedule 15 to [S.I. 2019/696](https://www.legislation.gov.uk/uksi/2019/696) in respect of England and Wales and Scotland. There are other amending instruments that are not relevant to this instrument.
+[^f00001]: Footnote: [S.I. 2011/1881](https://www.legislation.gov.uk/uksi/2011/1881). The instrument was made in part under section 2(2) of the [European Communities Act 1972 (c. 68)](https://www.legislation.gov.uk/ukpga/1972/72) and saved by virtue of section 2(1) of the European Union (Withdrawal) Act [2018 (c. 16)](https://www.legislation.gov.uk/ukpga/2018/16), as that section was amended by section 25(1) of the European Union (Withdrawal) Act [2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1). The powers provided for in regulation 39D were inserted by regulation 18 of and paragraphs 1 and 27 of Schedule 15 to [S.I. 2019/696](https://www.legislation.gov.uk/uksi/2019/696) in respect of England and Wales and Scotland. There are other amending instruments that are not relevant to this instrument.
 
 [^f00002]: Footnote: Regulation [(EC) No 1907/2006](https://www.legislation.gov.uk/european/regulation/2006/1907) of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH).
 
-[^f00003]: Footnote: OJ No. L 170, 30.6.2009, p. 1, relevant amendments to which were made by Commission Directive (EU) No. 2019/1922, Commission Directive (EU) No. 2019/1929, Commission Directive (EU) No. 2020/2089, Commission Directive (EU) No. 2021/903, Commission Directive (EU) No. 2025/2509 and Commission Directive (EU) No. 2026/192.
+[^f00003]: Footnote: OJ No. L 170, 30.6.2009, p. 1, relevant amendments to which were made by Commission Directive (EU) No. 2019/1922, Commission Directive (EU) No. 2019/1929, Commission Directive (EU) No. 2020/2089, Commission Directive (EU) No. 2021/903, Regulation (EU) 2025/2509 and Commission Directive (EU) No. 2026/192.
 
 [^f00004]: Footnote: CMR are those substances classified under category 1A, 1B or 2 as carcinogenic, mutagenic or toxic for reproduction under Regulation 1272/2008.

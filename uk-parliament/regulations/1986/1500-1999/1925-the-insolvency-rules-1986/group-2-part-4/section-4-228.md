@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.228
 act: The Insolvency Rules 1986
 section: '4.228'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.228
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.228
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.228. First excepted case[^c-53468014a89cd35661ec230de79d6211]
+## 4.228. First excepted case[^c-e6a1175a2854e7df378fb986f8d7ed5a][^c-53468014a89cd35661ec230de79d6211]
 
 *Extent: E+W*
 
@@ -52,5 +52,7 @@ summary: ''
   - (ii) it is proposed that after the giving of the notice a prohibited name should be adopted by the other company.
 
 ## Annotations
+
+[^c-e6a1175a2854e7df378fb986f8d7ed5a]: Modification: Rule 4.228 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/rule/1), [184](https://www.legislation.gov.uk/uksi/2009/356/rule/184) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/rule/3))
 
 [^c-53468014a89cd35661ec230de79d6211]: Textual amendment: Rule 4.228 substituted (6.8.2007) by [The Insolvency (Amendment) Rules 2007 (S.I. 2007/1974)](https://www.legislation.gov.uk/uksi/2007/1974), [rules 1](https://www.legislation.gov.uk/uksi/2007/1974/article/1), [3(2)](https://www.legislation.gov.uk/uksi/2007/1974/rule/3/2) (with [rule 2](https://www.legislation.gov.uk/uksi/2007/1974/article/2))

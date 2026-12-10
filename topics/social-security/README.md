@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **SOCIAL SECURITY**. 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Social Security Contributions and Benefits Act 1992](../../uk-parliament/acts/public/1992/4-social-security-contributions-and-benefits-act-1992/README.md) *(changes pending)* — 1138 regulations on this topic made under it
-- [Social Security Administration Act 1992](../../uk-parliament/acts/public/1992/5-social-security-administration-act-1992/README.md) *(changes pending)* — 1045 regulations on this topic made under it
+- [Social Security Administration Act 1992](../../uk-parliament/acts/public/1992/5-social-security-administration-act-1992/README.md) *(changes pending)* — 1044 regulations on this topic made under it
 - [Social Security Contributions and Benefits (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/7-social-security-contributions-and-benefits-northern-ireland-act-1992/README.md) *(changes pending)* — 623 regulations on this topic made under it
 - [Social Security Administration (Northern Ireland) Act 1992](../../uk-parliament/acts/public/1992/8-social-security-administration-northern-ireland-act-1992/README.md) *(changes pending)* — 447 regulations on this topic made under it
 - [Social Security Act 1975](../../uk-parliament/acts/public/1975/14-social-security-act-1975/README.md) *(as originally made)* — 320 regulations on this topic made under it
@@ -79,7 +79,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3779 in force, by year:
+3778 in force, by year:
 
 | year | in force |
 |---|---|
@@ -90,7 +90,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2022](2022.md) | 86 |
 | [2021](2021.md) | 100 |
 | [2020](2020.md) | 138 |
-| [2019](2019.md) | 69 |
+| [2019](2019.md) | 68 |
 | [2018](2018.md) | 63 |
 | [2017](2017.md) | 93 |
 | [2016](2016.md) | 105 |

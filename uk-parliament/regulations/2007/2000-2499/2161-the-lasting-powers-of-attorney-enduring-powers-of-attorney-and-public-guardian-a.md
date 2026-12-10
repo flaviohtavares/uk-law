@@ -3,16 +3,16 @@ title: The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Gu
 id: uksi/2007/2161
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2007-07-22'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2161
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2161/pdfs/uksiem_20072161_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2161/pdfs/uksi_20072161_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2161/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2161/data.pdf
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2007-10-01.
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 This Statutory Instrument has been made in consequence of an omission in [S.I. 2007/1253](https://www.legislation.gov.uk/uksi/2007/1253) and is being issued free of charge to all known recipients of that Statutory Instrument.
 
@@ -44,15 +48,15 @@ Coming into force
 
 The Lord Chancellor makes the following Regulations in exercise of the powers conferred by section 58(3), 64(1) and 65(1)(b) of, and Schedule 1 to, the Mental Capacity Act 2005[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-615dbc8f245a8b1c9df94ae549f33fef]
 
 These Regulations may be cited as the Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian (Amendment) Regulations 2007 and shall come into force on 1 October 2007.
 
-## 2. Amendment of the Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian Regulations 2007
+## 2. Amendment of the Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian Regulations 2007[^c-363c4d27ced622d6eac080087a37c6b0]
 
 The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian Regulations 2007[^f00002] shall be amended in accordance with regulations 3 and 4 below.
 
-**3.** (1) In the title of regulation 14 (Objection to registration: notice to Public Guardian) after the words “Public Guardian” insert “to be given by the donee of the power or a named person”.
+**3.**[^c-96f653e39b4db573ec56ef0719502f0b] (1) In the title of regulation 14 (Objection to registration: notice to Public Guardian) after the words “Public Guardian” insert “to be given by the donee of the power or a named person”.
 
 (2) In regulation 14(1) after the words “Public Guardian” insert “by the donee of the power or a named person”.
 
@@ -60,7 +64,7 @@ The Lasting Powers of Attorney, Enduring Powers of Attorney and Public Guardian 
 
 (4) In regulation 14(3)(b) omit the words “, if different”.
 
-**4.** Insert as regulation 14A—
+**4.**[^c-fc00c0da2df350e0c9485d098499ba96] Insert as regulation 14A—
 
 > **14A. Objection to registration: notice to Public Guardian to be given by the donor**
 >
@@ -99,4 +103,12 @@ These Regulations amend the Lasting Powers of Attorney, Enduring Powers of Attor
 
 [^f00001]: Footnote: [2005 c.9](https://www.legislation.gov.uk/ukpga/2005/9).
 
+[^c-615dbc8f245a8b1c9df94ae549f33fef]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2007/2161/regulation/1) in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2161/regulation/1)
+
+[^c-363c4d27ced622d6eac080087a37c6b0]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2007/2161/regulation/2) in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2161/regulation/1)
+
 [^f00002]: Footnote: [S.I. 2007/1253](https://www.legislation.gov.uk/uksi/2007/1253), as amended by [S.I. 2007/2051](https://www.legislation.gov.uk/uksi/2007/2051).
+
+[^c-96f653e39b4db573ec56ef0719502f0b]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2007/2161/regulation/3) in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2161/regulation/1)
+
+[^c-fc00c0da2df350e0c9485d098499ba96]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2007/2161/regulation/4) in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2161/regulation/1)

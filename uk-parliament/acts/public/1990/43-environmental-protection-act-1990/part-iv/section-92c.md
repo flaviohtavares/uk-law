@@ -3,7 +3,7 @@ title: Environmental Protection Act 1990, section 92C
 act: Environmental Protection Act 1990
 section: 92C
 status: repealed
-text_date: '2026-12-01'
+text_date: '2026-12-04'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1990/43/section/92C
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

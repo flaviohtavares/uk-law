@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 25
 act: The Virgin Islands Constitution Order 2007
 section: '25'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/25
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 25
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 25. Protection from deprivation of property
+## 25. Protection from deprivation of property[^c-112d19920584a1c715f33e193e32f256]
+
+*Extent: E+W+S+N.I.*
 
 (1) No property of any description shall be compulsorily taken possession of, and no interest in or right to or over property of any description shall be compulsorily acquired, except in accordance with law and where—
 
@@ -50,3 +54,7 @@ provided that the provision or, as the case may be, the thing done under its aut
   - (v) property subject to a trust, for the purpose of vesting the property in persons appointed as trustees under the instrument creating the trust or by a court or by order of a court for the purpose of giving effect to the trust.
 
 (4) Nothing in any law or done under its authority shall be held to contravene this section to the extent that the law in question makes provision for the compulsory taking of possession of any property, or the compulsory acquisition of any interest in or right to or over property, where that property, interest or right is held by a body corporate established by law for public purposes in which no moneys have been invested other than moneys provided from public funds.
+
+## Annotations
+
+[^c-112d19920584a1c715f33e193e32f256]: Commencement: Art. 25 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

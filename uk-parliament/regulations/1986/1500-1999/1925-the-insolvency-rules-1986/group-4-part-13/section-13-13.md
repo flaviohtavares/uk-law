@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 13.13
 act: The Insolvency Rules 1986
 section: '13.13'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/13.13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 13.13
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 13.13. Expressions used generally[^c-95fe3b37f1ba51417a13dd3ddc943613]
+## 13.13. Expressions used generally[^c-95fe3b37f1ba51417a13dd3ddc943613][^c-9f4756c899b4b85030edda6b6d4db9a4][^c-bd4587a2c77b1770b49f0781c3423e29]
 
 *Extent: E+W*
 
@@ -63,9 +63,13 @@ summary: ''
 
 [^c-95fe3b37f1ba51417a13dd3ddc943613]: Commencement: Rule 13.13 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
+[^c-9f4756c899b4b85030edda6b6d4db9a4]: Modification: Rule 13.13 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [292](https://www.legislation.gov.uk/uksi/2009/356/rule/292) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+
+[^c-bd4587a2c77b1770b49f0781c3423e29]: Modification: Rules 13.1-13.13 applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
+
 [^c-c4b3f4419720171dbe99ef21c129fc1a]: Textual amendment: Rule 13.13(1) substituted (26.4.1999) by [The Insolvency (Amendment) (No. 2) Rules 1999 (S.I. 1999/1022)](https://www.legislation.gov.uk/uksi/1999/1022), [rule 1](https://www.legislation.gov.uk/uksi/1999/1022/article/1), [Sch. para. 14(a)](https://www.legislation.gov.uk/uksi/1999/1022/schedule/paragraph/14/a)
 
-[^c-3304d629dcddc42d9114c31d165be1cb]: Textual amendment: Words in [rule 13.13(2)](https://www.legislation.gov.uk/uksi/1986/1925/article/13.13/2) substituted (12.12.2007) by [The Secretaries of State for Children, Schools and Families, for Innovation, Universities and Skills and for Business, Enterprise and Regulatory Reform Order 2007 (S.I. 2007/3224)](https://www.legislation.gov.uk/uksi/2007/3224), [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/3224/article/1/2), [Sch. para. 14](https://www.legislation.gov.uk/uksi/2007/3224/schedule/paragraph/14)
+[^c-3304d629dcddc42d9114c31d165be1cb]: Textual amendment: Words in rule 13.13(2) substituted (12.12.2007) by [The Secretaries of State for Children, Schools and Families, for Innovation, Universities and Skills and for Business, Enterprise and Regulatory Reform Order 2007 (S.I. 2007/3224)](https://www.legislation.gov.uk/uksi/2007/3224), [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/3224/article/1/2), [Sch. para. 14](https://www.legislation.gov.uk/uksi/2007/3224/schedule/paragraph/14)
 
 [^c-a185270c6fe48d4cc016e6f3cb4fc869]: Textual amendment: Words in rule 13.13(3) inserted (15.9.2003) by [The Insolvency (Amendment) Rules 2003 (S.I. 2003/1730)](https://www.legislation.gov.uk/uksi/2003/1730), [rule 1(2)](https://www.legislation.gov.uk/uksi/2003/1730/article/1/2), [Sch. 1 para. 66(a)](https://www.legislation.gov.uk/uksi/2003/1730/schedule/1/part/10/paragraph/66/a)
 

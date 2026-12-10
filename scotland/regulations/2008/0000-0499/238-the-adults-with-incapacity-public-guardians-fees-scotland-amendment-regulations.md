@@ -5,14 +5,14 @@ type: ScottishStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2008-06-06'
-text_date: '2008-06-06'
+text_date: '2008-08-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/238
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/238/pdfs/ssien_20080238_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/238/pdfs/ssi_20080238_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/238/data.pdf
-pending_changes: 12
+pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Adults with Incapacity (Public Guardian’s Fees) (Scotland) Amendment Regulations 2008
 
-> **Warning: changes not yet applied to this text (12).** Text as at 2008-06-06. See https://www.legislation.gov.uk/changes/affected/ssi/2008/238
+> **Warning: changes not yet applied to this text (9).** Text as at 2008-08-01. See https://www.legislation.gov.uk/changes/affected/ssi/2008/238
 >
 > Extent: Scotland.
 
 *Extent: S*
-
-**Not yet in force.**
 
 2008 No. 238
 
@@ -54,17 +52,17 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 (3) Regulation 2(3)(c) and Schedule 3 shall come into force, and regulation 2(3)(b) and Schedule 2 shall cease to have effect, on 1st April 2010.
 
-## 2. Amendment of the Adults with Incapacity (Public Guardian’s Fees) (Scotland) Regulations 2008[^c-5f6b151660d765ef9f8fcd7ffe896037][^c-d60a18a7cca7c57710c2a8d79b4f5619][^c-ce203b352364547db650d9c061b6650a]
+## 2. Amendment of the Adults with Incapacity (Public Guardian’s Fees) (Scotland) Regulations 2008[^c-d60a18a7cca7c57710c2a8d79b4f5619][^c-ce203b352364547db650d9c061b6650a][^c-18d29e18c49f768e3f5cf188dfb5bcf9]
 
-(1) The Adults with Incapacity (Public Guardian’s Fees) (Scotland) Regulations 2008[^f00002] shall be amended in accordance with the following paragraphs.
+(1)[^c-d60a18a7cca7c57710c2a8d79b4f5619] The Adults with Incapacity (Public Guardian’s Fees) (Scotland) Regulations 2008[^f00002] shall be amended in accordance with the following paragraphs.
 
-(2) For regulation 2 (fees payable to Public Guardian), substitute–
+(2)[^c-d60a18a7cca7c57710c2a8d79b4f5619] For regulation 2 (fees payable to Public Guardian), substitute–
 
 > **2.** The fees payable to the Public Guardian in respect of matters specified in column 1 of the Table of Fees in the Schedule shall be the fees specified in relation to those matters in column 2 of that Table (the previous fees payable being shown in column 3 of that Table).
 
 (3) The Table of Fees in the Schedule[^f00003] shall be substituted by–
 
-- (a) the Table of Fees in Schedule 1 to these Regulations on 1st August 2008;
+- (a)[^c-d60a18a7cca7c57710c2a8d79b4f5619] the Table of Fees in Schedule 1 to these Regulations on 1st August 2008;
 - (b) the Table of Fees in Schedule 2 to these Regulations on 1st April 2009; and
 - (c) the Table of Fees in Schedule 3 to these Regulations on 1st April 2010.
 
@@ -78,11 +76,11 @@ Edinburgh
 
 6th June 2008
 
-## SCHEDULE 1 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN
+## SCHEDULE 1 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN[^c-0b175cd0ef74c0353509b146fbbb132a]
 
 Regulation 2(3)(a), as read with regulation 1
 
-### Fees payable from 1st August 2008
+**Fees payable from 1st August 2008**
 
 <table>
 <thead>
@@ -150,11 +148,13 @@ Regulation 2(3)(a), as read with regulation 1
 
 [^f00004]
 
-## SCHEDULE 2 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN
+## SCHEDULE 2 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN[^M_I_d1f42e9b-a444-4f83-bf6c-67588f68453b]
+
+**Not yet in force.**
 
 Regulation 2(3)(b), as read with regulation 1
 
-### Fees payable from 1st April 2009
+**Fees payable from 1st April 2009**
 
 <table>
 <thead>
@@ -222,11 +222,13 @@ Regulation 2(3)(b), as read with regulation 1
 
 [^f00005]
 
-## SCHEDULE 3 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN
+## SCHEDULE 3 — TABLE OF FEES PAYABLE TO PUBLIC GUARDIAN[^M_I_22ef680d-f58b-49e3-dd52-b3424a4c57bb]
+
+**Not yet in force.**
 
 Regulation 2(3)(c), as read with regulation 1
 
-### Fees payable from 1st April 2010
+**Fees payable from 1st April 2010**
 
 <table>
 <thead>
@@ -306,20 +308,26 @@ These Regulations further specify new fee levels which will be applicable from 1
 
 [^f00001]: Footnote: [2000 asp 4](https://www.legislation.gov.uk/asp/2000/4) as amended by the [Adult Support and Protection (Scotland) Act 2007 (asp 10)](https://www.legislation.gov.uk/asp/2007/10). See section 87(1) and (1A) for the definition of “prescribe” and section 86(1) as to power to make regulations.
 
-[^c-814e35717425a2facb4e93e22573e99e]: Commencement: Reg. 1 in force at 1.8.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/1)
+[^c-814e35717425a2facb4e93e22573e99e]: Commencement: [Reg. 1](https://www.legislation.gov.uk/ssi/2008/238/regulation/1) in force at 1.8.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/1)
 
-[^c-5f6b151660d765ef9f8fcd7ffe896037]: Commencement: Reg. 2(03)(c) in force at 1.4.2010, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/3)
-
-[^c-d60a18a7cca7c57710c2a8d79b4f5619]: Commencement: Reg. 2(1)(2)(3)(a) in force at 1.8.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/1)
+[^c-d60a18a7cca7c57710c2a8d79b4f5619]: Commencement: [Reg. 2(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2008/238/regulation/2/2)[(3)(a)](https://www.legislation.gov.uk/ssi/2008/238/regulation/2/3/a) in force at 1.8.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/1)
 
 [^c-ce203b352364547db650d9c061b6650a]: Commencement: Reg. 2(3)(b) in force at 1.4.2009, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/2)
+
+[^c-18d29e18c49f768e3f5cf188dfb5bcf9]: Commencement: Reg. 2(3)(c) in force at 1.4.2010, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/3)
 
 [^f00002]: Footnote: [S.S.I. 2008/52](https://www.legislation.gov.uk/ssi/2008/52).
 
 [^f00003]: Footnote: The Schedule in [S.S.I. 2008/52](https://www.legislation.gov.uk/ssi/2008/52).
 
+[^c-0b175cd0ef74c0353509b146fbbb132a]: Commencement: [Sch. 1](https://www.legislation.gov.uk/ssi/2008/238/schedule/1) in force at 1.8.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/1)
+
 [^f00004]: Footnote: Column 3 shows the fees which were payable under [S.S.I. 2008/52](https://www.legislation.gov.uk/ssi/2008/52) immediately before the coming into force of this Schedule. Where there is no entry in column 3 but an entry in column 2 the matter is new or has been amended such that no direct comparison can be made with the fee formerly payable.
 
+[^M_I_d1f42e9b-a444-4f83-bf6c-67588f68453b]: Commencement: [Sch. 2](https://www.legislation.gov.uk/ssi/2008/238/schedule/2) in force at 1.4.2009, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/2)
+
 [^f00005]: Footnote: Column 3 shows the fees which were payable by virtue of Schedule 1 to these Regulations immediately before the coming into force of this Schedule.
+
+[^M_I_22ef680d-f58b-49e3-dd52-b3424a4c57bb]: Commencement: [Sch. 3](https://www.legislation.gov.uk/ssi/2008/238/schedule/3) in force at 1.4.2010, see [reg. 1(3)](https://www.legislation.gov.uk/ssi/2008/238/regulation/1/3)
 
 [^f00006]: Footnote: Column 3 shows the fees which were payable by virtue of Schedule 2 to these Regulations immediately before the coming into force of this Schedule.

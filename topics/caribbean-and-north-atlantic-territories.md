@@ -73,7 +73,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Anguilla (Territorial Sea) Order 2007](../uk-parliament/regulations/2007/2500-2999/2916-the-anguilla-territorial-sea-order-2007.md) *(as originally made)*
 - [The Turks and Caicos Islands (Territorial Sea) (Amendment) Order 2007](../uk-parliament/regulations/2007/2500-2999/2917-the-turks-and-caicos-islands-territorial-sea-amendment-order-2007.md) *(as originally made)*
 - [The Virgin Islands (Territorial Sea) Order 2007](../uk-parliament/regulations/2007/2000-2499/2141-the-virgin-islands-territorial-sea-order-2007.md) *(as originally made)*
-- [The Virgin Islands Constitution Order 2007](../uk-parliament/regulations/2007/1500-1999/1678-the-virgin-islands-constitution-order-2007/README.md) *(as originally made)*
+- [The Virgin Islands Constitution Order 2007](../uk-parliament/regulations/2007/1500-1999/1678-the-virgin-islands-constitution-order-2007/README.md) *(changes pending)*
 
 **2006**
 

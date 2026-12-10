@@ -3,16 +3,16 @@ title: The Tax Avoidance Schemes (Information) (Amendment) Regulations 2007
 id: uksi/2007/2153
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-24'
-text_date: null
-extent: null
+text_date: '2007-07-24'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2153
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2153/pdfs/uksiem_20072153_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2153/pdfs/uksi_20072153_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2153/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2153/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Tax Avoidance Schemes (Information) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2153
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2007 No. 2153
 
@@ -42,15 +48,15 @@ Coming into force
 
 The Commissioners for Her Majesty’s Revenue and Customs[^f00001] make the following Regulations in exercise of the powers conferred by sections 306A(6)(a) and (b), 308(1) and (3), 308A(5) and (6)(a), 313A(4)(a), 313B(2)(a) and 318(1) of the Finance Act 2004[^f00002].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-0db4b829c9c5a1c8254f2aff67c16778]
 
 These Regulations may be cited as the Tax Avoidance Schemes (Information) (Amendment) Regulations 2007 and shall come into force on 1st September 2007.
 
-## 2. Amendment of the Tax Avoidance Schemes (Information) Regulations 2004
+## 2. Amendment of the Tax Avoidance Schemes (Information) Regulations 2004[^c-b4ee9ad939505b620d69eea1dcb777c1]
 
 The Tax Avoidance Schemes (Information) Regulations 2004[^f00003] are amended as follows.
 
-**3.** (1) Regulation 4 (time for providing information under section 308, 309 or 310) is amended as follows.
+**3.**[^c-a49a19bbd043b20e57f97a1146ece553] (1) Regulation 4 (time for providing information under section 308, 309 or 310) is amended as follows.
 
 (2) For the heading substitute—
 
@@ -79,7 +85,7 @@ The Tax Avoidance Schemes (Information) Regulations 2004[^f00003] are amended as
 
 (6) In paragraphs (5ZA)[^f00004] and (5A)[^f00005] for “the day on” substitute “that on”.
 
-**4.** After regulation 8 insert—
+**4.**[^c-55763d37a19b3f3dfad12d36db6db7e5] After regulation 8 insert—
 
 > **8A. Time for providing information under section 313A and 313B**
 >
@@ -119,8 +125,16 @@ These Regulations impose no significant new costs on compliant promoters or busi
 
 [^f00002]: Footnote: [2004 c.12](https://www.legislation.gov.uk/ukpga/2004/12): the relevant part of the Act, Part 7, was amended by section 108 of the [Finance Act 2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11). Section 306A(6)(a) and (b) was inserted by section 108(2). Section 308A was inserted by section 108 (4). Sections 313A and 313B were inserted by section 108(5).
 
+[^c-0db4b829c9c5a1c8254f2aff67c16778]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2153/regulation/1)
+
+[^c-b4ee9ad939505b620d69eea1dcb777c1]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2153/regulation/1)
+
 [^f00003]: Footnote: [S.I. 2004/1864](https://www.legislation.gov.uk/uksi/2004/1864) as amended by [SI 2004/2613](https://www.legislation.gov.uk/uksi/2004/2613), [2005/1869](https://www.legislation.gov.uk/uksi/2005/1869) and [2006/1544](https://www.legislation.gov.uk/uksi/2006/1544). Regulation 4 was amended by regulation 3 of [S.I. 2004/2613](https://www.legislation.gov.uk/uksi/2004/2613), regulation 5 of [S.I. 2005/ 1869](https://www.legislation.gov.uk/uksi/2005/1869) and regulation 4 of [S.I. 2006/1544](https://www.legislation.gov.uk/uksi/2006/1544).
+
+[^c-a49a19bbd043b20e57f97a1146ece553]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2153/regulation/1)
 
 [^f00004]: Footnote: Paragraph (5ZA) was inserted by [S.I. 2005/1869](https://www.legislation.gov.uk/uksi/2005/1869).
 
 [^f00005]: Footnote: Paragraph (5A) was inserted by [S.I. 2004/2613](https://www.legislation.gov.uk/uksi/2004/2613).
+
+[^c-55763d37a19b3f3dfad12d36db6db7e5]: Commencement: Reg. 4 in force at 1.9.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2153/regulation/1)

@@ -5,7 +5,7 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised
 made_date: '2024-02-26'
-text_date: '2024-02-27'
+text_date: '2024-06-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2024/21
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Social Security (Gibraltar) Order (Northern Ireland) 2024
 
-> Text as at 2024-02-27.
+> Text as at 2024-06-01.
 >
 > Extent: Northern Ireland.
 
@@ -51,7 +51,7 @@ The Secretary of State and the Commissioners for His Majesty’s Revenue and Cus
 
 (5) In this Order “**the Agreement**” means the agreement in the Schedule to this Order as set out in the Exchange of Letters between His Majesty’s Government of the United Kingdom of Great Britain and Northern Ireland and His Majesty’s Government of Gibraltar dated 25th January 2024 and 26th January 2024, respectively.
 
-## 2. Modification of legislation[^c-d9119adfc51557e9a213455657a623ce]
+## 2. Modification of legislation[^c-be4a609560ffc44d02e3cd599224e6dd]
 
 (1) The legislation to which this paragraph applies is modified to the extent required to give effect to the provisions contained in the Agreement so far as such legislation relates to Northern Ireland.
 
@@ -70,7 +70,7 @@ The Secretary of State and the Commissioners for His Majesty’s Revenue and Cus
   - (ii) Regulation [(EC) No 987/2009](https://www.legislation.gov.uk/european/regulation/2009/0987) of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation [(EC) No 883/2004](https://www.legislation.gov.uk/european/regulation/2004/0883); and
 - (j) regulations within the scope of section 155(5) of the Social Security Administration (Northern Ireland) Act 1992[^f00012].
 
-## 3. Variation of Order[^c-ce85227406fa4ccb0e6d4744f40e7555]
+## 3. Variation of Order[^c-938ac1c6e24ad5abf016b52d560292bc]
 
 The Family Allowances, National Insurance and Industrial Injuries (Gibraltar) Order (Northern Ireland) 1974[^f00013] is varied in accordance with Article 65 of the Agreement (relationship with the 1974 Exchange of Letters), so far as the Order relates to Northern Ireland.
 
@@ -122,7 +122,7 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00002]: Footnote: Upon the parties having notified each other that their respective domestic procedures for entry into force have been completed, in accordance with Article 61 of the Agreement, a notice will be published in The Gazette by the Department for Work and Pensions.
 
-[^c-d9119adfc51557e9a213455657a623ce]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2024/21/article/2) in operation at 26.2.2024 coming into force in accordance with art. 1(3), see [art. 1(3)](https://www.legislation.gov.uk/nisr/2024/21/article/1/3)
+[^c-be4a609560ffc44d02e3cd599224e6dd]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2024/21/article/2) in operation at 1.6.2024, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2024/21/article/1/3)
 
 [^f00003]: Footnote: No modifications are made in respect of payments out of the social fund, Christmas bonus, statutory sick pay or statutory maternity pay because section 155(4)(b)(i) to (iv) of the Social Security Administration (Northern Ireland) Act 1992 excludes these benefits from the scope of the power to modify.
 
@@ -144,7 +144,7 @@ The Order does not impose any costs on business, charities or the voluntary sect
 
 [^f00012]: Footnote: Section 155(5) has been amended by paragraph 48(4) of Schedule 2 to [S.I. 1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705); paragraph 19(c) of Schedule 2 to the State Pension Credit Act (Northern Ireland) 2002; paragraph 1 of Schedule 6 to the Tax Credits Act [2002 (c. 21)](https://www.legislation.gov.uk/ukpga/2002/21); paragraph 4(25)(c) of Schedule 3 to the Welfare Reform Act (Northern Ireland) 2007; paragraph 23(5) of Schedule 2 to [S.I. 2015/2006 (N.I. 1)](https://www.legislation.gov.uk/nisi/2015/2006); paragraph 21(4) of Schedule 12, and paragraph 31(4) of Schedule 16 to the Pensions Act (Northern Ireland) 2015; and by regulation 3 of [S.R. 2011/357](https://www.legislation.gov.uk/nisr/2011/357).
 
-[^c-ce85227406fa4ccb0e6d4744f40e7555]: Commencement: [Art. 3](https://www.legislation.gov.uk/nisr/2024/21/article/3) in operation at 26.2.2024 coming into force in accordance with art. 1(3), see [art. 1(3)](https://www.legislation.gov.uk/nisr/2024/21/article/1/3)
+[^c-938ac1c6e24ad5abf016b52d560292bc]: Commencement: [Art. 3](https://www.legislation.gov.uk/nisr/2024/21/article/3) in operation at 1.6.2024, see [art. 1(3)](https://www.legislation.gov.uk/nisr/2024/21/article/1/3)
 
 [^f00013]: Footnote: [S.R. 1974/153](https://www.legislation.gov.uk/nisr/1974/153).
 

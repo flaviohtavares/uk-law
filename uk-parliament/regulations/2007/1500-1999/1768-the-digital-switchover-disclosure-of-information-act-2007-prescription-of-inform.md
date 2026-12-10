@@ -3,15 +3,15 @@ title: The Digital Switchover (Disclosure of Information) Act 2007 (Prescription
 id: uksi/2007/1768
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-20'
-text_date: null
-extent: null
+text_date: '2007-07-13'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1768
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1768/pdfs/uksiem_20071768_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1768/pdfs/uksi_20071768_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1768/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/1768/data.pdf
 pending_changes: 6
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (6).** Text as at 2007-07-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1768
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 1768
 
@@ -44,13 +48,13 @@ Coming into force
 
 The Secretary of State makes the following order, in exercise of the powers conferred by section 2 of the Digital Switchover (Disclosure of Information) Act 2007[^f00001]:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-02394ced644cf0bdd9e56d9bef684ae8]
 
 This Order may be cited as the Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007 and shall come into force on 13th July 2007.
 
-**2.** In this Order, “the Act” means the Digital Switchover (Disclosure of Information) Act 2007.
+**2.**[^c-b95914a9553a3497fb6ceffcd4a374a4] In this Order, “the Act” means the Digital Switchover (Disclosure of Information) Act 2007.
 
-## 3. Prescription of information: “social security information” and “war pensions information”
+## 3. Prescription of information: “social security information” and “war pensions information”[^c-a035d7f38a8bbe67017d647878113e58]
 
 (1) Information of a description given in paragraph (3) is prescribed[^f00002], in relation to the Secretary of State, as—
 
@@ -96,7 +100,7 @@ This Order may be cited as the Digital Switchover (Disclosure of Information) Ac
 - “partner” means a member of a couple; and
 - “qualifying individual” means an individual who is entitled to a benefit listed in clause 8(1)(b)(i) of the Digital Switchover Help Scheme, or who is aged 73 years or over, or both.
 
-## 4. Prescription of information: “visual impairment information”
+## 4. Prescription of information: “visual impairment information”[^c-f21923e172ef497953579da8f232a784]
 
 (1) Information of a description given in paragraph (2) is prescribed in relation to a local authority and a Health and Social Services Board, as “visual impairment information” for the purposes of section 1(3) of the Act (which permits disclosure of visual impairment information by a local authority or a Health and Social Services Board to certain bodies in connection with switchover help functions).
 
@@ -133,6 +137,12 @@ This Order, made under the Digital Switchover (Disclosure of Information) Act [2
 
 [^f00001]: Footnote: [2007 c.8](https://www.legislation.gov.uk/ukpga/2007/8).
 
+[^c-02394ced644cf0bdd9e56d9bef684ae8]: Commencement: Art. 1 in force at 13.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1768/article/1)
+
+[^c-b95914a9553a3497fb6ceffcd4a374a4]: Commencement: Art. 2 in force at 13.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1768/article/1)
+
+[^c-a035d7f38a8bbe67017d647878113e58]: Commencement: Art. 3 in force at 13.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1768/article/1)
+
 [^f00002]: Footnote: Section 2(5) of the Act defines “prescribed” as prescribed by order made by the Secretary of State.
 
 [^f00003]: Footnote: [2000 c.14](https://www.legislation.gov.uk/ukpga/2000/14).
@@ -142,5 +152,7 @@ This Order, made under the Digital Switchover (Disclosure of Information) Act [2
 [^f00005]: Footnote: [SI 2003/431 (N.I.9)](https://www.legislation.gov.uk/nisi/2003/431).
 
 [^f00006]: Footnote: Cm 7118.
+
+[^c-f21923e172ef497953579da8f232a784]: Commencement: Art. 4 in force at 13.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1768/article/1)
 
 [^f00007]: Footnote: [1948 c.29](https://www.legislation.gov.uk/ukpga/1948/29). Section 29 was repealed in relation to Scotland by the Social Work (Scotland) Act 1968, Sch. 9, Part 1. It was amended by the Mental Health (Scotland) Act 1960, ss. 113(1) and 114 and Sch. 4; the Social Work (Scotland) Act 1968, Sch. 9, Part 1; the Local Government Act 1972, Sch. 23, para. 2; the Children Act 1989, Sch. 13, para. 11(2) and Sch. 14, para. 1; and the National Health Service (Consequential Provisions) Act 2006, Sch. 1, paras. 5 and 8. It was repealed in part by the Local Government Act 1972, Sch. 23 para. 2, and Sch 30 and by the Health and Social Services and Social Security Adjudications Act 1983, Sch. 10, Part 1. The functions of the Minister of Health were transferred to the Secretary of State for Health by virtue of [SI 1968/1699](https://www.legislation.gov.uk/uksi/1968/1699), and [SI 1988/1843](https://www.legislation.gov.uk/uksi/1988/1843). Functions under this section, so far as exercisable in relation to Wales, were transferred to the National Assembly for Wales by [SI 1999/672](https://www.legislation.gov.uk/uksi/1999/672), art. 2, Sch. 1.

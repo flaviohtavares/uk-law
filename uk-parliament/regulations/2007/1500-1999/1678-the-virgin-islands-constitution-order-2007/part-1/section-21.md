@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 21
 act: The Virgin Islands Constitution Order 2007
 section: '21'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/21
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 21
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 21. Protection of freedom of conscience
+## 21. Protection of freedom of conscience[^c-4d30893197d155c860dd8c62c1354d33]
+
+*Extent: E+W+S+N.I.*
 
 (1) No person shall be hindered in the enjoyment of his or her freedom of conscience.
 
@@ -30,3 +34,7 @@ summary: ''
 - (b) for the purpose of protecting the rights and freedoms of other persons, including the right of any person to observe and practise his or her religion or belief without the unsolicited intervention of adherents of any other religion or belief.
 
 (6) References in this section to a religion shall be construed as including references to a religious denomination, and cognate expressions shall be construed accordingly.
+
+## Annotations
+
+[^c-4d30893197d155c860dd8c62c1354d33]: Commencement: Art. 21 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

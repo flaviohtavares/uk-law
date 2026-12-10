@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.108
 act: The Insolvency Rules 1986
 section: '4.108'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.108
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.108
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.108. Creditors' meeting to receive liquidator's resignation[^c-5faa82c245cec9bde682d728320a25df]
+## 4.108. Creditors' meeting to receive liquidator's resignation[^c-5faa82c245cec9bde682d728320a25df][^c-a00a5c21f001610c7071b40f7158dc92]
 
 *Extent: E+W*
 
@@ -43,6 +43,8 @@ summary: ''
 ## Annotations
 
 [^c-5faa82c245cec9bde682d728320a25df]: Commencement: [Rule 4.108](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.108) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-a00a5c21f001610c7071b40f7158dc92]: Modification: [Rule 4.108](https://www.legislation.gov.uk/uksi/1986/1925/article/4.108) applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [87](https://www.legislation.gov.uk/uksi/2009/356/rule/87) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^m00062]: Marginal citation: \[FORM 4.22\]
 

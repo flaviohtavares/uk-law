@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 4.138
 act: The Insolvency Rules 1986
 section: '4.138'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/4.138
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.138
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 4.138. Liquidator's duties on vacating office[^c-06dcda29d403df9bf627cc8b20b1f532]
+## 4.138. Liquidator's duties on vacating office[^c-06dcda29d403df9bf627cc8b20b1f532][^c-d55c26822966621c9873cf1e0f9b3220]
 
 *Extent: E+W*
 
@@ -32,6 +32,8 @@ summary: ''
 ## Annotations
 
 [^c-06dcda29d403df9bf627cc8b20b1f532]: Commencement: [Rule 4.138](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.138) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-d55c26822966621c9873cf1e0f9b3220]: Modification: [Rule 4.138](https://www.legislation.gov.uk/uksi/1986/1925/article/4.138) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [111](https://www.legislation.gov.uk/uksi/2009/356/rule/111) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-96c88e1eb160ef4b9f942ea03dc5732c]: Textual amendment: Rule 4.138(2) omitted (1.4.2004) by virtue of [The Insolvency (Amendment) Rules 2004 (S.I. 2004/584)](https://www.legislation.gov.uk/uksi/2004/584), [rules 1(2)](https://www.legislation.gov.uk/uksi/2004/584/article/1/2), [17](https://www.legislation.gov.uk/uksi/2004/584/article/17)
 

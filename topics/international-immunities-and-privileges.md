@@ -22,13 +22,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2025**
 
-- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2025](../scotland/regulations/2025/0000-0499/69-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md) *(as originally made)*
+- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2025](../scotland/regulations/2025/0000-0499/69-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md)
 
 **2024**
 
-- [The European Forest Institute (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/1000-1499/1364-the-european-forest-institute-immunities-and-privileges-order-2024.md) *(as originally made)*
+- [The European Forest Institute (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/1000-1499/1364-the-european-forest-institute-immunities-and-privileges-order-2024.md)
 - [The European Organization for Astronomical Research in the Southern Hemisphere and the European Space Agency (Immunities and Privileges) (Amendment) Order 2024](../uk-parliament/regulations/2024/0000-0499/368-the-european-organization-for-astronomical-research-in-the-southern-hemisphere-a.md) *(as originally made)*
-- [The Global Combat Air Programme International Government Organisation (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/0500-0999/988-the-global-combat-air-programme-international-government-organisation-immunities.md) *(as originally made)*
+- [The Global Combat Air Programme International Government Organisation (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/0500-0999/988-the-global-combat-air-programme-international-government-organisation-immunities.md)
 - [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2024](../scotland/regulations/2024/0000-0499/158-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md) *(as originally made)*
 
 **2023**
@@ -44,23 +44,23 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Inter-American Investment Corporation (Immunities and Privileges) Order 2022](../uk-parliament/regulations/2022/1000-1499/1344-the-inter-american-investment-corporation-immunities-and-privileges-order-2022.md) *(as originally made)*
 - [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2022](../scotland/regulations/2022/0000-0499/374-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md) *(as originally made)*
-- [The International Organization for Marine Aids to Navigation (Legal Capacities) Order 2022](../uk-parliament/regulations/2022/0000-0499/146-the-international-organization-for-marine-aids-to-navigation-legal-capacities-or.md) *(as originally made)*
+- [The International Organization for Marine Aids to Navigation (Legal Capacities) Order 2022](../uk-parliament/regulations/2022/0000-0499/146-the-international-organization-for-marine-aids-to-navigation-legal-capacities-or.md)
 
 **2021**
 
 - [The Bank for International Settlements (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/0500-0999/533-the-bank-for-international-settlements-immunities-and-privileges-order-2021.md) *(as originally made)*
 - [The Bank for International Settlements (International Development Act 2002 and Immigration (Exemption from Control) Order 1972) (Amendment) Order 2021](../uk-parliament/regulations/2021/0000-0499/21-the-bank-for-international-settlements-international-development-act-2002-and-im.md) *(as originally made)*
-- [The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) (Scotland) Order 2021](../scotland/regulations/2021/0000-0499/346-the-conference-of-the-parties-to-the-united-nations-framework-convention-on-clim.md) *(as originally made)*
-- [The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/1000-1499/1090-the-conference-of-the-parties-to-the-united-nations-framework-convention-on-clim.md) *(as originally made)*
+- [The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) (Scotland) Order 2021](../scotland/regulations/2021/0000-0499/346-the-conference-of-the-parties-to-the-united-nations-framework-convention-on-clim.md)
+- [The Conference of the Parties to the United Nations Framework Convention on Climate Change (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/1000-1499/1090-the-conference-of-the-parties-to-the-united-nations-framework-convention-on-clim.md)
 - [The European Union and European Atomic Energy Community (Immunities and Privileges) (Scotland) Order 2021](../scotland/regulations/2021/0000-0499/347-the-european-union-and-european-atomic-energy-community-immunities-and-privilege.md) *(as originally made)*
-- [The European Union and European Atomic Energy Community (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/0500-0999/881-the-european-union-and-european-atomic-energy-community-immunities-and-privilege.md) *(as originally made)*
+- [The European Union and European Atomic Energy Community (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/0500-0999/881-the-european-union-and-european-atomic-energy-community-immunities-and-privilege.md)
 - [The G7 Presidency (Immunities and Privileges) Order 2021](../uk-parliament/regulations/2021/0500-0999/521-the-g7-presidency-immunities-and-privileges-order-2021.md) *(as originally made)*
 - [The International Organisations (Immunities and Privileges) (Scotland) Revocation Order 2021](../scotland/regulations/2021/0000-0499/69-the-international-organisations-immunities-and-privileges-scotland-revocation-or.md) *(as originally made)*
 
 **2020**
 
-- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2020](../scotland/regulations/2020/0000-0499/322-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md) *(as originally made)*
-- [The Square Kilometre Array Observatory (Immunities and Privileges) Order 2020](../uk-parliament/regulations/2020/1000-1499/1069-the-square-kilometre-array-observatory-immunities-and-privileges-order-2020.md) *(as originally made)*
+- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2020](../scotland/regulations/2020/0000-0499/322-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md)
+- [The Square Kilometre Array Observatory (Immunities and Privileges) Order 2020](../uk-parliament/regulations/2020/1000-1499/1069-the-square-kilometre-array-observatory-immunities-and-privileges-order-2020.md)
 
 **2018**
 

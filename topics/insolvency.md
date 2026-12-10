@@ -22,7 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-388 in force.
+387 in force.
 
 **2026**
 
@@ -290,7 +290,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2008**
 
 - [The Bankruptcy Fees (Scotland) Amendment (No. 2) Regulations 2008](../scotland/regulations/2008/0000-0499/79-the-bankruptcy-fees-scotland-amendment-no-2-regulations-2008.md) *(changes pending)*
-- [The Bankruptcy Fees (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/5-the-bankruptcy-fees-scotland-amendment-regulations-2008.md) *(changes pending)*
 - [The Bankruptcy and Diligence etc. (Scotland) Act 2007 (Commencement No. 2 and Saving) Order 2008](../scotland/regulations/2008/0000-0499/45-the-bankruptcy-and-diligence-etc-scotland-act-2007-commencement-no-2-and-saving.md) *(as originally made)*
 - [The Bankruptcy and Diligence etc. (Scotland) Act 2007 (Commencement No. 3, Savings and Transitionals) Order 2008](../scotland/regulations/2008/0000-0499/115-the-bankruptcy-and-diligence-etc-scotland-act-2007-commencement-no-3-savings-and.md)
 - [The Insolvency (Amendment) Regulations 2008](../uk-parliament/regulations/2008/0500-0999/670-the-insolvency-amendment-regulations-2008.md) *(as originally made)*

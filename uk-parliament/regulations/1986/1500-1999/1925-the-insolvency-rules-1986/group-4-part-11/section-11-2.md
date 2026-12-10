@@ -3,7 +3,7 @@ title: The Insolvency Rules 1986, section 11.2
 act: The Insolvency Rules 1986
 section: '11.2'
 status: revised-with-pending-changes
-text_date: '2008-03-06'
+text_date: '2009-02-25'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1986/1925/section/11.2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
@@ -12,11 +12,11 @@ summary: ''
 
 # The Insolvency Rules 1986, section 11.2
 
-> **Warning: changes not yet applied to this text (1414).** Text as at 2008-03-06. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## 11.2. Notice of intended dividend[^c-3d114423d2993975b269bfd9d11c9bdb]
+## 11.2. Notice of intended dividend[^c-3d114423d2993975b269bfd9d11c9bdb][^c-7597df0ecd0c1f6895299e49291cef58][^c-f45a152cb6f58626de233a7e8bfb45bc]
 
 *Extent: E+W*
 
@@ -34,6 +34,10 @@ summary: ''
 ## Annotations
 
 [^c-3d114423d2993975b269bfd9d11c9bdb]: Commencement: Rule 11.2 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^c-7597df0ecd0c1f6895299e49291cef58]: Modification: Rules 11.1-11.13 applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
+
+[^c-f45a152cb6f58626de233a7e8bfb45bc]: Modification: Rule 11.2 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [248](https://www.legislation.gov.uk/uksi/2009/356/rule/248) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-33a66ad80d43428cbc3864b28ffd28e8]: Textual amendment: Rule 11.2(1)(a)(b) substituted (31.5.2002) for words in rule 11.2(1) by [The Insolvency (Amendment) Rules 2002 (S.I. 2002/1307)](https://www.legislation.gov.uk/uksi/2002/1307), [rules 1](https://www.legislation.gov.uk/uksi/2002/1307/article/1), [10(2)](https://www.legislation.gov.uk/uksi/2002/1307/rule/10/2) (with [rule 3](https://www.legislation.gov.uk/uksi/2002/1307/article/3))
 

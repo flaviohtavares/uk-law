@@ -3,16 +3,16 @@ title: The Book of Scottish Connections Regulations 2008
 id: ssi/2008/386
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-11-24'
-text_date: '2009-01-05'
+text_date: '2016-09-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/386
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/386/pdfs/ssien_20080386_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/386/pdfs/ssi_20080386_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/386/data.pdf
-pending_changes: 17
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Book of Scottish Connections Regulations 2008
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2009-01-05. See https://www.legislation.gov.uk/changes/affected/ssi/2008/386
+> Text as at 2016-09-01.
 >
 > Extent: Scotland.
 
@@ -66,9 +66,10 @@ These Regulations may be cited as the Book of Scottish Connections Regulations 2
   - (a) access to the BSC index on the internet; and
   - (b) agreed to pay the prescribed fee for an internet search session,
 - and ending
-  - (a) 90 days after that time; or if sooner,
-  - (b) with the time at which that person has retrieved 30 computer screens or part screens of index data;
+  - (a) 1 year[^c-5b0f32160a839407d249fcaefb932ebc] after that time; or if sooner,
+  - (b) with the time at which that person has retrieved 5 electronic images[^c-698f3156ecb29d9b1b56378b5895bc58] of index data;
 - “particular search” means a search of the BSC index for a specified entry caused to be made by the Registrar General or made by a district registrar; and
+- “public holiday” means Good Friday, Easter Monday, the first Monday in May and the third Monday in September;[^c-c4d9f36f213a95dd3cf19d421e6b8e38]
 - “search” means a general search, an internet search or, as the case may be, a particular search.
 
 (2) A form of application prescribed by regulation 3 may be in the form of an electronic communication, which can be recorded and is capable of being reproduced, containing an electronic signature which has been certified within the meaning of sections 7 and 15 of the Electronic Communications Act 2000[^f00003].
@@ -143,37 +144,37 @@ Regulation 3(d)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_010) [image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_011) [image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_012)
 
-## SCHEDULE 5 — Entry of birth[^c-e0a5a18d7c8abd809814319d391b1f02]
+## SCHEDULE 5 — Entry of birth[^c-e0a5a18d7c8abd809814319d391b1f02][^c-c4196fa39d6e5894ac646babf460e227]
 
 Regulation 4(a)
 
-[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_013)
+[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_epp_007.gif)
 
-## SCHEDULE 6 — Entry of death[^c-becf733c68f9002d262a6e6ba8d014f3]
+## SCHEDULE 6 — Entry of death[^c-becf733c68f9002d262a6e6ba8d014f3][^c-47410e87741e33eab2bfd909f85213a9]
 
 Regulation 4(b)
 
-[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_014)
+[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_epp_008.gif)
 
-## SCHEDULE 7 — Entry of marriage[^c-910b7d8762b3bd8679f5d60b6bf12666]
+## SCHEDULE 7 — Entry of marriage[^c-910b7d8762b3bd8679f5d60b6bf12666][^c-a58dbd82391971e8fdf2a2402780020f]
 
 Regulation 4(c)
 
-[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_015)
+[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_epp_013.gif)
 
-## SCHEDULE 8 — Entry of civil partnership[^c-27c5f0fde0afeff3e3a8d1a5d1e863e6]
+## SCHEDULE 8 — Entry of civil partnership[^c-27c5f0fde0afeff3e3a8d1a5d1e863e6][^c-c4c6300b8c8693801791c1acf7fedb42]
 
 Regulation 4(d)
 
-[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_016)
+[image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_epp_010.gif)
 
-## SCHEDULE 9 — Fees payable to Registrar General[^c-9d61658066c4fc4cab20b0933d54bb61]
+## SCHEDULE 9 — Fees payable to Registrar General[^c-9d61658066c4fc4cab20b0933d54bb61][^c-a11e1731196df1f4ff99e7f7bc551f84][^c-5f4b7969da1d9b213612d36e60e76d4a][^c-2ac65b2480a0324f099b3d8e42fd72d2][^c-6d18aa13bff7088b5196fb177513696b][^c-87ac0527b5fca79c7eda60c6ae1cd66f][^c-a448424448e36400f50f36f5b09b0a05][^c-23da2ca48335af6d9a274cd9f1fda920][^c-143d0e8e8ff9814d12445d987cb10e23]
 
 Regulation 5
 
 [image: see source](https://www.legislation.gov.uk/ssi/2008/386/images/ssi_20080386_en_017)
 
-## SCHEDULE 10 — Fees payable to district registrars[^c-db38a927d2bf87aac6c9d0e422f86eb3]
+## SCHEDULE 10 — Fees payable to district registrars[^c-db38a927d2bf87aac6c9d0e422f86eb3][^c-d99d38ec65bc7efab79d87e43ea9b997]
 
 Regulation 6
 
@@ -197,6 +198,12 @@ Regulations 5 and 6 prescribe the fees payable for applications, copies of entri
 
 [^f00002]: Footnote: The BSC is kept under sections 54 and 55 of the 2006 Act.
 
+[^c-5b0f32160a839407d249fcaefb932ebc]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2008/386/regulation/2/1) substituted (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [9(a)](https://www.legislation.gov.uk/ssi/2010/427/regulation/9/a)
+
+[^c-698f3156ecb29d9b1b56378b5895bc58]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2008/386/regulation/2/1) substituted (1.9.2016) by [The Registration Services (Fees, etc.) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/64)](https://www.legislation.gov.uk/ssi/2016/64), [regs. 1](https://www.legislation.gov.uk/ssi/2016/64/regulation/1), [3(2)](https://www.legislation.gov.uk/ssi/2016/64/regulation/3/2)
+
+[^c-c4d9f36f213a95dd3cf19d421e6b8e38]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2008/386/regulation/2/1) inserted (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [9(b)](https://www.legislation.gov.uk/ssi/2010/427/regulation/9/b)
+
 [^f00003]: Footnote: [2000 c. 7](https://www.legislation.gov.uk/ukpga/2000/7), as amended by paragraph 158 of Schedule 17 to the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21).
 
 [^c-4e3e72a6d4293335605130a4be82513a]: Commencement: [Reg. 3](https://www.legislation.gov.uk/ssi/2008/386/regulation/3) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
@@ -217,12 +224,50 @@ Regulations 5 and 6 prescribe the fees payable for applications, copies of entri
 
 [^c-e0a5a18d7c8abd809814319d391b1f02]: Commencement: [Sch. 5](https://www.legislation.gov.uk/ssi/2008/386/schedule/5) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
 
+[^c-c4196fa39d6e5894ac646babf460e227]: Textual amendment: Sch. 5 form substituted (12.10.2009) by [The Registration Services (Prescription of Forms) (Scotland) Regulations 2009 (S.S.I. 2009/314)](https://www.legislation.gov.uk/ssi/2009/314), [reg. 1](https://www.legislation.gov.uk/ssi/2009/314/regulation/1), [sch. 6](https://www.legislation.gov.uk/ssi/2009/314/schedule/6)
+
 [^c-becf733c68f9002d262a6e6ba8d014f3]: Commencement: [Sch. 6](https://www.legislation.gov.uk/ssi/2008/386/schedule/6) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
+
+[^c-47410e87741e33eab2bfd909f85213a9]: Textual amendment: Sch. 6 form substituted (12.10.2009) by [The Registration Services (Prescription of Forms) (Scotland) Regulations 2009 (S.S.I. 2009/314)](https://www.legislation.gov.uk/ssi/2009/314), [reg. 1](https://www.legislation.gov.uk/ssi/2009/314/regulation/1), [sch. 7](https://www.legislation.gov.uk/ssi/2009/314/schedule/7)
 
 [^c-910b7d8762b3bd8679f5d60b6bf12666]: Commencement: [Sch. 7](https://www.legislation.gov.uk/ssi/2008/386/schedule/7) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
 
+[^c-a58dbd82391971e8fdf2a2402780020f]: Textual amendment: Sch. 7 form substituted (16.12.2014) by [The Marriage and Civil Partnership (Prescribed Forms) (Scotland) Regulations 2014 (S.S.I. 2014/306)](https://www.legislation.gov.uk/ssi/2014/306), [regs. 1](https://www.legislation.gov.uk/ssi/2014/306/regulation/1), [3](https://www.legislation.gov.uk/ssi/2014/306/regulation/3), [sch. 3](https://www.legislation.gov.uk/ssi/2014/306/schedule/3)
+
 [^c-27c5f0fde0afeff3e3a8d1a5d1e863e6]: Commencement: [Sch. 8](https://www.legislation.gov.uk/ssi/2008/386/schedule/8) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
+
+[^c-c4c6300b8c8693801791c1acf7fedb42]: Textual amendment: Sch. 8 form substituted (12.10.2009) by [The Registration Services (Prescription of Forms) (Scotland) Regulations 2009 (S.S.I. 2009/314)](https://www.legislation.gov.uk/ssi/2009/314), [reg. 1](https://www.legislation.gov.uk/ssi/2009/314/regulation/1), [sch. 9](https://www.legislation.gov.uk/ssi/2009/314/schedule/9)
 
 [^c-9d61658066c4fc4cab20b0933d54bb61]: Commencement: [Sch. 9](https://www.legislation.gov.uk/ssi/2008/386/schedule/9) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
 
+[^c-a11e1731196df1f4ff99e7f7bc551f84]: Textual amendment: Sch. 9: in column 3, the sum “5.00” substituted for “3.00” (1.1.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/2), [10(2)(a)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/2/a)
+
+[^c-5f4b7969da1d9b213612d36e60e76d4a]: Textual amendment: Sch. 9: in column 3, the sum “7.00” substituted for “6.00” (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(2)(b)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/2/b)
+
+[^c-2ac65b2480a0324f099b3d8e42fd72d2]: Textual amendment: Sch. 9: in column 3, the sum “15.00” substituted for “10.00” (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(2)(c)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/2/c)
+
+[^c-6d18aa13bff7088b5196fb177513696b]: Textual amendment: Sch. 9: in column 3, the sum “490.00” substituted for “440.00” (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(2)(d)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/2/d)
+
+[^c-87ac0527b5fca79c7eda60c6ae1cd66f]: Textual amendment: Sch. 9: in column 3, the sum “1,450.00” substituted for “1,250.00” (1.4.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(2)(e)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/2/e)
+
+[^c-a448424448e36400f50f36f5b09b0a05]: Textual amendment: Sch. 9: in column 2, entry 5(a) and the corresponding entry in column 3 are omitted (1.4.2011) by virtue of [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/3)
+
+[^c-23da2ca48335af6d9a274cd9f1fda920]: Textual amendment: Sch. 9: By [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/3), [10(4)](https://www.legislation.gov.uk/ssi/2010/427/regulation/10/4), it is provided that the following words are inserted (1.4.2011) before entry 5(b) in column 2 and the corresponding entry in column 3:
+
+    (a) in the case of a 2 hour session after 16:30 on a Monday to Friday—
+
+    per group of up to 20 people | 200.00
+
+    per group of between 21 and 50 people | 250.00
+
+    per person | 10.00
+
+    (ab) on a Saturday, Sunday or public holiday—
+
+    per person, per day | 30.00
+
+[^c-143d0e8e8ff9814d12445d987cb10e23]: Textual amendment: Sch. 9: in column 3, the sum “7.50” substituted for “7.00” (1.9.2016) by [The Registration Services (Fees, etc.) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/64)](https://www.legislation.gov.uk/ssi/2016/64), [regs. 1](https://www.legislation.gov.uk/ssi/2016/64/regulation/1), [3(3)](https://www.legislation.gov.uk/ssi/2016/64/regulation/3/3)
+
 [^c-db38a927d2bf87aac6c9d0e422f86eb3]: Commencement: [Sch. 10](https://www.legislation.gov.uk/ssi/2008/386/schedule/10) in force at 5.1.2009, see [reg. 1](https://www.legislation.gov.uk/ssi/2008/386/regulation/1)
+
+[^c-d99d38ec65bc7efab79d87e43ea9b997]: Textual amendment: Sch. 10: in column 3, the sum “15.00” substituted for “10.00” each time it appears (1.1.2011) by [The Registration Services (Fees) Amendment (Scotland) Regulations 2010 (S.S.I. 2010/427)](https://www.legislation.gov.uk/ssi/2010/427), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2010/427/regulation/1/2), [11](https://www.legislation.gov.uk/ssi/2010/427/regulation/11)

@@ -2,9 +2,9 @@
 title: The Virgin Islands Constitution Order 2007, section 81
 act: The Virgin Islands Constitution Order 2007
 section: '81'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-06-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678/section/81
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007, section 81
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 81. Governor’s reserved power
+## 81. Governor’s reserved power[^c-6e4ca3c4e8cae5655e717e13ceffd339]
+
+*Extent: E+W+S+N.I.*
 
 (1) If the Governor considers it urgently necessary, for the purpose of complying with any international obligation applicable to the Virgin Islands, that any Bill introduced, or any motion to which this section applies proposed, in the House of Assembly should have effect, then, if the House fails to pass the Bill or carry the motion within such time and in such form as the Governor thinks fit, and notwithstanding any provisions of this Constitution or any other law or any Standing Orders, the Governor may, subject to subsection (2), declare that such Bill or motion shall have effect as if it had been passed or carried by the House, either in the form in which it was introduced or proposed or with such amendments as the Governor thinks fit which have been moved or proposed in the House or any committee of the House; and such Bill or motion shall be deemed thereupon to have been so passed or carried, and the provisions of this Constitution and, in particular, the provisions relating to assent to Bills and disallowance of laws, shall have effect accordingly.
 
@@ -34,3 +38,7 @@ summary: ''
 (5) For the purposes of this section, a Bill shall be validly introduced, and a motion shall be validly proposed, if it is introduced or proposed by any one member of the House of Assembly.
 
 (6) The powers conferred on the Governor by subsections (1) and (2) shall be exercised by the Governor in his or her discretion.
+
+## Annotations
+
+[^c-6e4ca3c4e8cae5655e717e13ceffd339]: Commencement: Art. 81 in force at 15.6.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/1678/article/1/2)

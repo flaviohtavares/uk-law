@@ -3,16 +3,16 @@ title: The Education (Parenting Contracts and Parenting Orders) (England) Regula
 id: uksi/2007/1869
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-06-27'
-text_date: null
-extent: null
+text_date: '2007-06-27'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1869
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1869/pdfs/uksiem_20071869_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1869/pdfs/uksi_20071869_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1869/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1869/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Parenting Contracts and Parenting Orders) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 2007-06-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1869
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 1869
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred upon him by sections 20(1) and (2A), 22A, 24[^f00001] and 94 of the Anti-social Behaviour Act 2003[^f00002], makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-811bc2b6987b0aa82bdf42f9075e6c17]
 
 (1) These Regulations may be cited as the Education (Parenting Contracts and Parenting Orders) (England) Regulations 2007 and come into force on 1st September 2007.
 
@@ -51,7 +57,7 @@ The Secretary of State, in exercise of the powers conferred upon him by sections
 - (a) local authorities, and governing bodies of relevant schools, in England; and
 - (b) pupils who are, or were immediately before permanent exclusion, registered pupils at schools in England.
 
-## 2. Interpretation
+## 2. Interpretation[^c-990207035c7948bbd86e854fec7f9dd7]
 
 (1) In these Regulations—
 
@@ -68,11 +74,11 @@ The Secretary of State, in exercise of the powers conferred upon him by sections
 - (a) an exclusion begins on the first day to which the exclusion relates (and, in relation to an exclusion, ‘beginning’, and cognate expressions, are construed accordingly); and
 - (b) where the pupil is excluded during the course of a school day but before the beginning of any afternoon session on that day, that day is to be treated for these purposes as the first day to which the exclusion relates.
 
-## 3. Prescribed conditions for parenting orders where the pupil has been excluded
+## 3. Prescribed conditions for parenting orders where the pupil has been excluded[^c-a51dbf2e615476017b47f224e6632f87]
 
 (1) For the purposes of section 20(1)(b) of the Act, the prescribed condition is that the application must be made within the relevant period.
 
-**4.** (1) For the purposes of regulation 3, in the case of a pupil excluded for a fixed period, the “relevant period” is whichever of the following is applicable, and if both are applicable whichever expires the later—
+**4.**[^c-c6088fee186a717bae544ea0f9a61869] (1) For the purposes of regulation 3, in the case of a pupil excluded for a fixed period, the “relevant period” is whichever of the following is applicable, and if both are applicable whichever expires the later—
 
 - (a) the period of 40 school days beginning with the next school day after the day on which consideration of the exclusion was completed[^f00005] by the governing body (or in the case of an exclusion from a pupil referral unit, the local authority) or, if it was not so considered, the day on which it began;
 - (b) the period of six months beginning with the day on which a parent of the pupil entered into a parenting contract.
@@ -86,16 +92,16 @@ The Secretary of State, in exercise of the powers conferred upon him by sections
   - (iv) if there was no appeal (and paragraph (ii) of this sub-paragraph does not apply), the last day on which an appeal could have been brought; or
 - (b) the period of six months beginning with the day on which a parent of the pupil entered into a parenting contract.
 
-## 5. Prescribed conditions for parenting orders where the pupil has engaged in relevant behaviour
+## 5. Prescribed conditions for parenting orders where the pupil has engaged in relevant behaviour[^c-557fca812d1feabc8f70098f9ed1bebf]
 
 For the purposes of section 20(2A)(b) of the Act, the prescribed condition is that an application must be made within the relevant period.
 
-**6.** For the purposes of regulation 5, the “relevant period” is whichever of the following is applicable, and if both are applicable whichever expires the later—
+**6.**[^c-6093e76b8216800ec3045f15c48ae661] For the purposes of regulation 5, the “relevant period” is whichever of the following is applicable, and if both are applicable whichever expires the later—
 
 - (a) the period of 40 school days beginning with the next school day after the day on which the relevant behaviour occurred (or, if the behaviour occurred over a period of more than one day, the next school day after the last day on which it occurred);
 - (b) the period of six months beginning with the day on which a parent of the pupil entered into a parenting contract.
 
-## 7. Limit on the power of a local authority to enter into a parenting contract or apply for a parenting order
+## 7. Limit on the power of a local authority to enter into a parenting contract or apply for a parenting order[^c-571056c01e200ff343a43fdc317db656]
 
 (1) Except in a case mentioned in paragraph (3), a local authority may not enter into a parenting contract or apply for a parenting order where the school by reference to which the contract would otherwise be entered into or the application would otherwise be made (“the school in question”) is not in the area of the authority.
 
@@ -115,7 +121,7 @@ For the purposes of section 20(2A)(b) of the Act, the prescribed condition is th
 
 where the authority has an agreement with the local authority where the child in question resides that the first authority may enter into a parenting contract or apply for a parenting order in those circumstances.
 
-## 8. Limit on the power of a governing body of a relevant school to apply for a parenting order
+## 8. Limit on the power of a governing body of a relevant school to apply for a parenting order[^c-cc8aafa7b04ccdc1f345eb458defa4e2]
 
 (1) Except in a case mentioned in paragraph (2), where a pupil has been admitted to a relevant school[^f00007] after being permanently excluded from another relevant school—
 
@@ -124,11 +130,11 @@ where the authority has an agreement with the local authority where the child in
 
 (2) Where the school to which the pupil has been admitted and the school from which the pupil has been excluded have entered into an agreement concerning application for a parenting order in respect of the pupil or applications for parenting orders generally, an application for a parenting order may be made by the school from which the pupil has been permanently excluded instead of by the school to which the pupil has been admitted, if the agreement so provides.
 
-## 9. Duty to consult
+## 9. Duty to consult[^c-4087d2fc1ed15a7cec505ae657802a9d]
 
 Where in any case more than one relevant body has power to enter into a parenting contract or to apply for a parenting order, a relevant body proposing to exercise the power must consult each other relevant body.
 
-## 10. Provision of information
+## 10. Provision of information[^c-4bffab0f3d1b9613b9ab78cb71decfa1]
 
 (1) Where a relevant body (“A”) proposes to enter into a parenting contract or apply for a parenting order they must, in relation to that entry or application, request information from any other relevant body (“B”) in relation to the child by reference to whom the contract is proposed to be entered into or application for the order made as is reasonably necessary to enable them to—
 
@@ -140,17 +146,17 @@ Where in any case more than one relevant body has power to enter into a parentin
 
 (3) Where A makes a request for information pursuant to paragraph (1), they may disclose to B such information as may be reasonably necessary to enable B to fulfil their duty under paragraph (2).
 
-## 11. Costs of parenting order or parenting contract
+## 11. Costs of parenting order or parenting contract[^c-702a8f780d2fba54fc5c2352d1981a8f]
 
 (1) The costs associated with the requirements of parenting orders or the costs associated with parenting contracts, including in each case the costs of providing counselling or guidance programmes, must be borne by the relevant body making the application or entering into the contract.
 
 (2) A relevant body may recover the costs they incur under paragraph (1) from another relevant body by agreement.
 
-## 12. Revocation
+## 12. Revocation[^c-d27aeeaedbf5ef8b370dac7e6b2981b1]
 
 Subject to regulation 13, the 2004 Regulations are revoked.
 
-## 13. Transitional provisions
+## 13. Transitional provisions[^c-00c8a9f5de9bb0b563fe7bc0a8ccd545]
 
 (1) The 2004 Regulations continue to apply to parenting orders under section 20 of the Act made, or applied for, before 1st September 2007.
 
@@ -196,12 +202,38 @@ A full impact assessment has not been produced for this instrument as no impact 
 
 [^f00002]: Footnote: [2003 c. 38](https://www.legislation.gov.uk/ukpga/2003/38); section 20(2A) was inserted by section 98, and section 22A by section 99, of the Education and Inspections Act [2006 (c. 40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
+[^c-811bc2b6987b0aa82bdf42f9075e6c17]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-990207035c7948bbd86e854fec7f9dd7]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
 [^f00003]: Footnote: [S.I. 2004/182](https://www.legislation.gov.uk/uksi/2004/182).
 
 [^f00004]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56). There are amendments to section 579 not relevant to these Regulations.
+
+[^c-a51dbf2e615476017b47f224e6632f87]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-c6088fee186a717bae544ea0f9a61869]: Commencement: Reg. 4 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
 [^f00005]: Footnote: The governing body of a maintained school considers the exclusion under regulation 5 of [S.I. 2002/3178](https://www.legislation.gov.uk/uksi/2002/3178), and the local education authority considers a fixed term exclusion from a pupil referral unit under regulation 6 of [S.I. 2002/3179](https://www.legislation.gov.uk/uksi/2002/3179).
 
 [^f00006]: Footnote: [2002 c 32](https://www.legislation.gov.uk/ukpga/2002/32).
 
+[^c-557fca812d1feabc8f70098f9ed1bebf]: Commencement: Reg. 5 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-6093e76b8216800ec3045f15c48ae661]: Commencement: Reg. 6 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-571056c01e200ff343a43fdc317db656]: Commencement: Reg. 7 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-cc8aafa7b04ccdc1f345eb458defa4e2]: Commencement: Reg. 8 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
 [^f00007]: Footnote: The definition of “relevant school” is in section 24 of the Act; it was inserted by section 161 of, and paragraph 4 of Part 2 of Schedule 16 to, [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
+
+[^c-4087d2fc1ed15a7cec505ae657802a9d]: Commencement: Reg. 9 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-4bffab0f3d1b9613b9ab78cb71decfa1]: Commencement: Reg. 10 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-702a8f780d2fba54fc5c2352d1981a8f]: Commencement: Reg. 11 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-d27aeeaedbf5ef8b370dac7e6b2981b1]: Commencement: Reg. 12 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+
+[^c-00c8a9f5de9bb0b563fe7bc0a8ccd545]: Commencement: Reg. 13 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)

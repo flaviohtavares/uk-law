@@ -3,14 +3,14 @@ title: The Social Security (Switzerland) Order (Northern Ireland) 2021
 id: nisr/2021/277
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2021-09-30'
-text_date: null
-extent: null
+text_date: '2021-11-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2021/277
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2021/277/pdfs/nisr_20210277_en.pdf
-- http://www.legislation.gov.uk/nisr/2021/277/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2021/277/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Social Security (Switzerland) Order (Northern Ireland) 2021
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2021-11-01.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2021 No. 277
 
@@ -35,7 +39,7 @@ Coming into operation in accordance with article 1
 
 The Secretary of State and the Commissioners for Her Majesty’s Revenue and Customs make the following Order in exercise of the powers conferred by section 155(1)(a) and (2) of the Social Security Administration (Northern Ireland) Act 1992[^f00001].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-70dc49db5aeba7c92d33231cb28b3875]
 
 (1) This Order may be cited as the Social Security (Switzerland) Order (Northern Ireland) 2021 and comes into operation on—
 
@@ -44,7 +48,7 @@ The Secretary of State and the Commissioners for Her Majesty’s Revenue and Cus
 
 (2) In this Order, “the Convention” means the Convention on Social Security Coordination between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation signed at London on 9th September 2021[^f00004].
 
-## 2. Modification of legislation
+## 2. Modification of legislation[^c-5d779354182bfad66d8d1704aa2fada8]
 
 (1) The legislation to which this paragraph applies is modified to the extent required to give effect to the provisions contained in the Convention set out in the Schedule to this Order, so far as they relate to Northern Ireland.
 
@@ -63,7 +67,7 @@ The Secretary of State and the Commissioners for Her Majesty’s Revenue and Cus
   - (ii) Regulation [(EC) No 987/2009](https://www.legislation.gov.uk/european/regulation/2009/0987) of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation [(EC) No 883/2004](https://www.legislation.gov.uk/european/regulation/2004/0883); and
 - (j) regulations within the scope of section 155(5) of the Social Security Administration (Northern Ireland) Act 1992.
 
-## 3. Variation of Order
+## 3. Variation of Order[^c-4c102f6b094eb146bd614f35401d02d3]
 
 The Family Allowances, National Insurance and Industrial Injuries (Switzerland) Order (Northern Ireland) 1969[^f00014] is varied in accordance with Article 77 (Relationship with the 1968 Convention) of the Convention set out in the Schedule to this Order.
 
@@ -85,7 +89,7 @@ Two of the Commissioners for Her Majesty’s Revenue and Customs
 
 30th September 2021
 
-## SCHEDULE — Convention on Social Security Coordination between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation
+## SCHEDULE — Convention on Social Security Coordination between the United Kingdom of Great Britain and Northern Ireland and the Swiss Confederation[^c-9ac8459405dda5e3576b936380a37424]
 
 Articles 1, 2 and 3
 
@@ -107,11 +111,15 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00001]: Footnote: [1992 c. 8](https://www.legislation.gov.uk/ukpga/1992/8). Section 155 was amended by [S.I. 2020/1508](https://www.legislation.gov.uk/uksi/2020/1508); there are other amendments that are not relevant to this Order. In relation to Child Benefit and Guardian’s Allowance in Northern Ireland, the power under section 155 was transferred to the Board by section 50(1) and (2)(d) of the Tax Credits Act [2002 (c. 21)](https://www.legislation.gov.uk/ukpga/2002/21). The Board is defined in section 67 of that Act as the Commissioners of Inland Revenue. The functions of the Commissioners of Inland Revenue were transferred to the Commissioners for Her Majesty’s Revenue and Customs by section 5(2) of the Commissioners for Revenue and Customs Act [2005 (c. 11)](https://www.legislation.gov.uk/ukpga/2005/11). Section 50(1) of that Act provides that, insofar as is appropriate in consequence of section 5, a reference to the Commissioners of Inland Revenue, however expressed, shall be taken as a reference to the Commissioners for Her Majesty’s Revenue and Customs.
 
+[^c-70dc49db5aeba7c92d33231cb28b3875]: Commencement: [Art. 1](https://www.legislation.gov.uk/nisr/2021/277/article/1) in operation at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/nisr/2021/277/article/1)
+
 [^f00002]: Footnote: The date from which the Convention is provisionally applied will be published on the relevant page on GOV.UK which can be found at:https://www.gov.uk/
 
 [^f00003]: Footnote: The date on which the Convention enters into force will be published on the relevant page on UK Treaties Online which can be found at: https://www.gov.uk/guidance/uk-treaties
 
 [^f00004]: Footnote: 2021 CP 530.
+
+[^c-5d779354182bfad66d8d1704aa2fada8]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2021/277/article/2) in operation at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/nisr/2021/277/article/1)
 
 [^f00005]: Footnote: No modifications are made in respect of payments out of the social fund, Christmas bonus, statutory sick pay or statutory maternity pay because section 155(4)(b)(i)-(iv) of the Social Security Administration (Northern Ireland) Act 1992 excludes these benefits from the scope of the power to modify.
 
@@ -131,4 +139,8 @@ This Order does not impose any costs on business, charities or the voluntary sec
 
 [^f00013]: Footnote: [2018 c. 16](https://www.legislation.gov.uk/ukpga/2018/16). Section 3 was amended by section 25(2) of the European Union (Withdrawal Agreement) Act [2020 (c. 1)](https://www.legislation.gov.uk/ukpga/2020/1). Regulations [(EC) No 883/2004](https://www.legislation.gov.uk/european/regulation/2004/0883) and 987/2009 as they form part of domestic law under section 3 of the European Union (Withdrawal) Act 2018 were revoked (with savings) by [S.I. 2020/1508](https://www.legislation.gov.uk/uksi/2020/1508) with effect from IP completion day.
 
+[^c-4c102f6b094eb146bd614f35401d02d3]: Commencement: [Art. 3](https://www.legislation.gov.uk/nisr/2021/277/article/3) in operation at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/nisr/2021/277/article/1)
+
 [^f00014]: Footnote: [S.R. & O. (N. I.) 1969 No. 143](https://www.legislation.gov.uk/nisro/1969/143); relevant amending provisions are [S.I. 1975/1042](https://www.legislation.gov.uk/uksi/1975/1042), [S.R. 1979 No. 92](https://www.legislation.gov.uk/nisr/1979/92), [S.R. 1988 No. 120](https://www.legislation.gov.uk/nisr/1988/120), [S.R. 1995 No. 110](https://www.legislation.gov.uk/nisr/1995/110), [S.R. 2001 No. 86](https://www.legislation.gov.uk/nisr/2001/86), [S.R. 2005 No. 544](https://www.legislation.gov.uk/nisr/2005/544) and [S.R. 2016 No. 188](https://www.legislation.gov.uk/nisr/2016/188).
+
+[^c-9ac8459405dda5e3576b936380a37424]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2021/277/schedule) in operation at 1.11.2021 (the date the Convention provisionally applied in both the U.K. and Switzerland before entering wholly into force on 1.10.2023), see [art. 1](https://www.legislation.gov.uk/nisr/2021/277/article/1)

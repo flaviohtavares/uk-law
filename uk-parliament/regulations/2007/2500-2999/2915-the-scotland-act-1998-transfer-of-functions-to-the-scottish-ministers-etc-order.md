@@ -3,9 +3,9 @@ title: The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers et
 id: uksi/2007/2915
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-10-10'
-text_date: '2007-10-12'
+text_date: '2013-04-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2915
 pdf_urls:
@@ -13,7 +13,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2915/pdfs/uksiem_20072915_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2915/pdfs/uksi_20072915_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2915/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -21,7 +21,7 @@ summary: ''
 
 # The Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-12. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2915
+> Text as at 2013-04-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -58,7 +58,7 @@ In accordance with section 115 of, and paragraphs 1 and 2 of Schedule 7 to, that
 
 Accordingly, Her Majesty, by and with the advice of Her Privy Council, makes the following Order:
 
-## 1. Citation, commencement and interpretation[^c-c7487a6029f6c56cab0a0c895b791a2d]
+## 1. Citation, commencement and interpretation[^c-c7487a6029f6c56cab0a0c895b791a2d][^c-c7487a6029f6c56cab0a0c895b791a2d]
 
 (1) This Order may be cited as the Scotland Act 1998 (Transfer of Functions to the Scottish Ministers etc.) Order 2007 and, except as provided in paragraph (2) below, shall come into force on the second day after the day on which it is made.
 
@@ -73,7 +73,7 @@ Accordingly, Her Majesty, by and with the advice of Her Privy Council, makes the
 
 (4) Any word or expression used in this Order in referring to the 2000 Act and which is also used in the 2000 Act has the same meaning as it has in the 2000 Act.
 
-## 2. Functions to be treated as being, or not being, exercisable in or as regards Scotland[^c-687df5a9cfb1646c5ddbd94ac78a67ba]
+## 2. Functions to be treated as being, or not being, exercisable in or as regards Scotland[^c-687df5a9cfb1646c5ddbd94ac78a67ba][^c-687df5a9cfb1646c5ddbd94ac78a67ba]
 
 (1) Schedule 1 to this Order (which makes provision for certain functions to be treated for the purposes of section 63 of the 1998 Act as being functions which are exercisable in or as regards Scotland) shall have effect.
 
@@ -99,7 +99,7 @@ be exercisable by the Scottish Ministers instead of by the Minister of the Crown
 - (a) article 3 of, and Schedule 2 to, the 2000 Order; and
 - (b) article 3 of, and Schedule 2 to, the 2003 Order.
 
-## 4. Modification of the 2003 Order[^c-09f894acb7cfbea7bd0ebf7e57e56e34]
+## 4. Modification of the 2003 Order[^c-09f894acb7cfbea7bd0ebf7e57e56e34][^c-09f894acb7cfbea7bd0ebf7e57e56e34]
 
 Article 2(2) of the 2003 Order is repealed.
 
@@ -127,7 +127,7 @@ Clerk of the Privy Council
 
 Article 2
 
-### 1. Functions under the 2000 Act[^c-6617a3bce140ee1d64e315542bb7d11b]
+### 1. Functions under the 2000 Act[^c-6617a3bce140ee1d64e315542bb7d11b][^c-6617a3bce140ee1d64e315542bb7d11b]
 
 (1) Without prejudice to paragraph 2 of Schedule 1 to the 2000 Order or paragraph 1 of Schedule 1 to the 2003 Order, the functions of the Secretary of State under section 5 of the 2000 Act (interception with a warrant) are, for the purposes of section 63 of the 1998 Act, to be treated as being exercisable in or as regards Scotland if they are exercisable in the class of case mentioned in sub paragraph (2) below.
 
@@ -135,7 +135,7 @@ Article 2
 
 - (a) authorises or requires the person to whom it is addressed to secure the making of a request in accordance with paragraph (b) of section 5(1), or a request in accordance with that paragraph and disclosure in accordance with section 5(1)(d); and
 - (b) the warrant is issued on an application made by or on behalf of–
-  - (i) the Director General of the Scottish Crime and Drug Enforcement Agency; or
+  - (i)[^c-67b4417db087ef4881215770bd8e5999] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   - (ii) the Director General of the Serious Organised Crime Agency for the purpose of preventing or detecting serious crime in Scotland.
 
 **2.**[^c-2dfcad8ad9b63c4a2ca8928a2aa7401f] (1) Without prejudice to paragraph 3 of Schedule 1 to the 2000 Order or paragraph 2 of Schedule 1 to the 2003 Order, the functions of the Secretary of State under sections 9(1)(b) and (3), 10(1)(a) and (2) and 15(1) of the 2000 Act (duration, cancellation, modification and renewal of warrants etc. and general safeguards) are, for the purposes of section 63 of the 1998 Act, to be treated as being exercisable in or as regards Scotland if they are exercisable in the class of case mentioned in sub paragraph (2) below.
@@ -196,6 +196,8 @@ Article 4 repeals part of the 2003 Order in consequence of this Order. Article 5
 [^c-eca7bcf2aef2d510d203479ab96d33f3]: Commencement: Art. 6 in force at 12.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/1)
 
 [^c-6617a3bce140ee1d64e315542bb7d11b]: Commencement: Sch. 1 para. 1 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
+
+[^c-67b4417db087ef4881215770bd8e5999]: Textual amendment: Sch. 1 para. 1(2)(b)(i) omitted (1.4.2013) by virtue of [The Police and Fire Reform (Scotland) Act 2012 (Consequential Provisions and Modifications) Order 2013 (S.I. 2013/602)](https://www.legislation.gov.uk/uksi/2013/602), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/602/article/1/2), [Sch. 2 para. 89](https://www.legislation.gov.uk/uksi/2013/602/schedule/2/paragraph/89) (with [Sch. 3 para. 11](https://www.legislation.gov.uk/uksi/2013/602/schedule/3/paragraph/11))
 
 [^c-2dfcad8ad9b63c4a2ca8928a2aa7401f]: Commencement: Sch. 1 para. 2 in force at 11.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2915/article/1/2)
 
