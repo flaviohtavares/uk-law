@@ -3,7 +3,7 @@ title: Communications Act 2003, SCHEDULE 6
 act: Communications Act 2003
 section: schedule-6
 status: not-yet-in-force
-text_date: '2026-04-06'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2003/21/schedule/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

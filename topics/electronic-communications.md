@@ -334,7 +334,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Communications (Television Licensing) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/718-the-communications-television-licensing-amendment-regulations-2007.md) *(as originally made)*
 - [The Digital Switchover (Disclosure of Information) (Isle of Man) Order 2007](../uk-parliament/regulations/2007/3000-3499/3472-the-digital-switchover-disclosure-of-information-isle-of-man-order-2007.md) *(as originally made)*
-- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md) *(changes pending)*
+- [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007](../uk-parliament/regulations/2007/1500-1999/1768-the-digital-switchover-disclosure-of-information-act-2007-prescription-of-inform.md)
 - [The Electronic Commerce Directive (Terrorism Act 2006) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1550-the-electronic-commerce-directive-terrorism-act-2006-regulations-2007.md)
 - [The Wireless Telegraphy (Isle of Man) Order 2007](../uk-parliament/regulations/2007/0000-0499/278-the-wireless-telegraphy-isle-of-man-order-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Licence Award) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/847-the-wireless-telegraphy-licence-award-amendment-regulations-2007.md) *(as originally made)*

@@ -4,10 +4,11 @@ Laws in force under the legislation.gov.uk subject heading **ELECTORAL COMMISSIO
 
 ## Regulations
 
-15 in force.
+16 in force.
 
 **2026**
 
+- [The Electoral Commission (Limit on Public Awareness Expenditure) Order 2026](../uk-parliament/regulations/2026/1000-1499/1295-the-electoral-commission-limit-on-public-awareness-expenditure-order-2026.md) *(as originally made)*
 - [The Individual Candidate Election Expenses (Senedd Elections) Code of Practice 2025 (Appointed Day) (Wales) Order 2026](../wales/regulations/2026/0000-0499/48-the-individual-candidate-election-expenses-senedd-elections-code-of-practice-202.md) *(as originally made)*
 - [The Non-Party Campaigner Campaign Expenditure (Senedd Elections) Code of Practice 2025 (Appointed Day) (Wales) Order 2026](../wales/regulations/2026/0000-0499/46-the-non-party-campaigner-campaign-expenditure-senedd-elections-code-of-practice.md) *(as originally made)*
 - [The Political Parties Campaign Expenditure (Senedd Elections) Code of Practice 2025 (Appointed Day) (Wales) Order 2026](../wales/regulations/2026/0000-0499/47-the-political-parties-campaign-expenditure-senedd-elections-code-of-practice-202.md) *(as originally made)*

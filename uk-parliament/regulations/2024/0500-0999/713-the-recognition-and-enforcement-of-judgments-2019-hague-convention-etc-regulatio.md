@@ -3,15 +3,15 @@ title: The Recognition and Enforcement of Judgments (2019 Hague Convention etc.)
 id: uksi/2024/713
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-05-24'
-text_date: null
-extent: null
+text_date: '2025-07-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2024/713
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/713/pdfs/uksiem_20240713_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/713/pdfs/uksi_20240713_en.pdf
-- http://www.legislation.gov.uk/uksi/2024/713/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2024/713/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Recognition and Enforcement of Judgments (2019 Hague Convention etc.) Regulations 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2025-07-01.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2024 No. 713
 
@@ -42,7 +46,7 @@ In accordance with paragraph 2 of Schedule 6 to the 2020 Act, the Secretary of S
 
 In accordance with paragraph 4(2)(a) and (d) of Schedule 6 to the 2020 Act, a draft of this instrument has been laid before, and approved by a resolution of, each House of Parliament.
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-927d05eaf4c2f1947fd7159e7be43a57]
 
 (1) These Regulations may be cited as the Recognition and Enforcement of Judgments (2019 Hague Convention etc.) Regulations 2024.
 
@@ -50,18 +54,18 @@ In accordance with paragraph 4(2)(a) and (d) of Schedule 6 to the 2020 Act, a dr
 
 (3) These Regulations extend to England and Wales, Scotland and Northern Ireland.
 
-## 2. Interpretation
+## 2. Interpretation[^c-3ad8ff7b77fb3a54f8ccd2a7a6f15a59]
 
 In these Regulations—
 
 - “**the 1982 Act**” means the Civil Jurisdiction and Judgments Act 1982[^f00003];
 - “**the 2019 Hague Convention**” means the Convention on the Recognition and Enforcement of Foreign Judgments in Civil or Commercial Matters concluded on 2nd July 2019 at The Hague.
 
-## 3. Amendments to the Civil Jurisdiction and Judgments Act 1982
+## 3. Amendments to the Civil Jurisdiction and Judgments Act 1982[^c-a8736f8b36449d0b258c7196495dbe58]
 
 The 1982 Act is amended in accordance with regulations 4 to 18.
 
-## 4. Interpretation of references to the 2019 Hague Convention and its Contracting States
+## 4. Interpretation of references to the 2019 Hague Convention and its Contracting States[^c-78e3cc198e7a1b38e8e2a249f77396ad]
 
 (1) Section 1 (interpretation of references to the Conventions and Contracting States)[^f00004] is amended as follows.
 
@@ -89,7 +93,7 @@ The 1982 Act is amended in accordance with regulations 4 to 18.
 
   .
 
-## 5. Incorporation of the 2019 Hague Convention
+## 5. Incorporation of the 2019 Hague Convention[^c-191aaaf7912db3c18f2e5d90b479cbd1]
 
 (1) After section 3E[^f00005] insert—
 
@@ -103,7 +107,7 @@ The 1982 Act is amended in accordance with regulations 4 to 18.
 
 (2) After Schedule 3GA insert new Schedule 3H which is set out in the Schedule to these Regulations.
 
-## 6. Registration and enforcement of judgments under the 2005 Hague Convention
+## 6. Registration and enforcement of judgments under the 2005 Hague Convention[^c-b5def7c6011add25950ae4c2d101a3a9]
 
 (1) Section 4B (registration and enforcement of judgments under the 2005 Hague Convention)[^f00006] is amended as follows.
 
@@ -131,7 +135,7 @@ The 1982 Act is amended in accordance with regulations 4 to 18.
 
 (5) In subsection (6), for the words from “which” to “Convention” substitute “registered under this section”.
 
-## 7. Registration and enforcement of judgments under the 2019 Hague Convention
+## 7. Registration and enforcement of judgments under the 2019 Hague Convention[^c-8d106c2e3cbeafeb0ec457c2f27e5709]
 
 After section 4B insert—
 
@@ -162,7 +166,7 @@ After section 4B insert—
 
 .
 
-## 8. Applications to set aside decisions on registration of judgments under the 2005 Hague Convention
+## 8. Applications to set aside decisions on registration of judgments under the 2005 Hague Convention[^c-bd4a50765d68479f4f86bd4640fceafc]
 
 For section 6B (appeals in relation to registration of judgments under the 2005 Hague Convention)[^f00008] substitute—
 
@@ -199,7 +203,7 @@ For section 6B (appeals in relation to registration of judgments under the 2005 
 
 .
 
-## 9. Applications to set aside registration of judgments under the 2019 Hague Convention
+## 9. Applications to set aside registration of judgments under the 2019 Hague Convention[^c-2a3089b8d7431a5839577f15d72063fe]
 
 After section 6B insert—
 
@@ -238,11 +242,11 @@ After section 6B insert—
 
 .
 
-## 10. Interest on registered judgments under the 2019 Hague Convention
+## 10. Interest on registered judgments under the 2019 Hague Convention[^c-e9f2d6216211a384d4a83e1d5d3c8432]
 
 In subsections (1) and (5) of section 7 (interest on registered judgments)[^f00009], after “4B” insert “, 4C, 6B or 6C”.
 
-## 11. Provisions supplementary to Article 23 of the 2019 Hague Convention
+## 11. Provisions supplementary to Article 23 of the 2019 Hague Convention[^c-3082710a617f2900a797f8e65d832284]
 
 (1) Section 9 (provisions supplementary to Article 26 of the 2005 Hague Convention)[^f00010] is amended as follows.
 
@@ -250,7 +254,7 @@ In subsections (1) and (5) of section 7 (interest on registered judgments)[^f000
 
 (3) In subsection (1), for the words from “relationship” to “**parties**” (including the parentheses around those words) substitute “and Article 23 of the 2019 Hague Convention (which make provision for the relationship between those Conventions and other conventions to which Contracting States are or may become parties)”.
 
-## 12. Proof and admissibility of certain judgments and related documents for the purposes of the 2019 Hague Convention
+## 12. Proof and admissibility of certain judgments and related documents for the purposes of the 2019 Hague Convention[^c-94c73690f6f49be4dc2db1b1568f44bf]
 
 After section 11B[^f00011] insert—
 
@@ -270,11 +274,11 @@ After section 11B[^f00011] insert—
 
 .
 
-## 13. Provision for issue of copies of, and certificates in connection with, United Kingdom judgments
+## 13. Provision for issue of copies of, and certificates in connection with, United Kingdom judgments[^c-d1cbc76449a04b0ee90351cd2e414003]
 
 In section 12 (provision for issue of copies of, and certificates in connection with, UK judgments)[^f00012], after “the 2005 Hague Convention” insert “or the 2019 Hague Convention”.
 
-## 14. Interpretation of Part 1 of the Civil Jurisdiction and Judgments Act 1982
+## 14. Interpretation of Part 1 of the Civil Jurisdiction and Judgments Act 1982[^c-59e9e79632e1d4ab035e3bf70a7a568a]
 
 (1) Section 15 (interpretation of Part 1 and consequential amendments)[^f00013] is amended as follows.
 
@@ -282,19 +286,19 @@ In section 12 (provision for issue of copies of, and certificates in connection 
 
 (3) In subsection (2), after “4B” insert “, 4C, 6B or 6C”.
 
-## 15. Judgments registered under 2005 and 2019 Hague Conventions not to be enforced in other parts of UK as though UK judgments
+## 15. Judgments registered under 2005 and 2019 Hague Conventions not to be enforced in other parts of UK as though UK judgments[^c-3444acbd28d050ace02aea334f5283b3]
 
 In section 18 (enforcement of UK judgments in other parts of UK), at the end of subsection (7)[^f00014] insert “, or section 4B, 4C, 6B or 6C of this Act”.
 
-## 16. Overseas judgments given in proceedings brought in breach of agreement for settlement of disputes
+## 16. Overseas judgments given in proceedings brought in breach of agreement for settlement of disputes[^c-9f2817254a996561c2cb89dad243de25]
 
 In section 32 (overseas judgments given in proceedings brought in breach of agreement for settlement of disputes), in subsection (4)(a)[^f00015], for “or the 2007 Hague Convention” substitute “, the 2007 Hague Convention or the 2019 Hague Convention”.
 
-## 17. Matters for which rules of court may provide
+## 17. Matters for which rules of court may provide[^c-3fb5b0c742c8a78858be1fdac4f55fda]
 
 In section 48(1) (matters for which rules of court may provide)[^f00016], for “the 2007 Hague Convention or the 2005 Hague Convention” substitute “the 2005 Hague Convention, the 2007 Hague Convention or the 2019 Hague Convention”.
 
-## 18. Interpretation: general
+## 18. Interpretation: general[^c-b03c7e4676a0ea022208a9345d8520c8]
 
 In section 50 (interpretation: general)[^f00017], at the appropriate place insert—
 
@@ -303,7 +307,7 @@ In section 50 (interpretation: general)[^f00017], at the appropriate place inser
 
 .
 
-## 19. Application of provisions of the Civil Jurisdiction and Judgments Act 1982 to judicial settlements under the 2019 Hague Convention
+## 19. Application of provisions of the Civil Jurisdiction and Judgments Act 1982 to judicial settlements under the 2019 Hague Convention[^c-01dad7035d475b6c4fb1f6850bf356c9]
 
 (1) In this regulation, “**judicial settlements**” means judicial settlements referred to in Article 11 of the 2019 Hague Convention.
 
@@ -315,7 +319,7 @@ In section 50 (interpretation: general)[^f00017], at the appropriate place inser
 
 (5) Section 48 of the 1982 Act (matters for which rules of court may provide) applies to judicial settlements as if they were judgments to which the 2019 Hague Convention applies.
 
-## 20. Saving provision
+## 20. Saving provision[^c-bf448755304966a58081d7b27bee1a4f]
 
 Where an application was made under section 4B of the 1982 Act before the date on which these Regulations come into force, sections 4B, 6B and 18 of the 1982 Act shall continue to apply to proceedings relating to that application as if the amendments made to those sections by these Regulations had not been made.
 
@@ -327,9 +331,11 @@ Ministry of Justice
 
 24th May 2024
 
-## Schedule — SCHEDULE TO BE INSERTED AS SCHEDULE 3H TO THE CIVIL JURISDICTION AND JUDGMENTS ACT 1982
+## Schedule — SCHEDULE TO BE INSERTED AS SCHEDULE 3H TO THE CIVIL JURISDICTION AND JUDGMENTS ACT 1982[^c-c76a0cfcd1f7aa60627e5c91b28ca666]
 
 Regulation 5
+
+[^c-c76a0cfcd1f7aa60627e5c91b28ca666]
 
 > **Schedule 3H — Text of the 2019 Hague Convention**
 >
@@ -693,38 +699,80 @@ A regulatory impact assessment has not been prepared for this instrument as it h
 
 [^f00002]: Footnote: See section 2(12) of the 2020 Act for the definition of “appropriate national authority”.
 
+[^c-927d05eaf4c2f1947fd7159e7be43a57]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2024/713/regulation/1) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
+[^c-3ad8ff7b77fb3a54f8ccd2a7a6f15a59]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2024/713/regulation/2) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00003]: Footnote: [1982 c. 27](https://www.legislation.gov.uk/ukpga/1982/27).
+
+[^c-a8736f8b36449d0b258c7196495dbe58]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2024/713/regulation/3) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
+[^c-78e3cc198e7a1b38e8e2a249f77396ad]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2024/713/regulation/4) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00004]: Footnote: Section 1 was amended by section 2 of the Civil Jurisdiction and Judgments Act [1991 (c. 12)](https://www.legislation.gov.uk/ukpga/1991/12) and [S.I. 1989/1346](https://www.legislation.gov.uk/uksi/1989/1346), [1990/2591](https://www.legislation.gov.uk/uksi/1990/2591), [2000/1824](https://www.legislation.gov.uk/uksi/2000/1824), [2001/3929](https://www.legislation.gov.uk/uksi/2001/3929), [2007/1655](https://www.legislation.gov.uk/uksi/2007/1655), [2009/3131](https://www.legislation.gov.uk/uksi/2009/3131), [2011/1215](https://www.legislation.gov.uk/uksi/2011/1215), [2012/1770](https://www.legislation.gov.uk/uksi/2012/1770), [2012/1809](https://www.legislation.gov.uk/uksi/2012/1809), [2014/2947](https://www.legislation.gov.uk/uksi/2014/2947), [2019/479](https://www.legislation.gov.uk/uksi/2019/479) and [2019/519](https://www.legislation.gov.uk/uksi/2019/519).
 
+[^c-191aaaf7912db3c18f2e5d90b479cbd1]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2024/713/regulation/5) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00005]: Footnote: Section 3E was inserted by section 1(2) of the Private International Law (Implementation of Agreements) Act [2020 (c. 24)](https://www.legislation.gov.uk/ukpga/2020/24).
+
+[^c-b5def7c6011add25950ae4c2d101a3a9]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2024/713/regulation/6) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00006]: Footnote: Section 4B was inserted by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644).
 
 [^f00007]: Footnote: “Prescribed” is defined in section 15 of the 1982 Act.
 
+[^c-8d106c2e3cbeafeb0ec457c2f27e5709]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/2024/713/regulation/7) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
+[^c-bd4a50765d68479f4f86bd4640fceafc]: Commencement: [Reg. 8](https://www.legislation.gov.uk/uksi/2024/713/regulation/8) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00008]: Footnote: Section 6B was inserted by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644).
+
+[^c-2a3089b8d7431a5839577f15d72063fe]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/2024/713/regulation/9) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
+[^c-e9f2d6216211a384d4a83e1d5d3c8432]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/2024/713/regulation/10) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00009]: Footnote: Relevant amendments to section 7 were made by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) and [2019/479](https://www.legislation.gov.uk/uksi/2019/479).
 
+[^c-3082710a617f2900a797f8e65d832284]: Commencement: [Reg. 11](https://www.legislation.gov.uk/uksi/2024/713/regulation/11) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00010]: Footnote: Relevant amendments to section 9 were made by [S.I. 2001/3929](https://www.legislation.gov.uk/uksi/2001/3929), [2009/3131](https://www.legislation.gov.uk/uksi/2009/3131), [2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) and [2019/479](https://www.legislation.gov.uk/uksi/2019/479).
+
+[^c-94c73690f6f49be4dc2db1b1568f44bf]: Commencement: [Reg. 12](https://www.legislation.gov.uk/uksi/2024/713/regulation/12) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00011]: Footnote: Section 11B was inserted by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644).
 
+[^c-d1cbc76449a04b0ee90351cd2e414003]: Commencement: [Reg. 13](https://www.legislation.gov.uk/uksi/2024/713/regulation/13) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00012]: Footnote: Relevant amendments to section 12 were made by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) and [2019/479](https://www.legislation.gov.uk/uksi/2019/479).
+
+[^c-59e9e79632e1d4ab035e3bf70a7a568a]: Commencement: [Reg. 14](https://www.legislation.gov.uk/uksi/2024/713/regulation/14) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00013]: Footnote: Relevant amendments to section 15 were made by Part 1 of Schedule 9 to the Justice Act (Northern Ireland) [2015 (c. 9)](https://www.legislation.gov.uk/ukpga/2015/9) and [S.I. 2009/3131](https://www.legislation.gov.uk/uksi/2009/3131), [2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) and [2019/479](https://www.legislation.gov.uk/uksi/2019/479).
 
+[^c-3444acbd28d050ace02aea334f5283b3]: Commencement: [Reg. 15](https://www.legislation.gov.uk/uksi/2024/713/regulation/15) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00014]: Footnote: Relevant amendments to section 18(7) were made by [S.I. 2012/2814](https://www.legislation.gov.uk/uksi/2012/2814), [2019/479](https://www.legislation.gov.uk/uksi/2019/479) and [2019/519](https://www.legislation.gov.uk/uksi/2019/519).
+
+[^c-9f2817254a996561c2cb89dad243de25]: Commencement: [Reg. 16](https://www.legislation.gov.uk/uksi/2024/713/regulation/16) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00015]: Footnote: Relevant amendments to section 32(4)(a) were made by [S.I. 2012/2814](https://www.legislation.gov.uk/uksi/2012/2814), [2015/1644](https://www.legislation.gov.uk/uksi/2015/1644), [2019/479](https://www.legislation.gov.uk/uksi/2019/479) and [2019/519](https://www.legislation.gov.uk/uksi/2019/519).
 
+[^c-3fb5b0c742c8a78858be1fdac4f55fda]: Commencement: [Reg. 17](https://www.legislation.gov.uk/uksi/2024/713/regulation/17) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00016]: Footnote: Relevant amendments to section 48 were made by paragraph 1 to Schedule 5 of the Private International Law (Implementation of Agreements) Act 2020 and [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644), [2019/479](https://www.legislation.gov.uk/uksi/2019/479) and [2019/519](https://www.legislation.gov.uk/uksi/2019/519).
 
+[^c-b03c7e4676a0ea022208a9345d8520c8]: Commencement: [Reg. 18](https://www.legislation.gov.uk/uksi/2024/713/regulation/18) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
 [^f00017]: Footnote: Relevant amendments to section 50 were made by section 3 of, and paragraph 25 of Schedule 2 to, the Civil Jurisdiction and Judgments Act 1991, section 145 of, and paragraph 23 of Schedule 17 to, the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), section 17 of, and paragraph 86 of Schedule 11 to, the Crime and Courts Act [2013 (c. 22)](https://www.legislation.gov.uk/ukpga/2013/22), [S.I. 1990/2591](https://www.legislation.gov.uk/uksi/1990/2591), [2000/1824](https://www.legislation.gov.uk/uksi/2000/1824), [2001/3929](https://www.legislation.gov.uk/uksi/2001/3929), [2009/3131](https://www.legislation.gov.uk/uksi/2009/3131), [2012/1770](https://www.legislation.gov.uk/uksi/2012/1770), [2015/1644](https://www.legislation.gov.uk/uksi/2015/1644), [2019/479](https://www.legislation.gov.uk/uksi/2019/479) and [2019/519](https://www.legislation.gov.uk/uksi/2019/519).
+
+[^c-01dad7035d475b6c4fb1f6850bf356c9]: Commencement: [Reg. 19](https://www.legislation.gov.uk/uksi/2024/713/regulation/19) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
 
 [^f00018]: Footnote: Section 4C is inserted by regulation 6.
 
 [^f00019]: Footnote: Section 6C is inserted by regulation 8.
 
 [^f00020]: Footnote: Section 11C is inserted by regulation 11.
+
+[^c-bf448755304966a58081d7b27bee1a4f]: Commencement: [Reg. 20](https://www.legislation.gov.uk/uksi/2024/713/regulation/20) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)
+
+[^c-c76a0cfcd1f7aa60627e5c91b28ca666]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2024/713/schedule) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/713/regulation/1/2)

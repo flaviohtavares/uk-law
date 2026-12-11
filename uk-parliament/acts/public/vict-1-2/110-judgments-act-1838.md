@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1838-08-16'
-text_date: '2026-02-02'
+text_date: '2026-11-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/Vict/1-2/110
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/Vict/1-2/110/pdfs/ukpga_18380110_en.pdf
 - http://www.legislation.gov.uk/ukpga/Vict/1-2/110/data.pdf
-pending_changes: 2
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Judgments Act 1838
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2026-02-02. See https://www.legislation.gov.uk/changes/affected/ukpga/Vict/1-2/110
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/ukpga/Vict/1-2/110
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -47,7 +47,7 @@ An Act . . .[^c555673] for extending the Remedies of Creditors against the Prope
 
 ## 16. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .[^c555688]
 
-## 17. Judgment debts to carry interest.[^c555699][^c555700][^c555701][^c555702][^c-8508c7863013c55fe4effebfbc0f2d29][^c-74d458bc00d5d1196250e1f6f190fc0e][^c-f9e62d8a75b1e63bbbc64e9e7b0c7942][^c-cf17cdbca552d1848216a909bef396a7][^c-663d3ccb7dde8ecc114483157ebb42ce][^c-f1dd8527277be7d8c1fda9a1ab7b1fe6][^c-dfdde7213119ba1372429b24c295fa9b][^c-bcbdb8cbd87ec2fae6993f8cc7eed2c7][^c-8ceb968649d401d51e6807fa7ea5ffc9][^c-941d51c3c2a54024e724d9c51a8184fa][^c-c7901623c1275e9d095343eefa067ce5][^c-42839604a3e8ff781776e126a704ed68][^c-ca1f1fff01bbf7cfde68a3f09e252978][^c-35a4c94c1d79e6ac09a0a4eed294364e][^c-9a8503f94aa4bfe132067849e11eb569][^c-4bfff4c531c2f1f5465e235b94aeab54][^c-56a82511df496b74f4b93c0f1682bb39][^c-4e16f65b271c24801a1b08c4526e6e1b][^c-e61d0d8f413ccbf8aee3d3c2f3bb7390][^c-a525983b51ea7ff02f228aa722a4afb6][^c-d268d5751c9eebcd7dbe25ea63f82fe7][^c-4d1c991510e533f0760966d047b2a4c9][^c-f82620c623e71ed1703b44fd92d1a97f][^c-52c5d91ded0f0ac605746e9d2aa4b8d8][^c-a4792c2fe2a97a474dbd92c92e3ea27b][^c-dcf5351d4dacf8478f243e2d321300e4][^c-e9e10c88fa2f8fa0b4210cc902ee38e3]
+## 17. Judgment debts to carry interest.[^c555699][^c555700][^c555701][^c555702][^c-8508c7863013c55fe4effebfbc0f2d29][^c-74d458bc00d5d1196250e1f6f190fc0e][^c-f9e62d8a75b1e63bbbc64e9e7b0c7942][^c-cf17cdbca552d1848216a909bef396a7][^c-663d3ccb7dde8ecc114483157ebb42ce][^c-f1dd8527277be7d8c1fda9a1ab7b1fe6][^c-dfdde7213119ba1372429b24c295fa9b][^c-bcbdb8cbd87ec2fae6993f8cc7eed2c7][^c-8ceb968649d401d51e6807fa7ea5ffc9][^c-941d51c3c2a54024e724d9c51a8184fa][^c-c7901623c1275e9d095343eefa067ce5][^c-42839604a3e8ff781776e126a704ed68][^c-ca1f1fff01bbf7cfde68a3f09e252978][^c-35a4c94c1d79e6ac09a0a4eed294364e][^c-9a8503f94aa4bfe132067849e11eb569][^c-4bfff4c531c2f1f5465e235b94aeab54][^c-56a82511df496b74f4b93c0f1682bb39][^c-4e16f65b271c24801a1b08c4526e6e1b][^c-e61d0d8f413ccbf8aee3d3c2f3bb7390][^c-a525983b51ea7ff02f228aa722a4afb6][^c-d268d5751c9eebcd7dbe25ea63f82fe7][^c-4d1c991510e533f0760966d047b2a4c9][^c-f82620c623e71ed1703b44fd92d1a97f][^c-52c5d91ded0f0ac605746e9d2aa4b8d8][^c-a4792c2fe2a97a474dbd92c92e3ea27b][^c-dcf5351d4dacf8478f243e2d321300e4][^c-e9e10c88fa2f8fa0b4210cc902ee38e3][^c-0e1399a8e5cc5335eb1e849db77fae0a]
 
 *Extent: E+W*
 
@@ -180,6 +180,8 @@ This Writ was issued in person by the Plaintiff within named, who resides at \[*
 [^c-dcf5351d4dacf8478f243e2d321300e4]: Modification: [S. 17](https://www.legislation.gov.uk/ukpga/Vict/1-2/110/section/17) applied (1.1.2025) by [Digital Markets, Competition and Consumers Act 2024 (c. 13)](https://www.legislation.gov.uk/ukpga/2024/13), [ss. 110(5)](https://www.legislation.gov.uk/ukpga/2024/13/section/110/5), [339(1)](https://www.legislation.gov.uk/ukpga/2024/13/section/339/1); [S.I. 2024/1226](https://www.legislation.gov.uk/uksi/2024/1226), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/1226/regulation/1/2), [2(1)](https://www.legislation.gov.uk/uksi/2024/1226/regulation/2/1)[(2)](https://www.legislation.gov.uk/uksi/2024/1226/regulation/2/2)
 
 [^c-e9e10c88fa2f8fa0b4210cc902ee38e3]: Modification: [S. 17](https://www.legislation.gov.uk/ukpga/Vict/1-2/110/section/17) applied (18.12.2025 for specified purposes, 2.2.2026 in so far as not already in force) by [The Motor Fuel Price (Open Data) Regulations 2025 (S.I. 2025/1356)](https://www.legislation.gov.uk/uksi/2025/1356), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1356/regulation/1/2)[(3)](https://www.legislation.gov.uk/uksi/2025/1356/regulation/1/3), [23(1)](https://www.legislation.gov.uk/uksi/2025/1356/regulation/23/1)
+
+[^c-0e1399a8e5cc5335eb1e849db77fae0a]: Modification: [S. 17](https://www.legislation.gov.uk/ukpga/Vict/1-2/110/section/17) applied (27.11.2026) by [2014 c. 2](https://www.legislation.gov.uk/ukpga/2014/2), [Sch. 1B para. 4(6)](https://www.legislation.gov.uk/ukpga/2014/2/schedule/1B/paragraph/4/6) (as inserted by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 35](https://www.legislation.gov.uk/ukpga/2026/23/schedule/35); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(g)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/g) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6)))
 
 [^c-d82a2c40d36141a5ef9580ff25ee4797]: Modification: [S. 17(1)](https://www.legislation.gov.uk/ukpga/Vict/1-2/110/section/17/1) modified (18.11.2015 with effect in accordance with [s. 52(12)](https://www.legislation.gov.uk/ukpga/2015/33/section/52/12) of the amending Act) by [Finance (No. 2) Act 2015 (c. 33)](https://www.legislation.gov.uk/ukpga/2015/33), [s. 52(3)](https://www.legislation.gov.uk/ukpga/2015/33/section/52/3) (with [s. 52(4)](https://www.legislation.gov.uk/ukpga/2015/33/section/52/4))
 

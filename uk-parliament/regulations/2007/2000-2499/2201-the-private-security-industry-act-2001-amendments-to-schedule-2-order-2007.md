@@ -3,16 +3,16 @@ title: The Private Security Industry Act 2001 (Amendments to Schedule 2) Order 2
 id: uksi/2007/2201
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-25'
-text_date: null
-extent: null
+text_date: '2007-07-25'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/2201
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2201/pdfs/uksiem_20072201_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2201/pdfs/uksi_20072201_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2201/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/2201/data.pdf
+pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Private Security Industry Act 2001 (Amendments to Schedule 2) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-07-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2201
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 2201
 
@@ -40,7 +46,7 @@ In accordance with paragraphs 1(3) and 7(3) of Schedule 2 to that Act, a draft o
 
 In accordance with section 24(4)[^f00002] of that Act, he has consulted the Scottish Ministers and the Security Industry Authority.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-3ebddcfa1c53e607a580608e6f347e58]
 
 (1) This Order may be cited as the Private Security Industry Act 2001 (Amendments to Schedule 2) Order 2007.
 
@@ -50,7 +56,7 @@ In accordance with section 24(4)[^f00002] of that Act, he has consulted the Scot
 
 (4) In this Order “the 2001 Act” means the Private Security Industry Act 2001.
 
-## 2. Amendments to Part 1 of Schedule 2
+## 2. Amendments to Part 1 of Schedule 2[^c-de91c9170156e7d38968948cf4e3cae9]
 
 (1) Paragraph 2 of Schedule 2 to the 2001 Act[^f00003] (manned guarding) is amended as follows.
 
@@ -72,13 +78,13 @@ In accordance with section 24(4)[^f00002] of that Act, he has consulted the Scot
 
 .
 
-**3.** In paragraphs 3(3A)(a) and 3A(6)(a) of Schedule 2 to the 2001 Act[^f00007] (exceptions for certain vehicle immobilisation, restriction and removal) for “pursuant to” substitute “for the purposes of, or in connection with,”.
+**3.**[^c-d895fd5fb5116c3bd03df60c0f501e1a] In paragraphs 3(3A)(a) and 3A(6)(a) of Schedule 2 to the 2001 Act[^f00007] (exceptions for certain vehicle immobilisation, restriction and removal) for “pursuant to” substitute “for the purposes of, or in connection with,”.
 
-**4.** In paragraph 3A of Schedule 2 to the 2001 Act (restriction and removal of vehicles) after sub-paragraph (7) insert—
+**4.**[^c-cfec5329c100c3190467d701111be997] In paragraph 3A of Schedule 2 to the 2001 Act (restriction and removal of vehicles) after sub-paragraph (7) insert—
 
 > (8) This paragraph does not apply to any activities carried out in Scotland.
 
-## 5. Amendments to Part 2 of Schedule 2
+## 5. Amendments to Part 2 of Schedule 2[^c-2817c53ec83ce1ba2512e132e5f76502][^c-33a79771a274ee7de34caf1914c445b2][^c-6b7faad04cfcf03018ed466c06eee309][^c-3aa1b64eb6b35b2f407df8ae628cd0ac]
 
 (1) Paragraph 8 of Schedule 2 to the 2001 Act[^f00008] (door supervisors etc. for public houses, clubs and comparable venues) is amended as follows.
 
@@ -137,6 +143,10 @@ Article 5 of this Order amends paragraph 8 of Schedule 2 to the 2001 Act to: pro
 
 [^f00002]: Footnote: Section 24(4) of the 2001 Act has been amended by section 171 of, and paragraph 11(e) of Schedule 15 to, the Serious Organised Crime and Police Act [2005 (c. 15)](https://www.legislation.gov.uk/ukpga/2005/15).
 
+[^c-3ebddcfa1c53e607a580608e6f347e58]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/2)
+
+[^c-de91c9170156e7d38968948cf4e3cae9]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/3)
+
 [^f00003]: Footnote: Paragraph 2 of Schedule 2 to the 2001 Act has been amended by [S.I. 2006/1831](https://www.legislation.gov.uk/uksi/2006/1831), which inserted a new sub-paragraph (7) into that paragraph.
 
 [^f00004]: Footnote: [1994 c. 33](https://www.legislation.gov.uk/ukpga/1994/33). Section 102 of the 1994 Act has been amended by section 5 of, and paragraph 93 of Schedule 4 to, the Criminal Procedure (Consequential Provisions) (Scotland) Act [1995 (c. 40)](https://www.legislation.gov.uk/ukpga/1995/40); section 76 of the Criminal Justice (Scotland) Act [2003 (asp 7)](https://www.legislation.gov.uk/asp/2003/7); and [S.S.I. 2005/465](https://www.legislation.gov.uk/ssi/2005/465). The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c.46)](https://www.legislation.gov.uk/ukpga/1998/46).
@@ -145,7 +155,19 @@ Article 5 of this Order amends paragraph 8 of Schedule 2 to the 2001 Act to: pro
 
 [^f00006]: Footnote: [1967 c. 77](https://www.legislation.gov.uk/ukpga/1967/77). Section 9 of the 1967 Act was substituted by section 49 of the Police and Magistrates’ Courts Act [1994 (c. 29)](https://www.legislation.gov.uk/ukpga/1994/29) and subsequently amended by section 76 of the Criminal Justice (Scotland) Act 2003; and [S.S.I. 2005/465](https://www.legislation.gov.uk/ssi/2005/465).
 
+[^c-d895fd5fb5116c3bd03df60c0f501e1a]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/3)
+
 [^f00007]: Footnote: Paragraph 3 of Schedule 2 to the 2001 Act has been amended by section 171 of, and paragraphs 1 and 14 of Schedule 15 to, the Serious Organised Crime and Police Act 2005; [S.I. 2005/224](https://www.legislation.gov.uk/uksi/2005/224); and [S.I. 2006/1831](https://www.legislation.gov.uk/uksi/2006/1831). Paragraph 3A of Schedule 2 to the 2001 Act was inserted by [S.I. 2005/224](https://www.legislation.gov.uk/uksi/2005/224) and subsequently amended by [S.I. 2006/1831](https://www.legislation.gov.uk/uksi/2006/1831).
+
+[^c-cfec5329c100c3190467d701111be997]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/3)
+
+[^c-2817c53ec83ce1ba2512e132e5f76502]: Commencement: Art. 5(1) in force at 1.9.2007 for specified purposes, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/2)
+
+[^c-33a79771a274ee7de34caf1914c445b2]: Commencement: Art. 5(1) in force at 1.10.2007 in so far as not already in force, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/3)
+
+[^c-6b7faad04cfcf03018ed466c06eee309]: Commencement: Art. 5(2)(3)(5) in force at 1.10.2007, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/3)
+
+[^c-3aa1b64eb6b35b2f407df8ae628cd0ac]: Commencement: Art. 5(4) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2201/article/1/2)
 
 [^f00008]: Footnote: Paragraph 8 of Schedule 2 to the 2001 Act has been amended by section 198 of, and paragraph 118 of Schedule 6 to, the Licensing Act [2003 (c. 17)](https://www.legislation.gov.uk/ukpga/2003/17); section 171 of, and paragraphs 1 and 14 of Schedule 15 to, the Serious Organised Crime and Police Act 2005; and [S.I. 2006/1831](https://www.legislation.gov.uk/uksi/2006/1831).
 

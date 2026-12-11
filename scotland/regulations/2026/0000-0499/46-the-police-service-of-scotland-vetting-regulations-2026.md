@@ -3,16 +3,16 @@ title: The Police Service of Scotland (Vetting) Regulations 2026
 id: ssi/2026/46
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-01-29'
-text_date: '2026-04-01'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2026/46
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2026/46/pdfs/ssipn_20260046_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2026/46/pdfs/ssi_20260046_en.pdf
 - http://www.legislation.gov.uk/ssi/2026/46/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Police Service of Scotland (Vetting) Regulations 2026
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2026/46
+> Text as at 2026-11-26.
 >
 > Extent: Scotland.
 
@@ -64,7 +64,7 @@ In these Regulations—
 - “**appeal meeting**” means a meeting held in accordance with regulation 28,
 - “**assessor**” means the force vetting manager or a person appointed under regulation 16,
 - “**audio recording**” means a recording made on any device on which sounds are recorded so as to be capable of being reproduced,
-- “**the Conduct Regulations**” means the 2013 Regulations, the 2014 Regulations, and Part 4 of the Special Constables Regulations,
+- “[^c-85b53cd174ceb530d7efbe77b2cec101]**the Conduct Regulations**” means the 2013 Regulations and the 2014 Regulations,
 - “**constable concerned**” means the constable whose vetting clearance is being considered in the withdrawal assessment or the appeal process under these Regulations,
 - “disclosure risk test” is the test set out in regulation 8(2),
 - “**downgrade**” means the withdrawal of a higher level of vetting clearance, where the constable still retains some lower level vetting clearance,
@@ -73,7 +73,7 @@ In these Regulations—
 - “**line manager**” means the constable or police staff member who has immediate supervisory responsibility for the constable concerned,
 - “**the Performance Regulations**” means the Police Service of Scotland (Performance) Regulations 2014[^f00004] and the Police Service of Scotland (Senior Officers) (Performance) Regulations 2016[^f00005],
 - “**police representative**” means an individual chosen by the constable in accordance with regulation 9,
-- “**the Special Constables Regulations**” means the Police Service of Scotland (Special Constables) Regulations 2013[^f00006],
+- [^M_F_39bc2702-d459-42c6-b1e7-87a9a28324cb]...
 - “**vetting**” has the meaning given in section 50A(3) of the 2012 Act,
 - “**vetting clearance**” means the level of clearance required to hold the office of constable, or to hold a particular rank or role,
 - “withdrawal assessment” is an assessment, following the discovery of information that raises concerns about the suitability of the constable concerned to maintain vetting clearance, the purpose being to gather the facts and circumstances of the matter and to decide whether vetting clearance should be withdrawn,
@@ -248,9 +248,9 @@ for reasons related to the same circumstances as the constable concerned’s wit
 
 (4) When making a decision under paragraph (1), the deputy chief constable must consult—
 
-- (a) where the constable concerned is a senior officer, the person who has functions under regulation 8 of the 2013 Regulations,
+- (a) where the constable concerned is a senior officer, the person who has functions under regulation 7B of the 2013 Regulations[^c-4dad76788931bfe6d9b2cfc65a982166],
 - (b) where the constable concerned is not a senior officer, the deputy chief constable designated under regulation 5 of the 2014 Regulations, if that deputy chief constable is a different person from the deputy chief constable holding responsibility under these Regulations,
-- (c) where the constable concerned is a special constable, the deputy chief constable who has functions under regulation 12 of the Special Constables Regulations, if that deputy chief constable is a different person from the deputy chief constable holding responsibility under these Regulations,
+- (c)[^M_F_39cc6f2b-6174-4171-cd37-bea80365e864] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (d) the line manager of the constable concerned.
 
 (5) Where the deputy chief constable is considering more than one matter in relation to the same constable, paragraph (2) does not prevent a withdrawal assessment from taking place to the extent that the deputy chief constable considers paragraph (3) does not apply.
@@ -316,8 +316,8 @@ for reasons related to the same circumstances as the constable concerned’s wit
 (4) Before making an assessment on whether a matter should be referred to be dealt with under the Conduct Regulations, the deputy chief constable must consult—
 
 - (a) where the constable concerned is not a senior officer, the deputy chief constable designated under regulation 5 of the 2014 Regulations, if that deputy chief constable is a different person from the deputy chief constable holding responsibility under these Regulations,
-- (b) where the constable concerned is a special constable, the deputy chief constable with functions under regulation 12 of the Special Constables Regulations, if that deputy chief constable is a different person from the deputy chief constable holding responsibility under these Regulations,
-- (c) where the constable concerned is a senior officer, the Authority.
+- (b)[^c-9bf20b270a1c6141a8bf6f02d236aa09] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (c) where the constable concerned is a senior officer, the Police Investigations and Review Commissioner[^c-9ad31d7c3e654bced61efdb3383b3600].
 
 (5) Before making an assessment on whether a matter should be referred to be dealt with under the Performance Regulations, the deputy chief constable must—
 
@@ -868,17 +868,19 @@ Part 6 amends the First-tier Tribunal for Scotland General Regulatory Chamber (P
 
 [^c-01d163ccb7b0592cb3acc6f84c65e11e]: Commencement: [Reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
 
-[^c-dd0bfb4b1384ca45efb1de2b9ae98450]: Commencement: [Reg. 2](https://www.legislation.gov.uk/ssi/2026/46/regulation/2) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
+[^c-dd0bfb4b1384ca45efb1de2b9ae98450]: Commencement: Reg. 2 in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
 
 [^f00002]: Footnote: [S.S.I. 2013/62](https://www.legislation.gov.uk/ssi/2013/62) as amended by section 3(4) of the 2025 Act, [S.S.I. 2014/68](https://www.legislation.gov.uk/ssi/2014/68), [S.S.I. 2020/453](https://www.legislation.gov.uk/ssi/2020/453) and [S.S.I. 2025/378](https://www.legislation.gov.uk/ssi/2025/378).
 
 [^f00003]: Footnote: [S.S.I. 2014/68](https://www.legislation.gov.uk/ssi/2014/68) as amended by section 3(5) of the 2025 Act and [S.S.I. 2025/378](https://www.legislation.gov.uk/ssi/2025/378).
 
+[^c-85b53cd174ceb530d7efbe77b2cec101]: Textual amendment: Words in reg. 2 substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 2(2)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/2/2) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^f00004]: Footnote: [S.S.I. 2014/67](https://www.legislation.gov.uk/ssi/2014/67), as amended by [S.S.I. 2025/378](https://www.legislation.gov.uk/ssi/2025/378).
 
 [^f00005]: Footnote: [S.S.I. 2016/51](https://www.legislation.gov.uk/ssi/2016/51), as amended by [S.S.I. 2020/453](https://www.legislation.gov.uk/ssi/2020/453) and [S.S.I. 2025/378](https://www.legislation.gov.uk/ssi/2025/378).
 
-[^f00006]: Footnote: [S.S.I. 2013/43](https://www.legislation.gov.uk/ssi/2013/43).
+[^M_F_39bc2702-d459-42c6-b1e7-87a9a28324cb]: Textual amendment: Words in reg. 2 revoked (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 2 para. 2(1)(a)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/1/a) (with [sch. 2 para. 2(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/2))
 
 [^f00007]: Footnote: [1971 c. 80](https://www.legislation.gov.uk/ukpga/1971/80), as relevantly amended by section 1 of the St Andrew’s Day Bank Holiday (Scotland) Act [2007 (asp 2)](https://www.legislation.gov.uk/asp/2007/2).
 
@@ -902,13 +904,21 @@ Part 6 amends the First-tier Tribunal for Scotland General Regulatory Chamber (P
 
 [^c-ca359d789b226a2023b86677bea9429a]: Commencement: [Reg. 12](https://www.legislation.gov.uk/ssi/2026/46/regulation/12) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
 
-[^c-544865695e326c16888f37dba1542357]: Commencement: [Reg. 13](https://www.legislation.gov.uk/ssi/2026/46/regulation/13) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
+[^c-544865695e326c16888f37dba1542357]: Commencement: Reg. 13 in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
+
+[^c-4dad76788931bfe6d9b2cfc65a982166]: Textual amendment: Words in reg. 13(4)(a) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 2(3)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/2/3) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^M_F_39cc6f2b-6174-4171-cd37-bea80365e864]: Textual amendment: Reg. 13(4)(c) revoked (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 2 para. 2(1)(b)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/1/b) (with [sch. 2 para. 2(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/2))
 
 [^c-7acf279f37f6b8f7337c8b8ac76e8cf2]: Commencement: [Reg. 14](https://www.legislation.gov.uk/ssi/2026/46/regulation/14) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
 
 [^f00008]: Footnote: [S.S.I. 2013/35](https://www.legislation.gov.uk/ssi/2013/35).
 
 [^c-ded28499d84facb6be15f7993a707ca7]: Commencement: [Reg. 15](https://www.legislation.gov.uk/ssi/2026/46/regulation/15) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
+
+[^c-9bf20b270a1c6141a8bf6f02d236aa09]: Textual amendment: [Reg. 15(4)(b)](https://www.legislation.gov.uk/ssi/2026/46/regulation/15/4/b) revoked (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 2 para. 2(1)(c)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/1/c) (with [sch. 2 para. 2(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/2/2))
+
+[^c-9ad31d7c3e654bced61efdb3383b3600]: Textual amendment: Words in [reg. 15(4)(c)](https://www.legislation.gov.uk/ssi/2026/46/regulation/15/4/c) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 2(4)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/2/4) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-587f6e733334abdb05db80551c84e8a0]: Commencement: [Reg. 16](https://www.legislation.gov.uk/ssi/2026/46/regulation/16) in force at 1.4.2026, see [reg. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1)
 

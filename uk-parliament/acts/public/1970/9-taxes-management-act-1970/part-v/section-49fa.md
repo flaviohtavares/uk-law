@@ -12,7 +12,7 @@ summary: ''
 
 # Taxes Management Act 1970, section 49FA
 
-> **Warning: changes not yet applied to this text (149).** Text as at 2026-06-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1970/9
+> **Warning: changes not yet applied to this text (150).** Text as at 2026-06-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1970/9
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

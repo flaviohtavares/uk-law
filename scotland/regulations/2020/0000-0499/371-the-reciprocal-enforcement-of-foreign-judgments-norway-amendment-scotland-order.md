@@ -3,14 +3,14 @@ title: The Reciprocal Enforcement of Foreign Judgments (Norway) Amendment (Scotl
 id: ssi/2020/371
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2020-11-11'
-text_date: null
-extent: null
+text_date: '2020-12-31'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2020/371
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2020/371/pdfs/ssi_20200371_en.pdf
-- http://www.legislation.gov.uk/ssi/2020/371/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2020/371/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Reciprocal Enforcement of Foreign Judgments (Norway) Amendment (Scotland) Order 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2020-12-31.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2020 No. 371
 
@@ -45,7 +49,7 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred on Her by section 1 of the Foreign Judgments (Reciprocal Enforcement) Act 1933[^f00001], is pleased, by and with the advice of Her Privy Council, to order as follows:
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-3bf758ecd1c6345d7a69b641082573c9]
 
 (1) This Order may be cited as the Reciprocal Enforcement of Foreign Judgments (Norway) Amendment (Scotland) Order 2020.
 
@@ -67,7 +71,7 @@ but if in either case the notifications are not given on the same day, the notif
 
 (6) This Order extends to Scotland only.
 
-## 2. Amendment of the Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962
+## 2. Amendment of the Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962[^c-e171f2a2c66502ebeb6529e352f6670c]
 
 (1) The Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962[^f00002] is amended as follows.
 
@@ -100,7 +104,7 @@ Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE — AGREEMENT ON THE CONTINUED APPLICATION AND AMENDMENT OF THE CONVENTION BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE KINGDOM OF NORWAY PROVIDING FOR THE RECIPROCAL RECOGNITION AND ENFORCEMENT OF JUDGMENTS IN CIVIL MATTERS SIGNED AT LONDON ON 12 JUNE 1961
+## SCHEDULE — AGREEMENT ON THE CONTINUED APPLICATION AND AMENDMENT OF THE CONVENTION BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE KINGDOM OF NORWAY PROVIDING FOR THE RECIPROCAL RECOGNITION AND ENFORCEMENT OF JUDGMENTS IN CIVIL MATTERS SIGNED AT LONDON ON 12 JUNE 1961[^c-e299885b946e4e8d41bf9fdea4c3e9c8]
 
 Article 1(5)
 
@@ -124,4 +128,10 @@ A full impact assessment has not been provided for this instrument as no, or no 
 
 [^f00001]: Footnote: [1933 c.13](https://www.legislation.gov.uk/ukpga/1933/13) (23 and 24 Geo. 5), section 1 was amended by paragraph 1 of schedule 10 of the Civil Jurisdiction and Judgments Act [1982 (c.27)](https://www.legislation.gov.uk/ukpga/1982/27).
 
+[^c-3bf758ecd1c6345d7a69b641082573c9]: Commencement: [Art. 1](https://www.legislation.gov.uk/ssi/2020/371/article/1) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/371/article/1/2)
+
+[^c-e171f2a2c66502ebeb6529e352f6670c]: Commencement: [Art. 2](https://www.legislation.gov.uk/ssi/2020/371/article/2) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/371/article/1/2)
+
 [^f00002]: Footnote: [S.I. 1962/636](https://www.legislation.gov.uk/uksi/1962/636).
+
+[^c-e299885b946e4e8d41bf9fdea4c3e9c8]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2020/371/schedule) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2020/371/article/1/2)

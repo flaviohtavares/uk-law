@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **EMPLOYMENT TRIBUNAL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Employment Tribunals Act 1996](../uk-parliament/acts/public/1996/17-employment-tribunals-act-1996/README.md) *(changes pending)* — 51 regulations on this topic made under it
+- [Employment Tribunals Act 1996](../uk-parliament/acts/public/1996/17-employment-tribunals-act-1996/README.md) *(changes pending)* — 52 regulations on this topic made under it
 
 ## Regulations
 
-61 in force.
+62 in force.
 
 **2026**
 
@@ -18,6 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Employment Appeal Tribunal (Amendment) (No. 2) Rules 2026](../uk-parliament/regulations/2026/1000-1499/1077-the-employment-appeal-tribunal-amendment-no-2-rules-2026.md) *(as originally made)*
 - [The Employment Appeal Tribunal (Amendment) Rules 2026](../uk-parliament/regulations/2026/0000-0499/114-the-employment-appeal-tribunal-amendment-rules-2026.md) *(as originally made)*
 - [The Employment Tribunal (Extension of Time Limits) (Miscellaneous Amendments and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/758-the-employment-tribunal-extension-of-time-limits-miscellaneous-amendments-and-tr.md) *(as originally made)*
+- [The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1294-the-employment-tribunals-early-conciliation-exemptions-and-rules-of-procedure-am.md) *(as originally made)*
 - [The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1144-the-employment-tribunals-early-conciliation-exemptions-and-rules-of-procedure-am.md) *(as originally made)*
 - [The Employment Tribunals Extension of Jurisdiction (Amendment) (Scotland) Order 2026](../scotland/regulations/2026/0000-0499/327-the-employment-tribunals-extension-of-jurisdiction-amendment-scotland-order-2026.md) *(as originally made)*
 - [The Employment Tribunals Extension of Jurisdiction (England and Wales) (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/759-the-employment-tribunals-extension-of-jurisdiction-england-and-wales-amendment-o.md) *(as originally made)*

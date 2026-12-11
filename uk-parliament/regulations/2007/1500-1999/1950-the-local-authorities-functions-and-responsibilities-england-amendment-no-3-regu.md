@@ -3,16 +3,16 @@ title: The Local Authorities (Functions and Responsibilities) (England) (Amendme
 id: uksi/2007/1950
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-10'
-text_date: null
-extent: null
+text_date: '2007-08-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1950
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1950/pdfs/uksiem_20071950_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1950/pdfs/uksi_20071950_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1950/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/1950/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Local Authorities (Functions and Responsibilities) (England) (Amendment No. 3) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1950
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1950
 
@@ -48,7 +52,7 @@ for the purposes of all other regulations
 
 The Secretary of State, in exercise of the powers conferred by sections 13 and 105 of the Local Government Act 2000[^f00001], makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-01eede144d83ffb58a00d34dde009da7]
 
 (1) These Regulations may be cited as the Local Authorities (Functions and Responsibilities) (England) (Amendment No. 3) Regulations 2007, and shall come into force—
 
@@ -57,7 +61,7 @@ The Secretary of State, in exercise of the powers conferred by sections 13 and 1
 
 (2) These Regulations apply in relation to local authorities in England.
 
-## 2. Amendment
+## 2. Amendment[^c-3a648024f3127fa21abe76a5905d6bd3][^c-50ffd26861e66b65b00a37004991ca06]
 
 (1) The Local Authorities (Functions and Responsibilities) (England) Regulations 2000[^f00002] are amended as follows.
 
@@ -182,6 +186,12 @@ A full regulatory impact assessment has not been produced for this instrument as
 ## Annotations
 
 [^f00001]: Footnote: [2000 c.22](https://www.legislation.gov.uk/ukpga/2000/22). For the application of sections 13 and 105 of the Local Government Act 2000 to Wales, *see* section 106 of that Act.
+
+[^c-01eede144d83ffb58a00d34dde009da7]: Commencement: Reg. 1 in force at 1.8.2007, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/a)
+
+[^c-3a648024f3127fa21abe76a5905d6bd3]: Commencement: [Reg. 2(1)(3)(m)(n)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/1/3/m/n) in force at 1.8.2007, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/a)
+
+[^c-50ffd26861e66b65b00a37004991ca06]: Commencement: [Reg. 2(2)(3)(a)-(l)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/2/3/a)(o)-(q) in force at 1.9.2007, see [reg. 1(1)(b)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/b)
 
 [^f00002]: Footnote: [S.I. 2000/2853](https://www.legislation.gov.uk/uksi/2000/2853), to which relevant amendments have been made by [S.I. 2004/2748](https://www.legislation.gov.uk/uksi/2004/2748), [S.I. 2005/929](https://www.legislation.gov.uk/uksi/2005/929), [S.I. 2006/886](https://www.legislation.gov.uk/uksi/2006/886), [S.I. 2007/1284](https://www.legislation.gov.uk/uksi/2007/1284) and [S.I. 2007/1284](https://www.legislation.gov.uk/uksi/2007/1284). There are other amendments not relevant to these Regulations.
 

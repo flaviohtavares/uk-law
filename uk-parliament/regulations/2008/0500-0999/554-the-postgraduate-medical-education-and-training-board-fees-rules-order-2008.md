@@ -3,16 +3,16 @@ title: The Postgraduate Medical Education and Training Board (Fees) Rules Order 
 id: uksi/2008/554
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2008-02-28'
-text_date: null
-extent: null
+text_date: '2008-02-28'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/554
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/554/pdfs/uksiem_20080554_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/554/pdfs/uksi_20080554_en.pdf
-- http://www.legislation.gov.uk/uksi/2008/554/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2008/554/data.pdf
+pending_changes: 6
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Postgraduate Medical Education and Training Board (Fees) Rules Order 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (6).** Text as at 2008-02-28. See https://www.legislation.gov.uk/changes/affected/uksi/2008/554
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2008 No. 554
 
@@ -68,13 +74,13 @@ Department of Health
 
 The Postgraduate Medical Education and Training Board makes the following Rules in exercise of the powers conferred by articles 24 and 25(1) of the General and Specialist Medical Practice (Education, Training and Qualifications) Order 2003.
 
-### 1. Citation, commencement and application
+### 1. Citation, commencement and application[^c-603275e8c1ebda0d3469988dc1615a72]
 
 (1) These Rules may be cited as the Postgraduate Medical Education and Training Board (Fees) Rules 2008 and shall come into force on 1st April 2008.
 
 (2) These Rules shall apply in respect of any Application or Re-submitted Application submitted to the Board on or after 1st April 2008.
 
-### 2. Interpretation
+### 2. Interpretation[^c-2e2b1ebb59824eec92ac1d84592984ba]
 
 (1) In the Rules—
 
@@ -106,18 +112,18 @@ The Postgraduate Medical Education and Training Board makes the following Rules 
 
 (2) Any reference in these Rules to a numbered article is a reference to the article bearing that number in the Order.
 
-### 3. Fees to be charged by the Board
+### 3. Fees to be charged by the Board[^c-4d82106ce8fe717aa9d3cd36ffddb1e5]
 
 In respect of each function identified in column 2 of the table in the Schedule, the Board shall charge a fee of the applicable amount set out in the corresponding entry in column 3 of that table.
 
-### 4. Revocation
+### 4. Revocation[^c-fcfb150a4518539e6188cf4032d81e7a]
 
 The Postgraduate Medical Education and Training Board (Fees) Rules 2007 are revoked.
 
 - Chief Executive of the Postgraduate Medical Education and Training Board
 - This 28th day of February 2008
 
-## SCHEDULE
+## SCHEDULE[^c-0052592a140b6547eebfdfb0ffac88e3]
 
 | (1) | (2) Service provided by the Board | (3) Fee payable | (4) Relevant article of the Order |
 | --- | --- | --- | --- |
@@ -157,4 +163,14 @@ The fees relating to certificates of completion of training for general practiti
 
 [^f00002]: Footnote: [S.I. 2007/565](https://www.legislation.gov.uk/uksi/2007/565).
 
+[^c-603275e8c1ebda0d3469988dc1615a72]: Commencement: Sch. rule 1 in force at 1.4.2008, see Sch. rule 1(1)
+
+[^c-2e2b1ebb59824eec92ac1d84592984ba]: Commencement: Sch. rule 2 in force at 1.4.2008, see Sch. rule 1(1)
+
 [^f00003]: Footnote: The Rules, signed on 17th June 2005, are available from the Postgraduate Medical Education and Training Board’s website – www.pmetb.org.uk.
+
+[^c-4d82106ce8fe717aa9d3cd36ffddb1e5]: Commencement: Sch. rule 3 in force at 1.4.2008, see Sch. rule 1(1)
+
+[^c-fcfb150a4518539e6188cf4032d81e7a]: Commencement: Sch. rule 4 in force at 1.4.2008, see Sch. rule 1(1)
+
+[^c-0052592a140b6547eebfdfb0ffac88e3]: Commencement: Sch. n2 in force at 1.4.2008, see Sch. rule 1(1)

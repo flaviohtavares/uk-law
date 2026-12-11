@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **COUNTRYSIDE**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Countryside and Rights of Way Act 2000](../uk-parliament/acts/public/2000/37-countryside-and-rights-of-way-act-2000/README.md) *(changes pending)* — 120 regulations on this topic made under it
+- [Countryside and Rights of Way Act 2000](../uk-parliament/acts/public/2000/37-countryside-and-rights-of-way-act-2000/README.md) *(changes pending)* — 121 regulations on this topic made under it
 - [National Parks (Scotland) Act 2000](../scotland/acts/2000/10-national-parks-scotland-act-2000/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [National Parks and Access to the Countryside Act 1949](../uk-parliament/acts/public/geo6-12-13-14/97-national-parks-and-access-to-the-countryside-act-1949/README.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Nature Conservancy Council Act 1973](../uk-parliament/acts/public/1973/54-nature-conservancy-council-act-1973.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-203 in force.
+204 in force.
 
 **2026**
 
@@ -27,6 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Access to the Countryside (Coastal Margin) (Silecroft to Silverdale) (No. 2) Order 2026](../uk-parliament/regulations/2026/0500-0999/841-the-access-to-the-countryside-coastal-margin-silecroft-to-silverdale-no-2-order.md) *(as originally made)*
 - [The Access to the Countryside (Coastal Margin) (South Hayling to East Head) Order 2026](../uk-parliament/regulations/2026/0000-0499/77-the-access-to-the-countryside-coastal-margin-south-hayling-to-east-head-order-20.md) *(as originally made)*
 - [The Access to the Countryside (Coastal Margin) (Wallasea Island to Burnham-on-Crouch) Order 2026](../uk-parliament/regulations/2026/0000-0499/337-the-access-to-the-countryside-coastal-margin-wallasea-island-to-burnham-on-crouc.md) *(as originally made)*
+- [The Access to the Countryside (Coastal Margin) (Weybourne to Hunstanton) Order 2026](../uk-parliament/regulations/2026/1000-1499/1300-the-access-to-the-countryside-coastal-margin-weybourne-to-hunstanton-order-2026.md) *(as originally made)*
 - [The Countryside and Rights of Way Act 2000 (Review of Maps) (Amendment) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/27-the-countryside-and-rights-of-way-act-2000-review-of-maps-amendment-wales-regula.md) *(as originally made)*
 
 **2025**

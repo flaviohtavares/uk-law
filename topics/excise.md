@@ -8,18 +8,19 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Hydrocarbon Oil Duties Act 1979](../uk-parliament/acts/public/1979/5-hydrocarbon-oil-duties-act-1979/README.md) *(changes pending)* — 41 regulations on this topic made under it
 - [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 35 regulations on this topic made under it
+- [Excise Duties (Surcharges or Rebates) Act 1979](../uk-parliament/acts/public/1979/8-excise-duties-surcharges-or-rebates-act-1979.md) — 15 regulations on this topic made under it
 - [Tobacco Products Duty Act 1979](../uk-parliament/acts/public/1979/7-tobacco-products-duty-act-1979.md) *(changes pending)* — 15 regulations on this topic made under it
-- [Excise Duties (Surcharges or Rebates) Act 1979](../uk-parliament/acts/public/1979/8-excise-duties-surcharges-or-rebates-act-1979.md) — 14 regulations on this topic made under it
 - [Finance (No. 2) Act 1992](../uk-parliament/acts/public/1992/48-finance-no-2-act-1992/README.md) — 4 regulations on this topic made under it
 
 ## Regulations
 
-174 in force.
+175 in force.
 
 **2026**
 
 - [The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/555-the-excise-duties-surcharges-or-rebates-hydrocarbon-oils-etc-amendment-order-202.md) *(as originally made)*
 - [The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) (Temporary Continuation of 2022 Order and Adjustments) Order 2026](../uk-parliament/regulations/2026/0000-0499/164-the-excise-duties-surcharges-or-rebates-hydrocarbon-oils-etc-temporary-continuat.md)
+- [The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) Order 2022 (Continuation) and Consequential Amendments Order 2026](../uk-parliament/regulations/2026/1000-1499/1299-the-excise-duties-surcharges-or-rebates-hydrocarbon-oils-etc-order-2022-continua.md) *(as originally made)*
 - [The Finance Act 2009 (Section 101) (Vaping Products Duty) (Appointed Day) Order 2026](../uk-parliament/regulations/2026/1000-1499/1024-the-finance-act-2009-section-101-vaping-products-duty-appointed-day-order-2026.md) *(as originally made)*
 - [The Travellers’ Allowances (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/981-the-travellers-allowances-amendment-order-2026.md) *(as originally made)*
 - [The Vaping Duty Stamps (Requirements, Reviews and Appeals) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/338-the-vaping-duty-stamps-requirements-reviews-and-appeals-regulations-2026.md) *(as originally made)*
@@ -207,7 +208,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Air Passenger Duty (Rate) (Qualifying Territories) Order 2007](../uk-parliament/regulations/2007/0000-0499/22-the-air-passenger-duty-rate-qualifying-territories-order-2007.md) *(as originally made)*
-- [The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 2007](../uk-parliament/regulations/2007/2000-2499/2152-the-betting-and-gaming-duties-act-1981-bingo-monetary-amounts-order-2007.md) *(changes pending)*
+- [The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 2007](../uk-parliament/regulations/2007/2000-2499/2152-the-betting-and-gaming-duties-act-1981-bingo-monetary-amounts-order-2007.md)
 - [The Biofuels and Hydrocarbon Oil Duties (Miscellaneous Amendments) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3307-the-biofuels-and-hydrocarbon-oil-duties-miscellaneous-amendments-regulations-200.md) *(as originally made)*
 - [The Biofuels and Other Fuel Substitutes (Payment of Excise Duties etc) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1640-the-biofuels-and-other-fuel-substitutes-payment-of-excise-duties-etc-amendment-r.md) *(as originally made)*
 - [The Cider and Perry and Wine and Made-wine (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/4-the-cider-and-perry-and-wine-and-made-wine-amendment-regulations-2007.md) *(as originally made)*

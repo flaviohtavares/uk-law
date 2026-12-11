@@ -1989,6 +1989,7 @@ Headings used on very few laws, often a variant spelling of a bigger topic. [All
 - [The Water Act 1983 (National Water Council Appointed Day) Order 1983](../uk-parliament/regulations/1983/1000-1499/1235-the-water-act-1983-national-water-council-appointed-day-order-1983.md) *(as originally made)*
 
 ## Welfare Reform
+- [The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/215-the-discretionary-support-amendment-fuel-as-a-grant-regulations-northern-ireland.md) *(as originally made)*
 - [The Discretionary Support Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/270-the-discretionary-support-regulations-northern-ireland-2016/README.md)
 
 ## Welsh Tribunals

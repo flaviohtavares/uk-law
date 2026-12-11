@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **PLANT HEALTH**. Rep
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Plant Health Act 1967](../uk-parliament/acts/public/1967/8-plant-health-act-1967.md) *(changes pending)* — 111 regulations on this topic made under it
+- [Plant Health Act 1967](../uk-parliament/acts/public/1967/8-plant-health-act-1967.md) *(changes pending)* — 110 regulations on this topic made under it
 - [Agriculture (Miscellaneous Provisions) Act 1972](../uk-parliament/acts/public/1972/62-agriculture-miscellaneous-provisions-act-1972.md) — 28 regulations on this topic made under it
 
 ## Regulations
 
-348 in force.
+347 in force.
 
 **2026**
 
@@ -263,7 +263,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Plant Health (Phytophthora ramorum) (Wales) (Amendment) Order 2007](../wales/regulations/2007/2500-2999/2715-the-plant-health-phytophthora-ramorum-wales-amendment-order-2007.md) *(as originally made)*
 - [The Plant Health (Plant Passport Fees) (England) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/720-the-plant-health-plant-passport-fees-england-regulations-2007.md) *(changes pending)*
 - [The Plant Health (Plant Passport Fees) (Wales) Regulations 2007](../wales/regulations/2007/1500-1999/1765-the-plant-health-plant-passport-fees-wales-regulations-2007.md) *(as originally made)*
-- [The Plant Health (Wales) (Amendment) (No. 2) Order 2007](../wales/regulations/2007/3000-3499/3305-the-plant-health-wales-amendment-no-2-order-2007.md) *(changes pending)*
 - [The Plant Health Fees (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/314-the-plant-health-fees-scotland-amendment-regulations-2007.md) *(as originally made)*
 
 **2006**

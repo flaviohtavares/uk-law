@@ -23,7 +23,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025](../uk-parliament/regulations/2025/0000-0499/87-the-human-medicines-amendment-modular-manufacture-and-point-of-care-regulations/README.md) *(as originally made)*
 - [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025](../uk-parliament/regulations/2025/0500-0999/758-the-human-medicines-amendments-relating-to-hub-and-spoke-dispensing-etc-regulati.md) *(as originally made)*
-- [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025](../uk-parliament/regulations/2025/1000-1499/1249-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md) *(changes pending)*
+- [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025](../uk-parliament/regulations/2025/1000-1499/1249-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md)
 - [The Medicines (Products for Human Use) (Fees) (Amendment) Regulations 2025](../uk-parliament/regulations/2025/0000-0499/317-the-medicines-products-for-human-use-fees-amendment-regulations-2025.md) *(as originally made)*
 - [The Medicines for Human Use (Clinical Trials) (Amendment) Regulations 2025](../uk-parliament/regulations/2025/0500-0999/538-the-medicines-for-human-use-clinical-trials-amendment-regulations-2025.md)
 

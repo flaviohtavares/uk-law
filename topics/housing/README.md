@@ -25,10 +25,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Housing Act 1980](../../uk-parliament/acts/public/1980/51-housing-act-1980/README.md) *(changes pending)* — 16 regulations on this topic made under it
 - [Leasehold Reform, Housing and Urban Development Act 1993](../../uk-parliament/acts/public/1993/28-leasehold-reform-housing-and-urban-development-act-1993/README.md) *(changes pending)* — 16 regulations on this topic made under it
 - [The Housing (Northern Ireland) Order 2003](../../northern-ireland/orders-in-council/2003/412-the-housing-northern-ireland-order-2003/README.md) — 16 regulations on this topic made under it
+- [Private Housing (Tenancies) (Scotland) Act 2016](../../scotland/acts/2016/19-private-housing-tenancies-scotland-act-2016/README.md) *(changes pending)* — 15 regulations on this topic made under it
 - [The Housing (Northern Ireland) Order 1988](../../northern-ireland/orders-in-council/1988/1990-the-housing-northern-ireland-order-1988.md) — 15 regulations on this topic made under it
 - [The Housing (Northern Ireland) Order 1992](../../northern-ireland/orders-in-council/1992/1725-the-housing-northern-ireland-order-1992/README.md) — 15 regulations on this topic made under it
 - [Antisocial Behaviour etc. (Scotland) Act 2004](../../scotland/acts/2004/8-antisocial-behaviour-etc-scotland-act-2004/README.md) *(changes pending)* — 14 regulations on this topic made under it
-- [Private Housing (Tenancies) (Scotland) Act 2016](../../scotland/acts/2016/19-private-housing-tenancies-scotland-act-2016/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Housing (Northern Ireland) Order 1981](../../northern-ireland/orders-in-council/1981/156-housing-northern-ireland-order-1981/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Housing (Scotland) Act 2010](../../scotland/acts/2010/17-housing-scotland-act-2010/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Leasehold Reform Act 1967](../../uk-parliament/acts/public/1967/88-leasehold-reform-act-1967/README.md) *(changes pending)* — 11 regulations on this topic made under it
@@ -57,7 +57,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 29 |
+| [2026](2026.md) | 30 |
 | [2025](2025.md) | 17 |
 | [2024](2024.md) | 17 |
 | [2023](2023.md) | 22 |
@@ -87,7 +87,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [1999](1999.md) | 42 |
 | [1998](1998.md) | 34 |
 | [1997](1997.md) | 66 |
-| [1996](1996.md) | 57 |
+| [1996](1996.md) | 56 |
 | [1995](1995.md) | 22 |
 | [1994](1994.md) | 35 |
 | [1993](1993.md) | 42 |

@@ -6,14 +6,15 @@ Laws in force under the legislation.gov.uk subject heading **CHILD TRUST FUNDS**
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Child Trust Funds Act 2004](../uk-parliament/acts/public/2004/6-child-trust-funds-act-2004.md) *(changes pending)* — 43 regulations on this topic made under it
+- [Child Trust Funds Act 2004](../uk-parliament/acts/public/2004/6-child-trust-funds-act-2004.md) *(changes pending)* — 44 regulations on this topic made under it
 
 ## Regulations
 
-48 in force.
+49 in force.
 
 **2026**
 
+- [The Child Trust Funds (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1303-the-child-trust-funds-amendment-no-2-regulations-2026.md) *(as originally made)*
 - [The Child Trust Funds (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/250-the-child-trust-funds-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**

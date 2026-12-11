@@ -3,15 +3,15 @@ title: The Community Order (Review by Specified Courts) Order 2007
 id: uksi/2007/2162
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-21'
-text_date: null
-extent: null
+text_date: '2007-07-22'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2162
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2162/pdfs/uksiem_20072162_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2162/pdfs/uksi_20072162_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/2162/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/2162/data.pdf
 pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Community Order (Review by Specified Courts) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-07-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2162
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2162
 
@@ -40,13 +44,13 @@ The Secretary of State makes the following Order in exercise of the powers confe
 
 In accordance with section 330(5) of that Act, a draft of this instrument was laid before Parliament and approved by a resolution of each House of Parliament:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-984e1d3cdf7d23a100d8a86785d9523b]
 
 (1) This Order may be cited as the Community Order (Review by Specified Courts) Order 2007 and shall come into force on the day after the day on which it is made.
 
 (2) In this Order “the 2003 Act” means the Criminal Justice Act 2003.
 
-## 2. Power to provide for court review
+## 2. Power to provide for court review[^c-a6053b1b25564b5d4799dd4a938f4001]
 
 (1) Subject to paragraph (3) a court specified in paragraph (2) may—
 
@@ -72,7 +76,7 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 
 (3) Nothing in this article shall enable a magistrates’ court to include provision for review by the Crown Court when making a community order.
 
-**3.** (1) Subject to paragraph (2) a community order providing for review by a court may—
+**3.**[^c-bcd3c3ba2226fbd70309baafc8821720] (1) Subject to paragraph (2) a community order providing for review by a court may—
 
 - (a) provide for the order to be reviewed periodically at specified intervals;
 - (b) provide for each review to be made, subject to article 4(4), at a hearing held for the purpose by the court responsible for the order (“a review hearing”);
@@ -83,7 +87,7 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 
 (3) In this article references to the court responsible for the order are references to the court specified in the community order as responsible for reviewing the order.
 
-## 4. Power to amend community order at review hearing
+## 4. Power to amend community order at review hearing[^c-d9bbb3109dcaa92929bcdd4ee910801b]
 
 (1) At a review hearing (within the meaning of article 3(1)) the court may, after considering any responsible officer’s report prepared pursuant to that paragraph, amend the requirements of the community order, or any provision of the order which relates to those requirements.
 
@@ -113,7 +117,7 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 - (a) in the case of the Crown Court, as a reference to a judge of the court; and
 - (b) in the case of a magistrates’ court, as a reference to a justice of the peace.
 
-## 5. Revocation
+## 5. Revocation[^c-b41d165cd27300963b17e75986fe5de6]
 
 The Community Order (Review by Specified Courts in Liverpool and Salford) Order 2006[^f00003] is hereby revoked.
 
@@ -138,5 +142,15 @@ This Order provides for the courts listed in Article 2(2) to make provision for 
 [^f00001]: Footnote: The power in section 178(1) is extended by section 178(2).
 
 [^f00002]: Footnote: [2003 c.44](https://www.legislation.gov.uk/ukpga/2003/44).
+
+[^c-984e1d3cdf7d23a100d8a86785d9523b]: Commencement: Art. 1 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
+
+[^c-a6053b1b25564b5d4799dd4a938f4001]: Commencement: Art. 2 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
+
+[^c-bcd3c3ba2226fbd70309baafc8821720]: Commencement: Art. 3 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
+
+[^c-d9bbb3109dcaa92929bcdd4ee910801b]: Commencement: Art. 4 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
+
+[^c-b41d165cd27300963b17e75986fe5de6]: Commencement: Art. 5 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
 
 [^f00003]: Footnote: [S.I. 2006/1006](https://www.legislation.gov.uk/uksi/2006/1006)

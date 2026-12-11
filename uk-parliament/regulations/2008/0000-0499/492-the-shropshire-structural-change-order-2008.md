@@ -3,15 +3,15 @@ title: The Shropshire (Structural Change) Order 2008
 id: uksi/2008/492
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-25'
-text_date: '2008-02-26'
+text_date: '2009-03-31'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/492
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/492/pdfs/uksi_20080492_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/492/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Shropshire (Structural Change) Order 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-02-26. See https://www.legislation.gov.uk/changes/affected/uksi/2008/492
+> Text as at 2009-03-31.
 >
 > Extent: England, Wales.
 
@@ -80,6 +80,8 @@ In this Order—
 (1) On and after 1st April 2009 the Shropshire council shall be the sole principal authority for Shropshire.
 
 (2) For the purposes of enactments relating to local government, there shall be a new district, whose area shall be co-terminous with that of Shropshire; and the name of that new district shall be Shropshire.
+
+(3)[^c-9484f1afc8f8da080e8734d878571446] If the council for the county of Shropshire passes a resolution that the word “County” should be omitted from its name, its name shall be “The Shropshire Council” and subsection (3) of section 2 of the 1972 Act (constitution of principal counties in England) shall cease to apply so far as it prescribes the name of that council.
 
 ### 4. Abolition of districts and winding up and dissolution of district councils[^c-3e8f366fb9d07ae28a5cb28550d97a43]
 
@@ -380,6 +382,8 @@ A full impact assessment has been produced for this and other orders that provid
 [^f00005]: Footnote: *See* section 37 of the Representation of the People Act [1983 (c.2)](https://www.legislation.gov.uk/ukpga/1983/2).
 
 [^c-ace43714af687441f6a2b7546adffed3]: Commencement: Art. 3 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/492/article/1)
+
+[^c-9484f1afc8f8da080e8734d878571446]: Textual amendment: [Art. 3(3)](https://www.legislation.gov.uk/uksi/2008/492/article/3/3) inserted (31.3.2009) by [The Local Government (Structural Changes) (Miscellaneous Amendments and Other Provision) Order 2009 (S.I. 2009/837)](https://www.legislation.gov.uk/uksi/2009/837), [arts. 1](https://www.legislation.gov.uk/uksi/2009/837/article/1), [5](https://www.legislation.gov.uk/uksi/2009/837/article/5)
 
 [^c-3e8f366fb9d07ae28a5cb28550d97a43]: Commencement: Art. 4 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/492/article/1)
 

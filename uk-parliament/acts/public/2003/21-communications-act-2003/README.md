@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2003-07-17'
-text_date: '2026-04-06'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2003/21
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Communications Act 2003
 
-> **Warning: changes not yet applied to this text (71).** Text as at 2026-04-06. See https://www.legislation.gov.uk/changes/affected/ukpga/2003/21
+> **Warning: changes not yet applied to this text (71).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2003/21
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

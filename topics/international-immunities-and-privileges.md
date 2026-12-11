@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **INTERNATIONAL IMMUN
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [International Organisations Act 1968](../uk-parliament/acts/public/1968/48-international-organisations-act-1968.md) — 90 regulations on this topic made under it
+- [International Organisations Act 1968](../uk-parliament/acts/public/1968/48-international-organisations-act-1968.md) — 91 regulations on this topic made under it
 - [Arms Control and Disarmament (Privileges and Immunities) Act 1988](../uk-parliament/acts/public/1988/2-arms-control-and-disarmament-privileges-and-immunities-act-1988.md) — 9 regulations on this topic made under it
 - [State Immunity Act 1978](../uk-parliament/acts/public/1978/33-state-immunity-act-1978.md) — 8 regulations on this topic made under it
 - [Diplomatic and Consular Premises Act 1987](../uk-parliament/acts/public/1987/46-diplomatic-and-consular-premises-act-1987.md) — 4 regulations on this topic made under it
@@ -14,11 +14,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-133 in force.
+134 in force.
 
 **2026**
 
 - [The European Communities (Immunities and Privileges of the North Atlantic Salmon Conservation Organization and North-East Atlantic Fisheries Commission) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/518-the-european-communities-immunities-and-privileges-of-the-north-atlantic-salmon.md) *(as originally made)*
+- [The International Claims Commission for Ukraine (Immunities and Privileges) Order 2026](../uk-parliament/regulations/2026/1000-1499/1309-the-international-claims-commission-for-ukraine-immunities-and-privileges-order.md) *(as originally made)*
 
 **2025**
 

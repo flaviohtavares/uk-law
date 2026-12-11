@@ -10,12 +10,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-260 in force.
+261 in force.
 
 **2026**
 
 - [The Plant Health, Seeds, Seed Potatoes and Plant Propagating Material (Amendment) (Northern Ireland) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1030-the-plant-health-seeds-seed-potatoes-and-plant-propagating-material-amendment-no.md) *(as originally made)*
 - [The Seed (Fees) (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/13-the-seed-fees-scotland-amendment-regulations-2026.md) *(as originally made)*
+- [The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/218-the-seed-marketing-amendment-regulations-northern-ireland-2026.md) *(as originally made)*
 - [The Seed Potatoes (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/364-the-seed-potatoes-scotland-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**

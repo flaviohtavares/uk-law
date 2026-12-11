@@ -3,14 +3,14 @@ title: The Reciprocal Enforcement of Foreign Judgments (Norway) (Amendment) (Eng
 id: uksi/2020/1338
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2020-11-11'
-text_date: null
-extent: null
+text_date: '2020-12-31'
+extent: E+W+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2020/1338
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2020/1338/pdfs/uksi_20201338_en.pdf
-- http://www.legislation.gov.uk/uksi/2020/1338/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2020/1338/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Reciprocal Enforcement of Foreign Judgments (Norway) (Amendment) (England and Wales and Northern Ireland) Order 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2020-12-31.
+>
+> Extent: England, Wales, Northern Ireland.
+
+*Extent: E+W+N.I.*
 
 2020 No. 1338
 
@@ -43,7 +47,7 @@ The Queen’s Most Excellent Majesty in Council
 
 Her Majesty, in exercise of the powers conferred on Her by section 1 of the Foreign Judgments (Reciprocal Enforcement) Act 1933[^f00001], is pleased, by and with the advice of Her Privy Council, to order as follows:
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-0098869fe86dd51b4d6ebd3cf390a74d]
 
 (1) This Order may be cited as the Reciprocal Enforcement of Foreign Judgments (Norway) (Amendment) (England and Wales and Northern Ireland) Order 2020.
 
@@ -65,7 +69,7 @@ but if in either case the notifications are not given on the same day, the notif
 
 (6) This Order extends to England and Wales and Northern Ireland.
 
-## 2. Amendment of the Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962
+## 2. Amendment of the Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962[^c-7e8645ec3577f58292053639d3617ac2]
 
 (1) The Reciprocal Enforcement of Foreign Judgments (Norway) Order, 1962[^f00002] is amended as follows.
 
@@ -98,7 +102,7 @@ Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE — AGREEMENT ON THE CONTINUED APPLICATION AND AMENDMENT OF THE CONVENTION BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE KINGDOM OF NORWAY PROVIDING FOR THE RECIPROCAL RECOGNITION AND ENFORCEMENT OF JUDGMENTS IN CIVIL MATTERS SIGNED AT LONDON ON 12 JUNE 1961
+## SCHEDULE — AGREEMENT ON THE CONTINUED APPLICATION AND AMENDMENT OF THE CONVENTION BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE KINGDOM OF NORWAY PROVIDING FOR THE RECIPROCAL RECOGNITION AND ENFORCEMENT OF JUDGMENTS IN CIVIL MATTERS SIGNED AT LONDON ON 12 JUNE 1961[^c-adaca55e445d4502f8c4cc33385dcaf8]
 
 Article 1(5)
 
@@ -120,4 +124,10 @@ A full impact assessment has not been provided for this instrument as no, or no 
 
 [^f00001]: Footnote: [1933 c. 13](https://www.legislation.gov.uk/ukpga/1933/13) (23 and 24 Geo. 5); section 1 was amended by paragraph 1 of Schedule 10 to the Civil Jurisdiction and Judgments Act [1982 (c. 27)](https://www.legislation.gov.uk/ukpga/1982/27).
 
+[^c-0098869fe86dd51b4d6ebd3cf390a74d]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2020/1338/article/1) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/1338/article/1/2)
+
+[^c-7e8645ec3577f58292053639d3617ac2]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2020/1338/article/2) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/1338/article/1/2)
+
 [^f00002]: Footnote: [S.I. 1962/636](https://www.legislation.gov.uk/uksi/1962/636).
+
+[^c-adaca55e445d4502f8c4cc33385dcaf8]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2020/1338/schedule) in force at 31.12.2020, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/1338/article/1/2)

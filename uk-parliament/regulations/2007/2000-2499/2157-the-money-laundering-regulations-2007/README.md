@@ -209,4 +209,4 @@ Coming into force
 
 ## Annotations
 
-[^c-ff870561612d1b963da10d538b4f7e9e]: Textual amendment: Regulations revoked (26.6.2017) by [The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (S.I. 2017/692)](https://www.legislation.gov.uk/uksi/2017/692), regs. 1(2), [110](https://www.legislation.gov.uk/uksi/2017/692/regulation/110) (with [regs. 8](https://www.legislation.gov.uk/uksi/2017/692/regulation/8), [15](https://www.legislation.gov.uk/uksi/2017/692/regulation/15))
+[^c-ff870561612d1b963da10d538b4f7e9e]: Textual amendment: Regulations revoked (26.6.2017) by [The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (S.I. 2017/692)](https://www.legislation.gov.uk/uksi/2017/692), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2017/692/regulation/1/2), [110](https://www.legislation.gov.uk/uksi/2017/692/regulation/110) (with [regs. 8](https://www.legislation.gov.uk/uksi/2017/692/regulation/8), [15](https://www.legislation.gov.uk/uksi/2017/692/regulation/15))

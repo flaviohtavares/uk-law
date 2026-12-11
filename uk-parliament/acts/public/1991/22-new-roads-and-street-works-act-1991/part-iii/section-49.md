@@ -3,7 +3,7 @@ title: New Roads and Street Works Act 1991, section 49
 act: New Roads and Street Works Act 1991
 section: '49'
 status: revised-with-pending-changes
-text_date: '2026-10-31'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1991/22/section/49
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # New Roads and Street Works Act 1991, section 49
 
-> **Warning: changes not yet applied to this text (380).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/22
+> **Warning: changes not yet applied to this text (380).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/22
 >
 > Extent: England, Wales.
 
@@ -57,7 +57,7 @@ summary: ''
 
 [^c-304a596386f1af81a6d8fb1e5e2fb60d]: Modification: Pt. 3 modified (27.7.2023) by [The Boston Alternative Energy Facility Order 2023 (S.I. 2023/778)](https://www.legislation.gov.uk/uksi/2023/778), [arts. 1](https://www.legislation.gov.uk/uksi/2023/778/article/1), [11(2)](https://www.legislation.gov.uk/uksi/2023/778/article/11/2) (with [arts. 5](https://www.legislation.gov.uk/uksi/2023/778/article/5), [53](https://www.legislation.gov.uk/uksi/2023/778/article/53), [Sch. 8 paras. 6](https://www.legislation.gov.uk/uksi/2023/778/schedule/8/paragraph/6), [64](https://www.legislation.gov.uk/uksi/2023/778/schedule/8/paragraph/64))
 
-[^c-e302150f40fd5bbd322ce63baa7715a3]: Modification: Pt. 3 modified (7.9.2023) by The A38 [Derby Junctions Development Consent Order 2023 (S.I. 2023/923)](https://www.legislation.gov.uk/uksi/2023/923), [arts. 1](https://www.legislation.gov.uk/uksi/2023/923/article/1), [12(1)(2)](https://www.legislation.gov.uk/uksi/2023/923/article/12/1) (with [arts. 4](https://www.legislation.gov.uk/uksi/2023/923/article/4), [45](https://www.legislation.gov.uk/uksi/2023/923/article/45), [Sch. 9 paras. 6](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/6), [46](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/46), [54(1)](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/54/1))
+[^c-e302150f40fd5bbd322ce63baa7715a3]: Modification: Pt. 3 modified (7.9.2023) by [The A38 Derby Junctions Development Consent Order 2023 (S.I. 2023/923)](https://www.legislation.gov.uk/uksi/2023/923), [arts. 1](https://www.legislation.gov.uk/uksi/2023/923/article/1), [12(1)(2)](https://www.legislation.gov.uk/uksi/2023/923/article/12/1) (with [arts. 4](https://www.legislation.gov.uk/uksi/2023/923/article/4), [45](https://www.legislation.gov.uk/uksi/2023/923/article/45), [Sch. 9 paras. 6](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/6), [46](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/46), [54(1)](https://www.legislation.gov.uk/uksi/2023/923/schedule/9/paragraph/54/1))
 
 [^c-dd1db457594ef2eb7b87df4a87114195]: Modification: Pt. 3 modified (5.4.2024) by [The National Grid (Yorkshire Green Energy Enablement Project) Development Consent Order 2024 (S.I. 2024/393)](https://www.legislation.gov.uk/uksi/2024/393), [arts. 1](https://www.legislation.gov.uk/uksi/2024/393/article/1), [12(2)](https://www.legislation.gov.uk/uksi/2024/393/article/12/2) (with [art. 44](https://www.legislation.gov.uk/uksi/2024/393/article/44), [Sch. 15](https://www.legislation.gov.uk/uksi/2024/393/schedule/15))
 
@@ -65,7 +65,7 @@ summary: ''
 
 [^c-8f30d30973ea188ad079f43e75e4036f]: Modification: Pt. 3 modified (4.10.2024) by [The National Grid (Bramford to Twinstead Reinforcement) Order 2024 (S.I. 2024/958)](https://www.legislation.gov.uk/uksi/2024/958), [arts. 1](https://www.legislation.gov.uk/uksi/2024/958/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/958/article/13/2) (with [art. 40](https://www.legislation.gov.uk/uksi/2024/958/article/40), [Sch. 14](https://www.legislation.gov.uk/uksi/2024/958/schedule/14))
 
-    Pt. 3 modified (9.10.2024) by The M3 Junction 9 [Development Consent Order 2024 (S.I. 2024/753)](https://www.legislation.gov.uk/uksi/2024/753), [arts. 1](https://www.legislation.gov.uk/uksi/2024/753/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/753/article/13/2) (with [arts. 4](https://www.legislation.gov.uk/uksi/2024/753/article/4), [13(8)](https://www.legislation.gov.uk/uksi/2024/753/article/13/8), [Sch. 10](https://www.legislation.gov.uk/uksi/2024/753/schedule/10)) (as amended by [S.I. 2024/1020](https://www.legislation.gov.uk/uksi/2024/1020), [Sch.](https://www.legislation.gov.uk/uksi/2024/1020/schedule))
+    Pt. 3 modified (9.10.2024) by [The M3 Junction 9 Development Consent Order 2024 (S.I. 2024/753)](https://www.legislation.gov.uk/uksi/2024/753), [arts. 1](https://www.legislation.gov.uk/uksi/2024/753/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/753/article/13/2) (with [arts. 4](https://www.legislation.gov.uk/uksi/2024/753/article/4), [13(8)](https://www.legislation.gov.uk/uksi/2024/753/article/13/8), [Sch. 10](https://www.legislation.gov.uk/uksi/2024/753/schedule/10)) (as amended by [S.I. 2024/1020](https://www.legislation.gov.uk/uksi/2024/1020), [Sch.](https://www.legislation.gov.uk/uksi/2024/1020/schedule))
 
 [^c-8a980a0ff65a3f99e2671c3e3c406ae0]: Modification: Pt. 3 modified (27.2.2025) by [The Associated British Ports (Immingham Green Energy Terminal) Order 2025 (S.I. 2025/165)](https://www.legislation.gov.uk/uksi/2025/165), [arts. 1](https://www.legislation.gov.uk/uksi/2025/165/article/1), [8(1)(2)](https://www.legislation.gov.uk/uksi/2025/165/article/8/1/2) (with [arts. 48](https://www.legislation.gov.uk/uksi/2025/165/article/48), [59](https://www.legislation.gov.uk/uksi/2025/165/article/59), [Sch. 14](https://www.legislation.gov.uk/uksi/2025/165/schedule/14))
 

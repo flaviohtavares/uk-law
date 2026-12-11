@@ -3,7 +3,7 @@ title: New Roads and Street Works Act 1991, section 53
 act: New Roads and Street Works Act 1991
 section: '53'
 status: revised-with-pending-changes
-text_date: '2026-10-31'
+text_date: '2026-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1991/22/section/53
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # New Roads and Street Works Act 1991, section 53
 
-> **Warning: changes not yet applied to this text (380).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/22
+> **Warning: changes not yet applied to this text (380).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1991/22
 >
 > Extent: England, Wales.
 
@@ -234,7 +234,7 @@ and the regulations may contain provision as to the person responsible for secur
 
 [^c-8f30d30973ea188ad079f43e75e4036f]: Modification: Pt. 3 modified (4.10.2024) by [The National Grid (Bramford to Twinstead Reinforcement) Order 2024 (S.I. 2024/958)](https://www.legislation.gov.uk/uksi/2024/958), [arts. 1](https://www.legislation.gov.uk/uksi/2024/958/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/958/article/13/2) (with [art. 40](https://www.legislation.gov.uk/uksi/2024/958/article/40), [Sch. 14](https://www.legislation.gov.uk/uksi/2024/958/schedule/14))
 
-    Pt. 3 modified (9.10.2024) by The M3 Junction 9 [Development Consent Order 2024 (S.I. 2024/753)](https://www.legislation.gov.uk/uksi/2024/753), [arts. 1](https://www.legislation.gov.uk/uksi/2024/753/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/753/article/13/2) (with [arts. 4](https://www.legislation.gov.uk/uksi/2024/753/article/4), [13(8)](https://www.legislation.gov.uk/uksi/2024/753/article/13/8), [Sch. 10](https://www.legislation.gov.uk/uksi/2024/753/schedule/10)) (as amended by [S.I. 2024/1020](https://www.legislation.gov.uk/uksi/2024/1020), [Sch.](https://www.legislation.gov.uk/uksi/2024/1020/schedule))
+    Pt. 3 modified (9.10.2024) by [The M3 Junction 9 Development Consent Order 2024 (S.I. 2024/753)](https://www.legislation.gov.uk/uksi/2024/753), [arts. 1](https://www.legislation.gov.uk/uksi/2024/753/article/1), [13(2)](https://www.legislation.gov.uk/uksi/2024/753/article/13/2) (with [arts. 4](https://www.legislation.gov.uk/uksi/2024/753/article/4), [13(8)](https://www.legislation.gov.uk/uksi/2024/753/article/13/8), [Sch. 10](https://www.legislation.gov.uk/uksi/2024/753/schedule/10)) (as amended by [S.I. 2024/1020](https://www.legislation.gov.uk/uksi/2024/1020), [Sch.](https://www.legislation.gov.uk/uksi/2024/1020/schedule))
 
 [^c-e393cd001ee883483f090f01f56187e5]: Textual amendment: [S. 53(4A)](https://www.legislation.gov.uk/ukpga/1991/22/section/53/4A) inserted (29.6.2020 for E.) by [Traffic Management Act 2004 (c. 18)](https://www.legislation.gov.uk/ukpga/2004/18), [ss. 45(3)](https://www.legislation.gov.uk/ukpga/2004/18/section/45/3), [99(1)](https://www.legislation.gov.uk/ukpga/2004/18/section/99/1); [S.I. 2020/659](https://www.legislation.gov.uk/uksi/2020/659), [art. 2](https://www.legislation.gov.uk/uksi/2020/659/article/2)
 

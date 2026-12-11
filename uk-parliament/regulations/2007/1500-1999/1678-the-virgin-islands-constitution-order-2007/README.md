@@ -3,16 +3,16 @@ title: The Virgin Islands Constitution Order 2007
 id: uksi/2007/1678
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-06-13'
-text_date: '2007-06-15'
+text_date: '2022-06-08'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1678
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1678/pdfs/uksiem_20071678_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1678/pdfs/uksi_20071678_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1678/data.pdf
-pending_changes: 3
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Virgin Islands Constitution Order 2007
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2007-06-15. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1678
+> Text as at 2022-06-08.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -48,7 +48,7 @@ Present,
 
 The Queen’s Most Excellent Majesty in Council
 
-Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of the West Indies Act 1962[^f00001] and of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order, and it is ordered, as follows:
+Her Majesty, in exercise of the powers conferred upon Her by sections 5 and 7 of the West Indies Act 1962[^f00001] and of all other powers enabling Her to do so, is pleased, by and with the advice of Her Privy Council, to order, and it is ordered, as follows:[^c-d3ec3154449f6d3888c221ca8cf34b41][^c-56e0d0ec88f3a9eb52d66114330fb95d]
 
 ## Contents
 
@@ -305,3 +305,7 @@ This Order establishes a new Constitution for the Virgin Islands, to replace the
 ## Annotations
 
 [^f00001]: Footnote: [1962 c. 19](https://www.legislation.gov.uk/ukpga/1962/19).
+
+[^c-d3ec3154449f6d3888c221ca8cf34b41]: Modification: Order construed as one with [S.I. 2015/1767](https://www.legislation.gov.uk/uksi/2015/1767) (5.11.2015) by [The Virgin Islands Constitution (Amendment) Order 2015 (S.I. 2015/1767)](https://www.legislation.gov.uk/uksi/2015/1767), [art. 1(2)](https://www.legislation.gov.uk/uksi/2015/1767/article/1/2)
+
+[^c-56e0d0ec88f3a9eb52d66114330fb95d]: Modification: Order construed as one with [S.I. 2022/627](https://www.legislation.gov.uk/uksi/2022/627) (coming into force in accordance with art. 1(2) of the amending S.I.) by [The Virgin Islands Constitution (Interim Amendment) Order 2022 (S.I. 2022/627)](https://www.legislation.gov.uk/uksi/2022/627), [art. 1(1)](https://www.legislation.gov.uk/uksi/2022/627/article/1/1) (with [art. 3](https://www.legislation.gov.uk/uksi/2022/627/article/3))

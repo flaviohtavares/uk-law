@@ -3,15 +3,15 @@ title: The Civil Procedure (Amendment No. 2) Rules 2024
 id: uksi/2024/595
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-04-30'
-text_date: null
-extent: null
+text_date: '2025-07-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2024/595
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/595/pdfs/uksiem_20240595_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/595/pdfs/uksi_20240595_en.pdf
-- http://www.legislation.gov.uk/uksi/2024/595/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2024/595/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Civil Procedure (Amendment No. 2) Rules 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2025-07-01.
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2024 No. 595 (L. 10)
 
@@ -42,13 +46,13 @@ Coming into force in accordance with rule 1(1)
 
 The Civil Procedure Rule Committee, having power under section 2 of the Civil Procedure Act 1997[^f00001] to make rules under section 1 of and Schedule 1 to that Act, and after fulfilling the requirements of section 2(6) of that Act, makes the following Rules.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-15ecaadacc483c6d46343153d8b9004a]
 
 (1) These Rules may be cited as the Civil Procedure (Amendment No. 2) Rules 2024 and come into force on the date on which the Convention on the Recognition and Enforcement of Foreign Judgments in Civil or Commercial Matters concluded on 2nd July 2019 at The Hague enters into force in respect of the United Kingdom[^f00002].
 
 (2) In these Rules a reference to a Part or rule alone means the Part or rule so numbered in the Civil Procedure Rules 1998[^f00003].
 
-## 2. Saving provision
+## 2. Saving provision[^c-0d649ffdcf148cade825a301fc978c58]
 
 (1) Where an application for registration of—
 
@@ -59,11 +63,11 @@ was made under section 4B of the Civil Jurisdiction and Judgments Act 1982[^f000
 
 (2) In paragraph (1), “**Contracting State**” means a State bound by the Convention on Choice of Court Agreements concluded on 30th June 2005 at The Hague.
 
-## 3. Amendments to the Civil Procedure Rules 1998
+## 3. Amendments to the Civil Procedure Rules 1998[^c-9badf6b61f66de1748d9746331ed7ec8]
 
 The Civil Procedure Rules 1998 are amended in accordance with rule 4 of these Rules.
 
-## 4. Amendment of Part 74
+## 4. Amendment of Part 74[^c-c0a2f09d024bd6c06d3fffe0b2b400c9]
 
 (1) In the entry for rule 74.7 in the list of contents at the beginning of Part 74, for “registration” substitute “a registration order or decision”.
 
@@ -193,11 +197,19 @@ These Rules amend the Civil Procedure Rules 1998 ([S.I. 1998/3132](https://www.l
 
 [^f00001]: Footnote: [1997 c. 12](https://www.legislation.gov.uk/ukpga/1997/12). Section 2(1) was substituted by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), section 15 and Schedule 4, Part 1. Section 1(1) was amended by the Crime and Courts Act [2013 (c. 22)](https://www.legislation.gov.uk/ukpga/2013/22), section 17(5) and Schedule 9, Part 3, paragraph 67(a) and the Anti-social Behaviour, Crime and Policing Act [2014 (c. 12)](https://www.legislation.gov.uk/ukpga/2014/12), section 174. Section 1(3) was substituted by section 82(1) of the Courts Act [2003 (c. 39)](https://www.legislation.gov.uk/ukpga/2003/39) and further amended by the Constitutional Reform Act 2005, sections 15 and 146 and Schedule 4, Part 1, paragraphs 261 and 262 and Schedule 18. Schedule 1 to the 1997 Act was amended by the Courts and Tribunals (Judiciary and Functions of Staff) Act [2018 (c. 33)](https://www.legislation.gov.uk/ukpga/2018/33), section 3, Schedule, Part 1, paragraph 19, the Crime and Courts Act 2013, section 17(5), Schedule 9, Part 3, paragraph 67(b).
 
+[^c-15ecaadacc483c6d46343153d8b9004a]: Commencement: [Rule 1](https://www.legislation.gov.uk/uksi/2024/595/rule/1) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [rule 1(1)](https://www.legislation.gov.uk/uksi/2024/595/rule/1/1)
+
 [^f00002]: Footnote: This date will be determined under Article 28(2)(a) of that Convention and will be notified in the London, Edinburgh and Belfast Gazettes.
 
 [^f00003]: Footnote: [S.I. 1998/3132](https://www.legislation.gov.uk/uksi/1998/3132). There are relevant amendments in [S.I. 2002/2058](https://www.legislation.gov.uk/uksi/2002/2058), [S.I. 2005/2292](https://www.legislation.gov.uk/uksi/2005/2292), [S.I. 2009/3131](https://www.legislation.gov.uk/uksi/2009/3131), [S.I 2014/2948](https://www.legislation.gov.uk/uksi/2024/2948), [S.I. 2014/3299](https://www.legislation.gov.uk/uksi/2014/3299), [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) and [S.I. 2019/521](https://www.legislation.gov.uk/uksi/2019/521).
 
+[^c-0d649ffdcf148cade825a301fc978c58]: Commencement: [Rule 2](https://www.legislation.gov.uk/uksi/2024/595/rule/2) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [rule 1(1)](https://www.legislation.gov.uk/uksi/2024/595/rule/1/1)
+
 [^f00004]: Footnote: [1982 c. 27](https://www.legislation.gov.uk/ukpga/1982/27). Section 4B was inserted by [S.I. 2015/1644](https://www.legislation.gov.uk/uksi/2015/1644) (regulations 2 and 4). Regulation 25 applies section 4B (with modifications) to judicial settlements as if they were judgments.
+
+[^c-9badf6b61f66de1748d9746331ed7ec8]: Commencement: [Rule 3](https://www.legislation.gov.uk/uksi/2024/595/rule/3) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [rule 1(1)](https://www.legislation.gov.uk/uksi/2024/595/rule/1/1)
+
+[^c-c0a2f09d024bd6c06d3fffe0b2b400c9]: Commencement: [Rule 4](https://www.legislation.gov.uk/uksi/2024/595/rule/4) in force at 1.7.2025 as notified in the London Gazette (dated 2.5.2025), see [rule 1(1)](https://www.legislation.gov.uk/uksi/2024/595/rule/1/1)
 
 [^f00005]: Footnote: [1982 c. 27](https://www.legislation.gov.uk/ukpga/1982/27). Section 4C inserted by S.I. 2024/\[xxx\] (regulation 7).
 

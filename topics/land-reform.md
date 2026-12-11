@@ -12,11 +12,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-48 in force.
+49 in force.
 
 **2026**
 
 - [The Land Reform (Scotland) Act 2025 (Commencement No. 1) Regulations 2026](../scotland/regulations/2026/0000-0499/119-the-land-reform-scotland-act-2025-commencement-no-1-regulations-2026.md) *(as originally made)*
+- [The Land Reform (Scotland) Act 2025 (Commencement No. 2 and Transitory Provision) Regulations 2026](../scotland/regulations/2026/0000-0499/368-the-land-reform-scotland-act-2025-commencement-no-2-and-transitory-provision-reg.md) *(as originally made)*
 - [The Scottish Land Commission (Number of Land Commissioners) Regulations 2026](../scotland/regulations/2026/0000-0499/284-the-scottish-land-commission-number-of-land-commissioners-regulations-2026.md) *(as originally made)*
 
 **2023**

@@ -44,7 +44,7 @@ In accordance with section 178(5) of that Act, he has reviewed the general level
 
 A draft of this Order has been laid before Parliament in accordance with section 316(2)(f) of that Act and approved by a resolution of each House of Parliament.
 
-## 1. Citation and commencement[^c-0ce3b83603c0f1a60ebae65f752db48a]
+## 1. Citation and commencement[^c-0ce3b83603c0f1a60ebae65f752db48a][^c-0ce3b83603c0f1a60ebae65f752db48a]
 
 (1) This Order may be cited as the Occupational Pension Schemes (Levy Ceiling) Order 2008.
 
@@ -53,7 +53,7 @@ A draft of this Order has been laid before Parliament in accordance with section
 - (a) for the purposes of this article and article 2, on 31st March 2008; and
 - (b) for the purposes of article 3, on 1st April 2008.
 
-## 2. The levy ceiling[^c-7a89589921a4c6b3176bc6bfb129058e]
+## 2. The levy ceiling[^c-7a89589921a4c6b3176bc6bfb129058e][^c-7a89589921a4c6b3176bc6bfb129058e]
 
 For the purposes of section 177 of the Pensions Act 2004 (amounts to be raised by the pension protection levies), the levy ceiling for the financial year beginning on 1st April 2008 is £833,410,200.
 

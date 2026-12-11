@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1970/9
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1970/9/pdfs/ukpga_19700009_en.pdf
 - http://www.legislation.gov.uk/ukpga/1970/9/data.pdf
-pending_changes: 149
+pending_changes: 150
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Taxes Management Act 1970
 
-> **Warning: changes not yet applied to this text (149).** Text as at 2026-06-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1970/9
+> **Warning: changes not yet applied to this text (150).** Text as at 2026-06-25. See https://www.legislation.gov.uk/changes/affected/ukpga/1970/9
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

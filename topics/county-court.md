@@ -28,7 +28,7 @@ Laws in force under the legislation.gov.uk subject heading **COUNTY COURT**. Rep
 
 **2024**
 
-- [The Civil Procedure (Amendment No. 2) Rules 2024](../uk-parliament/regulations/2024/0500-0999/595-the-civil-procedure-amendment-no-2-rules-2024.md) *(as originally made)*
+- [The Civil Procedure (Amendment No. 2) Rules 2024](../uk-parliament/regulations/2024/0500-0999/595-the-civil-procedure-amendment-no-2-rules-2024.md)
 - [The Civil Procedure (Amendment No. 3) Rules 2024](../uk-parliament/regulations/2024/0500-0999/839-the-civil-procedure-amendment-no-3-rules-2024.md) *(as originally made)*
 - [The Civil Procedure (Amendment) Rules 2024](../uk-parliament/regulations/2024/0000-0499/106-the-civil-procedure-amendment-rules-2024.md) *(as originally made)*
 - [The Court and Tribunal Fees (Miscellaneous Amendments) Order 2024](../uk-parliament/regulations/2024/0000-0499/476-the-court-and-tribunal-fees-miscellaneous-amendments-order-2024.md) *(as originally made)*

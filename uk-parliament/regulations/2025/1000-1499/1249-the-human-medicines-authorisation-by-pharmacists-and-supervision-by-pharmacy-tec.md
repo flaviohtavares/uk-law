@@ -3,16 +3,16 @@ title: The Human Medicines (Authorisation by Pharmacists and Supervision by Phar
 id: uksi/2025/1249
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2025-12-10'
-text_date: '2026-01-07'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2025/1249
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/1249/pdfs/uksiem_20251249_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2025/1249/pdfs/uksi_20251249_en.pdf
 - http://www.legislation.gov.uk/uksi/2025/1249/data.pdf
-pending_changes: 12
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025
 
-> **Warning: changes not yet applied to this text (12).** Text as at 2026-01-07. See https://www.legislation.gov.uk/changes/affected/uksi/2025/1249
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -96,9 +96,7 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 
 ## PART 2 — Authorisation by a Pharmacist and, in Great Britain, Supervision by a Pharmacy Technician
 
-### 4. Exemption from requirement for manufacturer’s licence or marketing authorisation: authorisation of a pharmacist[^c-04cd252377a79d876529942b82dfe6d8]
-
-**Not yet in force.**
+### 4. Exemption from requirement for manufacturer’s licence or marketing authorisation: authorisation of a pharmacist[^c-04cd252377a79d876529942b82dfe6d8][^c-6ab44f7631319ffe9a0fbf47c8342a5e]
 
 (1) The Medicines Act 1968[^f00003] is amended as follows.
 
@@ -161,9 +159,7 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 
 .
 
-### 5. Exemption from the requirement for manufacturer’s licence or marketing authorisation: registered pharmacy technicians at hospital aseptic facilities[^c-3525fbe2e6eab6e05653137d27fe19e6]
-
-**Not yet in force.**
+### 5. Exemption from the requirement for manufacturer’s licence or marketing authorisation: registered pharmacy technicians at hospital aseptic facilities[^c-3525fbe2e6eab6e05653137d27fe19e6][^c-7a7eb4534504d3d536268a09eae06286]
 
 After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special provisions for pharmacies etc.) insert—
 
@@ -199,9 +195,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 .
 
-### 6. Assembly of investigational medicinal products in hospitals and health centres[^c-49b378c27962e33588e8a3b661290aa4]
-
-**Not yet in force.**
+### 6. Assembly of investigational medicinal products in hospitals and health centres[^c-49b378c27962e33588e8a3b661290aa4][^c-b56c0cff7de6678a10f0ab52f31a08b9]
 
 (1) Regulation 37 of the Medicines for Human Use (Clinical Trials) Regulations 2004 (exemption for hospitals and health centres)[^f00006] is amended as follows.
 
@@ -248,7 +242,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 ### 7. Exemptions from prohibition on sale or supply of medicinal products not subject to general sale: two types of authorisation of a pharmacist[^c-efdbc96a8580413eee1e05fb8f26ba39][^c-d32b44fc02917505673a9c0383400b42]
 
-(1)[^c-efdbc96a8580413eee1e05fb8f26ba39] The Human Medicines Regulations 2012 are amended in accordance with paragraphs (2) to (4).
+(1)[^c-efdbc96a8580413eee1e05fb8f26ba39][^c-5f8477e436feb29641c080e12367f246] The Human Medicines Regulations 2012 are amended in accordance with paragraphs (2) to (4).
 
 (2)[^c-d32b44fc02917505673a9c0383400b42] In regulation 220 (sale or supply of medicinal products not subject to general sale), in paragraph (2), for sub-paragraph (c) substitute—
 
@@ -258,7 +252,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 .
 
-(3) After regulation 220 insert—
+(3)[^c-c798a823d8e7d29a4af331df7da7dc64] After regulation 220 insert—
 
 > **220A. Authorisations given by pharmacists to registered pharmacy technicians**
 >
@@ -330,7 +324,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 ### 8. Standards of conduct, ethics and performance related to authorisations[^c-cc2c02e128688c19575448e5ab519d9f][^c-9b24dacfeab65bc904a86695565aec6a]
 
-(1)[^c-cc2c02e128688c19575448e5ab519d9f] Article 48 of the Pharmacy Order 2010[^f00007] (standards of conduct and performance) is amended in accordance with paragraphs (2) and (3).
+(1)[^c-cc2c02e128688c19575448e5ab519d9f][^c-67289124673e0d3b1ecab3eabf4278e1] Article 48 of the Pharmacy Order 2010[^f00007] (standards of conduct and performance) is amended in accordance with paragraphs (2) and (3).
 
 (2)[^c-9b24dacfeab65bc904a86695565aec6a] After paragraph (1B) insert—
 
@@ -343,7 +337,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 .
 
-(3) After paragraph (1D) insert—
+(3)[^c-65e9366d6abc2ea48b59909681efad23] After paragraph (1D) insert—
 
 > (1E) The standards set under this article may include standards which relate to the conduct, ethics and performance expected of registered pharmacists giving authorisations for the purposes of—
 >
@@ -371,11 +365,9 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 ## PART 3 — Consequential Amendments
 
-### 9. Consequential amendments to the Misuse of Drugs (Safe Custody) Regulations 1973[^c-46d8698841889fc0db5a5201cb5b95a4]
+### 9. Consequential amendments to the Misuse of Drugs (Safe Custody) Regulations 1973[^c-46d8698841889fc0db5a5201cb5b95a4][^c-292fd7a7f2ef70def4c008b2e337d26d]
 
 *Extent: E+W+S*
-
-**Not yet in force.**
 
 (1) The Misuse of Drugs (Safe Custody) Regulations 1973[^f00009] are amended as follows.
 
@@ -390,11 +382,9 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 (3) In regulation 3 (which relates to safe custody of controlled drugs at retail pharmacy premises and care homes), in paragraph (4)(a), after “in force” insert “or a pharmacy technician designated by such a pharmacist as a person who may have the controlled drug under their direct personal supervision on the premises”.
 
-### 10. Consequential amendments to the Misuse of Drugs Regulations 2001[^c-f47a12a17283fefde28811aea0a8f2ba]
+### 10. Consequential amendments to the Misuse of Drugs Regulations 2001[^c-f47a12a17283fefde28811aea0a8f2ba][^c-7d547c4047f986701654337b03cd9ea5]
 
 *Extent: E+W+S*
-
-**Not yet in force.**
 
 (1) The Misuse of Drugs Regulations 2001[^f00011] are amended as follows.
 
@@ -434,9 +424,7 @@ After regulation 4 of the Human Medicines Regulations 2012[^f00005] (special pro
 
 (10) In regulation 27 (destruction of controlled drugs)[^f00020], in paragraph (6), for “or pharmacist” substitute “, pharmacist or pharmacy technician”.
 
-### 11. Consequential amendment to the Medicines for Human Use (Clinical Trials) Regulations 2004[^c-5e2bed03ac9e90e6a0caeec7c0ff53ae]
-
-**Not yet in force.**
+### 11. Consequential amendment to the Medicines for Human Use (Clinical Trials) Regulations 2004[^c-5e2bed03ac9e90e6a0caeec7c0ff53ae][^c-6e6bb4e2b4370fc2752af395a419e4de]
 
 In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 2004 (interpretation)[^f00021], at the appropriate place insert—
 
@@ -446,9 +434,9 @@ In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 
 
 ### 12. Consequential amendments to the Human Medicines Regulations 2012 and transitional provision[^c-326681453071ab10b7242fc6f2aa6bfc][^c-56a503014239b4c93e23ccbdf0a46c46]
 
-(1)[^c-326681453071ab10b7242fc6f2aa6bfc] The Human Medicines Regulations 2012[^f00022] are amended in accordance with paragraphs (2) to (19).
+(1)[^c-326681453071ab10b7242fc6f2aa6bfc][^c-cd30741d2681129939ea1e81179b7ae4] The Human Medicines Regulations 2012[^f00022] are amended in accordance with paragraphs (2) to (19).
 
-(2)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 8(1) (general interpretation)[^f00023], at the appropriate places insert—
+(2)[^c-56a503014239b4c93e23ccbdf0a46c46][^c-e02bacb9f0cdf6ec431070a5008bbb75] In regulation 8(1) (general interpretation)[^f00023], at the appropriate places insert—
 
 > - “**magistral formula product**” means a medicinal product that is prepared pursuant to a detailed specification for it that has been provided by an appropriate practitioner;
 
@@ -468,7 +456,7 @@ In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 
 
 (5)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 131 (classification of traditional herbal registration), in paragraph (2), after “a pharmacist” insert “or by a person who acts in accordance with regulation 220A or 220B (or an exemption in Chapter 3 of Part 12)”.
 
-(6) In regulation 167 (supply to fulfil special patient needs)[^f00025], in paragraph (2)(b), after “a pharmacist” insert “or, in Great Britain, a registered pharmacy technician”.
+(6)[^c-e02bacb9f0cdf6ec431070a5008bbb75] In regulation 167 (supply to fulfil special patient needs)[^f00025], in paragraph (2)(b), after “a pharmacist” insert “or, in Great Britain, a registered pharmacy technician”.
 
 (7)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 217B (original pack dispensing)[^f00026], in paragraph (2), for sub-paragraph (b) substitute—
 
@@ -495,7 +483,7 @@ In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 
 
 (10)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 217CA (original pack dispensing: medicinal products containing a relevant substance: Northern Ireland)[^f00029], in paragraph (2)(a), before “a pharmacist” insert “or pursuant to an authorisation (under regulation 220B) given by”.
 
-(11) In regulation 222A (assembly or part assembly as part of “hub and spoke” dispensing arrangements between different businesses)[^f00030], in paragraph (4), after “pharmacist”, at each place it occurs (five times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
+(11)[^c-e02bacb9f0cdf6ec431070a5008bbb75] In regulation 222A (assembly or part assembly as part of “hub and spoke” dispensing arrangements between different businesses)[^f00030], in paragraph (4), after “pharmacist”, at each place it occurs (five times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
 
 (12)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 248 (exemption for certain collection and delivery arrangements)[^f00031], in paragraph (2)(b), after “a pharmacist” insert “or by a person who acts in accordance with regulation 220A or 220B”.
 
@@ -503,11 +491,11 @@ In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 
 
 (14)[^c-56a503014239b4c93e23ccbdf0a46c46] In regulation 255 (offences relating to dealings with medicinal products), in paragraph (1)(c), omit “otherwise than by or under supervision of pharmacist”.
 
-(15) In regulation 274 (exemptions from regulation 273), in paragraph (2)(a), after “a pharmacist” insert “or, in Great Britain, a registered pharmacy technician pursuant to an authorisation (under regulation 220A) given by a pharmacist”.
+(15)[^c-e02bacb9f0cdf6ec431070a5008bbb75] In regulation 274 (exemptions from regulation 273), in paragraph (2)(a), after “a pharmacist” insert “or, in Great Britain, a registered pharmacy technician pursuant to an authorisation (under regulation 220A) given by a pharmacist”.
 
 (16) In regulation 346(2)(c) (review)[^f00033]—
 
-- (a) after paragraph (xxviiie) insert—
+- (a)[^c-e02bacb9f0cdf6ec431070a5008bbb75] after paragraph (xxviiie) insert—
 
   > - (xxviiieza) 220A,
 
@@ -518,9 +506,9 @@ In regulation 2(1) of the Medicines for Human Use (Clinical Trials) Regulations 
 
   .
 
-(17) In Schedule 25 (packaging requirements: specific provisions)[^f00034], in Part 1 (medicines on prescription), in paragraph 6A, after “pharmacist” at each place it occurs (four times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
+(17)[^c-e02bacb9f0cdf6ec431070a5008bbb75] In Schedule 25 (packaging requirements: specific provisions)[^f00034], in Part 1 (medicines on prescription), in paragraph 6A, after “pharmacist” at each place it occurs (four times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
 
-(18) In Schedule 26 (packaging requirements: special provisions)[^f00035], in Part 2 (pharmacy exceptions), in paragraph 10A, after “pharmacist” at each place it occurs (four times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
+(18)[^c-e02bacb9f0cdf6ec431070a5008bbb75] In Schedule 26 (packaging requirements: special provisions)[^f00035], in Part 2 (pharmacy exceptions), in paragraph 10A, after “pharmacist” at each place it occurs (four times), insert “or (where this may be delegated to them) a registered pharmacy technician”.
 
 (19)[^c-56a503014239b4c93e23ccbdf0a46c46] Pending the coming into force of article 7(3)—
 
@@ -572,37 +560,55 @@ An impact assessment has been produced for this instrument and is available from
 
 [^c-04cd252377a79d876529942b82dfe6d8]: Commencement: Art. 4 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
 
+[^c-6ab44f7631319ffe9a0fbf47c8342a5e]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2025/1249/article/4) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^f00003]: Footnote: [1968 c. 67](https://www.legislation.gov.uk/ukpga/1968/67).
 
 [^f00004]: Footnote: Amendments have been made to subsections (1), (3) and (4) by [S.S.I 2002/162](https://www.legislation.gov.uk/ssi/2002/162), [S.I 2006/2407](https://www.legislation.gov.uk/uksi/2006/2407), [2012/1916](https://www.legislation.gov.uk/uksi/2012/1916), [1971/1445](https://www.legislation.gov.uk/uksi/1971/1445) and [2022/849](https://www.legislation.gov.uk/uksi/2022/849).
 
 [^c-3525fbe2e6eab6e05653137d27fe19e6]: Commencement: Art. 5 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
 
+[^c-7a7eb4534504d3d536268a09eae06286]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2025/1249/article/5) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^f00005]: Footnote: [S.I. 2012/1916](https://www.legislation.gov.uk/uksi/2012/1916). Regulation 4 has been amended by [S.I. 2019/775](https://www.legislation.gov.uk/uksi/2019/775) and [2024/832](https://www.legislation.gov.uk/uksi/2024/832).
 
 [^c-49b378c27962e33588e8a3b661290aa4]: Commencement: Art. 6 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
 
+[^c-b56c0cff7de6678a10f0ab52f31a08b9]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2025/1249/article/6) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^f00006]: Footnote: [S.I. 2004/1031](https://www.legislation.gov.uk/uksi/2004/1031). There are no amendments to regulation 37.
 
-[^c-efdbc96a8580413eee1e05fb8f26ba39]: Commencement: Art. 7(1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(a)
+[^c-efdbc96a8580413eee1e05fb8f26ba39]: Commencement: [Art. 7(1)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/a)
 
-[^c-d32b44fc02917505673a9c0383400b42]: Commencement: Art. 7(2)(4)(5) in force at 7.1.2026, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(a)
+[^c-d32b44fc02917505673a9c0383400b42]: Commencement: [Art. 7(2)(4)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/2/4/5) in force at 7.1.2026, see [art. 1(2)(5)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/a)
 
-[^c-cc2c02e128688c19575448e5ab519d9f]: Commencement: Art. 8(1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(b)
+[^c-5f8477e436feb29641c080e12367f246]: Commencement: [Art. 7(1)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/1) in force at 10.12.2026 in so far as not already in force by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
-[^c-9b24dacfeab65bc904a86695565aec6a]: Commencement: Art. 8(2)(4) in force at 7.1.2026, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(b)
+[^c-c798a823d8e7d29a4af331df7da7dc64]: Commencement: [Art. 7(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/3) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
+[^c-cc2c02e128688c19575448e5ab519d9f]: Commencement: [Art. 8(1)](https://www.legislation.gov.uk/uksi/2025/1249/article/8/1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/b)
+
+[^c-9b24dacfeab65bc904a86695565aec6a]: Commencement: [Art. 8(2)(4)](https://www.legislation.gov.uk/uksi/2025/1249/article/8/2/4) in force at 7.1.2026, see [art. 1(2)(5)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/b)
+
+[^c-67289124673e0d3b1ecab3eabf4278e1]: Commencement: [Art. 8(1)](https://www.legislation.gov.uk/uksi/2025/1249/article/8/1) in force at 10.12.2026 in so far as not already in force by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00007]: Footnote: [S.I. 2010/231](https://www.legislation.gov.uk/uksi/2010/231). Relevant amendments have been made to article 48 by [S.I. 2022/849](https://www.legislation.gov.uk/uksi/2022/849) and [851](https://www.legislation.gov.uk/uksi/2022/851).
+
+[^c-65e9366d6abc2ea48b59909681efad23]: Commencement: [Art. 8(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/8/3) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00008]: Footnote: [S.I. 1976/1213 (N.I.22)](https://www.legislation.gov.uk/nisi/1976/1213). Schedule 3 was substituted by [S.R. 2012 No. 308](https://www.legislation.gov.uk/nisr/2012/308) and relevant amendments have been made to it by [S.I. 2022/849](https://www.legislation.gov.uk/uksi/2022/849) and [851](https://www.legislation.gov.uk/uksi/2022/851).
 
 [^c-46d8698841889fc0db5a5201cb5b95a4]: Commencement: Art. 9 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
+
+[^c-292fd7a7f2ef70def4c008b2e337d26d]: Commencement: [Art. 9](https://www.legislation.gov.uk/uksi/2025/1249/article/9) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00009]: Footnote: [S.I. 1973/798](https://www.legislation.gov.uk/uksi/1973/798).
 
 [^f00010]: Footnote: Regulation 2 has been amended by [S.I. 2007/2154](https://www.legislation.gov.uk/uksi/2007/2154) and [2011/2581](https://www.legislation.gov.uk/uksi/2011/2581).
 
 [^c-f47a12a17283fefde28811aea0a8f2ba]: Commencement: Art. 10 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
+
+[^c-7d547c4047f986701654337b03cd9ea5]: Commencement: [Art. 10](https://www.legislation.gov.uk/uksi/2025/1249/article/10) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00011]: Footnote: [S.I. 2001/3998](https://www.legislation.gov.uk/uksi/2001/3998).
 
@@ -626,13 +632,19 @@ An impact assessment has been produced for this instrument and is available from
 
 [^c-5e2bed03ac9e90e6a0caeec7c0ff53ae]: Commencement: Art. 11 not in force at made date, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3)
 
+[^c-6e6bb4e2b4370fc2752af395a419e4de]: Commencement: [Art. 11](https://www.legislation.gov.uk/uksi/2025/1249/article/11) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^f00021]: Footnote: Relevant amendments have been made to regulation 2(1) by [S.I. 2010/231](https://www.legislation.gov.uk/uksi/2010/231) and [1621](https://www.legislation.gov.uk/uksi/2010/1621), [2012/1916](https://www.legislation.gov.uk/uksi/2012/1916), [2019/593](https://www.legislation.gov.uk/uksi/2019/593) as amended by [2019/744](https://www.legislation.gov.uk/uksi/2012/744) and [2020/1394](https://www.legislation.gov.uk/uksi/2020/1394).
 
-[^c-326681453071ab10b7242fc6f2aa6bfc]: Commencement: Art. 12(1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(c)
+[^c-326681453071ab10b7242fc6f2aa6bfc]: Commencement: Art. 12(1) in force at 7.1.2026 for specified purposes, see [art. 1(2)(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/c)
 
-[^c-56a503014239b4c93e23ccbdf0a46c46]: Commencement: Art. 12(2)(4)(5)(7)-(10)(12)-(14)(16)(b)(19) in force at 7.1.2026, see [art. 1(2)(5)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5)(c)(d)
+[^c-56a503014239b4c93e23ccbdf0a46c46]: Commencement: Art. 12(3)(4)(5)(7)-(10)(12)-(14)(16)(b)(19) in force at 7.1.2026, see [art. 1(2)(5)(c)(d)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2/5/c/d)
+
+[^c-cd30741d2681129939ea1e81179b7ae4]: Commencement: Art. 12(1) in force at 10.12.2026 in so far as not already in force by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00022]: Footnote: [S.I. 2012/1916](https://www.legislation.gov.uk/uksi/2012/1916).
+
+[^c-e02bacb9f0cdf6ec431070a5008bbb75]: Commencement: Art. 12(2)(6)(11)(15)(16)(a)(17)(18) in force at 10.12.2026 by [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^f00023]: Footnote: Relevant amendments have been made to regulation 8(1) by [S.I. 2013/1855](https://www.legislation.gov.uk/uksi/2013/1855), [2019/593](https://www.legislation.gov.uk/uksi/2019/593) (as amended by [2020/1394](https://www.legislation.gov.uk/uksi/2020/1394)), [2019/775](https://www.legislation.gov.uk/uksi/2019/775) and [2024/832](https://www.legislation.gov.uk/uksi/2024/832).
 

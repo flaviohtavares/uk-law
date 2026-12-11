@@ -12,7 +12,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-120 in force.
+121 in force.
 
 **2026**
 
@@ -24,6 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Climate Change Act 2008 (International Aviation and International Shipping) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/727-the-climate-change-act-2008-international-aviation-and-international-shipping-re.md) *(as originally made)*
 - [The Greenhouse Gas Emissions Trading Scheme (Amendment) (Extension to Maritime Activities) Order 2026](../uk-parliament/regulations/2026/0000-0499/392-the-greenhouse-gas-emissions-trading-scheme-amendment-extension-to-maritime-acti/README.md) *(as originally made)*
 - [The Greenhouse Gas Emissions Trading Scheme (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/278-the-greenhouse-gas-emissions-trading-scheme-amendment-order-2026.md) *(as originally made)*
+- [The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/216-the-greenhouse-gas-emissions-trading-scheme-amendment-regulations-northern-irela.md) *(as originally made)*
 - [The Greenhouse Gas Emissions Trading Scheme (Lime Benchmark) (England) Order 2026](../uk-parliament/regulations/2026/0500-0999/566-the-greenhouse-gas-emissions-trading-scheme-lime-benchmark-england-order-2026.md) *(as originally made)*
 - [The Greenhouse Gas Emissions Trading Scheme Auctioning (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/214-the-greenhouse-gas-emissions-trading-scheme-auctioning-amendment-regulations-202.md) *(as originally made)*
 - [The Response to the Committee on Climate Change Report (Extension of Period) Order 2026](../uk-parliament/regulations/2026/0500-0999/998-the-response-to-the-committee-on-climate-change-report-extension-of-period-order.md) *(as originally made)*

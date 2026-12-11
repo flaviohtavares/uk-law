@@ -3,15 +3,15 @@ title: The Imperial College Healthcare National Health Service Trust (Establishm
 id: uksi/2007/2755
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-09-18'
-text_date: '2007-10-01'
+text_date: '2023-11-06'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2755
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2755/pdfs/uksi_20072755_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2755/data.pdf
-pending_changes: 7
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Imperial College Healthcare National Health Service Trust (Establishment) and the Hammersmith Hospitals National Health Service Trust and the St Mary’s National Health Service Trust (Dissolution) Order 2007
 
-> **Warning: changes not yet applied to this text (7).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2755
+> Text as at 2023-11-06.
 >
 > Extent: England, Wales.
 
@@ -50,7 +50,14 @@ The Secretary of State for Health makes this Order on the application of the Ham
 (2) In this Order—
 
 - “the Act” means the National Health Service Act 2006;
-- “community health services” means any services which the Secretary of State may provide under section 3(1)(d) or (e) of, or paragraph 2 or 3 of Schedule 1 to, the Act and any service which he has a duty to provide under paragraph 1 or 8 of that Schedule;
+- “community health services” means any services—[^c-08643daf00d70c4affabbfb87633026e]
+  - (a) whose provision must be arranged by an integrated care board[^c-20b81d5e00032e02a761e7cdb1f73fc0] under section 3(1)(g) or (i)[^c-e86680a2d117de8608430a9c5412bbc7] of the Act;
+  - (b) which are of a kind mentioned in section 3(1)(g) or (i)[^c-231c144192a27d8c4eac248b56477f79] of the Act, but—
+    - (i) whose provision must be arranged by NHS England[^c-5c83a50f6afb79766fbb688d282765b1] under regulations made under section 3B of the Act; or
+    - (ii) which may be provided by the Secretary of State or a local authority under section 2B of the Act;
+  - (c) which a local authority must provide under paragraph 1 of Schedule 1 to the Act;
+  - (d) which a local authority may provide under paragraph 2 or 7A of Schedule 1 to the Act; or
+  - (e) which the Secretary of State must provide under paragraph 8 of Schedule 1 to the Act;
 - “dissolution date” means the 1st October 2007;
 - “operational date” has the meaning assigned to it in paragraph 5(5) of Schedule 4 to the Act; and
 - “the trust” means the Imperial College Healthcare National Health Service Trust established by article 2.
@@ -59,11 +66,9 @@ The Secretary of State for Health makes this Order on the application of the Ham
 
 There is established a National Health Service trust which shall be called the Imperial College Healthcare National Health Service Trust.
 
-## 3. Nature and functions of the trust[^c-4b64b0d2234cc1d93512a8995dcd82f0]
+## 3. Functions of the trust[^c-9ab2838e837e8708def23c5d193f6d4b]
 
-(1) The trust is established for the purposes specified in section 25(1) of the Act.
-
-(2) The trust’s functions shall be to provide goods and services, namely hospital accommodation and services, and community health services, for the purposes of the health service.
+The trust’s functions shall be to provide goods and services for the purposes of the health service.
 
 ## 4. Directors of the trust[^c-55376c86bd6da7ed598c919fe2020424]
 
@@ -112,9 +117,19 @@ The Order also dissolves the Hammersmith Hospitals National Health Service Trust
 
 [^c-e67a298da0e9b49e41c8a6df0b0c32c1]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/1)
 
+[^c-08643daf00d70c4affabbfb87633026e]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/2) substituted (1.4.2013) by [The National Health Service Trusts (Establishment) Amendment Order 2013 (S.I. 2013/593)](https://www.legislation.gov.uk/uksi/2013/593), [arts. 1](https://www.legislation.gov.uk/uksi/2013/593/article/1), [2(1)](https://www.legislation.gov.uk/uksi/2013/593/article/2/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2013/593/schedule/1)
+
+[^c-20b81d5e00032e02a761e7cdb1f73fc0]: Textual amendment: Words in [Order](https://www.legislation.gov.uk/uksi/2007/2755) substituted (1.7.2022) by [The Health and Care Act 2022 (Consequential and Related Amendments and Transitional Provisions) Regulations 2022 (S.I. 2022/634)](https://www.legislation.gov.uk/uksi/2022/634), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2022/634/regulation/1/2), [Sch. para. 1(1)](https://www.legislation.gov.uk/uksi/2022/634/schedule/paragraph/1/1)[(3)](https://www.legislation.gov.uk/uksi/2022/634/schedule/paragraph/1/3) (with [Sch. para. 1(2)](https://www.legislation.gov.uk/uksi/2022/634/schedule/paragraph/1/2))
+
+[^c-e86680a2d117de8608430a9c5412bbc7]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/2) substituted (1.7.2022) by [The Health and Care Act 2022 (Consequential and Related Amendments and Transitional Provisions) Regulations 2022 (S.I. 2022/634)](https://www.legislation.gov.uk/uksi/2022/634), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2022/634/regulation/1/2), [185(2)(a)](https://www.legislation.gov.uk/uksi/2022/634/regulation/185/2/a)
+
+[^c-231c144192a27d8c4eac248b56477f79]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/2) substituted (1.7.2022) by [The Health and Care Act 2022 (Consequential and Related Amendments and Transitional Provisions) Regulations 2022 (S.I. 2022/634)](https://www.legislation.gov.uk/uksi/2022/634), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2022/634/regulation/1/2), [185(2)(b)](https://www.legislation.gov.uk/uksi/2022/634/regulation/185/2/b)
+
+[^c-5c83a50f6afb79766fbb688d282765b1]: Textual amendment: Words in Order substituted (6.11.2023) by [The Health and Care Act 2022 (Further Consequential Amendments) (No. 2) Regulations 2023 (S.I. 2023/1071)](https://www.legislation.gov.uk/uksi/2023/1071), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2023/1071/regulation/1/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/2023/1071/schedule/paragraph/1)
+
 [^c-727ad6c5dfc2ef625072f9e941092770]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/1)
 
-[^c-4b64b0d2234cc1d93512a8995dcd82f0]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/1)
+[^c-9ab2838e837e8708def23c5d193f6d4b]: Textual amendment: Art. 3 substituted (1.4.2012) by [The Imperial College Healthcare National Health Service Trust (Establishment) and the Hammersmith Hospitals National Health Service Trust and the St Mary’s National Health Service Trust (Dissolution) (Amendment) Order 2012 (S.I. 2012/755)](https://www.legislation.gov.uk/uksi/2012/755), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/755/article/1/1), [2](https://www.legislation.gov.uk/uksi/2012/755/article/2)
 
 [^c-55376c86bd6da7ed598c919fe2020424]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2755/article/1/1)
 

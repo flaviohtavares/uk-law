@@ -2,8 +2,8 @@
 title: The Falkland Islands Constitution Order 2008, section 6
 act: The Falkland Islands Constitution Order 2008
 section: '6'
-status: not-yet-in-force
-text_date: '2008-11-05'
+status: revised
+text_date: '2020-08-22'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/2846/section/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # The Falkland Islands Constitution Order 2008, section 6
 
-> This provision is not yet in force.
+> Text as at 2020-08-22.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 ## 6. Existing offices and officers[^c-0696acc5c4408849600f0b8e7d10cbac]
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 (1) Any office established by or under the former Constitution and existing immediately before the appointed day shall on and after that day, so far as consistent with the Constitution, continue as if it had been established by or under the Constitution.
 
@@ -32,4 +30,4 @@ summary: ''
 
 ## Annotations
 
-[^c-0696acc5c4408849600f0b8e7d10cbac]: Commencement: Art. 6 in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)
+[^c-0696acc5c4408849600f0b8e7d10cbac]: Commencement: [Art. 6](https://www.legislation.gov.uk/uksi/2008/2846/article/6) in force at 1.1.2009, see [art. 1(3)](https://www.legislation.gov.uk/uksi/2008/2846/article/1/3)

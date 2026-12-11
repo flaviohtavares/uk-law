@@ -4,7 +4,7 @@ Laws in force under the legislation.gov.uk subject heading **BUSINESS NAMES**. R
 
 ## Regulations
 
-13 in force.
+12 in force.
 
 **2015**
 
@@ -24,7 +24,6 @@ Laws in force under the legislation.gov.uk subject heading **BUSINESS NAMES**. R
 **2007**
 
 - [The Company and Business Names (Amendment No. 2) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/462-the-company-and-business-names-amendment-no-2-regulations-northern-ireland-2007.md) *(as originally made)*
-- [The Company and Business Names (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3152-the-company-and-business-names-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Company and Business Names (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1947-the-company-and-business-names-amendment-regulations-2007.md) *(as originally made)*
 
 **2004**

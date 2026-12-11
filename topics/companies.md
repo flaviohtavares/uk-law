@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **COMPANIES**. Repeal
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Companies Act 2006](../uk-parliament/acts/public/2006/46-companies-act-2006/README.md) *(changes pending)* — 137 regulations on this topic made under it
-- [Companies Act 1985](../uk-parliament/acts/public/1985/6-companies-act-1985/README.md) *(changes pending)* — 112 regulations on this topic made under it
+- [Companies Act 1985](../uk-parliament/acts/public/1985/6-companies-act-1985/README.md) *(changes pending)* — 111 regulations on this topic made under it
 - [Companies Act 1989](../uk-parliament/acts/public/1989/40-companies-act-1989/README.md) *(changes pending)* — 37 regulations on this topic made under it
 - [Limited Liability Partnerships Act 2000](../uk-parliament/acts/public/2000/12-limited-liability-partnerships-act-2000.md) — 22 regulations on this topic made under it
 - [Economic Crime (Transparency and Enforcement) Act 2022](../uk-parliament/acts/public/2022/10-economic-crime-transparency-and-enforcement-act-2022/README.md) — 14 regulations on this topic made under it
@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-478 in force.
+477 in force.
 
 **2026**
 
@@ -303,7 +303,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Companies Act 2006 (Commencement No. 4 and Commencement No. 3 (Amendment)) Order 2007](../uk-parliament/regulations/2007/2500-2999/2607-the-companies-act-2006-commencement-no-4-and-commencement-no-3-amendment-order-2.md) *(as originally made)*
 - [The Companies Act 2006 (Commencement No. 5, Transitional Provisions and Savings) Order 2007](../uk-parliament/regulations/2007/3000-3499/3495-the-companies-act-2006-commencement-no-5-transitional-provisions-and-savings-ord.md)
 - [The Company and Business Names (Amendment No. 2) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/462-the-company-and-business-names-amendment-no-2-regulations-northern-ireland-2007.md) *(as originally made)*
-- [The Company and Business Names (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3152-the-company-and-business-names-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Company and Business Names (Amendment) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/344-the-company-and-business-names-amendment-regulations-northern-ireland-2007.md) *(as originally made)*
 - [The Company and Business Names (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1500-1999/1947-the-company-and-business-names-amendment-regulations-2007.md) *(as originally made)*
 - [The Independent Supervisor Appointment Order 2007](../uk-parliament/regulations/2007/3500-3999/3534-the-independent-supervisor-appointment-order-2007.md) *(as originally made)*

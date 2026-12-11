@@ -352,11 +352,11 @@ A draft of these Regulations has been laid before Parliament in accordance with 
   > - (e) a prisoner in Great Britain who is being detained in hospital under section 37 of the Mental Health Act 1983 (powers of courts to order hospital admission or guardianship) or section 57A of the Criminal Procedure (Scotland) Act 1995 (compulsion order) following their conviction of a serious offence.
 
   ;
-- (e) after paragraph (4) insert—
+- (e) after paragraph (3) insert—
 
-  > (5) In this regulation, “serious offence” means any of the offences referred to in paragraphs (6) to (8).
+  > (4) In this regulation, “serious offence” means any of the offences referred to in paragraphs (5) to (7).
   >
-  > (6) The offences referred to in this paragraph are any of the following offences under the law of England and Wales—
+  > (5) The offences referred to in this paragraph are any of the following offences under the law of England and Wales—
   >
   > - (a) manslaughter;
   > - (b) an offence under section 18 of the Offences Against the Person Act 1861 (wounding with intent to cause grievous bodily harm);
@@ -382,7 +382,7 @@ A draft of these Regulations has been laid before Parliament in accordance with 
   >   - (x) section 25 (sexual activity with a child family member), where the person guilty of the offence was aged 18 or over at the time of the offence;
   >   - (xi) section 26 (inciting a child family member to engage in sexual activity), where the person guilty of the offence was aged 18 or over at the time of the offence.
   >
-  > (7) The offences referred to in this paragraph are any of the following offences under the law of Scotland—
+  > (6) The offences referred to in this paragraph are any of the following offences under the law of Scotland—
   >
   > - (a) culpable homicide;
   > - (b) an offence committed by attempting or conspiring to commit the offence of murder;
@@ -401,7 +401,7 @@ A draft of these Regulations has been laid before Parliament in accordance with 
   >   - (xi) section 31 (causing an older child to participate in a sexual activity);
   > - (e) an offence against a law of Scotland that is no longer in force where, if committed on 6th April 2027, the conduct constituting the offence would have constituted an offence against one of the provisions of the Sexual Offences (Scotland) Act 2009 listed above.
   >
-  > (8) The offences referred to in this paragraph are an offence under the law of Northern Ireland corresponding to any of the offences listed in paragraph (6).
+  > (7) The offences referred to in this paragraph are an offence under the law of Northern Ireland corresponding to any of the offences listed in paragraph (5).
 
   .
 

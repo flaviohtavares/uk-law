@@ -3,7 +3,7 @@ title: The Representation of the People (Northern Ireland) Regulations 2008, sec
 act: The Representation of the People (Northern Ireland) Regulations 2008
 section: 27ZI
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/1741/section/27ZI
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Representation of the People (Northern Ireland) Regulations 2008, section 27ZI
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
 >
 > Extent: Northern Ireland.
 

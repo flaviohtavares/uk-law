@@ -3,7 +3,7 @@ title: The Fostering Panels (Establishment and Functions) (Wales) Regulations 20
 id: wsi/2018/1333
 type: WelshStatutoryInstrument
 category: secondary
-status: revised
+status: revised-with-pending-changes
 made_date: '2018-12-10'
 text_date: '2026-04-01'
 extent: W
@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/wsi/2018/1333
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2018/1333/pdfs/wsi_20181333_mi.pdf
 - http://www.legislation.gov.uk/wsi/2018/1333/data.pdf
-pending_changes: 0
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018
 
-> Text as at 2026-04-01.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2018/1333
 >
 > Extent: Wales.
 

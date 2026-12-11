@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised
 made_date: '2019-11-05'
-text_date: '2020-11-02'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2019/31
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Historical Institutional Abuse (Northern Ireland) Act 2019
 
-> Text as at 2020-11-02.
+> Text as at 2026-11-25.
 >
 > Extent: Northern Ireland.
 
@@ -754,7 +754,7 @@ Section 21
 
 **3.**[^c-15c7242f3cb133801629110b94977b62] (1) A person holds and vacates office as the Commissioner in accordance with the terms of that person's appointment; but that is subject to the following provisions of this paragraph.
 
-(2) An appointment as the Commissioner is for a term of five years.
+(2) An appointment as the Commissioner is to be for a period not exceeding[^c-db80f211723760911d4dd1763609c82a] five years.
 
 (3) A person who ceases to be the Commissioner on the expiry of that person's first term of office is eligible for re-appointment.
 
@@ -969,7 +969,9 @@ Section 21
 
 [^c-e73139b03d9ef3cdf1275b225a6caf83]: Commencement: [Sch. 2 para. 2](https://www.legislation.gov.uk/ukpga/2019/31/schedule/2/paragraph/2) in force at 2.11.2020 by [S.R. 2020/229](https://www.legislation.gov.uk/nisr/2020/229), [art. 2(b)](https://www.legislation.gov.uk/nisr/2020/229/article/2/b)
 
-[^c-15c7242f3cb133801629110b94977b62]: Commencement: [Sch. 2 para. 3](https://www.legislation.gov.uk/ukpga/2019/31/schedule/2/paragraph/3) in force at 2.11.2020 by [S.R. 2020/229](https://www.legislation.gov.uk/nisr/2020/229), [art. 2(b)](https://www.legislation.gov.uk/nisr/2020/229/article/2/b)
+[^c-15c7242f3cb133801629110b94977b62]: Commencement: Sch. 2 para. 3 in force at 2.11.2020 by [S.R. 2020/229](https://www.legislation.gov.uk/nisr/2020/229), [art. 2(b)](https://www.legislation.gov.uk/nisr/2020/229/article/2/b)
+
+[^c-db80f211723760911d4dd1763609c82a]: Textual amendment: Words in Sch. 2 para. 3(2) substituted (25.11.2026) by [Administrative and Financial Provisions Act (Northern Ireland) 2026 (c. 10)](https://www.legislation.gov.uk/nia/2026/10), [ss. 15(2)](https://www.legislation.gov.uk/nia/2026/10/section/15/2), [21(2)](https://www.legislation.gov.uk/nia/2026/10/section/21/2)[(3)](https://www.legislation.gov.uk/nia/2026/10/section/21/3); [S.R. 2026/203](https://www.legislation.gov.uk/nisr/2026/203), [art. 3(1)](https://www.legislation.gov.uk/nisr/2026/203/article/3/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2026/203/schedule/1)
 
 [^c-d9f15143d06b00da7e1847082aceb7d1]: Commencement: [Sch. 2 para. 4](https://www.legislation.gov.uk/ukpga/2019/31/schedule/2/paragraph/4) in force at 2.11.2020 by [S.R. 2020/229](https://www.legislation.gov.uk/nisr/2020/229), [art. 2(b)](https://www.legislation.gov.uk/nisr/2020/229/article/2/b)
 

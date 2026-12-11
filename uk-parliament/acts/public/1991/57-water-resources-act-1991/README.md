@@ -83,7 +83,7 @@ An Act to consolidate enactments relating to the National Rivers Authority and t
 
 *Extent: E+W*
 
-- [Section 19 — General management of resources by the Agency.](part-ii/section-19.md)
+- [Section 19 — General management of resources by the Authority.](part-ii/section-19.md)
 - [Section 20 — Water resources management schemes.](part-ii/section-20.md)
 - [Section 20A — Water resources management schemes: other abstractors](part-ii/section-20a.md)
 - [Section 20B — Water resources management schemes: referral to Secretary of State](part-ii/section-20b.md)

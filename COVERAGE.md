@@ -1,6 +1,6 @@
 # Coverage
 
-What this repository holds, built on 2026-12-09 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
+What this repository holds, built on 2026-12-10 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
 
 ## Laws with text
 
@@ -24,17 +24,17 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `ukppa` | uk-parliament/acts/private | 0 | 0 | 0 | 0 | 869 |
 | `ukcm` | uk-parliament/church-measures | 101 | 28 | 0 | 28 | 87 |
 | `ukci` | uk-parliament/church-instruments | 0 | 0 | 60 | 0 | 0 |
-| `uksi` | uk-parliament/regulations | 5364 | 949 | 50116 | 4311 | 48826 |
+| `uksi` | uk-parliament/regulations | 5380 | 941 | 50118 | 4314 | 48826 |
 | `uksro` | uk-parliament/regulations | 0 | 0 | 0 | 0 | 307 |
 | `ukmo` | uk-parliament/regulations | 0 | 0 | 1 | 0 | 124 |
 | `asp` | scotland/acts | 275 | 109 | 0 | 18 | 0 |
-| `ssi` | scotland/regulations | 1001 | 157 | 6451 | 1156 | 2754 |
+| `ssi` | scotland/regulations | 1004 | 155 | 6452 | 1156 | 2754 |
 | `anaw` | wales/acts | 26 | 16 | 0 | 2 | 0 |
 | `asc` | wales/acts | 18 | 15 | 0 | 1 | 0 |
 | `mwa` | wales/measures | 13 | 6 | 0 | 3 | 0 |
-| `wsi` | wales/regulations | 725 | 99 | 3044 | 818 | 2106 |
+| `wsi` | wales/regulations | 724 | 97 | 3039 | 826 | 2106 |
 | `nia` | northern-ireland/acts | 166 | 37 | 11 | 26 | 0 |
-| `nisr` | northern-ireland/regulations | 1926 | 371 | 4992 | 2104 | 9184 |
+| `nisr` | northern-ireland/regulations | 1926 | 366 | 4996 | 2109 | 9184 |
 | `nisro` | northern-ireland/regulations | 0 | 0 | 1 | 0 | 8791 |
 | `nisi` | northern-ireland/orders-in-council | 297 | 159 | 61 | 41 | 133 |
 | `aep` | historic/england | 66 | 0 | 586 | 13 | 28 |
@@ -49,7 +49,7 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `eudr` | eu-origin/directives | 1185 | 137 | 0 | 713 | 2133 |
 | `eut` | eu-origin/treaties | 5 | 0 | 0 | 0 | 0 |
 | `ukmd` | (catalogue only) | 0 | 0 | 0 | 0 | 1 |
-| **total** |  | **42007** | **5116** | **65591** | **17819** | **228893** |
+| **total** |  | **42025** | **5099** | **65593** | **17835** | **228893** |
 
 ## Known conversion gaps
 

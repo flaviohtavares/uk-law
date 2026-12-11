@@ -23,8 +23,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Civil and Family Justice (EU Exit) (Scotland) (Amendment etc.) Regulations 2020](../scotland/regulations/2020/0000-0499/441-the-civil-and-family-justice-eu-exit-scotland-amendment-etc-regulations-2020.md) *(as originally made)*
 - [The Civil, Criminal and Family Justice (Amendment) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1493-the-civil-criminal-and-family-justice-amendment-eu-exit-regulations-2020.md) *(as originally made)*
-- [The Reciprocal Enforcement of Foreign Judgments (Norway) (Amendment) (England and Wales and Northern Ireland) Order 2020](../uk-parliament/regulations/2020/1000-1499/1338-the-reciprocal-enforcement-of-foreign-judgments-norway-amendment-england-and-wal.md) *(as originally made)*
-- [The Reciprocal Enforcement of Foreign Judgments (Norway) Amendment (Scotland) Order 2020](../scotland/regulations/2020/0000-0499/371-the-reciprocal-enforcement-of-foreign-judgments-norway-amendment-scotland-order.md) *(as originally made)*
+- [The Reciprocal Enforcement of Foreign Judgments (Norway) (Amendment) (England and Wales and Northern Ireland) Order 2020](../uk-parliament/regulations/2020/1000-1499/1338-the-reciprocal-enforcement-of-foreign-judgments-norway-amendment-england-and-wal.md)
+- [The Reciprocal Enforcement of Foreign Judgments (Norway) Amendment (Scotland) Order 2020](../scotland/regulations/2020/0000-0499/371-the-reciprocal-enforcement-of-foreign-judgments-norway-amendment-scotland-order.md)
 
 **2019**
 

@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/Vict/20-21/81
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/Vict/20-21/81/pdfs/ukpga_18570081_en.pdf
 - http://www.legislation.gov.uk/ukpga/Vict/20-21/81/data.pdf
-pending_changes: 1
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Burial Act 1857
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-05-15. See https://www.legislation.gov.uk/changes/affected/ukpga/Vict/20-21/81
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-05-15. See https://www.legislation.gov.uk/changes/affected/ukpga/Vict/20-21/81
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -44,7 +44,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2024**
 
-- [The Civil Procedure (Amendment No. 2) Rules 2024](../uk-parliament/regulations/2024/0500-0999/595-the-civil-procedure-amendment-no-2-rules-2024.md) *(as originally made)*
+- [The Civil Procedure (Amendment No. 2) Rules 2024](../uk-parliament/regulations/2024/0500-0999/595-the-civil-procedure-amendment-no-2-rules-2024.md)
 - [The Civil Procedure (Amendment No. 3) Rules 2024](../uk-parliament/regulations/2024/0500-0999/839-the-civil-procedure-amendment-no-3-rules-2024.md) *(as originally made)*
 - [The Civil Procedure (Amendment) Rules 2024](../uk-parliament/regulations/2024/0000-0499/106-the-civil-procedure-amendment-rules-2024.md) *(as originally made)*
 - [The Civil and Family Proceedings Fees (Amendment) Order 2024](../uk-parliament/regulations/2024/0500-0999/538-the-civil-and-family-proceedings-fees-amendment-order-2024.md) *(as originally made)*

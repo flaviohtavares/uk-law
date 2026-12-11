@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2008-06-30'
-text_date: '2026-02-05'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/1741
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Representation of the People (Northern Ireland) Regulations 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
 >
 > Extent: Northern Ireland.
 

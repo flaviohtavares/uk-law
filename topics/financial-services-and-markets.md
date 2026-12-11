@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **FINANCIAL SERVICES 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Financial Services and Markets Act 2000](../uk-parliament/acts/public/2000/8-financial-services-and-markets-act-2000/README.md) *(changes pending)* — 292 regulations on this topic made under it
-- [Financial Services and Markets Act 2023](../uk-parliament/acts/public/2023/29-financial-services-and-markets-act-2023/README.md) *(changes pending)* — 52 regulations on this topic made under it
+- [Financial Services and Markets Act 2023](../uk-parliament/acts/public/2023/29-financial-services-and-markets-act-2023/README.md) *(changes pending)* — 53 regulations on this topic made under it
 - [Financial Services Act 2012](../uk-parliament/acts/public/2012/21-financial-services-act-2012/README.md) *(changes pending)* — 29 regulations on this topic made under it
 - [Financial Services (Banking Reform) Act 2013](../uk-parliament/acts/public/2013/33-financial-services-banking-reform-act-2013/README.md) — 22 regulations on this topic made under it
 - [Banking Act 2009](../uk-parliament/acts/public/2009/1-banking-act-2009/README.md) *(changes pending)* — 11 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-460 in force.
+461 in force.
 
 **2026**
 
@@ -34,6 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Financial Services and Markets Act 2023 (Commencement No. 14) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/587-the-financial-services-and-markets-act-2023-commencement-no-14-regulations-2026.md) *(as originally made)*
 - [The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/682-the-financial-services-and-markets-act-2023-commencement-no-15-and-saving-and-tr.md) *(changes pending)*
 - [The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1266-the-financial-services-and-markets-act-2023-commencement-no-16-regulations-2026.md) *(as originally made)*
+- [The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1302-the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment.md) *(as originally made)*
 - [The Over the Counter Derivatives (Intragroup Transactions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1117-the-over-the-counter-derivatives-intragroup-transactions-regulations-2026.md) *(as originally made)*
 - [The Overseas Prudential Requirements Regime (Credit Institutions and Investment Firms) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1116-the-overseas-prudential-requirements-regime-credit-institutions-and-investment-f.md) *(as originally made)*
 - [The Payment and Electronic Money Institution Insolvency (Northern Ireland) Rules 2026](../northern-ireland/regulations/2026/0000-0499/11-the-payment-and-electronic-money-institution-insolvency-northern-ireland-rules-2/README.md)

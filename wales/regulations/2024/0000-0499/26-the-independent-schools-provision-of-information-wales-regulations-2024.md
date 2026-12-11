@@ -3,15 +3,15 @@ title: The Independent Schools (Provision of Information) (Wales) Regulations 20
 id: wsi/2024/26
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2024-01-11'
-text_date: null
-extent: null
+text_date: '2024-01-11'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2024/26
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2024/26/pdfs/wsi_20240026_mi.pdf
-- http://www.legislation.gov.uk/wsi/2024/26/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/wsi/2024/26/data.pdf
+pending_changes: 45
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # The Independent Schools (Provision of Information) (Wales) Regulations 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (45).** Text as at 2024-01-11. See https://www.legislation.gov.uk/changes/affected/wsi/2024/26
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2024 No. 26 (W. 9)
 
@@ -43,13 +49,13 @@ The Welsh Ministers, in exercise of the powers conferred on the National Assembl
 
 ## PART 1 — GENERAL
 
-### 1. Title, coming into force and application
+### 1. Title, coming into force and application[^c-673babd1073e844fe667c5bfd0f68cf2]
 
 (1) The title of these Regulations is the Independent Schools (Provision of Information) (Wales) Regulations 2024, and they come into force on 14 February 2024.
 
 (2) These Regulations apply in relation to Wales.
 
-### 2. Interpretation
+### 2. Interpretation[^c-dd40f8313806f47b615d818d474ec512]
 
 (1) In these Regulations—
 
@@ -89,7 +95,7 @@ The Welsh Ministers, in exercise of the powers conferred on the National Assembl
 - (a) regulated activity within the meaning of Part 1 of Schedule 4 to the 2006 Act, or
 - (b) regulated activity relating to children within the meaning of Part 1 of Schedule 4 to the 2006 Act as it had effect immediately before the coming into force of section 64 of the Protection of Freedoms Act 2012.
 
-### 3. Application for registration of an independent school
+### 3. Application for registration of an independent school[^c-7c2357e96823ed4ed12385c6da7b00f7]
 
 Every application must—
 
@@ -98,7 +104,7 @@ Every application must—
 - (c) contain the information specified in Part 2 of the Schedule, and
 - (d) contain a certificate signed by the proprietor or by a person authorised by the proprietor to give the certificate on the proprietor’s behalf that, to the best of their knowledge and belief, the statements made in the application are accurate.
 
-### 4. Initial return
+### 4. Initial return[^c-c58d9265354d9ff45de91d1424c1f5c6]
 
 (1) If requested to do so by the registration authority, the proprietor of a registered independent school must provide the registration authority with an initial return for the independent school.
 
@@ -119,7 +125,7 @@ Every application must—
 - (a) five or more pupils are admitted to the school, if the school is an independent school by virtue of section 463(1)(a) of the 1996 Act, or
 - (b) one pupil is admitted to the school, if the school is an independent school by virtue of section 463(1)(b) of that Act.
 
-### 5. Annual return
+### 5. Annual return[^c-e1ce1c7a0c3f1107e190836debeb46ff]
 
 (1) In every school year the proprietor of a registered independent school must deliver to the registration authority an annual return for that independent school within 30 days of being requested to do so by the registration authority.
 
@@ -130,30 +136,30 @@ Every application must—
 - (c) contain the information specified in Part 4 of the Schedule, and
 - (d) contain a certificate signed by the proprietor or by a person authorised by the proprietor to give the certificate on the proprietor’s behalf that, to the best of their knowledge and belief, the statements made in the annual return are accurate.
 
-### 6. Removal of an independent school from the register
+### 6. Removal of an independent school from the register[^c-7c3de5143bc06449f372db3b6637e90d]
 
 If the registration authority is satisfied that the proprietor of an independent school has failed to comply with any requirement specified in regulation 4 or 5, it may remove the independent school from the register.
 
-### 7. Offence
+### 7. Offence[^c-1d64d64538721a92f44496872a64a155]
 
 If the proprietor of an independent school fails to comply with any requirement specified in regulation 4 or 5 they are guilty of an offence and liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
-### 8. Revocations
+### 8. Revocations[^c-c6632e99d6b0768c94b7a402fb51979e]
 
 The Independent Schools (Provision of Information) (Wales) Regulations 2003 are revoked.
 
-**9.** The Independent Schools (Miscellaneous Amendments) (Wales) Regulations 2007[^f00018] are revoked.
+**9.**[^c-9224fdbf5665757d7436646a23416e70] The Independent Schools (Miscellaneous Amendments) (Wales) Regulations 2007[^f00018] are revoked.
 
-**10.** The Independent Schools (Provision of Information) (Wales) (Amendment) Regulations 2021[^f00019] are revoked.
+**10.**[^c-50db2d13f9b39263226c6dd72a8d6eb3] The Independent Schools (Provision of Information) (Wales) (Amendment) Regulations 2021[^f00019] are revoked.
 
-### 11. Consequential Amendments
+### 11. Consequential Amendments[^c-c078dbd1e27231eca20a8d02e49268fb]
 
 The Education (Miscellaneous Amendments relating to Safeguarding Children) (Wales) Regulations 2009[^f00020] are amended as follows—
 
 - (a) omit regulation 4;
 - (b) omit regulation 5.
 
-### 12. Transitional Provision
+### 12. Transitional Provision[^c-712435984bea8c7f73eba2071ca88919]
 
 Where before the coming into force of these Regulations—
 
@@ -174,7 +180,7 @@ Regulations 3, 4 and 5
 
 ### PART 1 — INTRODUCTION
 
-**1.** In this Schedule—
+**1.**[^c-1a84b0d2accff7f9c3eb62ad8329ed0a] In this Schedule—
 
 - “**boarding accommodation**” (“***llety byrddio***”) means overnight accommodation arranged or provided by an independent school at the school premises or elsewhere, but excluding accommodation for pupils being accommodated away from the school premises during a school trip;
 - “**charity**” (“***elusen***”) has the meaning given in section 1(1) of the Charities Act 2011[^f00021];
@@ -186,7 +192,7 @@ Regulations 3, 4 and 5
 
 ### PART 2 — INFORMATION REQUIRED IN AN APPLICATION
 
-**2.** Where the proprietor is an individual—
+**2.**[^c-2e93086919e6f793755c58d82cdc6b67] Where the proprietor is an individual—
 
 - (a) the individual’s full name and any previous names by which they have been known;
 - (b) the individual’s usual residential address, telephone number, email address, date of birth and National Insurance number;
@@ -200,7 +206,7 @@ Regulations 3, 4 and 5
   - (ii) each of whom is able to provide a reference as to the individual’s competence to act as proprietor of an independent school, and
   - (iii) where possible, one of whom is the individual’s most recent employer.
 
-**3.** Where the proprietor is a body corporate—
+**3.**[^c-4711121ce38d1387163b624b1872306e] Where the proprietor is a body corporate—
 
 - (a) its name;
 - (b) the address of its registered office;
@@ -218,28 +224,28 @@ Regulations 3, 4 and 5
   - (vii) the company number of any other subsidiary of the holding company;
   - (viii) if the subsidiary is a charity, the charity number of any subsidiary of the holding company.
 
-**4.** Where the proprietor is a partnership—
+**4.**[^c-b266de0e06ece90beeef0900f0ee45b7] Where the proprietor is a partnership—
 
 - (a) the name of the partnership;
 - (b) the address of the principal office of the partnership;
 - (c) the email address and telephone number of the partnership.
 
-**5.** Where the proprietor is an unincorporated body—
+**5.**[^c-f7cdce673a151e93158839102e66f7b4] Where the proprietor is an unincorporated body—
 
 - (a) its name;
 - (b) the address of its principal office;
 - (c) its email address and telephone number.
 
-**6.** In all cases where the proprietor is an organisation—
+**6.**[^c-55799c20015ea95f31a6ee98e4c8bfb2] In all cases where the proprietor is an organisation—
 
 - (a) details about its governance arrangements, including details of any delegations of responsibilities of the organisation;
 - (b) for each member of the organisation, including the chair, the details required under paragraph 2 except where the proprietor is a company limited by shares (within the meaning of the Companies Act 2006[^f00022]), a person is not to be treated as a member of the organisation unless they hold at least 5% of the company’s share capital.
 
-**7.** The name and address of the independent school, its email address and telephone number.
+**7.**[^c-d049e1be77aca2800c900b4a792af68f] The name and address of the independent school, its email address and telephone number.
 
-**8.** Where the independent school has a governing body, the full name, usual residential address, telephone number and email address of the Chairperson of that body.
+**8.**[^c-dd46fd018eb5f2338afd3917365d4e63] Where the independent school has a governing body, the full name, usual residential address, telephone number and email address of the Chairperson of that body.
 
-**9.** (1) The proposed age range of pupils.
+**9.**[^c-a2fa23216511c6f4a1472a32ef41475a] (1) The proposed age range of pupils.
 
 (2) The proposed maximum number of pupils.
 
@@ -252,27 +258,27 @@ Regulations 3, 4 and 5
 - (a) additional learning provision made by the independent school for pupils with additional learning needs (if any), and
 - (b) special educational provision made by the independent school for pupils with special educational needs (if any).
 
-**10.** Whether the independent school will provide day care within the meaning of article 14 of the Child Minding and Day Care Exceptions (Wales) Order 2010[^f00023] for any child looked after in the school.
+**10.**[^c-1abb4a41ce302a708327d6661a3849bf] Whether the independent school will provide day care within the meaning of article 14 of the Child Minding and Day Care Exceptions (Wales) Order 2010[^f00023] for any child looked after in the school.
 
-**11.** A plan showing the layout of the premises and boarding accommodation.
+**11.**[^c-f9b7457d1d02c7b3ab9f919c21adf997] A plan showing the layout of the premises and boarding accommodation.
 
-**12.** Detailed curriculum plans, schemes of work and pupil assessment procedures.
+**12.**[^c-a7ab4ceb2f5afe21f6924012a9303097] Detailed curriculum plans, schemes of work and pupil assessment procedures.
 
-**13.** Copies of the written policies required by paragraphs 2(1)(a), 6(b), 7(b), 8(a), 11(a), 12, 13 and 15 of the Schedule to the Independent School Standards (Wales) Regulations 2024[^f00024].
+**13.**[^c-22188bfdb0c219a819e3c3614a2faa9a] Copies of the written policies required by paragraphs 2(1)(a), 6(b), 7(b), 8(a), 11(a), 12, 13 and 15 of the Schedule to the Independent School Standards (Wales) Regulations 2024[^f00024].
 
-**14.** A copy of the complaints procedure required by paragraph 29 of the Schedule to the Independent School Standards (Wales) Regulations 2024.
+**14.**[^c-b0b57d279cc9e45d660ea45d4335413c] A copy of the complaints procedure required by paragraph 29 of the Schedule to the Independent School Standards (Wales) Regulations 2024.
 
-**15.** Whether the proprietor intends to provide any child with boarding accommodation at the independent school (or elsewhere pursuant to arrangements made by them) for more than 295 days in any year.
+**15.**[^c-5090441b8f0e2498b710559d8d745cd3] Whether the proprietor intends to provide any child with boarding accommodation at the independent school (or elsewhere pursuant to arrangements made by them) for more than 295 days in any year.
 
-**16.** The religious ethos of the independent school, if any.
+**16.**[^c-fe56421fb159beb2cebd0a67c6017350] The religious ethos of the independent school, if any.
 
-**17.** Whether the premises of the independent school, including boarding accommodation, are at two or more separate locations and, if so, the address of each such location.
+**17.**[^c-e08d95864f807f9f52f6866850f4fce7] Whether the premises of the independent school, including boarding accommodation, are at two or more separate locations and, if so, the address of each such location.
 
-**18.** A copy of the independent school’s risk assessment under regulation 3 of the Management of Health and Safety at Work Regulations 1999[^f00025] insofar as it relates to obligations under Part 2 of the Regulatory Reform (Fire Safety) Order 2005[^f00026].
+**18.**[^c-53431dfbafdb3fe1988e2c012b1aff95] A copy of the independent school’s risk assessment under regulation 3 of the Management of Health and Safety at Work Regulations 1999[^f00025] insofar as it relates to obligations under Part 2 of the Regulatory Reform (Fire Safety) Order 2005[^f00026].
 
 ### PART 3 — INFORMATION REQUIRED IN AN INITIAL RETURN
 
-**19.** (1) The number of pupils in each year group.
+**19.**[^c-9ae7a4ae02316a9fda0caf23ab2a82b3] (1) The number of pupils in each year group.
 
 (2) In the case of an independent school with boarding accommodation—
 
@@ -283,22 +289,22 @@ Regulations 3, 4 and 5
 
 (4) In the case of a co-educational independent school, all numbers required by this paragraph must be stated separately for male and for female pupils.
 
-**20.** (1) The number of pupils at the independent school in respect of whom—
+**20.**[^c-6a61c0c851d19f89ec2ae63d069bb3a3] (1) The number of pupils at the independent school in respect of whom—
 
 - (a) a local authority maintains an individual development plan;
 - (b) a local authority maintains a statement of special educational needs under section 324 of the 1996 Act.
 
 (2) The number of pupils at the independent school who do not fall within sub-paragraph (1), but who have been identified as having additional learning needs or special educational needs.
 
-**21.** The number of pupils at the independent school who are looked after by a local authority.
+**21.**[^c-284ed780ae77fab4f741d761ca5ad862] The number of pupils at the independent school who are looked after by a local authority.
 
-**22.** The following information relating to teachers employed at the independent school (with numbers given separately for male and for female teachers)—
+**22.**[^c-3cbc212eea5373d08036c64c52296496] The following information relating to teachers employed at the independent school (with numbers given separately for male and for female teachers)—
 
 - (a) the number of full-time teachers,
 - (b) the number of part-time teachers, and
 - (c) the aggregate number of hours a week normally worked by part-time teachers in term time.
 
-**23.** The following information relating to every person employed at the independent school—
+**23.**[^c-fe4a927331a5fc5125aab363ab3f56e2] The following information relating to every person employed at the independent school—
 
 - (a) their name and any previous names by which they have been known,
 - (b) their sex, date of birth, National Insurance number and the capacity in which they are employed,
@@ -309,26 +315,26 @@ Regulations 3, 4 and 5
 
   and that a copy of that DBS certificate or the result of that DBS up-date service check is available to the proprietor.
 
-**24.** (1) The amount of annual tuition and other fees (excluding fees for boarding accommodation) payable in respect of a pupil at the independent school as a condition of their attendance.
+**24.**[^c-ace164932c9bc00e94502f6f237f2527] (1) The amount of annual tuition and other fees (excluding fees for boarding accommodation) payable in respect of a pupil at the independent school as a condition of their attendance.
 
 (2) In the case of an independent school providing boarding accommodation for pupils, the amount of annual boarding fees payable in respect of a boarding pupil.
 
 ### PART 4 — INFORMATION REQUIRED IN AN ANNUAL RETURN
 
-**25.** All the information specified by Parts 2 and 3 of this Schedule with the exception of that specified in paragraphs 9(5), 10, 11, 12 ,13, 16 and 23.
+**25.**[^c-fdcdee56b0cb24fbfca348cd1457e925] All the information specified by Parts 2 and 3 of this Schedule with the exception of that specified in paragraphs 9(5), 10, 11, 12 ,13, 16 and 23.
 
-**26.** For every person who has commenced employment or ceased employment at the independent school since the date of the last return to the registration authority—
+**26.**[^c-bc9338cb06c69b1cd241796a4c4a84db] For every person who has commenced employment or ceased employment at the independent school since the date of the last return to the registration authority—
 
 - (a) their full name and any previous names by which they have been known,
 - (b) their sex, date of birth, National Insurance number and the capacity in which they are employed,
 - (c) in the case of each teacher, their qualifications and a statement as to whether they are a head teacher, a full-time teacher, or a part-time teacher (except that no information as regards qualifications is required in the case of a teacher who has ceased employment), and
 - (d) in the case of a person who has commenced employment, confirmation that paragraph 20(2)(e) of the Schedule to the Independent School Standards (Wales) Regulations 2024 has been complied with[^f00027].
 
-**27.** Confirmation that paragraph 23[^f00028] of the Schedule to the Independent School Standards (Wales) Regulations 2024 has been complied with.
+**27.**[^c-a0a789971f321bd36b5645e8e01e6527] Confirmation that paragraph 23[^f00028] of the Schedule to the Independent School Standards (Wales) Regulations 2024 has been complied with.
 
-**28.** In the two years preceding the date of the return, except in the case of a first annual return, the number of pupils attending the independent school for whom boarding accommodation was provided there (or elsewhere pursuant to arrangements made by the proprietor) for more than 295 days in that year.
+**28.**[^c-4196e584f62204dc96ac60451cd06aee] In the two years preceding the date of the return, except in the case of a first annual return, the number of pupils attending the independent school for whom boarding accommodation was provided there (or elsewhere pursuant to arrangements made by the proprietor) for more than 295 days in that year.
 
-**29.** (1) The number of pupils in each year group of pupils aged 15, 16, 17 and 18 years who are pursuing courses for examinations or assessments resulting in a qualification.
+**29.**[^c-87f06a35f2007e5dbb5b2063f0a44f70] (1) The number of pupils in each year group of pupils aged 15, 16, 17 and 18 years who are pursuing courses for examinations or assessments resulting in a qualification.
 
 (2) The number of pupils in each year group of pupils aged 15, 16, 17 and 18 years who have completed courses for an examination in the General Certificate of Education (Advanced or Advanced Subsidiary Level), or the Advanced Vocational Certificate of Education (AVCE), but remain at the independent school for a purpose other than for pursuing any further course of that nature.
 
@@ -341,11 +347,11 @@ Regulations 3, 4 and 5
 - (c) courses partly in mathematical or scientific subjects and partly in other subjects, and
 - (d) male pupils and female pupils.
 
-**30.** Where a change has occurred in the premises of or boarding accommodation at the independent school since the date to which the immediately preceding annual return was made up (or, in the case of the first annual return, since the date to which the information contained in the application for the registration of the independent school was made up), the particulars of such change.
+**30.**[^c-2aaa38ee60bb48c6ec497b42d92e0855] Where a change has occurred in the premises of or boarding accommodation at the independent school since the date to which the immediately preceding annual return was made up (or, in the case of the first annual return, since the date to which the information contained in the application for the registration of the independent school was made up), the particulars of such change.
 
-**31.** Where a change has occurred in the membership of any organisation named as the proprietor in the register, or in an application to enter the independent school in the register, for any new member, the information required by paragraphs 3 to 6 of this Schedule.
+**31.**[^c-98a1d0e03dedb6a9e301f68b25349a26] Where a change has occurred in the membership of any organisation named as the proprietor in the register, or in an application to enter the independent school in the register, for any new member, the information required by paragraphs 3 to 6 of this Schedule.
 
-**32.** (1) The number of pupils at the independent school who are Child students or Students.
+**32.**[^c-1489122986a4556e91b2c605601bc405] (1) The number of pupils at the independent school who are Child students or Students.
 
 (2) For the purposes of this paragraph—
 
@@ -385,6 +391,10 @@ The Welsh Ministers’ Code of Practice on the carrying out of Regulatory Impact
 
 [^f00002]: Footnote: The functions of the National Assembly for Wales were transferred to the Welsh Ministers by virtue of section 162 of and paragraph 30 of Schedule 11 to the Government of Wales Act 2006.
 
+[^c-673babd1073e844fe667c5bfd0f68cf2]: Commencement: Reg. 1 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-dd40f8313806f47b615d818d474ec512]: Commencement: Reg. 2 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00003]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56).
 
 [^f00004]: Footnote: [1997 c. 50](https://www.legislation.gov.uk/ukpga/1997/50).
@@ -415,26 +425,110 @@ The Welsh Ministers’ Code of Practice on the carrying out of Regulatory Impact
 
 [^f00017]: Footnote: Definition of “school year” was inserted by section 57(1) of and paragraph 43 of Schedule 7 to the Education Act [1997 (c. 44)](https://www.legislation.gov.uk/ukpga/1997/44).
 
+[^c-7c2357e96823ed4ed12385c6da7b00f7]: Commencement: Reg. 3 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-c58d9265354d9ff45de91d1424c1f5c6]: Commencement: Reg. 4 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-e1ce1c7a0c3f1107e190836debeb46ff]: Commencement: Reg. 5 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-7c3de5143bc06449f372db3b6637e90d]: Commencement: Reg. 6 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-1d64d64538721a92f44496872a64a155]: Commencement: Reg. 7 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-c6632e99d6b0768c94b7a402fb51979e]: Commencement: Reg. 8 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-9224fdbf5665757d7436646a23416e70]: Commencement: Reg. 9 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00018]: Footnote: [S.I. 2007/947 (W. 81)](https://www.legislation.gov.uk/wsi/2007/947).
+
+[^c-50db2d13f9b39263226c6dd72a8d6eb3]: Commencement: Reg. 10 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
 
 [^f00019]: Footnote: [S.I. 2021/217 (W. 54)](https://www.legislation.gov.uk/wsi/2021/217).
 
+[^c-c078dbd1e27231eca20a8d02e49268fb]: Commencement: Reg. 11 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00020]: Footnote: [S.I. 2009/2544 (W. 206)](https://www.legislation.gov.uk/wsi/2009/2544).
+
+[^c-712435984bea8c7f73eba2071ca88919]: Commencement: Reg. 12 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-1a84b0d2accff7f9c3eb62ad8329ed0a]: Commencement: Sch. para. 1 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
 
 [^f00021]: Footnote: [2011 c. 25](https://www.legislation.gov.uk/ukpga/2011/25).
 
+[^c-2e93086919e6f793755c58d82cdc6b67]: Commencement: Sch. para. 2 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-4711121ce38d1387163b624b1872306e]: Commencement: Sch. para. 3 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-b266de0e06ece90beeef0900f0ee45b7]: Commencement: Sch. para. 4 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-f7cdce673a151e93158839102e66f7b4]: Commencement: Sch. para. 5 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-55799c20015ea95f31a6ee98e4c8bfb2]: Commencement: Sch. para. 6 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00022]: Footnote: [2006 c. 46](https://www.legislation.gov.uk/ukpga/2006/46).
+
+[^c-d049e1be77aca2800c900b4a792af68f]: Commencement: Sch. para. 7 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-dd46fd018eb5f2338afd3917365d4e63]: Commencement: Sch. para. 8 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-a2fa23216511c6f4a1472a32ef41475a]: Commencement: Sch. para. 9 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-1abb4a41ce302a708327d6661a3849bf]: Commencement: Sch. para. 10 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
 
 [^f00023]: Footnote: [S.I. 2010/2839 (W. 233)](https://www.legislation.gov.uk/wsi/2010/2839).
 
+[^c-f9b7457d1d02c7b3ab9f919c21adf997]: Commencement: Sch. para. 11 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-a7ab4ceb2f5afe21f6924012a9303097]: Commencement: Sch. para. 12 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-22188bfdb0c219a819e3c3614a2faa9a]: Commencement: Sch. para. 13 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00024]: Footnote: [S.I. 2024/27 (W. 10)](https://www.legislation.gov.uk/wsi/2024/27).
+
+[^c-b0b57d279cc9e45d660ea45d4335413c]: Commencement: Sch. para. 14 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-5090441b8f0e2498b710559d8d745cd3]: Commencement: Sch. para. 15 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-fe56421fb159beb2cebd0a67c6017350]: Commencement: Sch. para. 16 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-e08d95864f807f9f52f6866850f4fce7]: Commencement: Sch. para. 17 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-53431dfbafdb3fe1988e2c012b1aff95]: Commencement: Sch. para. 18 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
 
 [^f00025]: Footnote: [S.I. 1999/3242](https://www.legislation.gov.uk/uksi/1999/3242).
 
 [^f00026]: Footnote: [S.I. 2005/1541](https://www.legislation.gov.uk/uksi/2005/1541).
 
+[^c-9ae7a4ae02316a9fda0caf23ab2a82b3]: Commencement: Sch. para. 19 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-6a61c0c851d19f89ec2ae63d069bb3a3]: Commencement: Sch. para. 20 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-284ed780ae77fab4f741d761ca5ad862]: Commencement: Sch. para. 21 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-3cbc212eea5373d08036c64c52296496]: Commencement: Sch. para. 22 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-fe4a927331a5fc5125aab363ab3f56e2]: Commencement: Sch. para. 23 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-ace164932c9bc00e94502f6f237f2527]: Commencement: Sch. para. 24 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-fdcdee56b0cb24fbfca348cd1457e925]: Commencement: Sch. para. 25 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-bc9338cb06c69b1cd241796a4c4a84db]: Commencement: Sch. para. 26 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00027]: Footnote: Paragraph 20(2)(e) requires a DBS certificate to be obtained or a check to be made with the DBS up-date service.
 
+[^c-a0a789971f321bd36b5645e8e01e6527]: Commencement: Sch. para. 27 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
 [^f00028]: Footnote: Paragraph 23 requires DBS certificates or DBS up-date service checks to be renewed for all relevant persons at least every three years.
+
+[^c-4196e584f62204dc96ac60451cd06aee]: Commencement: Sch. para. 28 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-87f06a35f2007e5dbb5b2063f0a44f70]: Commencement: Sch. para. 29 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-2aaa38ee60bb48c6ec497b42d92e0855]: Commencement: Sch. para. 30 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-98a1d0e03dedb6a9e301f68b25349a26]: Commencement: Sch. para. 31 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
+
+[^c-1489122986a4556e91b2c605601bc405]: Commencement: Sch. para. 32 in force at 14.2.2024, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2024/26/regulation/1/1)
 
 [^f00029]: Footnote: [1971 c. 77](https://www.legislation.gov.uk/ukpga/1971/77).

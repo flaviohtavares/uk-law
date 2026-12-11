@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-317 in force.
+316 in force.
 
 **2026**
 
@@ -28,7 +28,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Dentists Act 1984 (Medical Authorities) Order 2025](../uk-parliament/regulations/2025/0500-0999/984-the-dentists-act-1984-medical-authorities-order-2025.md) *(as originally made)*
 - [The Health and Care Professions Council (Miscellaneous Amendments) Rules Order of Council 2025](../uk-parliament/regulations/2025/0000-0499/240-the-health-and-care-professions-council-miscellaneous-amendments-rules-order-of.md) *(as originally made)*
-- [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025](../uk-parliament/regulations/2025/1000-1499/1249-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md) *(changes pending)*
+- [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025](../uk-parliament/regulations/2025/1000-1499/1249-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md)
 - [The Medical Profession (Responsible Officers) (Amendment) Regulations 2025](../uk-parliament/regulations/2025/0000-0499/221-the-medical-profession-responsible-officers-amendment-regulations-2025.md) *(as originally made)*
 
 **2024**
@@ -267,7 +267,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Nursing and Midwifery (Amendment) Order 2008](../uk-parliament/regulations/2008/1000-1499/1485-the-nursing-and-midwifery-amendment-order-2008.md) *(as originally made)*
 - [The Nursing and Midwifery Council (Constitution) Order 2008](../uk-parliament/regulations/2008/2500-2999/2553-the-nursing-and-midwifery-council-constitution-order-2008.md)
 - [The Nursing and Midwifery Council (Midwifery and Practice Committees) (Constitution) Rules Order of Council 2008](../uk-parliament/regulations/2008/3000-3499/3148-the-nursing-and-midwifery-council-midwifery-and-practice-committees-constitution.md)
-- [The Postgraduate Medical Education and Training Board (Fees) Rules Order 2008](../uk-parliament/regulations/2008/0500-0999/554-the-postgraduate-medical-education-and-training-board-fees-rules-order-2008.md) *(as originally made)*
+- [The Postgraduate Medical Education and Training Board (Fees) Rules Order 2008](../uk-parliament/regulations/2008/0500-0999/554-the-postgraduate-medical-education-and-training-board-fees-rules-order-2008.md) *(changes pending)*
 - [The Royal Pharmaceutical Society of Great Britain (Registration Amendment Rules) Order of Council 2008](../uk-parliament/regulations/2008/1500-1999/1553-the-royal-pharmaceutical-society-of-great-britain-registration-amendment-rules-o.md) *(as originally made)*
 
 **2007**
@@ -282,7 +282,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Medical Act 1983 (Qualifying Examinations) Order 2007](../uk-parliament/regulations/2007/1000-1499/1386-the-medical-act-1983-qualifying-examinations-order-2007.md) *(as originally made)*
 - [The Medical Act 1983 Amendments (Further Transitional Provisions) Order of Council 2007](../uk-parliament/regulations/2007/2500-2999/2796-the-medical-act-1983-amendments-further-transitional-provisions-order-of-council.md) *(as originally made)*
 - [The Medical Act 1983 Amendments (Transitional Provisions Relating to Postgraduate Training) Order of Council 2007](../uk-parliament/regulations/2007/1500-1999/1886-the-medical-act-1983-amendments-transitional-provisions-relating-to-postgraduate.md) *(as originally made)*
-- [The Nursing and Midwifery Council (Election Scheme) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/3000-3499/3134-the-nursing-and-midwifery-council-election-scheme-amendment-rules-order-of-counc.md) *(as originally made)*
 - [The Nursing and Midwifery Council (Fees) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/1500-1999/1885-the-nursing-and-midwifery-council-fees-amendment-rules-order-of-council-2007.md) *(as originally made)*
 - [The Nursing and Midwifery Council (Fitness to Practise) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/0500-0999/893-the-nursing-and-midwifery-council-fitness-to-practise-amendment-rules-order-of-c.md) *(as originally made)*
 - [The Nursing and Midwifery Council (Midwives) (Amendment) Rules Order of Council 2007](../uk-parliament/regulations/2007/1500-1999/1887-the-nursing-and-midwifery-council-midwives-amendment-rules-order-of-council-2007.md) *(as originally made)*

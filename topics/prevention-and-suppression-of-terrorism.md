@@ -22,10 +22,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-226 in force.
+227 in force.
 
 **2026**
 
+- [The Electronic Monitoring (Responsible Persons) (Miscellaneous) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1310-the-electronic-monitoring-responsible-persons-miscellaneous-amendment-regulation.md) *(as originally made)*
 - [The Proscribed Organisations (Name Changes) Order 2026](../uk-parliament/regulations/2026/0500-0999/745-the-proscribed-organisations-name-changes-order-2026.md) *(as originally made)*
 - [The Terrorism (Protection of Premises) (Notification Requirements) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/793-the-terrorism-protection-of-premises-notification-requirements-regulations-2026.md) *(as originally made)*
 - [The Terrorism (Protection of Premises) (Principal Use of Premises) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1005-the-terrorism-protection-of-premises-principal-use-of-premises-regulations-2026.md) *(as originally made)*

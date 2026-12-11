@@ -223,7 +223,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Stamp Duty and Stamp Duty Reserve Tax (Investment Exchanges and Clearing Houses) (Eurex Clearing AG) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1097-the-stamp-duty-and-stamp-duty-reserve-tax-investment-exchanges-and-clearing-hous.md) *(changes pending)*
 - [The Tax Avoidance Schemes (Information) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3103-the-tax-avoidance-schemes-information-amendment-no-2-regulations-2007.md) *(as originally made)*
 - [The Tax Avoidance Schemes (Information) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/2000-2499/2153-the-tax-avoidance-schemes-information-amendment-regulations-2007.md) *(changes pending)*
-- [The Tax Avoidance Schemes (Penalty) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3104-the-tax-avoidance-schemes-penalty-regulations-2007.md) *(changes pending)*
+- [The Tax Avoidance Schemes (Penalty) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3104-the-tax-avoidance-schemes-penalty-regulations-2007.md)
 - [The Taxes (Interest Rate) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/684-the-taxes-interest-rate-amendment-regulations-2007.md) *(as originally made)*
 
 **2006**

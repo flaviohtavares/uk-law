@@ -3,16 +3,16 @@ title: The Secretary of State for Justice Order 2007
 id: uksi/2007/2128
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-25'
-text_date: '2007-08-22'
+text_date: '2013-11-05'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2128
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2128/pdfs/uksiem_20072128_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2128/pdfs/uksi_20072128_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2128/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Secretary of State for Justice Order 2007
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2128
+> Text as at 2013-11-05.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -274,9 +274,9 @@ In Part 1 of Schedule 1 to the Regulation of Investigatory Powers Act 2000[^f000
 
 (1) The Domestic Violence, Crime and Victims Act 2004 is amended as follows.
 
-(2) In sections 32, 33, 48, 49, 53, 54 and 55(1) to (6), after “Secretary of State” (in each place) insert “for Justice”.
+(2) In sections 32, 33, 48, 49, 53 and 54[^c-ec1ed531b0212e54833e213aaadca821], after “Secretary of State” (in each place) insert “for Justice”.
 
-(3) In sections 33, 48, 49, 53, 54 and 55, for “Lord Chancellor” (in each place) substitute “Secretary of State for the Home Department”.
+(3) In sections 33, 48, 49, 53 and 54[^c-ae14b71846ebfd2b912122bcc98336de], for “Lord Chancellor” (in each place) substitute “Secretary of State for the Home Department”.
 
 (4) In Schedule 8, in paragraphs 1, 2, 8 and 9—
 
@@ -516,6 +516,10 @@ Nothing in this Order alters the functions of the National Assembly for Wales, t
 [^f00021]: Footnote: Section 168 was amended by the Constitutional Reform Act [2005 (c. 4)](https://www.legislation.gov.uk/ukpga/2005/4), Sched. 4, para. 358.
 
 [^c-a9b3f4be532725a5c03780d8d5f26cba]: Commencement: Sch. para. 10 in force at 22.8.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2128/article/1/2)
+
+[^c-ec1ed531b0212e54833e213aaadca821]: Textual amendment: Words in [Sch. para. 10(2)](https://www.legislation.gov.uk/uksi/2007/2128/schedule/paragraph/10/2) substituted (5.11.2013) by [The Public Bodies (Abolition of Victims’ Advisory Panel) Order 2013 (S.I. 2013/2853)](https://www.legislation.gov.uk/uksi/2013/2853), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2013/2853/article/1/2), [2(2)(c)(i)](https://www.legislation.gov.uk/uksi/2013/2853/article/2/2/c/i)
+
+[^c-ae14b71846ebfd2b912122bcc98336de]: Textual amendment: Words in [Sch. para. 10(3)](https://www.legislation.gov.uk/uksi/2007/2128/schedule/paragraph/10/3) substituted (5.11.2013) by [The Public Bodies (Abolition of Victims’ Advisory Panel) Order 2013 (S.I. 2013/2853)](https://www.legislation.gov.uk/uksi/2013/2853), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2013/2853/article/1/2), [2(2)(c)(ii)](https://www.legislation.gov.uk/uksi/2013/2853/article/2/2/c/ii)
 
 [^f00022]: Footnote: Amendments have been made to Schedule 9 which are not relevant to this Order.
 

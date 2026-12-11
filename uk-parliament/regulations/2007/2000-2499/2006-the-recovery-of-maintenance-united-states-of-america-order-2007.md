@@ -3,16 +3,16 @@ title: The Recovery of Maintenance (United States of America) Order 2007
 id: uksi/2007/2006
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-25'
-text_date: '2007-07-25'
+text_date: '2014-04-22'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2006
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2006/pdfs/uksiem_20072006_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2006/pdfs/uksi_20072006_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2006/data.pdf
-pending_changes: 6
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Recovery of Maintenance (United States of America) Order 2007
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2007-07-25. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2006
+> Text as at 2014-04-22.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2007 No. 2006
 
@@ -79,7 +77,7 @@ In this Order –
 
 (2) After section 26(3) of the Act there shall be inserted:—
 
-> (3A) An application under subsection (1) or (2) above, for the purpose of recovering maintenance from a person in the United States of America within the meaning of the Recovery of Maintenance (United States of America) Order 2007, and a certificate signed by a justice of the peace or, where the applicant is residing in Northern Ireland, a resident magistrate or, where the applicant is residing in Scotland, by the sheriff, to the effect that the application sets forth facts from which it may be determined that the respondent owes a duty to maintain the applicant and any other person named in the application and that a court in the United States of America may obtain jurisdiction of the respondent or his property, shall be registered in the court in the prescribed manner by the appropriate officer or, in Scotland, by the sheriff clerk in the Maintenance Orders (Reciprocal Enforcement) Act 1972 Register.
+> (3A) An application under subsection (1) or (2) above, for the purpose of recovering maintenance from a person in the United States of America within the meaning of the Recovery of Maintenance (United States of America) Order 2007, and a certificate signed by a judge of the family court[^c-f2290f36e1d1cb680eef2c7f1b9c342f] or, where the applicant is residing in Northern Ireland, a resident magistrate or, where the applicant is residing in Scotland, by the sheriff, to the effect that the application sets forth facts from which it may be determined that the respondent owes a duty to maintain the applicant and any other person named in the application and that a court in the United States of America may obtain jurisdiction of the respondent or his property, shall be registered in the court in the prescribed manner by the appropriate officer or, in Scotland, by the sheriff clerk in the Maintenance Orders (Reciprocal Enforcement) Act 1972 Register.
 
 .
 
@@ -123,18 +121,20 @@ The Recovery of Maintenance (United States of America) (Scotland) Order 2007, [S
 
 [^f00001]: Footnote: [1972 c.18](https://www.legislation.gov.uk/ukpga/1972/18); section 40 was amended by the Civil Jurisdiction and Judgments Act [1982 (c.27)](https://www.legislation.gov.uk/ukpga/1982/27), Schedules 11 and 14.
 
-[^c-8055667cf76c236f24d5068723f4edcb]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+[^c-8055667cf76c236f24d5068723f4edcb]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2007/2006/article/1) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
 
-[^c-2efc9dd1ff4f71289f7ce3559ac016a1]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+[^c-2efc9dd1ff4f71289f7ce3559ac016a1]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2007/2006/article/2) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
 
 [^f00002]: Footnote: As amended by the Affiliation Proceedings (Amendment) Act [1972 (c.49)](https://www.legislation.gov.uk/ukpga/1972/49), sections 1 and 2; by the Northern Ireland Constitution Act [1973 (c.36)](https://www.legislation.gov.uk/ukpga/1973/36), Schedule 6; by [S.I. 1973/2163](https://www.legislation.gov.uk/uksi/1973/2163); by the Domestic Proceedings and Magistrates’ Courts Act [1978 (c.22)](https://www.legislation.gov.uk/ukpga/1978/22), sections 56 to 61; by the Magistrates’ Courts Act [1980 (c.43)](https://www.legislation.gov.uk/ukpga/1980/43), Schedule 7; by [S.I. 1980/564](https://www.legislation.gov.uk/uksi/1980/564) and [1981/1675 (NI26)](https://www.legislation.gov.uk/nisi/1981/1675); by the Civil Jurisdiction and Judgments Act [1982 (c.27)](https://www.legislation.gov.uk/ukpga/1982/27), Schedule 11; by the Matrimonial and Family Proceedings Act [1984 (c.42)](https://www.legislation.gov.uk/ukpga/1984/42), sections 31, 45 and Schedule 1; by the Family Law (Scotland) Act [1985 (c.37)](https://www.legislation.gov.uk/ukpga/1985/37), section 29 and Schedules 1 and 2; by the Legal Aid (Scotland) Act [1986 (c.47)](https://www.legislation.gov.uk/ukpga/1986/47), Schedules 3 and 5; by the Family Law Reform Act [1987 (c.42)](https://www.legislation.gov.uk/ukpga/1987/42), Schedules 2 and 4; by [S.I. 1989/677 (NI4)](https://www.legislation.gov.uk/nisi/1989/677); by the Courts and Legal Services Act [1990 (c.41)](https://www.legislation.gov.uk/ukpga/1990/41), Schedules 16 and 20; by the Maintenance Enforcement Act [1991 (c.17)](https://www.legislation.gov.uk/ukpga/1991/17), Schedule 1; by [S.I. 1992/709](https://www.legislation.gov.uk/uksi/1992/709); by the Maintenance Orders (Reciprocal Enforcement) Act [1992 (c.56)](https://www.legislation.gov.uk/ukpga/1992/56), Schedule 1; by [S.I. 1993/1576 (NI6)](https://www.legislation.gov.uk/nisi/1993/1576) and [S.I. 1995/755 (NI2)](https://www.legislation.gov.uk/nisi/1995/755); by the Access to Justice Act [1999 (c.22)](https://www.legislation.gov.uk/ukpga/1999/22), Schedule 13; and by the Courts Act [2003 (c.39)](https://www.legislation.gov.uk/ukpga/2003/39), Schedule 8. There are further amendments to the Act which are not relevant to this Order.
 
 [^f00003]: Footnote: [1991 c.48](https://www.legislation.gov.uk/ukpga/1991/48). Section 55 of that Act contains a definition of “child”.
 
-[^c-3d68e2a95caaa2a66af5fa3440f05fa4]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+[^c-3d68e2a95caaa2a66af5fa3440f05fa4]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2007/2006/article/3) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
 
-[^c-628bca76b0c965b720493514287b863d]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+[^c-f2290f36e1d1cb680eef2c7f1b9c342f]: Textual amendment: Words in [art. 3](https://www.legislation.gov.uk/uksi/2007/2006/article/3) substituted (22.4.2014) by [The Crime and Courts Act 2013 (Family Court: Consequential Provision) (No.2) Order 2014 (S.I. 2014/879)](https://www.legislation.gov.uk/uksi/2014/879), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2014/879/article/1/1), [118](https://www.legislation.gov.uk/uksi/2014/879/article/118)
 
-[^c-93e313b0dcdc9b88ecd148d51c5d8cb6]: Commencement: Art. 5 in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+[^c-628bca76b0c965b720493514287b863d]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2007/2006/article/4) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
+
+[^c-93e313b0dcdc9b88ecd148d51c5d8cb6]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2007/2006/article/5) in force at 1.10.2007, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2007/2006/article/1/2)
 
 [^f00004]: Footnote: [S.I. 1993/591](https://www.legislation.gov.uk/uksi/1993/591).

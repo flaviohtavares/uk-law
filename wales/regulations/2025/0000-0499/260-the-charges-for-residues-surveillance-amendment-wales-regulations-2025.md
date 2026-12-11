@@ -6,7 +6,7 @@ category: secondary
 status: repealed
 made_date: '2025-03-04'
 text_date: '2025-03-27'
-extent: E+W
+extent: null
 source_url: https://www.legislation.gov.uk/wsi/2025/260
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2025/260/pdfs/wsi_20250260_mi.pdf
@@ -20,12 +20,10 @@ summary: ''
 # The Charges for Residues Surveillance (Amendment) (Wales) Regulations 2025
 
 > This law has been repealed or revoked.
->
-> Extent: England, Wales.
+
+**Not yet in force.**
 
 *Extent: E+W*
-
-**No longer in force.**
 
 2025 No. 260 (W. 54)
 
@@ -47,23 +45,19 @@ Coming into force
 
 [^c-d0d049ff22011e0824caee32147d855f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Title, application and coming into force[^c-d0d049ff22011e0824caee32147d855f]
+*Extent: E+W*
 
-**Not yet in force.**
+## 1. Title, application and coming into force[^c-d0d049ff22011e0824caee32147d855f]
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 2. Amendment to the Charges for Residues Surveillance Regulations 2006[^c-d0d049ff22011e0824caee32147d855f]
 
-**Not yet in force.**
-
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-**May not be in force at this date. Check the source.**
 
 [^c-d0d049ff22011e0824caee32147d855f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**May not be in force at this date. Check the source.**
+*Extent: E+W*
 
 [^c-d0d049ff22011e0824caee32147d855f]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 

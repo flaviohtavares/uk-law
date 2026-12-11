@@ -5,7 +5,7 @@ type: EuropeanUnionRegulation
 category: euretained
 status: revised
 made_date: '2019-10-01'
-text_date: '2024-04-06'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/eur/2019/2239
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Commission Delegated Regulation (EU) 2019/2239 of 1 October 2019 specifying details of the landing obligation for certain demersal fisheries in North-Western waters for the period 2020-2021
 
-> Text as at 2024-04-06.
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -300,26 +300,9 @@ a combined quantity of fish species below MCRS, which shall not exceed 0,85 % of
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## Article 10. Specific technical measures in the Irish Sea
+## Article 10. Specific technical measures in the Irish Sea[^c-e0da4e5f8f9ac343a000fe29c54819f8]
 
-1. Fishing vessels operating with bottom trawls or seines in ICES division 7a (Irish Sea) shall comply with the technical measures set out in paragraphs 2, 3 and 4.
-
-2. Vessels operating with bottom trawls or seines with a cod-end mesh size equal to or larger than 70 mm and smaller than 100 mm and with catches comprising more than 5 % of Norway lobster shall use one of the following gear options:
-
-- (a) 300 mm square mesh panel; vessels below 12 meters in length over all may use a 200 mm squared mesh panel;
-- (b) Seltra panel;
-- (c) Sorting grid with 35 mm bar spacing as referred to in Annex VI Part B to Regulation (EU) 2019/1241;
-- (d) CEFAS Netgrid;
-- (e) Flip-flap trawl.
-
-3. Vessels equal to or greater than 12 meters in length over all operating with bottom trawls or seines with catches comprising more than 10 % of haddock, cod and skates and rays combined, shall use one of the following gear options:
-
-- (a) 120 mm cod-end;
-- (b) an eliminator trawl with 600 mm large mesh panels and a 100 mm cod-end.
-
-4. Vessels equal to or greater than 12 meters in length over all operating with bottom trawls or seines with catches comprising less than 10 % of haddock, cod and skates and rays combined shall apply a cod-end mesh size of 100 mm with a 100 mm squared mesh panel. This provision shall not apply to vessels with catches comprising more than 30 % of Norway lobster or more than 85 % of Queen scallops.
-
-5. A selective gear or device assessed by a fisheries administration[^c-9ba83bf34f7c7022b30b3d99887971ed] as having the same or higher selectivity characteristics for cod, haddock and whiting than the gear options set out in pargraphs 1 to 4 may be used as an alternative to those gear options
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Article 11. Specific technical measures in the West of Scotland
 
@@ -474,7 +457,7 @@ Jean-Claude Juncker
 
 [^c-85ecf1416deff4dee2128ec44d372504]: Textual amendment: [Art. 9](https://www.legislation.gov.uk/eur/2019/2239/article/9) omitted (5.9.2021) by virtue of [The Sea Fisheries (Amendment etc.) Regulations 2021 (S.I. 2021/698)](https://www.legislation.gov.uk/uksi/2021/698), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2021/698/regulation/1/3), [3(3)](https://www.legislation.gov.uk/uksi/2021/698/regulation/3/3)
 
-[^c-9ba83bf34f7c7022b30b3d99887971ed]: Textual amendment: Words in [Art. 10(5)](https://www.legislation.gov.uk/eur/2019/2239/article/10/5) substituted (31.12.2020) by [The Common Fisheries Policy (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1542)](https://www.legislation.gov.uk/uksi/2020/1542), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2020/1542/regulation/1/3), [6(8)](https://www.legislation.gov.uk/uksi/2020/1542/regulation/6/8)
+[^c-e0da4e5f8f9ac343a000fe29c54819f8]: Textual amendment: Art. 10 omitted (26.11.2026) by virtue of [The Sea Fisheries (Amendment and Transitional Provision) Regulations 2026 (S.I. 2026/1142)](https://www.legislation.gov.uk/uksi/2026/1142), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1142/regulation/1/1), [5](https://www.legislation.gov.uk/uksi/2026/1142/regulation/5)
 
 [^c-138382dce50e8ff225b2883fd7d36a5a]: Textual amendment: Words in [Art. 11(1)](https://www.legislation.gov.uk/eur/2019/2239/article/11/1) substituted (31.12.2020) by [The Common Fisheries Policy (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1542)](https://www.legislation.gov.uk/uksi/2020/1542), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2020/1542/regulation/1/3), [6(9)(a)](https://www.legislation.gov.uk/uksi/2020/1542/regulation/6/9/a)
 

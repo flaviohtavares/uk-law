@@ -3,16 +3,16 @@ title: The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) Regula
 id: uksi/2007/1940
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-07-07'
-text_date: null
-extent: null
+text_date: '2007-07-07'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1940
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1940/pdfs/uksiem_20071940_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1940/pdfs/uksi_20071940_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/1940/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/1940/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1940
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 1940
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State makes the following Regulations in exercise of the powers conferred by sections 279(2), 280(1) and 355(1) of the Gambling Act 2005[^f00001]:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-89f6dc96a35667d01c15677b98b7eff2]
 
 (1) These Regulations may be cited as the Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) Regulations 2007 and shall come into force on 1st September 2007.
 
@@ -53,7 +59,7 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 (3) For the purposes of these Regulations, a reference to a day is a reference to a period of 24 hours beginning at midday.
 
-## 2. Requirements in relation to stakes
+## 2. Requirements in relation to stakes[^c-ab5111b18907ce50c5ba300403e8d911]
 
 (1) This regulation applies to the provision of facilities for equal chance gaming in accordance with section 279 of the Act, and prescribes, for the purposes of subsection (2)(a) of that section, requirements in relation to limiting amounts that may be staked.
 
@@ -61,7 +67,7 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 (3) Subject to paragraph (4) the aggregate of the amounts that may be staked on games of poker in any one day must not exceed £100.
 
-## 3. Requirements in relation to poker prize
+## 3. Requirements in relation to poker prize[^c-32ee7a13f7da41e17288c362f19cdccb]
 
 (1) For the purposes of section 279(2)(b) of the Act, the maximum amount or value of a prize that may be won in any game of poker is £100.
 
@@ -91,4 +97,10 @@ A full Regulatory Impact Assessment of the costs and benefits of these Regulatio
 
 [^f00001]: Footnote: [2005 c.19](https://www.legislation.gov.uk/ukpga/2005/19); for the meaning of “prescribed” in section 279(2) of the Act, see section 280(1) of the Act.
 
+[^c-89f6dc96a35667d01c15677b98b7eff2]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+
+[^c-ab5111b18907ce50c5ba300403e8d911]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+
 [^f00002]: Footnote: For the meaning of “game of chance” see section 6 of the Act.
+
+[^c-32ee7a13f7da41e17288c362f19cdccb]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)

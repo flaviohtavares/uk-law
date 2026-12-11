@@ -3,7 +3,7 @@ title: The Representation of the People (Northern Ireland) Regulations 2008, SCH
 act: The Representation of the People (Northern Ireland) Regulations 2008
 section: schedule-3
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-25'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/1741/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Representation of the People (Northern Ireland) Regulations 2008, SCHEDULE 3
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-25. See https://www.legislation.gov.uk/changes/affected/uksi/2008/1741
 >
 > Extent: Northern Ireland.
 
@@ -43,17 +43,17 @@ Regulation 4
 | Form K1[^c-755dbc4f692a7133210de9d58ba61567] | Statement as to postal ballot papers |
 | [^c-36062e399548bb696352f4a9f26e9fc7]. . . | [^c-36062e399548bb696352f4a9f26e9fc7]. . . |
 
-[^c-ffdaca462432feecee21d07e71ad1e91]Form A
+Form A[^c-2f5d902dfe1a8ff31d5ad9640e2d9958]
 
-[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_024.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_050.gif)[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_052.gif)
 
 [^c-c107f20e4f7b6b2ae17794b8c14a47da]Form A1
 
 [image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_037.gif)
 
-[^c-3c56d5a0cde0be8e0208a795f75e9ef5]Form B
+Form B[^c-deb7af6377f5f161050b493e6c76513a]
 
-[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_026.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_053.gif)[image: see source](https://www.legislation.gov.uk/uksi/2008/1741/images/uksi_20081741_en_epp_054.gif)
 
 [^c-66bc90f3f2fbef9cf41903c79f10e807]Form B1
 
@@ -89,22 +89,22 @@ Form K
 
 ## Annotations
 
-[^c-755dbc4f692a7133210de9d58ba61567]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form K1 substituted for Form N (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 5](https://www.legislation.gov.uk/uksi/2024/319/schedule/5) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
+[^c-755dbc4f692a7133210de9d58ba61567]: Textual amendment: Sch. 3 Form K1 substituted for Form N (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 5](https://www.legislation.gov.uk/uksi/2024/319/schedule/5) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
 
-[^c-36062e399548bb696352f4a9f26e9fc7]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form O (and accordingly corresponding entry in table) revoked (6.7.2020) by [The Representation of the People (Form of Canvass) (Northern Ireland) Regulations 2020 (S.I. 2020/580)](https://www.legislation.gov.uk/uksi/2020/580), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/580/regulation/1/2), [7(b)](https://www.legislation.gov.uk/uksi/2020/580/regulation/7/b)
+[^c-36062e399548bb696352f4a9f26e9fc7]: Textual amendment: Sch. 3 Form O (and accordingly corresponding entry in table) revoked (6.7.2020) by [The Representation of the People (Form of Canvass) (Northern Ireland) Regulations 2020 (S.I. 2020/580)](https://www.legislation.gov.uk/uksi/2020/580), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/580/regulation/1/2), [7(b)](https://www.legislation.gov.uk/uksi/2020/580/regulation/7/b)
 
-[^c-ffdaca462432feecee21d07e71ad1e91]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form A substituted (31.10.2023) by [The Representation of the People and Recall Petition (Northern Ireland) (Amendment) Regulations 2023 (S.I. 2023/1116)](https://www.legislation.gov.uk/uksi/2023/1116), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2023/1116/regulation/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2023/1116/schedule/2)
+[^c-2f5d902dfe1a8ff31d5ad9640e2d9958]: Textual amendment: Sch. 3 Form A substituted (25.11.2026) by [The Voter Identification (Amendment of List of Specified Documents) (Northern Ireland) Regulations 2026 (S.I. 2026/1235)](https://www.legislation.gov.uk/uksi/2026/1235), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/1/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1235/schedule/1)
 
-[^c-c107f20e4f7b6b2ae17794b8c14a47da]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form A1 substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2024/319/schedule/1) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
+[^c-c107f20e4f7b6b2ae17794b8c14a47da]: Textual amendment: Sch. 3 Form A1 substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2024/319/schedule/1) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
 
-[^c-3c56d5a0cde0be8e0208a795f75e9ef5]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form B substituted (31.10.2023) by [The Representation of the People and Recall Petition (Northern Ireland) (Amendment) Regulations 2023 (S.I. 2023/1116)](https://www.legislation.gov.uk/uksi/2023/1116), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2023/1116/regulation/1/2), [Sch. 3](https://www.legislation.gov.uk/uksi/2023/1116/schedule/3)
+[^c-deb7af6377f5f161050b493e6c76513a]: Textual amendment: Sch. 3 Form B substituted (25.11.2026) by [The Voter Identification (Amendment of List of Specified Documents) (Northern Ireland) Regulations 2026 (S.I. 2026/1235)](https://www.legislation.gov.uk/uksi/2026/1235), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/1235/regulation/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2026/1235/schedule/2)
 
-[^c-66bc90f3f2fbef9cf41903c79f10e807]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form B1 substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2024/319/schedule/2) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
+[^c-66bc90f3f2fbef9cf41903c79f10e807]: Textual amendment: Sch. 3 Form B1 substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2024/319/schedule/2) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
 
-[^c-b212d7f9998fb807cf9cc54869d87e34]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form E substituted (31.10.2023) by [The Representation of the People and Recall Petition (Northern Ireland) (Amendment) Regulations 2023 (S.I. 2023/1116)](https://www.legislation.gov.uk/uksi/2023/1116), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2023/1116/regulation/1/2), [Sch. 4](https://www.legislation.gov.uk/uksi/2023/1116/schedule/4) (with [reg. 11](https://www.legislation.gov.uk/uksi/2023/1116/regulation/11))
+[^c-b212d7f9998fb807cf9cc54869d87e34]: Textual amendment: Sch. 3 Form E substituted (31.10.2023) by [The Representation of the People and Recall Petition (Northern Ireland) (Amendment) Regulations 2023 (S.I. 2023/1116)](https://www.legislation.gov.uk/uksi/2023/1116), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2023/1116/regulation/1/2), [Sch. 4](https://www.legislation.gov.uk/uksi/2023/1116/schedule/4) (with [reg. 11](https://www.legislation.gov.uk/uksi/2023/1116/regulation/11))
 
-[^c-5242bd53bb40d1bac6ff63b61045c1a3]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form F substituted (12.2.2015) by [The Parliamentary Elections (Forms) (Northern Ireland) Regulations 2015 (S.I. 2015/221)](https://www.legislation.gov.uk/uksi/2015/221), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2015/221/regulation/1/2), [3(7)](https://www.legislation.gov.uk/uksi/2015/221/regulation/3/7), [Sch. 6](https://www.legislation.gov.uk/uksi/2015/221/schedule/6)
+[^c-5242bd53bb40d1bac6ff63b61045c1a3]: Textual amendment: Sch. 3 Form F substituted (12.2.2015) by [The Parliamentary Elections (Forms) (Northern Ireland) Regulations 2015 (S.I. 2015/221)](https://www.legislation.gov.uk/uksi/2015/221), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2015/221/regulation/1/2), [3(7)](https://www.legislation.gov.uk/uksi/2015/221/regulation/3/7), [Sch. 6](https://www.legislation.gov.uk/uksi/2015/221/schedule/6)
 
-[^c-aaca452f563b2fb8562c2919b92866bf]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form L substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 3](https://www.legislation.gov.uk/uksi/2024/319/schedule/3) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
+[^c-aaca452f563b2fb8562c2919b92866bf]: Textual amendment: Sch. 3 Form L substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 3](https://www.legislation.gov.uk/uksi/2024/319/schedule/3) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
 
-[^c-4a181325b66afc0044410d5651b4a1e3]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/1741/schedule/3) Form M substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 4](https://www.legislation.gov.uk/uksi/2024/319/schedule/4) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))
+[^c-4a181325b66afc0044410d5651b4a1e3]: Textual amendment: Sch. 3 Form M substituted (26.3.2024) by [The Representation of the People (Postal Vote Handling etc.) (Northern Ireland) (Amendment) Regulations 2024 (S.I. 2024/319)](https://www.legislation.gov.uk/uksi/2024/319), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/2), [Sch. 4](https://www.legislation.gov.uk/uksi/2024/319/schedule/4) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2024/319/regulation/1/3))

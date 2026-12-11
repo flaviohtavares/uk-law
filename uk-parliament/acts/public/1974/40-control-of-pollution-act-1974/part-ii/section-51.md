@@ -12,7 +12,7 @@ summary: ''
 
 # Control of Pollution Act 1974, section 51
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/40
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1974/40
 >
 > Extent: Scotland.
 

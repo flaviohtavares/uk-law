@@ -3,14 +3,14 @@ title: The Contaminants in Food (Wales) Regulations 2007
 id: wsi/2007/840
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-13'
-text_date: null
-extent: null
+text_date: '2007-03-15'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/840
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/840/pdfs/wsi_20070840_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/840/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/840/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Contaminants in Food (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-03-15. See https://www.legislation.gov.uk/changes/affected/wsi/2007/840
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 840 (W.73)
 
@@ -41,11 +45,11 @@ In accordance with section 48(4A) of that Act, the National Assembly for Wales h
 
 As required by Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00002], there has been open and transparent public consultation during the preparation and evaluation of these Regulations.
 
-## 1. Title and commencement
+## 1. Title and commencement[^c-cd0f7d1b25c15164ce41c1049fc4198d]
 
 The title of these Regulations is the Contaminants in Food (Wales) Regulations 2007 and they come into force on 15 March 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-958693e32739c0bab89b2402a862c456]
 
 (1) In these Regulations —
 
@@ -60,7 +64,7 @@ The title of these Regulations is the Contaminants in Food (Wales) Regulations 2
 
 (3) Any reference to a numbered Article is a reference to the Article so numbered in the Commission Regulation.
 
-## 3. Offences, penalties and savings
+## 3. Offences, penalties and savings[^c-2d1b0f30beccf5fbf83430e590d41f4c]
 
 (1) Subject to paragraphs (3) and (5) and to the transitional arrangements contained in Article 11, a person is guilty of an offence if he or she contravenes or fails to comply with any of the Community provisions specified in paragraph (2).
 
@@ -75,13 +79,13 @@ The title of these Regulations is the Contaminants in Food (Wales) Regulations 2
 
 (5) Notwithstanding the revocation of the Contaminants in Food (Wales) (No.2) Regulations 2006[^f00004], the transitional arrangements referred to in regulation 3(1) of those Regulations apply to an offence under these Regulations in like manner as they applied to an offence under those Regulations.
 
-## 4. Enforcement and competent authorities
+## 4. Enforcement and competent authorities[^c-84f43086ef152f5207aacd0dcae69cb0]
 
 (1) It is be the duty of each food authority within its area and each port health authority within its district to execute and enforce these Regulations and the Commission Regulation.
 
 (2) The competent authority for the purposes of Article 2(2) (justification by food business operators of concentration or dilution factors) is the authority having the duty to enforce under paragraph (1).
 
-## 5. Application of various sections of the Food Safety Act 1990
+## 5. Application of various sections of the Food Safety Act 1990[^c-d77da2bac3e5fd53c9b88a75b50fccf6]
 
 (1) The following provisions of the Act apply for the purposes of these Regulations with the modification that any reference in those provisions to the Act or Part thereof is to be construed as a reference to these Regulations —
 
@@ -133,13 +137,13 @@ The title of these Regulations is the Contaminants in Food (Wales) Regulations 2
 
 (3) The expressions “authorised officer” (“swyddog awdurdodedig”), “food authority”(“awdurdod bwyd”), “placing on the market” (“rhoi ar y farchnad”), “the Commission Regulation” (“Rheoliad y Comisiwn”) which are used in section 9 of the Act so far as it applies for the purposes of these Regulations by virtue of paragraph (2), for those purposes, have the meanings that those expressions respectively have in these Regulations.
 
-## 6. Consequential amendment
+## 6. Consequential amendment[^c-ee74ce9f48f90d56f6fa16e24d2c743d]
 
 In Schedule 1 (provisions to which those Regulations do not apply) to the Food Safety (Sampling and Qualifications) Regulations 1990[^f00005] in so far as they apply in relation to Wales, for the entry relating to the Contaminants in Food (Wales) (No.2) Regulations 2006 there is substituted the following entry —
 
 > - The Contaminants in Food (Wales) Regulations 2007 (to the extent that a sample falls to be prepared and analysed in accordance with the Commission Regulation as that expression is defined in those Regulations) S.I. 2007/ .
 
-## 7. Revocations
+## 7. Revocations[^c-c98d135ac13b7637bb02a7c08e81f10b]
 
 The Contaminants in Food (Wales) (No.2) Regulations 2006 are revoked.
 
@@ -184,10 +188,24 @@ The Presiding Officer of the National Assembly for Wales
 
 [^f00002]: Footnote: OJ No. L31, 1.2.2002, p.1. That Regulation was last amended as at the making of these Regulations by Commission Regulation [(EC) No. 575/2006](https://www.legislation.gov.uk/european/regulation/2006/0575) (OJ No. L100, 8.4.2006, p.3).
 
+[^c-cd0f7d1b25c15164ce41c1049fc4198d]: Commencement: Reg. 1 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
+
+[^c-958693e32739c0bab89b2402a862c456]: Commencement: Reg. 2 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
+
 [^f00003]: Footnote: OJ No. L364, 20.12.2006, p.5.
+
+[^c-2d1b0f30beccf5fbf83430e590d41f4c]: Commencement: Reg. 3 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
 
 [^f00004]: Footnote: [S.I. 2006/1850 (W.193)](https://www.legislation.gov.uk/wsi/2006/1850)
 
+[^c-84f43086ef152f5207aacd0dcae69cb0]: Commencement: Reg. 4 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
+
+[^c-d77da2bac3e5fd53c9b88a75b50fccf6]: Commencement: Reg. 5 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
+
+[^c-ee74ce9f48f90d56f6fa16e24d2c743d]: Commencement: Reg. 6 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
+
 [^f00005]: Footnote: [S.I. 1990/2463](https://www.legislation.gov.uk/uksi/1990/2463); relevant amending instrument is [S.I. 1999/1603](https://www.legislation.gov.uk/uksi/1999/1603)
+
+[^c-c98d135ac13b7637bb02a7c08e81f10b]: Commencement: Reg. 7 in force at 15.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/840/regulation/1)
 
 [^f00006]: Footnote: [1998 c. 28](https://www.legislation.gov.uk/ukpga/1998/28)

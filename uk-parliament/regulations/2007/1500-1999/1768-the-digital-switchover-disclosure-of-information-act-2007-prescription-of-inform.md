@@ -3,16 +3,16 @@ title: The Digital Switchover (Disclosure of Information) Act 2007 (Prescription
 id: uksi/2007/1768
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-06-20'
-text_date: '2007-07-13'
+text_date: '2019-12-02'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/1768
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1768/pdfs/uksiem_20071768_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1768/pdfs/uksi_20071768_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1768/data.pdf
-pending_changes: 6
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) Order 2007
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2007-07-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1768
+> Text as at 2019-12-02.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -85,20 +85,21 @@ This Order may be cited as the Digital Switchover (Disclosure of Information) Ac
 
 - “care home”—
   - (a) in relation to England and Wales has the meaning given to it by section 3 of the Care Standards Act 2000[^f00003];
-  - (b) in relation to Scotland means any establishment providing a care home service, as that expression is defined by section 2(3) of the Regulation of Care (Scotland) Act 2001[^f00004]; and
+  - (b) in relation to Scotland:[^c-ca9b3ed5f9ac32d0585929d8e7a71db0]
+    - means any establishment providing a care home service as defined by paragraph 2 of schedule 12 to the Public Services Reform (Scotland) Act 2010;
+    - does not include any independent health care service as defined by section 10F of the National Health Service (Scotland) Act 1978; and
   - (c) in relation to Northern Ireland means any residential care home as that term is defined by Article 10 of the Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003[^f00005];
-- “couple” means—
-  - (a) a man and woman who are married to each other and normally live at the same address;
-  - (b) a man and woman who are not married to each other but normally live together at the same address as husband and wife;
-  - (c) two people of the same sex who are civil partners of each other and normally live at the same address; or
-  - (d) two people of the same sex who are not civil partners of each other but normally live together at the same address as if they were civil partners;
-- “Digital Switchover Help Scheme” means the agreement made on 30th April 2007[^f00006] between the Secretary of State and the BBC in pursuance of the BBC Charter and Agreement;
+- “couple” means two people who—[^c-46fd3c7e09bfb3945bd79cbba34e532c]
+  - (a) are married to, or civil partners of, each other and normally live at the same address; or
+  - (b) are not married to, or civil partners of, each other but normally live together at the same address as if they were a married couple or civil partners;
+- “Digital Switchover Help Scheme” means the agreement made on 28th March 2008[^c-856f8d67a447410124e0f3dc35a17f11] between the Secretary of State and the BBC in pursuance of the BBC Charter and Agreement;
 - “independent hospital”—
-  - (a) in relation to England and Wales, has the meaning given to it by section 2 of the Care Standards Act 2000[^f00003];
-  - (b) in relation to Scotland, means an independent healthcare service as defined in section 2(5)(a) and (b) of the Regulation of Care (Scotland) Act 2001[^f00004]; and
+  - (za) in relation to England, means a hospital as defined by section 275 of the National Health Service Act 2006 that is not a health service hospital as defined by that section;[^c-3dc8937d6ac9d9ef1edd3f483f330a78]
+  - (a) in relation to Wales, has the meaning given to it by section 2 of the Care Standards Act 2000;
+  - (b) in relation to Scotland, means an independent healthcare service as defined in section 10F(1)(a) and (b) of the National Health Service (Scotland) Act 1978; and[^c-c9dbdafcf3107dd4c7423f2ab523c3d9]
   - (c) in relation to Northern Ireland, means an independent hospital as defined in article 2(2) of the Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003[^f00005];
 - “partner” means a member of a couple; and
-- “qualifying individual” means an individual who is entitled to a benefit listed in clause 8(1)(b)(i) of the Digital Switchover Help Scheme, or who is aged 73 years or over, or both.
+- “qualifying individual” means an individual who is entitled to a benefit listed in clause 8(1)(b)[^c-e7a24cf985e2b6ca8e94429e2c15a753] of the Digital Switchover Help Scheme, or who is aged 73 years or over, or both.
 
 ## 4. Prescription of information: “visual impairment information”[^c-f21923e172ef497953579da8f232a784]
 
@@ -147,11 +148,19 @@ This Order, made under the Digital Switchover (Disclosure of Information) Act [2
 
 [^f00003]: Footnote: [2000 c.14](https://www.legislation.gov.uk/ukpga/2000/14).
 
-[^f00004]: Footnote: [2001 asp 8](https://www.legislation.gov.uk/asp/2001/8).
+[^c-ca9b3ed5f9ac32d0585929d8e7a71db0]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (1.4.2011) by [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) (Amendment) Order 2011 (S.I. 2011/677)](https://www.legislation.gov.uk/uksi/2011/677), [arts. 1](https://www.legislation.gov.uk/uksi/2011/677/article/1), [2(a)](https://www.legislation.gov.uk/uksi/2011/677/article/2/a)
 
 [^f00005]: Footnote: [SI 2003/431 (N.I.9)](https://www.legislation.gov.uk/nisi/2003/431).
 
-[^f00006]: Footnote: Cm 7118.
+[^c-46fd3c7e09bfb3945bd79cbba34e532c]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (2.12.2019) by [The Civil Partnership (Opposite-sex Couples) Regulations 2019 (S.I. 2019/1458)](https://www.legislation.gov.uk/uksi/2019/1458), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/1/2), [Sch. 3 para. 89](https://www.legislation.gov.uk/uksi/2019/1458/schedule/3/paragraph/89)
+
+[^c-856f8d67a447410124e0f3dc35a17f11]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (27.10.2008) by [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) (Amendment) Order 2008 (S.I. 2008/2557)](https://www.legislation.gov.uk/uksi/2008/2557), [arts. 1](https://www.legislation.gov.uk/uksi/2008/2557/article/1), [2(a)](https://www.legislation.gov.uk/uksi/2008/2557/article/2/a)
+
+[^c-3dc8937d6ac9d9ef1edd3f483f330a78]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (1.10.2010) by [The Health and Social Care Act 2008 (Miscellaneous Consequential Amendments) Order 2010 (S.I. 2010/1881)](https://www.legislation.gov.uk/uksi/2010/1881), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2010/1881/article/1/1), [24](https://www.legislation.gov.uk/uksi/2010/1881/article/24)
+
+[^c-c9dbdafcf3107dd4c7423f2ab523c3d9]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (1.4.2011) by [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) (Amendment) Order 2011 (S.I. 2011/677)](https://www.legislation.gov.uk/uksi/2011/677), [arts. 1](https://www.legislation.gov.uk/uksi/2011/677/article/1), [2(b)](https://www.legislation.gov.uk/uksi/2011/677/article/2/b)
+
+[^c-e7a24cf985e2b6ca8e94429e2c15a753]: Textual amendment: Words in [art. 3(4)](https://www.legislation.gov.uk/uksi/2007/1768/article/3/4) substituted (27.10.2008) by [The Digital Switchover (Disclosure of Information) Act 2007 (Prescription of Information) (Amendment) Order 2008 (S.I. 2008/2557)](https://www.legislation.gov.uk/uksi/2008/2557), [arts. 1](https://www.legislation.gov.uk/uksi/2008/2557/article/1), [2(b)](https://www.legislation.gov.uk/uksi/2008/2557/article/2/b)
 
 [^c-f21923e172ef497953579da8f232a784]: Commencement: Art. 4 in force at 13.7.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/1768/article/1)
 

@@ -3,15 +3,15 @@ title: The Wiltshire (Structural Change) Order 2008
 id: uksi/2008/490
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-25'
-text_date: '2008-02-26'
+text_date: '2009-03-31'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/490
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/490/pdfs/uksi_20080490_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/490/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Wiltshire (Structural Change) Order 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-02-26. See https://www.legislation.gov.uk/changes/affected/uksi/2008/490
+> Text as at 2009-03-31.
 >
 > Extent: England, Wales.
 
@@ -80,6 +80,8 @@ In this Order—
 (1) On and after 1st April 2009 the Wiltshire council shall be the sole principal authority for Wiltshire.
 
 (2) For the purposes of enactments relating to local government, there shall be a new district, whose area shall be co-terminous with that of Wiltshire; and the name of that new district shall be Wiltshire.
+
+(3)[^c-90a73bac665f6f46b6e7c8c64d15bbb0] If the council for the county of Wiltshire passes a resolution that the word “County” should be omitted from its name, its name shall be “The Wiltshire Council” and subsection (3) of section 2 of the 1972 Act (constitution of principal counties in England) shall cease to apply so far as it prescribes the name of that council.
 
 ### 4. Abolition of districts and winding up and dissolution of district councils[^c-21d8dc9da100ed2f4cd4ab7a195873d2]
 
@@ -321,6 +323,8 @@ A full impact assessment has been produced for this and other orders that provid
 [^f00005]: Footnote: *See* section 37 of the Representation of the People Act [1983 (c.2)](https://www.legislation.gov.uk/ukpga/1983/2).
 
 [^c-c5e3e9151eac8d918f626b295ca8f9aa]: Commencement: Art. 3 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/490/article/1)
+
+[^c-90a73bac665f6f46b6e7c8c64d15bbb0]: Textual amendment: [Art. 3(3)](https://www.legislation.gov.uk/uksi/2008/490/article/3/3) inserted (31.3.2009) by [The Local Government (Structural Changes) (Miscellaneous Amendments and Other Provision) Order 2009 (S.I. 2009/837)](https://www.legislation.gov.uk/uksi/2009/837), [arts. 1](https://www.legislation.gov.uk/uksi/2009/837/article/1), [6](https://www.legislation.gov.uk/uksi/2009/837/article/6)
 
 [^c-21d8dc9da100ed2f4cd4ab7a195873d2]: Commencement: Art. 4 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/490/article/1)
 

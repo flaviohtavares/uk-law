@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-06-27'
-text_date: '2007-06-27'
+text_date: '2010-05-05'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1869
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1869/pdfs/uksiem_20071869_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1869/pdfs/uksi_20071869_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1869/data.pdf
-pending_changes: 15
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Education (Parenting Contracts and Parenting Orders) (England) Regulations 2007
 
-> **Warning: changes not yet applied to this text (15).** Text as at 2007-06-27. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1869
+> **Warning: changes not yet applied to this text (1).** Text as at 2010-05-05. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1869
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 2007 No. 1869
 
@@ -63,7 +61,7 @@ The Secretary of State, in exercise of the powers conferred upon him by sections
 
 - “the Act” means the Anti-social Behaviour Act 2003;
 - “the 2004 Regulations” means the Education (Parenting Orders) (England) Regulations 2004[^f00003];
-- “local authority” means a local education authority;
+- [^c-cd63308b559c6412470635bb9f4e473b]...
 - “parenting contract” means a parenting contract under section 19 of the Act;
 - “parenting order” means a parenting order under section 20 of the Act;
 - “relevant behaviour” means behaviour of the kind mentioned in section 20(2A)(a) of the Act (as read with section 20(2B) of the Act); and
@@ -202,38 +200,40 @@ A full impact assessment has not been produced for this instrument as no impact 
 
 [^f00002]: Footnote: [2003 c. 38](https://www.legislation.gov.uk/ukpga/2003/38); section 20(2A) was inserted by section 98, and section 22A by section 99, of the Education and Inspections Act [2006 (c. 40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
-[^c-811bc2b6987b0aa82bdf42f9075e6c17]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-811bc2b6987b0aa82bdf42f9075e6c17]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-990207035c7948bbd86e854fec7f9dd7]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-990207035c7948bbd86e854fec7f9dd7]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2007/1869/regulation/2) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
 [^f00003]: Footnote: [S.I. 2004/182](https://www.legislation.gov.uk/uksi/2004/182).
 
+[^c-cd63308b559c6412470635bb9f4e473b]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/2/1) omitted (5.5.2010) by virtue of [The Local Education Authorities and Children’s Services Authorities (Integration of Functions) (Local and Subordinate Legislation) Order 2010 (S.I. 2010/1172)](https://www.legislation.gov.uk/uksi/2010/1172), [art. 1(1)](https://www.legislation.gov.uk/uksi/2010/1172/article/1/1), [Sch. 3 para. 74](https://www.legislation.gov.uk/uksi/2010/1172/schedule/3/paragraph/74)
+
 [^f00004]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56). There are amendments to section 579 not relevant to these Regulations.
 
-[^c-a51dbf2e615476017b47f224e6632f87]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-a51dbf2e615476017b47f224e6632f87]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2007/1869/regulation/3) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-c6088fee186a717bae544ea0f9a61869]: Commencement: Reg. 4 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-c6088fee186a717bae544ea0f9a61869]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2007/1869/regulation/4) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
 [^f00005]: Footnote: The governing body of a maintained school considers the exclusion under regulation 5 of [S.I. 2002/3178](https://www.legislation.gov.uk/uksi/2002/3178), and the local education authority considers a fixed term exclusion from a pupil referral unit under regulation 6 of [S.I. 2002/3179](https://www.legislation.gov.uk/uksi/2002/3179).
 
 [^f00006]: Footnote: [2002 c 32](https://www.legislation.gov.uk/ukpga/2002/32).
 
-[^c-557fca812d1feabc8f70098f9ed1bebf]: Commencement: Reg. 5 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-557fca812d1feabc8f70098f9ed1bebf]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2007/1869/regulation/5) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-6093e76b8216800ec3045f15c48ae661]: Commencement: Reg. 6 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-6093e76b8216800ec3045f15c48ae661]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2007/1869/regulation/6) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-571056c01e200ff343a43fdc317db656]: Commencement: Reg. 7 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-571056c01e200ff343a43fdc317db656]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/2007/1869/regulation/7) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-cc8aafa7b04ccdc1f345eb458defa4e2]: Commencement: Reg. 8 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-cc8aafa7b04ccdc1f345eb458defa4e2]: Commencement: [Reg. 8](https://www.legislation.gov.uk/uksi/2007/1869/regulation/8) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
 [^f00007]: Footnote: The definition of “relevant school” is in section 24 of the Act; it was inserted by section 161 of, and paragraph 4 of Part 2 of Schedule 16 to, [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
 
-[^c-4087d2fc1ed15a7cec505ae657802a9d]: Commencement: Reg. 9 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-4087d2fc1ed15a7cec505ae657802a9d]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/2007/1869/regulation/9) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-4bffab0f3d1b9613b9ab78cb71decfa1]: Commencement: Reg. 10 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-4bffab0f3d1b9613b9ab78cb71decfa1]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/2007/1869/regulation/10) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-702a8f780d2fba54fc5c2352d1981a8f]: Commencement: Reg. 11 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-702a8f780d2fba54fc5c2352d1981a8f]: Commencement: [Reg. 11](https://www.legislation.gov.uk/uksi/2007/1869/regulation/11) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-d27aeeaedbf5ef8b370dac7e6b2981b1]: Commencement: Reg. 12 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-d27aeeaedbf5ef8b370dac7e6b2981b1]: Commencement: [Reg. 12](https://www.legislation.gov.uk/uksi/2007/1869/regulation/12) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
 
-[^c-00c8a9f5de9bb0b563fe7bc0a8ccd545]: Commencement: Reg. 13 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)
+[^c-00c8a9f5de9bb0b563fe7bc0a8ccd545]: Commencement: [Reg. 13](https://www.legislation.gov.uk/uksi/2007/1869/regulation/13) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1869/regulation/1/1)

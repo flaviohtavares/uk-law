@@ -3,16 +3,16 @@ title: The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 200
 id: uksi/2007/2152
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-24'
-text_date: '2007-07-24'
+text_date: '2007-09-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2152
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2152/pdfs/uksiem_20072152_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2152/pdfs/uksi_20072152_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2152/data.pdf
-pending_changes: 5
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Betting and Gaming Duties Act 1981 (Bingo Monetary Amounts) Order 2007
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2152
+> Text as at 2007-09-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2007 No. 2152
 
@@ -84,11 +82,11 @@ An impact assessment has not been produced for this instrument as no impact on t
 
 [^f00002]: Footnote: [1981 c. 63](https://www.legislation.gov.uk/ukpga/1981/63).
 
-[^c-87cb8d7b4586b4bdd73e790dc150765a]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
+[^c-87cb8d7b4586b4bdd73e790dc150765a]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1) in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
 
-[^c-a6fe1d3bb8fc9a3200a8062322598090]: Commencement: Art. 2 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
+[^c-a6fe1d3bb8fc9a3200a8062322598090]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2007/2152/article/2) in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
 
-[^c-2269c5cd20f5cf0b0b86859c59550162]: Commencement: Art. 3 in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
+[^c-2269c5cd20f5cf0b0b86859c59550162]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2007/2152/article/3) in force at 1.9.2007, see [art. 1](https://www.legislation.gov.uk/uksi/2007/2152/article/1)
 
 [^f00003]: Footnote: [S.I. 1995/2374](https://www.legislation.gov.uk/uksi/1995/2374), to which there are amendments not relevant to this Order.
 

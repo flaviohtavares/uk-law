@@ -18,7 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2024**
 
-- [The Recognition and Enforcement of Judgments (2019 Hague Convention etc.) Regulations 2024](../uk-parliament/regulations/2024/0500-0999/713-the-recognition-and-enforcement-of-judgments-2019-hague-convention-etc-regulatio.md) *(as originally made)*
+- [The Recognition and Enforcement of Judgments (2019 Hague Convention etc.) Regulations 2024](../uk-parliament/regulations/2024/0500-0999/713-the-recognition-and-enforcement-of-judgments-2019-hague-convention-etc-regulatio.md)
 
 **2023**
 
