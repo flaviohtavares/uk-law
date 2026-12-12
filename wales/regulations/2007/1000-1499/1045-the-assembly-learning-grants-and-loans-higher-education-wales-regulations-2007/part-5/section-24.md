@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 24
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '24'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/24
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 24
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 24. Grants for disabled students' living costs
+## 24. Grants for disabled students' living costs[^c-ed95ffe035d80d680d8e6b42c206fe16]
+
+*Extent: E+W*
 
 (1) An eligible student qualifies in accordance with this regulation for a grant to assist with the additional expenditure which the National Assembly is satisfied the student is obliged to incur in respect of his or her undertaking a designated course by reason of a disability to which the student is subject.
 
@@ -37,3 +41,7 @@ summary: ''
 
 - (a) an eligible student attends a course for the initial training of teachers; and
 - (b) in any academic year of that course, the periods of full-time attendance (including attendance for the purpose of teaching practice) are in aggregate less than 6 weeks.
+
+## Annotations
+
+[^c-ed95ffe035d80d680d8e6b42c206fe16]: Commencement: Reg. 24 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

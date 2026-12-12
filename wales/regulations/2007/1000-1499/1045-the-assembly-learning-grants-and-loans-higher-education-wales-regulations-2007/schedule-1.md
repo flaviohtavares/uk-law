@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, SCHEDULE 1
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,19 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 1 — Eligible Students
+
+*Extent: E+W*
 
 Regulations 4, 52 and Schedule 4, 62 and 74
 
 ### PART 1
 
-#### 1. Interpretation
+#### 1. Interpretation[^c-f494fc0caa37e4860ae3d7f8fd2cc088]
 
 (1) For the purposes of this Schedule —
 
@@ -101,7 +105,7 @@ is to be considered to have always been a part of the EEA;
 
 ### PART 2 — Categories
 
-#### 2. Persons who are settled in the United Kingdom
+#### 2. Persons who are settled in the United Kingdom[^c-11cd6b09fdf795486c3a6a2654e6e336]
 
 (1) A person who on the first day of the first academic year of the course —
 
@@ -112,14 +116,14 @@ is to be considered to have always been a part of the EEA;
 
 (2) Paragraph (d) of sub-paragraph (1) does not apply to a person who is treated as being ordinarily resident in the United Kingdom and Islands in accordance with paragraph 1(4).
 
-**3.** A person who —
+**3.**[^c-f2913a4c0d1e33bd3feb5bafafc337b0] A person who —
 
 - (a) is settled in the United Kingdom by virtue of having acquired the right of permanent residence;
 - (b) is ordinarily resident in Wales on the first day of the first academic year of the course;
 - (c) has been ordinarily resident in the United Kingdom and Islands throughout the three-year period preceding the first day of the first academic year of the course; and
 - (d) in a case where his or her residence referred to in paragraph (c) was wholly or mainly for the purpose of receiving full-time education, was ordinarily resident in the territory comprising the EEA and Switzerland immediately before the period of ordinary residence referred to in paragraph (c).
 
-#### 4. Refugees and their family members
+#### 4. Refugees and their family members[^c-19713af081786e038c9245e38c34c2fb]
 
 A person who —
 
@@ -142,7 +146,7 @@ A person who —
 - (d) is ordinarily resident in the United Kingdom and Islands and has not ceased to be so resident since he or she was given leave to remain in the United Kingdom; and
 - (e) is ordinarily resident in Wales on the first day of the first academic year of the course.
 
-#### 5. Persons with leave to enter or remain and their family members
+#### 5. Persons with leave to enter or remain and their family members[^c-d18768333fc411f29748c4624161767c]
 
 (1) A person—
 
@@ -165,7 +169,7 @@ A person who —
 - (d) who is ordinarily resident in Wales on the first day of the first academic year of the course; and
 - (e) who has been ordinarily resident in the United Kingdom and Islands throughout the three-year period preceding the first day of the first academic year of the course.
 
-#### 6. Workers, employed persons, self-employed persons and their family members
+#### 6. Workers, employed persons, self-employed persons and their family members[^c-9619fce296e5fa88df51041323328489]
 
 (1) A person who—
 
@@ -181,13 +185,13 @@ A person who —
 
 (2) Paragraph (b) of sub-paragraph (1) does not apply where the person applying for support falls within paragraph (a)(iv), (v) or (vi) of sub-paragraph (1).
 
-**7.** A person who—
+**7.**[^c-8c16c993328325112fd2b6a2253337f7] A person who—
 
 - (a) is ordinarily resident in Wales on the first day of the first academic year of the course;
 - (b) has been ordinarily resident in the territory comprising the EEA and Switzerland throughout the three-year period preceding the first day of the first academic year of the course; and
 - (c) is entitled to support by virtue of Article 12 of Council Regulation [(EEC) No. 1612/68](https://www.legislation.gov.uk/european/regulation/1968/1612) on the freedom of movement of workers[^f00073], as extended by the EEA Agreement[^f00074].
 
-#### 8. Persons who are settled in the United Kingdom and have exercised a right of residence elsewhere
+#### 8. Persons who are settled in the United Kingdom and have exercised a right of residence elsewhere[^c-fbbf588e3e4229e3dfdd7c57a2f28c1e]
 
 (1) A person who—
 
@@ -199,7 +203,7 @@ A person who —
 
 (2) For the purposes of this paragraph, a person has exercised a right of residence if he or she is a United Kingdom national, a family member of a United Kingdom National for the purposes of Article 7 of Directive 2004/38 (or corresponding purposes under the EEA Agreement or Swiss Agreement) or a person who has a right of permanent residence who in each case has exercised a right under Article 7 of Directive 2004/38 or any equivalent right under the EEA Agreement or Swiss Agreement in a state other than the United Kingdom or, in the case of a person who is settled in the United Kingdom and has a right of permanent residence, if he or she goes to the state within the territory comprising the E E A and Switzerland of which he or she is a national or of which the person in relation to whom he or she is a family member is a national .
 
-#### 9. EC nationals
+#### 9. EC nationals[^c-39bfd31d028c571dceb4f5386ec637c3]
 
 (1) A person who —
 
@@ -216,7 +220,7 @@ A person who —
 
 (3) Where a state accedes to the European Community after the first day of the first academic year of the course and a person is a national of that state or the family member of a national of that state, the requirement in paragraph (a) of sub-paragraph (1) to be an EC national on the first day of the first academic year of the course is treated as being satisfied.
 
-**10.** (1) A person who—
+**10.**[^c-f59cd54bcaae5c9d66500a9fb458304d] (1) A person who—
 
 - (a) is an EC national other than a United Kingdom national on the first day of the first academic year of the course;
 - (b) is ordinarily resident in Wales on the first day of the first academic year of the course;
@@ -225,7 +229,7 @@ A person who —
 
 (2) Where a state accedes to the European Community after the first day of the first academic year of the course and a person is a national of that state, the requirement in paragraph (a) of sub-paragraph (1) to be an EC national other than a United Kingdom national on the first day of the first academic year of the course is treated as being satisfied.
 
-#### 11. Children of Swiss nationals
+#### 11. Children of Swiss nationals[^c-294a409d7ba3f6cb2b8dbfe4e222663a]
 
 A person who—
 
@@ -236,10 +240,32 @@ A person who—
 
 ## Annotations
 
+[^c-f494fc0caa37e4860ae3d7f8fd2cc088]: Commencement: Sch. 1 para. 1 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
 [^f00071]: Footnote: [1971 c. 77](https://www.legislation.gov.uk/ukpga/1971/77); section 33(2A) was inserted by paragraph 7 of Schedule 4 to the British Nationality Act [1981 (c. 61)](https://www.legislation.gov.uk/ukpga/1981/61).
 
 [^f00072]: Footnote: Cm. 4904.
 
+[^c-11cd6b09fdf795486c3a6a2654e6e336]: Commencement: Sch. 1 para. 2 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-f2913a4c0d1e33bd3feb5bafafc337b0]: Commencement: Sch. 1 para. 3 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-19713af081786e038c9245e38c34c2fb]: Commencement: Sch. 1 para. 4 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-d18768333fc411f29748c4624161767c]: Commencement: Sch. 1 para. 5 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-9619fce296e5fa88df51041323328489]: Commencement: Sch. 1 para. 6 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-8c16c993328325112fd2b6a2253337f7]: Commencement: Sch. 1 para. 7 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
 [^f00073]: Footnote: OJ No L257, 19.10.1968, p2 (OJ/SE 1968 (II) p475).
 
 [^f00074]: Footnote: means the Agreement on the European Economic Area signed at Oporto on 2 May 1992 — Cm 2073, as adjusted by the Protocol signed at Brussels on 17 March 1993, Cm 2183.
+
+[^c-fbbf588e3e4229e3dfdd7c57a2f28c1e]: Commencement: Sch. 1 para. 8 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-39bfd31d028c571dceb4f5386ec637c3]: Commencement: Sch. 1 para. 9 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-f59cd54bcaae5c9d66500a9fb458304d]: Commencement: Sch. 1 para. 10 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
+
+[^c-294a409d7ba3f6cb2b8dbfe4e222663a]: Commencement: Sch. 1 para. 11 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

@@ -3,15 +3,15 @@ title: The International Organisations (Immunities and Privileges) (Scotland) Am
 id: ssi/2024/158
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2024-05-30'
-text_date: null
-extent: null
+text_date: '2024-06-03'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2024/158
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2024/158/pdfs/ssipn_20240158_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2024/158/pdfs/ssi_20240158_en.pdf
-- http://www.legislation.gov.uk/ssi/2024/158/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2024/158/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2024
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2024-06-03.
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2024 No. 158
 
@@ -46,7 +50,7 @@ In accordance with section 10(1) of that Act, a draft of this instrument has bee
 
 Accordingly, His Majesty is pleased, by and with the advice of His Privy Council, to order as follows.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-e6247038195828ffe3a94d25e2acd412]
 
 (1) This Order may be cited as the International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2024.
 
@@ -54,21 +58,21 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 
 (3) Article 2(2) comes into force on the date on which the Agreement between the United Kingdom and the European Space Agency concerning the European Space Agency’s Sites and Facilities in the United Kingdom enters into force in Scotland[^f00003].
 
-## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009
+## 2. Amendment of the International Organisations (Immunities and Privileges) (Scotland) Order 2009[^c-5c2b874471c6b1e8e8830605aa5584b3][^c-30a9d40ba0895ab24157553f1f1202dc]
 
-(1) The International Organisations (Immunities and Privileges) (Scotland) Order 2009[^f00004] is amended as follows.
+(1)[^c-5c2b874471c6b1e8e8830605aa5584b3] The International Organisations (Immunities and Privileges) (Scotland) Order 2009[^f00004] is amended as follows.
 
-(2) After schedule 1A[^f00005], insert schedule 1B (European Space Agency) set out in the schedule of this Order.
+(2)[^c-30a9d40ba0895ab24157553f1f1202dc] After schedule 1A[^f00005], insert schedule 1B (European Space Agency) set out in the schedule of this Order.
 
-(3) Schedule 15 (European Organisation for Astronomical Research in the Southern Hemisphere)[^f00006] is amended in accordance with paragraphs (4) to (6).
+(3)[^c-5c2b874471c6b1e8e8830605aa5584b3] Schedule 15 (European Organisation for Astronomical Research in the Southern Hemisphere)[^f00006] is amended in accordance with paragraphs (4) to (6).
 
-(4) In paragraph 1 (interpretation), at the end, insert—
+(4)[^c-5c2b874471c6b1e8e8830605aa5584b3] In paragraph 1 (interpretation), at the end, insert—
 
 > - “**devolved or local taxes**” means any devolved taxes or local taxes to fund local authority expenditure (within the meaning of the exceptions to Section A1 (fiscal, economic and monetary policy) of Part 2 of schedule 5 of the Scotland Act 1998[^f00007]).
 
 .
 
-(5) For paragraph 7 (high officers) substitute—
+(5)[^c-5c2b874471c6b1e8e8830605aa5584b3] For paragraph 7 (high officers) substitute—
 
 > **7. High Officers**
 >
@@ -99,7 +103,7 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 
 .
 
-(6) For paragraph 8 (all other officers) substitute—
+(6)[^c-5c2b874471c6b1e8e8830605aa5584b3] For paragraph 8 (all other officers) substitute—
 
 > **8. All other officers**
 >
@@ -117,7 +121,7 @@ Accordingly, His Majesty is pleased, by and with the advice of His Privy Council
 
 .
 
-## 3. Revocation
+## 3. Revocation[^c-de1179ea8447ed56bfb67751fa3b3945]
 
 The European Space Agency (Immunities and Privileges) Order 1978[^f00008] is revoked so far as it applies in or regards Scotland.
 
@@ -125,7 +129,7 @@ Richard Tilbrook
 
 Clerk of the Privy Council
 
-## SCHEDULE
+## SCHEDULE[^c-fe4fe48d159f649a501269ce96d55c3c]
 
 Article 2(2)
 
@@ -260,7 +264,13 @@ Article 3 of this Order revokes the provisions of the 1978 Order so far as they 
 
 [^f00002]: Footnote: The function of approving a draft of an Order in Council under section 10 of the 1968 Act has transferred to the Scottish Parliament under section 118 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) in so far as the function is exercisable within devolved competence. Section 118(4) of that Act provides that any reference to a pre-commencement enactment to a requirement for a draft instrument to be approved by either or both Houses of Parliament (as specified in section 118(2)) is to be taken to be a reference to the Scottish Parliament, in relation to the exercise of a devolved function by a person other than a Minister of the Crown, a member of the Scottish Government or a Scottish Public Authority with mixed functions or no reserved functions. Section 118(4) accordingly includes the powers exercisable by His Majesty in Council.
 
+[^c-e6247038195828ffe3a94d25e2acd412]: Commencement: Art. 1 in force at 31.5.2024, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2024/158/article/1/2)
+
 [^f00003]: Footnote: The date on which the Agreement enters into force for Scotland will be published on the relevant page on UK Treaties Online which can be found at this link: https://www.gov.uk/uk-treaties. The date will be in accordance with notification under article 20 of the Agreement. The Agreement entered into force for the United Kingdom, except in Scotland, on 19 March 2024 by virtue of the notification under article 20 of the Agreement. A copy of the Agreement can be obtained from Protocol Directorate, Foreign and Commonwealth Office, King Charles Street, London SW1A 2AH.
+
+[^c-5c2b874471c6b1e8e8830605aa5584b3]: Commencement: Art. 2(1)(3)-(6) in force at 31.5.2024, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2024/158/article/1/2)
+
+[^c-30a9d40ba0895ab24157553f1f1202dc]: Commencement: Art. 2(2) in force at 3.6.2024, see [art. 1(3)](https://www.legislation.gov.uk/ssi/2024/158/article/1/3)
 
 [^f00004]: Footnote: [S.S.I. 2009/44](https://www.legislation.gov.uk/ssi/2009/44) as relevantly amended by [S.S.I. 2010/186](https://www.legislation.gov.uk/ssi/2010/186), [S.S.I. 2017/431](https://www.legislation.gov.uk/ssi/2017/431), and [S.S.I. 2023/376](https://www.legislation.gov.uk/ssi/2023/376).
 
@@ -270,7 +280,11 @@ Article 3 of this Order revokes the provisions of the 1978 Order so far as they 
 
 [^f00007]: Footnote: [1998 c. 46](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-de1179ea8447ed56bfb67751fa3b3945]: Commencement: Art. 3 in force at 31.5.2024, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2024/158/article/1/2)
+
 [^f00008]: Footnote: [S.I. 1978/1105](https://www.legislation.gov.uk/uksi/1978/1105) as prospectively amended by [S.I. 2018/787](https://www.legislation.gov.uk/uksi/2018/787) and by [S.I. 2024/368](https://www.legislation.gov.uk/uksi/2024/368).
+
+[^c-fe4fe48d159f649a501269ce96d55c3c]: Commencement: Sch. in force at 31.5.2024, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2024/158/article/1/2)
 
 [^f00009]: Footnote: [1964 c. 81](https://www.legislation.gov.uk/ukpga/1964/81). Schedule 1 was amended by paragraph 1 of schedule 2 of the Diplomatic and Consular Premises Act [1987 (c. 46)](https://www.legislation.gov.uk/ukpga/1987/46).
 

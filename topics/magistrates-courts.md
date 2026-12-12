@@ -6,11 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **MAGISTRATES’ COUR
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Magistrates’ Courts Act 1980](../uk-parliament/acts/public/1980/43-magistrates-courts-act-1980/README.md) *(changes pending)* — 48 regulations on this topic made under it
+- [Magistrates’ Courts Act 1980](../uk-parliament/acts/public/1980/43-magistrates-courts-act-1980/README.md) *(changes pending)* — 49 regulations on this topic made under it
+- [Civil Evidence Act 1995](../uk-parliament/acts/public/1995/38-civil-evidence-act-1995.md) *(changes pending)* — 3 regulations on this topic made under it
 
 ## Regulations
 
-184 in force.
+185 in force.
 
 **2026**
 
@@ -18,6 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Court and Tribunal Fees (Miscellaneous Amendments) Order 2026](../uk-parliament/regulations/2026/0500-0999/642-the-court-and-tribunal-fees-miscellaneous-amendments-order-2026.md)
 - [The Criminal Procedure (Amendment) (No. 2) Rules 2026](../uk-parliament/regulations/2026/0500-0999/721-the-criminal-procedure-amendment-no-2-rules-2026.md) *(as originally made)*
 - [The Criminal Procedure (Amendment) Rules 2026](../uk-parliament/regulations/2026/0000-0499/47-the-criminal-procedure-amendment-rules-2026.md) *(as originally made)*
+- [The Magistrates’ Courts (Amendment) Rules 2026](../uk-parliament/regulations/2026/1000-1499/1315-the-magistrates-courts-amendment-rules-2026.md) *(as originally made)*
 - [The Magistrates’ Courts Fees (Amendment) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/37-the-magistrates-courts-fees-amendment-order-northern-ireland-2026.md)
 
 **2025**

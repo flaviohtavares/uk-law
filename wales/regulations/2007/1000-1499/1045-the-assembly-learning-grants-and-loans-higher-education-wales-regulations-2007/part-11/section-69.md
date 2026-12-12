@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 69
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '69'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/69
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 69
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 69. Transfer of status
+## 69. Transfer of status[^c-02438713e04d275943ff9997e47f7c21]
+
+*Extent: E+W*
 
 (1) Where an eligible part-time student transfers to another part-time course, the National Assembly must transfer the student’s status as an eligible part-time student to that course where —
 
@@ -35,3 +39,7 @@ summary: ''
 (5) An eligible student who transfers under paragraph (1) after the National Assembly has determined his or her support in connection with the academic year of the course from which he or she is transferring but before he or she completes that year may not apply for another grant under regulation 65(1) (b) or regulation 66 in connection with the academic year of the course to which he or she transfers.
 
 (6) Where a student transfers under paragraph (1), the maximum amount of assistance under regulation 65(1)(a) in respect of the academic years to and from which he or she transfers is the amount of assistance with fees available in connection with the course which has the highest intensity of study as defined in regulation 65.
+
+## Annotations
+
+[^c-02438713e04d275943ff9997e47f7c21]: Commencement: Reg. 69 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 64
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '64'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/64
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 64
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 64. Period of eligibility
+## 64. Period of eligibility[^c-794824750181ca1376fb5c12b3784579]
+
+*Extent: E+W*
 
 (1) An eligible part-time student retains his or her status as an eligible part-time student in connection with a designated part-time course until the status terminates in accordance with this regulation and regulations 4 and 6.
 
@@ -45,3 +49,7 @@ summary: ''
 - (b) otherwise than under paragraph (5),
 
 the National Assembly may, at any time, renew, or extend the period of eligibility for such period as it determines.
+
+## Annotations
+
+[^c-794824750181ca1376fb5c12b3784579]: Commencement: Reg. 64 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

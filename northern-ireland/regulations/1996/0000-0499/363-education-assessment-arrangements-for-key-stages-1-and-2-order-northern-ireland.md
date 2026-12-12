@@ -3,13 +3,13 @@ title: Education (Assessment Arrangements for Key Stages 1 and 2) Order (Norther
 id: nisr/1996/363
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-06'
-text_date: null
-extent: null
+text_date: '1996-09-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/363
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/363/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/363/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Education (Assessment Arrangements for Key Stages 1 and 2) Order (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 1996-09-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/363
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 363
 
@@ -36,17 +40,17 @@ Coming into operation
 
 The Department of Education, in exercise of the powers conferred on it by Article 7(1)(*b*), (2)(*a*)(ii) and (6) of the Education Reform (Northern Ireland) Order 1989[^f00001] and of every other power enabling it in that behalf, hereby makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-de3dbd35c4a11886f7040748aa905d28]
 
 This Order may be cited as the Education (Assessment Arrangements for Key Stages 1 and 2) Order (Northern Ireland) 1996 and shall come into operation on 1st September 1996.
 
-## 2. Application
+## 2. Application[^c-49d8df9305add42c9a637f7152e31e19]
 
 (1) Subject to paragraph (2) the provisions of this Order shall apply in respect of pupils in grant-aided schools who are in the fourth year of the first key stage and the third year of the second key stage.
 
 (2) This Order shall not have effect in relation to a pupil in respect of whom a board is maintaining a statement of special educational needs under Article 31 of the Education and Libraries (Northern Ireland) Order 1986[^f00002] and who, on the making of an assessment of his special educational needs, has been assessed by that board under Article 29 of that Order as having severe learning difficulties.
 
-## 3. Interpretation
+## 3. Interpretation[^c-b4134537269bf5ee84eb49f734b777da]
 
 In this Order—
 
@@ -59,7 +63,7 @@ In this Order—
   - (b) in relation to a pupil who is in an Irish speaking school, English, Irish or Mathematics;
 - “the 1989 Order” means the Education Reform (Northern Ireland) Order 1989.
 
-## 4. Duty to carry out assessment
+## 4. Duty to carry out assessment[^c-5db96caedbf3a45a7661f0c08bbbc982]
 
 (1) It shall be the duty of the principal of the school to make arrangements for an assessment of each pupil’s attainment in the relevant subjects specified in paragraphs (2) and (3) to be carried out in accordance with the provisions of this Order.
 
@@ -73,7 +77,7 @@ In this Order—
 - (a) in Irish and Mathematics at or near the end of the first key stage, for that key stage; and
 - (b) in English, Irish and Mathematics at or near the end of the second key stage, for that key stage.
 
-## 5. Assessment by teachers
+## 5. Assessment by teachers[^c-992b6e5beded12fa5480b06b06c1a052]
 
 (1) In relation to each relevant subject, each pupil shall be assessed by a teacher in accordance with this Article in the period commencing on 1st January of the year in which the pupil is due to complete—
 
@@ -92,11 +96,11 @@ and ending on a date in the same school year specified in the Assessment Documen
 
 (6) In this Article “level descriptions” means the levels set out in the Document published by Her Majesty’s Stationery Office entitled “The Northern Ireland Curriculum Key Stages 1 and 2, Programmes of Study and Attainment Targets”[^f00006] in relation to the attainment targets specified under the Curriculum (Programmes of Study and Attainment Targets at Key Stages 1 and 2) Order (Northern Ireland) 1996.
 
-## 6. Information to be provided to the Council
+## 6. Information to be provided to the Council[^c-56bbde09a7930ae7a5746ea7d3a145bc]
 
 It shall be the duty of the principal of the school, in respect of each pupil, to send notification to the Council comprising the information, in the form and by the dates, specified in the Assessment Document.
 
-## 7. Calculation of pupils' levels of attainment
+## 7. Calculation of pupils' levels of attainment[^c-170ab2023e4e732e9317a62a23032afd]
 
 (1) Subject to paragraph (2) each pupil’s level of attainment in each relevant subject shall be calculated as specified in the Assessment Document and the Council shall send notification to the school comprising the following information—
 
@@ -106,7 +110,7 @@ It shall be the duty of the principal of the school, in respect of each pupil, t
 
 (2) Subject to Article 9, a pupil’s subject level in a relevant subject shall be the average of his level of attainment achieved in relation to all the attainment targets for that subject determined under Article 5(2) and where the average calculated is not a whole number it shall be rounded to the nearest whole number, the fraction of one half being rounded upwards to the next whole number.
 
-## 8. Arrangements for review
+## 8. Arrangements for review[^c-0ff127ffd34bb349eec4442434baba53]
 
 (1) The Council shall set in place arrangements to review the information sent to the Council under Article 6.
 
@@ -115,7 +119,7 @@ It shall be the duty of the principal of the school, in respect of each pupil, t
 - (a) to determine whether the standards of assessment in a school are appropriate; and
 - (b) to review the marking of assessment units.
 
-## 9. Exemptions
+## 9. Exemptions[^c-3efed20281a909ce502e490d964aab78]
 
 (1) Where, under Articles 14 (development work and experiments), 15 (exceptions by regulations), 16 (pupils with statements of special educational needs) or 17 (temporary exceptions for individual pupils) of the 1989 Order, a pupil has been exempted from one or more attainment targets in a relevant subject that pupil shall be assessed by a teacher in accordance with Article 5 only in relation to the remaining attainment targets in that subject and where a pupil has been exempted from a relevant subject as a whole Article 4 shall not apply in respect of that subject.
 
@@ -149,7 +153,13 @@ The Order also provides for matters of detail of the assessment arrangements to 
 
 [^f00001]: Footnote: S.I. [1989/2406 (N.I. 20)](https://www.legislation.gov.uk/nisi/1989/2406) as amended by S.I. [1996/274 (N.I. 1)](https://www.legislation.gov.uk/nisi/1996/274) Article 35(2)
 
+[^c-de3dbd35c4a11886f7040748aa905d28]: Commencement: Art. 1 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
+[^c-49d8df9305add42c9a637f7152e31e19]: Commencement: Art. 2 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
 [^f00002]: Footnote: S.I. [1986/594 (N.I. 3)](https://www.legislation.gov.uk/nisi/1986/594)
+
+[^c-b4134537269bf5ee84eb49f734b777da]: Commencement: Art. 3 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
 
 [^f00003]: Footnote: [S.R. 1996 No. 346](https://www.legislation.gov.uk/nisr/1996/346)
 
@@ -157,4 +167,16 @@ The Order also provides for matters of detail of the assessment arrangements to 
 
 [^f00005]: Footnote: ISBN 0 337 04308 6
 
+[^c-5db96caedbf3a45a7661f0c08bbbc982]: Commencement: Art. 4 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
+[^c-992b6e5beded12fa5480b06b06c1a052]: Commencement: Art. 5 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
 [^f00006]: Footnote: ISBN 0 337 04290 X
+
+[^c-56bbde09a7930ae7a5746ea7d3a145bc]: Commencement: Art. 6 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
+[^c-170ab2023e4e732e9317a62a23032afd]: Commencement: Art. 7 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
+[^c-0ff127ffd34bb349eec4442434baba53]: Commencement: Art. 8 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)
+
+[^c-3efed20281a909ce502e490d964aab78]: Commencement: Art. 9 in operation at 1.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/363/article/1)

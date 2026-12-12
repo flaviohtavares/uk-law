@@ -87,7 +87,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Home Loss Payments (Prescribed Amounts) (Wales) Regulations 2007](../wales/regulations/2007/2000-2499/2372-the-home-loss-payments-prescribed-amounts-wales-regulations-2007.md) *(as originally made)*
+- [The Home Loss Payments (Prescribed Amounts) (Wales) Regulations 2007](../wales/regulations/2007/2000-2499/2372-the-home-loss-payments-prescribed-amounts-wales-regulations-2007.md) *(changes pending)*
 - [The Planning and Compulsory Purchase Act 2004 (Corresponding Amendments) Order 2007](../uk-parliament/regulations/2007/1500-1999/1519-the-planning-and-compulsory-purchase-act-2004-corresponding-amendments-order-200.md) *(as originally made)*
 - [The Tribunals, Courts and Enforcement Act 2007 (Commencement No. 1) Order 2007](../uk-parliament/regulations/2007/2500-2999/2709-the-tribunals-courts-and-enforcement-act-2007-commencement-no-1-order-2007.md) *(as originally made)*
 

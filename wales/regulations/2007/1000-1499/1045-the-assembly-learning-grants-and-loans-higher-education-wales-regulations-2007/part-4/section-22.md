@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 22
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '22'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/22
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 22
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 22. Fee loans: Students qualifying for new fee grant
+## 22. Fee loans: Students qualifying for new fee grant[^c-6f3dd7a368d081931a2edfa503ca2dd8]
+
+*Extent: E+W*
 
 (1) A student who qualifies for a new fee grant may apply under this regulation for a loan in respect of his or her attendance on the qualifying designated course.
 
@@ -38,3 +42,7 @@ summary: ''
 
 - (a) £3,070 or, where one of the circumstances in regulation 16(3) applies, £1,535; and
 - (b) the remainder of fees payable by the student less an amount equal to the new fee grant in respect of, or otherwise in connection with, that year.
+
+## Annotations
+
+[^c-6f3dd7a368d081931a2edfa503ca2dd8]: Commencement: Reg. 22 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

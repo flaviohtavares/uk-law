@@ -3,14 +3,14 @@ title: The General Teaching Council for Wales (Constitution) (Amendment) Regulat
 id: wsi/2007/812
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-13'
-text_date: null
-extent: null
+text_date: '2007-03-14'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/812
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/812/pdfs/wsi_20070812_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/812/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/812/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The General Teaching Council for Wales (Constitution) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-03-14. See https://www.legislation.gov.uk/changes/affected/wsi/2007/812
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 812 (W.69)
 
@@ -37,11 +41,11 @@ Coming into force
 
 In exercise of the powers conferred on the Secretary of State by section 1 (5) and (7) of, and paragraph 3 of Schedule 1 to, the Teaching and Higher Education Act 1998[^f00001], and now vested in the National Assembly for Wales[^f00002], the National Assembly for Wales hereby makes the following Regulations:
 
-## 1. Title and commencement
+## 1. Title and commencement[^c-9f70f7bd7495b67749d293d40a0b84ba]
 
 The title of these Regulations is the General Teaching Council for Wales (Constitution) (Amendment) Regulations 2007 and they come into force on 14 March 2007.
 
-## 2. Amendment of the General Teaching Council for Wales (Constitution) Regulations 1999
+## 2. Amendment of the General Teaching Council for Wales (Constitution) Regulations 1999[^c-444447630ac10e127fa6d44febacb581]
 
 (1) The General Teaching Council for Wales (Constitution) Regulations 1999[^f00003] are amended as follows.
 
@@ -127,6 +131,10 @@ The Schedule to the 1999 Regulations is amended so as to reflect changes made in
 [^f00001]: Footnote: [1998 c. 30](https://www.legislation.gov.uk/ukpga/1998/30); for the meaning of “prescribed” and “regulations” *see* section 43(1). Section 1(5) and (7) and Schedule 1 have effect in relation to the General Teaching Council for Wales by virtue of the General Teaching Council for Wales Order 1998 ([S.I. 1998/2911](https://www.legislation.gov.uk/uksi/1998/2911)).
 
 [^f00002]: Footnote: *See* the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)).
+
+[^c-9f70f7bd7495b67749d293d40a0b84ba]: Commencement: Reg. 1 in force at 14.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/812/regulation/1)
+
+[^c-444447630ac10e127fa6d44febacb581]: Commencement: Reg. 2 in force at 14.3.2007, see [reg. 1](https://www.legislation.gov.uk/wsi/2007/812/regulation/1)
 
 [^f00003]: Footnote: [S.I. 1999/1619](https://www.legislation.gov.uk/uksi/1999/1619), amended by [S.I. 1999/3185 (W.43)](https://www.legislation.gov.uk/wsi/1999/3185) and [S.I. 2003/389 (W.51)](https://www.legislation.gov.uk/wsi/2003/389)
 

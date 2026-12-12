@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 7
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '7'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 7. Previous study
+## 7. Previous study[^c-837e637388808f27c1559f0ae93b6383]
+
+*Extent: E+W*
 
 (1) Subject to paragraphs (3) and (4), an eligible student who has attained an honours degree following attendance on a previous course or a designated part-time course does not qualify for a grant or loan for fees.
 
@@ -45,3 +49,7 @@ summary: ''
 - (iv) not to be absent from the course other than during vacations.
 
 (9) Paragraphs (7) and (8) of regulation 23 extend the provisions of this regulation relating to qualification for fee loans and fee grants to the grants for living costs referred to in those paragraphs, subject to specified exceptions.
+
+## Annotations
+
+[^c-837e637388808f27c1559f0ae93b6383]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

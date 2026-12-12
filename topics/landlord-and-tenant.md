@@ -232,7 +232,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Administration Charges (Summary of Rights and Obligations) (England) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1258-the-administration-charges-summary-of-rights-and-obligations-england-regulations.md) *(as originally made)*
 - [The Administration Charges (Summary of Rights and Obligations) (Wales) Regulations 2007](../wales/regulations/2007/3000-3499/3162-the-administration-charges-summary-of-rights-and-obligations-wales-regulations-2.md) *(as originally made)*
-- [The Agricultural Holdings (Units of Production) (Wales) Order 2007](../wales/regulations/2007/2000-2499/2398-the-agricultural-holdings-units-of-production-wales-order-2007.md) *(as originally made)*
+- [The Agricultural Holdings (Units of Production) (Wales) Order 2007](../wales/regulations/2007/2000-2499/2398-the-agricultural-holdings-units-of-production-wales-order-2007.md) *(changes pending)*
 - [The Commonhold and Leasehold Reform Act 2002 (Commencement No.4) (Wales) Order 2007](../wales/regulations/2007/3000-3499/3161-the-commonhold-and-leasehold-reform-act-2002-commencement-no-4-wales-order-2007.md) *(as originally made)*
 - [The Commonhold and Leasehold Reform Act 2002 (Commencement No.6) (England) Order 2007](../uk-parliament/regulations/2007/1000-1499/1256-the-commonhold-and-leasehold-reform-act-2002-commencement-no-6-england-order-200.md) *(as originally made)*
 - [The Prescribed Dwelling-house Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/38-the-prescribed-dwelling-house-regulations-northern-ireland-2007.md) *(as originally made)*

@@ -10,10 +10,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-10 in force.
+11 in force.
 
 **2026**
 
+- [The Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026 (Commencement) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/220-the-inquiry-mother-and-baby-institutions-magdalene-laundries-and-workhouses-and.md) *(as originally made)*
 - [The Private Landlord Redress Schemes (Approval and Designation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1033-the-private-landlord-redress-schemes-approval-and-designation-regulations-2026.md) *(as originally made)*
 
 **2022**

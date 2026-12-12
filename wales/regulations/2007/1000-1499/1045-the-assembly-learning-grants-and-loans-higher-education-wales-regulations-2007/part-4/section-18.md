@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 18
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '18'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 18. New fee grant
+## 18. New fee grant[^c-6b6f396b9b4fb353d5b1ab97ba78d814]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (2), a student who qualifies for a new fee grant may apply under this regulation for a new fee grant of an amount not exceeding the maximum available (in accordance with paragraph (3) or (4), as the case may be) in respect of, or otherwise in connection with, his or her attendance on a qualifying designated course.
 
@@ -36,3 +40,7 @@ summary: ''
 (6) In these Regulations, a student mentioned in paragraph (5) does not qualify for a new fee grant if the only paragraph in Part 2 of Schedule 1 into which the student falls is paragraph 9.
 
 (7) In these Regulations, “qualifying designated course” (“*cwrs dynodedig cymhwysol*”), in relation to a student who qualifies for a new fee grant, means a designated course provided by a publicly-funded institution in Wales.
+
+## Annotations
+
+[^c-6b6f396b9b4fb353d5b1ab97ba78d814]: Commencement: Reg. 18 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

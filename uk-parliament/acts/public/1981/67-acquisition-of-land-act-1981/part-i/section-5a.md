@@ -12,7 +12,7 @@ summary: ''
 
 # Acquisition of Land Act 1981, section 5A
 
-> **Warning: changes not yet applied to this text (19).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/67
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/67
 >
 > Extent: England, Wales.
 

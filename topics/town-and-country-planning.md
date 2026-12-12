@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-898 in force.
+897 in force.
 
 **2026**
 
@@ -249,7 +249,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2018**
 
 - [The Combined Authorities (Spatial Development Strategy) (Amendment) Regulations 2018](../uk-parliament/regulations/2018/0500-0999/924-the-combined-authorities-spatial-development-strategy-amendment-regulations-2018.md) *(changes pending)*
-- [The Combined Authorities (Spatial Development Strategy) Regulations 2018](../uk-parliament/regulations/2018/0500-0999/827-the-combined-authorities-spatial-development-strategy-regulations-2018.md)
 - [The Conservation of Habitats and Species and Planning (Various Amendments) (England and Wales) Regulations 2018](../uk-parliament/regulations/2018/1000-1499/1307-the-conservation-of-habitats-and-species-and-planning-various-amendments-england.md) *(as originally made)*
 - [The Environment, Planning and Rural Affairs (Miscellaneous Amendments) (Wales) Regulations 2018](../wales/regulations/2018/1000-1499/1216-the-environment-planning-and-rural-affairs-miscellaneous-amendments-wales-regula.md)
 - [The Environmental Assessments and Miscellaneous Planning (Amendment) (EU Exit) Regulations 2018](../uk-parliament/regulations/2018/1000-1499/1232-the-environmental-assessments-and-miscellaneous-planning-amendment-eu-exit-regul.md) *(as originally made)*
@@ -621,7 +620,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Town and Country Planning (Marine Fish Farming) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/268-the-town-and-country-planning-marine-fish-farming-scotland-order-2007.md) *(as originally made)*
 - [The Town and Country Planning (Marine Fish Farming) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/175-the-town-and-country-planning-marine-fish-farming-scotland-regulations-2007.md) *(as originally made)*
 - [The Town and Country Planning (Prescribed Date) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/123-the-town-and-country-planning-prescribed-date-scotland-regulations-2007.md) *(as originally made)*
-- [The Town and Country Planning (Regions) (New Forest National Park) (England) Order 2007](../uk-parliament/regulations/2007/3000-3499/3276-the-town-and-country-planning-regions-new-forest-national-park-england-order-200.md) *(as originally made)*
+- [The Town and Country Planning (Regions) (New Forest National Park) (England) Order 2007](../uk-parliament/regulations/2007/3000-3499/3276-the-town-and-country-planning-regions-new-forest-national-park-england-order-200.md) *(changes pending)*
 
 **2006**
 

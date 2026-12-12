@@ -3,14 +3,14 @@ title: The Social Security and Child Support (Jobseeker’s Allowance) (Amendmen
 id: nisr/1996/358
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-01'
-text_date: null
-extent: null
+text_date: '1996-08-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/358
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/358/made/data.pdf
-pending_changes: 7
+- http://www.legislation.gov.uk/nisr/1996/358/data.pdf
+pending_changes: 43
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # The Social Security and Child Support (Jobseeker’s Allowance) (Amendment) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (43).** Text as at 1996-08-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/358
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 358
 
@@ -42,7 +48,7 @@ The Department of Health and Social Services, in exercise of the powers conferre
 
 ## Part I — General
 
-### 1. Citation, commencement and interpretation
+### 1. Citation, commencement and interpretation[^c-7e2a9443f2da2e535a950b533c2fe819]
 
 (1) These Regulations may be cited as the Social Security and Child Support (Jobseeker’s Allowance) (Amendment) Regulations (Northern Ireland) 1996 and shall come into operation on 7th October 1996, immediately following the coming into operation of the Jobseeker’s Allowance (Amendment) Regulations (Northern Ireland) 1996[^f00004], the Social Security (Claims and Payments) (Jobseeker’s Allowance Consequential Amendments) Regulations (Northern Ireland) 1996[^f00005] and the Income Support (General) (Jobseeker’s Allowance Consequential Amendments) Regulations (Northern Ireland) 1996[^f00006].
 
@@ -51,7 +57,7 @@ The Department of Health and Social Services, in exercise of the powers conferre
 - “the Jobseeker’s Allowance Regulations” means the Jobseeker’s Allowance Regulations (Northern Ireland) 1996[^f00007];
 - “the Income Support Regulations” means the Income Support (General) Regulations (Northern Ireland) 1987[^f00008].
 
-### 2. Definitions
+### 2. Definitions[^c-3343958d9daa3881f4f78032421afb06]
 
 (1) Regulation 1(2) of the Jobseeker’s Allowance Regulations (interpretation) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -69,15 +75,15 @@ The Department of Health and Social Services, in exercise of the powers conferre
 
 ## Part II — Jobseeking
 
-### 3. Part-time students
+### 3. Part-time students[^c-82bb8b4bfd8c3c3f82fcc211e83bd59c]
 
 In regulation 11(1)(*b*) of the Jobseeker’s Allowance Regulations (part-time students) for “13(4)” there shall be substituted “13(3) or (4)”.
 
-### 4. Volunteers
+### 4. Volunteers[^c-27614882eeacdb25fdfc526b2a2ad58d]
 
 In regulation 12(*a*) of the Jobseeker’s Allowance Regulations (volunteers) for “13(4)” there shall be substituted “13(3) or (4)”.
 
-### 5. Circumstances in which a person is to be treated as available
+### 5. Circumstances in which a person is to be treated as available[^c-54b9a8770343b16243e0f2b1621e2426]
 
 (1) Regulation 14 of the Jobseeker’s Allowance Regulations (circumstances in which a person is to be treated as available) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -95,7 +101,7 @@ In regulation 12(*a*) of the Jobseeker’s Allowance Regulations (volunteers) fo
 - (a) for “13(3)” there shall be substituted “13(4)”, and
 - (b) for “7(1) or 13(4)” there shall be substituted “7(1), 13(4) or 17(2)”.
 
-### 6. Laid off and short-time workers
+### 6. Laid off and short-time workers[^c-a85d0b4d36f3ab4b9f6ebe77452a5353]
 
 In regulation 17(2) of the Jobseeker’s Allowance Regulations (laid off and short-time workers)—
 
@@ -108,7 +114,7 @@ In regulation 17(2) of the Jobseeker’s Allowance Regulations (laid off and sho
 
   .
 
-### 7. Circumstances in which a person is to be treated as actively seeking employment
+### 7. Circumstances in which a person is to be treated as actively seeking employment[^c-1ff613d39a98f68af3ef7b85c8d05326]
 
 (1) Regulation 19(1) of the Jobseeker’s Allowance Regulations (circumstances in which a person is to be treated as actively seeking employment) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -120,7 +126,7 @@ In regulation 17(2) of the Jobseeker’s Allowance Regulations (laid off and sho
 
 .
 
-### 8. Provision of information and evidence
+### 8. Provision of information and evidence[^c-ef75be1831ec263eaee89bbe373901dd]
 
 (1) Regulation 24(6) of the Jobseeker’s Allowance Regulations (provision of information and evidence) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -132,11 +138,11 @@ In regulation 17(2) of the Jobseeker’s Allowance Regulations (laid off and sho
 
 (3) In sub-paragraph (*c*) “payability or” shall be omitted.
 
-### 9. Time at which entitlement is to cease
+### 9. Time at which entitlement is to cease[^c-227cc0ecc82308aef4bb1c2ae2d07ca5]
 
 In regulation 26(*a*) of the Jobseeker’s Allowance Regulations (time at which entitlement is to cease) for “establishes his entitlement” there shall be substituted “shows that he continues to be entitled”.
 
-### 10. Jobseeker’s Agreement to remain in effect
+### 10. Jobseeker’s Agreement to remain in effect[^c-44178f13294d132993b2e49738d2fd3c]
 
 In regulation 36 of the Jobseeker’s Allowance Regulations (jobseeker’s agreement to remain in effect) for paragraph (*b*) there shall be substituted the following paragraph—
 
@@ -147,7 +153,7 @@ In regulation 36 of the Jobseeker’s Allowance Regulations (jobseeker’s agree
 
 .
 
-### 11. Interpretation of Part IV
+### 11. Interpretation of Part IV[^c-c92d569b4a71d79bef6f664aadb0742c]
 
 In regulation 57 of the Jobseeker’s Allowance Regulations (interpretation of Part IV) for paragraph (3) there shall be substituted the following paragraph—
 
@@ -158,7 +164,7 @@ In regulation 57 of the Jobseeker’s Allowance Regulations (interpretation of P
 
 .
 
-### 12. Attendance, information and evidence for young persons
+### 12. Attendance, information and evidence for young persons[^c-6d66248198957ba6febf971077f162df]
 
 After regulation 65 of the Jobseeker’s Allowance Regulations there shall be inserted the following regulation—
 
@@ -168,13 +174,13 @@ After regulation 65 of the Jobseeker’s Allowance Regulations there shall be in
 
 .
 
-### 13. Sanctions for young persons
+### 13. Sanctions for young persons[^c-d875c0b5946f9ad05d4545b6f3f64f97]
 
 In regulation 67(1)(*b*) of the Jobseeker’s Allowance Regulations (sanctions) the word “not” shall be omitted in both places where it occurs.
 
 ## Part III — Miscellaneous
 
-### 14. Jobseeking period
+### 14. Jobseeking period[^c-ec994264375045420c1cfca1aa56032a]
 
 (1) Regulation 47(4) of the Jobseeker’s Allowance Regulations (jobseeking period) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -189,7 +195,7 @@ In regulation 67(1)(*b*) of the Jobseeker’s Allowance Regulations (sanctions) 
 
 .
 
-### 15. Linking periods
+### 15. Linking periods[^c-978ad169d3ed104939765e1476135786]
 
 In regulation 48(1) of the Jobseeker’s Allowance Regulations (linking periods) for sub-paragraph (*d*) there shall be substituted the following sub-paragraph—
 
@@ -197,7 +203,7 @@ In regulation 48(1) of the Jobseeker’s Allowance Regulations (linking periods)
 
 .
 
-### 16. Persons approaching retirement
+### 16. Persons approaching retirement[^c-5ab1dbb70ef42547df44f759944c8505]
 
 (1) In regulation 49 of the Jobseeker’s Allowance Regulations (persons approaching retirement and the jobseeking period) shall be amended in accordance with paragraphs (2) and (3)—
 
@@ -209,7 +215,7 @@ In regulation 48(1) of the Jobseeker’s Allowance Regulations (linking periods)
 
 (3) Paragraph (3)(*a*) shall be omitted.
 
-### 17. Short periods of sickness
+### 17. Short periods of sickness[^c-4e5c4015ff637c289bd3be066c0012ca]
 
 (1) Regulation 55(1) of the Jobseeker’s Allowance Regulations (short periods of sickness) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -217,7 +223,7 @@ In regulation 48(1) of the Jobseeker’s Allowance Regulations (linking periods)
 
 (3) In sub-paragraph (*c*) for “satisfies” there shall be substituted “would satisfy”.
 
-### 18. Circumstances in which a person is to be treated as being or not being a member of the household
+### 18. Circumstances in which a person is to be treated as being or not being a member of the household[^c-15173674af05f2e91af6bdedc47480a1]
 
 In regulation 78(3) of the Jobseeker’s Allowance Regulations (circumstances in which a person is to be treated as being or not being a member of the household) for sub-paragraph (*b*) there shall be substituted the following sub-paragraph—
 
@@ -227,7 +233,7 @@ In regulation 78(3) of the Jobseeker’s Allowance Regulations (circumstances in
 
 .
 
-### 19. Payments by way of pensions
+### 19. Payments by way of pensions[^c-63f99520476e7181e89822ecb7f5cc2d]
 
 (1) Regulation 81 of the Jobseeker’s Allowance Regulations (payments by way of pensions) shall be amended in accordance with paragraphs (2) to (4).
 
@@ -243,7 +249,7 @@ In regulation 78(3) of the Jobseeker’s Allowance Regulations (circumstances in
 
 (4) In paragraph (2), sub-paragraphs (*a*) and (*b*) shall be omitted.
 
-### 20. Permitted periods
+### 20. Permitted periods[^c-25cde32779c1bba4f43b9e51d00723a7]
 
 In regulation 87(7) of the Jobseeker’s Allowance Regulations (transitional supplement to income-based jobseeker’s allowance)—
 
@@ -252,7 +258,7 @@ In regulation 87(7) of the Jobseeker’s Allowance Regulations (transitional sup
   > - For the purposes of paragraph (1), regulation 2A of the Income Support (Transitional) Regulations (Northern Ireland) 1987[^f00012] (permitted period), and for the purposes of paragraph (6), regulation 3A of the Income Support Regulations[^f00013] (permitted period), shall have effect in accordance with the following sub-paragraphs—
 - (b) in paragraph (2A)(*a*) as inserted by sub-paragraph (*b*), for “was not payable” there shall be substituted “is not payable”.
 
-### 21. Minimum amount of a jobseeker’s allowance
+### 21. Minimum amount of a jobseeker’s allowance[^c-a97e93cd3f42f4392cd99a147a7d8d8d]
 
 After regulation 87 of the Jobseeker’s Allowance Regulations (amounts) there shall be inserted the following regulation—
 
@@ -260,7 +266,7 @@ After regulation 87 of the Jobseeker’s Allowance Regulations (amounts) there s
 
 .
 
-### 22. Earnings of employed earners
+### 22. Earnings of employed earners[^c-43a87d849c33d9fa343186aaa23df5df]
 
 (1) Regulation 98 of the Jobseeker’s Allowance Regulations (earnings of employed earners) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -273,19 +279,19 @@ After regulation 87 of the Jobseeker’s Allowance Regulations (amounts) there s
 
 (3) In paragraph (3)(*c*) after “(*f*)” there shall be inserted “, (*ff*)”.
 
-### 23. Calculation of income other than earnings
+### 23. Calculation of income other than earnings[^c-997fff130541c6286d4f4506e1f37bf3]
 
 In regulation 103(6) of the Jobseeker’s Allowance Regulations (calculation of income other than earnings) after “98(2)” there shall be inserted “(*a*) to (*e*)”.
 
-### 24. Calculation of grant income
+### 24. Calculation of grant income[^c-f632850dc293fdc290ca08731e7c3976]
 
 In regulation 131(2)(*f*) of the Jobseeker’s Allowance Regulations (calculation of grant income) for “£278” there shall be substituted “£280”.
 
-### 25. Meaning of “person in hardship”
+### 25. Meaning of “person in hardship”[^c-00b668a73bcebefb07dc7d521aac0a1c]
 
 In regulation 140(3) of the Jobseeker’s Allowance Regulations (meaning of “person in hardship”) after “income support or” there shall be inserted “a claimant or a partner of a claimant”.
 
-### 26. Circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship
+### 26. Circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship[^c-173a81dd25b75a32782f3dcc7b321b17]
 
 (1) Regulation 141 of the Jobseeker’s Allowance Regulations (circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -296,7 +302,7 @@ In regulation 140(3) of the Jobseeker’s Allowance Regulations (meaning of “p
 - (a) “of claim” shall be omitted, and
 - (b) after the word “paragraph” in the second place where it occurs there shall be inserted “which is applicable in his case”.
 
-### 27. Further circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship
+### 27. Further circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship[^c-c3ac3aa4a04782f3245e514f40ba1e71]
 
 In regulation 142(2) of the Jobseeker’s Allowance Regulations (further circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship) for sub-paragraphs (*a*) and (*b*) there shall be substituted the following sub-paragraphs—
 
@@ -305,11 +311,11 @@ In regulation 142(2) of the Jobseeker’s Allowance Regulations (further circums
 
 .
 
-### 28. Applicable amount in hardship cases
+### 28. Applicable amount in hardship cases[^c-5ffa56a04c19ae99ab613b499adc4c3a]
 
 In regulation 145(1)(*c*) of the Jobseeker’s Allowance Regulations (applicable amount in hardship cases) for “does not apply” there shall be substituted “applies”.
 
-### 29. Housing costs
+### 29. Housing costs[^c-2ceb166743e76b99311596f25f00b11f]
 
 (1) Schedule 2 to the Jobseeker’s Allowance Regulations (housing costs) shall be amended in accordance with paragraphs (2) to (7).
 
@@ -351,7 +357,7 @@ In regulation 145(1)(*c*) of the Jobseeker’s Allowance Regulations (applicable
 
 (7) In paragraph 18(1)(*c*) (continuity with income support) after “linking rule” there shall be inserted “or for determining whether any qualifying or other period is satisfied”.
 
-### 30. Applicable amounts in special cases
+### 30. Applicable amounts in special cases[^c-81eebc752de566c5563a57f55ce1bfdd]
 
 In Schedule 4 to the Jobseeker’s Allowance Regulations (applicable amounts in special cases), in column (1) of paragraph 17(*b*) for heads (i) and (ii) there shall be substituted the following heads—
 
@@ -360,7 +366,7 @@ In Schedule 4 to the Jobseeker’s Allowance Regulations (applicable amounts in 
 
 .
 
-### 31. Sums to be disregarded in the calculation of earnings
+### 31. Sums to be disregarded in the calculation of earnings[^c-e4b06d5a0436487a69a7112b884802c3]
 
 (1) Schedule 5 to the Jobseeker’s Allowance Regulations (sums to be disregarded in the calculation of earnings) shall be amended in accordance with paragraphs (2) and (3).
 
@@ -368,7 +374,7 @@ In Schedule 4 to the Jobseeker’s Allowance Regulations (applicable amounts in 
 
 (3) In paragraph 2 after “(*f*)” there shall be inserted “, (*ff*)”.
 
-### 32. Occupational pensions
+### 32. Occupational pensions[^c-8e153ee769cda465643cfda0677e1c49]
 
 In Schedule 6 to the Jobseeker’s Allowance Regulations (sums to be disregarded in the calculation of income other than earnings) after paragraph 16 there shall be inserted the following paragraph—
 
@@ -388,7 +394,7 @@ In Schedule 6 to the Jobseeker’s Allowance Regulations (sums to be disregarded
 
 ## Part IV — Income Support
 
-### 33. Amendment of the Income Support Regulations
+### 33. Amendment of the Income Support Regulations[^c-ae8881cb614394de38eec0126f26363f]
 
 In Schedule 1B to the Income Support Regulations[^f00017] (prescribed categories of person entitled to income support) in paragraph 4(*a*)—
 
@@ -407,7 +413,7 @@ In Schedule 1B to the Income Support Regulations[^f00017] (prescribed categories
 
 ## Part V — Child Support
 
-### 34. Amendment of the Child Support (Maintenance Assessment Procedure) Regulations
+### 34. Amendment of the Child Support (Maintenance Assessment Procedure) Regulations[^c-ea09c687d031f31f26a7c3d33848dffc]
 
 In regulation 36 of the Child Support (Maintenance Assessment Procedure) Regulations (Northern Ireland) 1992[^f00019] (modification or reduction under a reduced benefit direction to preserve minimum entitlement to relevant benefit), after paragraph (*a*) there shall be inserted the following paragraph—
 
@@ -417,7 +423,7 @@ In regulation 36 of the Child Support (Maintenance Assessment Procedure) Regulat
 
 ## Part VI — Computation of Earnings
 
-### 35. Amendment of the Social Security Benefit (Computation of Earnings) Regulations
+### 35. Amendment of the Social Security Benefit (Computation of Earnings) Regulations[^c-0978aaca35a54298a4345b3939927f7e]
 
 In regulation 3 of the Social Security Benefit (Computation of Earnings) Regulations (Northern Ireland) 1978[^f00021] (payments to be disregarded)—
 
@@ -426,7 +432,7 @@ In regulation 3 of the Social Security Benefit (Computation of Earnings) Regulat
 
 ## Part VII — Revocations
 
-### 36. Revocations
+### 36. Revocations[^c-2ef2fd743b5608af202987e5a605eaee]
 
 Regulation 9(*a*) of the Social Security and Child Support (Jobseeker’s Allowance) (Consequential Amendments) Regulations (Northern Ireland) 1996[^f00022] is hereby revoked.
 
@@ -514,6 +520,8 @@ Articles 6(1), (4) and (5), 8(2) and (4), 9(4), 10, 11(10) and (12), 14(1) and (
 
 [^f00003]: Footnote: [1992 c. 7](https://www.legislation.gov.uk/ukpga/1992/7); section 123(1)(*e*) was added by paragraph 13(5) of Schedule 2 to the Jobseekers (Northern Ireland) Order 1995 and section 167D was inserted by the Social Security (Incapacity for Work) (Northern Ireland) Order 1994 ([S.I. 1994/1898 (N.I. 12))](https://www.legislation.gov.uk/nisi/1994/1898)
 
+[^c-7e2a9443f2da2e535a950b533c2fe819]: Commencement: Reg. 1 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00004]: Footnote: [S.R. 1996 No. 356](https://www.legislation.gov.uk/nisr/1996/356)
 
 [^f00005]: Footnote: [S.R. 1996 No. 354](https://www.legislation.gov.uk/nisr/1996/354)
@@ -524,30 +532,100 @@ Articles 6(1), (4) and (5), 8(2) and (4), 9(4), 10, 11(10) and (12), 14(1) and (
 
 [^f00008]: Footnote: [S.R. 1987 No. 459](https://www.legislation.gov.uk/nisr/1987/459); relevant amending regulations are [S.R. 1989 No. 395](https://www.legislation.gov.uk/nisr/1989/395), [S.R. 1992 No. 7](https://www.legislation.gov.uk/nisr/1992/7), [S.R. 1995 Nos. 301](https://www.legislation.gov.uk/nisr/1995/301) and [434](https://www.legislation.gov.uk/nisr/1995/434) and [S.R. 1996 Nos. 199](https://www.legislation.gov.uk/nisr/1996/199) and [318](https://www.legislation.gov.uk/nisr/1996/318)
 
+[^c-3343958d9daa3881f4f78032421afb06]: Commencement: Reg. 2 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-82bb8b4bfd8c3c3f82fcc211e83bd59c]: Commencement: Reg. 3 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-27614882eeacdb25fdfc526b2a2ad58d]: Commencement: Reg. 4 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-54b9a8770343b16243e0f2b1621e2426]: Commencement: Reg. 5 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-a85d0b4d36f3ab4b9f6ebe77452a5353]: Commencement: Reg. 6 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-1ff613d39a98f68af3ef7b85c8d05326]: Commencement: Reg. 7 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-ef75be1831ec263eaee89bbe373901dd]: Commencement: Reg. 8 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-227cc0ecc82308aef4bb1c2ae2d07ca5]: Commencement: Reg. 9 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-44178f13294d132993b2e49738d2fd3c]: Commencement: Reg. 10 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00009]: Footnote: Paragraph (1A) was inserted by [S.R. 1996 No. 354](https://www.legislation.gov.uk/nisr/1996/354)
+
+[^c-c92d569b4a71d79bef6f664aadb0742c]: Commencement: Reg. 11 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
 
 [^f00010]: Footnote: [S.I. 1995/755 (N.I. 2)](https://www.legislation.gov.uk/nisi/1995/755)
 
+[^c-6d66248198957ba6febf971077f162df]: Commencement: Reg. 12 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-d875c0b5946f9ad05d4545b6f3f64f97]: Commencement: Reg. 13 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-ec994264375045420c1cfca1aa56032a]: Commencement: Reg. 14 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-978ad169d3ed104939765e1476135786]: Commencement: Reg. 15 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-5ab1dbb70ef42547df44f759944c8505]: Commencement: Reg. 16 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-4e5c4015ff637c289bd3be066c0012ca]: Commencement: Reg. 17 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-15173674af05f2e91af6bdedc47480a1]: Commencement: Reg. 18 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00011]: Footnote: [1953 c. 18 (N.I.)](https://www.legislation.gov.uk/apni/1953/18)
+
+[^c-63f99520476e7181e89822ecb7f5cc2d]: Commencement: Reg. 19 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-25cde32779c1bba4f43b9e51d00723a7]: Commencement: Reg. 20 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
 
 [^f00012]: Footnote: Regulation 2A was inserted by regulation 2 of [S.R. 1989 No. 371](https://www.legislation.gov.uk/nisr/1989/371) and amended by regulation 29(3) of [S.R. 1996 No. 199](https://www.legislation.gov.uk/nisr/1996/199)
 
 [^f00013]: Footnote: Regulation 3A was inserted by regulation 3 of [S.R. 1989 No. 395](https://www.legislation.gov.uk/nisr/1989/395) and amended by regulation 2(2) of [S.R. 1995 No. 434](https://www.legislation.gov.uk/nisr/1995/434)
 
+[^c-a97e93cd3f42f4392cd99a147a7d8d8d]: Commencement: Reg. 21 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-43a87d849c33d9fa343186aaa23df5df]: Commencement: Reg. 22 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00014]: Footnote: [S.I. 1976/1043 (N.I. 16)](https://www.legislation.gov.uk/nisi/1976/1043); Article 32(2)(*a*) and (5) was amended by paragraph 4(5) of Schedule 3 to the Industrial Relations (Northern Ireland) Order 1987 ([S.I. 1987/936 (N.I. 9)](https://www.legislation.gov.uk/nisi/1987/936)). Articles 39 and 41 were substituted by Schedule 3 to the Industrial Relations (Northern Ireland) Order 1993 ([S.I. 1993/2668 (N.I. 11)](https://www.legislation.gov.uk/nisi/1993/2668))
 
 [^f00015]: Footnote: [S.I. 1976/2147 (N.I. 28)](https://www.legislation.gov.uk/nisi/1976/2147); Article 3 was amended by paragraph 8(1) of Schedule 2 to, and paragraph 5(2) of Schedule 3 to, the Industrial Relations (Northern Ireland) Order 1987. Article 9 was amended by paragraph 5(*a*) of Schedule 6 to the Health and Safety at Work (Northern Ireland) Order 1978 ([S.I. 1978/1039 (N.I. 9](https://www.legislation.gov.uk/nisi/1978/1039))) and paragraph 9(1) of Schedule 2 to the Industrial Relations (Northern Ireland) Order 1987. Article 23 was substituted by Schedule 1 to the Industrial Relations (Northern Ireland) Order 1993
 
+[^c-997fff130541c6286d4f4506e1f37bf3]: Commencement: Reg. 23 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-f632850dc293fdc290ca08731e7c3976]: Commencement: Reg. 24 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-00b668a73bcebefb07dc7d521aac0a1c]: Commencement: Reg. 25 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-173a81dd25b75a32782f3dcc7b321b17]: Commencement: Reg. 26 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-c3ac3aa4a04782f3245e514f40ba1e71]: Commencement: Reg. 27 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-5ffa56a04c19ae99ab613b499adc4c3a]: Commencement: Reg. 28 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-2ceb166743e76b99311596f25f00b11f]: Commencement: Reg. 29 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00016]: Footnote: Schedule 3 was substituted by [S.R. 1995 No. 301](https://www.legislation.gov.uk/nisr/1995/301) and paragraph 12(1)(*a*) was amended by [S.R. 1996 No. 318](https://www.legislation.gov.uk/nisr/1996/318)
+
+[^c-81eebc752de566c5563a57f55ce1bfdd]: Commencement: Reg. 30 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-e4b06d5a0436487a69a7112b884802c3]: Commencement: Reg. 31 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-8e153ee769cda465643cfda0677e1c49]: Commencement: Reg. 32 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
+[^c-ae8881cb614394de38eec0126f26363f]: Commencement: Reg. 33 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
 
 [^f00017]: Footnote: Schedule 1B was inserted by [S.R. 1996 No. 199](https://www.legislation.gov.uk/nisr/1996/199)
 
 [^f00018]: Footnote: Regulation 13A was inserted by [S.R. 1992 No. 7](https://www.legislation.gov.uk/nisr/1992/7)
 
+[^c-ea09c687d031f31f26a7c3d33848dffc]: Commencement: Reg. 34 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00019]: Footnote: [S.R. 1992 No. 340](https://www.legislation.gov.uk/nisr/1992/340), to which there are amendments not relevant to these regulations
 
 [^f00020]: Footnote: Regulation 87A was inserted by regulation 21 of these Regulations
 
+[^c-0978aaca35a54298a4345b3939927f7e]: Commencement: Reg. 35 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
+
 [^f00021]: Footnote: [S.R. 1978 No. 371](https://www.legislation.gov.uk/nisr/1978/371); relevant amending regulations are [S.R. 1987 No. 201](https://www.legislation.gov.uk/nisr/1987/201), [S.R. 1989 No. 438](https://www.legislation.gov.uk/nisr/1989/438), [S.R. 1992 No. 96](https://www.legislation.gov.uk/nisr/1992/96) and [S.R. 1995 No. 150](https://www.legislation.gov.uk/nisr/1995/150)
+
+[^c-2ef2fd743b5608af202987e5a605eaee]: Commencement: Reg. 36 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/358/regulation/1/1)
 
 [^f00022]: Footnote: [S.R. 1996 No. 289](https://www.legislation.gov.uk/nisr/1996/289)

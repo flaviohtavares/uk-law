@@ -96,7 +96,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1996**
 
-- [Lands Tribunal (Salaries) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/377-lands-tribunal-salaries-order-northern-ireland-1996.md) *(as originally made)*
+- [Lands Tribunal (Salaries) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/377-lands-tribunal-salaries-order-northern-ireland-1996.md) *(changes pending)*
 - [The Lands Tribunal (Fees) Rules 1996](../uk-parliament/regulations/1996/1000-1499/1021-the-lands-tribunal-fees-rules-1996.md) *(as originally made)*
 - [The Lands Tribunal Rules 1996](../uk-parliament/regulations/1996/1000-1499/1022-the-lands-tribunal-rules-1996.md) *(as originally made)*
 - [The Lands Tribunal for Scotland (Amendment) (Fees) Rules 1996](../uk-parliament/regulations/1996/0500-0999/519-the-lands-tribunal-for-scotland-amendment-fees-rules-1996.md) *(as originally made)*

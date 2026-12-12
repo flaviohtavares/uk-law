@@ -3,7 +3,7 @@ title: Education Act 2002, SCHEDULE 10
 act: Education Act 2002
 section: schedule-10
 status: repealed
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32/schedule/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

@@ -3,14 +3,14 @@ title: Bread and Flour (Amendment) Regulations (Northern Ireland) 1996
 id: nisr/1996/385
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-15'
-text_date: null
-extent: null
+text_date: '1996-08-15'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/385
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/385/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/nisr/1996/385/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Bread and Flour (Amendment) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 1996-08-15. See https://www.legislation.gov.uk/changes/affected/nisr/1996/385
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 385
 
@@ -36,13 +42,13 @@ Coming into operation
 
 The Department of Health and Social Services in exercise of the powers conferred on it by Articles 15(1)(*a*), (*e*) and (*f*), 16(1), 25(1)(*a*) and (3), 26(3) and 47(2) of the Food Safety (Northern Ireland) Order 1991[^f00001] and of all other powers enabling it in that behalf and after consultation in accordance with Article 47(3) of the said Order with such organisations as appear to it to be representative of interests likely to be substantially affected by these Regulations, hereby makes the following Regulations:—
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-4a677870b2fa65cee3a3018bc81ca528]
 
 (1) These Regulations may be cited as the Bread and Flour (Amendment) Regulations (Northern Ireland) 1996 and shall come into operation on 1st October 1996.
 
 (2) In these Regulations “the principal Regulations” means the Bread and Flour Regulations (Northern Ireland) 1996[^f00002].
 
-## 2. Amendment of the principal Regulations
+## 2. Amendment of the principal Regulations[^c-2fe7d1b3eb005f5dbc61fcd32cdbacfa]
 
 The principal Regulations shall be amended as follows—
 
@@ -93,4 +99,8 @@ The Regulations—
 
 [^f00001]: Footnote: S.I. [1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762). *See* Article 2(2) for the definitions of “the Department concerned” and “regulations”
 
+[^c-4a677870b2fa65cee3a3018bc81ca528]: Commencement: Reg. 1 in operation at 1.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/385/regulation/1/1)
+
 [^f00002]: Footnote: [S.R. 1996 No. 51](https://www.legislation.gov.uk/nisr/1996/51); the relevant amending Regulations are [S.R. 1996 No. 383](https://www.legislation.gov.uk/nisr/1996/383)
+
+[^c-2fe7d1b3eb005f5dbc61fcd32cdbacfa]: Commencement: Reg. 2 in operation at 1.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/385/regulation/1/1)

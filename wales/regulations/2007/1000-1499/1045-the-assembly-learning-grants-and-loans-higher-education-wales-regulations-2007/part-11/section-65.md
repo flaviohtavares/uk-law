@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 65
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '65'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/65
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 65
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 65. Support for part-time courses
+## 65. Support for part-time courses[^c-8d7d45e0f89012fa713ec7afdaff3306]
+
+*Extent: E+W*
 
 (1) For the purposes of this regulation, the support available is —
 
@@ -98,6 +102,8 @@ in accordance with regulation 70.
 (9) In this regulation “specified designated part-time course” (*Cwrs rhan-amser dynodedig a bennir*”)means the course in respect of which the person is applying for support or, where the student’s status as an eligible part-time student has been transferred to the present designated part-time course as a result of one or more transfers of that status by the National Assembly from a part-time course (the “initial course”) in connection with which the National Assembly determined the student to be an eligible part-time student pursuant to regulations made under section 22 of the 1998 Act, the specified designated part-time course is the initial course.
 
 ## Annotations
+
+[^c-8d7d45e0f89012fa713ec7afdaff3306]: Commencement: Reg. 65 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00064]: Footnote: [1992 c. 4](https://www.legislation.gov.uk/ukpga/1992/4); Part VII was amended by the Housing Act [1991 (c. 52)](https://www.legislation.gov.uk/ukpga/1991/52), Schedule 19, the Local Government Finance Act [1992 (c. 14)](https://www.legislation.gov.uk/ukpga/1992/14), Schedule 9 and Schedule 14, the Jobseekers Act [1995 (c. 18)](https://www.legislation.gov.uk/ukpga/1995/18), Schedule 2 and Schedule 3, the Welfare Reform and Pensions Act [1999 (c. 30)](https://www.legislation.gov.uk/ukpga/1999/30), Schedule 8 and the State Pension Credit Act [2002 (c. 16)](https://www.legislation.gov.uk/ukpga/2002/16), Schedule 2 and Schedule 3 and the Civil Partnership Act [2004 (c. 33)](https://www.legislation.gov.uk/ukpga/2004/33), Schedule 24.
 

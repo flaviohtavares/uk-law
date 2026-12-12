@@ -3,7 +3,7 @@ title: Education Act 2002, section 135A
 act: Education Act 2002
 section: 135A
 status: revised-with-pending-changes
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32/section/135A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Education Act 2002, section 135A
 
-> **Warning: changes not yet applied to this text (67).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
+> **Warning: changes not yet applied to this text (67).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
 >
 > Extent: England, Wales.
 
@@ -79,6 +79,6 @@ summary: ''
 
 [^c-590dd6ad3c38f6474dfe4dd00be231f2]: Textual amendment: Words in s. 135A(2)(k) substituted (1.4.2012) by [Education Act 2011 (c. 21)](https://www.legislation.gov.uk/ukpga/2011/21), [s. 82(3)](https://www.legislation.gov.uk/ukpga/2011/21/section/82/3), [Sch. 13 para. 13(2)(b)](https://www.legislation.gov.uk/ukpga/2011/21/schedule/13/paragraph/13/2/b); [S.I. 2012/924](https://www.legislation.gov.uk/uksi/2012/924), [art. 2](https://www.legislation.gov.uk/uksi/2012/924/article/2)
 
-[^c-b7bd50f191dd2d1e760c295203953816]: Textual amendment: Words in s. 135A(4) inserted (29.4.2026 for specified purposes) by [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(3)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/3), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5)
+[^c-b7bd50f191dd2d1e760c295203953816]: Textual amendment: Words in [s. 135A(4)](https://www.legislation.gov.uk/ukpga/2002/32/section/135A/4) inserted (29.4.2026 for specified purposes, 18.11.2026 in so far as not already in force) by [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(3)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/3), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5); [S.I. 2026/1165](https://www.legislation.gov.uk/uksi/2026/1165), [reg. 3(c)](https://www.legislation.gov.uk/uksi/2026/1165/regulation/3/c) (with [reg. 2](https://www.legislation.gov.uk/uksi/2026/1165/regulation/2))
 
 [^c-8fdbf2c53abf54a50bb8e3f3fe8bdde0]: Textual amendment: Words in s. 135A(5) inserted (1.4.2012) by [Education Act 2011 (c. 21)](https://www.legislation.gov.uk/ukpga/2011/21), [s. 82(3)](https://www.legislation.gov.uk/ukpga/2011/21/section/82/3), [Sch. 13 para. 13(2)(c)](https://www.legislation.gov.uk/ukpga/2011/21/schedule/13/paragraph/13/2/c); [S.I. 2012/924](https://www.legislation.gov.uk/uksi/2012/924), [art. 2](https://www.legislation.gov.uk/uksi/2012/924/article/2)

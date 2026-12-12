@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 82
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '82'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/82
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 82
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 82. Overpayments
+## 82. Overpayments[^c-2d9a618bf7482466237bab0c987bf9c0]
+
+*Extent: E+W*
 
 (1) An eligible postgraduate student must, if so required by the National Assembly, repay any amount paid to the student under this Part which for whatever reason exceeds the amount of grant to which he or she is entitled under this Part.
 
@@ -41,3 +45,7 @@ summary: ''
 - (b) a payment of grant under this Part in respect of specialist equipment is made to the student after the student’s period of eligibility terminated.
 
 (8) Where there is an overpayment of the grant under this Part, the National Assembly may accept the return of specialist equipment purchased with the grant by way of recovery of all or part of the overpayment if it considers it is appropriate to do so.
+
+## Annotations
+
+[^c-2d9a618bf7482466237bab0c987bf9c0]: Commencement: Reg. 82 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

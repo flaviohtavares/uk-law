@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The European Forest Institute (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/1000-1499/1364-the-european-forest-institute-immunities-and-privileges-order-2024.md)
 - [The European Organization for Astronomical Research in the Southern Hemisphere and the European Space Agency (Immunities and Privileges) (Amendment) Order 2024](../uk-parliament/regulations/2024/0000-0499/368-the-european-organization-for-astronomical-research-in-the-southern-hemisphere-a.md) *(as originally made)*
 - [The Global Combat Air Programme International Government Organisation (Immunities and Privileges) Order 2024](../uk-parliament/regulations/2024/0500-0999/988-the-global-combat-air-programme-international-government-organisation-immunities.md)
-- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2024](../scotland/regulations/2024/0000-0499/158-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md) *(as originally made)*
+- [The International Organisations (Immunities and Privileges) (Scotland) Amendment Order 2024](../scotland/regulations/2024/0000-0499/158-the-international-organisations-immunities-and-privileges-scotland-amendment-ord.md)
 
 **2023**
 

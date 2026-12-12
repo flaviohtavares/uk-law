@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2002-07-24'
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Education Act 2002
 
-> **Warning: changes not yet applied to this text (67).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
+> **Warning: changes not yet applied to this text (67).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
 >
 > Extent: England, Wales.
 

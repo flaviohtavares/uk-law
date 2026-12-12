@@ -46,14 +46,14 @@ Coming into force
 
 The Secretary of State makes the following Order in exercise of the powers conferred by section 8 of the Animal Health Act 1981[^f00001] and now vested in the Secretary of State[^f00002].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-d82977d93b12808c5b9ce46efd0abeb6]
 
 This Order—
 
 - (a) may be cited as the Avian Influenza (H5N1) (Miscellaneous Amendments) Order 2007; and
 - (b) comes into force on 23rd November 2007.
 
-## 2. Amendment
+## 2. Amendment[^c-02a50a227609aa7c58b79253f6cc0e3e]
 
 (1) After article 14(2)(j) of the Avian Influenza (H5N1 in Poultry) (England) Order 2006[^f00003] insert—
 
@@ -88,6 +88,10 @@ An impact assessment has not been produced for this instrument as no impact on t
 [^f00001]: Footnote: [1981 c. 22](https://www.legislation.gov.uk/ukpga/1981/22).
 
 [^f00002]: Footnote: Functions conferred under the 1981 Act on “the Ministers” are now exercisable by the Secretary of State. Functions of “the Ministers” were transferred, so far as exercisable by the Secretaries of State for Scotland and Wales, to the Minister of Agriculture, Fisheries and Food by the Transfer of Functions (Agriculture and Food) Order 1999 ([S.I. 1999/3141](https://www.legislation.gov.uk/uksi/1999/3141)). Functions of the Minister of Agriculture, Fisheries and Food were then further transferred to the Secretary of State by the Ministry of Agriculture, Fisheries and Food (Dissolution) Order 2002 ([S.I. 2002/794](https://www.legislation.gov.uk/uksi/2002/794)).
+
+[^c-d82977d93b12808c5b9ce46efd0abeb6]: Commencement: Art. 1 in force at 23.11.2007, see [art. 1(b)](https://www.legislation.gov.uk/uksi/2007/3303/article/1/b)
+
+[^c-02a50a227609aa7c58b79253f6cc0e3e]: Commencement: Art. 2 in force at 23.11.2007, see [art. 1(b)](https://www.legislation.gov.uk/uksi/2007/3303/article/1/b)
 
 [^f00003]: Footnote: [S.I. 2006/3247](https://www.legislation.gov.uk/uksi/2006/3247).
 

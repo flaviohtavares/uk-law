@@ -6,18 +6,19 @@ Laws in force under the legislation.gov.uk subject heading **MEDICINES**. Repeal
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Medicines Act 1968](../uk-parliament/acts/public/1968/67-medicines-act-1968/README.md) *(changes pending)* — 313 regulations on this topic made under it
+- [Medicines Act 1968](../uk-parliament/acts/public/1968/67-medicines-act-1968/README.md) *(changes pending)* — 314 regulations on this topic made under it
 - [Medicines Act 1971](../uk-parliament/acts/public/1971/69-medicines-act-1971.md) — 32 regulations on this topic made under it
 - [Medicines and Medical Devices Act 2021](../uk-parliament/acts/public/2021/3-medicines-and-medical-devices-act-2021.md) — 16 regulations on this topic made under it
 
 ## Regulations
 
-449 in force.
+450 in force.
 
 **2026**
 
 - [The Human Medicines (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/381-the-human-medicines-amendment-regulations-2026.md) *(as originally made)*
 - [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (Commencement) Order of Council 2026](../uk-parliament/regulations/2026/0000-0499/110-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md) *(as originally made)*
+- [The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/219-the-medicines-pharmacies-applications-for-registration-and-fees-amendment-regula.md) *(as originally made)*
 
 **2025**
 

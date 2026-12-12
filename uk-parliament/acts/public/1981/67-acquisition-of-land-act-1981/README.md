@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1981/67
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1981/67/pdfs/ukpga_19810067_en.pdf
 - http://www.legislation.gov.uk/ukpga/1981/67/data.pdf
-pending_changes: 19
+pending_changes: 18
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Acquisition of Land Act 1981
 
-> **Warning: changes not yet applied to this text (19).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/67
+> **Warning: changes not yet applied to this text (18).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/67
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

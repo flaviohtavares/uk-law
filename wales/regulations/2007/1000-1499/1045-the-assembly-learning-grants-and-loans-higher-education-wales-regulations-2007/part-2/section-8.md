@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 8
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 8. Transfer of status
+## 8. Transfer of status[^c-242fa7eb3a004fdcf503e8d4379eb4de]
+
+*Extent: E+W*
 
 (1) Where an eligible student transfers to another course, the National Assembly must transfer the student’s status as an eligible student to that course where —
 
@@ -35,3 +39,7 @@ summary: ''
 (4) The National Assembly may re-assess the amount of support payable after the transfer.
 
 (5) An eligible student who transfers under paragraph (1) after the National Assembly has assessed his or her support in connection with the academic year of the course from which he or she is transferring but before he or she completes that year may not, in connection with the academic year of the course to which he or she transfers, apply for another grant or loan of a kind that he or she has already applied for under these Regulations in connection with the academic year of the course from which he or she is transferring unless otherwise provided.
+
+## Annotations
+
+[^c-242fa7eb3a004fdcf503e8d4379eb4de]: Commencement: Reg. 8 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

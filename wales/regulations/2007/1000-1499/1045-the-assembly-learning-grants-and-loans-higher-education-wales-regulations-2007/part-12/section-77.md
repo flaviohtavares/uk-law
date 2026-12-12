@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 77
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '77'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/77
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 77
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 77. Transfer of status
+## 77. Transfer of status[^c-f0ef5e484e1a3e20b12a8b957f3bd9d1]
+
+*Extent: E+W*
 
 (1) Where an eligible postgraduate student transfers to another postgraduate course, the National Assembly must transfer the student’s status as an eligible postgraduate student to that course where —
 
@@ -32,3 +36,7 @@ summary: ''
 (4) The National Assembly may re-assess the support after the transfer in accordance with this Part.
 
 (5) An eligible student who transfers under paragraph (1) after the National Assembly has determined his or her support in connection with the academic year of the course from which he or she is transferring but before he or she completes that year may not apply for another grant under this Part in connection with the academic year of the course to which he transfers.
+
+## Annotations
+
+[^c-f0ef5e484e1a3e20b12a8b957f3bd9d1]: Commencement: Reg. 77 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

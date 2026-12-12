@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 63
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '63'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 63
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 63. Designated part-time courses
+## 63. Designated part-time courses[^c-de940778babcfa857e013472425087bc]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (2), a part-time course is designated for the purposes of section 22(1) of the Act and regulation 62 if —
 
@@ -49,5 +53,7 @@ summary: ''
 (6) For the purposes of section 22 of the Act and regulation 62(1) the National Assembly may designate courses of higher education which are not designated by paragraph (1).
 
 ## Annotations
+
+[^c-de940778babcfa857e013472425087bc]: Commencement: Reg. 63 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00063]: Footnote: [1992 c. 13](https://www.legislation.gov.uk/ukpga/1992/13); section 65(3A) was inserted by the Teaching and Higher Education Act [1998 (c. 30)](https://www.legislation.gov.uk/ukpga/1998/30), section 27.

@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 55
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '55'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/55
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 55
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 55. Payment of grants or loans for fees
+## 55. Payment of grants or loans for fees[^c-48a6806404055282da4f726e8c39e2c4]
+
+*Extent: E+W*
 
 (1) The National Assembly must pay the grant or loan for fees for which a student qualifies to the institution to which the student is liable to make payment where it receives a request for payment from the relevant academic authority.
 
@@ -33,3 +37,7 @@ summary: ''
 
 - (a) before the expiry of a period of three months beginning with the first day of the academic year the eligible student ceases to attend the course; and
 - (b) the academic authority has determined or agreed that the student will not commence attending again during the academic year in respect of which the fees are payable or at all.
+
+## Annotations
+
+[^c-48a6806404055282da4f726e8c39e2c4]: Commencement: Reg. 55 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

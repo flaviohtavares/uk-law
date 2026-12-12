@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 36
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '36'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/36
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 36
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 36. Maintenance grant
+## 36. Maintenance grant[^c-b469194c98f6ec5d2056241a5cf9428e]
+
+*Extent: E+W*
 
 (1) A new system eligible student qualifies in accordance with this regulation for a maintenance grant for living costs in connection with his or her attendance on a designated course.
 
@@ -46,3 +50,7 @@ summary: ''
 - (b) where household income exceeds £17,920 but does not exceed £27,160, he or she receives an amount equal to **M-A** where **M** is £2,765 and **A** is £1 for every £6 by which household income exceeds £17,920;
 - (c) where household income exceeds £27,160 but does not exceed £38,325, he or she receives an amount equal to **RM — A**, where **RM** is £1,225 and **A** is £1 for every complete £9.50 by which household income exceeds £27,160;
 - (d) where the household income exceeds £38,325, no maintenance grant is payable.
+
+## Annotations
+
+[^c-b469194c98f6ec5d2056241a5cf9428e]: Commencement: Reg. 36 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

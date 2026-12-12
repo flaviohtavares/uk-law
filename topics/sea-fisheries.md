@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **SEA FISHERIES**. Re
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Sea Fish (Conservation) Act 1967](../uk-parliament/acts/public/1967/84-sea-fish-conservation-act-1967.md) — 209 regulations on this topic made under it
-- [Fisheries Act 1981](../uk-parliament/acts/public/1981/29-fisheries-act-1981/README.md) *(changes pending)* — 143 regulations on this topic made under it
+- [Fisheries Act 1981](../uk-parliament/acts/public/1981/29-fisheries-act-1981/README.md) *(changes pending)* — 142 regulations on this topic made under it
 - [Sea Fisheries (Shellfish) Act 1967](../uk-parliament/acts/public/1967/83-sea-fisheries-shellfish-act-1967.md) *(changes pending)* — 65 regulations on this topic made under it
 - [Inshore Fishing (Scotland) Act 1984](../uk-parliament/acts/public/1984/26-inshore-fishing-scotland-act-1984.md) — 30 regulations on this topic made under it
 - [Sea Fisheries Act 1968](../uk-parliament/acts/public/1968/77-sea-fisheries-act-1968.md) — 20 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-610 in force.
+609 in force.
 
 **2026**
 
@@ -262,7 +262,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Conservation of Seals (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/126-the-conservation-of-seals-scotland-order-2007.md) *(as originally made)*
-- [The Decommissioning of Fishing Vessels Scheme 2007](../uk-parliament/regulations/2007/0000-0499/312-the-decommissioning-of-fishing-vessels-scheme-2007.md) *(changes pending)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) (No. 2) Order 2007](../scotland/regulations/2007/0000-0499/240-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-no-2-order-2007.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Order 2007](../scotland/regulations/2007/0000-0499/186-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-order-2007.md) *(as originally made)*
 - [The Inshore Fishing (Prohibited Methods of Fishing) (Firth of Lorn) Revocation Order 2007](../scotland/regulations/2007/0000-0499/239-the-inshore-fishing-prohibited-methods-of-fishing-firth-of-lorn-revocation-order.md) *(as originally made)*

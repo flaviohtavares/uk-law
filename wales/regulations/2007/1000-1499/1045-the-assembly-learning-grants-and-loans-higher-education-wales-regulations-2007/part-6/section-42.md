@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 42
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '42'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/42
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 42
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 42. Students with reduced entitlement
+## 42. Students with reduced entitlement[^c-c7afd15e1fad5b9f20143024b7cddbc1]
+
+*Extent: E+W*
 
 (1) Subject to regulations 43 to 48, the maximum amount of loan for living costs for which a student with reduced entitlement qualifies in respect of an academic year of a course (other than the final year of a course than is not an accelerated course) is —
 
@@ -79,3 +83,7 @@ summary: ''
   - (i) £ 610 where the student is a type 1 teacher training student who opts not to provide the information needed to calculate the household income when applying for a maintenance grant and who qualifies for a maintenance grant of £ 610;
   - (ii) £ 1,225 where the student is a type 2 teacher training student who opts not to provide the information needed to calculate the household income when applying for a maintenance grant and who qualifies for a maintenance grant of £ 1,225;
   - (iii) nil where the student is not a type 1 or type 2 teacher training student.
+
+## Annotations
+
+[^c-c7afd15e1fad5b9f20143024b7cddbc1]: Commencement: Reg. 42 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

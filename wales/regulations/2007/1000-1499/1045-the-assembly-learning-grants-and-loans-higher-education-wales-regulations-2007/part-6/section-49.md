@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 49
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '49'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/49
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 49
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 49. Interpretation of Part 6
+## 49. Interpretation of Part 6[^c-4dbbcb534a6565d56559b416aa3af0bd]
+
+*Extent: E+W*
 
 (1) In this Part —
 
@@ -34,3 +38,7 @@ summary: ''
   - (ii) is not eligible for a grant for living costs in respect of the academic year by virtue of regulation 23(3)(c) or 23(5);
   - (iii) opts when applying for a loan for living costs not to provide the information needed to calculate the household income or
   - (iv) where the duration of a graduate-entry or postgraduate-level course for the initial training of teachers is only one academic year, that year is not to be treated as the final year.
+
+## Annotations
+
+[^c-4dbbcb534a6565d56559b416aa3af0bd]: Commencement: Reg. 49 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

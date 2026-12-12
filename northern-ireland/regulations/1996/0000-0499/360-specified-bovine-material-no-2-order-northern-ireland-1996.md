@@ -3,13 +3,13 @@ title: Specified Bovine Material (No. 2) Order (Northern Ireland) 1996
 id: nisr/1996/360
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-01'
-text_date: null
-extent: null
+text_date: '1996-08-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/360
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/360/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/360/data.pdf
 pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Specified Bovine Material (No. 2) Order (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 1996-08-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/360
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 360
 

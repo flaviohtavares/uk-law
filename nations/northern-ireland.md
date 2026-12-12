@@ -1357,11 +1357,11 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Northern Ireland Statutory Rules
 
-7288 in force, by year:
+7290 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](../northern-ireland/regulations/2026/) | 140 |
+| [2026](../northern-ireland/regulations/2026/) | 142 |
 | [2025](../northern-ireland/regulations/2025/) | 116 |
 | [2024](../northern-ireland/regulations/2024/) | 120 |
 | [2023](../northern-ireland/regulations/2023/) | 127 |

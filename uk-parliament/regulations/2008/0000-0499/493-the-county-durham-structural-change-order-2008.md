@@ -3,15 +3,15 @@ title: The County Durham (Structural Change) Order 2008
 id: uksi/2008/493
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-25'
-text_date: '2008-02-26'
+text_date: '2009-03-31'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/493
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/493/pdfs/uksi_20080493_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/493/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The County Durham (Structural Change) Order 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-02-26. See https://www.legislation.gov.uk/changes/affected/uksi/2008/493
+> Text as at 2009-03-31.
 >
 > Extent: England, Wales.
 
@@ -83,6 +83,8 @@ In this Order—
 (1) On and after 1st April 2009 the County Durham council shall be the sole principal authority for County Durham.
 
 (2) For the purposes of enactments relating to local government, there shall be a new district, whose area shall be co-terminous with that of County Durham; and the name of that new district shall be County Durham.
+
+(3)[^c-566744aa26d7cf28484c2fd9507f5179] If the council for the county of Durham passes a resolution that the word “County” should be omitted from its name, its name shall be “The Durham Council” and subsection (3) of section 2 of the 1972 Act (constitution of principal counties in England) shall cease to apply so far as it prescribes the name of that council.
 
 ### 4. Abolition of districts and winding up and dissolution of district councils[^c-c88457d89f61ce9f29e90b20a98cce84]
 
@@ -361,6 +363,8 @@ A full impact assessment has been produced for this and other orders that provid
 [^f00005]: Footnote: *See* section 37 of the Representation of the People Act [1983 (c.2)](https://www.legislation.gov.uk/ukpga/1983/2).
 
 [^c-0388c06277305a9cf91c60e108e794db]: Commencement: Art. 3 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/493/article/1)
+
+[^c-566744aa26d7cf28484c2fd9507f5179]: Textual amendment: [Art. 3(3)](https://www.legislation.gov.uk/uksi/2008/493/article/3/3) inserted (31.3.2009) by [The Local Government (Structural Changes) (Miscellaneous Amendments and Other Provision) Order 2009 (S.I. 2009/837)](https://www.legislation.gov.uk/uksi/2009/837), [arts. 1](https://www.legislation.gov.uk/uksi/2009/837/article/1), [7](https://www.legislation.gov.uk/uksi/2009/837/article/7)
 
 [^c-c88457d89f61ce9f29e90b20a98cce84]: Commencement: Art. 4 in force at 26.2.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/493/article/1)
 

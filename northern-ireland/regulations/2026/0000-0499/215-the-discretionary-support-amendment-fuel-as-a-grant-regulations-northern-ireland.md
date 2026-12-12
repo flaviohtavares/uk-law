@@ -3,15 +3,15 @@ title: The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Nort
 id: nisr/2026/215
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-12-08'
-text_date: null
-extent: null
+text_date: '2026-12-08'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/215
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/215/pdfs/nisrem_20260215_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/215/pdfs/nisr_20260215_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/215/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/215/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,13 @@ summary: ''
 
 # The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-08.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 215
 
@@ -42,13 +48,13 @@ The Department for Communities[^f00001] in exercise of the powers conferred by A
 
 In accordance with Article 135(5) of that Order, a draft of these Regulations was laid before, and approved by a resolution of, the Assembly.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-7d86816f55eeb018857b7051e40363e6]
 
 (1) These Regulations may be cited as the Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026.
 
 (2) These Regulations come into operation on 6th January 2027.
 
-## 2. Amendment to the Discretionary Support Regulations
+## 2. Amendment to the Discretionary Support Regulations[^c-c673d7bcd3d93c709b5ddd131c4c2b6f]
 
 In Schedule 2 (Discretionary support grants – excluded items and services) to the Discretionary Support Regulations (Northern Ireland) 2016[^f00003] omit paragraph 19.
 
@@ -79,5 +85,9 @@ An impact assessment has been produced for this Statutory Rule.
 [^f00001]: Footnote: See section 1(7) of the Departments Act (Northern Ireland) [2016 (c. 5 (N.I.))](https://www.legislation.gov.uk/nia/2016/5) and [S.R. 2016 No. 76](https://www.legislation.gov.uk/nisr/2016/76)
 
 [^f00002]: Footnote: [S.I. 2015 No. 2006 (N.I. 1)](https://www.legislation.gov.uk/nisi/2015/2006)
+
+[^c-7d86816f55eeb018857b7051e40363e6]: Commencement: Reg. 1 in operation at 6.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/215/regulation/1/2)
+
+[^c-c673d7bcd3d93c709b5ddd131c4c2b6f]: Commencement: Reg. 2 in operation at 6.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/215/regulation/1/2)
 
 [^f00003]: Footnote: [S.R. 2016 No.270](https://www.legislation.gov.uk/nisr/2016/270)

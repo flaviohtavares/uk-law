@@ -12,11 +12,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-112 in force.
+114 in force.
 
 **2026**
 
 - [The Global Human Rights and International Humanitarian Law Sanctions (Overseas Territories) Order 2026](../uk-parliament/regulations/2026/1000-1499/1089-the-global-human-rights-and-international-humanitarian-law-sanctions-overseas-te.md) *(as originally made)*
+- [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1318-the-russia-sanctions-overseas-territories-amendment-order-2026.md) *(as originally made)*
+- [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026](../uk-parliament/regulations/2026/1000-1499/1321-the-sanctions-miscellaneous-amendments-overseas-territories-order-2026.md) *(as originally made)*
 
 **2025**
 

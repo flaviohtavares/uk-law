@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 54
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '54'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/54
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 54
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 54. Application of contribution
+## 54. Application of contribution[^c-b17548b8bb73313c54529c3db3956e64]
+
+*Extent: E+W*
 
 (1) Subject to paragraphs (2) and (3), an amount equal to the contribution calculated under Schedule 5 must be applied until it is extinguished against the amount of the particular grants and loans for which the eligible student qualifies as follows —
 
@@ -81,3 +85,7 @@ summary: ''
 (10) The loan for living costs payable in respect of an academic year to a type 2 teacher training student who has a household income exceeding £38,810 is the amount left after deducting £1,225 from the amount of loan for living costs left after applying the contribution in accordance with this regulation.
 
 (11) Categories 1 to 5 have the meaning given in regulation 49.
+
+## Annotations
+
+[^c-b17548b8bb73313c54529c3db3956e64]: Commencement: Reg. 54 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

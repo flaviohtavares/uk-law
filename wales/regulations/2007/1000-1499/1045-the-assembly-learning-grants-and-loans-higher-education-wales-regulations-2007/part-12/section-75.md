@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 75
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '75'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/75
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 75
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 75. Designated postgraduate courses
+## 75. Designated postgraduate courses[^c-b9cdbc88f92b149df6f66ccd305c384c]
+
+*Extent: E+W*
 
 (1) A postgraduate course is designated for the purposes of section 22(1) of the Act and regulation 74 if —
 
@@ -46,5 +50,7 @@ summary: ''
 (4) For the purposes of section 22 of the Act and regulation 74, the National Assembly may designate courses of higher education which are not designated under paragraph (1).
 
 ## Annotations
+
+[^c-b9cdbc88f92b149df6f66ccd305c384c]: Commencement: Reg. 75 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00069]: Footnote: [1992 c. 13](https://www.legislation.gov.uk/ukpga/1992/13); section 65(3A) was inserted by the Teaching and Higher Education Act [1998 (c. 30)](https://www.legislation.gov.uk/ukpga/1998/30), section 27.

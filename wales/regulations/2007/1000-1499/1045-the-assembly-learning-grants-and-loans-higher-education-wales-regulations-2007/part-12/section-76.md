@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 76
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '76'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/76
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 76
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 76. Period of eligibility
+## 76. Period of eligibility[^c-b8fc86dfdf0be57dda335480bb8be723]
+
+*Extent: E+W*
 
 (1) An eligible postgraduate student retains his or her status as an eligible postgraduate student until the status is terminated in accordance with this regulation and regulations 4 and 6.
 
@@ -36,3 +40,7 @@ summary: ''
 - (c) treat any support paid to the student as an overpayment which may be recovered under regulation 82.
 
 (7) Where the period of eligibility terminates on or before the expiry of the period ordinarily required for the completion of the designated postgraduate course, the National Assembly may, at any time, renew the period of eligibility for such periods as it determines.
+
+## Annotations
+
+[^c-b8fc86dfdf0be57dda335480bb8be723]: Commencement: Reg. 76 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

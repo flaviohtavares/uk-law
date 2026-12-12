@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 15
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '15'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/15
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 15
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 15. Grants for fees: Qualifying conditions for old system eligible students
+## 15. Grants for fees: Qualifying conditions for old system eligible students[^c-a9fe8b2952e4df79434514782da752ee]
+
+*Extent: E+W*
 
 (1) Subject to regulations 6 and 7, an old system eligible student qualifies in accordance with this regulation for a grant in respect of the fees[^f00041] for an academic year payable by the student in respect of, or otherwise in connection with, the student’s attendance on a designated course.
 
@@ -30,6 +34,8 @@ summary: ''
 - (d) he or she is undertaking a flexible postgraduate ITT course.
 
 ## Annotations
+
+[^c-a9fe8b2952e4df79434514782da752ee]: Commencement: Reg. 15 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00041]: Footnote: “fees” (“*ffioedd*”) is defined in section 28(1) of the Teaching and Higher Education Act [1998 (c. 30)](https://www.legislation.gov.uk/ukpga/1998/30).
 

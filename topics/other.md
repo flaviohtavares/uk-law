@@ -901,7 +901,7 @@ Headings used on very few laws, often a variant spelling of a bigger topic. [All
 ## Interpretation of Legislation
 - [Legislation (Wales) Act 2019](../wales/acts/2019/4-legislation-wales-act-2019/README.md)
 - [The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2020](../wales/regulations/2020/1000-1499/1356-the-legislation-wales-act-2019-amendment-of-schedule-1-regulations-2020.md)
-- [The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2026](../wales/regulations/2026/0000-0499/143-the-legislation-wales-act-2019-amendment-of-schedule-1-regulations-2026.md) *(as originally made)*
+- [The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2026](../wales/regulations/2026/0000-0499/143-the-legislation-wales-act-2019-amendment-of-schedule-1-regulations-2026.md)
 - [The Legislation (Wales) Act 2019 (Commencement) Order 2019](../wales/regulations/2019/1000-1499/1333-the-legislation-wales-act-2019-commencement-order-2019.md) *(as originally made)*
 
 ## Inventions
@@ -1989,7 +1989,7 @@ Headings used on very few laws, often a variant spelling of a bigger topic. [All
 - [The Water Act 1983 (National Water Council Appointed Day) Order 1983](../uk-parliament/regulations/1983/1000-1499/1235-the-water-act-1983-national-water-council-appointed-day-order-1983.md) *(as originally made)*
 
 ## Welfare Reform
-- [The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/215-the-discretionary-support-amendment-fuel-as-a-grant-regulations-northern-ireland.md) *(as originally made)*
+- [The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/215-the-discretionary-support-amendment-fuel-as-a-grant-regulations-northern-ireland.md)
 - [The Discretionary Support Regulations (Northern Ireland) 2016](../northern-ireland/regulations/2016/0000-0499/270-the-discretionary-support-regulations-northern-ireland-2016/README.md)
 
 ## Welsh Tribunals

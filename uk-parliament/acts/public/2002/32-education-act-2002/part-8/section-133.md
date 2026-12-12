@@ -3,7 +3,7 @@ title: Education Act 2002, section 133
 act: Education Act 2002
 section: '133'
 status: revised-with-pending-changes
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32/section/133
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Education Act 2002, section 133
 
-> **Warning: changes not yet applied to this text (67).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
+> **Warning: changes not yet applied to this text (67).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
 >
 > Extent: England, Wales.
 
@@ -43,7 +43,7 @@ summary: ''
 
 (6) In this section “**school**” means—
 
-- (a) a school maintained by a local authority[^c-379c0a8ab791aad4cda0b42dbea5f020], or *(affected by repeal, see note)*[^c-362722d0a654a9d50defda7af4a1ee8c]
+- (a) a school maintained by a local authority[^c-379c0a8ab791aad4cda0b42dbea5f020], [^c-362722d0a654a9d50defda7af4a1ee8c]...
 - (b) a special school not so maintained , or[^c-ff833be9de07d38f741c11dec41b2fbd]
 - (c) Academies of a description specified by the Secretary of State in regulations under this section.
 
@@ -57,6 +57,6 @@ summary: ''
 
 [^c-379c0a8ab791aad4cda0b42dbea5f020]: Textual amendment: Words in Act substituted (5.5.2010) by [The Local Education Authorities and Children’s Services Authorities (Integration of Functions) Order 2010 (S.I. 2010/1158)](https://www.legislation.gov.uk/uksi/2010/1158), [art. 1](https://www.legislation.gov.uk/uksi/2010/1158/article/1), [Sch. 2 para. 11(2)](https://www.legislation.gov.uk/uksi/2010/1158/schedule/2/paragraph/11/2)
 
-[^c-362722d0a654a9d50defda7af4a1ee8c]: Textual amendment: Word in s. 133(6) omitted (29.4.2026 for specified purposes) by virtue of [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(2)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/2/a), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5)
+[^c-362722d0a654a9d50defda7af4a1ee8c]: Textual amendment: Word in s. 133(6) omitted (29.4.2026 for specified purposes, 18.11.2026 in so far as not already in force) by virtue of [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(2)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/2/a), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5); [S.I. 2026/1165](https://www.legislation.gov.uk/uksi/2026/1165), [reg. 3(c)](https://www.legislation.gov.uk/uksi/2026/1165/regulation/3/c) (with [reg. 2](https://www.legislation.gov.uk/uksi/2026/1165/regulation/2))
 
-[^c-ff833be9de07d38f741c11dec41b2fbd]: Textual amendment: S. 133(6)(c) and word inserted (29.4.2026 for specified purposes) by [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(2)(b)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/2/b), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5)
+[^c-ff833be9de07d38f741c11dec41b2fbd]: Textual amendment: S. 133(6)(c) and word inserted (29.4.2026 for specified purposes, 18.11.2026 in so far as not already in force) by [Children’s Wellbeing and Schools Act 2026 (c. 21)](https://www.legislation.gov.uk/ukpga/2026/21), [ss. 53(2)(b)](https://www.legislation.gov.uk/ukpga/2026/21/section/53/2/b), [78(1)(a)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/1/a)[(5)](https://www.legislation.gov.uk/ukpga/2026/21/section/78/5); [S.I. 2026/1165](https://www.legislation.gov.uk/uksi/2026/1165), [reg. 3(c)](https://www.legislation.gov.uk/uksi/2026/1165/regulation/3/c) (with [reg. 2](https://www.legislation.gov.uk/uksi/2026/1165/regulation/2))

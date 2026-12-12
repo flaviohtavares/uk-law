@@ -21,10 +21,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-223 in force.
+225 in force.
 
 **2026**
 
+- [The Code of Practice (Fair and Transparent Distribution of Tips) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1311-the-code-of-practice-fair-and-transparent-distribution-of-tips-regulations-2026.md) *(as originally made)*
+- [The Employment Rights Act 2025 (Commencement No. 7) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1293-the-employment-rights-act-2025-commencement-no-7-amendment-regulations-2026.md) *(as originally made)*
 - [The Employment Rights Act 2025 (Enforcement) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/302-the-employment-rights-act-2025-enforcement-consequential-amendments-regulations.md) *(as originally made)*
 - [The Employment Rights Act 2025 (Investigatory Powers) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/351-the-employment-rights-act-2025-investigatory-powers-consequential-amendments-reg.md) *(as originally made)*
 - [The Parental Bereavement Leave and Pay (Miscarriage) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/63-the-parental-bereavement-leave-and-pay-miscarriage-regulations-northern-ireland.md)

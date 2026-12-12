@@ -6,14 +6,16 @@ Laws in force under the legislation.gov.uk subject heading **INTERNATIONAL DEVEL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [International Development Act 2002](../uk-parliament/acts/public/2002/1-international-development-act-2002.md) — 71 regulations on this topic made under it
+- [International Development Act 2002](../uk-parliament/acts/public/2002/1-international-development-act-2002.md) — 73 regulations on this topic made under it
 
 ## Regulations
 
-77 in force.
+79 in force.
 
 **2026**
 
+- [The African Development Bank (Seventeenth Replenishment of the African Development Fund) Order 2026](../uk-parliament/regulations/2026/1000-1499/1316-the-african-development-bank-seventeenth-replenishment-of-the-african-developmen.md) *(as originally made)*
+- [The African Development Fund (Multilateral Debt Relief Initiative) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1317-the-african-development-fund-multilateral-debt-relief-initiative-amendment-order.md) *(as originally made)*
 - [The Caribbean Development Bank (Eleventh Replenishment of the Special Development Fund (Unified)) Order 2026](../uk-parliament/regulations/2026/0000-0499/365-the-caribbean-development-bank-eleventh-replenishment-of-the-special-development.md) *(as originally made)*
 - [The International Development Association (Twenty-First Replenishment) Order 2026](../uk-parliament/regulations/2026/0000-0499/127-the-international-development-association-twenty-first-replenishment-order-2026.md) *(as originally made)*
 - [The International Fund for Agricultural Development (Thirteenth Replenishment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1314-the-international-fund-for-agricultural-development-thirteenth-replenishment-ord.md) *(as originally made)*

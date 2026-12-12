@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 14
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '14'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/14
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 14
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 14. Events
+## 14. Events[^c-a533cc71408a0e73e9a1ace550c3908b]
+
+*Extent: E+W*
 
 The events are —
 
@@ -25,3 +29,7 @@ The events are —
 - (e) the student acquires the right of permanent residence ;
 - (f) the student becomes a person described in paragraph 6(1)(a) of Schedule 1; or
 - (g) the student becomes the child of a Swiss national.
+
+## Annotations
+
+[^c-a533cc71408a0e73e9a1ace550c3908b]: Commencement: Reg. 14 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 56
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '56'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/56
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 56
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 56. Payment of grants for living costs
+## 56. Payment of grants for living costs[^c-c158dbaabf79da956b0e9e3d23e32c10]
+
+*Extent: E+W*
 
 (1) Subject to the following paragraphs, the National Assembly may pay support under Part 5 in such instalments (if any) and at such times as it considers appropriate.
 
@@ -59,3 +63,7 @@ summary: ''
 - (b) if the determination decreases the amount of that grant for which the student qualifies it must subtract the amount of the decrease from the amount of that grant which remains to be paid;
 - (c) if the amount of the decrease is greater than the amount of that grant remaining to be paid the latter amount is reduced to nil and the balance subtracted from any other grant for living and other costs for which the student qualifies in respect of the academic year;
 - (d) any remaining overpayment is recoverable in accordance with regulation 60 .
+
+## Annotations
+
+[^c-c158dbaabf79da956b0e9e3d23e32c10]: Commencement: Reg. 56 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

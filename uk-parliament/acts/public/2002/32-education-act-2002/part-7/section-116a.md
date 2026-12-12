@@ -3,7 +3,7 @@ title: Education Act 2002, section 116A
 act: Education Act 2002
 section: 116A
 status: repealed
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32/section/116A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

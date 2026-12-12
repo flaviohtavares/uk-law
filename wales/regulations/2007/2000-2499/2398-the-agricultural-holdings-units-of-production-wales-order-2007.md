@@ -3,14 +3,14 @@ title: The Agricultural Holdings (Units of Production) (Wales) Order 2007
 id: wsi/2007/2398
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-08-14'
-text_date: null
-extent: null
+text_date: '2007-09-07'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/2398
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/2398/pdfs/wsi_20072398_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/2398/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/2398/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Agricultural Holdings (Units of Production) (Wales) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-09-07. See https://www.legislation.gov.uk/changes/affected/wsi/2007/2398
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 2398 (W.199)
 
@@ -41,7 +45,7 @@ Coming into force
 
 The Welsh Ministers in exercise of the powers conferred by paragraph 4 of Schedule 6 to the Agricultural Holdings Act 1986[^f00001], and now vested in them[^f00002], make the following Order:—
 
-## 1. Title, commencement and interpretation
+## 1. Title, commencement and interpretation[^c-af226924db601b0d0479d562fd879439]
 
 (1) The title of this Order is the Agricultural Holdings (Units of Production) (Wales) Order 2007 and it comes into force on \[date\]
 
@@ -58,7 +62,7 @@ The Welsh Ministers in exercise of the powers conferred by paragraph 4 of Schedu
 - “severely disadvantaged land” (*tir tan anfantais ddifrifol*”) means the area of land shown coloured in pink on the designated maps;
 - “Tir Mynydd payment” (“*Taliad Tir Mynydd*”) means financial assistance paid in accordance with regulation 3 of the Rural Development Programmes (Wales) Regulations 2006[^f00005].
 
-## 2. Assessment of productive capacity of land
+## 2. Assessment of productive capacity of land[^c-f6674b5c0d83176a0dedc34c275e465d]
 
 (1) Paragraphs (2) and (3) of this article have effect for the purpose of the assessment of the productive capacity of a unit of agricultural land situated in Wales, in order to determine whether that unit is a commercial unit of agricultural land within the meaning of paragraph 3(1) of Schedule 6 to the Agricultural Holdings Act 1986.
 
@@ -72,7 +76,7 @@ The Welsh Ministers in exercise of the powers conferred by paragraph 4 of Schedu
 - (a) the unit of production prescribed in relation to that use of the land is the unit specified in column 2 of that Schedule opposite to that entry, and
 - (b) the amount determined for the period of 12 months beginning with 12 September 2006 as the net annual income from that unit of production in that period is the amount in the entry in column 3 of that Schedule opposite to that entry.
 
-## 3. Revocation
+## 3. Revocation[^c-b7a525f8269242c794b33838f4ca33dc]
 
 The Agricultural Holdings (Units of Production) (Wales) Order 2006[^f00006] is revoked.
 
@@ -82,7 +86,7 @@ Minister for Rural Affairs, one of the Welsh Ministers
 
 14 August 2007
 
-## SCHEDULE — PRESCRIBED UNITS OF PRODUCTION AND DETERMINATION OF NET ANNUAL INCOME
+## SCHEDULE — PRESCRIBED UNITS OF PRODUCTION AND DETERMINATION OF NET ANNUAL INCOME[^c-daa48638ae87e0639c773b0841046016]
 
 Article 2
 
@@ -177,13 +181,21 @@ This Order includes net annual income figures for land which was in 2005 an elig
 
 [^f00002]: Footnote: Functions conferred under the Agricultural Holdings Act 1986 were transferred to the National Assembly for Wales by virtue of S.I. [1999/672](https://www.legislation.gov.uk/uksi/1999/672) and S.I. [2004/3044](https://www.legislation.gov.uk/uksi/2004/3044) and are exercisable by the Welsh Ministers by virtue of s.162 and paragraph 30 of Schedule 11 of the Government of Wales Act [2006 c. 32](https://www.legislation.gov.uk/ukpga/2006/32).
 
+[^c-af226924db601b0d0479d562fd879439]: Commencement: Art. 1 in force at 7.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2398/article/1/1)
+
 [^f00003]: Footnote: O.J. No. L 270, 21.10.2003, p.1.
 
 [^f00004]: Footnote: O.J. No. L 208, 29.7.2006, p.3.
 
 [^f00005]: Footnote: S.I. [2006/3343 (W.304)](https://www.legislation.gov.uk/wsi/2006/3343).
 
+[^c-f6674b5c0d83176a0dedc34c275e465d]: Commencement: Art. 2 in force at 7.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2398/article/1/1)
+
+[^c-b7a525f8269242c794b33838f4ca33dc]: Commencement: Art. 3 in force at 7.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2398/article/1/1)
+
 [^f00006]: Footnote: [2006/2796 (W.133)](https://www.legislation.gov.uk/wsi/2006/2796).
+
+[^c-daa48638ae87e0639c773b0841046016]: Commencement: Sch. in force at 7.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/wsi/2007/2398/article/1/1)
 
 [^f01000]: Footnote: (1)
 

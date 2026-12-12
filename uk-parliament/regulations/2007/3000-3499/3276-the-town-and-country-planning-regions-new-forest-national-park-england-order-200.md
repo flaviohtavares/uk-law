@@ -3,16 +3,16 @@ title: The Town and Country Planning (Regions) (New Forest National Park) (Engla
 id: uksi/2007/3276
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-13'
-text_date: null
-extent: null
+text_date: '2007-11-13'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/3276
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3276/pdfs/uksiem_20073276_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3276/pdfs/uksi_20073276_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3276/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/3276/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Town and Country Planning (Regions) (New Forest National Park) (England) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-11-13. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3276
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 3276
 
@@ -42,13 +48,13 @@ Coming into force
 
 The Secretary of State for Communities and Local Government, in exercise of the powers conferred by section 12(2) of the Planning and Compulsory Purchase Act 2004[^f00001], makes the following Order:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-b2562668a17ba6345f63c3ecc14a3414]
 
 (1) This Order may be cited as the Town and Country Planning (Regions) (New Forest National Park) (England) Order 2007 and shall come into force on 18th December 2007.
 
 (2) This Order applies in relation to England only.
 
-## 2. Treatment of area within New Forest National Park
+## 2. Treatment of area within New Forest National Park[^c-ffe6f247bba5df5f0f89007bab566a7b]
 
 The Secretary of State directs that the area of the New Forest National Park (which falls within the South East region and the South West region) is treated as falling wholly within the South East region.
 
@@ -77,3 +83,7 @@ A full regulatory impact assessment has not been produced for this instrument as
 ## Annotations
 
 [^f00001]: Footnote: [2004 c.5](https://www.legislation.gov.uk/ukpga/2004/5).
+
+[^c-b2562668a17ba6345f63c3ecc14a3414]: Commencement: Art. 1 in force at 18.12.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/3276/article/1/1)
+
+[^c-ffe6f247bba5df5f0f89007bab566a7b]: Commencement: Art. 2 in force at 18.12.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/3276/article/1/1)

@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 29
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '29'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/29
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 29
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 29. Grants for dependants — calculations
+## 29. Grants for dependants — calculations[^c-36ace1e4bced1764dd6edb6850afd7be]
+
+*Extent: E+W*
 
 (1) Subject to the following paragraphs, the amount payable in respect of a particular element of the grant for dependants for which the eligible student qualifies under regulations 26 to 28 is the amount of that element remaining after applying, until it is extinguished, an amount equal to (**A — B**) as follows and in the following order —
 
@@ -63,3 +67,7 @@ summary: ''
 
 - (a) in the case of a person referred to in paragraph (8)(d), a quarter which begins after the relevant event occurs other than a quarter during which, in the opinion of the National Assembly, the longest of any vacation occurs;
 - (b) otherwise, a quarter other than the one quarter during which, in the opinion of the National Assembly, the longest of any vacation occurs.
+
+## Annotations
+
+[^c-36ace1e4bced1764dd6edb6850afd7be]: Commencement: Reg. 29 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)

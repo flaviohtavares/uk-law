@@ -3,16 +3,16 @@ title: The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Nort
 id: nisr/2026/216
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-08'
-text_date: null
-extent: null
+text_date: '2026-12-08'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/216
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/216/pdfs/nisrem_20260216_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/216/pdfs/nisr_20260216_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/216/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/216/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 2026-12-08. See https://www.legislation.gov.uk/changes/affected/nisr/2026/216
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 216
 
@@ -38,17 +44,17 @@ Coming into operation
 
 The Department of Agriculture, Environment and Rural Affairs[^f00001] makes these Regulations in exercise of the powers conferred by section 11 of, and paragraph 11M of Part 1C of Schedule 2 to, the European Union (Withdrawal) Act 2018[^f00002]
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-d0784b7c0a297b9207f9e8c4a77cc988]
 
 (1) These Regulations may be cited as the Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026 and come into operation on 25 January 2027.
 
 (2) The Interpretation Act (Northern Ireland) 1954[^f00003], shall apply to these Regulations as it applies to an Act of the Assembly.
 
-## 2. Amendments to the Greenhouse Gas Emissions Trading Scheme Regulations 2012
+## 2. Amendments to the Greenhouse Gas Emissions Trading Scheme Regulations 2012[^c-34085715741718994ee6e9ee87d2dff8]
 
 The Greenhouse Gas Emissions Trading Scheme Regulations 2012[^f00004] are amended in accordance with regulations 3 to 15.
 
-## 3. Application
+## 3. Application[^c-88f77b8559183295826f809ab8b231e0]
 
 After regulation 1A, insert—
 
@@ -78,7 +84,7 @@ After regulation 1A, insert—
 >
 > (6) In this regulation, “**five-year period**” means the period referred to in Article 11(1), second sub-paragraph, of the Directive.”
 
-## 4. Amendments to definitions
+## 4. Amendments to definitions[^c-af9ce28ea04b65406847acb5649a3190]
 
 In regulation 3—
 
@@ -113,31 +119,31 @@ In regulation 3—
   - (iii) “the Registries Regulation 2013”,
   - (iv) “the UK Registry”.
 
-## 5. Provision of Information
+## 5. Provision of Information[^c-39496ce734136e3aa7066ccd902f712f]
 
 In regulation 45 omit paragraphs (6)(d) and (e).
 
-## 6. Failure to comply with the condition of a permit
+## 6. Failure to comply with the condition of a permit[^c-76f030c8be816cfd211154614c1a71db]
 
 In regulation 53 omit paragraph (1)(c) and the “or” which precedes it.
 
-## 7. Failure to surrender allowances
+## 7. Failure to surrender allowances[^c-534726e00fcd7d41f96e19ae293e403b]
 
 In regulation 54(5)(b) for “April” substitute “September”.
 
-## 8. Appeals: Interpretation
+## 8. Appeals: Interpretation[^c-bfa28be1ace17973b1053d363e049594]
 
 In regulation 72(b)(ii) omit “or the KP registry administrator”.
 
-## 9. Rights of appeal: registries
+## 9. Rights of appeal: registries[^c-7211959c8d973402e61f9a10623cb0fb]
 
 In regulation 74(1) omit “or KP registry administrator[^f00008]”.
 
-## 10. Determination of an appeal
+## 10. Determination of an appeal[^c-0128f320e94a00ad97e2458fb10fbd5c]
 
 In regulation 77(2) omit “or the KP registry administrator”.
 
-## 11. The Union Registry
+## 11. The Union Registry[^c-d8c9c818785283f1dfaa34c8d78ca853]
 
 In regulation 80—
 
@@ -146,24 +152,24 @@ In regulation 80—
 - (c) In paragraph (15) omit “or the KP registry administrator”;
 - (d) In paragraph (15)(a) omit “or the UK Registry”.
 
-## 12. The UK Registry
+## 12. The UK Registry[^c-a040860856e7836c7b43bde96fd4d367]
 
 Omit regulation 81.
 
-## 13. Applications etc.
+## 13. Applications etc.[^c-5dee9e2fe9d458bddc91b97f10045b42]
 
 In Schedule 3—
 
 - (a) omit paragraph 1(2)(b) and the “and” which precedes it.
 
-## 14. Permits
+## 14. Permits[^c-92f311914ac8307ad2d18bd162086738]
 
 In Schedule 4—
 
 - (a) for paragraph 2(3)(c) substitute “a requirement to satisfy the regulator, if an emission factor of zero has been reported in respect of the use of bioliquids or biomass, that the sustainability criteria set out in Article 29(2) to (7) and (10) of the Renewable Energy Directive have been fulfilled in accordance with Article 30(1) of that Directive; and”;
 - (b) in paragraph 2(4)(b) for “April” substitute “September”.
 
-## 15. Excluded Installations
+## 15. Excluded Installations[^c-dc447a2fba9ed5e8ac2078290d54fafa]
 
 In Schedule 5 for paragraph 3(8)(c) substitute “a requirement to satisfy the regulator, if an emission factor of zero has been reported in respect of the use of bioliquids or biomass, that the sustainability criteria set out in Article 29(2) to (7) and (10) of the Renewable Energy Directive have been fulfilled in accordance with Article 30(1) of that Directive; and”.
 
@@ -213,9 +219,17 @@ A transposition note and an impact assessment of the effect that this Statutory 
 
 [^f00002]: Footnote: [“2018 c.16”](https://www.legislation.gov.uk/ukpga/2018/16); Part 1C of Schedule 2 was inserted by section 22 of the European Union (Withdrawal Agreement) Act [2020 “(c.01)”](https://www.legislation.gov.uk/ukpga/2020/1) (the 2020 Act).
 
+[^c-d0784b7c0a297b9207f9e8c4a77cc988]: Commencement: Reg. 1 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
 [^f00003]: Footnote: [1954 c. 33 (N.I)](https://www.legislation.gov.uk/apni/1954/33).
 
+[^c-34085715741718994ee6e9ee87d2dff8]: Commencement: Reg. 2 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
 [^f00004]: Footnote: [S.I. 2012/3038](https://www.legislation.gov.uk/uksi/2012/3038) as amended by [S.I. 2020/1369](https://www.legislation.gov.uk/uksi/2020/1369).
+
+[^c-88f77b8559183295826f809ab8b231e0]: Commencement: Reg. 3 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-af9ce28ea04b65406847acb5649a3190]: Commencement: Reg. 4 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
 
 [^f00005]: Footnote: OJ No. L328, 21.12.2018, pp. 82–209.
 
@@ -223,4 +237,26 @@ A transposition note and an impact assessment of the effect that this Statutory 
 
 [^f00007]: Footnote: OJ No. L177, 2.7.2019, pp. 3-62.
 
+[^c-39496ce734136e3aa7066ccd902f712f]: Commencement: Reg. 5 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-76f030c8be816cfd211154614c1a71db]: Commencement: Reg. 6 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-534726e00fcd7d41f96e19ae293e403b]: Commencement: Reg. 7 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-bfa28be1ace17973b1053d363e049594]: Commencement: Reg. 8 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-7211959c8d973402e61f9a10623cb0fb]: Commencement: Reg. 9 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
 [^f00008]: Footnote: The reference to KP registry administrator was inserted by regulation 5(5)(a)(i) of [S.I. 2013/3135](https://www.legislation.gov.uk/uksi/2013/3135).
+
+[^c-0128f320e94a00ad97e2458fb10fbd5c]: Commencement: Reg. 10 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-d8c9c818785283f1dfaa34c8d78ca853]: Commencement: Reg. 11 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-a040860856e7836c7b43bde96fd4d367]: Commencement: Reg. 12 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-5dee9e2fe9d458bddc91b97f10045b42]: Commencement: Reg. 13 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-92f311914ac8307ad2d18bd162086738]: Commencement: Reg. 14 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)
+
+[^c-dc447a2fba9ed5e8ac2078290d54fafa]: Commencement: Reg. 15 in operation at 25.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2026/216/regulation/1/1)

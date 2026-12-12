@@ -3,14 +3,14 @@ title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulat
 id: wsi/2007/1045
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-27'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/1045/pdfs/wsi_20071045_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/1045/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/1045/data.pdf
 pending_changes: 95
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1045 (W.104)
 
@@ -41,11 +45,15 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 
 ### PART 1 — GENERAL
 
+*Extent: E+W*
+
 - [Section 1 — Title, commencement and application](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 - [Section 3 — Revocation, savings and transitional provisions](part-1/section-3.md)
 
 ### PART 2 — ELIGIBILITY
+
+*Extent: E+W*
 
 - [Section 4 — Eligible students](part-2/section-4.md)
 - [Section 5 — Designated courses](part-2/section-5.md)
@@ -55,19 +63,27 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 
 ### PART 3 — APPLYING FOR SUPPORT AND PROVISION OF INFORMATION
 
+*Extent: E+W*
+
 - [Section 9 — Applications for support](part-3/section-9.md)
 - [Section 10 — Time limits](part-3/section-10.md)
 - [Section 11 — Information](part-3/section-11.md)
 
 ### PART 4 — GRANTS AND LOANS FOR FEES
 
+*Extent: E+W*
+
 #### CHAPTER 1 — GENERAL PROVISION
+
+*Extent: E+W*
 
 - [Section 12 — Fee Support Generally](part-4/section-12.md)
 - [Section 13 — Students becoming eligible during the course of an academic year](part-4/section-13.md)
 - [Section 14 — Events](part-4/section-14.md)
 
 #### CHAPTER 2 — GRANTS FOR FEES
+
+*Extent: E+W*
 
 - [Section 15 — Grants for fees: Qualifying conditions for old system eligible students](part-4/section-15.md)
 - [Section 16 — Amount of grants for fees at a publicly funded institution and at a private institution on behalf of a publicly funded institution: old system eligible students](part-4/section-16.md)
@@ -76,12 +92,16 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 
 #### CHAPTER 3 — LOANS FOR FEES
 
+*Extent: E+W*
+
 - [Section 19 — General qualifying conditions for loans for fees](part-4/section-19.md)
 - [Section 20 — Fee contribution loans (for old system eligible students)](part-4/section-20.md)
 - [Section 21 — Fee loans: New system eligible students not qualifying for new fee grant](part-4/section-21.md)
 - [Section 22 — Fee loans: Students qualifying for new fee grant](part-4/section-22.md)
 
 ### PART 5 — GRANTS FOR LIVING COSTS
+
+*Extent: E+W*
 
 - [Section 23 — General qualifying conditions for grants for living costs](part-5/section-23.md)
 - [Section 24 — Grants for disabled students' living costs](part-5/section-24.md)
@@ -101,6 +121,8 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 
 ### PART 6 — LOANS FOR LIVING COSTS
 
+*Extent: E+W*
+
 - [Section 38 — Qualifying conditions for loans for living costs](part-6/section-38.md)
 - [Section 39 — Maximum amount of loans for old system eligible students with full entitlement](part-6/section-39.md)
 - [Section 40 — Maximum amount of loans for new system eligible students with full entitlement](part-6/section-40.md)
@@ -115,19 +137,27 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 
 ### PART 7 — GENERAL LOAN PROVISIONS
 
+*Extent: E+W*
+
 - [Section 50 — Additional amount of loans](part-7/section-50.md)
 - [Section 51 — Interest](part-7/section-51.md)
 
 ### PART 8 — COLLEGE FEE LOANS
 
+*Extent: E+W*
+
 - [Section 52](part-8/section-52.md)
 
 ### PART 9 — FINANCIAL ASSESSMENT
+
+*Extent: E+W*
 
 - [Section 53 — Calculation of contribution](part-9/section-53.md)
 - [Section 54 — Application of contribution](part-9/section-54.md)
 
 ### PART 10 — PAYMENTS
+
+*Extent: E+W*
 
 - [Section 55 — Payment of grants or loans for fees](part-10/section-55.md)
 - [Section 56 — Payment of grants for living costs](part-10/section-56.md)
@@ -138,6 +168,8 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 - [Section 61 — Payments — interpretation](part-10/section-61.md)
 
 ### PART 11 — SUPPORT FOR PART-TIME COURSES
+
+*Extent: E+W*
 
 - [Section 62 — Eligible part-time students](part-11/section-62.md)
 - [Section 63 — Designated part-time courses](part-11/section-63.md)
@@ -153,6 +185,8 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 - [Section 73 — Overpayments](part-11/section-73.md)
 
 ### PART 12 — SUPPORT FOR POSTGRADUATE STUDENTS WITH DISABILITIES
+
+*Extent: E+W*
 
 - [Section 74 — Eligible postgraduate students](part-12/section-74.md)
 - [Section 75 — Designated postgraduate courses](part-12/section-75.md)
@@ -170,6 +204,8 @@ The National Assembly for Wales, in exercise of the powers conferred upon it by 
 - [SCHEDULE 4](schedule-4.md)
 - [SCHEDULE 5](schedule-5.md)
 
+*Extent: E+W*
+
 Signed on behalf of the National Assembly for Wales under section 66(1) of the Government of Wales Act 1998[^f00070]
 
 D. Elis-Thomas
@@ -177,6 +213,8 @@ D. Elis-Thomas
 The Presiding Officer of the National Assembly
 
 27 March 2007
+
+*Extent: E+W*
 
 (This note is not part of the Regulations)
 

@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 37
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '37'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/37
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 37
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 37. Special Support Grant
+## 37. Special Support Grant[^c-e56b2f801c61c0180b90ac7b899332d9]
+
+*Extent: E+W*
 
 (1) A new system eligible student qualifies in accordance with this regulation for a special support grant in connection with his or her attendance on a designated course to defray the cost of books, equipment, travel or childcare incurred for the purpose of attending that course.
 
@@ -46,6 +50,8 @@ summary: ''
 - (d) where the household income exceeds £38,325, no special support grant is payable.
 
 ## Annotations
+
+[^c-e56b2f801c61c0180b90ac7b899332d9]: Commencement: Reg. 37 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00056]: Footnote: [1992 c 4](https://www.legislation.gov.uk/ukpga/1992/4). The relevant regulation is regulation 4ZA of the Income Support (General) Regulations 1987 ([S.I. 1987/1967](https://www.legislation.gov.uk/uksi/1987/1967)). Regulation 4ZA was inserted by [S.I. 1996/206](https://www.legislation.gov.uk/uksi/1996/206), amended by [S.I. 2000/1981](https://www.legislation.gov.uk/uksi/2000/1981); there are other amending instruments but none are relevant.
 

@@ -3,14 +3,14 @@ title: The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026
 id: nisr/2026/218
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-12-08'
-text_date: null
-extent: null
+text_date: '2026-12-08'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/218
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/218/pdfs/nisr_20260218_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/218/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/218/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,13 @@ summary: ''
 
 # The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-08.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 218
 
@@ -37,13 +43,13 @@ Coming into operation
 
 The Department of Agriculture, Environment and Rural Affairs[^f00001], in exercise of the powers conferred by sections 11 and 22 of, and paragraph 1(1) of Part 1 and paragraph 11M of Part 1C of Schedule 2 and paragraph 21(b) of Schedule 7 to, the European (Withdrawal) Act 2018[^f00002], makes the following Regulations.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-837e0864ba8113c816ab3e33f7230068]
 
 These Regulations may be cited as The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026 and shall come into operation on 7th January 2027.
 
-**2.** The Interpretation Act (Northern Ireland) 1954[^f00003] applies to these Regulations as it applies to an Act of the Assembly.
+**2.**[^c-80dba834b56af0ae44f57e0522dc1a38] The Interpretation Act (Northern Ireland) 1954[^f00003] applies to these Regulations as it applies to an Act of the Assembly.
 
-## 3. Amendment of the Seed Marketing Regulations (Northern Ireland) 2016
+## 3. Amendment of the Seed Marketing Regulations (Northern Ireland) 2016[^c-697b2e6f4432edc46d91af2faa880813]
 
 The Seed Marketing Regulations (Northern Ireland) 2016[^f00004] are amended as follows—
 
@@ -291,7 +297,7 @@ The Seed Marketing Regulations (Northern Ireland) 2016[^f00004] are amended as f
       ;
   - (xvii) in paragraph 19, at the end, add “**or the Common Catalogue**”.
 
-## 4. Revocation
+## 4. Revocation[^c-a1a014ccf5a58b4796bc30b835eac073]
 
 Regulation 2(2) of the Seed Marketing (Amendment) Regulations (Northern Ireland) 2020[^f00009] is revoked.
 
@@ -315,7 +321,13 @@ These Regulations amend the Seed Marketing Regulations (Northern Ireland) 2016 a
 
 [^f00002]: Footnote: [2018 c. 16](https://www.legislation.gov.uk/ukpga/2018/16); Part 1C was inserted by section 22 of the European Union (Withdrawal Agreement) Act 2020 (“the 2020 Act) and paragraph 21(b) of Schedule 7 was amended by paragraph 53(2)(b) of Schedule 5 to the 2020 Act (c. 1).
 
+[^c-837e0864ba8113c816ab3e33f7230068]: Commencement: Reg. 1 in operation at 7.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/218/regulation/1)
+
+[^c-80dba834b56af0ae44f57e0522dc1a38]: Commencement: Reg. 2 in operation at 7.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/218/regulation/1)
+
 [^f00003]: Footnote: [1954 c. 33 (NI)](https://www.legislation.gov.uk/apni/1954/33).
+
+[^c-697b2e6f4432edc46d91af2faa880813]: Commencement: Reg. 3 in operation at 7.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/218/regulation/1)
 
 [^f00004]: Footnote: [S.R. 2016 No. 244](https://www.legislation.gov.uk/nisr/2016/244), as amended by [S.R. 2017 No. 222](https://www.legislation.gov.uk/nisr/2017/222), [S.I. 2019/211](https://www.legislation.gov.uk/uksi/2019/211), [S.R. 2020 No. 301](https://www.legislation.gov.uk/nisr/2020/301), [S.R. 2020 NI 302](https://www.legislation.gov.uk/nisr/2020/302), regulation 26 and [S.R. 2020 No. 319](https://www.legislation.gov.uk/nisr/2020/319).
 
@@ -326,5 +338,7 @@ These Regulations amend the Seed Marketing Regulations (Northern Ireland) 2016 a
 [^f00007]: Footnote: OJ No. L 106, 17.4.2001, p. 1, as last amended by Directive 2014/412, OJ No. L 68, 13.03.2015, p. 1.
 
 [^f00008]: Footnote: OJ No. L 268, 18.10.2003, p. 1, as last amended by Regulation [(EC) No 298/2008](https://www.legislation.gov.uk/european/regulation/2008/0298), OJ No. L 97, 09.04.2008, p. 64.
+
+[^c-a1a014ccf5a58b4796bc30b835eac073]: Commencement: Reg. 4 in operation at 7.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/218/regulation/1)
 
 [^f00009]: Footnote: [S.R. 2020 No. 301](https://www.legislation.gov.uk/nisr/2020/301)

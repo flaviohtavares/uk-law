@@ -3,7 +3,7 @@ title: Education Act 2002, section 29A
 act: Education Act 2002
 section: 29A
 status: revised-with-pending-changes
-text_date: '2026-09-01'
+text_date: '2026-11-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2002/32/section/29A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Education Act 2002, section 29A
 
-> **Warning: changes not yet applied to this text (67).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
+> **Warning: changes not yet applied to this text (67).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2002/32
 >
 > Extent: England, Wales.
 

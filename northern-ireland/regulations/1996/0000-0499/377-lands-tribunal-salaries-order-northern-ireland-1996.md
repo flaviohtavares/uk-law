@@ -3,14 +3,14 @@ title: Lands Tribunal (Salaries) Order (Northern Ireland) 1996
 id: nisr/1996/377
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-03'
-text_date: null
-extent: null
+text_date: '1996-08-03'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/377
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/377/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/nisr/1996/377/data.pdf
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Lands Tribunal (Salaries) Order (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (4).** Text as at 1996-08-03. See https://www.legislation.gov.uk/changes/affected/nisr/1996/377
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 377
 
@@ -38,15 +44,15 @@ Coming into operation
 
 In exercise of the powers conferred by section 2(5) of the Lands Tribunal and Compensation Act (Northern Ireland) 1964[^f00001] and section 18 of the Administrative and Financial Provisions Act (Northern Ireland) 1962[^f00002] and now vested in me[^f00003] and of all other powers enabling me in that behalf, I hereby make the following Order:
 
-## 1. Title and commencement
+## 1. Title and commencement[^c-777cb1ddf38b6849ad47b2c4e3f20e7e]
 
 This Order may be cited as the Lands Tribunal (Salaries) Order (Northern Ireland) 1996 and shall come into operation on 23rd September 1996.
 
-## 2. Revocation
+## 2. Revocation[^c-fbf7e2295ce8cc7fe1870d4580d20e59]
 
 The Lands Tribunal (Salaries) Order (Northern Ireland) 1995[^f00004] is hereby revoked.
 
-## 3. Increases in salaries
+## 3. Increases in salaries[^c-bb2fc03fa82829a658b156416b3443ed]
 
 (1) Subject to paragraph (2), the annual salary payable to the President of the Lands Tribunal shall be increased as follows—
 
@@ -88,4 +94,10 @@ Article 2 revokes the Lands Tribunal (Salaries) Order (Northern Ireland) 1995.
 
 [^f00003]: Footnote: By Northern Ireland Constitution Act [1973 (c. 36)](https://www.legislation.gov.uk/ukpga/1973/36) s. 40 Sch. 5 para. 4(2)
 
+[^c-777cb1ddf38b6849ad47b2c4e3f20e7e]: Commencement: Art. 1 in operation at 23.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/377/article/1)
+
+[^c-fbf7e2295ce8cc7fe1870d4580d20e59]: Commencement: Art. 2 in operation at 23.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/377/article/1)
+
 [^f00004]: Footnote: [S.R. 1995 No. 145](https://www.legislation.gov.uk/nisr/1995/145)
+
+[^c-bb2fc03fa82829a658b156416b3443ed]: Commencement: Art. 3 in operation at 23.9.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/377/article/1)

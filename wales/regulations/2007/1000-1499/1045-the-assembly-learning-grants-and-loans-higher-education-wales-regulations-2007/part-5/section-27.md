@@ -2,9 +2,9 @@
 title: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 27
 act: The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-04-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1045/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Assembly Learning Grants and Loans (Higher Education) (Wales) Regulations 2007, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (95).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1045
+>
+> Extent: England, Wales.
 
-## 27. Grants for dependants — childcare grant
+## 27. Grants for dependants — childcare grant[^c-6316c425d4166ac2dec84a504a8a7bc7]
+
+*Extent: E+W*
 
 (1) An eligible student qualifies, in connection with his or her attendance on a designated course, for a grant in respect of prescribed childcare charges incurred in relation to each dependent child in accordance with this regulation.
 
@@ -45,6 +49,8 @@ except that the student does not qualify for any such grant in respect of each w
 (7) In this regulation “prescribed childcare charges” (“*costau gofal plant rhagnodedig*”) means childcare charges of a description prescribed for the purposes of section 12 of the Tax Credits Act 2002[^f00052]
 
 ## Annotations
+
+[^c-6316c425d4166ac2dec84a504a8a7bc7]: Commencement: Reg. 27 in force at 1.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1045/regulation/1/2)
 
 [^f00050]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56); section 312 was amended by the Education Act [1997 (c. 44)](https://www.legislation.gov.uk/ukpga/1997/44), Schedule 7, paragraph 23, the Schools Standards and Framework Act [1998 (c. 31)](https://www.legislation.gov.uk/ukpga/1998/31), section 140, Schedule 30, paragraph 71 and Schedule 31 and the Learning and Skills Act [2000 (c. 21)](https://www.legislation.gov.uk/ukpga/2000/21), Schedule 9, paragraph 56.
 

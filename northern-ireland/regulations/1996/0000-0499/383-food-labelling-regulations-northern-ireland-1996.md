@@ -3,14 +3,14 @@ title: Food Labelling Regulations (Northern Ireland) 1996
 id: nisr/1996/383
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-15'
-text_date: null
-extent: null
+text_date: '1996-08-15'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/383
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/383/made/data.pdf
-pending_changes: 242
+- http://www.legislation.gov.uk/nisr/1996/383/data.pdf
+pending_changes: 319
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Food Labelling Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (319).** Text as at 1996-08-15. See https://www.legislation.gov.uk/changes/affected/nisr/1996/383
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 383
 
@@ -38,11 +44,11 @@ The Department of Health and Social Services and the Department of Agriculture, 
 
 ## Part I — Preliminary
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-487ae6c3dea2ca7eb18ae2d6ba2ee4c0]
 
 These Regulations may be cited as the Food Labelling Regulations (Northern Ireland) 1996 and shall come into operation on 1st October 1996.
 
-### 2. Interpretation
+### 2. Interpretation[^c-bf3692a30869bc88fdabcda5eab0de41]
 
 (1) In these Regulations—
 
@@ -171,7 +177,7 @@ These Regulations may be cited as the Food Labelling Regulations (Northern Irela
 
 (3) Where any Schedule to these Regulations contains any note, the provisions of that Schedule shall be interpreted and applied in accordance with such note.
 
-### 3. Exemptions
+### 3. Exemptions[^c-7d116e05c7a612088a65e4a28a8bf5a8]
 
 (1) Except for regulation 31, these Regulations shall not apply in respect of—
 
@@ -196,7 +202,7 @@ which is labelled with a name that is sufficiently precise to inform a purchaser
 
 ### Scope and general labelling requirement
 
-#### 4. Scope of Part II
+#### 4. Scope of Part II[^c-091577e4aa815396e1cca53a3f8a544a]
 
 (1) Subject to paragraphs (2) and (3), this Part applies to food which is ready for delivery to the ultimate consumer or to a catering establishment.
 
@@ -224,7 +230,7 @@ which is labelled with a name that is sufficiently precise to inform a purchaser
 - (b) any food prepared on domestic premises for sale for the benefit of the person preparing it by a society registered under the Industrial and Provident Societies Act (Northern Ireland) 1969[^f00045];
 - (c) any food prepared otherwise than in the course of a business carried on by the person preparing it.
 
-#### 5. General labelling requirement
+#### 5. General labelling requirement[^c-5fabd9506ec625189438742a58c39522]
 
 Subject to the following provisions of this Part, all food to which this Part applies shall be marked or labelled with—
 
@@ -240,7 +246,7 @@ Subject to the following provisions of this Part, all food to which this Part ap
 
 ### Name of the food
 
-#### 6. Name prescribed by law
+#### 6. Name prescribed by law[^c-03a17ccccabe9de673772c12078fb59e]
 
 (1) If there is a name prescribed by law for a food, that is to say if a particular name is required to be used for the food, that name shall be used as the name of the food.
 
@@ -248,11 +254,11 @@ Subject to the following provisions of this Part, all food to which this Part ap
 
 (3) A name that is required to be used for a food by paragraph (1) or (2) may be qualified by other words which make it more precise.
 
-#### 7. Customary name
+#### 7. Customary name[^c-22c41d01f38a9c06b251fbed7149f1ec]
 
 If there is no name prescribed by law for a food, a customary name, that is to say a name which is customary in the area where the food is sold, may be used for the food.
 
-#### 8. Indication of true nature of food
+#### 8. Indication of true nature of food[^c-0e893a9d9ae726e30f1711ee9c9b6817]
 
 If—
 
@@ -261,15 +267,15 @@ If—
 
 the name used for the food shall be sufficiently precise to inform a purchaser of the true nature of the food and to enable the food to be distinguished from products with which it could be confused and, if necessary, shall include a description of its use.
 
-#### 9. Form of name
+#### 9. Form of name[^c-1c11a0b23539510fd1a6418bc28b7076]
 
 The name of a food may consist of a name or description or of a name and description and it may contain more than one word.
 
-#### 10. Trade marks, brand names and fancy names
+#### 10. Trade marks, brand names and fancy names[^c-5ced4a53ec677ffe82a2d9c3fc34c053]
 
 A trade mark, brand name or fancy name shall not be substituted for the name of a food.
 
-#### 11. Indication of physical condition or treatment
+#### 11. Indication of physical condition or treatment[^c-bf46af5f2c6eb7a229953694e284b6ac]
 
 (1) Where a purchaser could be misled by the omission of an indication—
 
@@ -282,11 +288,11 @@ the name of the food shall include or be accompanied by such an indication.
 
 ### List of ingredients
 
-#### 12. Heading of list of ingredients
+#### 12. Heading of list of ingredients[^c-7fe775aae7e8813dd0cd13bf9654cf57]
 
 The list of ingredients must be headed or preceded by an appropriate heading which consists of or includes the word “ingredients”.
 
-#### 13. Order of list of ingredients
+#### 13. Order of list of ingredients[^c-6db7273eb81ccc5848c3889d76f839d6]
 
 (1) Subject to the following paragraphs, when a food is marked or labelled with a list of ingredients, the ingredients shall be listed in descending order of weight determined as at the time of their use in the preparation of the food.
 
@@ -301,7 +307,7 @@ The list of ingredients must be headed or preceded by an appropriate heading whi
 - (a) in the case of a food which consists entirely of such a mixture, the heading of the list of ingredients includes or is accompanied by the words “in variable proportion” or other words indicating the nature of the order in which the ingredients are listed, and
 - (b) in the case of a food which contains such a mixture, that part of the list where the names of those ingredients appear is accompanied by the words “in variable proportion” or other words indicating the nature of the order in which those ingredients are listed.
 
-#### 14. Names of ingredients
+#### 14. Names of ingredients[^c-6c9c65c3d0cf434d05c12b1c9b83e11c]
 
 (1) Subject to the following paragraphs, the name used for any ingredient in a list of ingredients shall be a name which, if the ingredient in question were itself being sold as a food, could be used as the name of the food.
 
@@ -335,7 +341,7 @@ The list of ingredients must be headed or preceded by an appropriate heading whi
 
 (11) In this regulation “serial number” means the number specified for an additive in any of the additives regulations or in Schedule 3 to the Bread and Flour Regulations.
 
-#### 15. Compound ingredients
+#### 15. Compound ingredients[^c-c52c13cfc794edd7af5e21c2c5148b46]
 
 (1) Subject to paragraphs (3) and (4), where a compound ingredient is used in the preparation of a food, the names of the ingredients of the compound ingredient shall be given in the list of ingredients of the food either instead of or in addition to the name of the compound ingredient itself.
 
@@ -348,7 +354,7 @@ The list of ingredients must be headed or preceded by an appropriate heading whi
 - (a) the compound ingredient is identified in the list of ingredients by a generic name in accordance with regulation 14(4), or
 - (b) the compound ingredient constitutes less than 25 per cent of the finished product, except that, subject to regulation 17, any additive which is an ingredient of such a compound ingredient shall be named in the list of ingredients in accordance with paragraph (2).
 
-#### 16. Added water
+#### 16. Added water[^c-147f42c8db50b57759c594f65e18a3bf]
 
 (1) Water which is added as an ingredient of a food shall be declared in the list of ingredients of the food unless—
 
@@ -358,7 +364,7 @@ The list of ingredients must be headed or preceded by an appropriate heading whi
 
 (2) Water which is added to any frozen or quick-frozen chicken carcase to which Commission Regulation [(EEC) No. 1538/91](https://www.legislation.gov.uk/european/regulation/1991/1538)[^f00046] applies, as amended by Commission Regulation [(EEC) No. 2891/93](https://www.legislation.gov.uk/european/regulation/1993/2891)[^f00047], introducing detailed rules for implementing Council Regulation [(EEC) No. 1906/90](https://www.legislation.gov.uk/european/regulation/1990/1906) on certain marketing standards for poultry, need not be declared in the list of ingredients of the food.
 
-#### 17. Ingredients which need not be named
+#### 17. Ingredients which need not be named[^c-b5a754a27fbd1289f239d1fe2fea1bdc]
 
 The following ingredients of a food need not be named in its list of ingredients:
 
@@ -367,7 +373,7 @@ The following ingredients of a food need not be named in its list of ingredients
 - (c) any additive which is used solely as a processing aid;
 - (d) any substance other than water which is used as a solvent or carrier for an additive and is used in an amount that is no more than that which is strictly necessary for that purpose.
 
-#### 18. Foods which need not bear a list of ingredients
+#### 18. Foods which need not bear a list of ingredients[^c-82b6ddff7c10128f32f84472761e2bd9]
 
 (1) The following foods need not be marked or labelled with a list of ingredients:
 
@@ -389,7 +395,7 @@ only those other added ingredients need be named in the list of ingredients, if 
 
 ### Ingredients given special emphasis
 
-#### 19. Indication of minimum or maximum percentage of ingredients
+#### 19. Indication of minimum or maximum percentage of ingredients[^c-4574385ec80d122055a74d6fdd481908]
 
 (1) Where a food is characterised by the presence of a particular ingredient, the labelling of the food shall not place special emphasis on the presence of that ingredient, unless it includes a declaration of the minimum percentage of that ingredient in the food, determined as at the time of its use in the preparation of the food.
 
@@ -406,7 +412,7 @@ only those other added ingredients need be named in the list of ingredients, if 
 
 ### Appropriate durability indication
 
-#### 20. Form of indication of minimum durability
+#### 20. Form of indication of minimum durability[^c-466877150ad6b698101e1c187897a50f]
 
 (1) Subject to the following paragraphs, the minimum durability of a food shall be indicated by the words “best before” followed by—
 
@@ -426,7 +432,7 @@ only those other added ingredients need be named in the list of ingredients, if 
 
 may appear on the labelling of a food separately from the words “best before” or “best before end”, as the case may be, provided that those words are followed by a reference to the place where the date (or the date and the storage conditions) appears (or appear).
 
-#### 21. Form of indication of “use by” date
+#### 21. Form of indication of “use by” date[^c-f59211173c64ef9baf6774fd2ef6ee6b]
 
 (1) Where a “use by” date is required in respect of a food it shall be indicated by the words “use by” followed by—
 
@@ -442,7 +448,7 @@ may appear on the labelling of a food separately from the words “best before�
 
 may appear separately from the words “use by”, provided that those words are followed by a reference to the place where the date (or the date and the storage conditions) appears (or appear).
 
-#### 22. Foods which need not bear an appropriate durability indication
+#### 22. Foods which need not bear an appropriate durability indication[^c-3a9df962f49bda21fb2cc23afb884d74]
 
 The following foods need not be marked or labelled with an appropriate durability indication:
 
@@ -460,7 +466,7 @@ The following foods need not be marked or labelled with an appropriate durabilit
 
 ### Omission of certain particulars
 
-#### 23. Food which is not prepacked and similar food, and fancy confectionery products
+#### 23. Food which is not prepacked and similar food, and fancy confectionery products[^c-02592ed0a8a9f24a9e3c04182142dd38]
 
 (1) This regulation applies to—
 
@@ -487,7 +493,7 @@ nor, where but for this regulation they would otherwise be required, with any of
 
 need not be marked or labelled with any of the particulars specified in regulation 5.
 
-#### 24. Indication of additives
+#### 24. Indication of additives[^c-f97d0aa4d78eb322813c42e6f67c818f]
 
 (1) Subject to the following paragraphs, any food which—
 
@@ -504,7 +510,7 @@ need not be marked or labelled with any of the particulars specified in regulati
 
 (4) This regulation does not apply to food which is not exposed for sale.
 
-#### 25. Indication of irradiated ingredients
+#### 25. Indication of irradiated ingredients[^c-8aca35312440bbdfe7bec7b9c86d4a0f]
 
 (1) Subject to paragraph (2), any food which—
 
@@ -515,7 +521,7 @@ shall be marked or labelled with an indication that it contains that ingredient,
 
 (2) This regulation does not apply to food which is not exposed for sale.
 
-#### 26. Small packages and certain indelibly marked bottles
+#### 26. Small packages and certain indelibly marked bottles[^c-02dd2ae8e992fe486ed592c2db05404d]
 
 (1) Subject to the following paragraphs, any prepacked food, either contained in an indelibly marked glass bottle intended for re-use and having no label, ring or collar, or the largest surface of those packaging has an area of less than ten square centimetres, need not by virtue of these Regulations be marked or labelled with any of the particulars specified in regulation 5 except the name of the food and, unless the food is not required to be marked or labelled with such an indication, the appropriate durability indication.
 
@@ -539,7 +545,7 @@ shall be marked or labelled with an indication that it contains that ingredient,
 
 be marked or labelled with an appropriate durability indication.
 
-#### 27. Certain food sold at catering establishments
+#### 27. Certain food sold at catering establishments[^c-4124c59b2153cd69dcbcf28531c05c3a]
 
 (1) Subject to the following paragraphs, any food which is sold at a catering establishment and is either—
 
@@ -554,13 +560,13 @@ need not be marked or labelled with any of the particulars specified in regulati
 
 (4) In the case of any such food which contains an ingredient which has been irradiated (and which comprises a particular with which, had that food been prepacked, the food would have been required by these Regulations to be marked or labelled), that food shall (subject to regulation 36(3) and (4)) be marked or labelled with an indication that it contains that ingredient and the reference within that indication to that ingredient shall include or be accompanied by the word “irradiated” or the words “treated with ionising radiation”.
 
-#### 28. Seasonal selection packs
+#### 28. Seasonal selection packs[^c-80ad1a169bb7e44eae1e46b79dcac69b]
 
 The outer packaging of a seasonal selection pack need not be marked or labelled with any of the particulars specified by these Regulations, provided that each item contained in the pack is individually prepacked and is marked or labelled in accordance with the provisions of these Regulations or any other Regulations applying to such item.
 
 ### Additional labelling requirements for certain categories of food
 
-#### 29. Food sold from vending machines
+#### 29. Food sold from vending machines[^c-3d16e49b6e01f76b3cea8e7caa827758]
 
 (1) Subject to paragraph (2), where any food is sold from a vending machine, without prejudice to any other labelling requirements imposed by these Regulations, there shall appear on the front of the machine a notice indicating the name of the food (unless that name appears on the labelling of the food in such a manner as to be easily visible and clearly legible to an intending purchaser through the outside of the machine), together with—
 
@@ -572,7 +578,7 @@ The outer packaging of a seasonal selection pack need not be marked or labelled 
 - (a) on the front of the vending machine, or
 - (b) in close proximity to the machine and in such a way as to be readily discernible by an intending purchaser.
 
-#### 30. Prepacked alcoholic drinks other than Community controlled wine
+#### 30. Prepacked alcoholic drinks other than Community controlled wine[^c-18d3005869c3af69169ff4ff783ca0de]
 
 (1) In the case of prepacked alcoholic drinks other than Community controlled wine, every drink with an alcoholic strength by volume of more than 1.2 per cent shall be marked or labelled with an indication of its alcoholic strength by volume in the form of a figure to not more than one decimal place (which may be preceded by the word “alcohol” or by the abbreviation “alc”) followed by the symbol “% vol”.
 
@@ -580,7 +586,7 @@ The outer packaging of a seasonal selection pack need not be marked or labelled 
 
 (3) For the purposes of this regulation, the alcoholic strength of any drink shall be determined at 20°C.
 
-#### 31. Raw milk
+#### 31. Raw milk[^c-cbd56b70d7cf004f866fed2c6dd7df74]
 
 (1) Subject to paragraph (3), and except in cases to which paragraph (2) applies, the container in which any raw milk is sold shall be marked or labelled “This milk has not been heat-treated and may therefore contain organisms harmful to health”.
 
@@ -593,7 +599,7 @@ the words “Milk supplied in this establishment has not been heat-treated and m
 
 (3) The provisions of paragraphs (1) and (2) shall not apply to raw milk from buffaloes.
 
-#### 32. Products consisting of skimmed milk together with non-milk fat
+#### 32. Products consisting of skimmed milk together with non-milk fat[^c-a592685aec2905400ce5acb1f0793620]
 
 The container in which any product—
 
@@ -605,11 +611,11 @@ The container in which any product—
 
   is sold shall be prominently marked or labelled with a warning that the product is unfit, or not to be used, as food for babies.
 
-#### 33. Foods packaged in certain gases
+#### 33. Foods packaged in certain gases[^c-8c487974d75d905373d23f1f16f9851c]
 
 A food the durability of which has been extended by means of its being packaged in any packaging gas authorised pursuant to Council Directive [89/107/EEC](https://www.legislation.gov.uk/european/directive/1989/0107)[^f00051], concerning food additives for use in foodstuffs intended for human consumption, shall be marked or labelled with the indication “packaged in a protective atmosphere”.
 
-#### 34. Foods containing sweeteners, added sugar and sweeteners, aspartame or polyols
+#### 34. Foods containing sweeteners, added sugar and sweeteners, aspartame or polyols[^c-501aadb9d7769508dca911d7046b7747]
 
 (1) A food containing a sweetener authorised pursuant to the Sweeteners in Food Regulations (Northern Ireland) 1996[^f00052] shall be marked or labelled with the indication “with sweetener”.
 
@@ -623,7 +629,7 @@ A food the durability of which has been extended by means of its being packaged 
 
 ### Manner of marking or labelling
 
-#### 35. General requirement
+#### 35. General requirement[^c-94b3afda2dbd5603bb689e3f5616edea]
 
 When any food other than food to which regulation 23, 27 or 31 applies is sold, the particulars with which it is required to be marked or labelled by these Regulations shall appear—
 
@@ -633,7 +639,7 @@ When any food other than food to which regulation 23, 27 or 31 applies is sold, 
 
 save that where the sale is otherwise than to the ultimate consumer such particulars may, alternatively, appear only on the commercial documents relating to the food where it can be guaranteed that such documents, containing all such particulars, either accompany the food to which they relate or were sent before, or at the same time as, delivery of the food, and provided always that the particulars required by regulation 5(*a*), (*c*) and (*e*) shall also be marked or labelled on the outermost packaging in which that food is sold.
 
-#### 36. Food to which regulation 23 or 27 applies
+#### 36. Food to which regulation 23 or 27 applies[^c-083ae895a0f3d25a3c08fe3edc94b465]
 
 (1) When any food to which regulation 23 or 27 applies is sold to the ultimate consumer, the particulars with which it is required to be marked or labelled by these Regulations shall, except in a case to which paragraph (2) applies, appear—
 
@@ -652,13 +658,13 @@ save that where the sale is otherwise than to the ultimate consumer such particu
 - (b) on a ticket or notice that is readily discernible by the intending purchaser at the place where he chooses the food, or
 - (c) in commercial documents relating to the food where it can be guaranteed that such documents either accompany the food to which they relate or were sent before, or at the same time as, delivery of the food.
 
-#### 37. Milk
+#### 37. Milk[^c-ea5f5e743d73e682c4099c769f835dcb]
 
 (1) Subject to paragraph (2), in the case of milk that is contained in a bottle, any particulars which are required to be given under these Regulations may be given on the bottle cap.
 
 (2) In the case of raw milk contained in a bottle, the particulars specified in regulation 31(1) shall be given elsewhere than on the bottle cap.
 
-#### 38. Intelligibility
+#### 38. Intelligibility[^c-31424fa1ecaefdb85fbb36f59fe1c2af]
 
 (1) The particulars with which a food is required to be marked or labelled by these Regulations, or which appear on a menu, notice, ticket or label pursuant to these Regulations, shall be easy to understand, clearly legible and indelible and, when a food is sold to the ultimate consumer, the said particulars shall be marked in a conspicuous place in such a way as to be easily visible.
 
@@ -666,7 +672,7 @@ save that where the sale is otherwise than to the ultimate consumer such particu
 
 (3) Paragraph (1) shall not be taken to preclude the giving of such particulars at a catering establishment, in respect of foods the variety and type of which are changed regularly, by means of temporary media (including the use of chalk on a blackboard).
 
-#### 39. Field of vision
+#### 39. Field of vision[^c-0d9b7fea2e00ba537439b43fafc4cb94]
 
 (1) Where a food is required to be marked or labelled with more than one of the following indications, such indications shall appear in the labelling of the food in the same field of vision—
 
@@ -681,7 +687,7 @@ save that where the sale is otherwise than to the ultimate consumer such particu
 
 ## Part III — Claims, Nutrition Labelling and Misleading Descriptions
 
-### 40. Claims
+### 40. Claims[^c-5f014d5390b95d19f11d374560985396]
 
 (1) A claim of a type described in Part I of Schedule 6 shall not be made, either expressly or by implication, in the labelling or advertising of a food.
 
@@ -689,7 +695,7 @@ save that where the sale is otherwise than to the ultimate consumer such particu
 
 (3) Where a claim is a claim of two or more of the types described in Part II of Schedule 6, the conditions appropriate to each of the relevant types of claim shall be observed.
 
-### 41. Supplementary provisions relating to claims
+### 41. Supplementary provisions relating to claims[^c-06eb9070b5a8e89c7c74944e8c6c3495]
 
 (1) Nothing in regulation 40 or Schedule 6 shall be taken to prevent the dissemination of useful information or recommendations intended exclusively for persons having qualifications in dentistry, medicine, nutrition, dietetics or pharmacy.
 
@@ -707,7 +713,7 @@ but in respect of a food described in sub-paragraph (*a*) there may be given suc
 
 (4) Where nutrition labelling not being prescribed nutrition labelling is given it shall be given in all respects as if it were prescribed nutrition labelling except that in applying in this context the requirements for prescribed nutrition labelling described in Schedule 7, Part II of that Schedule shall be read as if paragraph 1(*d*), and the proviso to paragraph 1(*a*), were omitted.
 
-### 42. Misleading descriptions
+### 42. Misleading descriptions[^c-0cd51965e094f8ebe8e9f8f9fae7d4cb]
 
 (1) The words and descriptions specified in column 1 of Part I of Schedule 8 shall not be used in the labelling or advertising of a food, except in accordance with the appropriate conditions set out in column 2 of that Part of that Schedule.
 
@@ -718,7 +724,7 @@ but in respect of a food described in sub-paragraph (*a*) there may be given suc
 
 (3) The name specified in column 1 of Part III of Schedule 8 shall not be used in the labelling or advertising of any cream as the name of the cream, whether or not qualified by other words, unless the cream complies with the requirements specified in column 2 of that Part of that Schedule opposite that name; except that the relevant requirement as to milk fat content need not be complied with if the name contains qualifying words which indicate that the milk fat content of the cream is greater or less than that specified in column 2, as the case may be.
 
-### 43. The word “wine”
+### 43. The word “wine”[^c-548f21c1fd3f806dd1ca34e30f6703f9]
 
 (1) Subject to the following provisions, the word “wine” may be used in a composite name in the labelling or advertising of food for a drink which is not wine as defined in Annex I to Council Regulation [(EEC) No. 822/87](https://www.legislation.gov.uk/european/regulation/1987/0822).
 
@@ -732,7 +738,7 @@ but in respect of a food described in sub-paragraph (*a*) there may be given suc
 
 ## Part IV — Offences and Legal Proceedings
 
-### 44. Offences and penalties
+### 44. Offences and penalties[^c-fdf171cf2dd6f4abf61b184cd323b371]
 
 If any person—
 
@@ -747,7 +753,7 @@ If any person—
 
   was originally responsible for so marking the food, removes or alters the appropriate durability indication relating to that food, he shall be guilty of an offence and shall be liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
-### 45. Enforcement
+### 45. Enforcement[^c-2c175c41873c9172bacc4877a6dfcead]
 
 (1) Subject to paragraph (2), these Regulations shall be enforced and executed by each district council within its district.
 
@@ -755,18 +761,18 @@ If any person—
 
 (3) In this regulation “farm premises” and “processing establishment” have the meaning assigned to them by the Dairy Products (Hygiene) Regulations (Northern Ireland) 1995[^f00054].
 
-### 46. Defence in cases of alteration of appropriate durability indication
+### 46. Defence in cases of alteration of appropriate durability indication[^c-904a76402db8fa47466f24d2ea1043e0]
 
 In any proceedings for an offence under regulation 44(1)(*e*) it shall be a defence for the person charged to prove that each removal or alteration in respect of which the offence is alleged was effected under the written authorisation of a person capable of effecting that removal or alteration without contravention of that provision.
 
-### 47. Defence in relation to exports
+### 47. Defence in relation to exports[^c-51ddf3681d47dd585d6bb9b095741978]
 
 In any proceedings for an offence under these Regulations it shall be a defence for the person charged to prove—
 
 - (a) that the food in respect of which the offence is alleged to have been committed was intended for export to a country which has legislation analogous to these Regulations and that it complies with that legislation; and
 - (b) that the legislation complies with the provisions of Council Directive [79/112/EEC](https://www.legislation.gov.uk/european/directive/1979/0112)[^f00055] on the approximation of the laws of the member States relating to the labelling, presentation and advertising of foodstuffs, as amended[^f00056], in the case of export to an EEA State.
 
-### 48. Application of various provisions of the Order
+### 48. Application of various provisions of the Order[^c-a6bc1340705cb3db710c868e807ee225]
 
 The following provisions of the Order shall apply for the purposes of these Regulations as they apply for the purposes of Article 7, 13 or 14 of the Order and any reference in them to the Order shall be construed as a reference to these Regulations—
 
@@ -780,7 +786,7 @@ The following provisions of the Order shall apply for the purposes of these Regu
 
 ## Part V — Revocations, Amendments and Transitional Provision
 
-### 49. Revocations and amendments
+### 49. Revocations and amendments[^c-77d46c2dd3ed46b9f6448c50d19e892e]
 
 (1) The statutory provisions specified in Columns 1 and 2 of Schedule 9 shall be revoked to the extent specified in Column 3 of that Schedule.
 
@@ -913,7 +919,7 @@ The following provisions of the Order shall apply for the purposes of these Regu
   - (ii) in paragraph (3)(*a*), for “15” there shall be substituted “14”;
   - (iii) in paragraph (3)(*b*), for “33” and “24” respectively there shall be substituted “36” and “23”.
 
-### 50. Transitional provision
+### 50. Transitional provision[^c-27ee918b57e4937f0fb919de31016547]
 
 (1) Subject to the following paragraphs, in any proceedings for an offence under these Regulations it shall be a defence to prove that—
 
@@ -949,7 +955,7 @@ Assistant Secretary
 
 Regulation 6(2)
 
-### 1. Fish
+### 1. Fish[^c-23e87c2b2b4dfc7ddf6bb002632c3835]
 
 (1) Subject to sub-paragraphs (2) and (3), the name used for any species of fish specified in column 2 of the following Table shall be a name specified for that species in the corresponding entry in column 1 of the said Table.
 
@@ -1115,15 +1121,15 @@ Regulation 6(2)
 </tbody>
 </table>
 
-### 2. Melons
+### 2. Melons[^c-91574049e2d06e1c9b948eb7d5cbb2f5]
 
 The name used for melons sold as such shall include or be accompanied by an indication of their variety.
 
-### 3. Potatoes
+### 3. Potatoes[^c-1ae7502b7c877ec56313aeb07d5f3c98]
 
 The name used for potatoes sold as such shall include or be accompanied by an indication of their variety.
 
-### 4. Vitamins
+### 4. Vitamins[^c-4c2503fcdda9e26c9e81a5ff9381a9d7]
 
 (1) The name used for a vitamin specified in Table A in Schedule 6 shall be the name specified for that vitamin in column 1 of that Table, except that in respect of folacin the name “folic acid” may also be used.
 
@@ -1133,15 +1139,15 @@ The name used for potatoes sold as such shall include or be accompanied by an in
 
 Regulation 11(2)
 
-### 1. Tenderised meat
+### 1. Tenderised meat[^c-beb902f75268a9d6e4170ced1cd1f29f]
 
 The name used for any meat which has been treated with proteolytic enzymes shall include or be accompanied by the word “tenderised”.
 
-### 2. Irradiated food
+### 2. Irradiated food[^c-25e15107cc6effdce19c5b0dce784a65]
 
 The name used for a food which has been irradiated shall include or be accompanied by the word “irradiated” or the words “treated with ionising radiation”.
 
-## SCHEDULE 3 — GENERIC NAMES IN LIST OF INGREDIENTS
+## SCHEDULE 3 — GENERIC NAMES IN LIST OF INGREDIENTS[^c-e905446bccb78adf4c0a163538c207d8]
 
 Regulation 14(4)
 
@@ -1172,7 +1178,7 @@ Regulation 14(4)
 </tbody>
 </table>
 
-## SCHEDULE 4 — Categories of Additives which must be Identified in a List of Ingredients by their Category Name
+## SCHEDULE 4 — Categories of Additives which must be Identified in a List of Ingredients by their Category Name[^c-7fe30d46a6688d71f302dfb71ed5104d]
 
 Regulation 14(9)
 
@@ -1195,7 +1201,7 @@ Regulation 14(9)
 </tbody>
 </table>
 
-## SCHEDULE 5 — Positive and Negative Tolerances Permitted in the Indication of the Alcoholic Strength by Volume of Alcoholic Drinks other than Community Controlled Wine
+## SCHEDULE 5 — Positive and Negative Tolerances Permitted in the Indication of the Alcoholic Strength by Volume of Alcoholic Drinks other than Community Controlled Wine[^c-d1135059198b934f9b23b054b77c0840]
 
 Regulation 30
 
@@ -1220,7 +1226,7 @@ Regulations 40 and 41
 
 ### Part I — Prohibited Claim
 
-**1.** A claim that a food has tonic properties.
+**1.**[^c-2968542c5288730e616bd006fff0c2d2] A claim that a food has tonic properties.
 
 #### 2. Note
 
@@ -1232,7 +1238,7 @@ A claim that a food has the property of preventing, treating or curing a human d
 
 A claim of a type described in item 1 of Part II shall not of itself be regarded as a claim of a type described in this item.
 
-### Part II — Restricted Claims
+### Part II — Restricted Claims[^c-f8ac68f35b9ef3e1d7a184726fe96b6b]
 
 <table>
 <thead>
@@ -1304,7 +1310,7 @@ Regulation 41(3) and (4)
 
 ### Part I — Presentation of Prescribed Nutrition Labelling
 
-**1.** Prescribed nutrition labelling shall consist of such of the following items as under Part II are either required or permitted to be given. Subject to paragraphs 2, 3, 4, 5 and 6, the items and, where applicable, their order and manner of listing, are—
+**1.**[^c-04b882f1f37cf2081cf886520e0b2e72] Prescribed nutrition labelling shall consist of such of the following items as under Part II are either required or permitted to be given. Subject to paragraphs 2, 3, 4, 5 and 6, the items and, where applicable, their order and manner of listing, are—
 
 |  |  |
 | --- | --- |
@@ -1326,7 +1332,7 @@ Regulation 41(3) and (4)
 | \[vitamins\] | \[x units\] |
 | \[minerals\] | \[x units\]. |
 
-**2.** In the event that there is also required to be given the name and amount of any substance which belongs to, or is a component of, one of the items already given such substance or component shall be listed immediately after the item to which it relates, and in the following manner—
+**2.**[^c-2e5f1df9e88a5a43dec1d5a93e4064b4] In the event that there is also required to be given the name and amount of any substance which belongs to, or is a component of, one of the items already given such substance or component shall be listed immediately after the item to which it relates, and in the following manner—
 
 |  |  |
 | --- | --- |
@@ -1334,7 +1340,7 @@ Regulation 41(3) and (4)
 | of which |  |
 | - \[substance or component\] | \[x\] g or mg |
 
-**3.**
+**3.**[^c-001b04a670623195a21aad381f75af7a]
 
 - (a) For \[vitamins\] and \[minerals\] there shall be substituted, as appropriate, the names of any vitamin or mineral listed in Table A or B in Schedule 6.
 - (b) For \[item\] there shall be substituted the name of the relevant item from the list in paragraph 1.
@@ -1343,7 +1349,7 @@ Regulation 41(3) and (4)
   - (i) shall be expressed in the units of measurement specified in relation to the respective vitamins and minerals given in Table A or B in Schedule 6, and
   - (ii) shall also be expressed as a percentage of the recommended daily allowance specified for such vitamins and minerals in those Tables.
 
-**4.** All amounts given—
+**4.**[^c-bbe1301a758865648499db4ec5671aaa] All amounts given—
 
 - (a) are to be per hundred grams or hundred millilitres of the food, as is appropriate, and, where it is wished to do so, those in either—
   - (i) a quantified serving of the food, or
@@ -1356,7 +1362,7 @@ Regulation 41(3) and (4)
 
   and “averages” for the purposes of this sub-paragraph means the figures which best represent the respective amounts of the nutrients which a given food contains, there having been taken into account seasonal variability, patterns of consumption and any other factor which may cause the actual amount to vary.
 
-**5.** In the calculation of the energy value the following conversion factors shall be employed—
+**5.**[^c-1222ee5823f6b79f29ec4d7147ad8faf] In the calculation of the energy value the following conversion factors shall be employed—
 
 - (a) 1 gram of carbohydrate (excluding polyols) shall be deemed to contribute 17 kJ (4 kcal);
 - (b) 1 gram of polyols shall be deemed to contribute 10 kJ (2.4 kcal);
@@ -1365,14 +1371,14 @@ Regulation 41(3) and (4)
 - (e) 1 gram of ethanol shall be deemed to contribute 29 kJ (7 kcal);
 - (f) 1 gram of organic acid shall be deemed to contribute 13 kJ (3 kcal).
 
-**6.** Any prescribed nutrition labelling shall be presented together in one conspicuous place—
+**6.**[^c-52a37011b73d09ae50b0be661e7186c4] Any prescribed nutrition labelling shall be presented together in one conspicuous place—
 
 - (a) in tabular form with any numbers aligned, or
 - (b) if there is insufficient space to permit tabular listing, in linear form.
 
 ### Part II — Contents of prescribed Nutrition Labelling
 
-**1.** In respect of any food other than one to which paragraph 2 applies, prescribed nutrition labelling shall be given as follows—
+**1.**[^c-30c014468fd38735bd6c584fd89e76df] In respect of any food other than one to which paragraph 2 applies, prescribed nutrition labelling shall be given as follows—
 
 - (a) it shall include either—
   - (i) energy and the amounts of protein, carbohydrate and fat, or
@@ -1383,7 +1389,7 @@ Regulation 41(3) and (4)
 - (c) where labelling is given in accordance with sub-paragraph (*a*)(i) and, further to sub-paragraph (*b*) the amount of any of mono-unsaturates, polyunsaturates or cholesterol has been included, it shall also include the amount of saturates, and
 - (d) where such is the subject of a nutrition claim, it shall also include the name and amount of any substance which belongs to, or is a component of, one of the nutrients already required or permitted to be included.
 
-**2.** (1) In respect of any food which is not prepacked and which is sold—
+**2.**[^c-720125efbb6d19c64abfc5361cdb1e94] (1) In respect of any food which is not prepacked and which is sold—
 
 - (a) to the ultimate consumer other than at a catering establishment,
 - (b) to the ultimate consumer from a vending machine, whether or not such machine is located at a catering establishment, or
@@ -1395,7 +1401,7 @@ the prescribed nutrition labelling shall include such of energy and the amounts 
 
 Regulation 42
 
-### Part I — General
+### Part I — General[^c-54344155c4e9e025fcfe04f52bc6f6b2]
 
 <table>
 <thead>
@@ -1425,7 +1431,7 @@ Regulation 42
 
 [^f00079][^f00080]
 
-### Part II — Cheese
+### Part II — Cheese[^c-593dd1688169b28ef7cdf212b232c2d9]
 
 <table>
 <thead>
@@ -1448,7 +1454,7 @@ Regulation 42
 </tbody>
 </table>
 
-### Part III — Cream
+### Part III — Cream[^c-9cd7456a5383c6a4697047ed34065d3f]
 
 | *Column 1* | *Column 2* |
 | --- | --- |
@@ -1461,7 +1467,7 @@ Regulation 42
 | Sterilised half cream | The cream is sterilised cream and contains not less than 12% milk fat. |
 | Half cream | The cream is not sterilised cream and contains not less than 12% milk fat. |
 
-## SCHEDULE 9 — Revocations
+## SCHEDULE 9 — Revocations[^c-c4c114d5cf5d48913c2dab252edc2c0e]
 
 Regulation 49
 
@@ -1584,6 +1590,10 @@ The Regulations come into operation on 1st October 1996 (regulation 1), but ther
 
 [^f00002]: Footnote: [S.I. 1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762)
 
+[^c-487ae6c3dea2ca7eb18ae2d6ba2ee4c0]: Commencement: Reg. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-bf3692a30869bc88fdabcda5eab0de41]: Commencement: Reg. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00003]: Footnote: [S.R. 1992 No. 416](https://www.legislation.gov.uk/nisr/1992/416)
 
 [^f00004]: Footnote: [S.R. 1992 No. 417](https://www.legislation.gov.uk/nisr/1992/417)
@@ -1616,7 +1626,11 @@ The Regulations come into operation on 1st October 1996 (regulation 1), but ther
 
 [^f00018]: Footnote: Relevant amending instruments are Corrigenda (O.J. No. L188, 20.8.71, p. 24), Corrigenda (O.J. No. L199, 19.7.73, p. 38), Commission Regulation 566/76/EEC (O.J. No. L67, 15.3.76, p. 23), Corrigenda (O.J. No. L107, 24.4.76, p. 22), Commission Regulation 222/88/EEC (O.J. No. L28, 1.2.88, p. 1), Council Regulation 2138/92/EEC (O.J. No. L214, 30.7.92, p. 6)
 
+[^c-7d116e05c7a612088a65e4a28a8bf5a8]: Commencement: Reg. 3 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00019]: Footnote: [1952 c. 67](https://www.legislation.gov.uk/ukpga/1952/67); the definition of “visiting force” in section 12 was amended by the Criminal Justice Act [1988 (c. 33)](https://www.legislation.gov.uk/ukpga/1988/33), section 170 and Schedule 15, paragraph 14
+
+[^c-091577e4aa815396e1cca53a3f8a544a]: Commencement: Reg. 4 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00020]: Footnote: [S.R. 1976 No. 165](https://www.legislation.gov.uk/nisr/1976/165); the relevant amending Regulations are [S.R. 1981 No. 305](https://www.legislation.gov.uk/nisr/1981/305)
 
@@ -1670,27 +1684,117 @@ The Regulations come into operation on 1st October 1996 (regulation 1), but ther
 
 [^f00045]: Footnote: [1969 c. 24 (N.I.)](https://www.legislation.gov.uk/apni/1969/24)
 
+[^c-5fabd9506ec625189438742a58c39522]: Commencement: Reg. 5 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-03a17ccccabe9de673772c12078fb59e]: Commencement: Reg. 6 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-22c41d01f38a9c06b251fbed7149f1ec]: Commencement: Reg. 7 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-0e893a9d9ae726e30f1711ee9c9b6817]: Commencement: Reg. 8 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-1c11a0b23539510fd1a6418bc28b7076]: Commencement: Reg. 9 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-5ced4a53ec677ffe82a2d9c3fc34c053]: Commencement: Reg. 10 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-bf46af5f2c6eb7a229953694e284b6ac]: Commencement: Reg. 11 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-7fe775aae7e8813dd0cd13bf9654cf57]: Commencement: Reg. 12 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-6db7273eb81ccc5848c3889d76f839d6]: Commencement: Reg. 13 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-6c9c65c3d0cf434d05c12b1c9b83e11c]: Commencement: Reg. 14 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-c52c13cfc794edd7af5e21c2c5148b46]: Commencement: Reg. 15 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-147f42c8db50b57759c594f65e18a3bf]: Commencement: Reg. 16 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00046]: Footnote: O.J. No. L143, 7.6.91, p. 11
 
 [^f00047]: Footnote: O.J. No. L263, 22.10.93, p. 12
+
+[^c-b5a754a27fbd1289f239d1fe2fea1bdc]: Commencement: Reg. 17 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-82b6ddff7c10128f32f84472761e2bd9]: Commencement: Reg. 18 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-4574385ec80d122055a74d6fdd481908]: Commencement: Reg. 19 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-466877150ad6b698101e1c187897a50f]: Commencement: Reg. 20 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-f59211173c64ef9baf6774fd2ef6ee6b]: Commencement: Reg. 21 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-3a9df962f49bda21fb2cc23afb884d74]: Commencement: Reg. 22 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00048]: Footnote: O.J. No. L256, 7.9.87, p. 1
 
 [^f00049]: Footnote: Relevant amendment is Commission Regulation [(EEC) No. 2551/93](https://www.legislation.gov.uk/european/regulation/1993/2551), O.J. No. L241, 27.9.93, p. 1
 
+[^c-02592ed0a8a9f24a9e3c04182142dd38]: Commencement: Reg. 23 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00050]: Footnote: [S.R. 1996 No. 384](https://www.legislation.gov.uk/nisr/1996/384)
+
+[^c-f97d0aa4d78eb322813c42e6f67c818f]: Commencement: Reg. 24 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-8aca35312440bbdfe7bec7b9c86d4a0f]: Commencement: Reg. 25 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-02dd2ae8e992fe486ed592c2db05404d]: Commencement: Reg. 26 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-4124c59b2153cd69dcbcf28531c05c3a]: Commencement: Reg. 27 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-80ad1a169bb7e44eae1e46b79dcac69b]: Commencement: Reg. 28 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-3d16e49b6e01f76b3cea8e7caa827758]: Commencement: Reg. 29 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-18d3005869c3af69169ff4ff783ca0de]: Commencement: Reg. 30 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-cbd56b70d7cf004f866fed2c6dd7df74]: Commencement: Reg. 31 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-a592685aec2905400ce5acb1f0793620]: Commencement: Reg. 32 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-8c487974d75d905373d23f1f16f9851c]: Commencement: Reg. 33 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00051]: Footnote: O.J. No. L40, 11.2.89, p. 27
 
+[^c-501aadb9d7769508dca911d7046b7747]: Commencement: Reg. 34 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00052]: Footnote: [S.R. 1996 No. 48](https://www.legislation.gov.uk/nisr/1996/48)
+
+[^c-94b3afda2dbd5603bb689e3f5616edea]: Commencement: Reg. 35 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-083ae895a0f3d25a3c08fe3edc94b465]: Commencement: Reg. 36 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-ea5f5e743d73e682c4099c769f835dcb]: Commencement: Reg. 37 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-31424fa1ecaefdb85fbb36f59fe1c2af]: Commencement: Reg. 38 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-0d9b7fea2e00ba537439b43fafc4cb94]: Commencement: Reg. 39 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00053]: Footnote: [S.I. 1981/231 (N.I. 19)](https://www.legislation.gov.uk/nisi/1981/231)
 
+[^c-5f014d5390b95d19f11d374560985396]: Commencement: Reg. 40 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-06eb9070b5a8e89c7c74944e8c6c3495]: Commencement: Reg. 41 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-0cd51965e094f8ebe8e9f8f9fae7d4cb]: Commencement: Reg. 42 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-548f21c1fd3f806dd1ca34e30f6703f9]: Commencement: Reg. 43 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-fdf171cf2dd6f4abf61b184cd323b371]: Commencement: Reg. 44 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-2c175c41873c9172bacc4877a6dfcead]: Commencement: Reg. 45 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00054]: Footnote: [S.R. 1995 No. 201](https://www.legislation.gov.uk/nisr/1995/201)
+
+[^c-904a76402db8fa47466f24d2ea1043e0]: Commencement: Reg. 46 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-51ddf3681d47dd585d6bb9b095741978]: Commencement: Reg. 47 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00055]: Footnote: O.J. No. L33, 8.2.79, p. 1
 
 [^f00056]: Footnote: Act concerning the Conditions of Accession and Adjustment to the Treaties — Accession to the European Communities of the Kingdom of Spain and the Portuguese Republic (O.J. No. L302, 15.11.85, p. 218), Council Directive [85/7/EEC](https://www.legislation.gov.uk/european/directive/1985/0007) (O.J. No. L2, 3.1.85, p. 22), Council Directive [86/197/EEC](https://www.legislation.gov.uk/european/directive/1986/0197) (O.J. No. L144, 29.5.86, p. 38), Council Directive [89/395/EEC](https://www.legislation.gov.uk/european/directive/1989/0395) (O.J. No. L186, 30.6.89, p. 17), Commission Directive [91/72/EEC](https://www.legislation.gov.uk/european/directive/1991/0072) (O.J. No. L42, 15.2.91, p. 27), Commission Directive [93/102/EEC](https://www.legislation.gov.uk/european/directive/1993/0102) (O.J. No. L291, 25.11.93, p. 14), as read with the EEA Agreement (O.J. No. L1, 3.1.94, p. 1)
+
+[^c-a6bc1340705cb3db710c868e807ee225]: Commencement: Reg. 48 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-77d46c2dd3ed46b9f6448c50d19e892e]: Commencement: Reg. 49 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00057]: Footnote: [S.R. 1976 No. 165](https://www.legislation.gov.uk/nisr/1976/165); relevant amending Regulations are [S.R. 1981 No. 305](https://www.legislation.gov.uk/nisr/1981/305)
 
@@ -1728,14 +1832,62 @@ The Regulations come into operation on 1st October 1996 (regulation 1), but ther
 
 [^f00074]: Footnote: [S.R. 1995 No. 377](https://www.legislation.gov.uk/nisr/1995/377)
 
+[^c-27ee918b57e4937f0fb919de31016547]: Commencement: Reg. 50 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00075]: Footnote: [S.R. 1984 No. 407](https://www.legislation.gov.uk/nisr/1984/407); the relevant amending Regulations are [S.R. 1985 No. 120](https://www.legislation.gov.uk/nisr/1985/120), [S.R. 1987 No. 65](https://www.legislation.gov.uk/nisr/1987/65), [S.R. 1988 Nos. 23](https://www.legislation.gov.uk/nisr/1988/23) and [433](https://www.legislation.gov.uk/nisr/1988/433), [S.R. 1989 No. 229](https://www.legislation.gov.uk/nisr/1989/229), [S.R. 1990 Nos. 37](https://www.legislation.gov.uk/nisr/1990/37), [103](https://www.legislation.gov.uk/nisr/1990/103) and [440](https://www.legislation.gov.uk/nisr/1990/440), [S.R. 1991 No. 216](https://www.legislation.gov.uk/nisr/1991/216), [S.R. 1992 Nos. 416](https://www.legislation.gov.uk/nisr/1992/416) and [463](https://www.legislation.gov.uk/nisr/1992/463), [S.R. 1994 Nos. 214](https://www.legislation.gov.uk/nisr/1994/214) and [270](https://www.legislation.gov.uk/nisr/1994/270), [S.R. 1995 Nos. 85](https://www.legislation.gov.uk/nisr/1995/85) and [201](https://www.legislation.gov.uk/nisr/1995/201) and [S.R. 1996 No. 53](https://www.legislation.gov.uk/nisr/1996/53)
 
 [^f00076]: Footnote: [S.R. 1996 No. 52](https://www.legislation.gov.uk/nisr/1996/52)
+
+[^c-23e87c2b2b4dfc7ddf6bb002632c3835]: Commencement: Sch. 1 para. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
 
 [^f00077]: Footnote: O.J. No. L212, 22.7.89, p. 79
 
 [^f00078]: Footnote: O.J. No. L163, 17.6.92, p. 1
 
+[^c-91574049e2d06e1c9b948eb7d5cbb2f5]: Commencement: Sch. 1 para. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-1ae7502b7c877ec56313aeb07d5f3c98]: Commencement: Sch. 1 para. 3 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-4c2503fcdda9e26c9e81a5ff9381a9d7]: Commencement: Sch. 1 para. 4 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-beb902f75268a9d6e4170ced1cd1f29f]: Commencement: Sch. 2 para. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-25e15107cc6effdce19c5b0dce784a65]: Commencement: Sch. 2 para. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-e905446bccb78adf4c0a163538c207d8]: Commencement: Sch. 3 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-7fe30d46a6688d71f302dfb71ed5104d]: Commencement: Sch. 4 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-d1135059198b934f9b23b054b77c0840]: Commencement: Sch. 5 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-2968542c5288730e616bd006fff0c2d2]: Commencement: Sch. 6 Pt. I para. 1n1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-f8ac68f35b9ef3e1d7a184726fe96b6b]: Commencement: Sch. 6 Pt. II in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-04b882f1f37cf2081cf886520e0b2e72]: Commencement: Sch. 7 Pt. I para. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-2e5f1df9e88a5a43dec1d5a93e4064b4]: Commencement: Sch. 7 Pt. I para. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-001b04a670623195a21aad381f75af7a]: Commencement: Sch. 7 para. 3 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-bbe1301a758865648499db4ec5671aaa]: Commencement: Sch. 7 para. 4 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-1222ee5823f6b79f29ec4d7147ad8faf]: Commencement: Sch. 7 para. 5 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-52a37011b73d09ae50b0be661e7186c4]: Commencement: Sch. 7 para. 6 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-30c014468fd38735bd6c584fd89e76df]: Commencement: Sch. 7 Pt. II para. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-720125efbb6d19c64abfc5361cdb1e94]: Commencement: Sch. 7 Pt. II para. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-54344155c4e9e025fcfe04f52bc6f6b2]: Commencement: Sch. 8 Pt. I in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
 [^f00079]: Footnote: [S.R. 1996 No. 48](https://www.legislation.gov.uk/nisr/1996/48)
 
 [^f00080]: Footnote: O.J. No. L160, 12.6.89, p. 1
+
+[^c-593dd1688169b28ef7cdf212b232c2d9]: Commencement: Sch. 8 Pt. II in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-9cd7456a5383c6a4697047ed34065d3f]: Commencement: Sch. 8 Pt. III in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)
+
+[^c-c4c114d5cf5d48913c2dab252edc2c0e]: Commencement: Sch. 9 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/383/regulation/1)

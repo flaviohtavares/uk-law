@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **SOCIAL CARE**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Care Standards Act 2000](../uk-parliament/acts/public/2000/14-care-standards-act-2000/README.md) *(changes pending)* — 98 regulations on this topic made under it
+- [Care Standards Act 2000](../uk-parliament/acts/public/2000/14-care-standards-act-2000/README.md) *(changes pending)* — 99 regulations on this topic made under it
 - [Social Services and Well-being (Wales) Act 2014](../wales/acts/2014/4-social-services-and-well-being-wales-act-2014/README.md) *(changes pending)* — 82 regulations on this topic made under it
 - [Regulation of Care (Scotland) Act 2001](../scotland/acts/2001/8-regulation-of-care-scotland-act-2001/README.md) *(changes pending)* — 57 regulations on this topic made under it
 - [Regulation and Inspection of Social Care (Wales) Act 2016](../wales/acts/2016/2-regulation-and-inspection-of-social-care-wales-act-2016/README.md) *(changes pending)* — 54 regulations on this topic made under it
@@ -27,13 +27,14 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-627 in force.
+628 in force.
 
 **2026**
 
 - [The Adoption Support Services (Adoption Support Agencies) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/12-the-adoption-support-services-adoption-support-agencies-wales-regulations-2026.md) *(as originally made)*
 - [The Annual Returns (Miscellaneous Amendments) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/74-the-annual-returns-miscellaneous-amendments-wales-regulations-2026.md) *(as originally made)*
 - [The Care Home Services (Visits to and by Care Home Residents) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/166-the-care-home-services-visits-to-and-by-care-home-residents-scotland-regulations.md) *(as originally made)*
+- [The Care Standards Act 2000 (Extension of the Application of Part 2 to Supported Accommodation and Holiday Schemes for Disabled Children) (England) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1313-the-care-standards-act-2000-extension-of-the-application-of-part-2-to-supported.md) *(as originally made)*
 - [The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1028-the-care-and-support-charging-and-assessment-of-resources-amendment-no-2-regulat.md) *(as originally made)*
 - [The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1268-the-care-and-support-charging-and-assessment-of-resources-amendment-no-3-regulat.md) *(as originally made)*
 - [The Care and Support (Charging and Assessment of Resources) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/213-the-care-and-support-charging-and-assessment-of-resources-amendment-regulations.md) *(as originally made)*

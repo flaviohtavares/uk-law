@@ -5,13 +5,13 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1987-11-26'
-text_date: '1995-04-01'
+text_date: '2006-11-13'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1987/2089
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1987/2089/pdfs/uksi_19872089_en.pdf
 - http://www.legislation.gov.uk/uksi/1987/2089/data.pdf
-pending_changes: 77
+pending_changes: 68
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Registration of Births and Deaths (Welsh Language) Regulations 1987
 
-> **Warning: changes not yet applied to this text (77).** Text as at 1995-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/1987/2089
+> **Warning: changes not yet applied to this text (68).** Text as at 2006-11-13. See https://www.legislation.gov.uk/changes/affected/uksi/1987/2089
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -101,12 +101,14 @@ the relevant registrar shall:—
 
 (1) Forms 8 and 9 may be completed in English only or in both English and Welsh.
 
-(2) Where a still-birth is registered upon the attendance of a qualified informant and–
+(2)[^c-5d64785a74e501e2b4a47ffea4d25e62] Subject to paragraph (2A), where a qualified informant, giving information relating to the registration of a still-birth which occurred in Wales, elects for the particulars required by Part VIII of the principal Regulations to be entered in Welsh as well as in English, the registrar shall enter those particulars accordingly.
 
-- (a) the informant elects for the particulars relating to the still-birth to be entered in Welsh as well as in English; and
-- (b) the informant gives the requisite information in Welsh and the officer to whom he gives it can understand and write Welsh,
+(2A) Paragraph (2) of this regulation shall apply only where—
 
-the registrar shall, subject to paragraph (3), enter the particulars in both English and Welsh.
+- (a) the informant gives the requisite information either—
+  - (i) personally to the relevant registrar; or
+  - (ii) by declaration under section 9 of the Act, before a registrar in Wales; and
+- (b) the informant gives such information in Welsh and the officer to or before whom he gives it can understand and write Welsh.
 
 (3) When completing space 2 of the entry (other than in a case in which paragraph (4) applies)–
 
@@ -126,17 +128,19 @@ and where the particulars in space 2 are entered in Welsh as well as in English 
 
 (2) Instead of forms 11 to 13, the corresponding forms (that is to say forms 14 to 16) in Schedule 2 to the principal Regulations may be used where the place of death is in Wales but the certificate of cause of death is issued in England.
 
-(3) Where a death is registered upon the attendance of a qualified informant and–
+(3)[^c-8bf00442ba4d2456f7da8c271dee85de] Subject to paragraphs (3A) and (4), where a qualified informant giving information relating to the registration of a death which occurred in Wales, elects for the particulars required by Part X of the principal Regulations to be entered in Welsh as well as in English, the registrar shall enter those particulars accordingly.
 
-- (a) the informant elects for the particulars relating to the death to be entered in Welsh as well as in English; and
-- (b) the informant gives the requisite information in Welsh and the officer to whom he gives it can understand and write Welsh,
+(3A) Paragraph (3) shall apply only where—
 
-the registrar shall, subject to paragraph (4), enter the particulars in both English and Welsh.
+- (a) the informant gives the requisite information either—
+  - (i) personally, to the relevant registrar; or
+  - (ii) by declaration under section 23A of the Act, before a registrar in Wales; and
+- (b) the informant gives the requisite information in Welsh and the officer to or before whom he gives it can understand and write Welsh.
 
-(4) When completing space 8 of the entry (other than in a case in which paragraph (5) applies)–
+(4) When completing space 9[^c-92077a7ce6c3d6d024348aa0817c26fb] of the entry (other than in a case in which paragraph (5) applies)–
 
 - (a) if the death is registered on production of a certificate of cause of death or of a notification from the coroner that he does not intend to hold an inquest the registrar shall enter the cause of death in accordance with regulation 42(4), 43(2) or (3) or 47(5) of the principal Regulations and precisely as stated on the certificate or notification or (as the case may be) as stated by the informant except that any particulars recorded in Welsh shall, if the informant so requests, be excluded from the entry if the death is to be registered in English only;
-- (b) where the particulars in space 8 are entered in Welsh as well as in English the registrar shall also enter the Welsh version of any words prescribed by regulation 42(4) or 43(2).
+- (b) where the particulars in space 9 are entered in Welsh as well as in English the registrar shall also enter the Welsh version of any words prescribed by regulation 42(4) or 43(2).
 
 (5) Where a death is registered on production of a coroner’s certificate after inquest–
 
@@ -300,9 +304,9 @@ CONTENTS
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_015.gif)
 
-### FORM 10 — PARTICULARS OF DEATH[^c-68f9197f13bd68156781af92611fa3eb]
+### FORM 10 — PARTICULARS OF DEATH[^c-68f9197f13bd68156781af92611fa3eb][^c-29064dcf64629a67a12c75d24b1fd55a]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_010)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2089/images/uksi_19872089_en_epp_017.gif)
 
 ### FORM 11 — MEDICAL CERTIFICATE OF CAUSE OF DEATH EXCEPT FOR CHILD DYING WITH 28 DAYS OF BIRTH[^c-68f9197f13bd68156781af92611fa3eb]
 
@@ -358,6 +362,7 @@ Regulation 3
 <tr><td>Reg. 10(1)(b)(v)</td><td>Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(e) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 10(1)(b)(vi)</td><td>Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(f) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 10(1)(b)(vii)</td><td>Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(g) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg 10(1)(c)</td><td>Pursuant to section 10ZA of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10ZA Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 12(4)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 13(4)(b)(i)</td><td>by declaration dated …</td><td>trwy ddatganiad dyddiedig y …</td></tr>
 <tr><td>Reg. 13(4)(b)(ii)</td><td>Statutory declaration made by … on …</td><td>Datganiad statudol a wnaethpwyd gan … ar y …</td></tr>
@@ -365,6 +370,7 @@ Regulation 3
 <tr><td></td><td>Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(e) Births and Deaths Registration Act 1953</td></tr>
 <tr><td></td><td>Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(f) Births and Deaths Registration Act 1953</td></tr>
 <tr><td></td><td>Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10(1)(g) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg 13(4)(b)(iii)</td><td>Pursuant to section 10ZA of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10ZA Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 13(5)(c)(iii)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 14(2)(a)</td><td>by baptism on …</td><td>trwy fedydd ar y …</td></tr>
 <tr><td>Reg. 14(2)(b)</td><td>on certificate of naming dated …</td><td>ar dystysgrif enwi dyddiedig y …</td></tr>
@@ -372,6 +378,7 @@ Regulation 3
 <tr><td>Reg. 17(2)(b) (iii)</td><td>Pursuant to section 10A(1)(d) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(d) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(2)(b)(iv)</td><td>Pursuant to section 10A(1)(e) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(e) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(2)(b)(v)</td><td>Pursuant to section 10A(1)(f) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(f) Births and Deaths Registration Act 1953</td></tr>
+<tr><td>Reg 17(2)(b)(va)</td><td>Pursuant to section 10A(1)(ff) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(ff) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(2)(b)(vi)</td><td>Pursuant to section 10A(1)(g) of the Births and Deaths Registration Act 1953</td><td>Yn unol ag adran 10A(1)(g) Births and Deaths Registration Act 1953</td></tr>
 <tr><td>Reg. 17(2)(c)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 17(4)(b)(i)</td><td>by declaration dated …</td><td>trwy ddatganiad dyddiedig y …</td></tr>
@@ -404,6 +411,10 @@ Regulation 3
 <tr><td>Reg. 42(2)(d)</td><td>Deceased found on …</td><td>Daethpwyd o hyd i'r ymadawedlg ar …</td></tr>
 <tr><td>Reg. 42(3)(a)</td><td>Son (or daughter) of …and, now, afterwards</td><td>mab (neu merch) … a, nawr, wedyn</td></tr>
 <tr><td>Reg. 42(3)(b)</td><td>wife (or widow) of …</td><td>gwraig (neu gweddw) …</td></tr>
+<tr><td>Reg 42(3)(ba)</td><td>Husband of…</td><td>Gŵr…</td></tr>
+<tr><td></td><td>Widower of …</td><td>Gŵr gweddw …</td></tr>
+<tr><td>Reg 42(3)(bb)</td><td>Civil partner of …</td><td>Partner sifil …</td></tr>
+<tr><td></td><td>Surviving civil partner of …</td><td>Partner sifil goroesol …</td></tr>
 <tr><td>Reg. 42(4)</td><td>Certified by …</td><td>Tystiwyd gan …</td></tr>
 <tr><td>Reg. 43(2)</td><td>Certified by … after post-mortem without inquest</td><td>Tystiwyd gan … ar ôl post-mortem heb gwest</td></tr>
 <tr><td>Reg. 44(a)</td><td>Post-mortem without inquest held by the direction of … and cause of death disclosed as …</td><td>Post-mortem heb gwest a gynhaliwyd yn ôl cyfarwyddyd … a datgelwyd mai achos y farwolaeth oedd ..</td></tr>
@@ -412,19 +423,21 @@ Regulation 3
 <tr><td>Reg. 47(6)</td><td>On the authority of the Registrar General</td><td>Dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
 <tr><td>Reg. 54(1)(d)</td><td>one</td><td>un</td></tr>
 <tr><td>Reg. 54(1)(e)</td><td>The particulars in … and … inadvertently transposed</td><td>Trawsddodwyd y manylion yn … a … yn ddamweiniol</td></tr>
-<tr><td>Reg. 55(3)</td><td>Error in … corrected on … by me … Registrar</td><td>Camgymeriad yn … a gywirwyd ar … gennyf i … Cofrestrydd</td></tr>
+<tr><td>Reg. 55(3)</td><td>‘In space [or column] ... ... ... ... corrected to ... ... ... ...on ... ... ... ... by me ... ... ... ... Registrar [or Superintendent Registrar]’</td><td>Yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ... ar ... ... ... ... gennyf i ... ... ... ...Cofrestrydd (neu Gofrestrydd Arolygol)</td></tr>
+<tr><td>Reg. 55(3)</td><td>‘In space [or column] ... ... ... ... for ... ... ... ...read ... ... ... ...Corrected on ... ... ... ... by me ... ... ... ... Registrar [or Superintendent Registrar]’</td><td>Yng ngofod (neu golofn) ... ... ... ... yn lle ... ... ... ... darllener ... ... ... ... Cywirwyd ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol)</td></tr>
+<tr><td>Reg. 55(3)</td><td>‘The particulars in ... ... ... ... and ... ... ... ... inadvertently transposed’.</td><td>Trawsddodwyd y manylion yn ... ... ... ... a ... ... ... ... yn anfwriadol.</td></tr>
 <tr><td>Reg. 55(4)</td><td>Error in … corrected on … by me … Superintendent Registrar</td><td>Camgymeriad yn … a gywirwyd ar … gennyf i … Cofrestrydd Arolygol</td></tr>
-<tr><td>Reg. 56(2)</td><td>Error in … corrected on … by me … Registrar, in the presence of … and Superintendent Registrar</td><td>Camgymeriad yn … a gywirwyd ar … gennyf i … Cofrestrydd, yng ngŵydd … a … Cofrestrydd Arolygol</td></tr>
-<tr><td></td><td>Error in … corrected on … by me … Superintendent Registrar, in the presence of …</td><td>Camgymeriad yn … a gywirwyd ar … gennyf i … Cofrestrydd Arolygol, yng ngŵydd …</td></tr>
-<tr><td>Reg. 57(3)</td><td>Error in … corrected on … … by me … Superintendent Registrar (or Registrar) in the presence of … on the authority of the Registrar General</td><td>Camgymeriad yn … a gywirwyd ar … … gennyf i … Cofrestrydd Arolygol (neu Cofrestrydd) yng ngŵydd … dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
-<tr><td>Reg. 57(4)</td><td>Error in … corrected on … by me … Superintendent Registrar (or Registrar) on the authority of the Registrar General</td><td>Camgymeriad yn … a gywirwyd ar … … gennyf i … Cofrestrydd (neu Cofrestrydd Arolygol) dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
-<tr><td>Reg. 58(2)(b)</td><td>In No … in … for … read … Corrected on … … by me … Superintendent Registrar (or Registrar) on production of a statutory declaration made by …and …</td><td>Yn Rhif … yn … yn lle … darllener … Cywirwyd ar … … gennyf i … Cofrestrydd Arolygol (neu Cofrestrydd) ar ôl i mi weld datganiad cyfreithiol a wnaethpwyd gan … a …</td></tr>
-<tr><td>Reg. 59(2)</td><td>Error in … corrected on … … by me … Superintendent Registrar (or Registrar) on receipt of notification from the Coroner</td><td>Camgymeriad yn … a gywirwyd ar y … … gennyf i … Cofrestrydd Arolygol (neu Cofrestrydd) ar ôl cael hysbysiad oddi wrth y Crwner</td></tr>
-<tr><td>Reg. 59(3)(b)</td><td>In No … in … for … read … Corrected on … … by me … Superintendent Registrar (or Registrar) on the authority of a certificate from the Coroner</td><td>Yn Rhif … yn … yn lle … darllener … Cywirwyd ar y … … gennyf i … Cofrestrydd Arolygol (neu Cofrestrydd) dan awdurdod tystysgrif oddi wrth y Crwner</td></tr>
+<tr><td>Reg. 56(2)</td><td>‘In space [or column] ... ... ... ... corrected to ... ... ... ...on ... ... ... ....by me ... ... ... ... Registrar [or Superintendent Registrar] in the presence of ... ... ... ...’</td><td>Yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ... ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) yng ngŵydd ... ... ... ...</td></tr>
+<tr><td>Reg. 56(2)</td><td>‘In space [or column] ... ... ... ...for ... ... ... ...read ... ... ... ...Corrected on ... ... ... ... by me ... ... ... ...Registrar [or Superintendent Registrar] in the presence of ... ... ... ...’</td><td>Yng ngofod (neu golofn) ... ... ... ...yn lle ... ... ... ... darllener ... ... ... ... Cywirwyd ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) yng ngŵydd ... ... ... ...</td></tr>
+<tr><td>Reg. 57(3)</td><td>‘In space [or column] ... ... ... ... corrected to ... ... ... ...on ... ... ... ...by me ... ... ... ... Registrar [or Superintendent Registrar] in the presence of ... ... ... ... on the authority of the Registrar General’</td><td>Yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ... ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) yng ngŵydd ... ... ... ... dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
+<tr><td>Reg. 57(4)</td><td>‘In space [or column] ... ... ... ...corrected to ... ... ... ...on ... ... ... ...by me ... ... ... ...Registrar [or Superintendent Registrar] on the authority of the Registrar General’</td><td>Yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ...ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) dan awdurdod y Cofrestrydd Cyffredinol</td></tr>
+<tr><td>Reg. 58(2)(b)</td><td>‘In No ... ... ... ... in ... ... ... ... for ... ... ... ... read ... ... ... ... Corrected on ... ... ... ... by me ... ... ... ...Superintendent Registrar (or Registrar) on production of a statutory declaration made by ... ... ... ... and ... ... ... ... ‘</td><td>‘Yn Rhif ... ... ... ... yn ... ... ... ...yn lle ... ... ... ... darllener ... ... ... ... Cywirwyd ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd Arolygol (neu Gofrestrydd) ar ôl i mi weld datganiad statudol a wnaethpwyd gan ... ... ... ... a ... ... ... ...’.</td></tr>
+<tr><td>Reg. 59(2)</td><td>‘Clerical error in space [or column] ... ... ... ... corrected to ... ... ... ... on ... ... ... ... by me ... ... ... ... Registrar [or Superintendent Registrar] on receipt of notification from the Coroner’</td><td>Camgymeriad clercaidd yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ... ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) ar ôl cael hysbysiad oddi wrth y Crwner</td></tr>
+<tr><td>Reg. 59(3)</td><td>‘In space [or column] ... ... ... ...corrected to ... ... ... ...on ... ... ... ...by me ... ... ... ...Registrar [or Superintendent Registrar] on the authority of a certificate from the Coroner.’</td><td>Yng ngofod (neu golofn) ... ... ... ... cywirwyd i ... ... ... ... ar ... ... ... ... gennyf i ... ... ... ... Cofrestrydd (neu Gofrestrydd Arolygol) dan awdurdod tystysgrif oddi wrth y Crwner</td></tr>
 </tbody>
 </table>
 
-[^c-e498c7212dd977f4d7fe09155e14c8f0][^c-c0ba314f1548d1619c182b707c3b0c03][^c-6cd9f418a9e8190de31736842faa1aef][^c-b0e8fb2a440b19eeb86b38b642cceff7][^c-f69bacf446a58b7eee37d9bf06864d2a][^c-1a2a7fb17a9a049f46d42dbb3f59b29e][^c-85508304a22825805503d3288d5bd859][^c-d1a964b6e8ed7f4d1c6f9900704156de][^c-82d12b0db1683f25bf53066f01dcf5e4][^c-a4d30c64bece51afe0b60b376180697e][^c-086a1caec0a3c94a2851c2a6dc3b4ba7][^c-189c660e84a5d31438f5328623249526][^c-d0906e716b6be0ea8c7230d37ac5a053][^c-85ca6bf90b008ca434178858cd4044e1][^c-9202315fea59890e278a16c1cddb4f5a]
+[^c-e498c7212dd977f4d7fe09155e14c8f0][^c-c0ba314f1548d1619c182b707c3b0c03][^c-6cd9f418a9e8190de31736842faa1aef][^c-b0e8fb2a440b19eeb86b38b642cceff7][^c-f69bacf446a58b7eee37d9bf06864d2a][^c-1a2a7fb17a9a049f46d42dbb3f59b29e][^c-99a2547de15ca0d5519fe3e6b9404434][^c-85508304a22825805503d3288d5bd859][^c-d1a964b6e8ed7f4d1c6f9900704156de][^c-9eae6cc5f86b1b84c8b8e8b26befb07b][^c-82d12b0db1683f25bf53066f01dcf5e4][^c-a4d30c64bece51afe0b60b376180697e][^c-086a1caec0a3c94a2851c2a6dc3b4ba7][^c-189c660e84a5d31438f5328623249526][^c-871f5cc2ec651b204bfea0a734cf080e][^c-d0906e716b6be0ea8c7230d37ac5a053][^c-85ca6bf90b008ca434178858cd4044e1][^c-9202315fea59890e278a16c1cddb4f5a][^c-b0f17d7b311b7a99384e7780c41166cb][^c-15793042d7574ad7b5d46008e89cd0f5]
 
 ## SCHEDULE 4 — REVOCATIONS[^c-7da025aa5d36227aa20420326d557780]
 
@@ -477,7 +490,13 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-5ef1764ef7a376374f4c4224f306a20e]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/1987/2089/regulation/5) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
+[^c-5d64785a74e501e2b4a47ffea4d25e62]: Textual amendment: [Reg. 5(2)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/5/2)[(2A)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/5/2A) substituted for [reg. 5(2)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/5/2) (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [5(2)](https://www.legislation.gov.uk/uksi/1997/844/regulation/5/2)
+
 [^c-26fc3987ae3f8db93b65528e8676941b]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/1987/2089/regulation/6) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
+
+[^c-8bf00442ba4d2456f7da8c271dee85de]: Textual amendment: [Reg. 6(3)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/6/3)[(3A)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/6/3A) substituted for [reg. 6(3)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/6/3) (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [5(3)](https://www.legislation.gov.uk/uksi/1997/844/regulation/5/3)
+
+[^c-92077a7ce6c3d6d024348aa0817c26fb]: Textual amendment: Word in [reg. 6](https://www.legislation.gov.uk/uksi/1987/2089/regulation/6) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [27(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/27/2)
 
 [^c-cf0a8f253e782987140c67b904db4b18]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/1987/2089/regulation/7) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
@@ -531,6 +550,8 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-fea0764654a07a1cb515e769f0b4bf16]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 9 substituted (1.4.1995) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1995 (S.I. 1995/818)](https://www.legislation.gov.uk/uksi/1995/818), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/818/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1995/818/regulation/2), [Sch.](https://www.legislation.gov.uk/uksi/1995/818/schedule)
 
+[^c-29064dcf64629a67a12c75d24b1fd55a]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2089/schedule/2) Form 10 substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [27(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/27/3), [Sch. 2](https://www.legislation.gov.uk/uksi/2006/2827/schedule/2)
+
 [^c-f51e34b35f3367176f39ff3406c54fb2]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)
 
 [^c-e498c7212dd977f4d7fe09155e14c8f0]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(a)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/a)
@@ -545,9 +566,13 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-1a2a7fb17a9a049f46d42dbb3f59b29e]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(d)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/d)
 
+[^c-99a2547de15ca0d5519fe3e6b9404434]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.12.2003) by [The Registration of Births and Deaths (Amendment) Regulations 2003 (S.I. 2003/3048)](https://www.legislation.gov.uk/uksi/2003/3048), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/1/1), [7(2)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/7/2)
+
 [^c-85508304a22825805503d3288d5bd859]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(c)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/c)
 
 [^c-d1a964b6e8ed7f4d1c6f9900704156de]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(e)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/e)
+
+[^c-9eae6cc5f86b1b84c8b8e8b26befb07b]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.12.2003) by [The Registration of Births and Deaths (Amendment) Regulations 2003 (S.I. 2003/3048)](https://www.legislation.gov.uk/uksi/2003/3048), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/1/1), [7(3)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/7/3)
 
 [^c-82d12b0db1683f25bf53066f01dcf5e4]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) added (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(d)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/d)
 
@@ -557,10 +582,16 @@ The Regulations prescribe forms in English and Welsh for use in Wales in place o
 
 [^c-189c660e84a5d31438f5328623249526]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(f)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/f)
 
+[^c-871f5cc2ec651b204bfea0a734cf080e]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.12.2003) by [The Registration of Births and Deaths (Amendment) Regulations 2003 (S.I. 2003/3048)](https://www.legislation.gov.uk/uksi/2003/3048), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/1/1), [7(4)](https://www.legislation.gov.uk/uksi/2003/3048/regulation/7/4)
+
 [^c-d0906e716b6be0ea8c7230d37ac5a053]: Textual amendment: Word in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (1.4.1989) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1989 (S.I. 1989/511)](https://www.legislation.gov.uk/uksi/1989/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/511/regulation/1/1), [3(f)](https://www.legislation.gov.uk/uksi/1989/511/regulation/3/f)
 
 [^c-85ca6bf90b008ca434178858cd4044e1]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (1.8.1992) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1992 (S.I. 1992/1504)](https://www.legislation.gov.uk/uksi/1992/1504), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/1/1), [4(g)](https://www.legislation.gov.uk/uksi/1992/1504/regulation/4/g)
 
 [^c-9202315fea59890e278a16c1cddb4f5a]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (4.4.1988) by [The Registration of Births and Deaths (Welsh Language) (Amendment) Regulations 1988 (S.I. 1988/687)](https://www.legislation.gov.uk/uksi/1988/687), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1988/687/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/1988/687/regulation/3)
+
+[^c-b0f17d7b311b7a99384e7780c41166cb]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) inserted (5.12.2005) by [The Registration of Births, Deaths and Marriages (Amendment) Regulations 2005 (S.I. 2005/3177)](https://www.legislation.gov.uk/uksi/2005/3177), [regs. 1](https://www.legislation.gov.uk/uksi/2005/3177/regulation/1), [7(2)](https://www.legislation.gov.uk/uksi/2005/3177/regulation/7/2)
+
+[^c-15793042d7574ad7b5d46008e89cd0f5]: Textual amendment: Words in [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2089/schedule/3) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [27(4)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/27/4), [Sch. 2](https://www.legislation.gov.uk/uksi/2006/2827/schedule/2) Table
 
 [^c-7da025aa5d36227aa20420326d557780]: Commencement: [Sch. 4](https://www.legislation.gov.uk/uksi/1987/2089/schedule/4) in force at 1.1.1988, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/1987/2089/regulation/1/1)

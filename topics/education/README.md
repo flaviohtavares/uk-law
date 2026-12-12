@@ -30,8 +30,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Education (Additional Support for Learning) (Scotland) Act 2004](../../scotland/acts/2004/4-education-additional-support-for-learning-scotland-act-2004.md) — 33 regulations on this topic made under it
 - [Education Act 1994](../../uk-parliament/acts/public/1994/30-education-act-1994.md) *(changes pending)* — 32 regulations on this topic made under it
 - [Higher Education (Wales) Act 2015](../../wales/acts/2015/1-higher-education-wales-act-2015.md) — 32 regulations on this topic made under it
+- [Education and Skills Act 2008](../../uk-parliament/acts/public/2008/25-education-and-skills-act-2008/README.md) *(changes pending)* — 31 regulations on this topic made under it
 - [Education Act 1973](../../uk-parliament/acts/public/1973/16-education-act-1973.md) — 30 regulations on this topic made under it
-- [Education and Skills Act 2008](../../uk-parliament/acts/public/2008/25-education-and-skills-act-2008/README.md) *(changes pending)* — 30 regulations on this topic made under it
 - [The Higher Education (Northern Ireland) Order 2005](../../northern-ireland/orders-in-council/2005/1116-the-higher-education-northern-ireland-order-2005.md) — 29 regulations on this topic made under it
 - [Additional Learning Needs and Education Tribunal (Wales) Act 2018](../../wales/acts/2018/2-additional-learning-needs-and-education-tribunal-wales-act-2018/README.md) — 27 regulations on this topic made under it
 - [Education (Northern Ireland) Order 1998](../../northern-ireland/orders-in-council/1998/1759-education-northern-ireland-order-1998/README.md) *(changes pending)* — 25 regulations on this topic made under it
@@ -85,11 +85,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4612 in force, by year:
+4614 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 88 |
+| [2026](2026.md) | 90 |
 | [2025](2025.md) | 84 |
 | [2024](2024.md) | 70 |
 | [2023](2023.md) | 63 |
