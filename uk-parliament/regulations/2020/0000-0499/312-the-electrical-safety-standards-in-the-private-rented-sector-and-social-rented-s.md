@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2020-03-18'
-text_date: '2026-05-01'
+text_date: '2026-11-30'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2020/312
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) Regulations 2020
 
-> Text as at 2026-05-01.
+> Text as at 2026-11-30.
 >
 > Extent: England, Wales.
 
@@ -60,8 +60,8 @@ In these Regulations—
 
 - “**authorised person**” means a person authorised in writing by the local housing authority[^f00003] for the purpose of taking remedial action under regulations 6 and 10;
 - “[^c-ca052c68261d767b5822b5b63ff14d5b]**electrical equipment**” means those electrical fixtures, fittings and appliances that are not electrical installations;
-- “e**lectrical installation**” has the meaning given in regulation 2(1) of the Building Regulations 2010[^f00004];
-- “**electrical safety standards**” means the standards for electrical installations in the eighteenth edition of the Wiring Regulations, published by the Institution of Engineering and Technology and the British Standards Institution as BS 7671: 2018[^f00005];
+- “**electrical installation**” has the meaning given in regulation 2(1) of the Building Regulations 2010[^f00004];
+- “**electrical safety standards**” means the standards for electrical installations in the eighteenth edition of the Wiring Regulations, published by the Institution of Engineering and Technology and the British Standards Institution as BS 7671:2018+A4:2026[^c-d4398c54f3aff093f8efeb2f40a659a4];
 - [^c-19bc379464563e465fe16a937011fa4f]...
 - [^c-ee2cb22b11d4031cd8e9cee62e283193]...
 - [^c-01e2de4f3cd6fa58d233b271da83330f]...
@@ -89,18 +89,28 @@ In these Regulations—
 
 - (a) ensure that the electrical safety standards are met during any period when the residential premises[^f00008] are occupied under a specified tenancy;
 - (b) ensure every electrical installation in the residential premises is inspected and tested at regular intervals by a qualified person; and
-- (c)[^c-33f806286d99e23cb3152665d1f42401] ensure every electrical installation in the residential premises is inspected and tested by a qualified person before the specified tenancy commences.
+- (c)[^c-33f806286d99e23cb3152665d1f42401] subject to paragraph (1A),[^c-4d063bb35465667fcc2b31e7295fe22b] ensure every electrical installation in the residential premises is inspected and tested by a qualified person before the specified tenancy commences.
 
-(2) For the purposes of sub-paragraph (1)(b) “at regular intervals” means—
+(1A)[^c-0d0d536a17354bfc7a0eb706d154cfb2] For the purposes of paragraph (1)(c), an inspection and test takes place before a specified tenancy commences if, no more than five years before that time—
+
+- (a) an inspection and test of the electrical installations in the residential premises took place under paragraph (1) and a report was obtained following that inspection and test in accordance with paragraph (3)(a) which is still current;
+- (b) an inspection and test of the electrical installations in the residential premises by a qualified person took place otherwise than under paragraph (1) and a report was provided to the landlord following that inspection and test which is still current.
+
+(1B) For the purposes of paragraph (1A) a report is still current if—
+
+- (a) where the inspection and test took place under paragraph (1), the date given in the report by which the next inspection and test is required has not passed;
+- (b) where the inspection and test did not take place under paragraph (1), any date given in the report by which the next inspection and test should take place has not passed.
+
+(2) For the purposes of paragraph[^c-be3786d706226c3bcdacca5b066a3973] (1)(b) “at regular intervals” means—
 
 - (a) at intervals of no more than 5 years; or
-- (b) where the most recent report under sub-paragraph (3)(a) requires such inspection and testing to take place by an earlier date, no later than that date.[^c-0c5013770ab52c11d23c8aef20be5682]
+- (b) where the most recent report under paragraph (3)(a) requires such inspection and testing to take place by an earlier date, no later than that date.[^c-0c5013770ab52c11d23c8aef20be5682]
 
 (2A)[^c-3adfec743e76bb0d70ec759e4957d819] A landlord is not to be taken to be in breach of a duty under paragraph (1) if the landlord can show they have taken all reasonable steps to comply with that duty.
 
 (2B) For the purposes of paragraph (2A), where a landlord, or a person acting on behalf of a landlord, is prevented from entering the residential premises to which the duty under paragraph (1) relates by a tenant of those premises, the landlord will not be considered to have failed to have taken all reasonable steps to comply with that duty solely by reason of a failure to bring legal proceedings with a view to securing entry to the premises.
 
-(3) Following the inspection and testing required under sub-paragraphs (1)(b) and (c) a landlord must—
+(3) Following the inspection and testing required under paragraph[^c-11c1f672845fd46c9754681970c0dddf] (1)(b) and (c) a landlord must—
 
 - (a) obtain a report from the person conducting that inspection and test, which —[^c-7ad6b2b802b5fc09d0436104322e8dd3]
   - (i) gives the results of the inspection and test and the date by which the next inspection and test is required; and
@@ -108,16 +118,16 @@ In these Regulations—
 - (b) supply a copy of that report to each existing tenant of the residential premises within 28 days of the inspection and test;
 - (c) supply a copy of that report to the local housing authority within 7 days of receiving a request in writing for it from that authority;
 - (ca)[^c-8faaf06bdb16043b77c5f376738bacc0] retain a copy of that report until the later of—
-  - (i) the date by which the next inspection and test is required under sub-paragraph (1); and
+  - (i) the date by which the next inspection and test is required under paragraph[^c-2b29f4eea0940a9dd10745a5ba00f1f3] (1); and
   - (ii) the date on which the next inspection and test is conducted,
 
-  unless it is superseded by a more recent report under sub-paragraph (3)(a);
+  unless it is superseded by a more recent report under paragraph (3)(a);
 - (d)[^c-a27b0c0a87c42250ea9ecb11e98da326] supply a copy of that report to the person carrying out the next inspection and test under paragraph (1); and
 - (e) supply a copy of the most recent report to—
   - (i) any new tenant under a specified tenancy of premises[^c-df04e5e384f0b020b3c5576e746554b6] to which the report relates before that tenant occupies those premises; and
   - (ii) any prospective tenant under a specified tenancy of premises to which the report relates[^c-d659ebc5fb5a2cf280b3ff006ba78008] within 28 days of receiving a request in writing for it from that prospective tenant.
 
-(4) Where a report under sub-paragraph (3)(a) indicates that a landlord is or is potentially in breach of the duty under sub-paragraph (1)(a) and the report requires the landlord to undertake further investigative or remedial work, the landlord must ensure that further investigative or remedial work is carried out by a qualified person within—
+(4) Where a report under paragraph[^c-eb93d34c1fafae1aed810f6776ca3b79] (3)(a) indicates that a landlord is or is potentially in breach of the duty under paragraph (1)(a) and the report requires the landlord to undertake [^c-52ef829356ee7f3eacf4c0c291bca969]... remedial work, the landlord must ensure that [^c-52ef829356ee7f3eacf4c0c291bca969]... remedial work is carried out by a qualified person within—
 
 - (a) 28 days; or
 - (b) the period specified in the report if less than 28 days,
@@ -126,22 +136,22 @@ starting with the date of the inspection and testing.
 
 (5) Where paragraph (4) applies, a landlord must—
 
-- (a) obtain written confirmation from a qualified person that the further investigative or remedial work has been carried out and that—
+- (a) obtain written confirmation from a qualified person that the [^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]... remedial work has been carried out and that—
   - (i) the electrical safety standards are met; or
   - (ii) further investigative or remedial work is required;
-- (b) supply that written confirmation, together with a copy of the report under sub-paragraph (3)(a) which required the further investigative or remedial work to each existing tenant of the residential premises within 28 days of completion of the further investigative or remedial work; and
-- (c) supply that written confirmation, together with a copy of the report under sub-paragraph (3)(a) which required the further investigative or remedial work to the local housing authority within 28 days of completion of the further investigative or remedial work.
+- (b) supply that written confirmation, together with a copy of the report under paragraph[^c-ba019df34b1ff61c1dff243e44497832] (3)(a) which required the [^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]... remedial work to each existing tenant of the residential premises within 28 days of completion of the [^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]... remedial work; and
+- (c) supply that written confirmation, together with a copy of the report under paragraph (3)(a) which required the [^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]... remedial work to the local housing authority within 28 days of completion of the [^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]... remedial work.
 
-(6) Where further investigative work is carried out in accordance with paragraph (4) and the outcome of that further investigative work is that further investigative or remedial work is required, the landlord must repeat the steps in paragraphs (4) and (5) in respect of that further investigative or remedial work.
+(6)[^c-59a9e3fc70ef8ebf182f476305417ff8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(6A)[^c-0ce1abd56a1a927c52755fb793ca49d3] Paragraphs (2A) and (2B) apply in relation to a duty under paragraph (4) and (6) as they apply in relation to a duty under paragraph (1).
+(6A)[^c-0ce1abd56a1a927c52755fb793ca49d3] Paragraphs (2A) and (2B) apply in relation to a duty under paragraph (4) [^c-85f47542a71bf81470f0339071e43649]... as they apply in relation to a duty under paragraph (1).
 
 (7)[^c-17cad4ef194f61e7cb3160b0516a2260] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (8)[^c-1a25612d19e39bd95bece6ab9f122a18] In this regulation—
 
-- “**qualified person**” means a person competent to undertake the inspection and testing required under paragraph (1) and any further investigative or remedial work in accordance with the electrical safety standards;
-- “**up to date**” means, in relation to the checking of an item of relevant equipment, that the date given in the most recent ISIT record (within the meaning of regulation 3A(2)) for the item of relevant equipment as the date by which the next inspection and test must take place has not passed.
+- “**qualified person**” means a person competent to undertake the inspection and testing required under paragraph (1) and any [^c-d69bf7bb1a7e5476bf767489d53714d6]... remedial work in accordance with the electrical safety standards;
+- “**up to date**” means, in relation to the checking of an item of relevant equipment, that the date given in the most recent ISIT record (within the meaning of regulation 3A(2)) for the item of relevant equipment as the date by which the next check[^c-b6b654131fb87219454ddd81b6c0af4f] must take place has not passed.
 
 ## PART 2A — Duties of registered providers in relation to electrical equipment[^c-ead6502498b3b97fd7bc6c640be79e60]
 
@@ -165,7 +175,17 @@ starting with the date of the inspection and testing.
 
 - (a) relevant equipment is safe for continued use during any period in which the residential premises in which it is provided are occupied under a specified tenancy;
 - (b) each item of relevant equipment provided in residential premises occupied under a specified tenancy is checked at regular intervals by a qualified person; and
-- (c) before a specified tenancy commences, each item of relevant equipment provided in the residential premises that will be occupied under the tenancy is checked by a qualified person.
+- (c) subject to paragraph (1A),[^c-48cb6f8ad6038ddb1bf6c446204848ef] before a specified tenancy commences, each item of relevant equipment provided in the residential premises that will be occupied under the tenancy is checked by a qualified person.
+
+(1A)[^c-0bafd3a4402415a584242de40a8038b0] For the purposes of paragraph (1)(c), a check takes place before a specified tenancy commences if, no more than five years before that time—
+
+- (a) a check of each item of relevant equipment provided in the residential premises took place under paragraph (1) and, in relation to each of those items, an ISIT record indicating that the item is safe for continued use is still current;
+- (b) a check by a qualified person of each item of relevant equipment provided in the residential premises took place otherwise than under paragraph (1) and, in relation to each of those items, a record indicating that the item is safe for continued use was provided to the landlord following that check and is still current.
+
+(1B) For the purposes of paragraph (1A) a record is still current if—
+
+- (a) where the check took place under paragraph (1), the date given in the ISIT record by which the next check is required has not passed;
+- (b) where the check did not take place under paragraph (1), any date given in the record by which the next check should take place has not passed.
 
 (2) For the purposes of paragraph (1)(b) “**at regular intervals**” means, in relation to the checking of an item of relevant equipment—
 
@@ -271,7 +291,7 @@ A registered provider must—
 
 (6) The local housing authority must—
 
-- (a) inform the landlord in writing of the outcome of the consideration under paragraph (4) within 7 days beginning with the day on which the period under sub-paragraph (2)(e) expires; and
+- (a) inform the landlord in writing of the outcome of the consideration under paragraph (4) within 7 days beginning with the day on which the period under paragraph[^c-d39c2e7af39f41a06cd06f85532a3323] (2)(e) expires; and
 - (b) where the outcome of the consideration under paragraph (4) is to confirm the remedial notice, confirm that notice and inform the landlord in writing that the remedial notice is confirmed and the suspension under paragraph (5) ceases to have effect.
 
 (7) The local housing authority may withdraw the remedial notice at any time.
@@ -337,7 +357,7 @@ A registered provider must—
 
 (2) An appeal must be made within the period of 21 days beginning with the day on which the demand is served under regulation 8(2).
 
-(3) The First-tier Tribunal may allow an appeal to be made to it after the end of the period mentioned in sub-paragraph (2) if it is satisfied that there is a good reason for the failure to appeal before the end of that period (and for any delay since then in applying for permission to appeal out of time).
+(3) The First-tier Tribunal may allow an appeal to be made to it after the end of the period mentioned in paragraph[^c-75b348e084dc43a1ea0403dc49ed7132] (2) if it is satisfied that there is a good reason for the failure to appeal before the end of that period (and for any delay since then in applying for permission to appeal out of time).
 
 (4) An appeal may be brought on the ground that all reasonable steps had been taken to comply with the remedial notice, or reasonable progress had been made towards compliance with that notice, when the local housing authority gave notice under regulation 6(2) of their intention to enter and take the action.
 
@@ -348,7 +368,7 @@ A registered provider must—
 - (a) if a decision is given on the appeal which confirms the demand and the period within which an appeal to the Upper Tribunal may be brought expires without such an appeal having been brought, the costs becomes payable at the end of that period;
 - (b) if an appeal to the Upper Tribunal is brought and a decision is given on that appeal which confirms the demand, the costs becomes payable at the time of that decision.
 
-(7) For the purposes of sub-paragraph (6)—
+(7) For the purposes of paragraph[^c-c7ba356c10bd74347f9d87b0dda9c248] (6)—
 
 - (a) the withdrawal of an appeal has the same effect as a decision which confirms the demand, and
 - (b) references to a decision which confirms the demand are to a decision which confirms it with or without variation.
@@ -362,7 +382,7 @@ A registered provider must—
 (1) Where—
 
 - (a) the report under regulation 3(3)(a) indicates that urgent remedial action is required in relation to the residential premises, and
-- (b) the local housing authority in whose area the residential premises are situated is satisfied on the balance of probabilities that a landlord is in breach of the duty under regulation 3(4) to undertake the required remedial or investigative work in relation to those residential premises within the period specified in the report,
+- (b) the local housing authority in whose area the residential premises are situated is satisfied on the balance of probabilities that a landlord is in breach of the duty under regulation 3(4) to undertake the required remedial [^c-56b24cf6ac3ac2801fffc38715683018]... work in relation to those residential premises within the period specified in the report,
 
 the authority may, with the consent of the tenant or tenants of those residential premises, arrange for an authorised person to take the urgent remedial action.
 
@@ -392,7 +412,7 @@ within the period of seven days beginning with the day on which the authorised p
 
 (6) Regulation 7 applies to the taking of urgent remedial action as it applies to the taking of remedial action, save that—
 
-- (a) an appeal under regulation 7(2) must (instead of being made in accordance with regulation 7(3)) be made within the period of 28 days beginning with the date specified in the notice, under sub-paragraph (4)(d), as the date when the urgent remedial action was (or was to be) started; and
+- (a) an appeal under regulation 7(2) must (instead of being made in accordance with regulation 7(3)) be made within the period of 28 days beginning with the date specified in the notice, under paragraph[^c-f2b9d99a9ae418c958b72b8720700cc0] (4)(d), as the date when the urgent remedial action was (or was to be) started; and
 - (b) regulation 7(5) does not apply to urgent remedial action.
 
 ## PART 5 — Financial penalties
@@ -743,7 +763,7 @@ A full impact assessment has not been produced for this instrument as the regula
 
 [^f00004]: Footnote: [S.I. 2010/2214](https://www.legislation.gov.uk/uksi/2010/2214). There are no relevant amendments.
 
-[^f00005]: Footnote: ISBN-13: 978-1-78561-170-4. Copies can be obtained from the Institution of Engineering and Technology, Michael Faraday House, Six Hill Way, Stevenage SG1 2AY.
+[^c-d4398c54f3aff093f8efeb2f40a659a4]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/2020/312/regulation/2) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2026/1196/regulation/3)
 
 [^c-19bc379464563e465fe16a937011fa4f]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/2020/312/regulation/2) omitted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by virtue of [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [4(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/4/b)
 
@@ -767,13 +787,23 @@ A full impact assessment has not been produced for this instrument as the regula
 
 [^c-33f806286d99e23cb3152665d1f42401]: Textual amendment: [Reg. 3(1)(c)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/1/c) substituted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(a)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/a)
 
+[^c-4d063bb35465667fcc2b31e7295fe22b]: Textual amendment: Words in [reg. 3(1)(c)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/1/c) inserted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(a)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/a)
+
+[^c-0d0d536a17354bfc7a0eb706d154cfb2]: Textual amendment: [Reg. 3(1A)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/1A)[(1B)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/1B) inserted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(b)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/b)
+
+[^c-be3786d706226c3bcdacca5b066a3973]: Textual amendment: Word in [reg. 3(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/2) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(c)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/c)
+
 [^c-0c5013770ab52c11d23c8aef20be5682]: Textual amendment: Words in [reg. 3(2)(b)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/2/b) substituted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/b)
 
 [^c-3adfec743e76bb0d70ec759e4957d819]: Textual amendment: [Reg. 3(2A)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/2A)[(2B)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/2B) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(c)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/c)
 
+[^c-11c1f672845fd46c9754681970c0dddf]: Textual amendment: Word in [reg. 3(3)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(d)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/d)
+
 [^c-7ad6b2b802b5fc09d0436104322e8dd3]: Textual amendment: Words in [reg. 3(3)(a)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3/a) substituted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(d)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/d)
 
 [^c-8faaf06bdb16043b77c5f376738bacc0]: Textual amendment: [Reg. 3(3)(ca)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3/ca) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(e)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/e)
+
+[^c-2b29f4eea0940a9dd10745a5ba00f1f3]: Textual amendment: Word in [reg. 3(3)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(c)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/c)
 
 [^c-a27b0c0a87c42250ea9ecb11e98da326]: Textual amendment: [Reg. 3(3)(d)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3/d) substituted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(f)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/f)
 
@@ -781,19 +811,41 @@ A full impact assessment has not been produced for this instrument as the regula
 
 [^c-d659ebc5fb5a2cf280b3ff006ba78008]: Textual amendment: Words in [reg. 3(3)(e)(ii)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/3/e/ii) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(h)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/h)
 
+[^c-eb93d34c1fafae1aed810f6776ca3b79]: Textual amendment: Word in [reg. 3(4)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/4) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(c)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/c)
+
+[^c-52ef829356ee7f3eacf4c0c291bca969]: Textual amendment: Words in [reg. 3(4)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/4) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(e)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/e) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
+
+[^c-5e2ea9962b5f21ea2af8cf4aa513e6e5]: Textual amendment: Words in [reg. 3(5)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/5) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(e)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/e) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
+
+[^c-ba019df34b1ff61c1dff243e44497832]: Textual amendment: Word in [reg. 3(5)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/5) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(c)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/c)
+
+[^c-59a9e3fc70ef8ebf182f476305417ff8]: Textual amendment: [Reg. 3(6)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/6) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(f)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/f) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
+
 [^c-0ce1abd56a1a927c52755fb793ca49d3]: Textual amendment: [Reg. 3(6A)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/6A) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(i)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/i)
+
+[^c-85f47542a71bf81470f0339071e43649]: Textual amendment: Words in [reg. 3(6A)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/6A) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(g)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/g) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
 
 [^c-17cad4ef194f61e7cb3160b0516a2260]: Textual amendment: [Reg. 3(7)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/7) omitted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by virtue of [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(j)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/j)
 
 [^c-1a25612d19e39bd95bece6ab9f122a18]: Textual amendment: [Reg. 3(8)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/8) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [5(3)(k)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/5/3/k)
 
+[^c-d69bf7bb1a7e5476bf767489d53714d6]: Textual amendment: Words in [reg. 3(8)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/8) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(e)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/e) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
+
+[^c-b6b654131fb87219454ddd81b6c0af4f]: Textual amendment: Word in [reg. 3(8)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3/8) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [4(h)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/h)
+
 [^c-ead6502498b3b97fd7bc6c640be79e60]: Textual amendment: [Pt. 2A](https://www.legislation.gov.uk/uksi/2020/312/part/2A) inserted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [6](https://www.legislation.gov.uk/uksi/2025/1043/regulation/6)
+
+[^c-48cb6f8ad6038ddb1bf6c446204848ef]: Textual amendment: Words in [reg. 3B(1)(c)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3B/1/c) inserted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [5(a)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/5/a)
+
+[^c-0bafd3a4402415a584242de40a8038b0]: Textual amendment: [Reg. 3B(1A)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3B/1A)[(1B)](https://www.legislation.gov.uk/uksi/2020/312/regulation/3B/1B) inserted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [5(b)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/5/b)
 
 [^c-54490a1db76c8071d9287ab325e150ac]: Textual amendment: [Pt. 2B](https://www.legislation.gov.uk/uksi/2020/312/part/2B) inserted (1.5.2026) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(c)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/c), [7](https://www.legislation.gov.uk/uksi/2025/1043/regulation/7)
 
 [^c-6e1caf27ce900a14f81e71c081b0c6af]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2020/312/regulation/4) in force at 1.6.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/1/2)
 
 [^c-dcae9a44bb8d8c5f458a2ab7293061b3]: Textual amendment: [Reg. 4(1)](https://www.legislation.gov.uk/uksi/2020/312/regulation/4/1) substituted (1.11.2025 for specified purposes, 1.5.2026 in so far as not already in force) by [The Electrical Safety Standards in the Private Rented Sector (England) (Amendment) (Extension to the Social Rented Sector) Regulations 2025 (S.I. 2025/1043)](https://www.legislation.gov.uk/uksi/2025/1043), [regs. 1(2)(b)](https://www.legislation.gov.uk/uksi/2025/1043/regulation/1/2/b), [8](https://www.legislation.gov.uk/uksi/2025/1043/regulation/8)
+
+[^c-d39c2e7af39f41a06cd06f85532a3323]: Textual amendment: Word in [reg. 4(6)(a)](https://www.legislation.gov.uk/uksi/2020/312/regulation/4/6/a) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [6](https://www.legislation.gov.uk/uksi/2026/1196/regulation/6)
 
 [^c-8d48d04774c9386cd8352b4f985dfb05]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2020/312/regulation/5) in force at 1.6.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/1/2)
 
@@ -807,7 +859,15 @@ A full impact assessment has not been produced for this instrument as the regula
 
 [^c-ba7e2732b6cee8d91135991ecfb5b918]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/2020/312/regulation/9) in force at 1.6.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/1/2)
 
+[^c-75b348e084dc43a1ea0403dc49ed7132]: Textual amendment: Word in [reg. 9(3)](https://www.legislation.gov.uk/uksi/2020/312/regulation/9/3) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [7](https://www.legislation.gov.uk/uksi/2026/1196/regulation/7)
+
+[^c-c7ba356c10bd74347f9d87b0dda9c248]: Textual amendment: Word in [reg. 9(7)](https://www.legislation.gov.uk/uksi/2020/312/regulation/9/7) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [7](https://www.legislation.gov.uk/uksi/2026/1196/regulation/7)
+
 [^c-56f54a84249412056b5841f1441328e0]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/2020/312/regulation/10) in force at 1.6.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/1/2)
+
+[^c-56b24cf6ac3ac2801fffc38715683018]: Textual amendment: Words in [reg. 10(1)(b)](https://www.legislation.gov.uk/uksi/2020/312/regulation/10/1/b) omitted (30.11.2026) by virtue of [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [8(a)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/8/a) (with [reg. 9](https://www.legislation.gov.uk/uksi/2026/1196/regulation/9))
+
+[^c-f2b9d99a9ae418c958b72b8720700cc0]: Textual amendment: Word in [reg. 10(6)(a)](https://www.legislation.gov.uk/uksi/2020/312/regulation/10/6/a) substituted (30.11.2026) by [The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026 (S.I. 2026/1196)](https://www.legislation.gov.uk/uksi/2026/1196), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/1/2), [8(b)](https://www.legislation.gov.uk/uksi/2026/1196/regulation/8/b)
 
 [^c-f066dab6543e6e8cd65adbf6cd8f843e]: Commencement: [Reg. 11](https://www.legislation.gov.uk/uksi/2020/312/regulation/11) in force at 1.6.2020, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/312/regulation/1/2)
 
