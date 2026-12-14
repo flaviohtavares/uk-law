@@ -3,16 +3,16 @@ title: The Safeguarding Vulnerable Groups Act 2006 (Barring Procedure) Regulatio
 id: uksi/2008/474
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-28'
-text_date: '2008-02-28'
+text_date: '2012-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/474
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/474/pdfs/uksiem_20080474_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/474/pdfs/uksi_20080474_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/474/data.pdf
-pending_changes: 20
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Safeguarding Vulnerable Groups Act 2006 (Barring Procedure) Regulations 2008
 
-> **Warning: changes not yet applied to this text (20).** Text as at 2008-02-28. See https://www.legislation.gov.uk/changes/affected/uksi/2008/474
+> Text as at 2012-12-01.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 2008 No. 474
 
@@ -66,78 +64,78 @@ The Secretary of State makes the following Regulations in exercise of the powers
   - (b) inclusion (otherwise than provisionally) in the list kept by the Secretary of State under section 81 of the Care Standards Act 2000[^f00007],
   - (c) a disqualification order, or
   - (d) a direction under section 142(1)[^f00008] of the 2002 Act (other than one made on the grounds that condition A or condition B in Part 1 of Schedule 2 to the 2003 Regulations are satisfied in relation to a person, or on grounds of that person’s misconduct, health, or professional incompetence); and
-- “Tribunal” means the Tribunal established under section 9[^f00009] of the Protection of Children Act 1999.
+- [^c-d49f46c017e398cd1fc84eb43178b5bc]...
 
-## 2. Representations[^c-1b71007e708c89f45fdad62f4656256a]
+## 2. Representations[^c-1b71007e708c89f45fdad62f4656256a][^c-abd35b5d6ae159bbc1a6807da6dbde28]
 
-(1) This paragraph applies to any person to whom IBB must, in accordance with any provision of Schedule 3 to the Act, give the opportunity to make representations as to his removal from, or inclusion in, a barred list.
+(1) This paragraph applies to any person to whom DBS[^c-78203ed538923aff0a042b47b4bfabe8] must, in accordance with any provision of Schedule 3 to the Act, give the opportunity to make representations as to his [^c-0c66c49c7801626cd5ba378dc4beda3a]... inclusion in, a barred list.
 
-(2) IBB must give any person falling within paragraph (1) notice in writing that he may make such representations.
+(2) DBS must give any person falling within paragraph (1) notice in writing that he may make such representations.
 
-(3) IBB shall give any notice under paragraph (2) to the person in question by sending it to him by post.
+(3) DBS shall give any notice under paragraph (2) to the person in question by sending it to him by post.
 
 (4) Any notice sent in accordance with paragraph (3) shall be treated as having been received by the person in question 48 hours after the date on which it was sent unless the contrary is proved.
 
-(5) A person to whom notice is given in accordance with paragraph (3) may make representations as to his removal from, or inclusion in, a barred list[^f00010] within the period of 8 weeks starting on the day on which he is treated as having received the notice.
+(5) A person to whom notice is given in accordance with paragraph (3) may make representations as to his [^c-18398bb8483082349b36cd27aa4eea22]... inclusion in, a barred list[^f00010] within the period of 8 weeks starting on the day on which he is treated as having received the notice.
 
 (6) Where—
 
 - (i) a person has not completed making his representations within the period provided for under paragraph (5), and
-- (ii) IBB is satisfied that the person has good reason for not doing so,
+- (ii) DBS is satisfied that the person has good reason for not doing so,
 
-IBB may allow that person such further period to make his representations as IBB considers reasonable.
+DBS may allow that person such further period to make his representations as DBS considers reasonable.
 
 ## 3. The minimum barred period: persons subject to previous restrictions (children’s barred list)[^c-303e11a00f109a4eeab1125792506a23]
 
-In the case of any person who is included by IBB in the children’s barred list pursuant to article 2 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008[^f00011] (inclusion in the children’s barred list: persons disqualified from working with children) the minimum barred period is the period calculated in the manner set out in regulations 4 to 7.
+In the case of any person who is included by DBS in the children’s barred list pursuant to article 2 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008[^f00011] (inclusion in the children’s barred list: persons disqualified from working with children) the minimum barred period is the period calculated in the manner set out in regulations 4 to 7.
 
 ## 4. The minimum barred period: persons included in the list maintained under section 1 of the Protection of Children Act 1999[^c-22c139e6da82e53921e32b1d7d4f71ab]
 
 (1) In relation to any person mentioned in regulation 3 who, at the point at which he is included in the children’s barred list, is included (otherwise than provisionally) in the list kept by the Secretary of State under section 1 of the Protection of Children Act 1999—
 
-- (a) where the person was under the age of 18 at the date of the most recent restriction decision, subtract from the period of 5 years the period starting on the date of that restriction decision and ending on the date on which he is included by IBB in the children’s barred list;
-- (b) where the person had reached the age of 18 at the date of the most recent restriction decision, subtract from the period of 10 years the period starting on the date of that restriction decision and ending on the date on which he is included by IBB in the children’s barred list.
+- (a) where the person was under the age of 18 at the date of the most recent restriction decision, subtract from the period of 5 years the period starting on the date of that restriction decision and ending on the date on which he is included by DBS in the children’s barred list;
+- (b) where the person had reached the age of 18 at the date of the most recent restriction decision, subtract from the period of 10 years the period starting on the date of that restriction decision and ending on the date on which he is included by DBS in the children’s barred list.
 
 (2) In paragraph (1), restriction decision means a decision of—
 
 - (a) the Secretary of State—
   - (i) to include the person in the list kept under section 1of the Protection of Children Act 1999, or
   - (ii) not to remove the person from that list;
-- (b) the Tribunal not to direct the person’s removal from that list.
+- (b) the Upper Tribunal[^c-b506cb08e8e211a53033aafc2f0ea144] not to direct the person’s removal from that list.
 
 ## 5. The minimum barred period: persons subject to disqualification orders[^c-23a2f30c784a69e37b4e7653a473ed64]
 
 (1) In relation to any person mentioned in regulation 3 who, at the point at which he is included in the children’s barred list, is subject to a disqualification order in connection with the commission of an offence against a child—
 
-- (a) where the person was under the age of 18 when he committed the offence in question, subtract from the period of 5 years the period starting on the date of the most recent disqualification decision and ending on the date on which he is included by IBB in the children’s barred list;
-- (b) where the person had reached the age of 18 when he committed the offence in question, subtract from the period of 10 years the period starting on the date of the most recent disqualification decision and ending on the date on which he is included by IBB in the children’s barred list.
+- (a) where the person was under the age of 18 when he committed the offence in question, subtract from the period of 5 years the period starting on the date of the most recent disqualification decision and ending on the date on which he is included by DBS in the children’s barred list;
+- (b) where the person had reached the age of 18 when he committed the offence in question, subtract from the period of 10 years the period starting on the date of the most recent disqualification decision and ending on the date on which he is included by DBS in the children’s barred list.
 
 (2) In paragraph (1), disqualification decision means a decision of—
 
 - (a) the Court, to make the person subject to the disqualification order;
-- (b) the Tribunal, that the person should continue to be subject to the disqualification order.
+- (b) the Upper Tribunal[^c-bfce0533dfb65eea41f3dfa46444d77e], that the person should continue to be subject to the disqualification order.
 
 ## 6. The minimum barred period: persons subject to directions made under section 142(1) of the Education Act 2002[^c-1d86eac46ec6136a38ccafd10255aedf]
 
 (1) In relation to any person mentioned in regulation 3 who, at the point at which he is included in the children’s barred list, is subject to a direction of the Secretary of State under section 142(1) of the 2002 Act (other than one made on the grounds that condition A or condition B in Part 1 of Schedule 2 to the 2003 Regulations are satisfied in relation to that person, or on grounds of that person’s misconduct, health, or professional incompetence)—
 
-- (a) where the person was under the age of 18 when he was made subject to the direction, subtract from the period of 5 years the period starting on the date of the most recent direction decision and ending on the date on which he is included by IBB in the children’s barred list;
-- (b) where the person had reached the age of 18 when he was made subject to the direction, subtract from the period of 10 years the period starting on the date of the most recent direction decision and ending on the date on which he is included by IBB in the children’s barred list.
+- (a) where the person was under the age of 18 when he was made subject to the direction, subtract from the period of 5 years the period starting on the date of the most recent direction decision and ending on the date on which he is included by DBS in the children’s barred list;
+- (b) where the person had reached the age of 18 when he was made subject to the direction, subtract from the period of 10 years the period starting on the date of the most recent direction decision and ending on the date on which he is included by DBS in the children’s barred list.
 
 (2) In paragraph (1), direction decision means a decision of—
 
 - (a) the Secretary of State—
   - (i) to make the direction in respect of the person in question, or
   - (ii) not to revoke that direction;
-- (b) the Tribunal not to order the Secretary of State to revoke that direction.
+- (b) the Upper Tribunal[^c-fc2cd0956e31df2e7f457bdcf0b148ca] not to order the Secretary of State to revoke that direction.
 
 ## 7. The minimum barred period: persons subject to more than one previous disqualification[^c-f514c1a55b337091758f408995af3a38]
 
 (1) In relation to any person mentioned in regulation 3 who, at the point at which he is included in the children’s barred list, is subject to more than one of the previous restrictions referred to in regulations 4 to 6, the minimum barred period is the period calculated in the manner set out in this regulation.
 
-(2) Where the person was under the age of 18 at the date of the most recent unsuitability decision made in relation to him, subtract from the period of 5 years the period starting on the date of that unsuitability decision and ending on the date on which he is included by IBB in the children’s barred list.
+(2) Where the person was under the age of 18 at the date of the most recent unsuitability decision made in relation to him, subtract from the period of 5 years the period starting on the date of that unsuitability decision and ending on the date on which he is included by DBS in the children’s barred list.
 
-(3) Where the person had reached the age of 18 at date of the most recent unsuitability decision made in relation to him, subtract from the period of 10 years the period starting on the date of that unsuitability decision and ending on the date on which he is included by IBB in the children’s barred list.
+(3) Where the person had reached the age of 18 at date of the most recent unsuitability decision made in relation to him, subtract from the period of 10 years the period starting on the date of that unsuitability decision and ending on the date on which he is included by DBS in the children’s barred list.
 
 (4) In this regulation, unsuitability decision means—
 
@@ -147,34 +145,34 @@ In the case of any person who is included by IBB in the children’s barred list
 
 ## 8. The minimum barred period: persons subject to previous restrictions (adults’ barred list)[^c-40248c68df25fed80ebb9cddbc048639]
 
-(1) In the case of any person who is included by IBB in the adults’ barred list pursuant to article 4 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008 (inclusion in the adult’s barred list: persons considered unsuitable to work with vulnerable adults) the minimum barred period is the period calculated in the manner set out in this regulation.
+(1) In the case of any person who is included by DBS in the adults’ barred list pursuant to article 4 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008 (inclusion in the adult’s barred list: persons considered unsuitable to work with vulnerable adults) the minimum barred period is the period calculated in the manner set out in this regulation.
 
-(2) Where the person was under the age of 18 at date of the most recent restriction decision, subtract from the period of 5 years the period starting on the date of that restriction decision and ending on the date on which he is included by IBB in the adults’ barred list.
+(2) Where the person was under the age of 18 at date of the most recent restriction decision, subtract from the period of 5 years the period starting on the date of that restriction decision and ending on the date on which he is included by DBS in the adults’ barred list.
 
-(3) Where the person had reached the age of 18 at date of the most recent restriction decision, subtract from the period of 10 years the period starting on the date of that restriction decision and ending on the date on which he is included by IBB in the adults’ barred list.
+(3) Where the person had reached the age of 18 at date of the most recent restriction decision, subtract from the period of 10 years the period starting on the date of that restriction decision and ending on the date on which he is included by DBS in the adults’ barred list.
 
 (4) In paragraphs (2) and (3), restriction decision means a decision of—
 
 - (a) the Secretary of State—
   - (i) to include the person in the list kept under section 81 of the Care Standards Act 2000, or
   - (ii) not to remove the person from that list;
-- (b) the Tribunal not to direct the person’s removal from that list.
+- (b) the Upper Tribunal[^c-e3063aa3c22acec60cd102d700aca7c0] not to direct the person’s removal from that list.
 
 ## 9. The minimum barred period: persons not subject to previous restrictions[^c-74d835a6f53fc7b191d88f82dab4ea47]
 
 (1) This regulation applies to any person to whom none of regulations 4 to 8 apply.
 
-(2) In relation to any person who has not reached the age of 18 when IBB includes him in a barred list the minimum barred period is 1 year.
+(2) In relation to any person who has not reached the age of 18 when DBS includes him in a barred list the minimum barred period is 1 year.
 
-(3) In relation to any person who has reached the age of 18 but has not reached the age of 25 when IBB includes him in a barred list the minimum barred period is 5 years.
+(3) In relation to any person who has reached the age of 18 but has not reached the age of 25 when DBS includes him in a barred list the minimum barred period is 5 years.
 
-(4) In relation to any person who has reached the age of 25 when IBB includes him in a barred list the minimum barred period is 10 years.
+(4) In relation to any person who has reached the age of 25 when DBS includes him in a barred list the minimum barred period is 10 years.
 
 ## 10. Start of minimum barred period[^c-680e0c0fbebeb37500fe0b8f9666cf37]
 
 (1) In relation to a person who is included in a barred list because he satisfies any of the criteria prescribed for the purposes of paragraph 1(1), 2(1), 7(1), or 8(1) of Schedule 3 to the Act, the minimum barred period starts when the person satisfies the relevant criteria.
 
-(2) In any other case the minimum barred period starts when the IBB includes the person in a barred list.
+(2) In any other case the minimum barred period starts when the DBS includes the person in a barred list.
 
 ## 11. Review[^c-500cd9e85fc2870f986fad1179c089a8]
 
@@ -205,7 +203,7 @@ In the case of any person who is included by IBB in the children’s barred list
 
 (6) In any other case, the period is 10 years.
 
-(7) In this regulation, a reference to permission means the permission of IBB to make an application for review of a person’s inclusion in a barred list.
+(7) In this regulation, a reference to permission means the permission of DBS to make an application for review of a person’s inclusion in a barred list.
 
 Kevin Brennan
 
@@ -241,7 +239,7 @@ In general, if a person is under 18, the period within which they must not have 
 
 [^f00002]: Footnote: [2006 c.47](https://www.legislation.gov.uk/ukpga/2006/47).
 
-[^c-d46041aee2f6806b71d3d14d5e486cb9]: Commencement: Reg. 1 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-d46041aee2f6806b71d3d14d5e486cb9]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2008/474/regulation/1) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
 [^f00003]: Footnote: [2002 c.32](https://www.legislation.gov.uk/ukpga/2002/32).
 
@@ -255,28 +253,44 @@ In general, if a person is under 18, the period within which they must not have 
 
 [^f00008]: Footnote: Section 142(1) is to be repealed by Schedule 10 to the 2006 Act (which was not in force on the making of these Regulations).
 
-[^f00009]: Footnote: Section 9 was amended by paragraph 26(3) of Schedule 4 to the Care Standards Act [2000 (c.14)](https://www.legislation.gov.uk/ukpga/2000/14), paragraphs 154 and 157(a) and (d) of Part 2 of Schedule 7 to the Criminal Justice and Court Services Act [2000 (c.43)](https://www.legislation.gov.uk/ukpga/2000/43), paragraph 6 of Schedule 14 and paragraph 122 of Schedule 21 to the Education Act [2002 (c.32)](https://www.legislation.gov.uk/ukpga/2002/32) (“the 2002 Act”), paragraph 23 of Schedule 9 and Part 1 of Schedule 19 to the Education Act [2005 (c.18)](https://www.legislation.gov.uk/ukpga/2005/18), paragraph 38(b) of Schedule 2 to the Childcare Act [2006 (c.21)](https://www.legislation.gov.uk/ukpga/2006/21), section 170(3) of the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40), and paragraph 8(3)(b)(ii) of Schedule 9 to the 2006 Act. It was repealed in part by Part 3 of Schedule 22 to the 2002 Act, paragraph 38(a) of Schedule 2 and Part 2 of Schedule 3 to the Childcare Act 2006, and is to be further repealed by paragraph 8(3)(a), (b)(i) and (iii) and (c) of Schedule 9, and Schedule 10, to the 2006 Act. The amendments and repeals made under the Education and Inspections Act 2006 and the 2006 Act were not in force on the making of these Regulations.
+[^c-d49f46c017e398cd1fc84eb43178b5bc]: Textual amendment: Words in [reg. 1](https://www.legislation.gov.uk/uksi/2008/474/regulation/1) omitted (3.11.2008) by virtue of [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 337](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/337)
 
-[^c-1b71007e708c89f45fdad62f4656256a]: Commencement: Reg. 2 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-1b71007e708c89f45fdad62f4656256a]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2008/474/regulation/2) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+
+[^c-abd35b5d6ae159bbc1a6807da6dbde28]: Modification: [Reg. 2](https://www.legislation.gov.uk/uksi/2008/474/regulation/2) applied (7.4.2008) by [The Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008 (S.I. 2008/473)](https://www.legislation.gov.uk/uksi/2008/473), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1), [4(3)](https://www.legislation.gov.uk/uksi/2008/473/article/4/3)
+
+[^c-78203ed538923aff0a042b47b4bfabe8]: Textual amendment: Words in [regs. 2-11](https://www.legislation.gov.uk/uksi/2008/474/regulation/2) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [13(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/13/1)[(3)(f)](https://www.legislation.gov.uk/uksi/2012/3006/article/13/3/f) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-0c66c49c7801626cd5ba378dc4beda3a]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/2/1) omitted (10.9.2012) by virtue of [The Safeguarding Vulnerable Groups Act 2006 (Miscellaneous Provisions) Regulations 2012 (S.I. 2012/2112)](https://www.legislation.gov.uk/uksi/2012/2112), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2012/2112/regulation/1/2), [9(a)](https://www.legislation.gov.uk/uksi/2012/2112/regulation/9/a)
+
+[^c-18398bb8483082349b36cd27aa4eea22]: Textual amendment: Words in [reg. 2(5)](https://www.legislation.gov.uk/uksi/2008/474/regulation/2/5) omitted (10.9.2012) by virtue of [The Safeguarding Vulnerable Groups Act 2006 (Miscellaneous Provisions) Regulations 2012 (S.I. 2012/2112)](https://www.legislation.gov.uk/uksi/2012/2112), [regs. 1(3)](https://www.legislation.gov.uk/uksi/2012/2112/regulation/1/2), [9(b)](https://www.legislation.gov.uk/uksi/2012/2112/regulation/9/b)
 
 [^f00010]: Footnote: The barred lists are the children’s barred list and the adults’ barred list which IBB is required to establish and maintain under section 2 of the 2006 Act.
 
-[^c-303e11a00f109a4eeab1125792506a23]: Commencement: Reg. 3 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-303e11a00f109a4eeab1125792506a23]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2008/474/regulation/3) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
 [^f00011]: Footnote: [S.I. 2008/473](https://www.legislation.gov.uk/uksi/2008/473).
 
-[^c-22c139e6da82e53921e32b1d7d4f71ab]: Commencement: Reg. 4 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-22c139e6da82e53921e32b1d7d4f71ab]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2008/474/regulation/4) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
-[^c-23a2f30c784a69e37b4e7653a473ed64]: Commencement: Reg. 5 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-b506cb08e8e211a53033aafc2f0ea144]: Textual amendment: Words in [reg. 4(2)(b)](https://www.legislation.gov.uk/uksi/2008/474/regulation/4/2/b) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 338](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/338)
 
-[^c-1d86eac46ec6136a38ccafd10255aedf]: Commencement: Reg. 6 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-23a2f30c784a69e37b4e7653a473ed64]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2008/474/regulation/5) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
-[^c-f514c1a55b337091758f408995af3a38]: Commencement: Reg. 7 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-bfce0533dfb65eea41f3dfa46444d77e]: Textual amendment: Words in [reg. 5(2)(b)](https://www.legislation.gov.uk/uksi/2008/474/regulation/5/2/b) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 339](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/339)
 
-[^c-40248c68df25fed80ebb9cddbc048639]: Commencement: Reg. 8 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-1d86eac46ec6136a38ccafd10255aedf]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2008/474/regulation/6) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
-[^c-74d835a6f53fc7b191d88f82dab4ea47]: Commencement: Reg. 9 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-fc2cd0956e31df2e7f457bdcf0b148ca]: Textual amendment: Words in [reg. 6(2)(b)](https://www.legislation.gov.uk/uksi/2008/474/regulation/6/2/b) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 340](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/340)
 
-[^c-680e0c0fbebeb37500fe0b8f9666cf37]: Commencement: Reg. 10 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-f514c1a55b337091758f408995af3a38]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/2008/474/regulation/7) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
 
-[^c-500cd9e85fc2870f986fad1179c089a8]: Commencement: Reg. 11 in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+[^c-40248c68df25fed80ebb9cddbc048639]: Commencement: [Reg. 8](https://www.legislation.gov.uk/uksi/2008/474/regulation/8) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+
+[^c-e3063aa3c22acec60cd102d700aca7c0]: Textual amendment: Words in [reg. 8(4)(b)](https://www.legislation.gov.uk/uksi/2008/474/regulation/8/4/b) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 341](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/341)
+
+[^c-74d835a6f53fc7b191d88f82dab4ea47]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/2008/474/regulation/9) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+
+[^c-680e0c0fbebeb37500fe0b8f9666cf37]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/2008/474/regulation/10) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)
+
+[^c-500cd9e85fc2870f986fad1179c089a8]: Commencement: [Reg. 11](https://www.legislation.gov.uk/uksi/2008/474/regulation/11) in force at 7.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/474/regulation/1/1)

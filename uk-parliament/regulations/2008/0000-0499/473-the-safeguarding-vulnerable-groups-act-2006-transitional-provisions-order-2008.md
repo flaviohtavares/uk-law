@@ -3,16 +3,16 @@ title: The Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Ord
 id: uksi/2008/473
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-02-28'
-text_date: '2008-02-28'
+text_date: '2012-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/473
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/473/pdfs/uksiem_20080473_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/473/pdfs/uksi_20080473_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/473/data.pdf
-pending_changes: 18
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008
 
-> **Warning: changes not yet applied to this text (18).** Text as at 2008-02-28. See https://www.legislation.gov.uk/changes/affected/uksi/2008/473
+> Text as at 2012-12-01.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 2008 No. 473
 
@@ -62,7 +60,7 @@ The Secretary of State for Children, Schools and Families makes the following Or
 - “the Act” means the Safeguarding Vulnerable Groups Act 2006;
 - “the CSA” means the Care Standards Act 2000[^f00005];
 - “disqualification order” means an order under section 28, 29 or 29A of the 2000 Act[^f00006];
-- “Tribunal” means the Tribunal established under section 9[^f00007] of the 1999 Act.
+- [^c-ab08451bcd657eddcf3d4fbd970b99bf]...
 
 ## 2. Inclusion in the children’s barred list: persons disqualified from working with children[^c-04e4f437e9c2ce066189d76028ac4ba3]
 
@@ -72,19 +70,20 @@ The Secretary of State for Children, Schools and Families makes the following Or
   - (i) included (otherwise than provisionally) in the list kept under section 1 of the 1999 Act (individuals considered unsuitable to work with children)[^f00008];
   - (ii) subject to a disqualification order; or
   - (iii) subject to a direction under section 142(1) of the 2002 Act (prohibition from teaching etc.), given on the grounds that X is unsuitable to work with children (including any prohibition, restriction or disqualification which has effect as if it were contained in such a direction on those grounds[^f00009]);
+- (aa)[^c-36c08aa31ba56b80327565c6ede8a77d] who does not meet any of the criteria prescribed for the purposes of paragraph 1 or 2 of Schedule 3 to the Act under the Safeguarding Vulnerable Groups Act 2006 (Prescribed Criteria and Miscellaneous Provisions) Regulations 2009;
 - (b) who has no appeal or review outstanding under the 1999 Act[^f00010] or the 2000 Act[^f00011], or representations, appeal or review outstanding under the 2002 Act[^f00012], or in whose case the time limit for making representations or appealing under those Acts has expired; and
-- (c) who is referred by the Secretary of State to IBB[^f00013].
+- (c) who is referred by the Secretary of State to IBB,[^c-d90eaa92ce27da22768dfae8d20533cb] ISA or DBS, as the case may be.
 
-(2) IBB must—
+(2) DBS[^c-8d91c3c616c6fd9eb370cf14a629a90f] must—
 
 - (a) include X in the children’s barred list[^f00014], and
 - (b) subject to paragraphs (5) and (7), give X the opportunity to make representations as to why X should be removed from the children’s barred list.
 
 (3) Regulation 2 (representations) of the Safeguarding Vulnerable Groups Act 2006 (Barring Procedure) Regulations 2008[^f00015] applies in relation to representations made under paragraph (2)(b) as it applies in relation to representations made under Schedule 3 to the Act.
 
-(4) IBB must consider any representations made by X and if it appears to IBB in light of those representations that it is not appropriate for X to be included in the children’s barred list, it must remove X from that list.
+(4) DBS[^c-cec22620b13fb83d47ad3d5b2367c11a] must consider any representations made by X and if it appears to IBB in light of those representations that it is not appropriate for X to be included in the children’s barred list, it must remove X from that list.
 
-(5) Part 3 of Schedule 3 to the Act in its application to the functions of IBB under this article has effect subject to the following modifications—
+(5) Part 3 of Schedule 3 to the Act in its application to the functions of DBS[^c-d71e2f07e1a105c40ffc443e3053d74f] under this article has effect subject to the following modifications—
 
 - (a) in paragraph 16(1)—
   - (i) for “any provision of this Schedule” substitute “article 2 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008”; and
@@ -103,18 +102,18 @@ The Secretary of State for Children, Schools and Families makes the following Or
   > - (a) a decision of the Secretary of State—
   >   - (i) to include the person (otherwise than provisionally) in the list kept under section 1 of the Protection of Children Act 1999, or
   >   - (ii) not to remove him from that list;
-  > - (b) a decision of the Tribunal not to direct the person’s removal from the list referred to in sub-paragraph (4A)(a);
+  > - (b) a decision of the Upper Tribunal[^c-a95de2af603a6be2028361a732c11025] not to direct the person’s removal from the list referred to in sub-paragraph (4A)(a);
   > - (c) a decision of the court to make a disqualification order (within the meaning given by paragraph 24(6)(b)) in respect of the person;
-  > - (d) a decision of the Tribunal, that the person should continue to remain subject to that disqualification order;
+  > - (d) a decision of the Upper Tribunal, that the person should continue to remain subject to that disqualification order;
   > - (e) a decision of the Secretary of State—
   >   - (i) to make the person subject to a direction under section 142(1) of the Education Act 2002, given on the grounds that the person is unsuitable to work with children (including any prohibition, restriction or disqualification which has effect as if it were contained in such a direction on those grounds), or
   >   - (ii) not to revoke that direction;
-  > - (f) a decision of the Tribunal not to order the Secretary of State to revoke the direction referred to in sub-paragraph (4A)(e).
+  > - (f) a decision of the Upper Tribunal not to order the Secretary of State to revoke the direction referred to in sub-paragraph (4A)(e).
 
   ; and
 - (f) in paragraph 19(1)(a) and (d), for “any of paragraphs 1 to 5 or 7 to 11”, substitute “article 2(1) of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008”.
 
-(6) X may appeal to the Tribunal against a decision under this article not to remove him from the children’s barred list and section 4 of the Act applies in relation to an appeal under this paragraph as it applies in relation to an appeal under subsection (1) of that section.
+(6) X may appeal to the Upper Tribunal against a decision under this article not to remove him from the children’s barred list and section 4 of the Act applies in relation to an appeal under this paragraph as it applies in relation to an appeal under subsection (1) of that section.
 
 (7) Paragraph (2)(b) does not apply to a person if any of the criteria prescribed for the purposes of paragraph 1 of Schedule 3 to the Act as it has effect for the purposes of this paragraph is satisfied in relation to that person.
 
@@ -129,9 +128,9 @@ The Secretary of State for Children, Schools and Families makes the following Or
     - (bb) on grounds relating to Y’s health;
     - (cc) on grounds relating to Y’s professional incompetence;
 - (b) who has no appeal or review outstanding under the 1999 Act or the 2002 Act or in whose case the time limit for appealing under those Acts has expired; and
-- (c) who is referred by the Secretary of State to IBB.
+- (c) who is referred by the Secretary of State to IBB,[^c-0834e7ee71188ebf6e95ef8af02fe707] ISA or DBS, as the case may be.
 
-(2) IBB must consider including Y in the children’s barred list in accordance with paragraphs 3 to 5 of Schedule 3 to the Act.
+(2) DBS[^c-8a3a4b83417a594375c6156469572f16] must consider including Y in the children’s barred list in accordance with paragraphs 3 to 5 of Schedule 3 to the Act.
 
 ## 4. Inclusion in the adults’ barred list: persons considered unsuitable to work with vulnerable adults[^c-e7d5cf971d37ce6cf8c1c04530aea519]
 
@@ -139,18 +138,18 @@ The Secretary of State for Children, Schools and Families makes the following Or
 
 - (a) who is included (otherwise than provisionally) in the list kept under section 81 of the CSA (individuals considered unsuitable to work with vulnerable adults);
 - (b) who has no appeal or review outstanding under the CSA[^f00016] or in whose case the time limit for appealing under that Act has expired; and
-- (c) who is referred by the Secretary of State to IBB.
+- (c) who is referred by the Secretary of State to IBB,[^c-46d9e7f839885203e6b684109e86efb4] ISA or DBS, as the case may be.
 
-(2) IBB must—
+(2) DBS[^c-d0a8e79e2b846d9ae9995d06cb803215] must—
 
 - (a) include X in the adults’ barred list[^f00017], and
 - (b) subject to paragraphs (5) and (7), give X the opportunity to make representations as to why he should be removed from the adults’ barred list.
 
 (3) Regulation 2 (representations) of the Safeguarding Vulnerable Groups (Barring Procedure) Regulations 2008 applies in relation to representations made under paragraph (2)(b) as it applies in relation to representations made under Schedule 3 to the Act.
 
-(4) IBB must consider any representations made by X and if it appears to IBB in light of those representations that it is not appropriate for X to be included in the adults’ barred list, it must remove X from that list.
+(4) IBB must consider any representations made by X and if it appears to DBS[^c-30057ad1fad3a814a1ee66d06ed798f2] in light of those representations that it is not appropriate for X to be included in the adults’ barred list, it must remove X from that list.
 
-(5) Part 3 of Schedule 3 to the Act in its application to the functions of IBB under this article has effect subject to the following modifications—
+(5) Part 3 of Schedule 3 to the Act in its application to the functions of DBS[^c-ccd0303cc9652579d2c5860f4638a894] under this article has effect subject to the following modifications—
 
 - (a) in paragraph 16(1)—
   - (i) for “any provision of this Schedule” substitute “article 4 of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008”; and
@@ -169,12 +168,12 @@ The Secretary of State for Children, Schools and Families makes the following Or
   > - (a) a decision of the Secretary of State—
   >   - (i) to include the person in the list kept under section 81 of the Care Standards Act 2000, or
   >   - (ii) not to remove him from that list; or
-  > - (b) a decision of the Tribunal not to direct the person’s removal from the list referred to in sub-paragraph (4A)(a).
+  > - (b) a decision of the Upper Tribunal[^c-ab1219d2e42d0ab42024a85f61c827bd] not to direct the person’s removal from the list referred to in sub-paragraph (4A)(a).
 
   ; and
 - (f) in paragraphs 19(1)(a) and (d), for “any of paragraphs 1 to 5 or 7 to 11”, substitute “article 4(1) of the Safeguarding Vulnerable Groups Act 2006 (Transitional Provisions) Order 2008”.
 
-(6) X may appeal to the Tribunal against a decision under this article not to remove him from the adults’ barred list and section 4 of the Act applies in relation to an appeal under this paragraph as it applies to an appeal under subsection (1) of that section.
+(6) X may appeal to the Upper Tribunal against a decision under this article not to remove him from the adults’ barred list and section 4 of the Act applies in relation to an appeal under this paragraph as it applies to an appeal under subsection (1) of that section.
 
 (7) Paragraph (2)(b) does not apply to a person if any of the criteria prescribed for the purposes of paragraph 7 of Schedule 3 to the Act as it has effect for the purposes of this paragraph is satisfied in relation to that person.
 
@@ -204,7 +203,7 @@ Articles 2(3) and 4(3) provide that regulation 2 of the Safeguarding Vulnerable 
 
 [^f00001]: Footnote: [2006 c.47](https://www.legislation.gov.uk/ukpga/2006/47).
 
-[^c-3b9e603d804cd62485f506489f783301]: Commencement: Art. 1 in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
+[^c-3b9e603d804cd62485f506489f783301]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2008/473/article/1) in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
 
 [^f00002]: Footnote: [1999 c.14](https://www.legislation.gov.uk/ukpga/1999/14).
 
@@ -216,13 +215,15 @@ Articles 2(3) and 4(3) provide that regulation 2 of the Safeguarding Vulnerable 
 
 [^f00006]: Footnote: Section 29A was inserted by paragraph 2 of Schedule 30 to the Criminal Justice Act [2003 (c.44)](https://www.legislation.gov.uk/ukpga/2003/44).
 
-[^f00007]: Footnote: Section 9 was amended by paragraph 26(3) of Schedule 4 to the Care Standards Act 2000 (“CSA”), paragraphs 154 and 157(a) and (d) of Part 2 of Schedule 7 to the Criminal Justice and Court Services Act 2000 (“the 2000 Act”), paragraph 6 of Schedule 14 and paragraph 122 of Schedule 21 to the Education Act 2002 (“the 2002 Act”), paragraph 23 of Schedule 9 and Part 1 of Schedule 19 to the Education Act [2005 (c.18)](https://www.legislation.gov.uk/ukpga/2005/18), paragraph 38(b) of Schedule 2 to the Childcare Act [2006 (c.21)](https://www.legislation.gov.uk/ukpga/2006/21), section 170(3) of the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40), and paragraph 8(3)(b)(ii) of Schedule 9 to the Safeguarding Vulnerable Groups Act 2006 (“the Act”). It was repealed in part by Part 3 of Schedule 22 to the 2002 Act, paragraph 38(a) of Schedule 2 and Part 2 of Schedule 3 to the Childcare Act 2006, and is to be further repealed by paragraph 8(3)(a), (b)(i) and (iii) and (c) of Schedule 9, and Schedule 10, to the Act. The amendments and repeals made under the Education and Inspections Act 2006 and the Act were not in force on the making of these Regulations.
+[^c-ab08451bcd657eddcf3d4fbd970b99bf]: Textual amendment: Words in [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/473/article/1/2) omitted (3.11.2008) by virtue of [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 333](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/333)
 
-[^c-04e4f437e9c2ce066189d76028ac4ba3]: Commencement: Art. 2 in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
+[^c-04e4f437e9c2ce066189d76028ac4ba3]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2008/473/article/2) in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
 
 [^f00008]: Footnote: Section 1 was amended by sections 95 to 98 of the CSA.
 
 [^f00009]: Footnote: Regulation 3(2) to (5) of the Education (Prohibition from Teaching or Working with Children) Regulations 2003 ([S.I. 2003/1184](https://www.legislation.gov.uk/uksi/2003/1184) amended by [S.I. 2007/195](https://www.legislation.gov.uk/uksi/2007/195)) makes transitional provision so that specified prohibitions, restrictions and disqualifications have effect as if contained in a direction under section 142(1) of the 2002 Act, given on the grounds that the person is unsuitable to work with children.
+
+[^c-36c08aa31ba56b80327565c6ede8a77d]: Textual amendment: [Art. 2(1)(aa)](https://www.legislation.gov.uk/uksi/2008/473/article/2/1/aa) inserted (20.1.2009) by [The Safeguarding Vulnerable Groups Act 2006 (Prescribed Criteria and Miscellaneous Provisions) Regulations 2009 (S.I. 2009/37)](https://www.legislation.gov.uk/uksi/2009/37), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/37/regulation/1/1), [8(2)](https://www.legislation.gov.uk/uksi/2009/37/regulation/8/2)
 
 [^f00010]: Footnote: An individual included in the list kept under section 1 of the Protection of Children Act 1999 may appeal to the Tribunal under section 4(1) or apply to the Tribunal under section 4A to be removed from the list.
 
@@ -230,16 +231,38 @@ Articles 2(3) and 4(3) provide that regulation 2 of the Safeguarding Vulnerable 
 
 [^f00012]: Footnote: An individual subject to a direction under section 142(1) of the 2002 Act may in certain circumstances make representations under regulation 8A, seek a review by the Secretary of State under regulation 9 or by the Tribunal under regulation 10 (subject to regulations 10A and 11), or appeal under regulation 12, of the Education (Prohibition from Teaching or Working with Children) Regulations 2003.
 
-[^f00013]: Footnote: The Independent Barring Board (“IBB”) was established by section 1 of the Act.
+[^c-d90eaa92ce27da22768dfae8d20533cb]: Textual amendment: Words in [art. 2(1)(c)](https://www.legislation.gov.uk/uksi/2008/473/article/2/1/c) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [12(a)](https://www.legislation.gov.uk/uksi/2012/3006/article/12/a) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-8d91c3c616c6fd9eb370cf14a629a90f]: Textual amendment: Word in [art. 2(2)](https://www.legislation.gov.uk/uksi/2008/473/article/2/2) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(a)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/a) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
 
 [^f00014]: Footnote: See section 60(1) of the Act for the meaning of the children’s barred list. Although X is included in the children’s barred list, X will not be barred from engaging in regulated activity in relation to children until section 3(2) of the Act comes into force. X will remain subject to the current restrictions until the provisions repealing the restrictions are brought into force subject to any savings.
 
 [^f00015]: Footnote: [S.I. 2008/474](https://www.legislation.gov.uk/uksi/2008/474).
 
-[^c-88bf8b15ef46519630e8a28249c34e81]: Commencement: Art. 3 in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
+[^c-cec22620b13fb83d47ad3d5b2367c11a]: Textual amendment: Word in [art. 2(4)](https://www.legislation.gov.uk/uksi/2008/473/article/2/4) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(a)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/a) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
 
-[^c-e7d5cf971d37ce6cf8c1c04530aea519]: Commencement: Art. 4 in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
+[^c-d71e2f07e1a105c40ffc443e3053d74f]: Textual amendment: Word in [art. 2(5)](https://www.legislation.gov.uk/uksi/2008/473/article/2/5) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(a)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/a) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-a95de2af603a6be2028361a732c11025]: Textual amendment: Words in [art. 2(5)](https://www.legislation.gov.uk/uksi/2008/473/article/2/5)[(6)](https://www.legislation.gov.uk/uksi/2008/473/article/2/6) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 334](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/334)
+
+[^c-88bf8b15ef46519630e8a28249c34e81]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2008/473/article/3) in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
+
+[^c-0834e7ee71188ebf6e95ef8af02fe707]: Textual amendment: Words in [art. 3(1)(c)](https://www.legislation.gov.uk/uksi/2008/473/article/3/1/c) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [12(b)](https://www.legislation.gov.uk/uksi/2012/3006/article/12/b) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-8a3a4b83417a594375c6156469572f16]: Textual amendment: Word in [art. 3(2)](https://www.legislation.gov.uk/uksi/2008/473/article/3/2) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(b)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/b) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-e7d5cf971d37ce6cf8c1c04530aea519]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2008/473/article/4) in force at 7.4.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/473/article/1/1)
 
 [^f00016]: Footnote: A person included in the list kept under section 81 of the CSA may appeal to the Tribunal under section 86 or apply to the Tribunal under section 87 to be removed from the list.
 
+[^c-46d9e7f839885203e6b684109e86efb4]: Textual amendment: Words in [art. 4(1)(c)](https://www.legislation.gov.uk/uksi/2008/473/article/4/1/c) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [12(c)](https://www.legislation.gov.uk/uksi/2012/3006/article/12/c) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-d0a8e79e2b846d9ae9995d06cb803215]: Textual amendment: Word in [art. 4(2)](https://www.legislation.gov.uk/uksi/2008/473/article/4/2) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(c)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/c) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
 [^f00017]: Footnote: See section 60(1) of the Act for the meaning of the adults’ barred list. Although X is included in the adults’ barred list, X will not be barred from engaging in regulated activity relating to vulnerable adults until section 3(3) of the Act comes into force. X will remain included in the list kept under section 81 of the CSA until that provision is repealed subject to any savings.
+
+[^c-30057ad1fad3a814a1ee66d06ed798f2]: Textual amendment: Word in [art. 4(4)](https://www.legislation.gov.uk/uksi/2008/473/article/4/4) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(c)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/c) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-ccd0303cc9652579d2c5860f4638a894]: Textual amendment: Word in [art. 4(5)](https://www.legislation.gov.uk/uksi/2008/473/article/4/5) substituted (1.12.2012) by [The Protection of Freedoms Act 2012 (Disclosure and Barring Service Transfer of Functions) Order 2012 (S.I. 2012/3006)](https://www.legislation.gov.uk/uksi/2012/3006), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2012/3006/article/1/1), [11(c)](https://www.legislation.gov.uk/uksi/2012/3006/article/11/c) (with [Pt. 4](https://www.legislation.gov.uk/uksi/2012/3006/part/4))
+
+[^c-ab1219d2e42d0ab42024a85f61c827bd]: Textual amendment: Words in [art. 4(5)](https://www.legislation.gov.uk/uksi/2008/473/article/4/5)[(6)](https://www.legislation.gov.uk/uksi/2008/473/article/4/6) substituted (3.11.2008) by [The Tribunals, Courts and Enforcement Act 2007 (Transitional and Consequential Provisions) Order 2008 (S.I. 2008/2683)](https://www.legislation.gov.uk/uksi/2008/2683), [art. 1](https://www.legislation.gov.uk/uksi/2008/2683/article/1), [Sch. 1 para. 335](https://www.legislation.gov.uk/uksi/2008/2683/schedule/1/paragraph/335)
