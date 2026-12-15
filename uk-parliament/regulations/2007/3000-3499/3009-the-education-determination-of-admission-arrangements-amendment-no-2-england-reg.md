@@ -3,16 +3,16 @@ title: The Education (Determination of Admission Arrangements) (Amendment No. 2)
 id: uksi/2007/3009
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-10-22'
-text_date: null
-extent: null
+text_date: '2007-10-22'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/3009
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3009/pdfs/uksiem_20073009_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3009/pdfs/uksi_20073009_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3009/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/3009/data.pdf
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Determination of Admission Arrangements) (Amendment No. 2) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (5).** Text as at 2007-10-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3009
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 3009
 
@@ -42,17 +48,17 @@ Coming into force
 
 The Secretary of State for Children, Schools and Families makes the following Regulations in exercise of the powers conferred by sections 89(2)(e) and 138(7) of the School Standards and Framework Act 1998[^f00001]:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-fb1908cfd756e5f99a4c06958715104b]
 
 These Regulations may be cited as the Education (Determination of Admission Arrangements) (Amendment No. 2) (England) Regulations 2007 and come into force on 26<sup>th</sup> November 2007.
 
-## 2. Application
+## 2. Application[^c-6546148ce8d21f7ff8364b3ae1d486c6]
 
 (1) These Regulations apply only in relation to England and in relation to the determination year 2007-2008 and subsequent determination years.
 
 (2) In this regulation “determination year”, in relation to the proposed admission arrangements for a school, means the school year beginning two years before the school year which the arrangements will be for.
 
-## 3. Amendment of the Education (Determination of Admission Arrangements) Regulations 1999
+## 3. Amendment of the Education (Determination of Admission Arrangements) Regulations 1999[^c-c78e2aac8fb3b23496ba338bba7110c1]
 
 (1) The Education (Determination of Admission Arrangements) Regulations 1999[^f00002] are amended as follows.
 
@@ -128,7 +134,7 @@ These Regulations may be cited as the Education (Determination of Admission Arra
 > |  | Bury and Whitefield Jewish Primary School, Bury | BL9 8JT |
 > | The Dean of Gateshead Talmudical College | Manchester Mesivta School, Prestwich | M25 0PH |
 
-## 4. Revocation
+## 4. Revocation[^c-4eb5c76d21fa8e14b3252a537ac97b6f]
 
 The Education (Determining School Admission Arrangements for the Initial Year) Regulations 1998[^f00004] are revoked in relation to England.
 
@@ -156,8 +162,16 @@ These Regulations also revoke the Education (Determining School Admission Arrang
 
 [^f00001]: Footnote: [1998 c.31](https://www.legislation.gov.uk/ukpga/1998/31). See section 142(1) of the School Standards and Framework Act 1998 for the definitions of “regulations” and “prescribed” . Section 89(2)(e) was inserted by section 45 of the Education and Inspections Act [2006 (c.40)](https://www.legislation.gov.uk/ukpga/2006/40).
 
+[^c-fb1908cfd756e5f99a4c06958715104b]: Commencement: Reg. 1 in force at 26.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/3009/regulation/1)
+
+[^c-6546148ce8d21f7ff8364b3ae1d486c6]: Commencement: Reg. 2 in force at 26.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/3009/regulation/1)
+
+[^c-c78e2aac8fb3b23496ba338bba7110c1]: Commencement: Reg. 3 in force at 26.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/3009/regulation/1)
+
 [^f00002]: Footnote: [S.I. 1999/126](https://www.legislation.gov.uk/uksi/1999/126), amended by [S.I. 2002/2896](https://www.legislation.gov.uk/uksi/2002/2896) and [S.I. 2007/497](https://www.legislation.gov.uk/uksi/2007/497).
 
 [^f00003]: Footnote: See section 142(1) of the School Standards and Framework Act for the definition of “the appropriate diocesan authority” in relation to a Church of England school.
+
+[^c-4eb5c76d21fa8e14b3252a537ac97b6f]: Commencement: Reg. 4 in force at 26.11.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/3009/regulation/1)
 
 [^f00004]: Footnote: [S.I. 1998/3165](https://www.legislation.gov.uk/uksi/1998/3165).

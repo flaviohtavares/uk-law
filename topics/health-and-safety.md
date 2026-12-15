@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND SAFETY**
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Health and Safety at Work etc. Act 1974](../uk-parliament/acts/public/1974/37-health-and-safety-at-work-etc-act-1974/README.md) *(changes pending)* — 271 regulations on this topic made under it
-- [Health and Safety at Work (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1039-health-and-safety-at-work-northern-ireland-order-1978/README.md) — 134 regulations on this topic made under it
+- [Health and Safety at Work (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1039-health-and-safety-at-work-northern-ireland-order-1978/README.md) — 133 regulations on this topic made under it
 - [The Offshore, and Pipelines, Safety (Northern Ireland) Order 1992](../northern-ireland/orders-in-council/1992/1728-the-offshore-and-pipelines-safety-northern-ireland-order-1992.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Offshore Safety Act 1992](../uk-parliament/acts/public/1992/15-offshore-safety-act-1992.md) — 6 regulations on this topic made under it
 - [Poisons Act 1972](../uk-parliament/acts/public/1972/66-poisons-act-1972.md) — 4 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-614 in force.
+613 in force.
 
 **2026**
 
@@ -502,7 +502,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1996**
 
-- [Chemicals (Hazard Information and Packaging for Supply) (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/376-chemicals-hazard-information-and-packaging-for-supply-amendment-regulations-nort.md) *(changes pending)*
 - [Construction (Health, Safety and Welfare) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/510-construction-health-safety-and-welfare-regulations-northern-ireland-1996/README.md) *(as originally made)*
 - [Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/247-equipment-and-protective-systems-intended-for-use-in-potentially-explosive-atmos/README.md) *(changes pending)*
 - [Gas Safety (Management) Regulations 1996](../uk-parliament/regulations/1996/0500-0999/551-gas-safety-management-regulations-1996.md)

@@ -3,7 +3,7 @@ title: Bankruptcy (Scotland) Act 2016, section 147C
 act: Bankruptcy (Scotland) Act 2016
 section: 147C
 status: revised-with-pending-changes
-text_date: '2025-06-25'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2016/21/section/147C
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Bankruptcy (Scotland) Act 2016, section 147C
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2025-06-25. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
+> **Warning: changes not yet applied to this text (22).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
 >
 > Extent: Scotland.
 
@@ -23,7 +23,7 @@ summary: ''
 (1) This section applies where—
 
 - (a) AiB is the trustee but was not appointed as trustee under section 147A,
-- (b) the period of 5 years beginning with the date of sequestration a debtor’s estate has expired, and
+- (b) the period of 5 years beginning with the date of sequestration of[^c-d16efb59ed75ef615a15d9bc94e43ba4] a debtor’s estate has expired, and
 - (c) the debtor has not been discharged from that sequestration.
 
 (2) AiB, if satisfied of the matters mentioned in subsection (3), may make a determination that the debtor has failed to co-operate.
@@ -47,3 +47,5 @@ summary: ''
 ## Annotations
 
 [^c-53f7b520c3920c336bb8071fc5657ee7]: Textual amendment: [Ss. 147A-147C](https://www.legislation.gov.uk/asp/2016/21/section/147A) and cross-heading inserted (17.4.2025 for specified purposes, 25.6.2025 in so far as not already in force) by [Bankruptcy and Diligence (Scotland) Act 2024 (asp 9)](https://www.legislation.gov.uk/asp/2024/9), [ss. 12(2)](https://www.legislation.gov.uk/asp/2024/9/section/12/2), [22(2)](https://www.legislation.gov.uk/asp/2024/9/section/22/2) (with [s. 12(4)](https://www.legislation.gov.uk/asp/2024/9/section/12/4)); [S.S.I. 2025/107](https://www.legislation.gov.uk/ssi/2025/107), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2025/107/regulation/2/1)[(2)(d)](https://www.legislation.gov.uk/ssi/2025/107/regulation/2/2/d)
+
+[^c-d16efb59ed75ef615a15d9bc94e43ba4]: Textual amendment: Word in [s. 147C(1)(b)](https://www.legislation.gov.uk/asp/2016/21/section/147C/1/b) inserted (27.11.2026) by [The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/356)](https://www.legislation.gov.uk/ssi/2026/356), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/356/regulation/1/2), [3](https://www.legislation.gov.uk/ssi/2026/356/regulation/3)

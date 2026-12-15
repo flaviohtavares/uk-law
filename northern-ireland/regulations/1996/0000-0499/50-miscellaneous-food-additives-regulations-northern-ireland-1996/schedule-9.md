@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 9 — Revocations[^c-cc9fab207afbafd3ab0086eea9798c60]
+## SCHEDULE 9 — Revocations
 
 *Extent: N.I.*
 
@@ -62,7 +62,3 @@ Regulation 10(1)
 <tr><td>The Emulsifiers and Stabilisers in Food (Amendment) Regulations (Northern Ireland) 1993</td><td><a href="https://www.legislation.gov.uk/nisr/1993/236">S.R. 1993 No. 236</a></td><td>The whole Regulations.</td></tr>
 </tbody>
 </table>
-
-## Annotations
-
-[^c-cc9fab207afbafd3ab0086eea9798c60]: Commencement: Sch. 9 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

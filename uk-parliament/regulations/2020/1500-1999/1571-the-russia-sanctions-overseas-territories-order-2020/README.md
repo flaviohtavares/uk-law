@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2020-12-16'
-text_date: '2025-12-11'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2020/1571
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Russia (Sanctions) (Overseas Territories) Order 2020
 
-> Text as at 2025-12-11.
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

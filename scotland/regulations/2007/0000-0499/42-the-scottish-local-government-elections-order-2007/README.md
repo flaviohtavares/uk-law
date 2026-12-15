@@ -3,15 +3,15 @@ title: The Scottish Local Government Elections Order 2007
 id: ssi/2007/42
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-09'
-text_date: null
-extent: null
+text_date: '2007-02-17'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/42
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/42/pdfs/ssien_20070042_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/42/pdfs/ssi_20070042_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/42/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/42/data.pdf
 pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Scottish Local Government Elections Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-17. See https://www.legislation.gov.uk/changes/affected/ssi/2007/42
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 42
 
@@ -50,6 +54,8 @@ The Scottish Ministers, in exercise of the powers conferred by section 3 and sec
 - [SCHEDULE 3](schedule-3.md)
 - [SCHEDULE 4](schedule-4.md)
 
+*Extent: S*
+
 TOM McCABE
 
 A member of the Scottish Executive
@@ -59,6 +65,8 @@ St Andrew’s House,
 Edinburgh
 
 9th February 2007
+
+*Extent: S*
 
 (This note is not part of the Order)
 

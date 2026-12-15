@@ -3,16 +3,16 @@ title: The First-tier Tribunal for Scotland General Regulatory Chamber (Police A
 id: ssi/2025/384
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2025-11-26'
-text_date: '2026-04-01'
+text_date: '2026-11-26'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2025/384
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2025/384/pdfs/ssipn_20250384_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2025/384/pdfs/ssi_20250384_en.pdf
 - http://www.legislation.gov.uk/ssi/2025/384/data.pdf
-pending_changes: 13
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The First-tier Tribunal for Scotland General Regulatory Chamber (Police Appeals) (Procedure) Regulations 2025
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2026-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2025/384
+> Text as at 2026-11-26.
 >
 > Extent: Scotland.
 
@@ -82,21 +82,27 @@ Regulation 2
 - “**the 2016 Senior Officers Performance Regulations**” means the Police Service of Scotland (Senior Officers) (Performance) Regulations 2016[^f00009],
 - “[^c-3a801ee5f56f9ec94614cc2681999b02]**the 2024 Act**” means the United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024,
 - “[^c-51fe41827de8c79b437a0a0ca0ad0455]**the 2026 Vetting Regulations**” means the Police Service of Scotland (Vetting) Regulations 2026,
-- “**appeal**” means an appeal by a constable which is made under section 56(1) of the 2012 Act,
+- “[^c-3ee4b9cc768f71093c8427dd81ef2257]**accelerated misconduct hearing**” means—
+  - (a) in the case of an appellant who is not a senior officer, a hearing which the appellant was required to attend pursuant to Part 3A of the 2014 Conduct Regulations, or
+  - (b) in the case of an appellant who is a senior officer, a hearing which the appellant was required to attend pursuant to Part 3A of the 2013 Senior Officers Conduct Regulations,
+- “**appeal**” means an appeal by a constable which is made under section 56(1) or (1A)[^c-425160fd85370b029ae17105aa339fa8] of the 2012 Act,
 - “**the appellant**” means the constable making an appeal,
 - “**chairing member**” means the legal member of the First-tier Tribunal chosen by the Chamber President to act as the chairing member (or if a Chamber President has not been appointed or is not available, by the President of Tribunals),
 - “**Chamber President**” means the Chamber President of the First-tier Tribunal,
 - “**chief constable**” means the constable appointed to the office of chief constable under section 7 of the 2012 Act,
 - “[^c-52632abf3821eb17c9fc9b2d331a034e]**compatibility question**” has the meaning given by section 31(1) of the 2024 Act,
 - “**constable**” has the meaning given by section 99(1) of the 2012 Act,
-- “**decision**” means a decision described in section 56(1) of the 2012 Act unless the context requires otherwise,
+- “**decision**” means a decision described in section 56(1) or (1A)[^c-bc515036efd1a39f7f5a077d83e7cd26] of the 2012 Act unless the context requires otherwise,
 - “**electronic communication**” has the meaning given by section 15(1) of the Electronic Communications Act 2000[^f00010] and “**electronic signature**” has the same meaning as in section 7 of that Act[^f00011],
 - “**First-tier Tribunal**” means the First-tier Tribunal for Scotland General Regulatory Chamber,
 - “**hearing**” means a sitting of the First-tier Tribunal for the purpose of enabling the First-tier Tribunal to take a decision on an appeal or on any question or matter at which the parties are entitled to attend and be heard and includes an oral hearing, any hearing conducted in whole or in part by video link, telephone or other means of instantaneous communication (and any resumed hearing),
 - “**legal member**” means an individual holding membership of the First-tier Tribunal in accordance with section 15(2) of the 2014 Act,
 - “**misconduct hearing**” means—
-  - (a) in the case of an appellant who is not a senior officer, a hearing which the appellant was required to attend pursuant to the 2014 Conduct Regulations, or
-  - (b) in the case of a senior officer, a hearing which the appellant was required to attend pursuant to the 2013 Senior Officers Conduct Regulations,
+  - (a) in the case of an appellant who is not a senior officer, a hearing which the appellant was required to attend pursuant to the 2014 Conduct Regulations, [^c-db2517f4d6bd61dfb095f91292a559b7]...
+  - (b) in the case of a senior officer, a hearing which the appellant was required to attend pursuant to the 2013 Senior Officers Conduct Regulations, or[^c-40dcb4b5a84922a40ac2376ea4bfdd32]
+  - (c) an accelerated misconduct hearing conducted under Part 3A of—[^c-15e3b1d7b7650829845dda2868471b32]
+    - (i) the 2014 Conduct Regulations, or
+    - (ii) the 2013 Senior Officers Conduct Regulations,
 - “**party**” means the appellant or the respondent,
 - “**performance hearing**” means—
   - (a) in relation to the 2014 Performance Regulations—
@@ -112,7 +118,7 @@ Regulation 2
   - (a) for an appeal under section 56(1) of the 2012 Act against a decision made under the 2026 Vetting Regulations—
     - (i) in the case of an appeal by the chief constable, the Scottish Police Authority, and
     - (ii) in any other case, the chief constable,
-  - (b) for an appeal under section 56(1) of the 2012 Act against a decision made under any other regulations—
+  - (b) for an appeal under section 56(1) or (1A)[^c-29a0bc78bf0957f1949bef3c8c92b764] of the 2012 Act against a decision made under any other regulations—
     - (i) in the case of an appeal by a senior officer, the Scottish Police Authority, and
     - (ii) in any other case, the chief constable,
 - “**review**” means the internal review provided for by section 43(1) of the 2014 Act,
@@ -238,8 +244,8 @@ on the basis of which it is claimed that the compatibility question arises.
 
 - (a) a statement setting out fully on what grounds the appeal is made,
 - (b) a copy of the disputed decision including (as the case may be)—
-  - (i) where the disputed decision was made under the 2014 Conduct Regulations, a copy of the written notification given under regulation 23(1) of those Regulations,
-  - (ii) where the disputed decision was made under the 2013 Senior Officers Conduct Regulations, a copy of the written notification given under regulation 24(1) of those Regulations,
+  - (i) where the disputed decision was made under the 2014 Conduct Regulations, a copy of the written notification given under regulation 23(1) or, as the case may be, regulation 23M(1)[^c-036a26e1aa5d29fbcd4eeb3f08d4fc22] of those Regulations,
+  - (ii) where the disputed decision was made under the 2013 Senior Officers Conduct Regulations, a copy of the written notification given under regulation 24(1) or, as the case may be, regulation 24N(1)[^c-c9184257c32d309dacfe320ac6b035f3] of those Regulations,
   - (iii) where the disputed decision was made under the 2014 Performance Regulations, any written notice under regulation 39(2) of those Regulations,
   - (iv) where the disputed decision was under the 2016 Senior Officers Performance Regulations 2016, any written notice under regulation 35(2) of those Regulations,
   - (v)[^c-34e73d3d66be35c79e319736cebdb29e] where the disputed decision was made under the 2026 Vetting Regulations, a copy of the written notification under regulation 29(5) of those Regulations, and
@@ -275,10 +281,18 @@ on the basis of which it is claimed that the compatibility question arises.
   - (i) the misconduct form sent under regulation 15(2) of those Regulations in connection with the proceedings giving rise to the appeal,
   - (ii) the audio recording made under regulation 18(5) or (as the case may be) the written record sent under regulation 18(6)(d) of those Regulations, and
   - (iii) the notice under regulation 26(2) of those Regulations,
+- (ba)[^c-cdc52641ad1b263ac17a6135ca71704e] where the disputed decision was made following an accelerated misconduct hearing under Part 3A of the 2014 Conduct Regulations, a certified copy of—
+  - (i) the notice given under regulation 23D(1) (notice of referral to accelerated misconduct hearing),
+  - (ii) the audio recording made under regulation 23I(4) or, as the case may be, the written record sent under regulation 23I(5), and
+  - (iii) the notice of outcome sent under regulation 23M(7),
 - (c) where the disputed decision was made under the 2013 Senior Officers’ Conduct Regulations, a certified copy of—
   - (i) the misconduct form sent under regulation 16(2) of those Regulations in connection with the proceedings giving rise to the appeal,
-  - (ii) the audio recording made under regulation 19(5) or (as the case may be) the written record sent under regulation 19(6)(d) of those Regulations, and
-  - (iii) the notice under regulation 26(9) of those Regulations,
+  - (ii) the audio recording made under regulation 19(5) or (as the case may be) the written record sent under regulation 19(6)(d) of those Regulations, [^c-bd4ec3b3faec9672b9b690e6fd9d3760]...
+  - (iii)[^c-13fded93f95460f1b73b78e0f39b5f3d] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (ca)[^c-d85eae471cc13033b6fb4634054220c3] where the disputed decision was made following an accelerated misconduct hearing under Part 3A of the 2013 Senior Officers Conduct Regulations, a certified copy of—
+  - (i) the notice given under regulation 24D(1) (notice of referral to accelerated misconduct hearing),
+  - (ii) the audio recording made under regulation 24L(8), or, where no audio recording is made, the written record made under regulation 24L(9), and
+  - (iii) the notice of outcome sent under regulation 24N(6),
 - (d) where the disputed decision was made under the 2014 Performance Regulations, a certified copy of—
   - (i) the notice under regulation 33(1) of those Regulations,
   - (ii) the audio recording made under regulation 38(6) of those Regulations (or a written record of the hearing), and
@@ -711,15 +725,29 @@ Paragraph 4 of schedule 9 of the 2014 Act enables the Scottish Ministers, by reg
 
 [^c-51fe41827de8c79b437a0a0ca0ad0455]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (1.4.2026 with application in accordance with reg. 3(2) of the amending S.S.I.) by [The Police Service of Scotland (Vetting) Regulations 2026 (S.S.I. 2026/46)](https://www.legislation.gov.uk/ssi/2026/46), [regs. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1), [30(2)(a)](https://www.legislation.gov.uk/ssi/2026/46/regulation/30/2/a) (with [reg. 3(1)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/1)[(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/3))
 
+[^c-3ee4b9cc768f71093c8427dd81ef2257]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(a)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/a) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-425160fd85370b029ae17105aa339fa8]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(b)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-52632abf3821eb17c9fc9b2d331a034e]: Textual amendment: Words in [sch. rule 1(1)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1/1) inserted (1.4.2026) by [The First-tier Tribunal for Scotland (Procedure Rules) (Miscellaneous Amendment) Regulations 2026 (S.S.I. 2026/34)](https://www.legislation.gov.uk/ssi/2026/34), [regs. 1](https://www.legislation.gov.uk/ssi/2026/34/regulation/1), [9(2)(a)(ii)](https://www.legislation.gov.uk/ssi/2026/34/regulation/9/2/a/ii)
+
+[^c-bc515036efd1a39f7f5a077d83e7cd26]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(c)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/c) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^f00010]: Footnote: [2000 c. 7](https://www.legislation.gov.uk/ukpga/2000/7).
 
 [^f00011]: Footnote: Section 7 was amended by [S.I. 2016/696](https://www.legislation.gov.uk/uksi/2016/696).
 
+[^c-db2517f4d6bd61dfb095f91292a559b7]: Textual amendment: Word in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(d)(i)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/d/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-40dcb4b5a84922a40ac2376ea4bfdd32]: Textual amendment: Word in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(d)(ii)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/d/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-15e3b1d7b7650829845dda2868471b32]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(d)(iii)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/d/iii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-e24576bbcd770f86be98d0d8c0e0c45e]: Textual amendment: Words in [sch. rule 1(1)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1/1) inserted (1.4.2026) by [The First-tier Tribunal for Scotland (Procedure Rules) (Miscellaneous Amendment) Regulations 2026 (S.S.I. 2026/34)](https://www.legislation.gov.uk/ssi/2026/34), [regs. 1](https://www.legislation.gov.uk/ssi/2026/34/regulation/1), [9(2)(a)(iii)](https://www.legislation.gov.uk/ssi/2026/34/regulation/9/2/a/iii)
 
 [^c-d33dc4a51f6e5f48c744844ec5d2c9c7]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) substituted (1.4.2026 with application in accordance with reg. 3(2) of the amending S.S.I.) by [The Police Service of Scotland (Vetting) Regulations 2026 (S.S.I. 2026/46)](https://www.legislation.gov.uk/ssi/2026/46), [regs. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1), [30(2)(b)](https://www.legislation.gov.uk/ssi/2026/46/regulation/30/2/b) (with [reg. 3(1)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/1)[(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/3))
+
+[^c-29a0bc78bf0957f1949bef3c8c92b764]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(2)(e)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/2/e) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-f3756f0bddbd9a33bebc8770c8df68cd]: Textual amendment: Words in [sch. rule 1](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/1) inserted (1.4.2026 with application in accordance with reg. 3(2) of the amending S.S.I.) by [The Police Service of Scotland (Vetting) Regulations 2026 (S.S.I. 2026/46)](https://www.legislation.gov.uk/ssi/2026/46), [regs. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1), [30(2)(c)](https://www.legislation.gov.uk/ssi/2026/46/regulation/30/2/c) (with [reg. 3(1)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/1)[(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/3))
 
@@ -737,9 +765,21 @@ Paragraph 4 of schedule 9 of the 2014 Act enables the Scottish Ministers, by reg
 
 [^c-23bd23093031f7e659076cd08b979831]: Commencement: [Sch. para. 6](https://www.legislation.gov.uk/ssi/2025/384/schedule/paragraph/6) in force at 29.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2025/384/regulation/1/2)
 
+[^c-036a26e1aa5d29fbcd4eeb3f08d4fc22]: Textual amendment: Words in [sch. rule 6(3)(b)(i)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/6/3/b/i) substituted (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 2(2)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/2/2)
+
+[^c-c9184257c32d309dacfe320ac6b035f3]: Textual amendment: Words in [sch. rule 6(3)(b)(ii)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/6/3/b/ii) substituted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(3)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/3) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
 [^c-34e73d3d66be35c79e319736cebdb29e]: Textual amendment: [Sch. rule 6(3)(b)(v)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/6/3/b/v) inserted (1.4.2026 with application in accordance with reg. 3(2) of the amending S.S.I.) by [The Police Service of Scotland (Vetting) Regulations 2026 (S.S.I. 2026/46)](https://www.legislation.gov.uk/ssi/2026/46), [regs. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1), [30(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/30/3) (with [reg. 3(1)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/1)[(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/3))
 
 [^c-5e620bd1e8039b7988c61d45831ece24]: Commencement: [Sch. para. 7](https://www.legislation.gov.uk/ssi/2025/384/schedule/paragraph/7) in force at 29.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2025/384/regulation/1/2)
+
+[^c-cdc52641ad1b263ac17a6135ca71704e]: Textual amendment: [Sch. rule 7(2)(ba)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/7/2/ba) inserted (26.11.2026) by [The Police Service of Scotland (Conduct) Amendment Regulations 2026 (S.S.I. 2026/276)](https://www.legislation.gov.uk/ssi/2026/276), [reg. 1](https://www.legislation.gov.uk/ssi/2026/276/regulation/1), [sch. 1 para. 2(3)](https://www.legislation.gov.uk/ssi/2026/276/schedule/1/paragraph/2/3)
+
+[^c-bd4ec3b3faec9672b9b690e6fd9d3760]: Textual amendment: Word in [sch. rule 7(2)(c)(ii)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/7/2/c/ii) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(4)(a)(i)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/4/a/i) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-13fded93f95460f1b73b78e0f39b5f3d]: Textual amendment: [Sch. rule 7(2)(c)(iii)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/7/2/c/iii) omitted (26.11.2026) by virtue of [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(4)(a)(ii)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/4/a/ii) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
+
+[^c-d85eae471cc13033b6fb4634054220c3]: Textual amendment: [Sch. rule 7(2)(ca)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/7/2/ca) inserted (26.11.2026) by [The Police Service of Scotland (Senior Officers) (Conduct) Amendment Regulations 2026 (S.S.I. 2026/277)](https://www.legislation.gov.uk/ssi/2026/277), [reg. 1](https://www.legislation.gov.uk/ssi/2026/277/regulation/1), [sch. 1 para. 1(4)(b)](https://www.legislation.gov.uk/ssi/2026/277/schedule/1/paragraph/1/4/b) (with [sch. 2](https://www.legislation.gov.uk/ssi/2026/277/schedule/2))
 
 [^c-1a33a6bc9c5adf0432c0caf8eb21e691]: Textual amendment: [Sch. rule 7(2)(ea)](https://www.legislation.gov.uk/ssi/2025/384/schedule/rule/7/2/ea) inserted (1.4.2026 with application in accordance with reg. 3(2) of the amending S.S.I.) by [The Police Service of Scotland (Vetting) Regulations 2026 (S.S.I. 2026/46)](https://www.legislation.gov.uk/ssi/2026/46), [regs. 1](https://www.legislation.gov.uk/ssi/2026/46/regulation/1), [30(4)](https://www.legislation.gov.uk/ssi/2026/46/regulation/30/4) (with [reg. 3(1)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/1)[(3)](https://www.legislation.gov.uk/ssi/2026/46/regulation/3/3))
 

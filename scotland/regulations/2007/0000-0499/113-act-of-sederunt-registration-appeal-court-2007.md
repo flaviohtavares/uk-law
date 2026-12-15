@@ -3,14 +3,14 @@ title: Act of Sederunt (Registration Appeal Court) 2007
 id: ssi/2007/113
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-21'
-text_date: null
-extent: null
+text_date: '2007-03-14'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/113
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/113/pdfs/ssi_20070113_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/113/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/113/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # Act of Sederunt (Registration Appeal Court) 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2007-03-14. See https://www.legislation.gov.uk/changes/affected/ssi/2007/113
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 113
 
@@ -37,13 +41,13 @@ Coming into force
 
 The Lords of Council and Session, under and by virtue of the powers conferred upon them by section 57(2) of the Representation of the People Act 1983[^f00001] and of all other powers enabling them in that behalf, do hereby enact and declare:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-900c8d1c5c2cfbf41dc642aa861410e6]
 
 (1) This Act of Sederunt may be cited as the Act of Sederunt (Registration Appeal Court) 2007 and shall come into force on 14th March 2007.
 
 (2) This Act of Sederunt shall be inserted in the Books of Sederunt.
 
-## 2. Registration Appeal Court
+## 2. Registration Appeal Court[^c-9b3df2184a04eb449896c9d5e1b895e9]
 
 (1) The court for hearing appeals under section 57(1)(b) of the Representation of the People Act 1983 shall consist of the Right Honourable Lord Johnston, the Right Honourable Lord Nimmo Smith and the Honourable Lord Emslie.
 
@@ -64,5 +68,9 @@ This Act of Sederunt appoints three judges to hear registration appeals under se
 ## Annotations
 
 [^f00001]: Footnote: [1983 c. 2](https://www.legislation.gov.uk/ukpga/1983/2).
+
+[^c-900c8d1c5c2cfbf41dc642aa861410e6]: Commencement: Para. 1 in force at 14.3.2007, see [para. 1(1)](https://www.legislation.gov.uk/ssi/2007/113/paragraph/1/1)
+
+[^c-9b3df2184a04eb449896c9d5e1b895e9]: Commencement: Para. 2 in force at 14.3.2007, see [para. 1(1)](https://www.legislation.gov.uk/ssi/2007/113/paragraph/1/1)
 
 [^f00002]: Footnote: [S.S.I. 2005/382](https://www.legislation.gov.uk/ssi/2005/382).

@@ -3,16 +3,16 @@ title: The Enterprise Act 2002 (Disclosure of Information for Civil Proceedings 
 id: uksi/2007/2193
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-23'
-text_date: '2007-07-23'
+text_date: '2014-04-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2193
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2193/pdfs/uksiem_20072193_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2193/pdfs/uksi_20072193_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2193/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Enterprise Act 2002 (Disclosure of Information for Civil Proceedings etc.) Order 2007
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2007-07-23. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2193
+> Text as at 2014-04-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2007 No. 2193
 
@@ -58,17 +56,17 @@ The Secretary of State makes the following Order in exercise of the powers confe
 
 All specified information to which section 237 applies (other than the categories of information set out in section 241A(2)) is prescribed for the purposes of section 241A(1) with the exception of—
 
-- (a) information which comes to the OFT in connection with the exercise of its functions under—
+- (a) information which comes to the CMA[^c-0bc57ff09b705958c2bf80bb7fa6aabb] in connection with the exercise of its functions under—
   - (i) subsection (1) of section 5 (acquisition of information etc.) with a view to exercising its functions under—
     - (aa) section 6 (provision of information etc. to the public),
     - (bb) section 7 (provision of information and advice to Ministers etc.), or
     - (cc) section 8 (promoting good consumer practice);
-  - (ii) section 11 (super-complaints to OFT);
-  - (iii) section 92 (duty of OFT to monitor orders and undertakings relating to mergers);
-  - (iv) section 162 (duty of OFT to monitor orders and undertakings relating to market investigations);
+  - (ii) section 11 (super-complaints to CMA);
+  - (iii) section 92 (duty of CMA to monitor orders and undertakings relating to mergers);
+  - (iv) section 162 (duty of CMA to monitor orders and undertakings relating to market investigations);
   - (v) Part 6 (cartel offence);
   - (vi) paragraphs 14 to 18 (monopoly references, enforcement undertakings and orders) of Schedule 24;
-- (b) information which comes to a regulator in connection with the exercise of its functions under section 11 (super-complaints to OFT) as applied by section 205 (super-complaints to regulators other than OFT); and
+- (b) information which comes to a regulator in connection with the exercise of its functions under section 11 (super-complaints to CMA) as applied by section 205 (super-complaints to regulators other than CMA); and
 - (c) information which comes to Her Majesty’s Revenue and Customs in connection with the exercise of their functions under the Customs & Excise Management Act 1979[^f00002] and the Value Added Tax Act 1994[^f00003].
 
 ## 3. Prescribed proceedings[^c-e1a817df7d9435d873a29a8aa1f7d912]
@@ -112,12 +110,14 @@ A regulatory impact assessment of the effect that these Regulations will have on
 
 [^f00001]: Footnote: [2002 c.40](https://www.legislation.gov.uk/ukpga/2002/40). Section 241A was inserted by section 1281 of the Companies Act [2006 (c.46)](https://www.legislation.gov.uk/ukpga/2006/46).
 
-[^c-1df6a411c0597e4b61d4b02724c8c510]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)
+[^c-1df6a411c0597e4b61d4b02724c8c510]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2007/2193/article/1) in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)
 
-[^c-12e3623a09d6c50b3994c0b5a6a932f4]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)
+[^c-12e3623a09d6c50b3994c0b5a6a932f4]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2007/2193/article/2) in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)
+
+[^c-0bc57ff09b705958c2bf80bb7fa6aabb]: Textual amendment: Word in [art. 2(a)(b)](https://www.legislation.gov.uk/uksi/2007/2193/article/2/a/b) substituted (1.4.2014) by [The Enterprise and Regulatory Reform Act 2013 (Competition) (Consequential, Transitional and Saving Provisions) (No. 2) Order 2014 (S.I. 2014/549)](https://www.legislation.gov.uk/uksi/2014/549), [art. 1(1)](https://www.legislation.gov.uk/uksi/2014/549/article/1/1), [Sch. 1 para. 21](https://www.legislation.gov.uk/uksi/2014/549/schedule/1/paragraph/21) (with [art. 3](https://www.legislation.gov.uk/uksi/2014/549/article/3))
 
 [^f00002]: Footnote: [1979 c.2](https://www.legislation.gov.uk/ukpga/1979/2).
 
 [^f00003]: Footnote: [1994 c.23](https://www.legislation.gov.uk/ukpga/1994/23).
 
-[^c-e1a817df7d9435d873a29a8aa1f7d912]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)
+[^c-e1a817df7d9435d873a29a8aa1f7d912]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2007/2193/article/3) in force at 1.10.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2193/article/1/1)

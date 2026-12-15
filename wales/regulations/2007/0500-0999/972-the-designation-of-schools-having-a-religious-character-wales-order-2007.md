@@ -3,15 +3,15 @@ title: The Designation of Schools Having a Religious Character (Wales) Order 200
 id: wsi/2007/972
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-21'
-text_date: null
-extent: null
+text_date: '2007-03-21'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/972
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/972/pdfs/wsi_20070972_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/972/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/wsi/2007/972/data.pdf
+pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # The Designation of Schools Having a Religious Character (Wales) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 2007-03-21. See https://www.legislation.gov.uk/changes/affected/wsi/2007/972
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 972 (W.88)
 
@@ -37,7 +43,7 @@ Coming into force
 
 The National Assembly for Wales makes the following Order in exercise of the powers conferred on the Secretary of State by sections 69(3) and (4) and 138(7) and (8) of the School Standards and Framework Act 1998[^f00001], and now vested in the National Assembly for Wales[^f00002], having followed the procedure specified in the Religious Character of Schools (Designation Procedure) Regulations 1998[^f00003].
 
-## 1. Title, commencement and application
+## 1. Title, commencement and application[^c-695d60c1a6691db42b5723e9f4527bd4]
 
 (1) The title of this Order is the Designation of Schools Having a Religious Character (Wales) Order 2007.
 
@@ -45,15 +51,15 @@ The National Assembly for Wales makes the following Order in exercise of the pow
 
 (3) This Order applies in relation to Wales.
 
-## 2. Revocation
+## 2. Revocation[^c-7a771411fa1aa3f7ae1ec23d46b46549]
 
 This Order revokes and replaces the Designation of Schools Having a Religious Character (Wales) Order 1999[^f00004], and the Designation of Schools Having a Religious Character and Amendments (Wales) Order 2004[^f00005].
 
-## 3. Interpretation
+## 3. Interpretation[^c-9980cf0e93a6b187ad3754b646bb3349]
 
 In this Order “the relevant religion or religious denomination” (“*y grefydd neu'r enwad crefyddol perthnasol*”) means the religion or religious denomination in accordance with whose tenets religious education is, or may be, required to be provided at a school in accordance with Schedule 19 to the School Standards and Framework Act 1998[^f00006].
 
-## 4. Designation of the Schools
+## 4. Designation of the Schools[^c-31a5c9dd4ae5e35edb47d337733ff8d8]
 
 (1) The schools listed in the Schedule to this Order are designated as schools having a religious character.
 
@@ -75,7 +81,7 @@ The Presiding Officer of the National Assembly
 
 Article 4
 
-### PART I — SCHOOLS WHOSE RELIGIOUS CHARACTER IS CHURCH IN WALES
+### PART I — SCHOOLS WHOSE RELIGIOUS CHARACTER IS CHURCH IN WALES[^c-7ad873f9433625edae2d106c2f9c7d80]
 
 <table>
 <thead>
@@ -299,7 +305,7 @@ Article 4
 </tbody>
 </table>
 
-### PART II — SCHOOLS WHOSE RELIGIOUS CHARACTER IS ROMAN CATHOLIC
+### PART II — SCHOOLS WHOSE RELIGIOUS CHARACTER IS ROMAN CATHOLIC[^c-5f8783cc995a81a93a45c60db31dcbe1]
 
 <table>
 <thead>
@@ -437,7 +443,7 @@ Article 4
 </tbody>
 </table>
 
-### PART III — SCHOOLS WHOSE RELIGIOUS CHARACTER IS ROMAN CATHOLIC AND ANGLICAN
+### PART III — SCHOOLS WHOSE RELIGIOUS CHARACTER IS ROMAN CATHOLIC AND ANGLICAN[^c-983afa1f6e76d6e3a7131dffa22f46e9]
 
 | LEA | LEA No. | School No. | School Name |
 | --- | --- | --- | --- |
@@ -479,10 +485,24 @@ A statement in the Order in relation to a school that the religion or religious 
 
 [^f00003]: Footnote: S.I. [1998/2535](https://www.legislation.gov.uk/uksi/1998/2535).
 
+[^c-695d60c1a6691db42b5723e9f4527bd4]: Commencement: Art. 1 in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
+[^c-7a771411fa1aa3f7ae1ec23d46b46549]: Commencement: Art. 2 in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
 [^f00004]: Footnote: [S.I.1999/1814](https://www.legislation.gov.uk/uksi/1999/1814).
 
 [^f00005]: Footnote: [S.I. 2004/ 1734 (W. 177)](https://www.legislation.gov.uk/wsi/2004/1734)
 
+[^c-9980cf0e93a6b187ad3754b646bb3349]: Commencement: Art. 3 in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
 [^f00006]: Footnote: Schedule 19 was amended by section 215(1) of, and paragraph 117 of Schedule 21 to the Education Act 2002.
 
+[^c-31a5c9dd4ae5e35edb47d337733ff8d8]: Commencement: Art. 4 in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
 [^f00007]: Footnote: [1998 c. 38](https://www.legislation.gov.uk/ukpga/1998/38)
+
+[^c-7ad873f9433625edae2d106c2f9c7d80]: Commencement: [Sch. Pt. 1](https://www.legislation.gov.uk/wsi/2007/972/schedule/part/1) in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
+[^c-5f8783cc995a81a93a45c60db31dcbe1]: Commencement: [Sch. Pt. 2](https://www.legislation.gov.uk/wsi/2007/972/schedule/part/2) in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)
+
+[^c-983afa1f6e76d6e3a7131dffa22f46e9]: Commencement: [Sch. Pt. 3](https://www.legislation.gov.uk/wsi/2007/972/schedule/part/3) in force at 1.5.2007, see [art. 1(2)](https://www.legislation.gov.uk/wsi/2007/972/article/1/2)

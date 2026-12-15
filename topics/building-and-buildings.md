@@ -10,6 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Building (Scotland) Act 2003](../scotland/acts/2003/8-building-scotland-act-2003/README.md) *(changes pending)* — 42 regulations on this topic made under it
 - [Building Safety Act 2022](../uk-parliament/acts/public/2022/30-building-safety-act-2022/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Energy Act 2011](../uk-parliament/acts/public/2011/16-energy-act-2011/README.md) — 11 regulations on this topic made under it
+- [Land Compensation Act 1973](../uk-parliament/acts/public/1973/26-land-compensation-act-1973/README.md) *(changes pending)* — 4 regulations on this topic made under it
 
 ## Regulations
 

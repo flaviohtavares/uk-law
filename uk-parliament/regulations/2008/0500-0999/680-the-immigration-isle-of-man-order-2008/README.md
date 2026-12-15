@@ -5,13 +5,13 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2008-03-12'
-text_date: '2008-03-13'
+text_date: '2019-03-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/680
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/680/pdfs/uksi_20080680_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/680/data.pdf
-pending_changes: 308
+pending_changes: 77
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Immigration (Isle of Man) Order 2008
 
-> **Warning: changes not yet applied to this text (308).** Text as at 2008-03-13. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
+> **Warning: changes not yet applied to this text (77).** Text as at 2019-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -53,14 +53,25 @@ Her Majesty, in pursuance of the powers conferred on Her by the enactments speci
 - [Section 4 — Transitional provisions](section-4.md)
 - [Section 5 — General modifications](section-5.md)
 - [Section 6 — Extension of the Immigration Act 1971 to the Isle of Man](section-6.md)
+- [Section 7](section-7.md)
 - [Section 8 — Extension of the British Nationality Act 1981 to the Isle of Man](section-8.md)
 - [Section 9 — Extension of the Criminal Justice Act 1982 to the Isle of Man](section-9.md)
 - [Section 10 — Extension of the Immigration Act 1988 to the Isle of Man](section-10.md)
+- [Section 11](section-11.md)
 - [Section 12 — Extension of the Asylum and Immigration Act 1996 to the Isle of Man](section-12.md)
+- [Section 13](section-13.md)
 - [Section 14 — Extension of the Immigration and Asylum Act 1999 to the Isle of Man](section-14.md)
+- [Section 15](section-15.md)
 - [Section 16 — Extension of the Nationality, Immigration and Asylum Act 2002 to the Isle of Man](section-16.md)
+- [Section 17](section-17.md)
 - [Section 18 — Extension of the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004 to the Isle of Man](section-18.md)
+- [Section 19](section-19.md)
 - [Section 20 — Extension of the Immigration, Asylum and Nationality Act 2006 to the Isle of Man](section-20.md)
+- [Section 21](section-21.md)
+- [Section 21A — Extension of the 2007 Act to the Isle of Man](section-21a.md)
+- [Section 22 — Extension of the Immigration Act 2014 to the Isle of Man](section-22.md)
+- [Section 22A — Extension of the Immigration Act 2016 to the Isle of Man](section-22a.md)
+- [Section 23](section-23.md)
 
 - [SCHEDULE 1](schedule-1.md)
 - [SCHEDULE 2](schedule-2.md)
@@ -71,6 +82,9 @@ Her Majesty, in pursuance of the powers conferred on Her by the enactments speci
 - [SCHEDULE 7](schedule-7.md)
 - [SCHEDULE 8](schedule-8.md)
 - [SCHEDULE 9](schedule-9.md)
+- [SCHEDULE9ZA](schedule-9za.md)
+- [SCHEDULE 9A](schedule-9a.md)
+- [SCHEDULE9B](schedule-9b.md)
 - [SCHEDULE 10](schedule-10.md)
 
 *Extent: E+W+S+N.I.*

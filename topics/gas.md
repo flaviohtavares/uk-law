@@ -16,13 +16,14 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-207 in force.
+208 in force.
 
 **2026**
 
 - [The Electricity and Gas (Energy Company Obligation) (Amendment) (Specified Period) Order 2026](../uk-parliament/regulations/2026/0000-0499/361-the-electricity-and-gas-energy-company-obligation-amendment-specified-period-ord.md) *(as originally made)*
 - [The Electricity and Gas (Energy Company Obligation) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/155-the-electricity-and-gas-energy-company-obligation-amendment-order-2026.md) *(as originally made)*
 - [The Electricity and Gas (Standards of Performance) (Suppliers) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/73-the-electricity-and-gas-standards-of-performance-suppliers-amendment-regulations.md) *(as originally made)*
+- [The Electricity and Gas Appeals (Designation and Exclusion) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1324-the-electricity-and-gas-appeals-designation-and-exclusion-amendment-order-2026.md) *(as originally made)*
 - [The Warm Home Discount (England and Wales) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/389-the-warm-home-discount-england-and-wales-regulations-2026.md) *(as originally made)*
 - [The Warm Home Discount (Reconciliation) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/991-the-warm-home-discount-reconciliation-amendment-regulations-2026.md) *(as originally made)*
 - [The Warm Home Discount (Scotland) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/488-the-warm-home-discount-scotland-regulations-2026.md) *(as originally made)*

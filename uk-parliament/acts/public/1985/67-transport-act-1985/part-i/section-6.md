@@ -3,7 +3,7 @@ title: Transport Act 1985, section 6
 act: Transport Act 1985
 section: '6'
 status: revised-with-pending-changes
-text_date: '2026-06-30'
+text_date: '2026-11-26'
 extent: E+W | S
 source_url: https://www.legislation.gov.uk/ukpga/1985/67/section/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Transport Act 1985, section 6
 
-> **Warning: changes not yet applied to this text (54).** Text as at 2026-06-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
+> **Warning: changes not yet applied to this text (54).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
 >
 > Extent: England, Wales; Scotland (the versions of this text differ in extent).
 
-## 6. Registration of local services.[^c10877311][^c10877331][^c10877321][^c19459571][^c19459691][^c19469811][^c-389d1ec1afbd0a813fdeb194ccc15eed][^c-0553e5ecb6710803e86374026a5f4a70][^c-28711a4097679fd646c35e578df27f95][^c-d97571f2eeed30c9fa4f1b48edf2da5e]
+## 6. Registration of local services.[^c10877311][^c10877331][^c10877321][^c19459571][^c19459691][^c19469811][^c-389d1ec1afbd0a813fdeb194ccc15eed][^c-0553e5ecb6710803e86374026a5f4a70][^c-28711a4097679fd646c35e578df27f95][^c-d97571f2eeed30c9fa4f1b48edf2da5e][^c-6efe3709002327979c4127bf05020d2c]
 
 *Extent: E+W*
 
@@ -207,9 +207,7 @@ section 6B of this Act has effect with respect to the variation of the registrat
 
     S. 6-9 applied (28.7.1998) by [1998 c. iii](https://www.legislation.gov.uk/ukla/1998/3), [s. 1](https://www.legislation.gov.uk/ukla/1998/3/section/1), [Sch. s. 54](https://www.legislation.gov.uk/ukla/1998/3/schedule/section/54) of Order
 
-    Ss. 6-9 restricted (E.W.) (26.10.2001 for E. and otherwise
-
-    prosp.) by [2000 c. 38](https://www.legislation.gov.uk/ukpga/2000/38), [ss. 129(1)-(3)](https://www.legislation.gov.uk/ukpga/2000/38/section/129/1), [275](https://www.legislation.gov.uk/ukpga/2000/38/section/275); [S.I. 2001/3342](https://www.legislation.gov.uk/uksi/2001/3342), [art. 2](https://www.legislation.gov.uk/uksi/2001/3342/article/2), [Sch.](https://www.legislation.gov.uk/uksi/2001/3342/schedule)
+    Ss. 6-9 restricted (E.W.) (26.10.2001 for E. and otherwise prosp.) by [2000 c. 38](https://www.legislation.gov.uk/ukpga/2000/38), [ss. 129(1)-(3)](https://www.legislation.gov.uk/ukpga/2000/38/section/129/1), [275](https://www.legislation.gov.uk/ukpga/2000/38/section/275); [S.I. 2001/3342](https://www.legislation.gov.uk/uksi/2001/3342), [art. 2](https://www.legislation.gov.uk/uksi/2001/3342/article/2), [Sch.](https://www.legislation.gov.uk/uksi/2001/3342/schedule)
 
     Ss. 6-9: power to modify conferred (E.W.) (1.8.2001 for W. and 26.10.2001 for E.) by [2000 c. 38](https://www.legislation.gov.uk/ukpga/2000/38), [s. 134(2)(a)](https://www.legislation.gov.uk/ukpga/2000/38/section/134/2/a); [S.I. 2001/2788](https://www.legislation.gov.uk/uksi/2001/2788), [art. 2](https://www.legislation.gov.uk/uksi/2001/2788/article/2), [Sch. 1 para. 2](https://www.legislation.gov.uk/uksi/2001/2788/schedule/1/paragraph/2); [S.I. 2001/3342](https://www.legislation.gov.uk/uksi/2001/3342), [art. 2](https://www.legislation.gov.uk/uksi/2001/3342/article/2), [Sch.](https://www.legislation.gov.uk/uksi/2001/3342/schedule)
 
@@ -228,6 +226,8 @@ section 6B of this Act has effect with respect to the variation of the registrat
 [^c-28711a4097679fd646c35e578df27f95]: Modification: Ss. 6-9 excluded by 2000 c. 38, s. 123J(2) (as inserted (E.W.) (27.4.2017 for specified purposes, 27.6.2017 in so far as not already in force) by [Bus Services Act 2017 (c. 21)](https://www.legislation.gov.uk/ukpga/2017/21), [ss. 4](https://www.legislation.gov.uk/ukpga/2017/21/section/4), [26(3)](https://www.legislation.gov.uk/ukpga/2017/21/section/26/3)) (with transitional provisions (24.4.2018) in [S.I. 2018/406](https://www.legislation.gov.uk/uksi/2018/406), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2018/406/regulation/1/2), [4-8](https://www.legislation.gov.uk/uksi/2018/406/regulation/4) (with [reg. 1(3)](https://www.legislation.gov.uk/uksi/2018/406/regulation/1/3)))
 
 [^c-d97571f2eeed30c9fa4f1b48edf2da5e]: Modification: S. 6 excluded (4.1.2018) by [The Blackpool Tramway (Blackpool North Extension) Order 2017 (S.I. 2017/1214)](https://www.legislation.gov.uk/uksi/2017/1214), [arts. 1](https://www.legislation.gov.uk/uksi/2017/1214/article/1), [49(3)](https://www.legislation.gov.uk/uksi/2017/1214/article/49/3) (with [arts. 58](https://www.legislation.gov.uk/uksi/2017/1214/article/58), [59](https://www.legislation.gov.uk/uksi/2017/1214/article/59))
+
+[^c-6efe3709002327979c4127bf05020d2c]: Modification: S. 6 excluded (E.W) (26.11.2026) by [The Cambourne to Cambridge Order 2026 (S.I. 2026/1227)](https://www.legislation.gov.uk/uksi/2026/1227), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1227/article/1), [50(3)](https://www.legislation.gov.uk/uksi/2026/1227/article/50/3) (with [arts. 54](https://www.legislation.gov.uk/uksi/2026/1227/article/54), [60](https://www.legislation.gov.uk/uksi/2026/1227/article/60), [Sch. 12](https://www.legislation.gov.uk/uksi/2026/1227/schedule/12))
 
 [^c19469831]: Textual amendment: Words in s. 6(1) inserted (E.W.) (1.9.2007) by [Education and Inspections Act 2006 (c. 40)](https://www.legislation.gov.uk/ukpga/2006/40), [ss. 85](https://www.legislation.gov.uk/ukpga/2006/40/section/85), [188](https://www.legislation.gov.uk/ukpga/2006/40/section/188), {Sch. 10 para. 2(2}; [S.I. 2007/1801](https://www.legislation.gov.uk/uksi/2007/1801), [art. 4(l)](https://www.legislation.gov.uk/uksi/2007/1801/article/4/l)
 

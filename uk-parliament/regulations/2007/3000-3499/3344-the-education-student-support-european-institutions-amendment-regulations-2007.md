@@ -3,16 +3,16 @@ title: The Education (Student Support) (European Institutions) (Amendment) Regul
 id: uksi/2007/3344
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-26'
-text_date: null
-extent: null
+text_date: '2007-11-26'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/3344
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3344/pdfs/uksiem_20073344_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3344/pdfs/uksi_20073344_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3344/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2007/3344/data.pdf
+pending_changes: 13
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Education (Student Support) (European Institutions) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (13).** Text as at 2007-11-26. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3344
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 3344
 
@@ -40,31 +46,31 @@ Coming into force in accordance with regulation 2
 
 The Secretary of State for Innovation, Universities and Skills makes the following Regulations in exercise of the powers conferred by sections 22, 42(6) and 43(1) of the Teaching and Higher Education Act 1998[^f00001]:
 
-## 1. Citation, commencement, application and interpretation
+## 1. Citation, commencement, application and interpretation[^c-e301101c7f451e5114b75d85ccc675ff]
 
 These Regulations may be cited as the Education (Student Support) (European Institutions) (Amendment) Regulations 2007.
 
-**2.** (1) Except for regulation 10 these Regulations come into force on 1st January 2008**.**
+**2.**[^c-aa95b583dfb9348cc97117ef03e24c59] (1) Except for regulation 10 these Regulations come into force on 1st January 2008**.**
 
 (2) Regulation 10 comes into force on 1st September 2008.
 
-**3.** In these Regulations, “the Principal Regulations” means the Education (Student Support) (European Institutions) (No. 2) Regulations 2006[^f00002].
+**3.**[^c-8bb2fae0d839f60ba411fc4f1d466efa] In these Regulations, “the Principal Regulations” means the Education (Student Support) (European Institutions) (No. 2) Regulations 2006[^f00002].
 
-## 4. Amendment of the Principal Regulations
+## 4. Amendment of the Principal Regulations[^c-56498fb6724bc99e0ea7434837c3fd8f]
 
 The Principal Regulations are amended in accordance with these Regulations.
 
-**5.** (1) Regulation 3 is amended as follows.
+**5.**[^c-3ad5a9d506c24eb89b5311a914378276] (1) Regulation 3 is amended as follows.
 
 (2) In the definition of “relevant date” for “2007”, substitute “2008”.
 
-**6.** (1) Regulation 8 is amended as follows.
+**6.**[^c-ce40cc5493f068b6ac55b0e6e12a6b26] (1) Regulation 8 is amended as follows.
 
 (2) In paragraph (3) after “the application deadline”, insert “, in relation to an academic year beginning on or after 1st September 2008,”.
 
 (3) In paragraphs (3)(a), (b) and (c) for “2007”, wherever it occurs, substitute “2008”.
 
-**7.** (1) Regulation 9 is amended as follows.
+**7.**[^c-6aef45bdbfc86dc070814c4bbf6917df] (1) Regulation 9 is amended as follows.
 
 (2) In paragraph (8)(c) for “26”, substitute “20”;
 
@@ -72,15 +78,15 @@ The Principal Regulations are amended in accordance with these Regulations.
 
 > (17) The deadline for receipt of financial information, in relation to an academic year beginning on or after 1st September 2008, is 31st January 2008 or, in the case of grants payable under regulations 19(7) and 21(6), 28th February 2009.
 
-**8.** (1) Regulation 17 is amended as follows.
+**8.**[^c-ba2f5392069615d24ff9802617010c9c] (1) Regulation 17 is amended as follows.
 
 (2) In paragraph (3) for “24,100 euro”, substitute “25,580 euro”.
 
-**9.** (1) Regulation 21 is amended as follows.
+**9.**[^c-6e223eeba1268185cc9d3845a2f6dff1] (1) Regulation 21 is amended as follows.
 
 (2) In paragraph (3) for “13,000 euro”, substitute “13,240 euro in relation to an academic year beginning before 1st September 2008 and of 17,640 euro in relation to an academic year beginning on or after 1st September 2008”.
 
-**10.** The Schedule to these Regulations has effect to substitute the figures in the third column of the table for the figures in the second column where they appear in the provisions of the Principal Regulations set out in the first column.
+**10.**[^c-d9ecaae3c5450908fd19a446c5d9d51d] The Schedule to these Regulations has effect to substitute the figures in the third column of the table for the figures in the second column where they appear in the provisions of the Principal Regulations set out in the first column.
 
 Bill Rammell
 
@@ -90,7 +96,7 @@ Department for Innovation, Universities and Skills
 
 26th November 2007
 
-## SCHEDULE — NEW PAYMENT RATES AND INCOME THRESHOLDS
+## SCHEDULE — NEW PAYMENT RATES AND INCOME THRESHOLDS[^c-be9d3ca242ba66c675a3e97e58c0bba1]
 
 Regulation 10
 
@@ -138,4 +144,26 @@ An impact assessment has not been produced for this instrument as it has no impa
 
 [^f00001]: Footnote: [1998 c. 30](https://www.legislation.gov.uk/ukpga/1998/30); section 22 was amended by the Learning and Skills Act [2000 (c. 21)](https://www.legislation.gov.uk/ukpga/2000/21), section 146 and Schedule 11; the Income Tax (Earnings and Pensions) Act [2003 (c. 1)](https://www.legislation.gov.uk/ukpga/2003/1), Schedule 6; the Finance Act [2003 (c. 14)](https://www.legislation.gov.uk/ukpga/2003/14), section 147 and the Higher Education Act [2004 (c. 8)](https://www.legislation.gov.uk/ukpga/2004/8), sections 42 and 43 and Schedule 7.
 
+[^c-e301101c7f451e5114b75d85ccc675ff]: Commencement: Reg. 1 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-aa95b583dfb9348cc97117ef03e24c59]: Commencement: Reg. 2 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-8bb2fae0d839f60ba411fc4f1d466efa]: Commencement: Reg. 3 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
 [^f00002]: Footnote: [S.I. 2006/3156](https://www.legislation.gov.uk/uksi/2006/3156), as amended by [S.I. 2007/1336](https://www.legislation.gov.uk/uksi/2007/1336).
+
+[^c-56498fb6724bc99e0ea7434837c3fd8f]: Commencement: Reg. 4 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-3ad5a9d506c24eb89b5311a914378276]: Commencement: Reg. 5 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-ce40cc5493f068b6ac55b0e6e12a6b26]: Commencement: Reg. 6 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-6aef45bdbfc86dc070814c4bbf6917df]: Commencement: Reg. 7 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-ba2f5392069615d24ff9802617010c9c]: Commencement: Reg. 8 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-6e223eeba1268185cc9d3845a2f6dff1]: Commencement: Reg. 9 in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)
+
+[^c-d9ecaae3c5450908fd19a446c5d9d51d]: Commencement: Reg. 10 in force at 1.9.2008, see [reg. 2(2)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/2)
+
+[^c-be9d3ca242ba66c675a3e97e58c0bba1]: Commencement: Sch. in force at 1.1.2008, see [reg. 2(1)](https://www.legislation.gov.uk/uksi/2007/3344/regulation/2/1)

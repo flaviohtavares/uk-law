@@ -3,16 +3,16 @@ title: The Education (National Curriculum) (Science at Key Stage 4) (England) Or
 id: uksi/2007/2241
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-26'
-text_date: '2007-07-26'
+text_date: '2016-09-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2241
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2241/pdfs/uksiem_20072241_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2241/pdfs/uksi_20072241_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2241/data.pdf
-pending_changes: 3
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Education (National Curriculum) (Science at Key Stage 4) (England) Order 2007
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2007-07-26. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2241
+> Text as at 2016-09-01.
 >
 > Extent: England, Wales.
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 2007 No. 2241
 
@@ -60,7 +58,7 @@ The Secretary of State makes the following Order in exercise of the powers confe
 
 The following are specified as sets of qualifications for the purposes of section 85(3A)(b) of the Education Act 2002—
 
-- (a) Science GCSE and Additional Science GCSE;
+- (a) Combined Science GCSE[^c-510c2cea4da3417911c4000635415b20];
 - (b) Physics GCSE, Chemistry GCSE and Biology GCSE.
 
 Jim Knight
@@ -83,6 +81,8 @@ Section 85(3A) of the Education Act 2002 entitles a pupil in the fourth key stag
 
 [^f00002]: Footnote: [2002 c. 32](https://www.legislation.gov.uk/ukpga/2002/32). Section 85 is prospectively substituted by section 74 of the [Education and Inspections Act 2006, c. 40](https://www.legislation.gov.uk/ukpga/2006/40).
 
-[^c-736d0fa281149047420959a464cb545e]: Commencement: Art. 1 in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)
+[^c-736d0fa281149047420959a464cb545e]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2007/2241/article/1) in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)
 
-[^c-2df37c3b3fbeb81ffe2d8ae283828736]: Commencement: Art. 2 in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)
+[^c-2df37c3b3fbeb81ffe2d8ae283828736]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2007/2241/article/2) in force at 1.9.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2241/article/1/1)
+
+[^c-510c2cea4da3417911c4000635415b20]: Textual amendment: Words in [art. 2(a)](https://www.legislation.gov.uk/uksi/2007/2241/article/2/a) substituted (1.9.2016) by [The Education (National Curriculum) (Science at Key Stage 4) (England) (Amendment) Order 2016 (S.I. 2016/432)](https://www.legislation.gov.uk/uksi/2016/432), [arts. 1](https://www.legislation.gov.uk/uksi/2016/432/article/1), [2](https://www.legislation.gov.uk/uksi/2016/432/article/2)

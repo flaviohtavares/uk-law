@@ -5,14 +5,14 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2005-06-01'
-text_date: '2026-09-01'
+text_date: '2026-11-30'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2005/7
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2005/7/pdfs/aspen_20050007_en.pdf
 - http://www.legislation.gov.uk/asp/2005/7/pdfs/asp_20050007_en.pdf
 - http://www.legislation.gov.uk/asp/2005/7/data.pdf
-pending_changes: 36
+pending_changes: 35
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Gaelic Language (Scotland) Act 2005
 
-> **Warning: changes not yet applied to this text (36).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/asp/2005/7
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/asp/2005/7
 >
 > Extent: Scotland.
 
@@ -246,6 +246,47 @@ prepare and submit to the Scottish Ministers a national Gaelic language plan whi
 
 - (a) publish it in such manner as it thinks fit, and
 - (b) lay a copy of it before the Parliament.
+
+### 2C. Power for Scottish Ministers to set standards[^c-aaf2a95ec3032019d5ed53de630a0161]
+
+(1) The Scottish Ministers may by regulations specify standards and requirements relating to promoting, facilitating and supporting the use of the Gaelic language which are to apply to relevant public authorities in exercising their functions.
+
+(2) Regulations under subsection (1) may in particular—
+
+- (a) include provision about the following aspects of exercising functions—
+  - (i) the preparation of publications,
+  - (ii) the provision of information,
+- (b) include provision about how the functions of relevant public authorities are to be exercised in areas designated under section 1B as areas of linguistic significance,
+- (c) otherwise make different provision for different areas (including different parts of the area in which a relevant public authority exercises its functions),
+- (d) make different provision for different purposes.
+
+(3) Provision made by virtue of subsection (2)(b) may in particular include provision about the exercise of functions relating to—
+
+- (a) the development of the Gaelic language,
+- (b) the provision of education,
+- (c) community planning,
+- (d) community development,
+- (e) economic development.
+
+(4) Before laying a draft of a Scottish statutory instrument containing regulations under subsection (1) before the Scottish Parliament, the Scottish Ministers must—
+
+- (a) publish a draft of the standards and requirements to be specified by regulations under subsection (1), and
+- (b) consult—
+  - (i) the Bòrd,
+  - (ii) local authorities, and
+  - (iii) such other persons as the Scottish Ministers consider appropriate,
+
+  on the draft standards and requirements published under paragraph (a).
+
+(5) The Scottish Ministers must publish the results of the consultation undertaken under subsection (4).
+
+(6) Regulations under subsection (1) are subject to the affirmative procedure.
+
+(7) The Scottish Ministers must, before the end of the period of one year beginning with the day on which section 6(2) of the Scottish Languages Act 2025 comes into force, lay before the Scottish Parliament for approval by resolution a draft Scottish statutory instrument containing the first regulations under subsection (1).
+
+(8) If the Scottish Parliament approves the draft Scottish statutory instrument, the Scottish Ministers must make the regulations contained in the draft instrument.
+
+(9) In this section “**local authority**” has the meaning given in schedule 1 of the Interpretation and Legislative Reform (Scotland) Act 2010.
 
 ## Functions of relevant public authorities[^c-c798eee2ffa72fbcdbb6492b48a988ae]
 
@@ -766,13 +807,15 @@ appointed by the Scottish Ministers.
 
 [^c-7c24a6dba665348dc1cff3a7f7bc749f]: Textual amendment: S. 1(3A)-(3C) inserted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 2(2)(c)](https://www.legislation.gov.uk/asp/2025/10/section/2/2/c), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 
-[^c-e402cbae8ea5707a8869a083b29f382c]: Textual amendment: [Ss. 1A-1D](https://www.legislation.gov.uk/asp/2005/7/section/1A) and cross-heading inserted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(2)](https://www.legislation.gov.uk/asp/2025/10/section/4/2), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
+[^c-e402cbae8ea5707a8869a083b29f382c]: Textual amendment: Ss. 1A-1D and cross-heading inserted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(2)](https://www.legislation.gov.uk/asp/2025/10/section/4/2), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
+
+[^c-aaf2a95ec3032019d5ed53de630a0161]: Textual amendment: S. 2C inserted (30.11.2026) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 6(2)](https://www.legislation.gov.uk/asp/2025/10/section/6/2), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/342](https://www.legislation.gov.uk/ssi/2026/342), [reg. 2](https://www.legislation.gov.uk/ssi/2026/342/regulation/2)
 
 [^c-c798eee2ffa72fbcdbb6492b48a988ae]: Textual amendment: Ss. 2D-2F and cross-heading inserted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 7(2)](https://www.legislation.gov.uk/asp/2025/10/section/7/2), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 
 [^c-36d79ff13183d322e303a71d1f41eef9]: Textual amendment: S. 3(3)(a) substituted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 9(2)(a)(i)](https://www.legislation.gov.uk/asp/2025/10/section/9/2/a/i), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 
-[^c-2adc30848346285cc777ab4bee2a3f92]: Textual amendment: [S. 3(4)(aa)](https://www.legislation.gov.uk/asp/2005/7/section/3/4/aa) inserted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(3)(a)](https://www.legislation.gov.uk/asp/2025/10/section/4/3/a), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
+[^c-2adc30848346285cc777ab4bee2a3f92]: Textual amendment: S. 3(4)(aa) inserted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(3)(a)](https://www.legislation.gov.uk/asp/2025/10/section/4/3/a), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
 
 [^c-4dedb1c1bda8ad20a60e402ef391068c]: Textual amendment: S. 3(5)(a) substituted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 9(2)(b)(i)](https://www.legislation.gov.uk/asp/2025/10/section/9/2/b/i), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 
@@ -780,7 +823,7 @@ appointed by the Scottish Ministers.
 
 [^c-c20e127e75feec8217d988f69f63041b]: Textual amendment: Words in s. 3(6) substituted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 9(2)(c)](https://www.legislation.gov.uk/asp/2025/10/section/9/2/c), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 
-[^c-02e9404c2ed77a1cff8879154faabdfd]: Textual amendment: Words in [s. 3(8)](https://www.legislation.gov.uk/asp/2005/7/section/3/8) substituted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(3)(b)](https://www.legislation.gov.uk/asp/2025/10/section/4/3/b), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
+[^c-02e9404c2ed77a1cff8879154faabdfd]: Textual amendment: Words in s. 3(8) substituted (21.3.2026 for specified purposes, 1.9.2026 for specified purposes) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 4(3)(b)](https://www.legislation.gov.uk/asp/2025/10/section/4/3/b), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2026/128](https://www.legislation.gov.uk/ssi/2026/128), [reg. 2(1)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/1)[(2)](https://www.legislation.gov.uk/ssi/2026/128/regulation/2/2)
 
 [^c-530d74522a5e3cb36a997417750431d7]: Textual amendment: S. 7A inserted (30.11.2025) by [Scottish Languages Act 2025 (asp 10)](https://www.legislation.gov.uk/asp/2025/10), [ss. 9(6)](https://www.legislation.gov.uk/asp/2025/10/section/9/6), [48(2)](https://www.legislation.gov.uk/asp/2025/10/section/48/2); [S.S.I. 2025/348](https://www.legislation.gov.uk/ssi/2025/348), [reg. 2](https://www.legislation.gov.uk/ssi/2025/348/regulation/2), [sch.](https://www.legislation.gov.uk/ssi/2025/348/schedule)
 

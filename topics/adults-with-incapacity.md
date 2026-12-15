@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **ADULTS WITH INCAPAC
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Adults with Incapacity (Scotland) Act 2000](../scotland/acts/2000/4-adults-with-incapacity-scotland-act-2000/README.md) *(changes pending)* — 44 regulations on this topic made under it
+- [Adults with Incapacity (Scotland) Act 2000](../scotland/acts/2000/4-adults-with-incapacity-scotland-act-2000/README.md) *(changes pending)* — 43 regulations on this topic made under it
 
 ## Regulations
 
-48 in force.
+47 in force.
 
 **2026**
 
@@ -36,7 +36,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Adults with Incapacity (Accounts and Funds) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/51-the-adults-with-incapacity-accounts-and-funds-scotland-regulations-2008.md) *(as originally made)*
 - [The Adults with Incapacity (Certificates in Relation to Powers of Attorney) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/56-the-adults-with-incapacity-certificates-in-relation-to-powers-of-attorney-scotla.md) *(as originally made)*
 - [The Adults with Incapacity (Electronic Communications) (Scotland) Order 2008](../scotland/regulations/2008/0000-0499/380-the-adults-with-incapacity-electronic-communications-scotland-order-2008.md) *(as originally made)*
-- [The Adults with Incapacity (Public Guardian’s Fees) (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/238-the-adults-with-incapacity-public-guardians-fees-scotland-amendment-regulations.md) *(changes pending)*
 - [The Adults with Incapacity (Public Guardian’s Fees) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/52-the-adults-with-incapacity-public-guardians-fees-scotland-regulations-2008.md) *(changes pending)*
 - [The Adults with Incapacity (Recall of Guardians' Powers) (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/53-the-adults-with-incapacity-recall-of-guardians-powers-scotland-amendment-regulat.md) *(as originally made)*
 - [The Adults with Incapacity (Reports in Relation to Guardianship and Intervention Orders) (Scotland) Amendment Regulations 2008](../scotland/regulations/2008/0000-0499/55-the-adults-with-incapacity-reports-in-relation-to-guardianship-and-intervention.md) *(as originally made)*

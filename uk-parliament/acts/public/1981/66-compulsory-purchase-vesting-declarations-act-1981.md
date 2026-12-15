@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1981/66
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1981/66/pdfs/ukpga_19810066_en.pdf
 - http://www.legislation.gov.uk/ukpga/1981/66/data.pdf
-pending_changes: 6
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Compulsory Purchase (Vesting Declarations) Act 1981
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/66
+> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/66
 >
 > Extent: England, Wales.
 

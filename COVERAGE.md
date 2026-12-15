@@ -1,6 +1,6 @@
 # Coverage
 
-What this repository holds, built on 2026-12-13 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
+What this repository holds, built on 2026-12-14 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
 
 ## Laws with text
 
@@ -19,22 +19,22 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 
 | type | folder | revised | revised-with-pending-changes | as-enacted | repealed | catalogue only |
 |---|---|---|---|---|---|---|
-| `ukpga` | uk-parliament/acts/public | 2546 | 907 | 87 | 854 | 13169 |
+| `ukpga` | uk-parliament/acts/public | 2547 | 906 | 87 | 854 | 13169 |
 | `ukla` | uk-parliament/acts/local | 17 | 1 | 180 | 1 | 19972 |
 | `ukppa` | uk-parliament/acts/private | 0 | 0 | 0 | 0 | 869 |
 | `ukcm` | uk-parliament/church-measures | 101 | 28 | 0 | 28 | 87 |
 | `ukci` | uk-parliament/church-instruments | 0 | 0 | 60 | 0 | 0 |
-| `uksi` | uk-parliament/regulations | 5383 | 938 | 50127 | 4316 | 48826 |
+| `uksi` | uk-parliament/regulations | 5391 | 928 | 50131 | 4321 | 48826 |
 | `uksro` | uk-parliament/regulations | 0 | 0 | 0 | 0 | 307 |
 | `ukmo` | uk-parliament/regulations | 0 | 0 | 1 | 0 | 124 |
 | `asp` | scotland/acts | 275 | 109 | 0 | 18 | 0 |
-| `ssi` | scotland/regulations | 1005 | 155 | 6451 | 1156 | 2754 |
+| `ssi` | scotland/regulations | 1006 | 158 | 6447 | 1158 | 2754 |
 | `anaw` | wales/acts | 26 | 16 | 0 | 2 | 0 |
 | `asc` | wales/acts | 18 | 15 | 0 | 1 | 0 |
 | `mwa` | wales/measures | 13 | 6 | 0 | 3 | 0 |
-| `wsi` | wales/regulations | 725 | 101 | 3033 | 827 | 2106 |
+| `wsi` | wales/regulations | 725 | 100 | 3031 | 830 | 2106 |
 | `nia` | northern-ireland/acts | 166 | 37 | 11 | 26 | 0 |
-| `nisr` | northern-ireland/regulations | 1929 | 375 | 4986 | 2109 | 9184 |
+| `nisr` | northern-ireland/regulations | 1930 | 371 | 4989 | 2112 | 9184 |
 | `nisro` | northern-ireland/regulations | 0 | 0 | 1 | 0 | 8791 |
 | `nisi` | northern-ireland/orders-in-council | 297 | 159 | 61 | 41 | 133 |
 | `aep` | historic/england | 66 | 0 | 586 | 13 | 28 |
@@ -49,7 +49,7 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `eudr` | eu-origin/directives | 1185 | 137 | 0 | 713 | 2133 |
 | `eut` | eu-origin/treaties | 5 | 0 | 0 | 0 | 0 |
 | `ukmd` | (catalogue only) | 0 | 0 | 0 | 0 | 1 |
-| **total** |  | **42032** | **5110** | **65585** | **17838** | **228893** |
+| **total** |  | **42043** | **5097** | **65586** | **17851** | **228893** |
 
 ## Known conversion gaps
 

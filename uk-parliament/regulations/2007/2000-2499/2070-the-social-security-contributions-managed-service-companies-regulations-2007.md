@@ -3,16 +3,16 @@ title: The Social Security Contributions (Managed Service Companies) Regulations
 id: uksi/2007/2070
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-25'
-text_date: '2007-08-06'
+text_date: '2021-04-06'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/2070
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2070/pdfs/uksiem_20072070_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2070/pdfs/uksi_20072070_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2070/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Social Security Contributions (Managed Service Companies) Regulations 2007
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-06. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2070
+> Text as at 2021-04-06.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -50,7 +50,7 @@ The powers exercised by the Treasury are those conferred by section 4A, 122(1) a
 
 The powers exercised by the Commissioners for Her Majesty’s Revenue and Customs are those contained in section 8(1)(m) of the Social Security Contributions (Transfer of Functions, etc.) Act 1999 and Article 7(1)(m) of the Social Security Contributions (Transfer of Functions, etc.) (Northern Ireland) Order 1999[^f00003] and now exercisable by them[^f00004].
 
-The Secretary of State and the Department for Social Development[^f00005] concur in the making of these Regulations.
+The Secretary of State and the Department for Social Development[^f00005] concur in the making of these Regulations.[^c-901b92b55b9965ee562b7671609a7fac]
 
 ## 1. Citation and commencement[^c-cb4f169ccb2dbc599d6e6fe63497e6b6]
 
@@ -92,6 +92,17 @@ These Regulations may be cited as the Social Security Contributions (Managed Ser
 (5) The worker’s attributable earnings shall be aggregated with any other earnings paid to or for the benefit of the worker by the MSC in respect of the earnings period in which the payment or benefit mentioned in paragraph (1)(b) is received by the worker, and the amount of contributions shall be assessed in accordance with the appropriate earnings period determined in accordance with regulations 3 to 6 of SSCR[^f00009].
 
 (6) Any issue whether the circumstances are such as are mentioned in paragraph (1) is an issue relating to contributions that is prescribed for the purposes of section 8(1)(m) of the Social Security Contributions (Transfer of Functions, etc.) Act 1999 (decision by officer of Revenue and Customs).
+
+(7)[^c-a87a147749f5fa4926137c67633da3d3] This regulation does not apply where the provision of the worker's services gives rise (directly or indirectly) to an engagement to which Part 2 of the Social Security Contributions (Intermediaries) Regulations 2000 (“**the Intermediaries Regulations**”) applies and either—
+
+- (a) the client for the purposes of regulation 13(1) of the Intermediaries Regulations is a public authority (within the meaning of regulation 3A of the Intermediaries Regulations), or
+- (b) the client for the purposes of regulation 13(1) of the Intermediaries Regulations—
+  - (i) qualifies as medium or large for the tax year in which the payment or benefit mentioned in paragraph (1)(b) is received, and
+  - (ii) has a UK connection for the tax year (within the meaning of regulation 5A(2) of the Intermediaries Regulations) in which the payment or benefit mentioned in subsection (1)(b) is received.
+
+(8) For the purposes of paragraph (7)(b)(i) the client for the purposes of regulation 13(1) of the Intermediaries Regulations qualifies as medium or large for a tax year if it does not qualify as small for the tax year for the purposes of Part 1 of the Intermediaries Regulations.
+
+(9) It does not matter for the purposes of paragraph (7) whether the client for the purposes of these Regulations is also “**the client**” for the purposes of regulation 13(1) of the Intermediaries Regulations.
 
 ## 4. Deemed employed earner’s employment[^c-5ad690e9272ba4f7f6863f52283568d9]
 
@@ -170,6 +181,8 @@ A full Regulatory Impact Assessment in respect of the proposals on managed servi
 
 [^f00005]: Footnote: The functions of the Department of Health and Social Services for Northern Ireland under the 1992 Northern Ireland Act were transferred to the Department for Social Development by Article 8(b) of, and Part 2 of Schedule 6 to, the Departments (Transfer and Assignment of Functions) Order (Northern Ireland) 1999 ([S.R. 1999 No. 481](https://www.legislation.gov.uk/nisr/1999/481)).
 
+[^c-901b92b55b9965ee562b7671609a7fac]: Modification: [Regulations](https://www.legislation.gov.uk/uksi/2007/2070) excluded (22.3.2011) by [National Insurance Contributions Act 2011 (c. 3)](https://www.legislation.gov.uk/ukpga/2011/3), [s. 6(5)(b)](https://www.legislation.gov.uk/ukpga/2011/3/section/6/5/b)
+
 [^c-cb4f169ccb2dbc599d6e6fe63497e6b6]: Commencement: Reg. 1 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
 
 [^c-2c9ceee1230fc343314981413e7c0a60]: Commencement: Reg. 2 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
@@ -183,6 +196,8 @@ A full Regulatory Impact Assessment in respect of the proposals on managed servi
 [^f00008]: Footnote: Section 61F was inserted by paragraph 4 of Schedule 3 to the Finance Act 2007.
 
 [^f00009]: Footnote: Regulation 3 has been amended, and partly revoked, by [S.I. 2002/2366](https://www.legislation.gov.uk/uksi/2002/2366).
+
+[^c-a87a147749f5fa4926137c67633da3d3]: Textual amendment: [Reg. 3(7)-(9)](https://www.legislation.gov.uk/uksi/2007/2070/regulation/3/7) inserted (6.4.2021) by [The Social Security Contributions (Intermediaries) (Miscellaneous Amendments) Regulations 2020 (S.I. 2020/1220)](https://www.legislation.gov.uk/uksi/2020/1220), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/1220/regulation/1/1), [4(2)](https://www.legislation.gov.uk/uksi/2020/1220/regulation/4/2)
 
 [^c-5ad690e9272ba4f7f6863f52283568d9]: Commencement: Reg. 4 in force at 6.8.2007, see [reg. 1](https://www.legislation.gov.uk/uksi/2007/2070/regulation/1)
 

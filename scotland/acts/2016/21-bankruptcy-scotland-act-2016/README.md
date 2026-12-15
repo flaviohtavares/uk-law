@@ -5,13 +5,13 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2016-04-28'
-text_date: '2025-06-25'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2016/21
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2016/21/pdfs/asp_20160021_en.pdf
 - http://www.legislation.gov.uk/asp/2016/21/data.pdf
-pending_changes: 17
+pending_changes: 22
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Bankruptcy (Scotland) Act 2016
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2025-06-25. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
+> **Warning: changes not yet applied to this text (22).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
 >
 > Extent: Scotland.
 

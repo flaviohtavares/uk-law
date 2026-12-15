@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 4. Use of miscellaneous additives in or on compound foods[^c-af3d41397f042afdd3b0887ca8d93545]
+## 4. Use of miscellaneous additives in or on compound foods
 
 *Extent: N.I.*
 
@@ -29,7 +29,3 @@ summary: ''
 (3) Paragraph (1) shall not apply in the case of any compound food listed in Schedule 6 or in column 1 of Schedule 7.
 
 (4) Paragraphs (1) and (2) shall not apply in the case of any food for infants or young children as referred to in Directive 89/398/EEC, except where specifically provided in these Regulations.
-
-## Annotations
-
-[^c-af3d41397f042afdd3b0887ca8d93545]: Commencement: Reg. 4 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

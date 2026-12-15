@@ -5,7 +5,7 @@ type: WelshStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2008-05-08'
-text_date: '2020-12-31'
+text_date: '2026-11-20'
 extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2008/1275
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Products of Animal Origin (Disease Control) (Wales) Regulations 2008
 
-> Text as at 2020-12-31.
+> Text as at 2026-11-20.
 >
 > Extent: England, Wales.
 
@@ -63,7 +63,7 @@ In these Regulations—
 
 - “**the Act**” (“***y Ddeddf***”) means the Animal Health Act 1981 [^c19265741];
 - “**animal**” (“***anifail***”) means any mammal;
-- “**disease**” (“***clefyd***”) means any of the following: classical swine fever; African swine fever; swine vesicular disease; rinderpest; sheep and goat plague, Newcastle disease;
+- “**disease**” (“***clefyd***”) means any of the following: classical swine fever; African swine fever; swine vesicular disease; rinderpest; peste des petits ruminants;[^c-23828e20d1fe6cf222667fffe0b463f2] Newcastle disease;
 - “**disease legislation**” (“***deddfwriaeth clefydau***”) means any of the legislation listed in Schedule 1;
 - “domestic market” (“[^c-55878ee7f73d010d4fe19660682cba69]*y farchnad ddomestig*”) is the market for the sale of poultry meat in England, Scotland, Wales and Northern Ireland;
 - “**establishment**” (“***sefydliad***”) means a slaughterhouse or a game handling establishment;
@@ -124,11 +124,12 @@ In these Regulations—
 
 (7) A “**surveillance zone**” (“***parth goruchwylio***”) is an area of this name declared by the Welsh Ministers under disease legislation following confirmation of a disease.
 
-(8)[^c-67a6fc39e05034beb062ecf40a9d476f] Subject to paragraph (9), “restricted meat” (“cig dan gyfyngiadau”) is meat, including meat that has come into contact with meat—
+(8)[^c-2f358ee29d73c7323cb31092c9b3bde8] In these Regulations, “**restricted meat**” (“***cig dan gyfyngiadau***”) is meat—
 
-- (a) produced on or after the date that a protection zone or a surveillance zone is declared, or an earlier date where the Welsh Ministers specify such a date for the purpose of disease control;
-- (b) from a restricted animal or restricted poultry that has come from an infected area, a protection zone or a surveillance zone; and
-- (c) from pigs that have been vaccinated to protect them from classical swine fever for 6 months (or any other specified period).
+- (a) produced from a restricted animal or restricted poultry,
+- (b) produced from an animal held on premises on a date specified by the Welsh Ministers for the purposes of disease control that is subsequently declared to be an infected area, a protection zone or a surveillance zone,
+- (c) produced from pigs that have been vaccinated against classical swine fever or African swine fever within a period of time specified by the Welsh Ministers, except where a marker vaccine (within the meaning given in regulation 2(1) of the Diseases of Swine Regulations 2014) has been used, or
+- (d) that has come into contact with meat produced in accordance with sub-paragraphs (a), (b) or (c).
 
 (9)[^c-5c09e3ba5e6e733f7ee78b0482599649] Where restricted meat has been treated in accordance with Schedule 2 at a treatment centre it ceases to be regarded as restricted meat.
 
@@ -406,20 +407,36 @@ The Diseases of Swine Regulations 2014[^M_F_2f5ee0a6-dd5d-42b6-ae86-6f9c5e906f1e
 
 **6.** The Diseases of Poultry (Wales) Order 2003 [^c19265831]
 
-## SCHEDULE 2 — Approved meat treatments
+## Schedule 2 — Approved risk mitigating treatments for meat and casings[^c-c58bcfd8b66693c6593fa02c5982981b]
 
-Regulation 2
+Regulations 2, 3 and 13
 
-| *Meat treatment* | *Diseases against which the treatment is effective* |
-| --- | --- |
-| - (a) Heat treatment in a hermetically sealed container with an F value of 3 or more (where F is the killing effect on bacterial spores: an F value of 3 means that the coldest point in the product has been heated sufficiently to achieve the same killing effect as 121°C in three minutes with instantaneous heating and chilling) | All diseases |
-| - (b) Heat treatment at a minimum temperature of 70°C which must be reached throughout the meat | All diseases except African swine fever |
-| - (c) Heat treatment at a minimum temperature of 80°C which must be reached throughout the meat | All diseases |
-| - (d) Heat treatment in a hermetically sealed container to at least 60°C for a minimum of 4 hours during which time the core temperature must be at least 70°C for 30 minutes | All diseases except Newcastle disease |
-| - (e) Natural fermentation and maturation of not less than nine months for boneless meat resulting in the following characteristics: a Water Activity (Aw) value of not more than 0.93 or a pH value of not more than 6 | All diseases except sheep and goat plague and Newcastle disease |
-| - (f) Natural fermentation as in (e) but with the bone still in the meat | Classical swine fever and swine vesicular disease |
-| - (g) Treatment of hams and loins involving natural fermentation and maturation for at least 190 days for hams and 140 days for loins | African swine fever |
-| - (h) Heat treatment ensuring a core temperature of at least 65°C is reached for the time necessary to achieve a pasteurisation value (pv) equal to or more than 40 | Sheep and goat plague |
+<table>
+<tbody>
+<tr><td><strong>Treatment - meat other than casings</strong></td><td colspan="6"><strong>Diseases against which the treatment is effective</strong></td></tr>
+<tr><td></td><td>ASF</td><td>CSF</td><td>PPR</td><td>RP</td><td>NCD</td><td>SVD</td></tr>
+<tr><td>(a) Heat treatment in a hermetically sealed container to achieve a minimum Fₒ value of 3</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>(b) Heat treatment to achieve a core temperature of 70°C</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>(c) Heat treatment to achieve a core temperature of 80°C</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>(d) Heat treatment in a hermetically sealed container applying 60°C for a minimum of four hours</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(e) Heat treatment in a hermetically sealed container to at least 60°C for a minimum of four hours during which time the core temperature must be at least 70°C for thirty minutes</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>Yes</td></tr>
+<tr><td>(f) Core temperature of 73.9°C for a minimum of 0.51 seconds</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><td>(g) Core temperature of 70°C for a minimum of 3.5 seconds</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><td>(h) Core temperature of 65°C for a minimum of 42 seconds</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><td>(i) Core temperature of 60°C for a minimum of 507 seconds</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><td>(j) Heat treatment to meat previously de-boned and de-fatted to achieve a core temperature of 70°C for a minimum of thirty minutes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(k) Heat treatment to achieve a core temperature of 65°C for a period of time to achieve a minimum pasteurisation value of 40</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(l) Natural fermentation and maturation for de-boned meat for a minimum of 9 months to achieve maximum values of Water Activity (“Aw”) of 0.93 and pH of 6</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>(m) Natural fermentation and maturation for bone-in meat for a minimum of 9 months to achieve maximum values of Aw of 0.93 and pH of 6</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(n) Natural fermentation for loins for a minimum of 140 days to achieve maximum values of Aw of 0.93 and pH of 6</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(o) Natural fermentation for hams for a minimum of 190 days to achieve maximum values of Aw of 0.93 and pH of 6</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(p) Drying after salting Italian-style bone-in hams - drying for a minimum of 313 days</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(q) Drying after salting Spanish-style bone-in hams and loins—<br>Iberian hams - drying for a minimum of 252 days<br>Iberian shoulders - drying for a minimum of 140 days<br>Iberian loins - drying for a minimum of 126 days<br>Serrano hams - drying for a minimum of 140 days</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td colspan="7"><strong>Treatment - casings</strong></td></tr>
+<tr><td>(r) Salting with sodium chloride (NaCl) either dry or as saturated brine (with an Aw content of less than 0.8) for a continuous period of at least 30 days at an ambient temperature of 20°C or above</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>(s) Salting with phosphate supplemented salt with 86.5% sodium chloride (NaCl), 10.7% disodium phosphate (Na₂HPO₄) and 2.8% trisodium phosphate (Na₃PO₄) either dry or as saturated brine (with an Aw content of less than 0.8) for a continuous period of at least 30 days at an ambient temperature of 20°C or above</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+</tbody>
+</table>
 
 ## SCHEDULE 3 — Special identification mark
 
@@ -497,6 +514,8 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^c19265741]: Marginal citation: 1981, c. 22, as amended by the Animal Health Act 2002, c. 42, [S.I. 1992/3293](https://www.legislation.gov.uk/uksi/1992/3293), 2003/1734 and 2006/182.
 
+[^c-23828e20d1fe6cf222667fffe0b463f2]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/wsi/2008/1275/regulation/2) substituted (20.11.2026) by [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Order 2026 (W.S.I. 2026/134)](https://www.legislation.gov.uk/wsi/2026/134), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/134/article/1/2), [2(2)](https://www.legislation.gov.uk/wsi/2026/134/article/2/2)
+
 [^c-55878ee7f73d010d4fe19660682cba69]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/wsi/2008/1275/regulation/2) inserted (30.6.2009) by [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Regulations 2009 (S.I. 2009/1373)](https://www.legislation.gov.uk/wsi/2009/1373), [regs. 1](https://www.legislation.gov.uk/wsi/2009/1373/regulation/1), [3(a)](https://www.legislation.gov.uk/wsi/2009/1373/regulation/3/a)
 
 [^c-7569f9b66427eb2326a9c4b7acf905da]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/wsi/2008/1275/regulation/2) omitted (30.6.2009) by virtue of [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Regulations 2009 (S.I. 2009/1373)](https://www.legislation.gov.uk/wsi/2009/1373), [regs. 1](https://www.legislation.gov.uk/wsi/2009/1373/regulation/1), [3(b)](https://www.legislation.gov.uk/wsi/2009/1373/regulation/3/b)
@@ -505,7 +524,7 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^c19265751]: Marginal citation: [S.I. 2003/1079](https://www.legislation.gov.uk/uksi/2003/1079) (W.148).
 
-[^c-67a6fc39e05034beb062ecf40a9d476f]: Textual amendment: Reg. 3(8) substituted (14.8.2014) by [The Diseases of Swine Regulations 2014 (S.I. 2014/1894)](https://www.legislation.gov.uk/uksi/2014/1894), [regs. 1(1)(c)](https://www.legislation.gov.uk/uksi/2014/1894/regulation/1/1/c), [43(6)(a)](https://www.legislation.gov.uk/uksi/2014/1894/regulation/43/6/a) (with [reg. 4(1)](https://www.legislation.gov.uk/uksi/2014/1894/regulation/4/1))
+[^c-2f358ee29d73c7323cb31092c9b3bde8]: Textual amendment: [Reg. 3(8)](https://www.legislation.gov.uk/wsi/2008/1275/regulation/3/8) substituted (20.11.2026) by [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Order 2026 (W.S.I. 2026/134)](https://www.legislation.gov.uk/wsi/2026/134), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/134/article/1/2), [2(3)](https://www.legislation.gov.uk/wsi/2026/134/article/2/3)
 
 [^c-5c09e3ba5e6e733f7ee78b0482599649]: Textual amendment: Reg. 3(9) inserted (30.6.2009) by [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Regulations 2009 (S.I. 2009/1373)](https://www.legislation.gov.uk/uksi/2009/1373), [regs. 1](https://www.legislation.gov.uk/uksi/2009/1373/regulation/1), [4(b)](https://www.legislation.gov.uk/uksi/2009/1373/regulation/4/b)
 
@@ -566,6 +585,8 @@ A full regulatory impact assessment of the effect that this instrument will have
 [^c19265811]: Marginal citation: [S.I. 2003/399](https://www.legislation.gov.uk/uksi/2003/399) (W.56).
 
 [^c19265831]: Marginal citation: S.I 2003/1079 (W.148).
+
+[^c-c58bcfd8b66693c6593fa02c5982981b]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/wsi/2008/1275/schedule/2) substituted (20.11.2026) by [The Products of Animal Origin (Disease Control) (Wales) (Amendment) Order 2026 (W.S.I. 2026/134)](https://www.legislation.gov.uk/wsi/2026/134), [art. 1(2)](https://www.legislation.gov.uk/wsi/2026/134/article/1/2), [Sch.](https://www.legislation.gov.uk/wsi/2026/134/schedule)
 
 [^c19265841]: Marginal citation: OJ No L 226, 25.6.2004, p. 22.
 

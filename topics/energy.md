@@ -9,7 +9,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Energy Act 2008](../uk-parliament/acts/public/2008/32-energy-act-2008/README.md) — 39 regulations on this topic made under it
 - [Energy Act 2023](../uk-parliament/acts/public/2023/52-energy-act-2023/README.md) — 28 regulations on this topic made under it
 - [Energy Prices Act 2022](../uk-parliament/acts/public/2022/44-energy-prices-act-2022.md) — 28 regulations on this topic made under it
-- [Energy Act 2004](../uk-parliament/acts/public/2004/20-energy-act-2004/README.md) *(changes pending)* — 17 regulations on this topic made under it
 - [Energy Act 2016](../uk-parliament/acts/public/2016/20-energy-act-2016/README.md) — 14 regulations on this topic made under it
 - [Energy Act 2011](../uk-parliament/acts/public/2011/16-energy-act-2011/README.md) — 11 regulations on this topic made under it
 - [Fuel Poverty (Targets, Definition and Strategy) (Scotland) Act 2019](../scotland/acts/2019/10-fuel-poverty-targets-definition-and-strategy-scotland-act-2019.md) — 5 regulations on this topic made under it

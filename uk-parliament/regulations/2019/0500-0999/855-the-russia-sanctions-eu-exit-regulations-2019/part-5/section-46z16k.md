@@ -3,7 +3,7 @@ title: The Russia (Sanctions) (EU Exit) Regulations 2019, section 46Z16K
 act: The Russia (Sanctions) (EU Exit) Regulations 2019
 section: 46Z16K
 status: revised
-text_date: '2026-05-20'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2019/855/section/46Z16K
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Russia (Sanctions) (EU Exit) Regulations 2019, section 46Z16K
 
-> Text as at 2026-05-20.
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

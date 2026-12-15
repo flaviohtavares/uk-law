@@ -10,7 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Courts Reform (Scotland) Act 2014](../scotland/acts/2014/18-courts-reform-scotland-act-2014/README.md) *(changes pending)* — 94 regulations on this topic made under it
 - [Scottish Civil Justice Council and Criminal Legal Assistance Act 2013](../scotland/acts/2013/3-scottish-civil-justice-council-and-criminal-legal-assistance-act-2013.md) *(changes pending)* — 84 regulations on this topic made under it
 - [Execution of Diligence (Scotland) Act 1926](../uk-parliament/acts/public/geo5-16-17/16-execution-of-diligence-scotland-act-1926.md) *(changes pending)* — 26 regulations on this topic made under it
-- [Courts of Law Fees (Scotland) Act 1895](../uk-parliament/acts/public/vict-58-59/14-courts-of-law-fees-scotland-act-1895.md) — 18 regulations on this topic made under it
+- [Courts of Law Fees (Scotland) Act 1895](../uk-parliament/acts/public/vict-58-59/14-courts-of-law-fees-scotland-act-1895.md) — 17 regulations on this topic made under it
 - [Debtors (Scotland) Act 1987](../uk-parliament/acts/public/1987/18-debtors-scotland-act-1987/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Administration of Justice (Scotland) Act 1933](../uk-parliament/acts/public/geo5-23-24/41-administration-of-justice-scotland-act-1933.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Civil Litigation (Expenses and Group Proceedings) (Scotland) Act 2018](../scotland/acts/2018/10-civil-litigation-expenses-and-group-proceedings-scotland-act-2018.md) — 7 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-397 in force.
+396 in force.
 
 **2026**
 
@@ -256,13 +256,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 6) (Counter-Terrorism Act 2008) 2008](../scotland/regulations/2008/0000-0499/401-act-of-sederunt-rules-of-the-court-of-session-amendment-no-6-counter-terrorism-a.md) *(as originally made)*
 - [Act of Sederunt (Rules of the Court of Session Amendment) (Fees of Solicitors) 2008](../scotland/regulations/2008/0000-0499/39-act-of-sederunt-rules-of-the-court-of-session-amendment-fees-of-solicitors-2008.md) *(as originally made)*
 - [Act of Sederunt (Transfer of Judicial Review Applications from the Court of Session) 2008](../scotland/regulations/2008/0000-0499/357-act-of-sederunt-transfer-of-judicial-review-applications-from-the-court-of-sessi.md) *(as originally made)*
-- [The Court of Session etc. Fees Amendment Order 2008](../scotland/regulations/2008/0000-0499/236-the-court-of-session-etc-fees-amendment-order-2008/README.md) *(changes pending)*
 
 **2007**
 
 - [Act of Sederunt (Fees of Messengers-at-Arms) 2007](../scotland/regulations/2007/0500-0999/532-act-of-sederunt-fees-of-messengers-at-arms-2007.md) *(as originally made)*
 - [Act of Sederunt (Lands Valuation Appeal Court) 2007](../scotland/regulations/2007/0500-0999/539-act-of-sederunt-lands-valuation-appeal-court-2007.md) *(as originally made)*
-- [Act of Sederunt (Registration Appeal Court) 2007](../scotland/regulations/2007/0000-0499/113-act-of-sederunt-registration-appeal-court-2007.md) *(as originally made)*
+- [Act of Sederunt (Registration Appeal Court) 2007](../scotland/regulations/2007/0000-0499/113-act-of-sederunt-registration-appeal-court-2007.md) *(changes pending)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 10) (Miscellaneous) 2007](../scotland/regulations/2007/0500-0999/548-act-of-sederunt-rules-of-the-court-of-session-amendment-no-10-miscellaneous-2007.md) *(as originally made)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 2) (Fees of Solicitors) 2007](../scotland/regulations/2007/0000-0499/86-act-of-sederunt-rules-of-the-court-of-session-amendment-no-2-fees-of-solicitors.md) *(as originally made)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 3) (Fees of Shorthand Writers) 2007](../scotland/regulations/2007/0000-0499/234-act-of-sederunt-rules-of-the-court-of-session-amendment-no-3-fees-of-shorthand-w.md) *(as originally made)*

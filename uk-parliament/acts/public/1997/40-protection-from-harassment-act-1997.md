@@ -3,15 +3,15 @@ title: Protection from Harassment Act 1997
 id: ukpga/1997/40
 type: UnitedKingdomPublicGeneralAct
 category: primary
-status: revised-with-pending-changes
+status: revised
 made_date: '1997-03-21'
-text_date: '2023-02-07'
+text_date: '2026-12-07'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1997/40
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1997/40/pdfs/ukpga_19970040_en.pdf
 - http://www.legislation.gov.uk/ukpga/1997/40/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Protection from Harassment Act 1997
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2023-02-07. See https://www.legislation.gov.uk/changes/affected/ukpga/1997/40
+> Text as at 2026-12-07.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -312,6 +312,27 @@ In section 11 of the [^c950038]Limitation Act 1980 (special time limit for actio
 
 (5)[^c-4c1afdc47aed85a2a42f3d9fd74fe020] References to a person, in the context of the harassment of a person, are references to a person who is an individual.
 
+### 7A. Guidance about stalking[^c-d2460a8a922b4540c2da86668fe110ab]
+
+(1) The Secretary of State must issue guidance to such public authorities in England and Wales as the Secretary of State considers appropriate about—
+
+- (a) the effect of any of sections 2A, 2B, 4A, 4B and 7,
+- (b) the effect of any provision of the Stalking Protection Act 2019,
+- (c) the effect of any provision of Chapter 3A of Part 11 of the Sentencing Code (stalking protection orders), or
+- (d) other matters relating to stalking.
+
+(2) The Secretary of State may revise any guidance issued under this section.
+
+(3) Before issuing any guidance or revisions under this section the Secretary of State must consult such persons as the Secretary of State considers appropriate.
+
+This does not apply to revisions the Secretary of State considers are not substantial.
+
+(4) The Secretary of State must publish any guidance or revisions issued under this section.
+
+(5) A public authority to whom guidance is given under this section must have regard to it in the exercise of the authority’s public functions.
+
+(6) In this section, “**public authority**” means any person exercising public functions, other than a court or tribunal.
+
 ## Scotland
 
 *Extent: S*
@@ -566,6 +587,8 @@ This Act may be cited as the Protection from Harassment Act 1997.
 [^c950039]: Textual amendment: S. 7(3A) inserted (1.8.2001) by [2001 c. 16](https://www.legislation.gov.uk/ukpga/2001/16), [s. 44(1)(2)](https://www.legislation.gov.uk/ukpga/2001/16/section/44/1/2); [S.I. 2001/2223](https://www.legislation.gov.uk/uksi/2001/2223), [art. 3(b)](https://www.legislation.gov.uk/uksi/2001/2223/article/3/b)
 
 [^c-4c1afdc47aed85a2a42f3d9fd74fe020]: Textual amendment: S. 7(5) added (1.7.2005) by [Serious Organised Crime and Police Act 2005 (c. 15)](https://www.legislation.gov.uk/ukpga/2005/15), [ss. 125(7)(b)](https://www.legislation.gov.uk/ukpga/2005/15/section/125/7/b), [178(8)](https://www.legislation.gov.uk/ukpga/2005/15/section/178/8); [S.I. 2005/1521](https://www.legislation.gov.uk/uksi/2005/1521), [art. 3(1)(m)](https://www.legislation.gov.uk/uksi/2005/1521/article/3/1/m)
+
+[^c-d2460a8a922b4540c2da86668fe110ab]: Textual amendment: [S. 7A](https://www.legislation.gov.uk/ukpga/1997/40/section/7A) inserted (E.W.) (7.12.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 131](https://www.legislation.gov.uk/ukpga/2026/20/section/131), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 6(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/6/a)
 
 [^c-6bc3060f350fb47ba3f0e2c82f73dd6e]: Textual amendment: S. 8(1A) inserted (21.7.2011) by [Domestic Abuse (Scotland) Act 2011 (asp 13)](https://www.legislation.gov.uk/asp/2011/13), [ss. 1(1)](https://www.legislation.gov.uk/asp/2011/13/section/1/1), [5(2)](https://www.legislation.gov.uk/asp/2011/13/section/5/2)
 

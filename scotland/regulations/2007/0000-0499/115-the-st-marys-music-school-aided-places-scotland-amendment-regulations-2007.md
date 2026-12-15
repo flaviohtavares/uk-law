@@ -3,16 +3,16 @@ title: The St Mary’s Music School (Aided Places) (Scotland) Amendment Regulati
 id: ssi/2007/115
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-22'
-text_date: null
-extent: null
+text_date: '2007-02-22'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/115
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/115/pdfs/ssien_20070115_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/115/pdfs/ssi_20070115_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/115/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/115/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The St Mary’s Music School (Aided Places) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-02-22. See https://www.legislation.gov.uk/changes/affected/ssi/2007/115
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 115
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 73(f) and 74(l) of the Education (Scotland) Act 1980[^f00001] and of all other powers enabling them in that behalf, hereby make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-41e5abdc5e09260b45779ba8450d0fe0]
 
 These Regulations may be cited as the St Mary’s Music School (Aided Places) (Scotland) Amendment Regulations 2007 and shall come into force on 1st August 2007.
 
-## 2. Amendment of St Mary’s Music School (Aided Places) (Scotland) Regulations 2001
+## 2. Amendment of St Mary’s Music School (Aided Places) (Scotland) Regulations 2001[^c-c9c17eb4823c8b88060813821ddae05b]
 
 Schedule 1 to the St Mary’s Music School (Aided Places) (Scotland) Regulations 2001[^f00002] is amended as follows:–
 
@@ -116,5 +122,9 @@ The details of the amendments are as follows:–
 ## Annotations
 
 [^f00001]: Footnote: [1980 c. 44](https://www.legislation.gov.uk/ukpga/1980/44); section 73(f) was amended by the Teaching and Higher Education Act [1998 (c. 30)](https://www.legislation.gov.uk/ukpga/1998/30), section 29; section 74(1) was amended by the Self-Governing Schools etc. (Scotland) Act [1989 (c. 39)](https://www.legislation.gov.uk/ukpga/1989/39), section 82 and Schedule 10, paragraph 8(17). Section 135(1) contains a definition of “prescribed” relevant to the exercise of the statutory powers under which these Regulations are made. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-41e5abdc5e09260b45779ba8450d0fe0]: Commencement: Reg. 1 in force at 1.8.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/115/regulation/1)
+
+[^c-c9c17eb4823c8b88060813821ddae05b]: Commencement: Reg. 2 in force at 1.8.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/115/regulation/1)
 
 [^f00002]: Footnote: [S.S.I. 2001/223](https://www.legislation.gov.uk/ssi/2001/223), as amended by [S.S.I. 2002/248](https://www.legislation.gov.uk/ssi/2002/248), S.S.I [2003/280](https://www.legislation.gov.uk/ssi/2003/280), S.S.I [2004/238](https://www.legislation.gov.uk/ssi/2004/238), [S.S.I. 2005/269](https://www.legislation.gov.uk/ssi/2005/269) and [S.S.I. 2006/318](https://www.legislation.gov.uk/ssi/2006/318).

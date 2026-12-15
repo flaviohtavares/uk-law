@@ -3,7 +3,7 @@ title: The Immigration (Isle of Man) Order 2008, SCHEDULE 2
 act: The Immigration (Isle of Man) Order 2008
 section: schedule-2
 status: revised-with-pending-changes
-text_date: '2008-03-13'
+text_date: '2019-03-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/680/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Immigration (Isle of Man) Order 2008, SCHEDULE 2
 
-> **Warning: changes not yet applied to this text (308).** Text as at 2008-03-13. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
+> **Warning: changes not yet applied to this text (77).** Text as at 2019-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -6,16 +6,17 @@ Laws in force under the legislation.gov.uk subject heading **COUNCIL TAX**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Local Government Finance Act 1992](../uk-parliament/acts/public/1992/14-local-government-finance-act-1992/README.md) *(changes pending)* — 375 regulations on this topic made under it
+- [Local Government Finance Act 1992](../uk-parliament/acts/public/1992/14-local-government-finance-act-1992/README.md) *(changes pending)* — 376 regulations on this topic made under it
 - [Local Government in Scotland Act 2003](../scotland/acts/2003/1-local-government-in-scotland-act-2003.md) — 6 regulations on this topic made under it
 - [Local Government Finance (Wales) Act 2024](../wales/acts/2024/6-local-government-finance-wales-act-2024.md) — 4 regulations on this topic made under it
 
 ## Regulations
 
-418 in force.
+419 in force.
 
 **2026**
 
+- [The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/371-the-council-tax-administration-and-enforcement-scotland-amendment-regulations-20.md) *(as originally made)*
 - [The Council Tax (Chargeable Dwellings and Liability for Owners) (Amendment) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/88-the-council-tax-chargeable-dwellings-and-liability-for-owners-amendment-wales-re.md) *(as originally made)*
 - [The Council Tax (Discounts, Disregards and Exemptions) (Wales) (Amendment) Regulations 2026](../wales/regulations/2026/0000-0499/118-the-council-tax-discounts-disregards-and-exemptions-wales-amendment-regulations.md) *(as originally made)*
 - [The Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/8-the-council-tax-discounts-disregards-and-exemptions-wales-regulations-2026.md) *(changes pending)*

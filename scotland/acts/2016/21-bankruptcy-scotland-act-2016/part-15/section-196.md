@@ -3,7 +3,7 @@ title: Bankruptcy (Scotland) Act 2016, section 196
 act: Bankruptcy (Scotland) Act 2016
 section: '196'
 status: revised-with-pending-changes
-text_date: '2025-06-25'
+text_date: '2026-11-27'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2016/21/section/196
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Bankruptcy (Scotland) Act 2016, section 196
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2025-06-25. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
+> **Warning: changes not yet applied to this text (22).** Text as at 2026-11-27. See https://www.legislation.gov.uk/changes/affected/asp/2016/21
 >
 > Extent: Scotland.
 

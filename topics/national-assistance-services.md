@@ -73,10 +73,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendments) (Wales) Regulations 2007](../wales/regulations/2007/1000-1499/1041-the-national-assistance-assessment-of-resources-and-sums-for-personal-requiremen.md) *(as originally made)*
+- [The National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendments) (Wales) Regulations 2007](../wales/regulations/2007/1000-1499/1041-the-national-assistance-assessment-of-resources-and-sums-for-personal-requiremen.md) *(changes pending)*
 - [The National Assistance (Assessment of Resources) Amendment (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/102-the-national-assistance-assessment-of-resources-amendment-scotland-regulations-2.md) *(as originally made)*
 - [The National Assistance (Sums for Personal Requirements and Assessment of Resources) Amendment (England) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/725-the-national-assistance-sums-for-personal-requirements-and-assessment-of-resourc.md) *(as originally made)*
-- [The National Assistance (Sums for Personal Requirements) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/103-the-national-assistance-sums-for-personal-requirements-scotland-regulations-2007.md) *(as originally made)*
+- [The National Assistance (Sums for Personal Requirements) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/103-the-national-assistance-sums-for-personal-requirements-scotland-regulations-2007.md) *(changes pending)*
 
 **2006**
 

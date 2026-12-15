@@ -3,16 +3,16 @@ title: The Community Order (Review by Specified Courts) Order 2007
 id: uksi/2007/2162
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-21'
-text_date: '2007-07-22'
+text_date: '2020-12-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/2162
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/2162/pdfs/uksiem_20072162_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2162/pdfs/uksi_20072162_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/2162/data.pdf
-pending_changes: 8
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Community Order (Review by Specified Courts) Order 2007
 
-> **Warning: changes not yet applied to this text (8).** Text as at 2007-07-22. See https://www.legislation.gov.uk/changes/affected/uksi/2007/2162
+> Text as at 2020-12-01.
 >
 > Extent: England, Wales.
 
@@ -48,7 +48,7 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 
 (1) This Order may be cited as the Community Order (Review by Specified Courts) Order 2007 and shall come into force on the day after the day on which it is made.
 
-(2) In this Order “the 2003 Act” means the Criminal Justice Act 2003.
+(2)[^c-d31bae48366ef7f5101ffaf2ea8f933a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 2. Power to provide for court review[^c-a6053b1b25564b5d4799dd4a938f4001]
 
@@ -83,7 +83,7 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 - (c) require the offender to attend each review hearing; and
 - (d) provide for the responsible officer to make to the court responsible for the order, before each review, a report on the offender’s progress in complying with the requirements of the order.
 
-(2) Where a community order imposes a drug rehabilitation requirement under section 177(1) (i) of the 2003 Act, provision for review of that requirement shall be made in accordance with section 210 of the 2003 Act.
+(2) Where a community order imposes a drug rehabilitation requirement , within the meaning given by paragraph 19(1) of Schedule 9 to the Sentencing Code,[^c-2ca7159f8df5efa3df6ecb7709dbb747] provision for review of that requirement shall be made in accordance with paragraph 21 of that Schedule[^c-ba514dee3db9446d5fddc8edda25bec3].
 
 (3) In this article references to the court responsible for the order are references to the court specified in the community order as responsible for reviewing the order.
 
@@ -96,19 +96,16 @@ In accordance with section 330(5) of that Act, a draft of this instrument was la
 - (a) may not amend the order so as to impose a requirement of a different kind unless the offender expresses his willingness to comply with that requirement;
 - (b) may not amend the order so as to make a requirement more onerous unless the offender expresses his willingness to comply with the requirement as amended;
 - (c) may not amend a mental health treatment requirement or an alcohol treatment requirement unless the offender expresses his willingness to comply with the requirement as amended;
-- (d) may, subject to sub-paragraph (b), extend the duration of a particular requirement (subject to any limit imposed by Chapter 4 of Part 12 of the 2003 Act) but may not extend the date specified under section 177(5) of the 2003 Act by which all the requirements in the order must have been complied with; and
+- (d) may, subject to sub-paragraph (b), extend the duration of a particular requirement (subject to any limit imposed by Schedule 9 to the Sentencing Code[^c-db659037728013371fe3393bd72f41a0]) but may not extend the date specified under section 209(1) of the Sentencing Code[^c-b1c7714b9858d0e31bb6067fa1cedf0d] by which all the requirements in the order must have been complied with; and
 - (e) except with the consent of the offender, may not amend the order while an appeal against that order is pending.
 
-(3) For the purposes of paragraph (2)(a)—
-
-- (a) a requirement falling within any paragraph of section 177(1) of the 2003 Act is of the same kind as any other requirement falling within that paragraph; and
-- (b) an electronic monitoring requirement is a requirement of the same kind as any requirement falling within section 177(1) to which it relates.
+(3)[^c-ebd2ac867ebfebd6095639eb5fd2b2f6] For the purposes of paragraph (2)(a) a requirement falling within any Part of Schedule 9 to the Sentencing Code is of the same kind as any other requirement falling within that Schedule.
 
 (4) If before a review hearing is held at any review the court, after considering any responsible officer’s report prepared pursuant to article 3(1), is of the opinion that the offender’s progress in complying with the requirements of the order is satisfactory, it may order that no review hearing is to be held at that review; and if before a review hearing is held at any review, or at a review hearing, the court, after considering any such report, is of that opinion, it may amend the community order so as to provide for each subsequent review to be held without a hearing.
 
 (5) If at a review held without a hearing the court, after considering any responsible officer’s report prepared pursuant to article 3(1), is of the opinion that the offender’s progress under the order is no longer satisfactory, the court may require the offender to attend a hearing of the court at a specified time and place.
 
-(6) If at a review hearing the court is of the opinion that the offender has without reasonable excuse failed to comply with any of the requirements of the order, the court may adjourn the hearing for the purpose of dealing with the case under paragraph 9 or 10 of Schedule 8 to the 2003 Act.
+(6) If at a review hearing the court is of the opinion that the offender has without reasonable excuse failed to comply with any of the requirements of the order, the court may adjourn the hearing for the purpose of dealing with the case under paragraph 10 or 11 of Schedule 10 to the Sentencing Code[^c-346ef5f97591cc47d81f7051c72b165f].
 
 (7) At a review hearing the court may amend the community order so as to vary the intervals specified under article 3(1)(a).
 
@@ -145,11 +142,25 @@ This Order provides for the courts listed in Article 2(2) to make provision for 
 
 [^c-984e1d3cdf7d23a100d8a86785d9523b]: Commencement: Art. 1 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
 
+[^c-d31bae48366ef7f5101ffaf2ea8f933a]: Textual amendment: Art. 1(2) omitted (1.12.2020) by virtue of [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 362](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/362) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
 [^c-a6053b1b25564b5d4799dd4a938f4001]: Commencement: Art. 2 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
 
 [^c-bcd3c3ba2226fbd70309baafc8821720]: Commencement: Art. 3 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
 
+[^c-2ca7159f8df5efa3df6ecb7709dbb747]: Textual amendment: Words in [art. 3(2)](https://www.legislation.gov.uk/uksi/2007/2162/article/3/2) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 363(a)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/363/a) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
+[^c-ba514dee3db9446d5fddc8edda25bec3]: Textual amendment: Words in [art. 3(2)](https://www.legislation.gov.uk/uksi/2007/2162/article/3/2) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 363(b)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/363/b) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
 [^c-d9bbb3109dcaa92929bcdd4ee910801b]: Commencement: Art. 4 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
+
+[^c-db659037728013371fe3393bd72f41a0]: Textual amendment: Words in [art. 4(2)(d)](https://www.legislation.gov.uk/uksi/2007/2162/article/4/2/d) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 364(2)(a)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/364/2/a) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
+[^c-b1c7714b9858d0e31bb6067fa1cedf0d]: Textual amendment: Words in [art. 4(2)(d)](https://www.legislation.gov.uk/uksi/2007/2162/article/4/2/d) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 364(2)(b)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/364/2/b) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
+[^c-ebd2ac867ebfebd6095639eb5fd2b2f6]: Textual amendment: [Art. 4(3)](https://www.legislation.gov.uk/uksi/2007/2162/article/4/3) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 364(3)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/364/3) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
+
+[^c-346ef5f97591cc47d81f7051c72b165f]: Textual amendment: Words in [art. 4(6)](https://www.legislation.gov.uk/uksi/2007/2162/article/4/6) substituted (1.12.2020) by [Sentencing Act 2020 (c. 17)](https://www.legislation.gov.uk/ukpga/2020/17), [s. 416(1)](https://www.legislation.gov.uk/ukpga/2020/17/section/416/1), [Sch. 24 para. 364(4)](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/364/4) (with [Sch. 24 para. 447](https://www.legislation.gov.uk/ukpga/2020/17/schedule/24/paragraph/447), [Sch. 27](https://www.legislation.gov.uk/ukpga/2020/17/schedule/27)); [S.I. 2020/1236](https://www.legislation.gov.uk/uksi/2020/1236), [reg. 2](https://www.legislation.gov.uk/uksi/2020/1236/regulation/2)
 
 [^c-b41d165cd27300963b17e75986fe5de6]: Commencement: Art. 5 in force at 22.7.2007, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2007/2162/article/1/1)
 

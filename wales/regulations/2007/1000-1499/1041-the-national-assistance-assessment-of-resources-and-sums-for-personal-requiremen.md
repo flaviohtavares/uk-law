@@ -3,14 +3,14 @@ title: The National Assistance (Assessment of Resources and Sums for Personal Re
 id: wsi/2007/1041
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-27'
-text_date: null
-extent: null
+text_date: '2007-04-09'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/1041
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/1041/pdfs/wsi_20071041_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/1041/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/1041/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendments) (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-09. See https://www.legislation.gov.uk/changes/affected/wsi/2007/1041
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 1041 (W.101)
 
@@ -37,7 +41,7 @@ Coming into force
 
 The National Assembly for Wales, in exercise of the powers conferred upon the Secretary of State by sections 22(4) and (5) of the National Assistance Act 1948[^f00001] and now vested in the National Assembly for Wales [^f00002] hereby makes the following regulations.
 
-## 1. Citation, commencement, interpretation and application
+## 1. Citation, commencement, interpretation and application[^c-fdcfe6ed630ec2325e9f41ff538025ca]
 
 (1) The name of these Regulations is The National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendment) (Wales) Regulations 2007.
 
@@ -47,26 +51,26 @@ The National Assembly for Wales, in exercise of the powers conferred upon the Se
 
 (4) These Regulations apply in relation to Wales.
 
-## 2. Sums needed for personal requirements
+## 2. Sums needed for personal requirements[^c-92893e2b8aedde7eead2a14c5475d48c]
 
 The sum which a local authority assumes a person to need for his or her personal requirements under section 22(4) of the National Assistance Act 1948[^f00004] is £20.88 per week.
 
-## 3. Revocation
+## 3. Revocation[^c-60bed09a7457c1d70a810a5b74217309]
 
 Regulations 2 and 3 of the National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendment) (Wales) Regulations 2006[^f00005] are hereby revoked.
 
-## 4. Amendment of Regulation 20A of the Principal Regulations
+## 4. Amendment of Regulation 20A of the Principal Regulations[^c-d598452f57d7b3022e89922a56135eea]
 
 In paragraph (2) of regulation 20A of the Principal Regulations (Capital limit — Wales) replace the figure “£21,500” with the figure “£22,000”.
 
-## 5. Amendment of regulation 28A of the Principal Regulations
+## 5. Amendment of regulation 28A of the Principal Regulations[^c-dfcb42056c52f5c5c111a31ced5056af]
 
 In paragraph (2) of regulation 28A of the Principal Regulations (Calculation of tariff income from capital — Wales) —
 
 - (a) replace the figure “£16,000” with the figure “£17,250” in both places where it appears; and
 - (b) replace the figure “£21,500” with the figure “£22,000”.
 
-## 6. Amendment of Schedule 3 to the Principal Regulations
+## 6. Amendment of Schedule 3 to the Principal Regulations[^c-3deb43d2dd1bf7b8cdb90d5c4695644b]
 
 (1) For paragraph 28A of Schedule 3 to the Principal Regulations substitute the following —
 
@@ -105,10 +109,22 @@ The amendments provide for an increase in the capital limits, an increase in the
 
 [^f00002]: Footnote: The functions of the Secretary of State under sections 22(4) and (5) of the National Assistance Act 1948 were transferred to the National Assembly for Wales by the National Assembly for Wales (Transfer of Functions) Order 1999 (S.I. [1999/672](https://www.legislation.gov.uk/uksi/1999/672)).
 
+[^c-fdcfe6ed630ec2325e9f41ff538025ca]: Commencement: Reg. 1 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
+
 [^f00003]: Footnote: S.I. [1992/2977](https://www.legislation.gov.uk/uksi/1992/2977) as amended by a series of subsequent instruments.
+
+[^c-92893e2b8aedde7eead2a14c5475d48c]: Commencement: Reg. 2 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
 
 [^f00004]: Footnote: [1948 c. 29](https://www.legislation.gov.uk/ukpga/1948/29).
 
+[^c-60bed09a7457c1d70a810a5b74217309]: Commencement: Reg. 3 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
+
 [^f00005]: Footnote: S.I. [2006/1051](https://www.legislation.gov.uk/uksi/2006/1051)
+
+[^c-d598452f57d7b3022e89922a56135eea]: Commencement: Reg. 4 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
+
+[^c-dfcb42056c52f5c5c111a31ced5056af]: Commencement: Reg. 5 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
+
+[^c-3deb43d2dd1bf7b8cdb90d5c4695644b]: Commencement: Reg. 6 in force at 9.4.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/1041/regulation/1/2)
 
 [^f00006]: Footnote: [1998 c. 38](https://www.legislation.gov.uk/ukpga/1998/38).

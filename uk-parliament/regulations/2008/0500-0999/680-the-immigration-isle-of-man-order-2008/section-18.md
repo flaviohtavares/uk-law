@@ -3,7 +3,7 @@ title: The Immigration (Isle of Man) Order 2008, section 18
 act: The Immigration (Isle of Man) Order 2008
 section: '18'
 status: revised-with-pending-changes
-text_date: '2008-03-13'
+text_date: '2019-03-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/680/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Immigration (Isle of Man) Order 2008, section 18
 
-> **Warning: changes not yet applied to this text (308).** Text as at 2008-03-13. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
+> **Warning: changes not yet applied to this text (77).** Text as at 2019-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -36,7 +36,7 @@ summary: ''
 - (j) section 18 (control of entry);
 - (k) section 19 (procedure for marriage);
 - (l) section 20 (procedure for marriage: supplemental);
-- (m) section 25 (application for permission);
+- (m)[^c-4e3446e23e1b9a976a8dc9368c27a831] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (n) subsection (6) of section 26 (unification of appeal system);
 - (o) subsection (7) of section 26 (unification of appeal system) in so far as is necessary for the purposes of the next subparagraph;
 - (p) the following paragraphs of Schedule 2 (consequential amendments)—
@@ -56,10 +56,8 @@ summary: ''
 - (bb) Schedule 4 (repeals), in so far as it relates to provisions of the 1971 Act which extend to the Isle of Man;
 - (cc) section 50 (short title).
 
-**19.**[^c-4bb8b6082865cddc24847bc08f6a8885] For ease of reference, the provisions of the 2004 Act as modified and extended to the Isle of Man (except for provisions which amend or repeal other enactments) are set out in Part 6 of Schedule 10.
-
 ## Annotations
 
 [^c-00b2bc144af38d7b893d79f113361b23]: Commencement: Art. 18 in force at 13.3.2008 for specified purposes and at 1.5.2008 in so far as not already in force, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/680/article/1/2)
 
-[^c-4bb8b6082865cddc24847bc08f6a8885]: Commencement: Art. 19 in force at 13.3.2008 for specified purposes and at 1.5.2008 in so far as not already in force, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/680/article/1/2)
+[^c-4e3446e23e1b9a976a8dc9368c27a831]: Textual amendment: [Art. 18(2)(m)](https://www.legislation.gov.uk/uksi/2008/680/article/18/2/m) revoked (9.5.2011) by [The Asylum and Immigration (Treatment of Claimants, etc) Act 2004 (Remedial) Order 2011 (S.I. 2011/1158)](https://www.legislation.gov.uk/uksi/2011/1158), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2011/1158/article/1/1), [8(2)](https://www.legislation.gov.uk/uksi/2011/1158/article/8/2)

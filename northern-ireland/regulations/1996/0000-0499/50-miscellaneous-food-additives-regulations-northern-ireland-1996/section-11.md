@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 11. Transitional provisions and exemptions[^c-01de9443cefde1f5bcb502a1c4d33426]
+## 11. Transitional provisions and exemptions
 
 *Extent: N.I.*
 
@@ -40,7 +40,3 @@ summary: ''
 - (b) is suitably labelled to give the nature of the food additive or, as the case may be, the food.
 
 (4) For the purposes of paragraphs (2) and (3), “free circulation” shall be construed in accordance with Article 9.2 of the Treaty establishing the European Community.
-
-## Annotations
-
-[^c-01de9443cefde1f5bcb502a1c4d33426]: Commencement: Reg. 11 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

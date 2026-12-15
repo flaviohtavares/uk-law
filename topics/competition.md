@@ -6,18 +6,19 @@ Laws in force under the legislation.gov.uk subject heading **COMPETITION**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 73 regulations on this topic made under it
+- [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 74 regulations on this topic made under it
 - [Competition Act 1998](../uk-parliament/acts/public/1998/41-competition-act-1998/README.md) *(changes pending)* — 53 regulations on this topic made under it
 - [Competition Act 1980](../uk-parliament/acts/public/1980/21-competition-act-1980.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 5 regulations on this topic made under it
 
 ## Regulations
 
-167 in force.
+168 in force.
 
 **2026**
 
 - [The Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026](../uk-parliament/regulations/2026/0000-0499/369-the-competition-act-1998-technology-transfer-agreements-block-exemption-order-20.md) *(as originally made)*
+- [The Enterprise Act 2002 (Amendment of Section 58 Considerations) Order 2026](../uk-parliament/regulations/2026/1000-1499/1328-the-enterprise-act-2002-amendment-of-section-58-considerations-order-2026.md) *(as originally made)*
 - [The Enterprise Act 2002 (Bodies Designated to make Super-complaints) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/257-the-enterprise-act-2002-bodies-designated-to-make-super-complaints-amendment-ord.md) *(as originally made)*
 - [The Enterprise Act 2002 (Part 9 Restrictions on Disclosure of Information) (Specification) Order 2026](../uk-parliament/regulations/2026/0500-0999/670-the-enterprise-act-2002-part-9-restrictions-on-disclosure-of-information-specifi.md) *(as originally made)*
 - [The Enterprise Act 2002 (Specification of Additional Section 58 Consideration) Order 2026](../uk-parliament/regulations/2026/1000-1499/1075-the-enterprise-act-2002-specification-of-additional-section-58-consideration-ord.md) *(as originally made)*

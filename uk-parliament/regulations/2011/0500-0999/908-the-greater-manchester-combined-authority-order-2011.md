@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2011-03-22'
-text_date: '2026-07-22'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2011/908
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Greater Manchester Combined Authority Order 2011
 
-> Text as at 2026-07-22.
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales.
 
@@ -303,7 +303,7 @@ from among its members and the appointments are to be the first business transac
 
 (2)[^c-a5a067a4a77522099c4475c8b4e71f05] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2A)[^c-4148c4759cb54dfcaf81c1b0fd93abfa] Questions relating to functions exercised pursuant to sections 335, 336, 337, and 341 of the Greater London Authority Act 1999 as applied by the Greater Manchester Combined Authority (Functions and Amendment) Order 2016 require a unanimous vote in favour by all members, or substitute members acting in place of those members, appointed by the constituent councils to be carried.
+(2A)[^c-dbd0e29c80ea0fb15637aec94a7dec87] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (2B)[^c-cea69aed72ecaa1de12995895c3feb58] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -577,7 +577,7 @@ A full regulatory impact assessment has not been prepared as this instrument wil
 
 [^c-a5a067a4a77522099c4475c8b4e71f05]: Textual amendment: [Sch. 1 para. 3(2)](https://www.legislation.gov.uk/uksi/2011/908/schedule/1/paragraph/3/2) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [9(4)(a)](https://www.legislation.gov.uk/uksi/2026/519/regulation/9/4/a)
 
-[^c-4148c4759cb54dfcaf81c1b0fd93abfa]: Textual amendment: [Sch. 1 para. 3(2A)](https://www.legislation.gov.uk/uksi/2011/908/schedule/1/paragraph/3/2A)[(2B)](https://www.legislation.gov.uk/uksi/2011/908/schedule/1/paragraph/3/2B) inserted (8.5.2017) by [The Greater Manchester Combined Authority (Functions and Amendment) Order 2016 (S.I. 2016/1267)](https://www.legislation.gov.uk/uksi/2016/1267), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2016/1267/article/1/3), [17(4)(d)(ii)](https://www.legislation.gov.uk/uksi/2016/1267/article/17/4/d/ii)
+[^c-dbd0e29c80ea0fb15637aec94a7dec87]: Textual amendment: [Sch. 1 para. 3(2A)](https://www.legislation.gov.uk/uksi/2011/908/schedule/1/paragraph/3/2A) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [5](https://www.legislation.gov.uk/uksi/2026/1164/regulation/5)
 
 [^c-cea69aed72ecaa1de12995895c3feb58]: Textual amendment: [Sch. 1 para. 3(2B)-(2D)](https://www.legislation.gov.uk/uksi/2011/908/schedule/1/paragraph/3/2B) omitted (4.6.2026) by virtue of [The English Devolution and Community Empowerment Act 2026 (Consequential Amendments and Revocations) (England) Regulations 2026 (S.I. 2026/519)](https://www.legislation.gov.uk/uksi/2026/519), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/519/regulation/1/2), [9(4)(b)](https://www.legislation.gov.uk/uksi/2026/519/regulation/9/4/b)
 

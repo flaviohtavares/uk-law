@@ -3,7 +3,7 @@ title: Transport Act 1985, section 137
 act: Transport Act 1985
 section: '137'
 status: revised-with-pending-changes
-text_date: '2026-06-30'
+text_date: '2026-11-26'
 extent: E+W | S
 source_url: https://www.legislation.gov.uk/ukpga/1985/67/section/137
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Transport Act 1985, section 137
 
-> **Warning: changes not yet applied to this text (54).** Text as at 2026-06-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
+> **Warning: changes not yet applied to this text (54).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
 >
 > Extent: England, Wales; Scotland (the versions of this text differ in extent).
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c19462191] In this Act, unless the context otherwise requires—
+(1)[^c19462191][^c-f3e9b283c6d4ea659f09b700caa050dc] In this Act, unless the context otherwise requires—
 
 - “**the 1962 Act**” means the [^c10883561]Transport Act 1962;
 - “**the 1972 Act**” means the [^c10883571]Local Government Act 1972;
@@ -62,7 +62,7 @@ summary: ''
 
 and the expressions listed in subsection (2) below have the same meaning as in the 1981 Act.
 
-(2) Those expressions are—
+(2)[^c-f3e9b283c6d4ea659f09b700caa050dc] Those expressions are—
 
 - “company”;
 - “contravention”;
@@ -184,6 +184,8 @@ and the expressions listed in subsection (2) below have the same meaning as in t
 
 [^c19462191]: Modification: S. 137(1) extended (11.1.2006) by [The Cambridgeshire Guided Busway Order 2005 (S.I. 2005/3523)](https://www.legislation.gov.uk/uksi/2005/3523), [art. 36](https://www.legislation.gov.uk/uksi/2005/3523/article/36) (with [art. 52](https://www.legislation.gov.uk/uksi/2005/3523/article/52))
 
+[^c-f3e9b283c6d4ea659f09b700caa050dc]: Modification: S. 137(1)(2) modified (E.W) (26.11.2026) by [The Cambourne to Cambridge Order 2026 (S.I. 2026/1227)](https://www.legislation.gov.uk/uksi/2026/1227), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1227/article/1), [50(4)](https://www.legislation.gov.uk/uksi/2026/1227/article/50/4) (with [arts. 54](https://www.legislation.gov.uk/uksi/2026/1227/article/54), [60](https://www.legislation.gov.uk/uksi/2026/1227/article/60), [Sch. 12](https://www.legislation.gov.uk/uksi/2026/1227/schedule/12))
+
 [^c10883561]: Marginal citation: [1962 c. 46](https://www.legislation.gov.uk/ukpga/1962/46).
 
 [^c10883571]: Marginal citation: [1972 c. 70](https://www.legislation.gov.uk/ukpga/1972/70).
@@ -222,7 +224,7 @@ and the expressions listed in subsection (2) below have the same meaning as in t
 
 [^c-05c09f31c13fd3881e71bd35ac0f5aba]: Textual amendment: [S. 137(5B)](https://www.legislation.gov.uk/ukpga/1985/67/section/137/5B) inserted (E.W.) (26.12.2023) by [Levelling-up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(2)(c)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/2/c), [Sch. 4 para. 83](https://www.legislation.gov.uk/ukpga/2023/55/schedule/4/paragraph/83) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247))
 
-[^c-aa4b6f5325b2224b11f38aa3a592c089]: Modification: [S. 137(7)](https://www.legislation.gov.uk/ukpga/1985/67/section/137/7) applied by 2010 c. 15, s. 181D(3) (as inserted (26.6.2018) by [Bus Services Act 2017 (c. 21)](https://www.legislation.gov.uk/ukpga/2017/21), [ss. 17(1)](https://www.legislation.gov.uk/ukpga/2017/21/section/17/1), [26(2)](https://www.legislation.gov.uk/ukpga/2017/21/section/26/2); [S.I. 2018/758](https://www.legislation.gov.uk/uksi/2018/758), [reg. 2](https://www.legislation.gov.uk/uksi/2018/758/regulation/2))
+[^c-aa4b6f5325b2224b11f38aa3a592c089]: Modification: S. 137(7) applied by [2010 c. 15](https://www.legislation.gov.uk/ukpga/2010/15), [s. 181D(3)](https://www.legislation.gov.uk/ukpga/2010/15/section/181D/3) (as inserted (26.6.2018) by [Bus Services Act 2017 (c. 21)](https://www.legislation.gov.uk/ukpga/2017/21), [ss. 17(1)](https://www.legislation.gov.uk/ukpga/2017/21/section/17/1), [26(2)](https://www.legislation.gov.uk/ukpga/2017/21/section/26/2); [S.I. 2018/758](https://www.legislation.gov.uk/uksi/2018/758), [reg. 2](https://www.legislation.gov.uk/uksi/2018/758/regulation/2))
 
 [^c19486851]: Textual amendment: Words in s. 137(7) substituted (E.W.) (17.10.2007 for specified purposes, 1.4.2008 in so far as not already in force) by [Concessionary Bus Travel Act 2007 (c. 13)](https://www.legislation.gov.uk/ukpga/2007/13), [s. 15(1)](https://www.legislation.gov.uk/ukpga/2007/13/section/15/1), [Sch. 2 para. 6](https://www.legislation.gov.uk/ukpga/2007/13/schedule/2/paragraph/6); [S.I. 2007/2799](https://www.legislation.gov.uk/uksi/2007/2799), [arts. 2](https://www.legislation.gov.uk/uksi/2007/2799/article/2), [3](https://www.legislation.gov.uk/uksi/2007/2799/article/3) (with [art. 4](https://www.legislation.gov.uk/uksi/2007/2799/article/4))
 

@@ -12,7 +12,7 @@ summary: ''
 
 # Traffic Management Act 2004, section 2
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/2004/18
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-10-31. See https://www.legislation.gov.uk/changes/affected/ukpga/2004/18
 >
 > Extent: England, Wales.
 

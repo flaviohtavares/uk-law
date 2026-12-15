@@ -3,7 +3,7 @@ title: The Immigration (Isle of Man) Order 2008, section 10
 act: The Immigration (Isle of Man) Order 2008
 section: '10'
 status: revised-with-pending-changes
-text_date: '2008-03-13'
+text_date: '2019-03-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/680/section/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Immigration (Isle of Man) Order 2008, section 10
 
-> **Warning: changes not yet applied to this text (308).** Text as at 2008-03-13. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
+> **Warning: changes not yet applied to this text (77).** Text as at 2019-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -39,10 +39,6 @@ summary: ''
 - (g) section 11 (expenses and receipts); and
 - (h) section 12 (short title and interpretation).
 
-**11.**[^c-6e43f68ae07b5212f69c7c16f6269086] For ease of reference, the provisions of the 1988 Act as modified and extended to the Isle of Man (except for provisions which amend or repeal other enactments) are set out in Part 2 of Schedule 10.
-
 ## Annotations
 
 [^c-1285f86273ea368680d27bd70f4f475b]: Commencement: Art. 10 in force at 13.3.2008 for specified purposes and at 1.5.2008 in so far as not already in force, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/680/article/1/2)
-
-[^c-6e43f68ae07b5212f69c7c16f6269086]: Commencement: Art. 11 in force at 13.3.2008 for specified purposes and at 1.5.2008 in so far as not already in force, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2008/680/article/1/2)

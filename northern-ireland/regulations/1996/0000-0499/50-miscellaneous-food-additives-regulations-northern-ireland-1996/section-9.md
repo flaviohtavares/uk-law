@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 9. Application of various provisions of the Order[^c-bc2dd26ac240a9d95b444cb5642bb06f]
+## 9. Application of various provisions of the Order
 
 *Extent: N.I.*
 
@@ -31,7 +31,3 @@ The following provisions of the Order shall apply for the purposes of these Regu
 - (e) Article 21 (defence of publication in the course of business);
 - (f) Article 30(8) (which relates to documentary evidence);
 - (g) Article 34 (obstruction, etc., of officers).
-
-## Annotations
-
-[^c-bc2dd26ac240a9d95b444cb5642bb06f]: Commencement: Reg. 9 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

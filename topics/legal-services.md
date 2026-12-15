@@ -9,14 +9,16 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Legal Services Act 2007](../uk-parliament/acts/public/2007/29-legal-services-act-2007/README.md) *(changes pending)* — 57 regulations on this topic made under it
 - [Courts and Legal Services Act 1990](../uk-parliament/acts/public/1990/41-courts-and-legal-services-act-1990/README.md) *(changes pending)* — 40 regulations on this topic made under it
 - [Civil Liability Act 2018](../uk-parliament/acts/public/2018/29-civil-liability-act-2018.md) — 3 regulations on this topic made under it
+- [Regulation of Legal Services (Scotland) Act 2025](../scotland/acts/2025/8-regulation-of-legal-services-scotland-act-2025/README.md) *(changes pending)* — 3 regulations on this topic made under it
 
 ## Regulations
 
-132 in force.
+133 in force.
 
 **2026**
 
 - [The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 1) Regulations 2026](../scotland/regulations/2026/0000-0499/96-the-regulation-of-legal-services-scotland-act-2025-commencement-no-1-regulations.md) *(as originally made)*
+- [The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/372-the-regulation-of-legal-services-scotland-act-2025-commencement-no-2-and-transit.md) *(as originally made)*
 - [The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026](../scotland/regulations/2026/0000-0499/357-the-regulation-of-legal-services-scotland-act-2025-commencement-no-2-and-transit.md) *(as originally made)*
 
 **2025**

@@ -16,14 +16,10 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 6. Condemnation of food[^c-ce7b69d78730ba22b8a42d0d8d796ffd]
+## 6. Condemnation of food
 
 *Extent: N.I.*
 
 **Not yet in force.**
 
 Where any food is certified by a food analyst as being food which it is an offence against these Regulations to sell, that food may be treated for the purposes of Article 8 of the Order (under which a food may be seized and destroyed on the order of a justice of the peace) as failing to comply with food safety requirements, and Article 7(2) of the Order shall apply for the purposes of these Regulations as it applies for the purposes of the Order.
-
-## Annotations
-
-[^c-ce7b69d78730ba22b8a42d0d8d796ffd]: Commencement: Reg. 6 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

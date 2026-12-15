@@ -10,7 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Energy Act 2013](../uk-parliament/acts/public/2013/32-energy-act-2013/README.md) *(changes pending)* — 59 regulations on this topic made under it
 - [Utilities Act 2000](../uk-parliament/acts/public/2000/27-utilities-act-2000/README.md) *(changes pending)* — 34 regulations on this topic made under it
 - [Gas Act 1986](../uk-parliament/acts/public/1986/44-gas-act-1986/README.md) *(changes pending)* — 33 regulations on this topic made under it
-- [Energy Act 2004](../uk-parliament/acts/public/2004/20-energy-act-2004/README.md) *(changes pending)* — 24 regulations on this topic made under it
+- [Energy Act 2004](../uk-parliament/acts/public/2004/20-energy-act-2004/README.md) *(changes pending)* — 25 regulations on this topic made under it
 - [The Energy (Northern Ireland) Order 2003](../northern-ireland/orders-in-council/2003/419-the-energy-northern-ireland-order-2003/README.md) *(changes pending)* — 23 regulations on this topic made under it
 - [Energy Act 2010](../uk-parliament/acts/public/2010/27-energy-act-2010.md) — 17 regulations on this topic made under it
 - [The Electricity (Northern Ireland) Order 1992](../northern-ireland/orders-in-council/1992/231-the-electricity-northern-ireland-order-1992/README.md) *(changes pending)* — 13 regulations on this topic made under it
@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-558 in force.
+559 in force.
 
 **2026**
 
@@ -35,6 +35,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electricity and Gas (Energy Company Obligation) (Amendment) (Specified Period) Order 2026](../uk-parliament/regulations/2026/0000-0499/361-the-electricity-and-gas-energy-company-obligation-amendment-specified-period-ord.md) *(as originally made)*
 - [The Electricity and Gas (Energy Company Obligation) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/155-the-electricity-and-gas-energy-company-obligation-amendment-order-2026.md) *(as originally made)*
 - [The Electricity and Gas (Standards of Performance) (Suppliers) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/73-the-electricity-and-gas-standards-of-performance-suppliers-amendment-regulations.md) *(as originally made)*
+- [The Electricity and Gas Appeals (Designation and Exclusion) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1324-the-electricity-and-gas-appeals-designation-and-exclusion-amendment-order-2026.md) *(as originally made)*
 - [The Energy-Intensive Industry Electricity Support Payments and Levy (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/243-the-energy-intensive-industry-electricity-support-payments-and-levy-amendment-re.md) *(as originally made)*
 - [The Feed-in Tariffs (Amendment) (British Industrial Competitiveness Scheme Excluded Electricity) Order 2026](../uk-parliament/regulations/2026/1000-1499/1182-the-feed-in-tariffs-amendment-british-industrial-competitiveness-scheme-excluded.md) *(as originally made)*
 - [The Feed-in Tariffs (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/2-the-feed-in-tariffs-amendment-order-2026.md) *(as originally made)*

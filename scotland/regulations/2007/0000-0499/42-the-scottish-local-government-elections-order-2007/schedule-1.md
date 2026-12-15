@@ -2,9 +2,9 @@
 title: The Scottish Local Government Elections Order 2007, SCHEDULE 1
 act: The Scottish Local Government Elections Order 2007
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-17'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/42/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Local Government Elections Order 2007, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-17. See https://www.legislation.gov.uk/changes/affected/ssi/2007/42
+>
+> Extent: Scotland.
 
 ## SCHEDULE 1
+
+*Extent: S*
 
 SCOTTISH LOCAL GOVERNMENT ELECTIONS RULES
 
@@ -362,7 +366,7 @@ Declaration by the companion of a voter with disabilities
 
 ### PART I — PROVISIONS AS TO TIME
 
-#### 1. Timetable
+#### 1. Timetable[^c-e84a4a1433bb97d5f8068bb93fcf7fb4]
 
 (1) Subject to paragraphs (2) and (3), the proceedings at the election shall be conducted in accordance with the following table:–
 
@@ -370,11 +374,11 @@ Timetable
 
 | Proceeding | Time |
 | --- | --- |
-| **1.** Publication of notice of election | Not earlier than the twenty eighth day before the date of the poll and not later than the twenty first day before the date of the poll. |
-| **2.** Delivery of nomination papers | Not later than 4 p.m. on any day after the date of the publication of the notice of election but not later than the sixteenth day before the date of the poll. |
-| **3.** Delivery of notice of withdrawal of nomination | Within the time for the delivery of nomination papers at the election. |
-| **4.** Notice in case of uncontested election and notice of poll in contested election | Not later than the Thursday before the day of election. |
-| **5.** Polling | Between the hours of 7 a.m. and 10 p.m. on the date of the poll. |
+| *Extent: E+W+S+N.I.*<br>**1.** Publication of notice of election | Not earlier than the twenty eighth day before the date of the poll and not later than the twenty first day before the date of the poll. |
+| *Extent: E+W+S+N.I.*<br>**2.** Delivery of nomination papers | Not later than 4 p.m. on any day after the date of the publication of the notice of election but not later than the sixteenth day before the date of the poll. |
+| *Extent: E+W+S+N.I.*<br>**3.** Delivery of notice of withdrawal of nomination | Within the time for the delivery of nomination papers at the election. |
+| *Extent: E+W+S+N.I.*<br>**4.** Notice in case of uncontested election and notice of poll in contested election | Not later than the Thursday before the day of election. |
+| *Extent: E+W+S+N.I.*<br>**5.** Polling | Between the hours of 7 a.m. and 10 p.m. on the date of the poll. |
 
 (2) At any election held under section 37 (*filling of casual vacancies*) of the Local Government (Scotland) Act 1973[^f00012], the timetable in paragraph (1) shall apply subject to any modifications necessary to secure completion of the proceedings listed in items 1 to 4 in the first column of that timetable, before the date fixed as the day of election by the returning officer under subsection (1) of the said section 37.
 
@@ -382,7 +386,7 @@ Timetable
 
 (4) At any election held under section 45 (*non election of local authority etc.*) of the 1983 Act, the timetable in paragraph (1) shall be subject to any direction made by the Scottish Ministers in exercise of the powers conferred by that section.
 
-#### 2. Computation of time
+#### 2. Computation of time[^c-1acb0659b1f067a9e0f2b41a905d3a0c]
 
 (1) In computing any period of time for the purposes of the timetable–
 
@@ -399,7 +403,7 @@ shall be disregarded, and any such day shall not be treated as a day for the pur
 
 #### Notice of election
 
-##### 3. Notice of election
+##### 3. Notice of election[^c-2d2f5444e719c201155622b9682979f4]
 
 (1) The returning officer shall publish notice of the election in the form set out in Form 1, or a form to the like effect, stating–
 
@@ -416,7 +420,7 @@ must reach the electoral registration officer in order that they may be effectiv
 
 #### Nomination
 
-##### 4. Nomination of candidates
+##### 4. Nomination of candidates[^c-942fd4d6bb7abcffe13b3578c3cf53c1]
 
 (1) Each candidate shall be nominated by a separate nomination paper, in the form set out in Form 2, or a form to the like effect, delivered at the place fixed for the purpose by the returning officer.
 
@@ -451,11 +455,11 @@ must reach the electoral registration officer in order that they may be effectiv
 - (a) “registered political party” means a party which was registered under Part II of the Political Parties, Elections and Referendums Act 2000 on the day (“the relevant day”) which is two days before the last day for the delivery of nomination papers at the election; and
 - (b) a registered political party is a qualifying party in relation to a local government area if the party was on the relevant day registered in respect of Scotland in the Great Britain register mentioned under that Part of that Act.
 
-##### 5. Consent to nomination
+##### 5. Consent to nomination[^c-1af9573216c4bb718bb83c1a0dfa3269]
 
 A person shall not be validly nominated unless that person’s consent to nomination is given in writing on the nomination paper on, or within one month before, the last day for the delivery of nomination papers.
 
-##### 6. Subscription of nomination paper
+##### 6. Subscription of nomination paper[^c-9b447257a30265c713c2db91b3f64127]
 
 (1) The nomination paper shall be subscribed by the candidate and by a witness to the candidate’s signature.
 
@@ -468,7 +472,7 @@ but it is not necessary for a nomination to be on a form supplied by the returni
 
 (3) The nomination paper shall state the name and home address of the witness to the candidate’s signature.
 
-##### 7. Decisions as to validity of nomination papers
+##### 7. Decisions as to validity of nomination papers[^c-5240b1506c0805a701918cdf6b919249]
 
 (1) Where a nomination paper is delivered in accordance with these rules, the candidate shall be deemed to stand nominated unless and until–
 
@@ -501,18 +505,18 @@ but it is not necessary for a nomination to be on a form supplied by the returni
 
 (8) Subject to paragraph (7), nothing in this rule prevents the validity of a nomination being questioned on an election petition.
 
-##### 8. Withdrawal of candidates
+##### 8. Withdrawal of candidates[^c-574d6a6b31e424c5a15233831aa58165]
 
 A candidate may withdraw candidature by notice of withdrawal–
 
 - (a) signed by such candidate and attested by one witness; and
 - (b) delivered to the returning officer at the place for delivery of nomination papers.
 
-##### 9. Nomination in more than one electoral ward
+##### 9. Nomination in more than one electoral ward[^c-b5141fcd247668adb454e326c40ed32f]
 
 If at an election of councillors for the council of a local government area a candidate is validly nominated for more than one electoral ward, such candidate shall withdraw from candidature in all but one of those electoral wards; and if such candidate does not so withdraw within the time for the delivery of notices of withdrawal, such candidate shall be deemed to have withdrawn as a candidate for election to that council.
 
-##### 10. Correction of errors in nomination papers
+##### 10. Correction of errors in nomination papers[^c-ad464ff8d18279c5ffa1e4958df4b502]
 
 (1) A returning officer may correct minor errors in a nomination paper before the end of the period of 24 hours starting with the close of the period for delivery of nomination papers set out in the timetable in rule 1.
 
@@ -523,11 +527,11 @@ If at an election of councillors for the council of a local government area a ca
 
 (3) Anything done by a returning officer in pursuance of this rule shall not be questioned in any proceedings other than proceedings on an election petition.
 
-##### 11. Inspection of nomination papers
+##### 11. Inspection of nomination papers[^c-654140f541a7995bca39d68bce69eaa7]
 
 Any person may inspect and take copies of, or extracts from, nomination papers during ordinary office hours on any day, other than a day specified in rule 2(1), after expiry of the 24 hour period after the latest time for delivery of nomination papers but before the date of the poll.
 
-##### 12. Method of election and notice of uncontested election
+##### 12. Method of election and notice of uncontested election[^c-b2c318279d43ef8e3c8ea384a7822113]
 
 (1) If after the expiry of the time for the delivery of notices of withdrawal of nomination, more candidates remain validly nominated for an electoral ward than the number of councillors to be returned for that electoral ward, the councillors for that electoral ward shall be elected from among them at a poll under Part III of this Schedule.
 
@@ -545,11 +549,11 @@ Any person may inspect and take copies of, or extracts from, nomination papers d
 
 #### General provisions
 
-##### 13. Poll to be by ballot
+##### 13. Poll to be by ballot[^c-a69b6af7ee99ef12d5277d5e32863200]
 
 The votes at the poll shall be given by ballot, counted and the result shall be ascertained in accordance with this Part of this Schedule.
 
-##### 14. The ballot papers
+##### 14. The ballot papers[^c-49553e960e147f1da1dca8dbc1509fc5]
 
 (1) The ballot of every voter shall consist of a ballot paper and the persons remaining validly nominated for the electoral ward after any withdrawals under these rules, and no other persons, shall be entitled to have their names inserted in the ballot paper.
 
@@ -570,7 +574,7 @@ The votes at the poll shall be given by ballot, counted and the result shall be 
 
 (5) For the purposes of the last foregoing paragraph, the first valid nomination paper delivered at the place appointed for the delivery of nomination papers in respect of a candidate shall be deemed to be the nomination paper of that candidate.
 
-##### 15. Corresponding number list
+##### 15. Corresponding number list[^c-33cc78170147bf20735348e52e792dfe]
 
 (1) The returning officer shall prepare a list (“the corresponding number list”) in accordance with paragraph (2).
 
@@ -579,7 +583,7 @@ The votes at the poll shall be given by ballot, counted and the result shall be 
 - (a) be in two parts, part one containing the numbers and unique identifying marks of all ballot papers issued in pursuance of rule 20(1) and part two containing the numbers (but not the unique identifying marks) of all the ballot papers to be issued in pursuance of rule 24(1); and
 - (b) be in the form set out in Form 6 or a form to the like effect.
 
-##### 16. Security marking
+##### 16. Security marking[^c-bab34970b5eec9b9c948ae5c25efe26e]
 
 (1) Every ballot paper must bear or contain–
 
@@ -588,11 +592,11 @@ The votes at the poll shall be given by ballot, counted and the result shall be 
 
 (2) The official mark shall be kept secret, and an interval of not less than five years shall intervene between the use of the same official mark at elections for the same local authority.
 
-##### 17. Prohibition of disclosure of vote
+##### 17. Prohibition of disclosure of vote[^c-8a13167bba2f7db0a7bc7632ea9768d8]
 
 No person who has voted at the election shall, in any legal proceedings to question the election, be required to state for whom the person voted.
 
-##### 18. Use of schools and public rooms
+##### 18. Use of schools and public rooms[^c-5577b4ec1a6ecef273bbb0ed734b3111]
 
 (1) The returning officer may use, free of charge, for the purpose of taking the poll or counting the votes–
 
@@ -607,7 +611,7 @@ provided that nothing in this paragraph shall authorise the use of a room used a
 
 #### Action to be taken before the poll
 
-##### 19. Notice of poll
+##### 19. Notice of poll[^c-fd607598f25fb4ee76025823873b02a3]
 
 (1) Notice of the poll in the form set out in Form 7, or a form to the like effect shall be published by the returning officer and the said notice, which may apply to one or more electoral wards, shall, except where in the circumstances it is not appropriate, be combined with the notice of an uncontested election to be given under rule 12.
 
@@ -622,7 +626,7 @@ provided that nothing in this paragraph shall authorise the use of a room used a
 
 and shall as soon as practicable after giving such a notice give a copy of it to each of the election agents.
 
-##### 20. Postal ballot papers
+##### 20. Postal ballot papers[^c-6151913380250be5565f61a5eecc12b2]
 
 (1) The returning officer shall as soon as practicable issue to those entitled to vote by post–
 
@@ -638,7 +642,7 @@ together with envelopes for their return.
 - (c) graphical representations of such directions or guidance; and
 - (d) the directions or guidance in any other form (including any audible form).
 
-##### 21. Provision of polling stations
+##### 21. Provision of polling stations[^c-3dcdd75e401fd7d22b77f9dd260dcb70]
 
 (1) The returning officer shall provide a sufficient number of polling stations and, subject to the following provisions of this rule, shall allot the electors to the polling stations but it shall not be necessary that a polling station for an electoral ward or a polling district be within the electoral ward or polling district, as the case may be.
 
@@ -648,7 +652,7 @@ together with envelopes for their return.
 
 (4) The returning officer shall provide each polling station with such number of compartments as may be necessary in which the voters can mark their votes screened from observation.
 
-##### 22. Appointment of presiding officers and clerks
+##### 22. Appointment of presiding officers and clerks[^c-71a4865eaf0126e96044418c793499e2]
 
 (1) The returning officer shall appoint and pay–
 
@@ -661,7 +665,7 @@ but shall not appoint any person who has been employed by or on behalf of a cand
 
 (3) A presiding officer may authorise the clerks appointed to assist such presiding officer to do any act (including the asking of questions) which such presiding officer is required or authorised by these rules to do at a polling station, except order the exclusion or removal of any person from the polling station.
 
-##### 23. Issue of official poll cards and notifications
+##### 23. Issue of official poll cards and notifications[^c-28206a4e14e97e6750ba970b9492a78a]
 
 (1) The returning officer shall as soon as practicable after the issue of the notice of poll send to electors and their proxies an official poll card, an official postal poll card, an official poll card issued to the proxy of an elector and an official postal poll card issued to the proxy of an elector, as appropriate.
 
@@ -675,7 +679,7 @@ but shall not appoint any person who has been employed by or on behalf of a cand
 - (b) the elector’s name, qualifying address and number in the register; and
 - (c) the date and hours of the poll and the situation of the elector’s polling station.
 
-##### 24. Equipment of polling stations
+##### 24. Equipment of polling stations[^c-12518ce2b7909fac0e640b5e72030394]
 
 (1) The returning officer shall provide each presiding officer with such number of ballot boxes and ballot papers as the returning officer considers necessary.
 
@@ -707,7 +711,7 @@ and exhibited inside and outside every polling station and in every compartment 
 
 (8) The sample copy mentioned in paragraph (6)(a) and (7) must be clearly marked as a specimen provided only for the guidance of voters.
 
-##### 25. Appointment of polling and counting agents
+##### 25. Appointment of polling and counting agents[^c-e7c1e294f205cd2dfb38787e317a0fb3]
 
 (1) Each candidate may, before the commencement of the poll, appoint–
 
@@ -735,7 +739,7 @@ and exhibited inside and outside every polling station and in every compartment 
 
 (10) Where by these rules any act or thing is required or authorised to be done in the presence of the polling or counting agents, the non attendance of any agent or agents at the time and place appointed for the purpose shall not, if the act or thing is otherwise duly done, invalidate the act or thing done.
 
-##### 26. Notification of requirement of secrecy
+##### 26. Notification of requirement of secrecy[^c-52c6e64f64156eb69a6968fbb4e75a16]
 
 (1) The returning officer shall make such arrangements as are reasonably practicable to ensure that every person attending at a polling station has been given a copy in writing of the provisions of subsections (1), (3), (5) and (6) of section 66 of the 1983 Act and that every person attending at the counting of the votes has been given a copy in writing of subsections (2) and (6) of that section.
 
@@ -748,7 +752,7 @@ and exhibited inside and outside every polling station and in every compartment 
 
 #### The poll
 
-##### 27. Admission to polling station
+##### 27. Admission to polling station[^c-998bf284f6c9efcecf22d830220950b6]
 
 (1) The presiding officer shall exclude all persons from the polling station except–
 
@@ -770,7 +774,7 @@ and exhibited inside and outside every polling station and in every compartment 
 
 (5) Any certificate surrendered under this rule shall forthwith be cancelled.
 
-##### 28. Keeping of order in station
+##### 28. Keeping of order in station[^c-d97827f826e38db819476e54b68cfd7d]
 
 (1) It is the presiding officer’s duty to keep order at the polling station.
 
@@ -785,7 +789,7 @@ and the person so removed shall not, without the presiding officer’s permissio
 
 (4) The powers conferred by this rule shall not be exercised so as to prevent a voter who is otherwise entitled to vote at a polling station from having an opportunity of voting at that station.
 
-##### 29. Sealing of ballot boxes
+##### 29. Sealing of ballot boxes[^c-44bc6d1d019e758955190ac8e89eb692]
 
 Immediately before the commencement of the poll, the presiding officer shall–
 
@@ -794,7 +798,7 @@ Immediately before the commencement of the poll, the presiding officer shall–
 - (c) place each box in the presiding officer’s view for the receipt of ballot papers; and
 - (d) keep it so sealed.
 
-##### 30. Questions to be put to voters
+##### 30. Questions to be put to voters[^c-79a1eb9dae3227dfb959bc8aa2173c5f]
 
 (1) At the time of the application for a ballot paper (but not afterwards), the questions specified in paragraph (3) shall be put by the presiding officer to the applicant if a candidate or a candidate’s election or polling agent requires the question to be put.
 
@@ -804,17 +808,17 @@ Immediately before the commencement of the poll, the presiding officer shall–
 
 | Person applying for ballot paper | Questions |
 | --- | --- |
-| **1.** A person applying as an elector | - (a) “Are you the person registered in the register of local government electors for this election as follows?” (*read the whole entry from the register*).<br>- (b) “Have you already voted at this election \[*adding, in the case of an election for more than one electoral ward*, in this or any other electoral ward\] otherwise than as proxy for some other person?” |
-| **2.** A person applying as proxy | - (a) “Are you the person whose name appears as A.B. in the list of proxies for this election as entitled to vote as proxy on behalf of C.D.?”<br>- (b) “Have you already voted at this election \[adding, in the case of an election for more than one electoral ward, in this or any other electoral ward\] as proxy on behalf of C.D.?”<br>- (c) “Are you the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild of C.D.?” |
-| **3.** A person applying as proxy for an elector with an anonymous entry (instead of the questions at entry 2 above) | - (a) “Are you the person entitled to vote as proxy on behalf of the elector whose number on the register of local government electors is (*read out the number from the register*)?”<br>- (b) “Have you already voted here or elsewhere as proxy on behalf of the elector whose number on the register of local government electors is (*read out the number from the register*)?”<br>- (c) “Are you the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild of the person whose number on the register of local government electors is (*read out the number from the register*)?” |
-| **4.** Person applying as proxy if the question at entry 2(c) or 3(c) is not answered in the affirmative | “Have you already voted at this election \[*adding, in the case of an election for more than one electoral ward*, in this or any other electoral ward\] on behalf of two persons of whom you are not the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild?” |
+| *Extent: E+W+S+N.I.*<br>**1.** A person applying as an elector | - (a) “Are you the person registered in the register of local government electors for this election as follows?” (*read the whole entry from the register*).<br>- (b) “Have you already voted at this election \[*adding, in the case of an election for more than one electoral ward*, in this or any other electoral ward\] otherwise than as proxy for some other person?” |
+| *Extent: E+W+S+N.I.*<br>**2.** A person applying as proxy | - (a) “Are you the person whose name appears as A.B. in the list of proxies for this election as entitled to vote as proxy on behalf of C.D.?”<br>- (b) “Have you already voted at this election \[adding, in the case of an election for more than one electoral ward, in this or any other electoral ward\] as proxy on behalf of C.D.?”<br>- (c) “Are you the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild of C.D.?” |
+| *Extent: E+W+S+N.I.*<br>**3.** A person applying as proxy for an elector with an anonymous entry (instead of the questions at entry 2 above) | - (a) “Are you the person entitled to vote as proxy on behalf of the elector whose number on the register of local government electors is (*read out the number from the register*)?”<br>- (b) “Have you already voted here or elsewhere as proxy on behalf of the elector whose number on the register of local government electors is (*read out the number from the register*)?”<br>- (c) “Are you the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild of the person whose number on the register of local government electors is (*read out the number from the register*)?” |
+| *Extent: E+W+S+N.I.*<br>**4.** Person applying as proxy if the question at entry 2(c) or 3(c) is not answered in the affirmative | “Have you already voted at this election \[*adding, in the case of an election for more than one electoral ward*, in this or any other electoral ward\] on behalf of two persons of whom you are not the spouse, civil partner, parent, grandparent, brother/sister, child or grandchild?” |
 
 (4) The questions referred to in paragraph (2) are–
 
 | Person applying for ballot paper | Questions |
 | --- | --- |
-| **1.** A person applying as an elector in relation to whom there is an entry in the postal voters list | - (a) “Did you apply to vote by post?”<br>- (b) “Why have you not voted by post?” |
-| **2.** A person applying as proxy who is named in the proxy postal voters list | - (a) “Did you apply to vote by post as proxy?”<br>- (b) “Why have you not voted by post as proxy?” |
+| *Extent: E+W+S+N.I.*<br>**1.** A person applying as an elector in relation to whom there is an entry in the postal voters list | - (a) “Did you apply to vote by post?”<br>- (b) “Why have you not voted by post?” |
+| *Extent: E+W+S+N.I.*<br>**2.** A person applying as proxy who is named in the proxy postal voters list | - (a) “Did you apply to vote by post as proxy?”<br>- (b) “Why have you not voted by post as proxy?” |
 
 (5) In the case of an elector in respect of whom a notice has been issued under section 13B(3B) or (3D) of the 1983 Act, the references in the questions at entries 1(a) and (b) to reading from the register must be taken as references to reading from the notice issued under section 13B(3B) or (3D).
 
@@ -822,14 +826,14 @@ Immediately before the commencement of the poll, the presiding officer shall–
 
 (7) Except as authorised by this rule, no inquiry shall be permitted as to the right of any person to vote.
 
-##### 31. Challenge of voter
+##### 31. Challenge of voter[^c-38fb61b2383ab51d495751d8afe85f13]
 
 A person shall not be prevented from voting by reason only that–
 
 - (a) a candidate or that candidate’s election or polling agent has reasonable cause to believe that the person has committed an offence of personation and makes a declaration to that effect; or
 - (b) the person is arrested on the grounds of being suspected of committing or of being about to commit such an offence.
 
-##### 32. Voting procedure
+##### 32. Voting procedure[^c-6a2851ad2e4837a69191b52b66b5dd9d]
 
 (1) A ballot paper shall be delivered to a voter who applies for one, and immediately before delivery–
 
@@ -849,7 +853,7 @@ A person shall not be prevented from voting by reason only that–
 
 (5) The voter shall vote without undue delay, and shall leave the polling station as soon as the voter has put the ballot paper into the ballot box.
 
-##### 33. Votes marked by presiding officer
+##### 33. Votes marked by presiding officer[^c-18a88b1c54623d75a491dcfb654c787d]
 
 (1) The presiding officer, on the application of a voter–
 
@@ -862,7 +866,7 @@ shall, in the presence of the polling agents, cause the voter’s vote to be mar
 
 (3) In the case of a person in respect of whom a notice has been issued under section 13B(3B) or (3D) of the 1983 Act, paragraph (2) applies as if for “on the register of electors of every voter” there were substituted “relating to every voter in respect of whom a notice has been issued under section 13B(3B) or (3D) of the 1983 Act”.
 
-##### 34. Voting by persons with disabilities
+##### 34. Voting by persons with disabilities[^c-683492f95fb17a55db43515c32ec0839]
 
 (1) If a voter makes an application to the presiding officer to be allowed, on the ground of–
 
@@ -898,7 +902,7 @@ the presiding officer shall grant the application, and then anything which is by
 
 (8) No fee or other payment shall be charged in respect of the declaration.
 
-##### 35. Tendered ballot papers
+##### 35. Tendered ballot papers[^c-e5f35b311a992a7185ee34860fddf03e]
 
 (1) If a person, representing to be–
 
@@ -950,15 +954,15 @@ and claims that the person has lost or has not received the postal ballot paper.
 - (b) in paragraph (7)(b) for “the voter’s number in the register of electors” there were substituted “the number relating to that person on a notice issued under section 13B(3B) or (3D) of the 1983 Act”; and
 - (c) in paragraph (8) for “the voter’s number on the register of electors” there were substituted “the number relating to that person on a notice issued under section 13B(3B) or (3D) of the 1983 Act.”
 
-##### 36. Spoilt ballot papers
+##### 36. Spoilt ballot papers[^c-d79ff24674833db5b3db8e3eb873080d]
 
 A voter who has inadvertently dealt with a ballot paper in such manner that it cannot be conveniently used as a ballot paper may, on delivering it to the presiding officer and proving to the presiding officer’s satisfaction the fact of the inadvertence, obtain another ballot paper in the place of the ballot paper so delivered (in these rules the ballot paper so delivered is referred to as a “spoilt ballot paper”), and the spoilt ballot paper shall be immediately cancelled.
 
-##### 37. Correction of errors on day of poll
+##### 37. Correction of errors on day of poll[^c-c6d1a128a321fac5870c49c999ac9a13]
 
 The presiding officer shall keep a list of persons to whom ballot papers are delivered in consequence of an alteration to the register made by virtue of section 13B(3B) or (3D) of the 1983 Act which takes effect on the day of the poll.
 
-##### 38. Adjournment of poll in case of riot
+##### 38. Adjournment of poll in case of riot[^c-24f0f4bde2c665a3662766bf1dc875bd]
 
 (1) Where the proceedings at any polling station are interrupted or obstructed by riot or open violence, the presiding officer shall adjourn the proceedings until the following day and shall forthwith give notice to the returning officer.
 
@@ -967,7 +971,7 @@ The presiding officer shall keep a list of persons to whom ballot papers are del
 - (a) the hours of polling on the day to which it is adjourned shall be the same as for the original day; and
 - (b) references in these rules to the close of the poll shall be construed accordingly.
 
-##### 39. Procedure on close of poll
+##### 39. Procedure on close of poll[^c-a794d97c98002fbefc1fc927364ac6f3]
 
 (1) As soon as practicable after the close of the poll the presiding officer shall, in the presence of the polling agents, using the presiding officer’s own seal and the seals of such polling agents as desire to affix their seals, seal each ballot box in use at the station so as to prevent the introduction of additional ballot papers and thereafter separate and make up into separate packets, sealed with the presiding officer’s own seal and the seals of such polling agents as desire to affix their seals–
 
@@ -987,7 +991,7 @@ and shall deliver the sealed ballot boxes or packets or cause them to be deliver
 
 #### Counting of votes
 
-##### 40. Attendance at counting of votes
+##### 40. Attendance at counting of votes[^c-59c7f8af57b9d9069dcc82458709b4f7]
 
 (1) The returning officer shall make arrangements for counting the votes in the presence of the counting agents as soon as practicable after the close of the poll, and shall give to the counting agents notice in writing of the time and place at which the returning officer will begin to count the votes.
 
@@ -1009,7 +1013,7 @@ may be present at the counting of the votes, unless permitted by the returning o
 
 (4) The returning officer shall give the counting agents all such reasonable facilities for overseeing the proceedings, and all such information with respect to them, as the returning officer can give them consistently with the orderly conduct of the proceedings and the discharge of the returning officer’s duties in connection with them.
 
-##### 41. Electronic counting
+##### 41. Electronic counting[^c-e078b2a6de285a76312175e71b663870]
 
 (1) Subject to paragraph (3), the returning officer shall provide an electronic counting system and the count shall be conducted by means of such electronic counting system.
 
@@ -1017,7 +1021,7 @@ may be present at the counting of the votes, unless permitted by the returning o
 
 (3) If it proves impossible or impracticable to conduct the count, or some or all of the operations comprising the count, using the electronic counting system, the returning officer may make arrangements for the count, or such operations, as the case may be, to be conducted by other means.
 
-##### 42. The count
+##### 42. The count[^c-ffcccabc85c64273876b2f549e24f6ff]
 
 (1) The returning officer shall–
 
@@ -1045,7 +1049,7 @@ before the close of the poll and is accompanied by the postal voting statement d
 - (a) place the ballot papers and other documents relating to the election under the returning officer’s own seal and the seals of such of the counting agents as desire to affix their seals; and
 - (b) otherwise take proper precautions for the security of the papers and documents.
 
-##### 43. Rejected ballot papers
+##### 43. Rejected ballot papers[^c-e0ab4b35b593feafedb491ad6590ceea]
 
 (1) Any ballot paper–
 
@@ -1069,11 +1073,11 @@ shall not for such reason be deemed to be void by reason only of indicating a pr
 
 (4) The returning officer shall draw up a statement showing the number of ballot papers rejected under each of sub paragraphs (a) to (e) of paragraph (1).
 
-##### 44. Decisions on ballot papers
+##### 44. Decisions on ballot papers[^c-2835dad1e6cc614e65fd72cc9bfb5eca]
 
 The decision of the returning officer, whether express or implied, on any question arising in respect of a ballot paper, the exclusion of a candidate or the transfer of votes shall be final, but shall be subject to review on an election petition.
 
-##### 45. First stage
+##### 45. First stage[^c-4ee0375bce2f8a3ee94dd5320d47d0e7]
 
 (1) The returning officer shall sort the valid ballot papers into parcels according to the candidates for whom first preference votes are given.
 
@@ -1085,19 +1089,19 @@ The decision of the returning officer, whether express or implied, on any questi
 
 (3) The returning officer shall also ascertain and record the total number of valid ballot papers.
 
-##### 46. The quota
+##### 46. The quota[^c-e3c01f5a295582d3d1a195c14fcd1fb0]
 
 (1) The returning officer shall divide the total number of valid ballot papers for the electoral ward by a number exceeding by one the number of councillors to be elected at the election for that electoral ward.
 
 (2) The result of the division under paragraph (1) (ignoring any decimal places), increased by one, is the number of votes needed to secure the return of a candidate as a councillor (in these rules referred to as the “quota”).
 
-##### 47. Return of councillors
+##### 47. Return of councillors[^c-4c2cb8c5bb8ab4a1f3224b0f65c5614a]
 
 (1) Where, at any stage of the count, the number of votes for a candidate equals or exceeds the quota, the candidate is deemed to be elected.
 
 (2) A candidate is returned as a councillor when declared to be elected in accordance with rule 55(a).
 
-##### 48. Transfer of ballot papers
+##### 48. Transfer of ballot papers[^c-bad45c22704ab82c16c08ab025a7dcd8]
 
 (1) Where, at the end of any stage of the count, the number of votes credited to any candidate exceeds the quota and, subject to rules 49 and 52, one or more vacancies remain to be filled, the returning officer shall sort the ballot papers received by that candidate into further parcels so that they are grouped–
 
@@ -1129,7 +1133,7 @@ the calculation being made to five decimal places (any remainder being ignored).
   - (i) for a ballot paper on which a first preference vote is given for the transferring candidate, one; and
   - (ii) in all other cases, the transfer value of the ballot paper when received by the transferring candidate.
 
-##### 49. Transfer of ballot papers – supplementary provisions
+##### 49. Transfer of ballot papers – supplementary provisions[^c-d3bffb5b15c8c0ff33635b7df71947da]
 
 (1) If, at the end of any stage of the count, the number of votes credited to two or more candidates exceeds the quota the returning officer shall–
 
@@ -1140,7 +1144,7 @@ the calculation being made to five decimal places (any remainder being ignored).
 
 (3) If the numbers of votes credited to two or more candidates were equal at all stages of the count, the returning officer shall decide, by lot, which candidate’s transferable papers are to be transferred first.
 
-##### 50. Exclusion of candidates
+##### 50. Exclusion of candidates[^c-3466d109826b382b16f722fe01a0ef36]
 
 (1) If, one or more vacancies remain to be filled and–
 
@@ -1160,7 +1164,7 @@ the returning officer shall exclude from the election at that stage the candidat
 
 (5) This rule is subject to rule 52.
 
-##### 51. Exclusion of candidates – supplementary provisions
+##### 51. Exclusion of candidates – supplementary provisions[^c-157ca99aff3ef5a9a5f6ad302520c596]
 
 (1) If, when a candidate has to be excluded under rule 50–
 
@@ -1174,19 +1178,19 @@ paragraph (2) applies.
 - (a) regard shall be had to the total number of votes credited to those candidates at the end of the most recently preceding stage of the count at which they had an unequal number of votes and the candidate with the lowest number of votes at that stage shall be excluded; and
 - (b) where the number of votes credited to those candidates was equal at all stages, the returning officer shall decide, by lot, which of those candidates is to be excluded.
 
-##### 52. Filling of last vacancies
+##### 52. Filling of last vacancies[^c-492e9ac7f48a7df3eef95115ce186e1d]
 
 (1) Where the number of continuing candidates is equal to the number of vacancies remaining unfilled, the continuing candidates are deemed to be elected.
 
 (2) Where the last vacancies can be filled under this rule, no further transfer shall be made.
 
-##### 53. Re count
+##### 53. Re count[^c-0d11de7ba9720e30e0a115aedfac9d7c]
 
 (1) A candidate or such candidate’s election agent may, if present when the counting or re counting of the votes is completed, require the returning officer to have the votes re counted or again re counted but the returning officer may refuse to do so if in the returning officer’s opinion the request is unreasonable.
 
 (2) No step shall be taken on the completion of the counting or any re counting of votes until the candidates and election agents present at its completion have been given a reasonable opportunity to exercise the right conferred by this rule.
 
-##### 54. Counting of votes by means other than electronic counting
+##### 54. Counting of votes by means other than electronic counting[^c-3bafa519852b7c874ac93396f38ebf68]
 
 (1) Where in accordance with rule 41(3) the returning officer makes arrangements for the count to conducted other than by means of an electronic counting system these rules shall apply with the following modifications–
 
@@ -1210,7 +1214,7 @@ paragraph (2) applies.
   - (ii) omit paragraph (3); and
 - (e) in the directions as to the printing of the ballot paper in the Appendix, omit paragraph 8.
 
-##### 55. Declaration of result
+##### 55. Declaration of result[^c-a31e289ff91eda72602c59d844247824]
 
 In a contested election, when the result of the poll has been ascertained, the returning officer shall forthwith–
 
@@ -1226,7 +1230,7 @@ In a contested election, when the result of the poll has been ascertained, the r
 
 ### PART IV — DISPOSAL OF DOCUMENTS
 
-#### 56. Sealing up of ballot papers
+#### 56. Sealing up of ballot papers[^c-cad5218341a8478db49bebf7f5bf2ff0]
 
 (1) On the completion of the counting at a contested election the returning officer shall seal up in packets the ballot papers and a complete electronic copy of the information stored in the electronic counting system held in a device suitable for the purposes of its storage.
 
@@ -1239,7 +1243,7 @@ In a contested election, when the result of the poll has been ascertained, the r
 
 (3) As soon as reasonably practicable after the electronic copy mentioned in paragraph (1) has been stored in accordance with that paragraph, the returning officer shall procure that all original electronic data or records relating to the election is removed from the electronic counting system and that it (and any copy of that data or records other than a copy made pursuant to rule 56(1)) is destroyed in a manner which ensures that the confidentiality of the data or records is preserved.
 
-#### 57. Delivery of documents
+#### 57. Delivery of documents[^c-339bb63f5564dc5b8a2bd586cce3791a]
 
 The returning officer shall then forward to the proper officer of the council for which the election was held the following documents:–
 
@@ -1253,7 +1257,7 @@ The returning officer shall then forward to the proper officer of the council fo
 
 endorsing on each packet a description of its contents, the date of the election to which they relate and the name of the electoral ward for which the election was held.
 
-#### 58. Orders for production of documents
+#### 58. Orders for production of documents[^c-b6776248436dbe685b5b7f95d8430c38]
 
 (1) An order–
 
@@ -1298,7 +1302,7 @@ shall be prima facie evidence that the elector whose vote was given by that ball
 - (a) inspect any rejected or counted ballot papers in the possession of the proper officer of the council or any information held on an electronic copy made pursuant to rule 56(1); or
 - (b) open any sealed packet of the completed corresponding number list or of certificates.
 
-#### 59. Retention of documents
+#### 59. Retention of documents[^c-069280cfbd0f614618b0450bef481323]
 
 The proper officer of the council shall retain amongst the records of the council–
 
@@ -1309,7 +1313,7 @@ relating to an election forwarded to such officer in pursuance of these rules by
 
 ### PART V — DEATH OF CANDIDATE
 
-#### 60. Countermand or abandonment of poll on death of candidate
+#### 60. Countermand or abandonment of poll on death of candidate[^c-2dc0d67e7f0ed06d86094155766adf28]
 
 (1) If at a contested election proof is given to the returning officer’s satisfaction before the result of the election is declared that one of the persons named or to be named as candidate in the ballot papers for a particular electoral ward has died, then the returning officer shall countermand notice of the poll for that electoral ward or, if polling has begun, direct that the poll be abandoned, and the returning officer shall order an election to fill any vacancy which remains unfilled to be held on a day appointed by the returning officer. That day shall be within the period of 35 days (computed according to rule 2) beginning with the day fixed as the day of the election for the first-mentioned election.
 
@@ -1327,47 +1331,47 @@ relating to an election forwarded to such officer in pursuance of these rules by
 
 The forms contained in this Part may be adapted so far as circumstances require and, in particular, may relate to one or more electoral wards.
 
-#### Form 1
+#### Form 1[^c-ebaa67da0796824d09a41dd6e78fe47a]
 
 Rule 3
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_001)
 
-#### Form 2
+#### Form 2[^c-ffe3c40b4bd2b19708ba8da7e6ce47c7]
 
 Rule 4
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_002) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_003) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_004)
 
-#### Form 3
+#### Form 3[^c-6198b4278caafea341e243e6ba5de3b4]
 
 Rule 12
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_005)
 
-#### Form 4
+#### Form 4[^c-26d6c50aac63df51cd8915e3123321ef]
 
 Rule 14(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_006) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_007)
 
-#### Form 5
+#### Form 5[^c-85a94125db9ec6a41093d338be71945b]
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_008) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_009)
 
-#### Form 6
+#### Form 6[^c-07bf399030ad686f3a8aa08e4a34b4a7]
 
 Rule 15(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_010) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_011)
 
-#### Form 7
+#### Form 7[^c-ab025ccd10a40c42af10c1c0d83bd591]
 
 Rule 19
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_012)
 
-#### Form 8
+#### Form 8[^c-d60600f490d425fba91c4108454e28ef]
 
 Rule 20
 
@@ -1425,19 +1429,19 @@ Rule 23
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_021) [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_022)
 
-#### Form 13
+#### Form 13[^c-68adf2702fdbcaf3d85a1893f641cf89]
 
 Rule 24(5)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_023)
 
-#### Form 14
+#### Form 14[^c-76417ded4704baacb1fb81956af2b30e]
 
 Rule 27(4)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/42/images/ssi_20070042_en_024)
 
-#### Form 15
+#### Form 15[^c-2c28be14842dfad681b594c8b9d8b822]
 
 Rule 34(7)
 
@@ -1445,16 +1449,158 @@ Rule 34(7)
 
 ## Annotations
 
+[^c-e84a4a1433bb97d5f8068bb93fcf7fb4]: Commencement: Sch. 1 para. 1 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00012]: Footnote: [1973 c. 65](https://www.legislation.gov.uk/ukpga/1973/65).
+
+[^c-1acb0659b1f067a9e0f2b41a905d3a0c]: Commencement: Sch. 1 para. 2 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
 
 [^f00013]: Footnote: [1971 c. 80](https://www.legislation.gov.uk/ukpga/1971/80).
 
+[^c-2d2f5444e719c201155622b9682979f4]: Commencement: Sch. 1 para. 3 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-942fd4d6bb7abcffe13b3578c3cf53c1]: Commencement: Sch. 1 para. 4 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00014]: Footnote: [2000 c. 41](https://www.legislation.gov.uk/ukpga/2000/41).
+
+[^c-1af9573216c4bb718bb83c1a0dfa3269]: Commencement: Sch. 1 para. 5 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-9b447257a30265c713c2db91b3f64127]: Commencement: Sch. 1 para. 6 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-5240b1506c0805a701918cdf6b919249]: Commencement: Sch. 1 para. 7 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-574d6a6b31e424c5a15233831aa58165]: Commencement: Sch. 1 para. 8 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-b5141fcd247668adb454e326c40ed32f]: Commencement: Sch. 1 para. 9 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ad464ff8d18279c5ffa1e4958df4b502]: Commencement: Sch. 1 para. 10 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-654140f541a7995bca39d68bce69eaa7]: Commencement: Sch. 1 para. 11 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-b2c318279d43ef8e3c8ea384a7822113]: Commencement: Sch. 1 para. 12 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-a69b6af7ee99ef12d5277d5e32863200]: Commencement: Sch. 1 para. 13 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-49553e960e147f1da1dca8dbc1509fc5]: Commencement: Sch. 1 para. 14 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-33cc78170147bf20735348e52e792dfe]: Commencement: Sch. 1 para. 15 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-bab34970b5eec9b9c948ae5c25efe26e]: Commencement: Sch. 1 para. 16 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-8a13167bba2f7db0a7bc7632ea9768d8]: Commencement: Sch. 1 para. 17 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-5577b4ec1a6ecef273bbb0ed734b3111]: Commencement: Sch. 1 para. 18 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
 
 [^f00015]: Footnote: [1980 c. 44](https://www.legislation.gov.uk/ukpga/1980/44).
 
+[^c-fd607598f25fb4ee76025823873b02a3]: Commencement: Sch. 1 para. 19 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-6151913380250be5565f61a5eecc12b2]: Commencement: Sch. 1 para. 20 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-3dcdd75e401fd7d22b77f9dd260dcb70]: Commencement: Sch. 1 para. 21 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-71a4865eaf0126e96044418c793499e2]: Commencement: Sch. 1 para. 22 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-28206a4e14e97e6750ba970b9492a78a]: Commencement: Sch. 1 para. 23 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-12518ce2b7909fac0e640b5e72030394]: Commencement: Sch. 1 para. 24 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-e7c1e294f205cd2dfb38787e317a0fb3]: Commencement: Sch. 1 para. 25 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-52c6e64f64156eb69a6968fbb4e75a16]: Commencement: Sch. 1 para. 26 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-998bf284f6c9efcecf22d830220950b6]: Commencement: Sch. 1 para. 27 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00016]: Footnote: [2006 asp 14](https://www.legislation.gov.uk/asp/2006/14).
+
+[^c-d97827f826e38db819476e54b68cfd7d]: Commencement: Sch. 1 para. 28 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-44bc6d1d019e758955190ac8e89eb692]: Commencement: Sch. 1 para. 29 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-79a1eb9dae3227dfb959bc8aa2173c5f]: Commencement: Sch. 1 para. 30 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-38fb61b2383ab51d495751d8afe85f13]: Commencement: Sch. 1 para. 31 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-6a2851ad2e4837a69191b52b66b5dd9d]: Commencement: Sch. 1 para. 32 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-18a88b1c54623d75a491dcfb654c787d]: Commencement: Sch. 1 para. 33 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-683492f95fb17a55db43515c32ec0839]: Commencement: Sch. 1 para. 34 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-e5f35b311a992a7185ee34860fddf03e]: Commencement: Sch. 1 para. 35 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-d79ff24674833db5b3db8e3eb873080d]: Commencement: Sch. 1 para. 36 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-c6d1a128a321fac5870c49c999ac9a13]: Commencement: Sch. 1 para. 37 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-24f0f4bde2c665a3662766bf1dc875bd]: Commencement: Sch. 1 para. 38 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-a794d97c98002fbefc1fc927364ac6f3]: Commencement: Sch. 1 para. 39 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-59c7f8af57b9d9069dcc82458709b4f7]: Commencement: Sch. 1 para. 40 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
 
 [^f00017]: Footnote: [2006 asp 14](https://www.legislation.gov.uk/asp/2006/14).
 
+[^c-e078b2a6de285a76312175e71b663870]: Commencement: Sch. 1 para. 41 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ffcccabc85c64273876b2f549e24f6ff]: Commencement: Sch. 1 para. 42 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-e0ab4b35b593feafedb491ad6590ceea]: Commencement: Sch. 1 para. 43 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-2835dad1e6cc614e65fd72cc9bfb5eca]: Commencement: Sch. 1 para. 44 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-4ee0375bce2f8a3ee94dd5320d47d0e7]: Commencement: Sch. 1 para. 45 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-e3c01f5a295582d3d1a195c14fcd1fb0]: Commencement: Sch. 1 para. 46 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-4c2cb8c5bb8ab4a1f3224b0f65c5614a]: Commencement: Sch. 1 para. 47 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-bad45c22704ab82c16c08ab025a7dcd8]: Commencement: Sch. 1 para. 48 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-d3bffb5b15c8c0ff33635b7df71947da]: Commencement: Sch. 1 para. 49 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-3466d109826b382b16f722fe01a0ef36]: Commencement: Sch. 1 para. 50 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-157ca99aff3ef5a9a5f6ad302520c596]: Commencement: Sch. 1 para. 51 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-492e9ac7f48a7df3eef95115ce186e1d]: Commencement: Sch. 1 para. 52 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-0d11de7ba9720e30e0a115aedfac9d7c]: Commencement: Sch. 1 para. 53 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-3bafa519852b7c874ac93396f38ebf68]: Commencement: Sch. 1 para. 54 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-a31e289ff91eda72602c59d844247824]: Commencement: Sch. 1 para. 55 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-cad5218341a8478db49bebf7f5bf2ff0]: Commencement: Sch. 1 para. 56 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00018]: Footnote: [1983 c. 2](https://www.legislation.gov.uk/ukpga/1983/2).
+
+[^c-339bb63f5564dc5b8a2bd586cce3791a]: Commencement: Sch. 1 para. 57 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-b6776248436dbe685b5b7f95d8430c38]: Commencement: Sch. 1 para. 58 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-069280cfbd0f614618b0450bef481323]: Commencement: Sch. 1 para. 59 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-2dc0d67e7f0ed06d86094155766adf28]: Commencement: Sch. 1 para. 60 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ebaa67da0796824d09a41dd6e78fe47a]: Commencement: Sch. 1 Pt. VI Ch. 1 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ffe3c40b4bd2b19708ba8da7e6ce47c7]: Commencement: Sch. 1 Pt. VI Ch. 2 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-6198b4278caafea341e243e6ba5de3b4]: Commencement: Sch. 1 Pt. VI Ch. 3 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-26d6c50aac63df51cd8915e3123321ef]: Commencement: Sch. 1 Pt. VI Ch. 4 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-85a94125db9ec6a41093d338be71945b]: Commencement: Sch. 1 Pt. VI Ch. 5 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-07bf399030ad686f3a8aa08e4a34b4a7]: Commencement: Sch. 1 Pt. VI Ch. 6 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ab025ccd10a40c42af10c1c0d83bd591]: Commencement: Sch. 1 Pt. VI Ch. 7 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-d60600f490d425fba91c4108454e28ef]: Commencement: Sch. 1 Pt. VI Ch. 8 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-68adf2702fdbcaf3d85a1893f641cf89]: Commencement: Sch. 1 Pt. VI Ch. 13 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-76417ded4704baacb1fb81956af2b30e]: Commencement: Sch. 1 Pt. VI Ch. 14 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-2c28be14842dfad681b594c8b9d8b822]: Commencement: Sch. 1 Pt. VI Ch. 15 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)

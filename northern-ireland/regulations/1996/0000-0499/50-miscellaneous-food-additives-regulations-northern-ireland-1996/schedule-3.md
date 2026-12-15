@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 3 — Other Permitted Miscellaneous Additives[^c-547ef9527f579d4ca521726162f196a6]
+## SCHEDULE 3 — Other Permitted Miscellaneous Additives
 
 *Extent: N.I.*
 
@@ -326,8 +326,6 @@ The maximum levels of use indicated refer to foods ready for consumption prepare
 [^f00038][^f00039][^f00040][^f00041][^f00042][^f00043][^f00044][^f00044][^f00045][^f00046][^f00046][^f00046][^f00046][^f00047][^f00047][^f00047]
 
 ## Annotations
-
-[^c-547ef9527f579d4ca521726162f196a6]: Commencement: Sch. 3 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)
 
 [^f00038]: Footnote: E 338 only
 

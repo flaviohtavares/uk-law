@@ -7,8 +7,8 @@ Laws in force under the legislation.gov.uk subject heading **AGRICULTURE**. Repe
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Agriculture Act 1986](../../uk-parliament/acts/public/1986/49-agriculture-act-1986.md) — 206 regulations on this topic made under it
-- [Agriculture Act 1970](../../uk-parliament/acts/public/1970/40-agriculture-act-1970.md) *(changes pending)* — 129 regulations on this topic made under it
-- [Agriculture Act 2020](../../uk-parliament/acts/public/2020/21-agriculture-act-2020/README.md) *(changes pending)* — 55 regulations on this topic made under it
+- [Agriculture Act 1970](../../uk-parliament/acts/public/1970/40-agriculture-act-1970.md) *(changes pending)* — 128 regulations on this topic made under it
+- [Agriculture Act 2020](../../uk-parliament/acts/public/2020/21-agriculture-act-2020/README.md) *(changes pending)* — 56 regulations on this topic made under it
 - [Environment Act 1995](../../uk-parliament/acts/public/1995/25-environment-act-1995/README.md) *(changes pending)* — 48 regulations on this topic made under it
 - [Food Standards Act 1999](../../uk-parliament/acts/public/1999/28-food-standards-act-1999/README.md) — 31 regulations on this topic made under it
 - [Agriculture Act 1993](../../uk-parliament/acts/public/1993/37-agriculture-act-1993/README.md) — 29 regulations on this topic made under it
@@ -38,7 +38,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 10 |
+| [2026](2026.md) | 11 |
 | [2025](2025.md) | 43 |
 | [2024](2024.md) | 27 |
 | [2023](2023.md) | 32 |
@@ -57,7 +57,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 32 |
 | [2009](2009.md) | 17 |
 | [2008](2008.md) | 32 |
-| [2007](2007.md) | 24 |
+| [2007](2007.md) | 23 |
 | [2006](2006.md) | 39 |
 | [2005](2005.md) | 48 |
 | [2004](2004.md) | 37 |

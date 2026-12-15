@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2000-06-05'
-text_date: '2020-12-31'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2000/1491
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Town and Country Planning (London Spatial Development Strategy) Regulations 2000
 
-> Text as at 2020-12-31.
+> Text as at 2026-11-26.
 >
 > Extent: England, Wales.
 
@@ -238,56 +238,33 @@ of the GLA Act.
 
 (2) The period within which the Mayor shall give such an opinion is the period prescribed as the period within which objections and representations may be made to the local planning authority with respect to the unitary development plan or the proposals for its alteration or replacement.
 
-## PART 5 — CORONAVIRUS: TEMPORARY MODIFICATIONS[^c-2cd40b7630c9e13f1d91d4338535de22]
+## PART 5 — CORONAVIRUS: TEMPORARY MODIFICATIONS[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-### 14. Introduction and interpretation
+**No longer in force.**
 
-(1) During the relevant period, Parts 2 and 3 of these Regulations have effect subject to the modifications in regulations 15 to 18.
+### 14. Introduction and interpretation[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-(2) In this Part, “the relevant period” means the period beginning with 12th August 2020 and ending with 31st December 2021[^c-cc88aaae3cfa7fb2a426d049110369fb].
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 15. Modification of regulation 9
+### 15. Modification of regulation 9[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-Regulation 9(3)(c) (publication) has effect as if for the words from “at those places” to “public inspection” there were substituted “on the Greater London Authority’s website”.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 16. Modification of regulation 11
+### 16. Modification of regulation 11[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-Regulation 11 (duty to make documents available) has effect as if—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in paragraph (1), for “at the principal office” there were substituted “on the website”;
-- (b) after paragraph (3), there were inserted—
+### 17. Modification of regulation 12[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-  > (3A) Paragraph (3) does not apply if the document is available for inspection on the Greater London Authority’s website.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  ;
-- (c) for paragraph (4), there were substituted—
+### 18. Modification of the Schedule[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-  > (4) A copy of the spatial development strategy made available for inspection under regulation 9(3)(c) must remain so available until the spatial development strategy is altered or replaced.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  .
+### 19. Transitional provision: availability of the published spatial development strategy[^c-75bf7198b785de2406ecc72fcdcbd928]
 
-### 17. Modification of regulation 12
-
-Regulation 12 (availability of the spatial development strategy) has effect as if it were omitted.
-
-### 18. Modification of the Schedule
-
-In the Schedule (prescribed forms), Form 3 (notice of publication of the spatial development strategy) has effect as if—
-
-- (a) in the second paragraph—
-  - (i) after “public inspection” there were inserted “on the Greater London Authority’s website”;
-  - (ii) “on (3)” were omitted;
-- (b) in the notes—
-  - (i) in note (2), for the words from “place” to “inspection” there were substituted “website address at which the spatial development strategy can be found”;
-  - (ii) note (3) were omitted.
-
-### 19. Transitional provision: availability of the published spatial development strategy
-
-(1) Paragraph (2) applies if the Mayor publishes a spatial development strategy under section 337(1) of the GLA Act during the relevant period.
-
-(2) After the end of the relevant period, regulation 12(1) has effect, in relation to that strategy, as if it required the Mayor to take the necessary action as soon as reasonably practicable after the end of the relevant period.
-
-(3) For the purposes of paragraph (2), the necessary action is action to secure that printed copies of the spatial development strategy are made available for inspection during normal office hours at the principal office of the Greater London Authority and, on payment of any reasonable fee required by the Mayor, for purchase.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Signed by authority of the Secretary of State for the Environment, Transport and the Regions
 
@@ -457,6 +434,4 @@ A regulatory impact assessment has been prepared and copies can be obtained from
 
 [^c16026741]: Marginal citation: [Section 13](https://www.legislation.gov.uk/uksi/2000/1491/section/13) (1A) was inserted by section 344(4) of the [Greater London Authority Act 1999 (c.29)](https://www.legislation.gov.uk/ukpga/1999/29).
 
-[^c-2cd40b7630c9e13f1d91d4338535de22]: Textual amendment: Pt. 5 inserted (12.8.2020) by [The Town and Country Planning (Spatial Development Strategy) (Coronavirus) (Amendment) Regulations 2020 (S.I. 2020/765)](https://www.legislation.gov.uk/uksi/2020/765), [regs. 1](https://www.legislation.gov.uk/uksi/2020/765/regulation/1), [2](https://www.legislation.gov.uk/uksi/2020/765/regulation/2)
-
-[^c-cc88aaae3cfa7fb2a426d049110369fb]: Textual amendment: Words in reg. 14(2) substituted (24.12.2020) by [The Town and Country Planning (Local Planning, Development Management Procedure, Listed Buildings etc.) (England) (Coronavirus) (Amendment) Regulations 2020 (S.I. 2020/1398)](https://www.legislation.gov.uk/uksi/2020/1398), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1398/regulation/1/2), [2](https://www.legislation.gov.uk/uksi/2020/1398/regulation/2)
+[^c-75bf7198b785de2406ecc72fcdcbd928]: Textual amendment: [Pt. 5](https://www.legislation.gov.uk/uksi/2000/1491/part/5) omitted (26.11.2026) by virtue of [The Strategic Planning (Consequential and Miscellaneous Amendments) Regulations 2026 (S.I. 2026/1164)](https://www.legislation.gov.uk/uksi/2026/1164), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1164/regulation/1/2), [4](https://www.legislation.gov.uk/uksi/2026/1164/regulation/4)

@@ -11,11 +11,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [Office of Communications Act 2002](../uk-parliament/acts/public/2002/11-office-of-communications-act-2002.md) — 9 regulations on this topic made under it
 - [Digital Switchover (Disclosure of Information) Act 2007](../uk-parliament/acts/public/2007/8-digital-switchover-disclosure-of-information-act-2007.md) *(changes pending)* — 3 regulations on this topic made under it
+- [Media Act 2024](../uk-parliament/acts/public/2024/15-media-act-2024/README.md) *(changes pending)* — 3 regulations on this topic made under it
 - [Requirements of Writing (Scotland) Act 1995](../uk-parliament/acts/public/1995/7-requirements-of-writing-scotland-act-1995/README.md) *(changes pending)* — 3 regulations on this topic made under it
 
 ## Regulations
 
-357 in force.
+358 in force.
 
 **2026**
 
@@ -26,6 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Electronic Commerce (Amendment and Consequential Provision) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/407-the-electronic-commerce-amendment-and-consequential-provision-regulations-2026.md) *(as originally made)*
 - [The Electronic Communications and Wireless Telegraphy (Amendment and Saving Provision) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1119-the-electronic-communications-and-wireless-telegraphy-amendment-and-saving-provi.md) *(as originally made)*
 - [The Intimate Image Reports (Trusted Flagger) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1107-the-intimate-image-reports-trusted-flagger-regulations-2026.md) *(as originally made)*
+- [The Media Act 2024 (Commencement No. 5) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1304-the-media-act-2024-commencement-no-5-regulations-2026.md) *(as originally made)*
 - [The On-demand Programme Services (Tier 1 Services) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/235-the-on-demand-programme-services-tier-1-services-regulations-2026.md) *(as originally made)*
 - [The Online Safety (CSEA Content Reporting by Regulated User-to-User Service Providers) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/268-the-online-safety-csea-content-reporting-by-regulated-user-to-user-service-provi.md) *(as originally made)*
 - [The Online Safety Act 2023 (Commencement No. 7) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/262-the-online-safety-act-2023-commencement-no-7-regulations-2026.md) *(as originally made)*

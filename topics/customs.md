@@ -9,14 +9,15 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Taxation (Cross-border Trade) Act 2018](../uk-parliament/acts/public/2018/22-taxation-cross-border-trade-act-2018/README.md) *(changes pending)* — 146 regulations on this topic made under it
 - [Export Control Act 2002](../uk-parliament/acts/public/2002/28-export-control-act-2002.md) — 53 regulations on this topic made under it
 - [Customs and Excise Management Act 1979](../uk-parliament/acts/public/1979/2-customs-and-excise-management-act-1979/README.md) *(changes pending)* — 45 regulations on this topic made under it
-- [Finance Act 2003](../uk-parliament/acts/public/2003/14-finance-act-2003/README.md) *(changes pending)* — 23 regulations on this topic made under it
+- [Finance Act 2003](../uk-parliament/acts/public/2003/14-finance-act-2003/README.md) *(changes pending)* — 24 regulations on this topic made under it
 
 ## Regulations
 
-289 in force.
+290 in force.
 
 **2026**
 
+- [The Customs (Contravention of a Relevant Rule) (Maximum Penalty) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1329-the-customs-contravention-of-a-relevant-rule-maximum-penalty-amendment-order-202.md) *(as originally made)*
 - [The Customs (Miscellaneous Amendments) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/605-the-customs-miscellaneous-amendments-regulations-2026.md) *(as originally made)*
 - [The Customs (Northern Ireland) (EU Exit) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/418-the-customs-northern-ireland-eu-exit-amendment-no-2-regulations-2026.md) *(as originally made)*
 - [The Customs (Northern Ireland) (EU Exit) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/393-the-customs-northern-ireland-eu-exit-amendment-regulations-2026.md)
@@ -192,7 +193,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Customs (Modification and Amendment) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1500-1999/1629-the-customs-modification-and-amendment-eu-exit-regulations-2020.md)
 - [The Customs (Northern Ireland) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1500-1999/1605-the-customs-northern-ireland-eu-exit-regulations-2020.md)
 - [The Customs (Origin of Chargeable Goods) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1433-the-customs-origin-of-chargeable-goods-eu-exit-regulations-2020.md)
-- [The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1431-the-customs-reliefs-from-a-liability-to-import-duty-and-miscellaneous-amendments.md) *(changes pending)*
+- [The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1431-the-customs-reliefs-from-a-liability-to-import-duty-and-miscellaneous-amendments.md)
 - [The Customs (Tariff Quotas) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1432-the-customs-tariff-quotas-eu-exit-regulations-2020.md)
 - [The Customs (Tariff-free Access for Goods from British Overseas Territories) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1434-the-customs-tariff-free-access-for-goods-from-british-overseas-territories-eu-ex.md)
 - [The Customs (Transitional Arrangements) (EU Exit) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1088-the-customs-transitional-arrangements-eu-exit-regulations-2020.md)

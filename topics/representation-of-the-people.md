@@ -421,7 +421,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Representation of the People (Postal Voting for Local Government Elections) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/263-the-representation-of-the-people-postal-voting-for-local-government-elections-sc.md) *(as originally made)*
 - [The Representation of the People (Scotland) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/925-the-representation-of-the-people-scotland-amendment-regulations-2007.md) *(as originally made)*
 - [The Scottish Local Government Elections Amendment Order 2007](../scotland/regulations/2007/0000-0499/379-the-scottish-local-government-elections-amendment-order-2007.md) *(as originally made)*
-- [The Scottish Local Government Elections Order 2007](../scotland/regulations/2007/0000-0499/42-the-scottish-local-government-elections-order-2007/README.md) *(as originally made)*
+- [The Scottish Local Government Elections Order 2007](../scotland/regulations/2007/0000-0499/42-the-scottish-local-government-elections-order-2007/README.md) *(changes pending)*
 
 **2006**
 

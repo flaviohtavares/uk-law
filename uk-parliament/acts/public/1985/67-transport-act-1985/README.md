@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1985-10-30'
-text_date: '2026-06-30'
+text_date: '2026-11-26'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1985/67
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Transport Act 1985
 
-> **Warning: changes not yet applied to this text (54).** Text as at 2026-06-30. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
+> **Warning: changes not yet applied to this text (54).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/1985/67
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 2. Interpretation[^c-211f3a8b84999b812256f27546db3002]
+## 2. Interpretation
 
 *Extent: N.I.*
 
@@ -90,8 +90,6 @@ summary: ''
 - (b) *quantum satis* means that no maximum level of permitted miscellaneous additive in or on a corresponding food is specified but that in or on such food a permitted miscellaneous additive may be used in accordance with good manufacturing practice at a level not higher than is necessary to achieve the intended purpose and provided that such use does not mislead the consumer.
 
 ## Annotations
-
-[^c-211f3a8b84999b812256f27546db3002]: Commencement: Reg. 2 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)
 
 [^f00003]: Footnote: [S.R. 1996 No. 49](https://www.legislation.gov.uk/nisr/1996/49)
 

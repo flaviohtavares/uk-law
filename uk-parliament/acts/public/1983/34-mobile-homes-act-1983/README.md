@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1983-05-13'
-text_date: '2026-04-01'
+text_date: '2026-11-09'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/1983/34
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Mobile Homes Act 1983
 
-> **Warning: changes not yet applied to this text (27).** Text as at 2026-04-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/34
+> **Warning: changes not yet applied to this text (27).** Text as at 2026-11-09. See https://www.legislation.gov.uk/changes/affected/ukpga/1983/34
 >
 > Extent: England, Wales, Scotland.
 

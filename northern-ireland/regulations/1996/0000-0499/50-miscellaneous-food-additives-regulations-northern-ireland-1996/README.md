@@ -10,7 +10,7 @@ extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/50
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1996/50/data.pdf
-pending_changes: 401
+pending_changes: 23
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # Miscellaneous Food Additives Regulations (Northern Ireland) 1996
 
-> **Warning: changes not yet applied to this text (401).** Text as at 1996-02-28. See https://www.legislation.gov.uk/changes/affected/nisr/1996/50
+> **Warning: changes not yet applied to this text (23).** Text as at 1996-02-28. See https://www.legislation.gov.uk/changes/affected/nisr/1996/50
 >
 > Extent: Northern Ireland.
 

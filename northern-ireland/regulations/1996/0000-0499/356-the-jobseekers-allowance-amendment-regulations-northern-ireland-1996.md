@@ -3,14 +3,14 @@ title: The Jobseeker’s Allowance (Amendment) Regulations (Northern Ireland) 19
 id: nisr/1996/356
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1996-08-01'
-text_date: '1996-08-01'
+text_date: '2016-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/356
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1996/356/data.pdf
-pending_changes: 19
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,13 +18,11 @@ summary: ''
 
 # The Jobseeker’s Allowance (Amendment) Regulations (Northern Ireland) 1996
 
-> **Warning: changes not yet applied to this text (19).** Text as at 1996-08-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/356
+> Text as at 2016-04-01.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 1996 No. 356
 
@@ -267,9 +265,9 @@ In Part I of Schedule 1 to the Jobseeker’s Allowance Regulations (applicable a
 
   .
 
-### 17. New housing costs[^c-7f7c065fcb5a91ba33cc5dea9fd8ce0b]
+### 17. New housing costs[^c-f9287dcfa6c89e3d205d675017519c50][^c-7f7c065fcb5a91ba33cc5dea9fd8ce0b]
 
-In Schedule 2 to the Jobseeker’s Allowance Regulations (housing costs) in paragraph 7(5) for “(i) to (iii)” there shall be substituted “(i) to (iv)”.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 18. Disregards[^c-f81e479c788f6fa38b1fcbcc2bc71257]
 
@@ -328,46 +326,48 @@ Articles 6(2) and (5), 11(1) and (10), 14(1) and (4), 15(1), 21(7) and (8) and 2
 
 [^f00001]: Footnote: S.I. [1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705)
 
-[^c-f87fbf7240bd8e47e9217cb23ecd012e]: Commencement: Reg. 1 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-f87fbf7240bd8e47e9217cb23ecd012e]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/1996/356/regulation/1) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
 [^f00002]: Footnote: [S.R. 1996 No. 198](https://www.legislation.gov.uk/nisr/1996/198)
 
-[^c-ab32f4188de58fbaca45b945f600907c]: Commencement: Reg. 2 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-ab32f4188de58fbaca45b945f600907c]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/1996/356/regulation/2) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-74aa3db8c0b04a60eee80fdbff8df827]: Commencement: Reg. 3 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-74aa3db8c0b04a60eee80fdbff8df827]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/1996/356/regulation/3) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-1333083489261e38f1da273e78aa3f11]: Commencement: Reg. 4 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-1333083489261e38f1da273e78aa3f11]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/1996/356/regulation/4) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
 [^f00003]: Footnote: [1965 c. 19 (N.I.)](https://www.legislation.gov.uk/apni/1965/19)
 
-[^c-690b1aaa09607a26ff20bc403173d55e]: Commencement: Reg. 5 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-690b1aaa09607a26ff20bc403173d55e]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/1996/356/regulation/5) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-c94be201d390b3239ece3be37f3c1252]: Commencement: Reg. 6 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-c94be201d390b3239ece3be37f3c1252]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/1996/356/regulation/6) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-f2659efdcf41e906fee791c6166af51d]: Commencement: Reg. 7 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-f2659efdcf41e906fee791c6166af51d]: Commencement: [Reg. 7](https://www.legislation.gov.uk/nisr/1996/356/regulation/7) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-f878ca0736984c7981770d4236deb0ec]: Commencement: Reg. 8 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-f878ca0736984c7981770d4236deb0ec]: Commencement: [Reg. 8](https://www.legislation.gov.uk/nisr/1996/356/regulation/8) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
 [^f00004]: Footnote: S.I. [1993/1661](https://www.legislation.gov.uk/uksi/1993/1661)
 
-[^c-be1a51a96068b050e4028bcd050ff3c1]: Commencement: Reg. 9 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-be1a51a96068b050e4028bcd050ff3c1]: Commencement: [Reg. 9](https://www.legislation.gov.uk/nisr/1996/356/regulation/9) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
 [^f00005]: Footnote: Paragraph (1B) is inserted by regulation 10 of these Regulations
 
-[^c-365ccc0b25a2cbea11dd1de17b1ab7ef]: Commencement: Reg. 10 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-365ccc0b25a2cbea11dd1de17b1ab7ef]: Commencement: [Reg. 10](https://www.legislation.gov.uk/nisr/1996/356/regulation/10) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-ff80a052ff54d2b18ee74f2e1c8101be]: Commencement: Reg. 11 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-ff80a052ff54d2b18ee74f2e1c8101be]: Commencement: [Reg. 11](https://www.legislation.gov.uk/nisr/1996/356/regulation/11) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-e068fffaf00ea5141463cd2d6087a2b8]: Commencement: Reg. 12 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-e068fffaf00ea5141463cd2d6087a2b8]: Commencement: [Reg. 12](https://www.legislation.gov.uk/nisr/1996/356/regulation/12) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-93a3b1441a33ca436f97873874d3ba48]: Commencement: Reg. 13 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-93a3b1441a33ca436f97873874d3ba48]: Commencement: [Reg. 13](https://www.legislation.gov.uk/nisr/1996/356/regulation/13) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-d2afd48c7953f93ad1ba2b977c403a14]: Commencement: Reg. 14 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-d2afd48c7953f93ad1ba2b977c403a14]: Commencement: [Reg. 14](https://www.legislation.gov.uk/nisr/1996/356/regulation/14) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-a28809a7575c920f17f8261bb86de0c6]: Commencement: Reg. 15 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-a28809a7575c920f17f8261bb86de0c6]: Commencement: [Reg. 15](https://www.legislation.gov.uk/nisr/1996/356/regulation/15) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-5781d1401289d415a13d036bc823177d]: Commencement: Reg. 16 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-5781d1401289d415a13d036bc823177d]: Commencement: [Reg. 16](https://www.legislation.gov.uk/nisr/1996/356/regulation/16) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
 
-[^c-7f7c065fcb5a91ba33cc5dea9fd8ce0b]: Commencement: Reg. 17 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-f9287dcfa6c89e3d205d675017519c50]: Textual amendment: [Reg. 17](https://www.legislation.gov.uk/nisr/1996/356/regulation/17) revoked (1.4.2016) by [The Social Security (Housing Costs Amendments) Regulations (Northern Ireland) 2016 (S.R. 2016/44)](https://www.legislation.gov.uk/nisr/2016/44), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2016/44/regulation/1/1), [Sch.](https://www.legislation.gov.uk/nisr/2016/44/schedule) (with [reg. 6](https://www.legislation.gov.uk/nisr/2016/44/regulation/6))
 
-[^c-f81e479c788f6fa38b1fcbcc2bc71257]: Commencement: Reg. 18 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+[^c-7f7c065fcb5a91ba33cc5dea9fd8ce0b]: Commencement: [Reg. 17](https://www.legislation.gov.uk/nisr/1996/356/regulation/17) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)
+
+[^c-f81e479c788f6fa38b1fcbcc2bc71257]: Commencement: [Reg. 18](https://www.legislation.gov.uk/nisr/1996/356/regulation/18) in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/356/regulation/1/1)

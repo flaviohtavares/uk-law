@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '1994-07-11'
-text_date: '2020-12-31'
+text_date: '2026-11-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/1994/1624
 pdf_urls:
@@ -18,7 +18,7 @@ summary: ''
 
 # The Employment Tribunals Extension of Jurisdiction (Scotland) Order 1994
 
-> Text as at 2020-12-31.
+> Text as at 2026-11-09.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -93,8 +93,8 @@ Proceedings on a contract claim may be brought before an employment tribunal by 
 
 Subject to[^c-d8e407126402f48b6e05e103279307ad] article[^c-6024b1afe902f06aa45d21fe74817844][^c-4de232d8616bdf55d11005d72fa2a0a9] 8B, an employment tribunal shall not entertain a complaint in respect of an employee’s contract claim unless it is presented—
 
-- (a) within the period of three months beginning with the effective date of termination of the contract giving rise to the claim, or
-- (b) where there is no effective date of termination, within the period of three months beginning with the last day upon which the employee worked in the employment which has terminated, or
+- (a) within the period of six[^c-b761de563814280a41222143887fbdf0] months beginning with the effective date of termination of the contract giving rise to the claim, or
+- (b) where there is no effective date of termination, within the period of six[^c-19ac9d48eeb243f7e7c742f32943125b] months beginning with the last day upon which the employee worked in the employment which has terminated, or
 - (ba)[^c-0662ebe49e1b34a11e7ac14191f92444] where the period within which a complaint must be presented in accordance with paragraph (a) or (b) is extended by regulation 15 of the Employment Act 2002 (Dispute Resolution) Regulations 2004, the period within which the complaint must be presented shall be the extended period rather than the period in paragraph (a) or (b),
 - (c) where the tribunal is satisfied that it was not reasonably practicable for the complaint to be presented within whichever of those periods is applicable, within such further period as the tribunal considers reasonable.
 
@@ -178,6 +178,10 @@ The Order contains a transitional provision.
 [^c-6024b1afe902f06aa45d21fe74817844]: Textual amendment: Word in [art. 7](https://www.legislation.gov.uk/uksi/1994/1624/article/7) substituted (31.12.2020) by [The Cross-Border Mediation (EU Directive) (EU Exit) Regulations 2019 (S.I. 2019/469)](https://www.legislation.gov.uk/uksi/2019/469), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/469/regulation/1/1), [Sch. 1 para. 19(2)](https://www.legislation.gov.uk/uksi/2019/469/schedule/1/paragraph/19/2) (with [reg. 5](https://www.legislation.gov.uk/uksi/2019/469/regulation/5)) (as amended by [S.I. 2020/1493](https://www.legislation.gov.uk/uksi/2020/1493), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2020/1493/regulation/1/1), [4(5)(6)](https://www.legislation.gov.uk/uksi/2020/1493/regulation/4/5/6)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-4de232d8616bdf55d11005d72fa2a0a9]: Textual amendment: Words in [art. 7](https://www.legislation.gov.uk/uksi/1994/1624/article/7) substituted (6.4.2014) by [The Employment Tribunals Act 1996 (Application of Conciliation Provisions) Order 2014 (S.I. 2014/431)](https://www.legislation.gov.uk/uksi/2014/431), [art. 1](https://www.legislation.gov.uk/uksi/2014/431/article/1), [Sch. para. 14](https://www.legislation.gov.uk/uksi/2014/431/schedule/paragraph/14)
+
+[^c-b761de563814280a41222143887fbdf0]: Textual amendment: Word in [art. 7(a)](https://www.legislation.gov.uk/uksi/1994/1624/article/7/a) substituted (9.11.2026) by [The Employment Tribunals Extension of Jurisdiction (Amendment) (Scotland) Order 2026 (S.S.I. 2026/327)](https://www.legislation.gov.uk/ssi/2026/327), [arts. 1](https://www.legislation.gov.uk/ssi/2026/327/article/1), [2(2)](https://www.legislation.gov.uk/ssi/2026/327/article/2/2) (with [art. 3](https://www.legislation.gov.uk/ssi/2026/327/article/3))
+
+[^c-19ac9d48eeb243f7e7c742f32943125b]: Textual amendment: Word in [art. 7(b)](https://www.legislation.gov.uk/uksi/1994/1624/article/7/b) substituted (9.11.2026) by [The Employment Tribunals Extension of Jurisdiction (Amendment) (Scotland) Order 2026 (S.S.I. 2026/327)](https://www.legislation.gov.uk/ssi/2026/327), [arts. 1](https://www.legislation.gov.uk/ssi/2026/327/article/1), [2(2)](https://www.legislation.gov.uk/ssi/2026/327/article/2/2) (with [art. 3](https://www.legislation.gov.uk/ssi/2026/327/article/3))
 
 [^c-0662ebe49e1b34a11e7ac14191f92444]: Textual amendment: [Art. 7(ba)](https://www.legislation.gov.uk/uksi/1994/1624/article/7/ba) inserted (1.10.2004) by [The Employment Act 2002 (Dispute Resolution) Regulations 2004 (S.I. 2004/752)](https://www.legislation.gov.uk/uksi/2004/752), [regs. 1](https://www.legislation.gov.uk/uksi/2004/752/regulation/1), [17(d)](https://www.legislation.gov.uk/uksi/2004/752/regulation/17/d) (with [reg. 18](https://www.legislation.gov.uk/uksi/2004/752/regulation/18))
 

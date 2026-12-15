@@ -3,7 +3,7 @@ title: The Immigration (Isle of Man) Order 2008, SCHEDULE 1
 act: The Immigration (Isle of Man) Order 2008
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2008-03-13'
+text_date: '2019-03-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/680/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Immigration (Isle of Man) Order 2008, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (308).** Text as at 2008-03-13. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
+> **Warning: changes not yet applied to this text (77).** Text as at 2019-03-14. See https://www.legislation.gov.uk/changes/affected/uksi/2008/680
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -21,6 +21,8 @@ summary: ''
 *Extent: E+W+S+N.I.*
 
 Preamble
+
+[^c-f0cfe7b78391aa49584c1fe3e8ac867c]
 
 - Section 36 (power to extend provisions to the Islands) of the 1971 Act, including—
   - (a) that section as it applies to subsection (7) of section 53 (citation, commencement and extent) of the 1981 Act by virtue of subsection (5) of section 53 of that Act; and

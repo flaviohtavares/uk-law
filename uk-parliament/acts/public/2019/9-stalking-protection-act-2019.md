@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2019-03-15'
-text_date: '2023-02-07'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2019/9
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2019/9/pdfs/ukpgaen_20190009_en.pdf
 - http://www.legislation.gov.uk/ukpga/2019/9/pdfs/ukpga_20190009_en.pdf
 - http://www.legislation.gov.uk/ukpga/2019/9/data.pdf
-pending_changes: 28
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Stalking Protection Act 2019
 
-> **Warning: changes not yet applied to this text (28).** Text as at 2023-02-07. See https://www.legislation.gov.uk/changes/affected/ukpga/2019/9
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2019/9
 >
 > Extent: England, Wales.
 
@@ -38,18 +38,31 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 ## Stalking protection orders
 
+### A1. Meaning of “stalking protection order”[^c-cf12c5a0deea21b9ec33ed49473246b5]
+
+(1) In this Act “**stalking protection order**” means an order under this Act which, for the purpose of preventing a person from carrying out acts associated with stalking—
+
+- (a) prohibits the person from doing anything described in the order;
+- (b) requires the person to do anything described in the order.
+
+(2) See [section 2A](https://www.legislation.gov.uk/ukpga/1997/40/section/2A) of the [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40/contents) for examples of acts associated with stalking.
+
+(3) This Act provides for the making of a stalking protection order—
+
+- (a) on an application under [section 1](https://www.legislation.gov.uk/ukpga/2019/9/section/1)[(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/1) (see [section 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2)), or
+- (b) where a person is acquitted of an offence, successfully appeals against a conviction for an offence or is dealt with in respect of certain findings (see section 2A).
+
+(4) See also Chapter 3A of [Part 11](https://www.legislation.gov.uk/ukpga/2020/17/part/11) of the [Sentencing Code](https://www.legislation.gov.uk/ukpga/2020/17/contents) (stalking protection orders on conviction).
+
 ### 1. Applications for orders[^c-c86c9b16879db032ab24642e60858e56]
 
-(1) A chief officer of police may apply to a magistrates' court for an order (a “stalking protection order”) in respect of a person (the “defendant”) if it appears to the chief officer that—
+(1) A chief officer of police may apply to a magistrates' court for a stalking protection order[^c-4f3640d18baba18ae792d31e61445aef] in respect of a person (the “defendant”) if it appears to the chief officer that—
 
 - (a) the defendant has carried out acts associated with stalking,
 - (b) the defendant poses a risk associated with stalking to another person, and
 - (c) there is reasonable cause to believe the proposed order is necessary to protect another person from such a risk (whether or not the other person was the victim of the acts mentioned in paragraph (a)).
 
-(2) A stalking protection order is an order which, for the purpose of preventing the defendant from carrying out acts associated with stalking—
-
-- (a) prohibits the defendant from doing anything described in the order, or
-- (b) requires the defendant to do anything described in the order.
+(2)[^c-358f5eae8f6c6830ddd3853aa226eed6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (3) A chief officer of police for a police area in England and Wales may apply for a stalking protection order only in respect of a person—
 
@@ -66,17 +79,17 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 - (a) whether the acts mentioned in subsection (1)(a) were carried out in a part of the United Kingdom or elsewhere, or
 - (b) whether they were carried out before or after the commencement of this section.
 
-(6) See section 2A of the Protection from Harassment Act 1997 for examples of acts associated with stalking.
+(6)[^c-cf6bbc4031dbd45642f0d1750b2d305a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### 2. Power to make orders[^c-136e1d2a471a07d7b12969ee7ab6a535]
+### 2. Power to make orders on application[^c-136e1d2a471a07d7b12969ee7ab6a535][^c-d8bfc0828f610af5c51735b79de04fbe]
 
-(1) A magistrates' court may make a stalking protection order on an application under section 1(1) if satisfied that—
+(1) A magistrates' court may make a stalking protection order on an application under section 1(1) if satisfied on the balance of probabilities[^c-08698a91350d6dbb49e79c1dcf7f6555] that—
 
 - (a) the defendant has carried out acts associated with stalking,
 - (b) the defendant poses a risk associated with stalking to another person, and
 - (c) the proposed order is necessary to protect another person from such a risk (whether or not the other person was the victim of the acts mentioned in paragraph (a)).
 
-(2) A magistrates' court may include a prohibition or requirement in a stalking protection order only if satisfied that the prohibition or requirement is necessary to protect the other person from a risk associated with stalking.
+(2) A magistrates' court may include a prohibition or requirement in a stalking protection order only if satisfied on the balance of probabilities[^c-d6ff20d863fd06770e521e72e8b678f4] that the prohibition or requirement is necessary to protect the other person from a risk associated with stalking.
 
 (3) Prohibitions or requirements must, so far as practicable, be such as to avoid—
 
@@ -94,6 +107,22 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 (7) The court may not include any prohibition or requirement in the new stalking protection order which is incompatible with a prohibition or requirement in the earlier stalking protection order.
 
+### 2A. Power to make orders on acquittal etc[^c-6178f6206aff32677f12d97520511f3f]
+
+(1) This section applies where—
+
+- (a) a defendant is acquitted of any offence by or before a court,
+- (b) a court allows a defendant’s appeal against a conviction for any offence, or
+- (c) a court deals with a defendant in respect of a finding that—
+  - (i) the defendant is not guilty of any offence by reason of insanity, or
+  - (ii) the defendant is under a disability and has done the act charged against the defendant in respect of any offence.
+
+(2) The court may make a stalking protection order under this section in respect of the defendant if satisfied on the balance of probabilities of the matters mentioned in paragraphs (a) to (c) of [section 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2)(1).
+
+(3) [Section 1](https://www.legislation.gov.uk/ukpga/2019/9/section/1)(4) applies for the purposes of this section.
+
+(4) [Section 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2)(2) to (7) apply for the purposes of this section (references to a magistrates’ court being read as references to the court).
+
 ### 3. Duration of orders[^c-6e5fecd7e6904b15629544ea50d0cad1]
 
 (1) A stalking protection order has effect—
@@ -107,7 +136,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 ### 4. Variations, renewals and discharges[^c-bec2d98f7bfb83bae099ab2e4612b03b]
 
-(1) The defendant or a relevant chief officer of police (see section 14(1)) may apply to a magistrates' court for an order varying, renewing or discharging a stalking protection order.
+(1) The defendant or a relevant chief officer of police (see section 14(1)) may apply to an appropriate[^c-35f4760347f7cdae84c02002b337c4f4] court for an order varying, renewing or discharging a stalking protection order.
 
 (2) Before making a decision on an application under subsection (1), the court must hear—
 
@@ -118,10 +147,22 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 (4) But the court may not—
 
-- (a) in renewing or varying an order, impose an additional prohibition or requirement unless satisfied that it is necessary to do so in order to protect a person from a risk associated with stalking;
+- (a) in renewing or varying an order, impose an additional prohibition or requirement unless satisfied on the balance of probabilities[^c-4d095125a43cc5a2b63958022ebc2ac5] that it is necessary to do so in order to protect a person from a risk associated with stalking;
 - (b) discharge an order before the end of 2 years beginning with the day on which the order was made without the consent of the defendant and—
-  - (i) where the application was made by a chief officer of police, that chief officer, or
-  - (ii) in any other case, the chief officer of police who applied for the stalking protection order and (if different) the chief officer of police for the area in which the defendant resides, if that area is in England or Wales.
+  - (i)[^c-cea430285de8595d997dca09e7066ff7] where the application was made by a chief officer of police, that chief officer;
+  - (ii) where the application was made by the defendant and relates to a stalking protection order made under [section 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2), the chief officer of police who applied for the order and (if different) the chief officer of police for the area in which the defendant resides, if that area is in England or Wales;
+  - (iii) where the application was made by the defendant and relates to a stalking protection order made under section 2A, the chief officer of police for the area in which the defendant resides, if that area is in England or Wales.
+
+(5)[^c-d6357712ee9377f85f6e885e96cf506a] In [subsection (1)](https://www.legislation.gov.uk/ukpga/2019/9/section/4) “**appropriate court**” means—
+
+- (a) where the stalking protection order was made by a court other than a youth court—
+  - (i) the court that made the order, or
+  - (ii) if the order was made by a magistrates’ court, any other magistrates’ court acting in the local justice area in which that court acts;
+- (b) where the stalking protection order was made by a youth court—
+  - (i) if the defendant is under the age of 18 at the time the application is made, the youth court that made the order, or any other youth court acting in the local justice area in which that court acts;
+  - (ii) if the defendant is aged 18 or over at the time the application is made, any magistrates’ court acting in the local justice area in which the youth court that made the order acts.
+
+(6) For the purposes of this section, a stalking protection order made in the circumstances mentioned in section 2A(1)(b) is to be treated as an order made by the court by or before which the defendant was convicted.
 
 ### 5. Interim stalking protection orders[^c-e7c75003c71b539d66d0993a734af540]
 
@@ -167,25 +208,37 @@ A stalking protection order and an interim stalking protection order must specif
 
 ### 7. Appeals[^c-97e42f673146f945461308bf56316f2c]
 
-(1) A defendant may appeal to the Crown Court against—
+(1) A defendant may appeal [^c-2788912509c7311cc4063a6963c376e1]... against—
 
-- (a) the making of a stalking protection order,
+- (a) the making of a stalking protection order by a magistrates’ court, a youth court or the Crown Court[^c-1c4e4ffc7f2183c722904360588eb450],
 - (b) the making of an interim stalking protection order,
 - (c) the making of an order under section 4 on an application by a chief officer of police, or
 - (d) the refusal to make an order under section 4 on an application by the defendant.
 
-(2) A chief officer of police who applied for a stalking protection order, an interim stalking protection order or an order under section 4 may appeal to the Crown Court against—
+(2) A chief officer of police who applied for a stalking protection order, an interim stalking protection order or an order under section 4 may appeal [^c-910f11408337bfc2fcc927023748692a]... against—
 
 - (a) the refusal to make a stalking protection order,
 - (b) the refusal to make an interim stalking protection order, or
 - (c) the refusal to make an order under section 4 on an application by the chief officer.
 
-(3) A relevant chief officer of police (see section 14(1)) may appeal to the Crown Court against the making of an order under section 4 on an application by the defendant.
+(3) A relevant chief officer of police (see section 14(1)) may appeal [^c-a7eddbf5a4ee2a551524170853c9bb29]... against the making of an order under section 4 on an application by the defendant.
 
-(4) On any such appeal, the Crown Court may make—
+(3A)[^c-e3b5cd5311653cdb27fe41eea63adb0b] An appeal under subsection (1), (2) or (3) is to be made—
+
+- (a) where the appeal is against a decision of the Crown Court, to the Court of Appeal;
+- (b) in any other case, to the Crown Court.
+
+(3B) An appeal under subsection (1), (2) or (3) to the Court of Appeal may be made only with the permission of that court.
+
+(4) On any such appeal, the court[^c-ededc5a638cb8d12237487b9af812d9e] may make—
 
 - (a) such orders as may be necessary to give effect to its determination of the appeal, and
 - (b) such incidental or consequential orders as appear to it to be appropriate.
+
+(5)[^c-452b94d2c044cfc578177fe2e2546c3c] For the purposes of [section 4](https://www.legislation.gov.uk/ukpga/2019/9/section/4) (variations, renewals and discharges)—
+
+- (a) a stalking protection order that has been confirmed, varied or renewed on an appeal under this section remains an order of the court that first made it;
+- (b) a stalking protection order made by a court on an appeal under this section is to be treated as an order made by the court whose decision was appealed against.
 
 ### 8. Offence of breaching stalking protection order etc[^c-d0b3f92d29a3589e7f69538859f0d557]
 
@@ -243,6 +296,8 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 (7) The requirements imposed by this section apply to the person as from the final day, but as if the reference in subsection (1) to the date of service of the order were a reference to the final day.
 
+(8)[^c-64f4ccdbf438f1eb127955dd6e5dfac0] In this section, references to a stalking protection order include an order under section 364B of the [Sentencing Code](https://www.legislation.gov.uk/ukpga/2020/17/contents) (power to make stalking protection orders on conviction).
+
 ### 10. Method of notification and related matters[^c-d0d17b3d038c20792d9a88c0893ab4de]
 
 (1) A person whose home address is in England or Wales gives a notification under section 9(1), (3) or (4) by—
@@ -252,13 +307,15 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 (2) A person who does not have a home address in England or Wales gives a notification under section 9(1), (3) or (4) by—
 
-- (a) attending at a police station in the local police area in which the magistrates' court which last made a stalking protection order or an interim stalking protection order in respect of the person is situated, and
+- (a) attending at a police station in the local police area in which the [^c-578418c0b83a897995ef508250f1e018]... court which last made a stalking protection order or an interim stalking protection order in respect of the person is situated, and
 - (b) giving an oral notification to a police officer, or to any person authorised for the purpose by the officer in charge of the station.
 
 (3) In relation to a person giving a notification under section 9(4), the references in subsections (1) and (2) to the person's home address are references to—
 
 - (a) the person's new home address if the person gives the notification after changing home address, or
 - (b) the person's old home address if the person gives the notification before changing home address.
+
+(3A)[^c-d5b2c95457d2ebfb952b30d968c89ff1] In subsection (2), the reference to a stalking protection order includes an order under section 364B of the [Sentencing Code](https://www.legislation.gov.uk/ukpga/2020/17/contents) (power to make stalking protection orders on conviction).
 
 (4) A notification given in accordance with this section must be acknowledged—
 
@@ -313,6 +370,8 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 (2) Section 127 of the Magistrates' Courts Act 1980 (time limits) does not apply to a complaint under any provision of this Act.
 
+(3)[^c-a86e11d5f9f91e5bcbb2023206b3fbbb] An application to the Crown Court under any provision of this Act is to be made in accordance with rules of court.
+
 ### 14. Interpretation[^c-82222f66318dfb2340af9066f88b2dcc]
 
 (1) In this Act—
@@ -324,7 +383,9 @@ must, before the end of the period of 3 days beginning with the date on which th
   - (c) the Commissioner of Police for the City of London;
   - (d) the chief constable of the British Transport Police;
   - (e) the chief constable of the Ministry of Defence Police;
-- “**defendant**” has the meaning given by section 1(1);
+- “[^c-1feb47b2a7e7560fdcaa2646a3e1839a]**defendant**”—
+  - (a) in relation to a stalking protection order under [section 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2), has the meaning given by [section 1](https://www.legislation.gov.uk/ukpga/2019/9/section/1)[(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/1);
+  - (b) in relation to a stalking protection order under section 2A, has the same meaning as in that section;
 - “**home address**”, in relation to a person, means—
   - (a) the address of the person's sole or main residence in the United Kingdom, or
   - (b) if the person has no such residence, the address or location of a place in the United Kingdom where the person can regularly be found and, if there is more than one such place, such of those places as the person may select;
@@ -332,14 +393,14 @@ must, before the end of the period of 3 days beginning with the date on which th
 - “**local police area**”, in relation to a person, means—
   - (a) the police area in which the person's home address is situated,
   - (b) in the absence of a home address, the police area in which the home address last notified is situated (whether that notification was in accordance with the requirements imposed by section 9 or in accordance with notification requirements under Part 2 of the Sexual Offences Act 2003), or
-  - (c) in the absence of a home address and of any such notification, the police area in which the magistrates' court which last made a stalking protection order or an interim stalking protection order in respect of the person is situated;
+  - (c) in the absence of a home address and of any such notification, the police area in which the [^c-85ca3e7a33d9060c36cae1b353daef68]... court which last made a stalking protection order or an interim stalking protection order in respect of the person is situated;
 - “magistrates' court”, in relation to a defendant under the age of 18, means youth court;
 - “**photograph**” includes any process by means of which an image may be produced;
 - “**relevant chief officer of police**”, in relation to an application for an order under section 4 or to an appeal under section 7, means—
   - (a) the chief officer of police for the area in which the defendant resides,
   - (b) a chief officer of police who believes that the defendant is in, or is intending to come to, that chief officer's police area, and
   - (c) the chief officer of police who applied for the stalking protection order to which the application or appeal relates;
-- “**stalking protection order**” has the meaning given by section 1(1).
+- “**stalking protection order**” has the meaning given by section A1(1)[^c-5cc4fbd05ce9a9a623505a06f890a12b].
 
 (2) In this Act, references to a “risk associated with stalking” are to be read in accordance with section 1(4).
 
@@ -355,19 +416,57 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 ## Annotations
 
+[^c-cf12c5a0deea21b9ec33ed49473246b5]: Textual amendment: [S. A1](https://www.legislation.gov.uk/ukpga/2019/9/section/A1) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(2)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/2), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
 [^c-c86c9b16879db032ab24642e60858e56]: Commencement: [S. 1](https://www.legislation.gov.uk/ukpga/2019/9/section/1) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
+[^c-4f3640d18baba18ae792d31e61445aef]: Textual amendment: Words in [s. 1(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/1/1) substituted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(3)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/3/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-358f5eae8f6c6830ddd3853aa226eed6]: Textual amendment: [S. 1(2)](https://www.legislation.gov.uk/ukpga/2019/9/section/1/2) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(3)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/3/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-cf6bbc4031dbd45642f0d1750b2d305a]: Textual amendment: [S. 1(6)](https://www.legislation.gov.uk/ukpga/2019/9/section/1/6) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(3)(c)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/3/c), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
 [^c-136e1d2a471a07d7b12969ee7ab6a535]: Commencement: [S. 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
+
+[^c-d8bfc0828f610af5c51735b79de04fbe]: Textual amendment: Words in [s. 2](https://www.legislation.gov.uk/ukpga/2019/9/section/2) heading inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(4)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/4/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-08698a91350d6dbb49e79c1dcf7f6555]: Textual amendment: Words in [s. 2(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/2/1) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(4)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/4/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-d6ff20d863fd06770e521e72e8b678f4]: Textual amendment: Words in [s. 2(2)](https://www.legislation.gov.uk/ukpga/2019/9/section/2/2) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(4)(c)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/4/c), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-6178f6206aff32677f12d97520511f3f]: Textual amendment: [S. 2A](https://www.legislation.gov.uk/ukpga/2019/9/section/2A) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(5)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/5), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
 
 [^c-6e5fecd7e6904b15629544ea50d0cad1]: Commencement: [S. 3](https://www.legislation.gov.uk/ukpga/2019/9/section/3) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
 [^c-bec2d98f7bfb83bae099ab2e4612b03b]: Commencement: [S. 4](https://www.legislation.gov.uk/ukpga/2019/9/section/4) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
+
+[^c-35f4760347f7cdae84c02002b337c4f4]: Textual amendment: Words in [s. 4(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/1) substituted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(6)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/6/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-4d095125a43cc5a2b63958022ebc2ac5]: Textual amendment: Words in [s. 4(4)(a)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/4/a) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(6)(b)(i)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/6/b/i), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-cea430285de8595d997dca09e7066ff7]: Textual amendment: [S. 4(4)(b)(i)-(iii)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/4/b/i) substituted for [s. 4(4)(b)(i)(ii)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/4/b/i) (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(6)(b)(ii)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/6/b/ii), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-d6357712ee9377f85f6e885e96cf506a]: Textual amendment: [S. 4(5)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/5)[(6)](https://www.legislation.gov.uk/ukpga/2019/9/section/4/6) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(6)(c)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/6/c), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
 
 [^c-e7c75003c71b539d66d0993a734af540]: Commencement: [S. 5](https://www.legislation.gov.uk/ukpga/2019/9/section/5) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
 [^c-6c6333d551af089e45decd82b551ecbe]: Commencement: [S. 6](https://www.legislation.gov.uk/ukpga/2019/9/section/6) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
 [^c-97e42f673146f945461308bf56316f2c]: Commencement: [S. 7](https://www.legislation.gov.uk/ukpga/2019/9/section/7) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
+
+[^c-2788912509c7311cc4063a6963c376e1]: Textual amendment: Words in [s. 7(1)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/1) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-1c4e4ffc7f2183c722904360588eb450]: Textual amendment: Words in [s. 7(1)(a)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/1/a) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-910f11408337bfc2fcc927023748692a]: Textual amendment: Words in [s. 7(2)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/2) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-a7eddbf5a4ee2a551524170853c9bb29]: Textual amendment: Words in [s. 7(3)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/3) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-e3b5cd5311653cdb27fe41eea63adb0b]: Textual amendment: [S. 7(3A)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/3A)[(3B)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/3B) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(c)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/c), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-ededc5a638cb8d12237487b9af812d9e]: Textual amendment: Words in [s. 7(4)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/4) substituted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(d)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/d), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-452b94d2c044cfc578177fe2e2546c3c]: Textual amendment: [S. 7(5)](https://www.legislation.gov.uk/ukpga/2019/9/section/7/5) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(7)(e)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/7/e), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
 
 [^c-d0b3f92d29a3589e7f69538859f0d557]: Commencement: S. 8 in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
@@ -381,7 +480,13 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 [^c-1e27ea7304915c14d890a41864d7869f]: Commencement: [S. 9](https://www.legislation.gov.uk/ukpga/2019/9/section/9) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
+[^c-64f4ccdbf438f1eb127955dd6e5dfac0]: Textual amendment: [S. 9(8)](https://www.legislation.gov.uk/ukpga/2019/9/section/9/8) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 129(3)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/129/3/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/b)
+
 [^c-d0d17b3d038c20792d9a88c0893ab4de]: Commencement: [S. 10](https://www.legislation.gov.uk/ukpga/2019/9/section/10) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
+
+[^c-578418c0b83a897995ef508250f1e018]: Textual amendment: Word in [s. 10(2)(a)](https://www.legislation.gov.uk/ukpga/2019/9/section/10/2/a) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(8)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/8), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-d5b2c95457d2ebfb952b30d968c89ff1]: Textual amendment: [S. 10(3A)](https://www.legislation.gov.uk/ukpga/2019/9/section/10/3A) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 129(3)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/129/3/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(b)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/b)
 
 [^c-02a42b9b9eee1ab426374a14d74e419b]: Commencement: S. 11 in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
@@ -395,4 +500,12 @@ must, before the end of the period of 3 days beginning with the date on which th
 
 [^c-39f22a8d0638927bbebcefd51b8f5852]: Commencement: [S. 13](https://www.legislation.gov.uk/ukpga/2019/9/section/13) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
 
+[^c-a86e11d5f9f91e5bcbb2023206b3fbbb]: Textual amendment: [S. 13(3)](https://www.legislation.gov.uk/ukpga/2019/9/section/13/3) inserted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(9)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/9), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
 [^c-82222f66318dfb2340af9066f88b2dcc]: Commencement: [S. 14](https://www.legislation.gov.uk/ukpga/2019/9/section/14) in force at 20.1.2020 by [S.I. 2020/26](https://www.legislation.gov.uk/uksi/2020/26), [reg. 2](https://www.legislation.gov.uk/uksi/2020/26/regulation/2)
+
+[^c-1feb47b2a7e7560fdcaa2646a3e1839a]: Textual amendment: Words in [s. 14](https://www.legislation.gov.uk/ukpga/2019/9/section/14) substituted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(10)(a)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/10/a), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-85ca3e7a33d9060c36cae1b353daef68]: Textual amendment: Word in [s. 14](https://www.legislation.gov.uk/ukpga/2019/9/section/14) omitted (26.11.2026) by virtue of [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(10)(b)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/10/b), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)
+
+[^c-5cc4fbd05ce9a9a623505a06f890a12b]: Textual amendment: Words in [s. 14](https://www.legislation.gov.uk/ukpga/2019/9/section/14) substituted (26.11.2026) by [Crime and Policing Act 2026 (c. 20)](https://www.legislation.gov.uk/ukpga/2026/20), [ss. 128(10)(c)](https://www.legislation.gov.uk/ukpga/2026/20/section/128/10/c), [255(1)](https://www.legislation.gov.uk/ukpga/2026/20/section/255/1); [S.I. 2026/1158](https://www.legislation.gov.uk/uksi/2026/1158), [reg. 4(a)](https://www.legislation.gov.uk/uksi/2026/1158/regulation/4/a)

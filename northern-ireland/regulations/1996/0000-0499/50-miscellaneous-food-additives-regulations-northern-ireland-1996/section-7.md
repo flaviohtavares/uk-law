@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 7. Offences, penalties and enforcement[^c-de1509a953c48b9e02a886baf7ae45e9]
+## 7. Offences, penalties and enforcement
 
 *Extent: N.I.*
 
@@ -27,7 +27,3 @@ summary: ''
 (2) Subject to paragraph (3), these Regulations shall be enforced and executed by each district council within its district.
 
 (3) The Department of Agriculture shall enforce and execute these Regulations in relation to milk in liquid milk plants.
-
-## Annotations
-
-[^c-de1509a953c48b9e02a886baf7ae45e9]: Commencement: Reg. 7 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

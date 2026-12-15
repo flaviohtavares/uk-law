@@ -688,7 +688,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 | year | in force |
 |---|---|
-| [2026](../scotland/regulations/2026/) | 215 |
+| [2026](../scotland/regulations/2026/) | 217 |
 | [2025](../scotland/regulations/2025/) | 206 |
 | [2024](../scotland/regulations/2024/) | 198 |
 | [2023](../scotland/regulations/2023/) | 190 |
@@ -706,7 +706,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2011](../scotland/regulations/2011/) | 282 |
 | [2010](../scotland/regulations/2010/) | 259 |
 | [2009](../scotland/regulations/2009/) | 248 |
-| [2008](../scotland/regulations/2008/) | 255 |
+| [2008](../scotland/regulations/2008/) | 253 |
 | [2007](../scotland/regulations/2007/) | 386 |
 | [2006](../scotland/regulations/2006/) | 397 |
 | [2005](../scotland/regulations/2005/) | 440 |

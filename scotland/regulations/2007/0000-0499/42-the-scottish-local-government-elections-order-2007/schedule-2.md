@@ -2,9 +2,9 @@
 title: The Scottish Local Government Elections Order 2007, SCHEDULE 2
 act: The Scottish Local Government Elections Order 2007
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-17'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/42/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,19 +12,23 @@ summary: ''
 
 # The Scottish Local Government Elections Order 2007, SCHEDULE 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-17. See https://www.legislation.gov.uk/changes/affected/ssi/2007/42
+>
+> Extent: Scotland.
 
 ## SCHEDULE 2 — MODIFICATIONS TO THE LOCAL GOVERNMENT ELECTIONS RULES IN SCHEDULE 1 TO APPLY WHERE THE POLL AT A LOCAL GOVERNMENT ELECTION IS TAKEN TOGETHER WITH THE POLL AT ANOTHER ELECTION UNDER SECTION 15(1) OR (2) OF THE REPRESENTATION OF THE PEOPLE ACT 1985[^f00019]
 
+*Extent: S*
+
 Article 3(2)
 
-**1.** At the end of rule 14(2) (the ballot papers) the following sub paragraph shall be inserted:–
+**1.**[^c-13b47e74a4ed19ea27d0cdf6dbce3382] At the end of rule 14(2) (the ballot papers) the following sub paragraph shall be inserted:–
 
 > - (f) shall be of a different colour from that of any ballot papers used at an election the poll at which is taken together with the poll at the local government election
 
 .
 
-**2.** At the end of rule 19 (notice of poll) the following paragraph shall be inserted:–
+**2.**[^c-f10ed99120ca42c5f6602f8fbe29103c] At the end of rule 19 (notice of poll) the following paragraph shall be inserted:–
 
 > (5) The notice published under paragraph (4) shall–
 >
@@ -34,19 +38,19 @@ Article 3(2)
 
 .
 
-**3.** At the end of rule 23 (issue of official poll cards and notifications) the following paragraph shall be inserted:–
+**3.**[^c-6823545861f0230c9253d91d299580da] At the end of rule 23 (issue of official poll cards and notifications) the following paragraph shall be inserted:–
 
 > (5) An official poll card or notification issued under this rule may be combined with the official poll card or notification issued at a parliamentary election or European Parliamentary election.
 
 .
 
-**4.** After paragraph (1) of rule 24 (equipment of polling stations) there shall be inserted the following paragraph:–
+**4.**[^c-668b3a19600799d8d168e7ed778f01a2] After paragraph (1) of rule 24 (equipment of polling stations) there shall be inserted the following paragraph:–
 
 > (1A) The same ballot box may be used for the poll at the local government election and the poll at the parliamentary election or European Parliamentary election.
 
 .
 
-**5.** For paragraph (5) of rule 24 (equipment of polling stations) there shall be substituted the following paragraph–
+**5.**[^c-2b1b7ee9e3a8232492c29e80200c5320] For paragraph (5) of rule 24 (equipment of polling stations) there shall be substituted the following paragraph–
 
 > (5) The following notice shall be printed in conspicuous characters and a graphical format and be exhibited inside and outside every polling station and in every compartment of every polling station–
 >
@@ -64,41 +68,41 @@ Article 3(2)
 
 .
 
-**6.** After paragraph (3) of rule 25 (appointment of polling and counting agents) there shall be inserted–
+**6.**[^c-df4bf5ab4465b927396c7eb91501fead] After paragraph (3) of rule 25 (appointment of polling and counting agents) there shall be inserted–
 
 > (3A) Notices of the appointment of polling agents which are required by paragraph (3) above and paragraphs (4) and (5) to be given to the returning officer shall be given to that returning officer who discharges the functions specified in regulation 96 of the Representation of the People (Scotland) Regulations 1986[^f00020].
 
 .
 
-**7.** In questions 1(a) and (b) and question 4 of rule 30(3) (questions to be put to voters) after “this election” there shall be inserted “for this local government area”.
+**7.**[^c-79811edcee28b3472708279634a6cfc3] In questions 1(a) and (b) and question 4 of rule 30(3) (questions to be put to voters) after “this election” there shall be inserted “for this local government area”.
 
-**8.** At the end of rule 32 (voting procedure) there shall be inserted the following paragraph:–
+**8.**[^c-253258224a4ff21c13fb789fef989e31] At the end of rule 32 (voting procedure) there shall be inserted the following paragraph:–
 
 > (7) The same copy of the register of electors or the notice issued under section 13B(3B) or (3D) of the 1983 Act may be used under paragraph (1) for each election and one mark may be placed in that register under paragraph (1)(c) or in the list of proxies under paragraph (1)(e) to denote that a ballot paper has been issued in respect of each election, except that, where a ballot paper has been issued in respect of one election only, a different mark shall be placed in the register or, as the case may be, list so as to identify the election in respect of which ballot paper was issued.
 
 .
 
-**9.** After paragraph (3) of rule 33 (votes marked by presiding officer) there shall be inserted–
+**9.**[^c-8aaa571d8a4eaad512501314f4c32457] After paragraph (3) of rule 33 (votes marked by presiding officer) there shall be inserted–
 
 > (4) The list referred to in paragraph (2) may be used for each election and, where it is so used, an entry in that list shall be taken to mean that the ballot papers were so marked in respect of each election, unless the list identifies the election at which the ballot paper was so marked.
 
 .
 
-**10.** After paragraph (6) of rule 34 (voting by persons with disabilities) there shall be inserted–
+**10.**[^c-4647b5acc594d01390a2fd801cf8ff27] After paragraph (6) of rule 34 (voting by persons with disabilities) there shall be inserted–
 
 > (6A) The same list may be used for each election and, where it is so used, an entry in that list shall be taken to mean that the votes were so given in respect of each election, unless the list identifies the election at which the vote was so given.
 
 .
 
-**11.** At the end of paragraph (8) of rule 35 (tendered ballot papers) there shall be inserted–
+**11.**[^c-82e98440a56065c6f1b3c7178b7895d7] At the end of paragraph (8) of rule 35 (tendered ballot papers) there shall be inserted–
 
 > and the same list may be used for each election and, where it is so used, an entry in that list shall be taken to mean that tendered ballot papers were marked in respect of each election, unless the list identifies the election at which a tendered ballot paper was marked.
 
 .
 
-**12.** At the end of paragraph (1) of rule 38 (adjournment of poll in case of riot) there shall be inserted “who discharges the functions specified in regulation 96 of the Representation of the People (Scotland) Regulations 1986”.
+**12.**[^c-ae6fdf28191f2680e38d64c175059728] At the end of paragraph (1) of rule 38 (adjournment of poll in case of riot) there shall be inserted “who discharges the functions specified in regulation 96 of the Representation of the People (Scotland) Regulations 1986”.
 
-**13.** After paragraph (1) of rule 39 (procedure on close of poll) there shall be inserted the following paragraphs:–
+**13.**[^c-5e9380e3b1f5e23b6aabac608a71ff08] After paragraph (1) of rule 39 (procedure on close of poll) there shall be inserted the following paragraphs:–
 
 > (1A) The contents of the packets referred to in sub paragraphs (b), (c) and (e) of paragraph (1) shall not be combined with the contents of the packets made under the corresponding rule that applies at a parliamentary election or European Parliamentary election; nor shall the statement prepared under paragraph (3) be so combined.
 >
@@ -106,7 +110,7 @@ Article 3(2)
 
 .
 
-**14.** For paragraph (1) of rule 40 (attendance at counting of votes) there shall be substituted the following paragraphs:–
+**14.**[^c-ac4521b3515866c599c27b3ed60233b3] For paragraph (1) of rule 40 (attendance at counting of votes) there shall be substituted the following paragraphs:–
 
 > (1) Where the returning officer at the local government election discharges the functions specified in regulation 96 of the Representation of the People (Scotland) Regulations 1986, such returning officer shall make arrangements for discharging the functions under rule 42(1) (as substituted by Schedule 2 to the Scottish Local Government Elections Order 2006) in the presence of the counting agents appointed for the purposes of the local government election as soon as practicable after the close of the poll and for thereafter counting the votes at that election in the presence of those agents; and shall give to those counting agents notice in writing of the time and place at which such returning officer will begin to discharge the functions under rule 42(1) (as so substituted).
 >
@@ -114,11 +118,11 @@ Article 3(2)
 
 .
 
-**15.** In paragraph (2) of rule 40 before “at the counting of the votes” there shall be inserted “at the proceedings under rule 42(1) (as so substituted) or”.
+**15.**[^c-025b973cc097859c961ea2b90c9b942b] In paragraph (2) of rule 40 before “at the counting of the votes” there shall be inserted “at the proceedings under rule 42(1) (as so substituted) or”.
 
-**16.** In paragraph (3) of rule 40 before the words “counting of the votes” in the first place where they occur, there shall be inserted “proceedings under rule 42(1) (as so substituted) or the” and before “the efficient” there shall be inserted “the efficient separating of the ballot papers or, as the case may be,”.
+**16.**[^c-324a5302a64997de1de89583e1bd3bae] In paragraph (3) of rule 40 before the words “counting of the votes” in the first place where they occur, there shall be inserted “proceedings under rule 42(1) (as so substituted) or the” and before “the efficient” there shall be inserted “the efficient separating of the ballot papers or, as the case may be,”.
 
-**17.** For paragraphs (1) and (2) of rule 42 (the count) there shall be substituted the following paragraphs:–
+**17.**[^c-473e519130c7cd755b822f23e7d8aea3] For paragraphs (1) and (2) of rule 42 (the count) there shall be substituted the following paragraphs:–
 
 > (1) Where the returning officer at the local government election discharges the functions specified in regulation 96 of the Representation of the People (Scotland) Regulations 1986, such returning officer shall–
 >
@@ -147,13 +151,13 @@ Article 3(2)
 
 .
 
-**18.** At the end of rule 57 (delivery of documents) there shall be inserted–
+**18.**[^c-f949d430122dc52dd20a76cb193fb7cd] At the end of rule 57 (delivery of documents) there shall be inserted–
 
 > and at an election where the returning officer does not discharge the functions referred to in regulation 96 of the Representation of the People (Scotland) Regulations 1986[^f00021], this rule shall have effect as if paragraphs (c) and (e) were omitted.
 
 .
 
-**19.** In rule 60 (countermand or abandonment of poll on death of candidate)–
+**19.**[^c-46f7b3cef9fc7a48f1845e8968b2dd8b] In rule 60 (countermand or abandonment of poll on death of candidate)–
 
 - (a) at the end of paragraph (1) there shall be inserted–
 
@@ -169,11 +173,11 @@ Article 3(2)
 
   .
 
-**20.** In Schedule 1, for Form 6 (the Corresponding Number List), there shall be substituted the form set out in Schedule 3 to this Order where the local government election is combined with another election or referendum.
+**20.**[^c-59d2605c82ce65af9e9c91d6ea6b7366] In Schedule 1, for Form 6 (the Corresponding Number List), there shall be substituted the form set out in Schedule 3 to this Order where the local government election is combined with another election or referendum.
 
-**21.** In Schedule 1, for Form 8 (the postal voting statement) there shall be substituted the form set out in Schedule 4 to this Order where the proceedings on the issue and receipt of postal ballot papers at the local government election are taken together with those proceedings at another election under regulation 76 of the Representation of the People (Scotland) Regulations 1986[^f00022].
+**21.**[^c-ad64a8f5922e3701c88daf75632ce633] In Schedule 1, for Form 8 (the postal voting statement) there shall be substituted the form set out in Schedule 4 to this Order where the proceedings on the issue and receipt of postal ballot papers at the local government election are taken together with those proceedings at another election under regulation 76 of the Representation of the People (Scotland) Regulations 1986[^f00022].
 
-**22.** In Schedule 1, for Form 13 (the form of directions for the guidance of the voters) in voting there shall be substituted–
+**22.**[^c-2e7cd4316228bbccdd9628b93d8a2ba7] In Schedule 1, for Form 13 (the form of directions for the guidance of the voters) in voting there shall be substituted–
 
 > **Form 13 — GUIDANCE FOR VOTERS AT COMBINED POLLS**
 >
@@ -191,14 +195,60 @@ Article 3(2)
 
 .
 
-**23.** In Schedule 1, in Form 15 (the form of declaration to be made by the companion of a voter with disabilities) for the word “election” in the three places where it occurs there shall be substituted “elections”.
+**23.**[^c-f9bf565fe20b8d41c34f528cb127fc05] In Schedule 1, in Form 15 (the form of declaration to be made by the companion of a voter with disabilities) for the word “election” in the three places where it occurs there shall be substituted “elections”.
 
 ## Annotations
 
 [^f00019]: Footnote: [1985 c. 50](https://www.legislation.gov.uk/ukpga/1985/50).
 
+[^c-13b47e74a4ed19ea27d0cdf6dbce3382]: Commencement: Sch. 2 para. 1 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-f10ed99120ca42c5f6602f8fbe29103c]: Commencement: Sch. 2 para. 2 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-6823545861f0230c9253d91d299580da]: Commencement: Sch. 2 para. 3 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-668b3a19600799d8d168e7ed778f01a2]: Commencement: Sch. 2 para. 4 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-2b1b7ee9e3a8232492c29e80200c5320]: Commencement: Sch. 2 para. 5 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-df4bf5ab4465b927396c7eb91501fead]: Commencement: Sch. 2 para. 6 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00020]: Footnote: S.I. [1986/1111](https://www.legislation.gov.uk/uksi/1986/1111).
+
+[^c-79811edcee28b3472708279634a6cfc3]: Commencement: Sch. 2 para. 7 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-253258224a4ff21c13fb789fef989e31]: Commencement: Sch. 2 para. 8 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-8aaa571d8a4eaad512501314f4c32457]: Commencement: Sch. 2 para. 9 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-4647b5acc594d01390a2fd801cf8ff27]: Commencement: Sch. 2 para. 10 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-82e98440a56065c6f1b3c7178b7895d7]: Commencement: Sch. 2 para. 11 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ae6fdf28191f2680e38d64c175059728]: Commencement: Sch. 2 para. 12 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-5e9380e3b1f5e23b6aabac608a71ff08]: Commencement: Sch. 2 para. 13 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ac4521b3515866c599c27b3ed60233b3]: Commencement: Sch. 2 para. 14 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-025b973cc097859c961ea2b90c9b942b]: Commencement: Sch. 2 para. 15 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-324a5302a64997de1de89583e1bd3bae]: Commencement: Sch. 2 para. 16 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-473e519130c7cd755b822f23e7d8aea3]: Commencement: Sch. 2 para. 17 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-f949d430122dc52dd20a76cb193fb7cd]: Commencement: Sch. 2 para. 18 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
 
 [^f00021]: Footnote: S.I. [1986/1111](https://www.legislation.gov.uk/uksi/1986/1111).
 
+[^c-46f7b3cef9fc7a48f1845e8968b2dd8b]: Commencement: Sch. 2 para. 19 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-59d2605c82ce65af9e9c91d6ea6b7366]: Commencement: Sch. 2 para. 20 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-ad64a8f5922e3701c88daf75632ce633]: Commencement: Sch. 2 para. 21 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
 [^f00022]: Footnote: Regulation 76 was saved insofar as it relates to local government elections by S.I. [2001/497](https://www.legislation.gov.uk/uksi/2001/497), Schedule 2.
+
+[^c-2e7cd4316228bbccdd9628b93d8a2ba7]: Commencement: Sch. 2 para. 22 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
+
+[^c-f9bf565fe20b8d41c34f528cb127fc05]: Commencement: Sch. 2 para. 23 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)

@@ -3,7 +3,7 @@ title: The Russia (Sanctions) (Overseas Territories) Order 2020, SCHEDULE 2
 act: The Russia (Sanctions) (Overseas Territories) Order 2020
 section: schedule-2
 status: revised
-text_date: '2025-12-11'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2020/1571/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Russia (Sanctions) (Overseas Territories) Order 2020, SCHEDULE 2
 
-> Text as at 2025-12-11.
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -409,9 +409,21 @@ Article 2
   > - “**non-Territory country**” means a country that is not the Territory;
   > - “**third country**” means a country that is not the Territory or Russia.
 
-**26A.**[^c-bd48487b9b87871e0a9300bc0c042d0f] In regulation 46A (technical assistance relating to aircraft and ships), in paragraph (5) for the definition of “designated person” substitute—
+**26A.**[^c-8b0b8bf30123a7dcec0e0ac328b82637] In regulation 46A (technical assistance relating to aircraft and ships), for paragraph (5) substitute—
 
-> - “**designated person**” means a person for the time being designated by the Secretary of State under regulation 5 (power to designate persons)(as it has effect in the United Kingdom) for the purposes of regulation 46A (technical assistance relating to aircraft and ships)(as it has effect in the United Kingdom);
+> (5) In this regulation a “designated person” means a person designated under regulation 5 (power to designate) (as it has effect in the United Kingdom) for the purposes of this regulation (as it has effect in the United Kingdom).
+
+.
+
+**26AA.**[^c-bc7e1ba05b23f8b530de0cadae22f020] In regulation 46AA (provision of services relating to specified ships), for paragraph (5) substitute—
+
+> (5) In this regulation a “specified ship” means a ship specified by the Secretary of State under regulation 57F (specification of ships) (as it has effect in the United Kingdom) for the purposes of this regulation (as it has effect in the United Kingdom).
+
+;
+
+**26AB.** In regulation 46AB (procurement of services relating to specified ships), for paragraph (5) substitute—
+
+> (5) In this regulation a “specified ship” means a ship specified by the Secretary of State under regulation 57F (specification of ships) (as it has effect in the United Kingdom) for the purposes of this regulation (as it has effect in the United Kingdom).
 
 .
 
@@ -505,6 +517,8 @@ Article 2
 
 **26SA.**[^c-951c712f999093314fd2b93ce0e9b9a0] In regulation 46Z9A (interpretation), in paragraph (1), in the definition of “third country”, for “United Kingdom, the Isle of Man” substitute “Territory”.
 
+**26SB.**[^c-46f8ae9470d0796d4ec9619b8a85974d] In regulation 46Z9E (interpretation), in paragraph (1), in the definition of “third country”, for “United Kingdom, the Isle of Man” substitute “Territory”.
+
 **26T.** In regulation 46Z11 (prohibition on the import of gold from Russia), after paragraph (3), insert—
 
 > (4) A person who contravenes the prohibition in paragraph (1) commits an offence, but it is a defence for a person charged with the offence of contravening paragraph (1) to show that the person did not know and had no reasonable cause to suspect that the gold originated in Russia.
@@ -559,6 +573,8 @@ Article 2
 
 **26Z3.** In regulation 46Z22 (financial services and funds relating to coal and coal products), in paragraph (1), for “United Kingdom” [^c-01c62fe3d9dadd03184eb791cc0d9fd3]... substitute “Territory”.
 
+**26Z3A.**[^c-2f0623a41f43c08b193f7e69483eac9a] In regulation 46Z23A (interpretation), in the definition of “third country”, for “United Kingdom, the Isle of Man” substitute “Territory”.
+
 **26Z4.**[^c-e12eb7912ddaea16af41c20eaa76b77d] In regulation 46Z25 (import of liquefied natural gas), after paragraph (3) insert—
 
 > (4) A person who contravenes a prohibition in paragraph (1) or (2) commits an offence, but—
@@ -571,6 +587,8 @@ Article 2
 **26Z6.** In regulation 46Z27 (technical assistance relating to liquefied natural gas), in paragraph (1), for “United Kingdom” substitute “Territory”.
 
 **26Z7.** In regulation 46Z28 (financial services and funds relating to liquefied natural gas), in paragraph (1), for “United Kingdom” substitute “Territory”.
+
+**26Z7A.**[^c-7cac592ef41e23fc5f68795395f9dc6e] In regulation 46Z29A (interpretation), in paragraph (1), in the definition of “third country”, for “United Kingdom, the Isle of Man” substitute “Territory”.
 
 **26Z8.** In regulation 46Z30 (Russia’s vulnerable goods)—
 
@@ -600,6 +618,12 @@ Article 2
   > - “**third country**” means a country that is not the Territory or Russia.
 
   .
+
+**26Z11.**[^c-85a6f01f88eeb0306ec55de155614c3f] In regulation 46Z39 (detained transport assets), in paragraph (5), for the definition of “designated person” substitute—
+
+> - “**designated person**” means a person designated under regulation 5 (power to designate persons) (as it has effect in the United Kingdom) for the purposes of this regulation (as it has effect in the United Kingdom);
+
+.
 
 **27.**[^c-63ea7e35f9c2983c0015d6caaaf1d850] In regulation 47 (import from non-government controlled Ukrainian territory), at the end insert—
 
@@ -636,11 +660,22 @@ Article 2
 - (b) in paragraph (2)(a)(i) and (2)(b)(i), for “United Kingdom person” substitute “Territory person”;
 - (c) in paragraph (2)(a)(ii) and (2)(b)(ii), for “United Kingdom” substitute “Territory”
 
+**30C.**[^c-f3933ca3b59c26d3692f19f0cb6e0c62] In regulation 55A (trade: end-use control), in paragraph (1), in sub-paragraph (a)—
+
+- (a) for “United Kingdom person” substitute “Territory person”;
+- (b) for “Secretary of State” substitute “Governor”.
+
 **31.**[^c-a67479262976e6a46e6a79e1994ae9c6] In regulation 57 (Crimean ports direction or Donetsk ports direction)[^c-cb9d827198e417a4bb380cd44d1fd9fe]—
 
 - (a) for “British ship”, in each place it occurs, substitute “Territory ship”;
 - (b) in paragraph (4)(a), for “British ships” substitute “Territory ships”.
 - (c)[^c-815f0c76099844e8cfcadf39ed829267] omit paragraph (7).
+
+**31ZA.**[^c-e470fb069ce90e362c1fd66dcdc8c59d] In regulation 57ZA (prohibition on chartering or operating specified ships), for paragraph (5) substitute—
+
+> (5) In this regulation a “**specified ship**” means a ship specified by the Secretary of State under regulation 57F (specification of ships) (as it has effect in the United Kingdom) for the purposes of this regulation (as it has effect in the United Kingdom).
+
+.
 
 **31A.**[^c-f06213a5196bb89a25ddde07cfb47245] In regulation 57A (prohibition on port entry)—
 
@@ -704,6 +739,7 @@ Article 2
 - (a) in the heading, for “United Kingdom” substitute “Territory”;
 - (b) in paragraphs (1) and (2), for “Registrar”, in each place it occurs, substitute “Territory registrar”;
 - (c) in paragraph (1), after “Secretary of State” insert “, by the Governor”;
+- (ca)[^c-52084c352fe24b641c1d07b6b02c783d] in paragraph (1A), for “Registrar” substitute “Territory registrar”;
 - (d) in paragraph (2), after “Secretary of State” insert “or the Governor”;
 - (e) in paragraph (3)—
   - (i) before sub-paragraph (a) insert—
@@ -968,6 +1004,8 @@ Article 2
 - (da)[^c-03173c051948929cc961e99267ffae2f] in paragraph (5A), in sub-paragraph (a)—
   - (i) for “UK undertaking” substitute “Territory undertaking”;
   - (ii) for “UK statutory or regulatory obligations” substitute “applicable statutory or regulatory obligations in the Territory”;
+- (db)[^c-6def78ca94f8cb324edb4d576d32ecc9] omit paragraph (6A);
+- (dc) in paragraph (6B), for “Secretary of State” substitute “Governor”;
 - (e) in paragraph (9)—
   - (i) for the definition of “auditor” substitute—
 
@@ -1018,12 +1056,29 @@ Article 2
 
 **34E.** In regulation 60I (trade: exceptions in relation to Energy-related Goods), in paragraph (1), for “non-UK” substitute “non-Territory”.
 
+**34F.**[^c-c7315c10661e2f4ce38d4248b7c373be] Omit regulation 60J (trade: exceptions in relation to certain restricted goods) (including the heading).
+
+**34G.** In regulation 60K (trade: exceptions in relation to uranium), in paragraph (3), in the definition of “third country”, for “United Kingdom, the Isle of Man” substitute “Territory”.
+
+**34H.** In regulation 60L (trade: exceptions in relation to the maritime transportation of liquefied natural gas), in paragraph (3), for the definition of “relevant institution” substitute—
+
+> - “**relevant institution**” in relation to the Territory means—
+>   - (a) a person domiciled in the Territory which would satisfy the threshold conditions for permission under Part 4A of the Financial Services and Markets Act 2000 if it had its registered office (or if it does not have one, its head office) in the United Kingdom,
+>   - (b) a person domiciled in the Territory which would satisfy the conditions for authorisation or registration under Part 2 of the Payment Services Regulations 2017 if it had its registered office (or if it does not have one, its head office) in the United Kingdom,
+>   - (c) a person domiciled in the Territory which would satisfy the conditions for authorisation or registration under Part 2 of the Electronic Money Regulations 2011 if it had its registered office (or if it does not have one, its head office) in the United Kingdom,
+>   - (d) a person that is a “third country central counterparty” or “third country CSD” for the purposes of section 285 of the Financial Services and Markets Act 2000, or
+>   - (e) a person domiciled in the Territory that is a recognised payment system (or that is a service provider in relation to recognised payment systems) for the purposes of Part 5 of the Banking Act 2009.
+
+.
+
 **35.**[^c-b108863f9ad7f2e3b76da82ee04780fe] In regulation 61 (trade: exception for emergencies in certain cases)—
 
 - (a) in paragraph (1), for “Secretary of State” substitute “Governor”;
 - (b) in paragraph (1B), for “Treasury” substitute “Governor”.
 
 **35ZA.**[^c-85bb300341b35174fb781ebda4968b9c] In regulation 61ZA (trade: exception for humanitarian assistance activity in non-government controlled areas of the Donetsk and Luhansk oblasts), in paragraph (2), in the definition of “relevant prohibition”, for “non-UK” substitute “non-Territory”.
+
+**35ZB.**[^c-90d0f7d3f2b9f7c6ba5813d5544d0e18] In regulation 61ZC (ships: exceptions from prohibitions on operating specified ships), in paragraph (1), for “United Kingdom”, in each place it occurs, substitute “Territory”.
 
 **35A.**[^c-408dc034996ce04b7e055af48465c8c2] In regulation 61B (aircraft: exceptions from prohibitions)—
 
@@ -1102,6 +1157,26 @@ Article 2
 
   > (2) The Governor may issue a licence under paragraph (1) only with the consent of the Secretary of State.
 
+**39ZA.**[^c-5e9f820f2a09df3e6dd5dee61dd41933] In regulation 65ZA (detained transport asset licences)—
+
+- (a) the existing text becomes paragraph (1);
+- (b) in that paragraph, for “Secretary of State” substitute “Governor”;
+- (c) at the end insert—
+
+  > (2) The Governor may issue a licence under paragraph (1) only with the consent of the Secretary of State.
+
+  ;
+
+**39ZB.** In regulation 65ZB (ships licences)—
+
+- (a) the existing text becomes paragraph (1);
+- (b) in that paragraph, for “Secretary of State” substitute “Governor”;
+- (c) at the end insert—
+
+  > (2) The Governor may issue a licence under paragraph (1) only with the consent of the Secretary of State.
+
+  .
+
 **39A.**[^c-203bec8c5d3019b602417993b436458d] In regulation 65A (aircraft licences)—
 
 - (a) the existing text becomes paragraph (1);
@@ -1141,13 +1216,12 @@ Article 2
 
   > (5) A relevant institution must inform the Governor without delay if that institution credits a frozen account in accordance with regulation 58(4) (finance: exceptions from prohibitions).
 
-**43A.**[^c-36bbdff6f19aa80e68ae677ffb866905] In regulation 70A (designated persons: reporting obligations)—
+**43ZA.**[^c-9ebd94fbc7a0075bfffb041b86a37b7b] In regulation 70ZA (finance: reporting obligations for required payments)—
 
-- (a) for “Treasury”, in each place it occurs, substitute “Governor”;
-- (b) in paragraph (1), for “United Kingdom person” substitute “Territory person”;
-- (c) in paragraph (2)—
-  - (i) in the opening words, for “United Kingdom person” substitute “Territory person”;
-  - (ii) in sub-paragraph (a), for “United Kingdom” substitute “Territory”.
+- (a) in paragraphs (1), (2) and (3), for “Treasury” substitute “Governor”;
+- (b) in paragraph (5), for “58A(8)”, in both places it occurs, substitute “58A(7)”.
+
+**43A.**[^c-5e30b0dc5669018fc7f2c99d3e613cc7] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 **43A.**[^c-3746b7507ebde209e98246020aa3f748] In regulation 70ZA (finance: reporting obligations for required payments)—
 
@@ -1648,7 +1722,7 @@ Article 2
 > (5) In this regulation—
 >
 > - “**authorised person**” has the same meaning as it has in regulation 88C (power to impose monetary penalties);
-> - “ **Supreme Court of the Territory**” has the same meaning as it has in regulation 9 (confidential information in certain cases).
+> - “**Supreme Court of the Territory**” has the same meaning as it has in regulation 9 (confidential information in certain cases).
 
 **65.**[^c-e43cf5ff5fd10251e21f0f8c18f4d221] In regulation 89 (exercise of maritime enforcement powers)—
 
@@ -1789,7 +1863,7 @@ Article 2
 
 - (a) in the heading, for “Treasury licences” substitute “ Financial sanctions licences ”;
 - (b) in the shoulder note, for “Regulation 64(2)” substitute “ Regulation 64(3) ”;
-- (c) in the definition of “frozen funds or economic resources” in paragraph 1(1)[^c-7f87a8cadc16ab07348440595146aac7], for “the designation of that person for the purpose of that regulation” substitute “ that person being a designated person for the purposes of Part 3 (Finance) as defined in regulation 10 (meaning of “designated person” in Part 3) ”;
+- (c)[^c-72ea6b073982061ea284b842aca963f2] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (d)[^c-38a995a1316e0f5c04d9781cbe19c047] in paragraph 6 (judicial decisions etc.), for “United Kingdom” substitute “Territory”;
 - (e)[^c-65beec3d7386dfe50b14381b557c6fe8] in paragraph 9D(2) (diplomatic missions etc.), for “diplomatic mission or consular post of Russia in the United Kingdom” substitute “consular post of Russia in the Territory”;
 - (ea)[^c-89294a749256f9ff9059f5fc4b64c613] in paragraph 9DA (interpretation of Part 1ZA)—
@@ -1834,7 +1908,7 @@ Article 2
   > (2) In this paragraph—
   >
   > - “**designated person**” has the same meaning as it has in Chapter 1 of Part 3 (finance);
-  > - “**frozen account**” has the meaning given in section 54(6) of the Act;
+  > - “**frozen account**” has the meaning given by regulation 58(7)[^c-8ae5c2323ced6e837bae2c05a02bcc55];
   > - “**insolvency and restructuring proceedings**” includes—
   >   - (a) any proceedings, under any law relating to insolvency for the time being in force in the Territory, whereby, for a set period of time, the creditors of an insolvent person are precluded from taking action against the insolvent person;
   >   - (b) any arrangement, under any such law, involving an agreement between an insolvent person and its creditors which is administered by an insolvency practitioner, and “**insolvency practitioner**” has the meaning given by regulation 71(2H);
@@ -1981,7 +2055,9 @@ Article 2
 
 [^c-1c406e0456ce67772398a2be3148fd44]: Textual amendment: Words in [Sch. 2 para. 26](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26) omitted (10.11.2022) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 3) Order 2022 (S.I. 2022/1167)](https://www.legislation.gov.uk/uksi/2022/1167), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/1167/article/1/1), [6](https://www.legislation.gov.uk/uksi/2022/1167/article/6)
 
-[^c-bd48487b9b87871e0a9300bc0c042d0f]: Textual amendment: [Sch. 2 para. 26A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26A) inserted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [20](https://www.legislation.gov.uk/uksi/2022/453/article/20)
+[^c-8b0b8bf30123a7dcec0e0ac328b82637]: Textual amendment: [Sch. 2 para. 26A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26A) substituted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [3](https://www.legislation.gov.uk/uksi/2026/1318/article/3)
+
+[^c-bc7e1ba05b23f8b530de0cadae22f020]: Textual amendment: [Sch. 2 paras. 26AA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26AA), [26AB](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26AB) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [4](https://www.legislation.gov.uk/uksi/2026/1318/article/4)
 
 [^c-ffe5ceb512d0c801a36020b83411b98d]: Textual amendment: [Sch. 2 paras. 26B-26D](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26B) inserted (20.7.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2022 (S.I. 2022/843)](https://www.legislation.gov.uk/uksi/2022/843), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/843/article/1/1), [3](https://www.legislation.gov.uk/uksi/2022/843/article/3)
 
@@ -2009,6 +2085,8 @@ Article 2
 
 [^c-951c712f999093314fd2b93ce0e9b9a0]: Textual amendment: [Sch. 2 para. 26SA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26SA) inserted (15.12.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 4) Order 2022 (S.I. 2022/1338)](https://www.legislation.gov.uk/uksi/2022/1338), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/1338/article/1/1), [3](https://www.legislation.gov.uk/uksi/2022/1338/article/3)
 
+[^c-46f8ae9470d0796d4ec9619b8a85974d]: Textual amendment: [Sch. 2 para. 26SB](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26SB) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [5](https://www.legislation.gov.uk/uksi/2026/1318/article/5)
+
 [^c-b1b6391e5742da0cab0f8b92ffb9f71a]: Textual amendment: [Sch. 2 para. 26V](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26V) omitted (20.7.2023) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2023 (S.I. 2023/846)](https://www.legislation.gov.uk/uksi/2023/846), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2023/846/article/1/1), [12](https://www.legislation.gov.uk/uksi/2023/846/article/12)
 
 [^c-afb0ab673fdb1607a603053260e4be22]: Textual amendment: Words in [Sch. 2 para. 26W](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26W) omitted (20.7.2023) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2023 (S.I. 2023/846)](https://www.legislation.gov.uk/uksi/2023/846), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2023/846/article/1/1), [13](https://www.legislation.gov.uk/uksi/2023/846/article/13)
@@ -2027,11 +2105,17 @@ Article 2
 
 [^c-01c62fe3d9dadd03184eb791cc0d9fd3]: Textual amendment: Words in [Sch. 2 para. 26Z3](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z3) omitted (20.7.2023) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2023 (S.I. 2023/846)](https://www.legislation.gov.uk/uksi/2023/846), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2023/846/article/1/1), [17](https://www.legislation.gov.uk/uksi/2023/846/article/17)
 
+[^c-2f0623a41f43c08b193f7e69483eac9a]: Textual amendment: [Sch. 2 para. 26Z3A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z3A) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [6](https://www.legislation.gov.uk/uksi/2026/1318/article/6)
+
 [^c-e12eb7912ddaea16af41c20eaa76b77d]: Textual amendment: [Sch. 2 paras. 26Z4-26Z9](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z4) inserted (15.12.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 4) Order 2022 (S.I. 2022/1338)](https://www.legislation.gov.uk/uksi/2022/1338), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/1338/article/1/1), [5](https://www.legislation.gov.uk/uksi/2022/1338/article/5)
+
+[^c-7cac592ef41e23fc5f68795395f9dc6e]: Textual amendment: [Sch. 2 para. 26Z7A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z7A) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [7](https://www.legislation.gov.uk/uksi/2026/1318/article/7)
 
 [^c-86e36a604f3d0e10bcb1e83f3b78cdb5]: Textual amendment: Word in [Sch. 2 para. 26Z9(a)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z9/a) substituted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 4](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/4)
 
 [^c-0a29224683a412ad964cb1f8382a2a2b]: Textual amendment: [Sch. 2 para. 26Z10](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z10) inserted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 5](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/5)
+
+[^c-85a6f01f88eeb0306ec55de155614c3f]: Textual amendment: [Sch. 2 para. 26Z11](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/26Z11) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [8](https://www.legislation.gov.uk/uksi/2026/1318/article/8)
 
 [^c-63ea7e35f9c2983c0015d6caaaf1d850]: Textual amendment: [Sch. 2 para. 27](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/27) substituted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [21](https://www.legislation.gov.uk/uksi/2022/453/article/21)
 
@@ -2049,13 +2133,19 @@ Article 2
 
 [^c-7d3166ba52c2198d46d736da4b9de016]: Textual amendment: Words in [Sch. 2 para. 30B(a)(ii)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/30B/a/ii) substituted (3.10.2024) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2024 (S.I. 2024/987)](https://www.legislation.gov.uk/uksi/2024/987), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2024/987/article/1/1), [4](https://www.legislation.gov.uk/uksi/2024/987/article/4)
 
+[^c-f3933ca3b59c26d3692f19f0cb6e0c62]: Textual amendment: [Sch. 2 para. 30C](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/30C) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [9](https://www.legislation.gov.uk/uksi/2026/1318/article/9)
+
 [^c-a67479262976e6a46e6a79e1994ae9c6]: Commencement: Sch. 2 para. 31 comes into force in accordance with art. 1(1)
 
 [^c-cb9d827198e417a4bb380cd44d1fd9fe]: Textual amendment: Words in [Sch. 2 para. 31](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31) substituted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [25(a)](https://www.legislation.gov.uk/uksi/2022/453/article/25/a)
 
 [^c-815f0c76099844e8cfcadf39ed829267]: Textual amendment: [Sch. 2 para. 31(c)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31/c) inserted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [25(b)](https://www.legislation.gov.uk/uksi/2022/453/article/25/b)
 
+[^c-e470fb069ce90e362c1fd66dcdc8c59d]: Textual amendment: [Sch. 2 para. 31ZA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31ZA) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [10](https://www.legislation.gov.uk/uksi/2026/1318/article/10)
+
 [^c-f06213a5196bb89a25ddde07cfb47245]: Textual amendment: [Sch. 2 paras. 31A-31O](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31A) inserted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [26](https://www.legislation.gov.uk/uksi/2022/453/article/26)
+
+[^c-52084c352fe24b641c1d07b6b02c783d]: Textual amendment: [Sch. 2 para. 31E(ca)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31E/ca) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [11](https://www.legislation.gov.uk/uksi/2026/1318/article/11)
 
 [^c-fbd9fea8c989daf01dfaad0fae021e28]: Textual amendment: [Sch. 2 para. 31EA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/31EA) omitted (11.12.2025) by virtue of [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 6](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/6)
 
@@ -2093,6 +2183,8 @@ Article 2
 
 [^c-03173c051948929cc961e99267ffae2f]: Textual amendment: [Sch. 2 para. 34C(da)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34C/da) inserted (20.7.2023) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2023 (S.I. 2023/846)](https://www.legislation.gov.uk/uksi/2023/846), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2023/846/article/1/1), [20(b)](https://www.legislation.gov.uk/uksi/2023/846/article/20/b)
 
+[^c-6def78ca94f8cb324edb4d576d32ecc9]: Textual amendment: [Sch. 2 para. 34C(db)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34C/db)[(dc)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34C/dc) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [12](https://www.legislation.gov.uk/uksi/2026/1318/article/12)
+
 [^c-efe63bb0f53a6147b8364578abf7de24]: Textual amendment: [Sch. 2 para. 34C(e)(iii)(iv)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34C/e/iii/iv) inserted (20.7.2023) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2023 (S.I. 2023/846)](https://www.legislation.gov.uk/uksi/2023/846), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2023/846/article/1/1), [20(c)](https://www.legislation.gov.uk/uksi/2023/846/article/20/c)
 
 [^c-a288b024894b54e210f18d88dd738a34]: Textual amendment: [Sch. 2 para. 34CZA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34CZA) inserted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 8](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/8)
@@ -2109,9 +2201,13 @@ Article 2
 
 [^c-b82eaa2ceaad36a3206dc560da5d3ba7]: Textual amendment: [Sch. 2 para. 34DD](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34DD) inserted (3.10.2024) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 2) Order 2024 (S.I. 2024/987)](https://www.legislation.gov.uk/uksi/2024/987), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2024/987/article/1/1), [6](https://www.legislation.gov.uk/uksi/2024/987/article/6)
 
+[^c-c7315c10661e2f4ce38d4248b7c373be]: Textual amendment: [Sch. 2 paras. 34F-34H](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/34F) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [13](https://www.legislation.gov.uk/uksi/2026/1318/article/13)
+
 [^c-b108863f9ad7f2e3b76da82ee04780fe]: Textual amendment: [Sch. 2 para. 35](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/35) substituted (15.12.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 4) Order 2022 (S.I. 2022/1338)](https://www.legislation.gov.uk/uksi/2022/1338), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/1338/article/1/1), [7](https://www.legislation.gov.uk/uksi/2022/1338/article/7)
 
 [^c-85bb300341b35174fb781ebda4968b9c]: Textual amendment: [Sch. 2 para. 35ZA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/35ZA) inserted (10.11.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) (No. 3) Order 2022 (S.I. 2022/1167)](https://www.legislation.gov.uk/uksi/2022/1167), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/1167/article/1/1), [12](https://www.legislation.gov.uk/uksi/2022/1167/article/12)
+
+[^c-90d0f7d3f2b9f7c6ba5813d5544d0e18]: Textual amendment: [Sch. 2 para. 35ZB](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/35ZB) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [14](https://www.legislation.gov.uk/uksi/2026/1318/article/14)
 
 [^c-408dc034996ce04b7e055af48465c8c2]: Textual amendment: [Sch. 2 para. 35A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/35A) inserted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [31](https://www.legislation.gov.uk/uksi/2022/453/article/31)
 
@@ -2151,6 +2247,8 @@ Article 2
 
 [^c-feeb14f77fbc77f65b57f40ca3b43a3f]: Commencement: Sch. 2 para. 39 comes into force in accordance with art. 1(1)
 
+[^c-5e9f820f2a09df3e6dd5dee61dd41933]: Textual amendment: [Sch. 2 paras. 39ZA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/39ZA), [39ZB](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/39ZB) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [16](https://www.legislation.gov.uk/uksi/2026/1318/article/16)
+
 [^c-203bec8c5d3019b602417993b436458d]: Textual amendment: [Sch. 2 para. 39A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/39A) inserted (14.4.2022) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2022 (S.I. 2022/453)](https://www.legislation.gov.uk/uksi/2022/453), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/453/article/1/1), [35](https://www.legislation.gov.uk/uksi/2022/453/article/35)
 
 [^c-18282a6ef726a2b0a8532549d307a8ab]: Commencement: Sch. 2 para. 40 comes into force in accordance with art. 1(1)
@@ -2161,7 +2259,9 @@ Article 2
 
 [^c-2753f203b5eca2531311bb89cff03f4d]: Commencement: Sch. 2 para. 43 comes into force in accordance with art. 1(1)
 
-[^c-36bbdff6f19aa80e68ae677ffb866905]: Textual amendment: [Sch. 2 para. 43A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/43A) inserted (14.3.2024) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2024 (S.I. 2024/370)](https://www.legislation.gov.uk/uksi/2024/370), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2024/370/article/1/1), [10](https://www.legislation.gov.uk/uksi/2024/370/article/10)
+[^c-9ebd94fbc7a0075bfffb041b86a37b7b]: Textual amendment: [Sch. 2 para. 43ZA](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/43ZA) inserted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [17](https://www.legislation.gov.uk/uksi/2026/1318/article/17)
+
+[^c-5e30b0dc5669018fc7f2c99d3e613cc7]: Textual amendment: [Sch. 2 para. 43A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/43A) omitted (10.12.2026) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [18](https://www.legislation.gov.uk/uksi/2026/1318/article/18)
 
 [^c-3746b7507ebde209e98246020aa3f748]: Textual amendment: [Sch. 2 para. 43A](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/43A) inserted (11.12.2025) by virtue of [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 9](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/9)
 
@@ -2291,7 +2391,7 @@ Article 2
 
 [^c-2ae019605524170cb7ab835d2da12ec2]: Commencement: Sch. 2 para. 78 comes into force in accordance with art. 1(1)
 
-[^c-7f87a8cadc16ab07348440595146aac7]: Textual amendment: Words in [Sch. 2 para. 78(c)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/c) substituted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 15(a)](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/15/a)
+[^c-72ea6b073982061ea284b842aca963f2]: Textual amendment: [Sch. 2 para. 78(c)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/c) omitted (10.12.2026) by virtue of [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [19(a)](https://www.legislation.gov.uk/uksi/2026/1318/article/19/a)
 
 [^c-38a995a1316e0f5c04d9781cbe19c047]: Textual amendment: [Sch. 2 para. 78(d)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/d) substituted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 15(b)](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/15/b)
 
@@ -2300,6 +2400,8 @@ Article 2
 [^c-89294a749256f9ff9059f5fc4b64c613]: Textual amendment: [Sch. 2 paras. 78(ea)-(ec)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/ea) inserted (14.3.2024) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2024 (S.I. 2024/370)](https://www.legislation.gov.uk/uksi/2024/370), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2024/370/article/1/1), [13(a)](https://www.legislation.gov.uk/uksi/2024/370/article/13/a)
 
 [^c-0d08e97d6f2bb835912599a13f2a643f]: Textual amendment: [Sch. 2 para. 78(ed)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/ed) inserted (11.12.2025) by [The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2025 (S.I. 2025/1307)](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 15 para. 15(c)](https://www.legislation.gov.uk/uksi/2025/1307/schedule/15/paragraph/15/c)
+
+[^c-8ae5c2323ced6e837bae2c05a02bcc55]: Textual amendment: Words in [Sch. 2 para. 78(ed)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/ed) substituted (10.12.2026) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 (S.I. 2026/1318)](https://www.legislation.gov.uk/uksi/2026/1318), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1318/article/1/1), [19(b)](https://www.legislation.gov.uk/uksi/2026/1318/article/19/b)
 
 [^c-cbd23fb7705083e7ee9604238103b065]: Textual amendment: [Sch. 2 para. 78(ka)](https://www.legislation.gov.uk/uksi/2020/1571/schedule/2/paragraph/78/ka) inserted (14.3.2024) by [The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2024 (S.I. 2024/370)](https://www.legislation.gov.uk/uksi/2024/370), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2024/370/article/1/1), [13(b)](https://www.legislation.gov.uk/uksi/2024/370/article/13/b)
 

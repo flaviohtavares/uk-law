@@ -2,9 +2,9 @@
 title: The Scottish Local Government Elections Order 2007, section 2
 act: The Scottish Local Government Elections Order 2007
 section: '2'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-17'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/42/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Scottish Local Government Elections Order 2007, section 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-17. See https://www.legislation.gov.uk/changes/affected/ssi/2007/42
+>
+> Extent: Scotland.
 
-## 2. Interpretation
+## 2. Interpretation[^c-c147916047459e3be54582b63f9ddf59]
+
+*Extent: S*
 
 In this Order, unless the context otherwise requires–
 
@@ -73,6 +77,8 @@ In this Order, unless the context otherwise requires–
 (6) Where the timetable in rule 1(1) is modified in accordance with paragraphs (2) or (3) of rule 1 or a direction made under section 45 of the 1983 Act references to the “timetable in rule 1” are references to that timetable as so modified.
 
 ## Annotations
+
+[^c-c147916047459e3be54582b63f9ddf59]: Commencement: Art. 2 in force at 17.2.2007, see [art. 1(2)](https://www.legislation.gov.uk/ssi/2007/42/article/1/2)
 
 [^f00002]: Footnote: [1994 c. 39](https://www.legislation.gov.uk/ukpga/1994/39).
 

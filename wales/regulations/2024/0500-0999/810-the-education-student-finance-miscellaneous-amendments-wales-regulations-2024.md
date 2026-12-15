@@ -386,7 +386,7 @@ The Welsh Ministers’ Code of Practice on the carrying out of Regulatory Impact
 
 [^f00007]: Footnote: The Appendix was added to the immigration rules by Statement of Changes to the Immigration Rules laid before Parliament on 7 December 2023 (HC 246). An electronic copy of HC 246 is available at https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-246-7-december-2023, and a hard copy is available by written request to Home Office, 2 Marsham Street, London, SW1P 4DF.
 
-[^c-717e9f445c1f54bade25b08870619be1]: Textual amendment: [Pt. 3](https://www.legislation.gov.uk/wsi/2024/810/part/3) omitted (with application in accordance with reg. 2 of the amending S.I.) by virtue of [The Education (Student Finance) (Miscellaneous Amendments) (Wales) Regulations 2026 (W.S.I. 2026/3)](https://www.legislation.gov.uk/wsi/2026/3), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2026/3/regulation/1/2), [2](https://www.legislation.gov.uk/wsi/2026/3/regulation/2), [10(l)](https://www.legislation.gov.uk/wsi/2026/3/regulation/10/l)
+[^c-717e9f445c1f54bade25b08870619be1]: Textual amendment: [Pt. 3](https://www.legislation.gov.uk/wsi/2024/810/part/3) omitted (with application in accordance with reg. 2 of the amending W.S.I.) by virtue of The Education (Student Finance) (Miscellaneous Amendments) (Wales) Regulations 2026 ([W.S.I. 2026/3](https://www.legislation.gov.uk/uksi/2026/3)), regs. 1(2), 2, 10(l)
 
 [^c-1b3a8d56d3fc0fdee301619c9d4eb7ea]: Commencement: Reg. 8 in force at 9.8.2024, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2024/810/regulation/1/2)
 

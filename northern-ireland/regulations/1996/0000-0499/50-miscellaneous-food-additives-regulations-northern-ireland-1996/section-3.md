@@ -16,7 +16,7 @@ summary: ''
 >
 > Extent: Northern Ireland.
 
-## 3. Use of miscellaneous additives[^c-059f2706583400c7bccdd3a7100cbbba]
+## 3. Use of miscellaneous additives
 
 *Extent: N.I.*
 
@@ -37,7 +37,3 @@ summary: ''
 (7) Subject to Note 2 to Schedule 1, no person shall use any permitted miscellaneous additive in or on any food for infants or young children as referred to in Directive 89/398/EEC (including any food for infants and young children not in good health) unless that additive is listed in Schedule 8, in which case it may be used only in accordance with the conditions contained in that Schedule.
 
 (8) No person shall use in or on any food for infants or young children as referred to in Directive 89/398/EEC (including any food for infants and young children not in good health) any relevant food additive in combination with a miscellaneous additive which has been used primarily as a carrier or carrier solvent unless that miscellaneous additive is listed in Schedule 8 and its presence in or on the food is in accordance with the conditions contained in that Schedule.
-
-## Annotations
-
-[^c-059f2706583400c7bccdd3a7100cbbba]: Commencement: Reg. 3 in operation at 22.4.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/50/regulation/1)

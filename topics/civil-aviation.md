@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-540 in force.
+541 in force.
 
 **2026**
 
@@ -43,6 +43,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Aviation Security (Instructors, Training Providers and Validators) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1255-the-aviation-security-instructors-training-providers-and-validators-regulations/README.md) *(as originally made)*
 - [The Aviation Security (Smaller Aerodromes) Order 2026](../uk-parliament/regulations/2026/1000-1499/1250-the-aviation-security-smaller-aerodromes-order-2026.md) *(as originally made)*
 - [The Civil Aviation (Customs and Excise Airports) Order 2026](../uk-parliament/regulations/2026/0500-0999/553-the-civil-aviation-customs-and-excise-airports-order-2026.md) *(as originally made)*
+- [The Civil Aviation (Environmental Protection) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1327-the-civil-aviation-environmental-protection-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**
 
@@ -268,7 +269,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Air Navigation (Dangerous Goods) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3159-the-air-navigation-dangerous-goods-amendment-no-2-regulations-2007.md) *(as originally made)*
+- [The Air Navigation (Dangerous Goods) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3159-the-air-navigation-dangerous-goods-amendment-no-2-regulations-2007.md) *(changes pending)*
 - [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/28-the-air-navigation-dangerous-goods-amendment-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Isle of Man) Order 2007](../uk-parliament/regulations/2007/1000-1499/1115-the-air-navigation-isle-of-man-order-2007/README.md) *(changes pending)*
 - [The Air Navigation (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/3000-3499/3468-the-air-navigation-overseas-territories-order-2007/README.md) *(as originally made)*
