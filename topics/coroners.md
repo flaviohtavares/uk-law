@@ -11,10 +11,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-103 in force.
+104 in force.
 
 **2026**
 
+- [The Crime and Policing Act 2026 (Commencement No. 7) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1347-the-crime-and-policing-act-2026-commencement-no-7-regulations-2026.md) *(as originally made)*
 - [The Crime and Policing Act 2026 (Commencement No.1 and Saving Provision) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/689-the-crime-and-policing-act-2026-commencement-no-1-and-saving-provision-regulatio.md) *(as originally made)*
 
 **2025**

@@ -3,14 +3,14 @@ title: Food (Lot Marking) Regulations (Northern Ireland) 1996
 id: nisr/1996/384
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-15'
-text_date: null
-extent: null
+text_date: '1996-08-15'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/384
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/384/made/data.pdf
-pending_changes: 8
+- http://www.legislation.gov.uk/nisr/1996/384/data.pdf
+pending_changes: 15
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Food (Lot Marking) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (15).** Text as at 1996-08-15. See https://www.legislation.gov.uk/changes/affected/nisr/1996/384
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 384
 
@@ -36,11 +42,11 @@ Coming into operation
 
 The Department of Health and Social Services and the Department of Agriculture, being the Departments concerned[^f00001], in exercise of the powers conferred on them by Articles 15(1)(*e*), 16(1), 25(1)(*a*) and (3), 26(3) and 47(2) of the Food Safety (Northern Ireland) Order 1991[^f00002] and of all other powers enabling them in that behalf and after consultation in accordance with Article 47(3) of the said Order with such organisations as appear to them to be representative of interests likely to be substantially affected by these Regulations, hereby make the following Regulations:—
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-73f89e40598c163d9fd7b9307d5f2d56]
 
 These Regulations may be cited as the Food (Lot Marking) Regulations (Northern Ireland) 1996 and shall come into operation on 1st October 1996.
 
-## 2. Interpretation
+## 2. Interpretation[^c-bbed2dd39fbd9b930bd160523805e79b]
 
 (1) In these Regulations—
 
@@ -55,7 +61,7 @@ These Regulations may be cited as the Food (Lot Marking) Regulations (Northern I
 
 (2) Other expressions which are also used in the Food Labelling Regulations shall have the same meaning as in those Regulations.
 
-## 3. Lot marking requirement
+## 3. Lot marking requirement[^c-243ccbbdf0083612eff4b665e6f14ac0]
 
 (1) Subject to the exceptions specified in regulation 4, no person shall sell any food which forms part of a lot unless it is accompanied by a lot marking indication.
 
@@ -73,7 +79,7 @@ These Regulations may be cited as the Food (Lot Marking) Regulations (Northern I
 
 shall in all cases appear in such a way as to be easily visible, clearly legible and indelible.
 
-## 4. Exceptions for particular types of sale and sales units
+## 4. Exceptions for particular types of sale and sales units[^c-8b8c91bc1eeb590d41d6ca8c8792192c]
 
 Regulation 3 shall not apply to the following—
 
@@ -89,7 +95,7 @@ Regulation 3 shall not apply to the following—
   - (ii) of a sales unit before 1st January 1997 in a glass bottle intended for re-use which is indelibly marked and therefore bears no label, ring or collar; and
 - (g) a sales unit of food which is marked or labelled with an indication of minimum durability or “use by” date which consists at least of the uncoded indication of the day and month in that order, whether or not the Food Labelling Regulations require it to be so marked or labelled.
 
-## 5. Enforcement
+## 5. Enforcement[^c-28d58a059272cf5b3f1cf38503226551]
 
 (1) If any person contravenes regulation 3 he shall be guilty of an offence and shall be liable on summary conviction to a fine not exceeding level 5 on the standard scale.
 
@@ -97,7 +103,7 @@ Regulation 3 shall not apply to the following—
 
 (3) The Department of Agriculture shall enforce and execute these Regulations in relation to milk in liquid milk plants.
 
-## 6. Application of provisions of the Order
+## 6. Application of provisions of the Order[^c-822e6384b91449b7616a52459491e95a]
 
 The following provisions of the Order shall apply for the purposes of these Regulations as they apply for the purpose of the Order and any reference in them to the Order shall be construed as a reference to these Regulations:
 
@@ -107,7 +113,7 @@ The following provisions of the Order shall apply for the purposes of these Regu
 - (d) Article 20 (defence of due diligence);
 - (e) Article 34 (obstruction, etc., of officers).
 
-## 8. Revocation
+## 8. Revocation[^c-d496e458dacb5ed978da510581c49c11]
 
 The Food (Lot Marking) Regulations (Northern Ireland) 1992[^f00005] are hereby revoked.
 
@@ -135,8 +141,22 @@ The new Regulations continue the previous requirements that food which has been 
 
 [^f00002]: Footnote: S.I. [1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762)
 
+[^c-73f89e40598c163d9fd7b9307d5f2d56]: Commencement: Reg. 1 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
+[^c-bbed2dd39fbd9b930bd160523805e79b]: Commencement: Reg. 2 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
 [^f00003]: Footnote: O.J. No. L186, 30.6.89, p. 21, as amended by Council Directives [91/238/EEC](https://www.legislation.gov.uk/european/directive/1991/0238) (O.J. No. L107, 27.4.91, p. 50) and [92/11/EEC](https://www.legislation.gov.uk/european/directive/1992/0011) (O.J. No. L65, 11.3.92, p. 32)
 
 [^f00004]: Footnote: [S.R. 1996 No. 383](https://www.legislation.gov.uk/nisr/1996/383)
+
+[^c-243ccbbdf0083612eff4b665e6f14ac0]: Commencement: Reg. 3 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
+[^c-8b8c91bc1eeb590d41d6ca8c8792192c]: Commencement: Reg. 4 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
+[^c-28d58a059272cf5b3f1cf38503226551]: Commencement: Reg. 5 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
+[^c-822e6384b91449b7616a52459491e95a]: Commencement: Reg. 6 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
+
+[^c-d496e458dacb5ed978da510581c49c11]: Commencement: Reg. 8 in operation at 1.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/384/regulation/1)
 
 [^f00005]: Footnote: [S.R. 1992 No. 281](https://www.legislation.gov.uk/nisr/1992/281)

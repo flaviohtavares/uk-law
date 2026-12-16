@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, SCHEDULE 1A
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: schedule-1a
 status: repealed
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/schedule/1a
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

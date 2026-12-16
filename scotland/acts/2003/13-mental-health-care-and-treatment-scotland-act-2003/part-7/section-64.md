@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 64
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '64'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/64
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 64
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -44,7 +44,7 @@ summary: ''
 
 - (a) if satisfied that all of the conditions mentioned in subsection (5) below are met, make an order—
   - (i) authorising, for the period of 6 months beginning with the day on which the order is made, such of the measures mentioned in section 66(1) of this Act as may be specified in the order;
-  - (ii) specifying such medical treatment, community care services, relevant services, other treatment, care or service as the Tribunal considers appropriate (any such medical treatment, community care services, relevant services, other treatment, care or service so specified being referred to in this Act as a “recorded matter”);
+  - (ii)[^c-ebb37286a39af41e2a369b8a5ddc4ae8] specifying a recorded matter;
   - (iii) recording (by reference to the appropriate paragraph (or paragraphs) of the definition of “**mental disorder**” in section 328(1) of this Act) the type (or types) of mental disorder that the patient has; and
   - (iv) if the order does not authorise the detention of the patient in hospital, specifying the name of the hospital the managers of which are to have responsibility for appointing the patient’s responsible medical officer; or
 - (b) refuse the application.
@@ -83,4 +83,6 @@ summary: ''
 
 [^c-a9f93c38900db3ca902707dada4e9c3c]: Commencement: S. 64 in force at 21.3.2005 for specified purposes by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 2](https://www.legislation.gov.uk/ssi/2005/161/article/2), [Sch. 1](https://www.legislation.gov.uk/ssi/2005/161/schedule/1)
 
-[^c-7646cfdd18f1fd0eb0184cc81ae3ee33]: Commencement: [S. 64](https://www.legislation.gov.uk/asp/2003/13/section/64) in force at 5.10.2005 in so far as not already in force by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by S.S.I. 2005/375, art. 2 and as amended (22.9.2005) by S.S.I. 2005/459, art. 2)
+[^c-7646cfdd18f1fd0eb0184cc81ae3ee33]: Commencement: [S. 64](https://www.legislation.gov.uk/asp/2003/13/section/64) in force at 5.10.2005 in so far as not already in force by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by [S.S.I. 2005/375](https://www.legislation.gov.uk/ssi/2005/375), art. 2 and as amended (22.9.2005) by [S.S.I. 2005/459](https://www.legislation.gov.uk/ssi/2005/459), art. 2)
+
+[^c-ebb37286a39af41e2a369b8a5ddc4ae8]: Textual amendment: [S. 64(4)(a)(ii)](https://www.legislation.gov.uk/asp/2003/13/section/64/4/a/ii) substituted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [6(2)](https://www.legislation.gov.uk/ssi/2026/341/article/6/2)

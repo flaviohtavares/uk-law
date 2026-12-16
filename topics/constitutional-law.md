@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **CONSTITUTIONAL LAW*
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Scotland Act 1998](../uk-parliament/acts/public/1998/46-scotland-act-1998/README.md) *(changes pending)* — 266 regulations on this topic made under it
+- [Scotland Act 1998](../uk-parliament/acts/public/1998/46-scotland-act-1998/README.md) *(changes pending)* — 267 regulations on this topic made under it
 - [Government of Wales Act 2006](../uk-parliament/acts/public/2006/32-government-of-wales-act-2006/README.md) *(changes pending)* — 72 regulations on this topic made under it
 - [Government of Wales Act 1998](../uk-parliament/acts/public/1998/38-government-of-wales-act-1998/README.md) *(changes pending)* — 29 regulations on this topic made under it
 - [Scotland Act 2016](../uk-parliament/acts/public/2016/11-scotland-act-2016/README.md) *(changes pending)* — 20 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-470 in force.
+471 in force.
 
 **2026**
 
@@ -36,6 +36,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Social Security (Scotland) Act 2018 (Carer’s Assistance) (Consequential Modifications) Order 2026](../uk-parliament/regulations/2026/0000-0499/246-the-social-security-scotland-act-2018-carers-assistance-consequential-modificati.md) *(as originally made)*
 - [The Social Security (Scotland) Act 2018 (Disability and Carer Benefits) (Consequential Amendments) Order 2026](../uk-parliament/regulations/2026/0500-0999/679-the-social-security-scotland-act-2018-disability-and-carer-benefits-consequentia.md) *(as originally made)*
 - [The Tertiary Education and Research (Wales) Act 2022 (Consequential Amendments) Order 2026](../uk-parliament/regulations/2026/0000-0499/358-the-tertiary-education-and-research-wales-act-2022-consequential-amendments-orde.md) *(as originally made)*
+- [The Trusts and Succession (Scotland) Act 2024 (Consequential Provisions and Modifications) (Pension Schemes) Order 2026](../uk-parliament/regulations/2026/1000-1499/1332-the-trusts-and-succession-scotland-act-2024-consequential-provisions-and-modific.md) *(as originally made)*
 - [The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1186-the-withdrawal-agreement-windsor-framework-and-governance-amendment-regulations.md) *(as originally made)*
 
 **2025**

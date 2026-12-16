@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2003-04-25'
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -473,6 +473,11 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 - [Section 160 — Application for variation of compulsion order: notification](part-9/section-160.md)
 - [Section 161 — Application to Tribunal by responsible medical officer](part-9/section-161.md)
 
+##### Recorded matters: reference to Tribunal by responsible medical officer[^c-b09ce9cf8f7c9bcbe7abc5a3a35eb5b8]
+
+- [Section 161A — Recorded matters: reference to Tribunal by responsible medical officer](part-9/section-161a.md)
+- [Section 161B — Reference to Tribunal under section 161A(3): notification](part-9/section-161b.md)
+
 ##### Reference to Tribunal by Commission
 
 - [Section 162 — Commission’s power to make reference to Tribunal](part-9/section-162.md)
@@ -496,7 +501,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 - [Section 168 — Interim extension etc. of order: application under section 149or 158](part-9/section-168.md)
 - [Section 169 — Interim variation of order following application, reference or review under Chapter](part-9/section-169.md)
 - [Section 170 — Limit on power of Tribunal to make interim order](part-9/section-170.md)
-- [Section 171 — Powers of Tribunal on reference under section 162](part-9/section-171.md)
+- [Section 171 — Powers of Tribunal on reference under section 161A or 162](part-9/section-171.md)
 - [Section 172 — Tribunal’s order varying compulsion order](part-9/section-172.md)
 - [Section 173 — Applications to Tribunal: ancillary powers](part-9/section-173.md)
 
@@ -547,15 +552,28 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 - [Section 184 — Responsible medical officer’s duty to keep compulsion order and restriction order under review](part-10/section-184.md)
 
+##### Responsible medical officer’s duty to consider modification of recorded matters[^c-8ff2d9416794cc1178c4af5779d36d55]
+
+- [Section 184A — Responsible medical officer’s duties: variation of compulsion order](part-10/section-184a.md)
+
+##### Recorded matters: report to Scottish Ministers by responsible medical officer[^c-8ff2d9416794cc1178c4af5779d36d55]
+
+- [Section 184B — Recorded matters: report to Scottish Ministers by responsible medical officer](part-10/section-184b.md)
+
 ##### Reference to Tribunal by Scottish Ministers
 
 - [Section 185 — Duty of Scottish Ministers on receiving report from responsible medical officer](part-10/section-185.md)
+- [Section 185A — Duties of Scottish Ministers on receiving report from responsible medical officer under section 184B(3)](part-10/section-185a.md)
 - [Section 186 — Commission’s power to require Scottish Ministers to make reference to Tribunal](part-10/section-186.md)
 - [Section 187 — Notice under section 186(2): reference to Tribunal](part-10/section-187.md)
 
 ##### Scottish Ministers' duty to keep orders under review
 
 - [Section 188 — Duty of Scottish Ministers to keep compulsion order and restriction order under review](part-10/section-188.md)
+- [Section 188A — The Scottish Ministers’ duties: variation of compulsion order](part-10/section-188a.md)
+- [Section 188B — Recorded matters: Scottish Ministers’ duties](part-10/section-188b.md)
+- [Section 188C — Reference to Tribunal under section 188B(3): notification](part-10/section-188c.md)
+- [Section 188D — Reference concerning non-provision of recorded matters: mental health officer report for Tribunal](part-10/section-188d.md)
 - [Section 189 — Reference to Tribunal by Scottish Ministers](part-10/section-189.md)
 - [Section 190 — Application by Scottish Ministers: notification](part-10/section-190.md)
 - [Section 191 — Application to Tribunal](part-10/section-191.md)
@@ -566,7 +584,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 ##### Proceedings before Tribunal
 
-- [Section 193 — Powers of Tribunal on reference under section 185(1), 187(2) or 189(2) or application under section 191 or 192(2)](part-10/section-193.md)
+- [Section 193 — Powers of Tribunal on reference under section 185(1), 185A(1), 187(2), 188B(3) or 189(2) or application under section 191 or 192(2)](part-10/section-193.md)
 - [Section 194 — Tribunal’s powers etc. when varying compulsion order](part-10/section-194.md)
 - [Section 195 — Deferral of conditional discharge](part-10/section-195.md)
 
@@ -606,15 +624,30 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 
 - [Section 208 — Responsible medical officer’s duty to keep directions under review](part-11/section-208.md)
 
+#### Responsible medical officer’s duty to consider modification of recorded matters[^c-731dfbdc7a2acabc3110c5a2b3d25e32]
+
+- [Section 208A — Responsible medical officer’s duties: variation of direction](part-11/section-208a.md)
+
+#### Recorded matters: report to Scottish Ministers by responsible medical officer[^c-731dfbdc7a2acabc3110c5a2b3d25e32]
+
+- [Section 208B — Recorded matters: report to Scottish Ministers by responsible medical officer](part-11/section-208b.md)
+
 #### Reference to Tribunal by Scottish Ministers
 
 - [Section 209 — Commission’s power to require Scottish Ministers to make reference to Tribunal](part-11/section-209.md)
-- [Section 210 — Duty of Scottish Ministers on receiving report from responsible medical officer](part-11/section-210.md)
+- [Section 210 — Duty of Scottish Ministers on receiving report from responsible medical officer under section 207(2), 208(3) or (4) or 208A(9)(b)](part-11/section-210.md)
+- [Section 210A — Duties of Scottish Ministers on receiving report from responsible medical officer under section 208B(3)](part-11/section-210a.md)
 - [Section 211 — Notice under section 209(2): reference to Tribunal](part-11/section-211.md)
 
 #### Scottish Ministers' duty to keep directions under review
 
 - [Section 212 — Duty of Scottish Ministers to keep directions under review](part-11/section-212.md)
+- [Section 212A — The Scottish Ministers’ duties: variation of direction](part-11/section-212a.md)
+- [Section 212B — Recorded matters: Scottish Ministers’ duties](part-11/section-212b.md)
+- [Section 212C — Reference to Tribunal under section 212B(3): notification](part-11/section-212c.md)
+- [Section 212D — Reference concerning non-provision of recorded matters: mental health officer report for Tribunal](part-11/section-212d.md)
+- [Section 213A — Application by Scottish Ministers: notification](part-11/section-213a.md)
+- [Section 213B — Application to Tribunal](part-11/section-213b.md)
 - [Section 213 — Reference to Tribunal by Scottish Ministers](part-11/section-213.md)
 
 #### Application by patient etc.
@@ -632,6 +665,7 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 #### Termination of direction on release of patient
 
 - [Section 217 — Termination of hospital direction on release of patient](part-11/section-217.md)
+- [Section 217A — Meaning of “modify”](part-11/section-217a.md)
 
 ### Part 12 — Parts 10 and 11: transfers
 
@@ -981,6 +1015,12 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 [^c-260c6023a4c24b43fc3a3168e5b775d7]: Textual amendment: [S. 43 cross-heading](https://www.legislation.gov.uk/asp/2003/13/part/5/crossheading/effect-of-emergency-detention-certificate-on-compulsory-treatment-order) substituted (30.6.2017) by virtue of [Mental Health (Scotland) Act 2015 (asp 9)](https://www.legislation.gov.uk/asp/2015/9), [ss. 7(3)(b)](https://www.legislation.gov.uk/asp/2015/9/section/7/3/b), [61(2)](https://www.legislation.gov.uk/asp/2015/9/section/61/2); [S.S.I. 2017/197](https://www.legislation.gov.uk/ssi/2017/197), [art. 2](https://www.legislation.gov.uk/ssi/2017/197/article/2), [sch.](https://www.legislation.gov.uk/ssi/2017/197/schedule) (with [art. 7](https://www.legislation.gov.uk/ssi/2017/197/article/7))
 
 [^c-8735b19f69a54a873116bd2143166eb6]: Textual amendment: [S. 56 cross-heading](https://www.legislation.gov.uk/asp/2003/13/part/6/crossheading/effect-of-shortterm-detention-certificate-on-compulsory-treatment-order) substituted by virtue of (30.6.2017) by [Mental Health (Scotland) Act 2015 (asp 9)](https://www.legislation.gov.uk/asp/2015/9), [ss. 8(3)(b)](https://www.legislation.gov.uk/asp/2015/9/section/8/3/b), [61(2)](https://www.legislation.gov.uk/asp/2015/9/section/61/2); [S.S.I. 2017/197](https://www.legislation.gov.uk/ssi/2017/197), [art. 2](https://www.legislation.gov.uk/ssi/2017/197/article/2), [sch.](https://www.legislation.gov.uk/ssi/2017/197/schedule)
+
+[^c-b09ce9cf8f7c9bcbe7abc5a3a35eb5b8]: Textual amendment: [Ss. 161A](https://www.legislation.gov.uk/asp/2003/13/section/161A), [161B](https://www.legislation.gov.uk/asp/2003/13/section/161B) and cross-heading inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [2(9)](https://www.legislation.gov.uk/ssi/2026/341/article/2/9)
+
+[^c-8ff2d9416794cc1178c4af5779d36d55]: Textual amendment: [Ss. 184A](https://www.legislation.gov.uk/asp/2003/13/section/184A), [184B](https://www.legislation.gov.uk/asp/2003/13/section/184B) and cross-headings inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [4(4)](https://www.legislation.gov.uk/ssi/2026/341/article/4/4)
+
+[^c-731dfbdc7a2acabc3110c5a2b3d25e32]: Textual amendment: [Ss. 208A](https://www.legislation.gov.uk/asp/2003/13/section/208A), [208B](https://www.legislation.gov.uk/asp/2003/13/section/208B) and cross-headings inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [5(4)](https://www.legislation.gov.uk/ssi/2026/341/article/5/4)
 
 [^c-60e87d6bf43ae757bc2db4b7bd1eb468]: Textual amendment: S. 257A and cross-heading inserted (30.6.2017) by [Mental Health (Scotland) Act 2015 (asp 9)](https://www.legislation.gov.uk/asp/2015/9), [ss. 25(2)](https://www.legislation.gov.uk/asp/2015/9/section/25/2), [61(2)](https://www.legislation.gov.uk/asp/2015/9/section/61/2); [S.S.I. 2017/197](https://www.legislation.gov.uk/ssi/2017/197), [art. 2](https://www.legislation.gov.uk/ssi/2017/197/article/2), [sch.](https://www.legislation.gov.uk/ssi/2017/197/schedule)
 

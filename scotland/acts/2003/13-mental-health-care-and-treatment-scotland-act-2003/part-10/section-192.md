@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 192
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '192'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/192
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 192
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -26,7 +26,10 @@ summary: ''
 
 - (a) conditionally discharging the patient;
 - (b) revoking the restriction order to which the patient is subject;
-- (c) revoking the restriction order and varying the compulsion order by modifying the measures specified in it; or
+- (c) revoking the restriction order and varying the compulsion order by modifying
+  - (i)[^c-c66ae5d3d37df88d30eab897f9474a9c] the measures specified in it ; or[^c-9108f14799cc4940ad419a49be52afdc]
+  - (ii) any recorded matter specified in it;
+- (ca)[^c-c82c2bbc6aa7079d4cd3e9c1c075815b] varying the compulsion order by modifying any recorded matter specified in it;
 - (d) revoking the compulsion order to which the patient is subject.
 
 (3) Those persons are—
@@ -50,6 +53,12 @@ summary: ''
 
 ## Annotations
 
-[^c-41f50ff0b98bc595ada83eaa3e8afea1]: Commencement: [S. 192](https://www.legislation.gov.uk/asp/2003/13/section/192) in force at 5.10.2005 by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by S.S.I. 2005/375, art. 2 and as amended (22.9.2005) by S.S.I. 2005/459, art. 2)
+[^c-41f50ff0b98bc595ada83eaa3e8afea1]: Commencement: [S. 192](https://www.legislation.gov.uk/asp/2003/13/section/192) in force at 5.10.2005 by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by [S.S.I. 2005/375](https://www.legislation.gov.uk/ssi/2005/375), art. 2 and as amended (22.9.2005) by [S.S.I. 2005/459](https://www.legislation.gov.uk/ssi/2005/459), art. 2)
+
+[^c-c66ae5d3d37df88d30eab897f9474a9c]: Textual amendment: Words in s. 192(2)(c) renumbered as s. 192(2)(c)(i) (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [4(11)(a)](https://www.legislation.gov.uk/ssi/2026/341/article/4/11/a)
+
+[^c-9108f14799cc4940ad419a49be52afdc]: Textual amendment: [S. 192(2)(c)(ii)](https://www.legislation.gov.uk/asp/2003/13/section/192/2/c/ii) and word inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [4(11)(b)](https://www.legislation.gov.uk/ssi/2026/341/article/4/11/b)
+
+[^c-c82c2bbc6aa7079d4cd3e9c1c075815b]: Textual amendment: [S. 192(2)(ca)](https://www.legislation.gov.uk/asp/2003/13/section/192/2/ca) inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [4(11)(b)](https://www.legislation.gov.uk/ssi/2026/341/article/4/11/b)
 
 [^c-22fcff9152e98349ff4b92d0c790959e]: Modification: [S. 192(4)](https://www.legislation.gov.uk/asp/2003/13/section/192/4) modified (5.10.2005) by [Mental Health (Care and Treatment) (Scotland) Act 2003 (Transitional and Savings Provisions) Order 2005 (S.S.I. 2005/452)](https://www.legislation.gov.uk/ssi/2005/452), [arts. 1](https://www.legislation.gov.uk/ssi/2005/452/article/1), [20(2)](https://www.legislation.gov.uk/ssi/2005/452/article/20/2)

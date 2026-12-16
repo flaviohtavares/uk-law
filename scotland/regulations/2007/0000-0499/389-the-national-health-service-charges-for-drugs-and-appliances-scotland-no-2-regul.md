@@ -3,16 +3,16 @@ title: The National Health Service (Charges for Drugs and Appliances) (Scotland)
 id: ssi/2007/389
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-08-29'
-text_date: null
-extent: null
+text_date: '2007-08-29'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/389
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/389/pdfs/ssien_20070389_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/389/pdfs/ssi_20070389_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/389/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/389/data.pdf
+pending_changes: 18
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The National Health Service (Charges for Drugs and Appliances) (Scotland) (No. 2) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (18).** Text as at 2007-08-29. See https://www.legislation.gov.uk/changes/affected/ssi/2007/389
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 389
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by sections 25(2), 27(2), 69(1) and (2), 75(a), 105(7) and 108(1) of the National Health Service (Scotland) Act 1978[^f00001] and all other powers enabling them to do so.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-fbe42db6031db2769af88d35b0a20895]
 
 These Regulations may be cited as the National Health Service (Charges for Drugs and Appliances) (Scotland) (No. 2) Regulations 2007 and shall come into force on 1st October 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-d2afe7790afead40809d02631aea37c1]
 
 (1) In these Regulations–
 
@@ -142,7 +148,7 @@ These Regulations may be cited as the National Health Service (Charges for Drugs
 - (a) any reference to a numbered regulation or a numbered Schedule is, unless otherwise expressly provided, a reference to the regulation or the Schedule bearing that number in these Regulations; and
 - (b) any reference in a regulation to a numbered paragraph is, unless otherwise expressly provided, a reference to the paragraph bearing that number in that regulation.
 
-## 3. Supply of drugs and appliances by chemists
+## 3. Supply of drugs and appliances by chemists[^c-f88d821f4a96d4104c48f108f5ac5ec5]
 
 (1) A chemist who provides pharmaceutical services to a patient shall make and recover from the patient–
 
@@ -162,7 +168,7 @@ except where–
 
 (5) Any sum which a Health Board is under a duty to pay or cause to be paid to a chemist in respect of the provision by the chemist of pharmaceutical services, other than such provision to which the exceptions set out in paragraph (1) apply, shall be reduced by the sum specified in paragraph (1)(b) in respect of each quantity of a drug supplied and by the sum specified in paragraph (1)(b), or as the case may require, the sum specified in column 2 of Schedule 1 in respect of each appliance supplied as part of such services.
 
-## 4. Supply of drugs and appliances by doctors
+## 4. Supply of drugs and appliances by doctors[^c-1b5b151fb33a4c0aa24d31522364223f]
 
 (1) A doctor who provides services corresponding to pharmaceutical services under the terms of a GMS contract which gives effect to paragraph 44 of Schedule 5 to the National Health Service (General Medical Services Contracts) (Scotland) Regulations 2004[^f00025] or under the terms of a section 17C agreement which gives effect to paragraph 15 of Schedule 1 to the National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Regulations 2004[^f00026] shall make and recover from the patient–
 
@@ -179,7 +185,7 @@ except where the patient or a person on the patient’s behalf declares that the
 
 (5) A doctor who makes and recovers a charge under paragraph (1) or (2) shall, if required by the patient, give the patient a receipt for the amount paid, on a form provided for the purpose by the Health Board, which contains forms of declaration in support of an application for a refund.
 
-## 5. Supply of drugs and appliances to out-patients
+## 5. Supply of drugs and appliances to out-patients[^c-c16865aca876321b2440afb563a6863b]
 
 (1) A Health Board which supplies an out-patient attending hospital with appliances or drugs (to be administered outwith the hospital), shall make and recover from the out-patient–
 
@@ -192,13 +198,13 @@ except where the out-patient or person on the out-patient’s behalf, declares t
 
 (3) A Health Board which makes and recovers a charge under paragraph (1) or (2) shall, if required by the patient, give the patient a receipt for the amount paid, on a form provided for the purpose by the Health Board, which contains forms of declaration in support of an application for a refund.
 
-## 6. Fabric supports and wigs
+## 6. Fabric supports and wigs[^c-ae84a5d5dbf42aafc97adbb0ed218ca6]
 
 (1) A Health Board which, otherwise than under Part II of the Act, supplies a patient with an appliance specified in column 1 of Schedule 3, shall make and recover from the patient the charge specified in column 2 of Schedule 3 in respect of that appliance.
 
 (2) A Health Board which makes and recovers a charge under paragraph (1) shall, if required by the patient, give the patient a receipt for the amount paid, on a form provided for the purpose by the Health Board, which contains forms of declaration in support of an application for a refund.
 
-## 7. Exemptions
+## 7. Exemptions[^c-15e8777bfecbdb4df8cd68b960506b90]
 
 (1) Subject to the provisions of paragraphs 1(1) and 4 of Schedule 11 to the Act and to the following provisions of this regulation, no charge shall be payable under these Regulations by–
 
@@ -243,7 +249,7 @@ except where the out-patient or person on the out-patient’s behalf, declares t
 
 (8) The charges which may be made and recovered by virtue of these Regulations are subject to the provisions of the Travelling Expenses and Remission of Charges Regulations.
 
-## 8. Pre-payment certificates
+## 8. Pre-payment certificates[^c-9a000f5c8edbfed11e4dbf41dc926d47]
 
 (1) Any person may apply for a pre-payment certificate by completing and sending a form provided for that purpose by the Health Board to the address specified in the form.
 
@@ -316,7 +322,7 @@ an application for a refund may be made by or on behalf of that person in accord
 
 (13) Where an application under this regulation is made outside the time limits specified in paragraph (12) the Health Board shall accept the application if the Scottish Ministers are satisfied that the delay was for good cause.
 
-## 9. Refunds
+## 9. Refunds[^c-330a883a17e4949df855853a767580bf]
 
 (1) Where a charge has been paid under these Regulations by or on behalf of a person who was at the time of payment eligible for exemption from that charge, a claim for a refund may be made by or on behalf of that person.
 
@@ -326,7 +332,7 @@ an application for a refund may be made by or on behalf of that person in accord
 
 (4) A claim under this regulation for a refund shall be made to the Health Board which received payment of the charge, and any refund shall be made in such manner and subject to such conditions as the Scottish Ministers may determine.
 
-## 10. Revocations and transitional provisions
+## 10. Revocations and transitional provisions[^c-70136c42d76f91e75f60f2969dc627c8]
 
 (1) The Regulations specified in column 1 of Schedule 5 are hereby revoked.
 
@@ -356,7 +362,7 @@ Edinburgh
 
 29th August 2007
 
-## SCHEDULE 1 — CHARGES FOR ELASTIC HOSIERY
+## SCHEDULE 1 — CHARGES FOR ELASTIC HOSIERY[^c-b684610c26a0bebadd4088857ab90800]
 
 Regulations 3, 4 and 5
 
@@ -370,7 +376,7 @@ Regulations 3, 4 and 5
 </tbody>
 </table>
 
-## SCHEDULE 2 — CHARGES FOR TIGHTS
+## SCHEDULE 2 — CHARGES FOR TIGHTS[^c-bfa80ff4ee46d6415d0a257d4cb3de23]
 
 Regulation 5
 
@@ -384,7 +390,7 @@ Regulation 5
 </tbody>
 </table>
 
-## SCHEDULE 3 — CHARGES FOR FABRIC SUPPORTS AND WIGS
+## SCHEDULE 3 — CHARGES FOR FABRIC SUPPORTS AND WIGS[^c-e740f1ed316c1aa515dbba28d502b259]
 
 Regulation 6
 
@@ -406,7 +412,7 @@ Regulation 6
 
 Regulation 7(1)(g)
 
-**1.** Any of the following drugs or preparations containing these drugs, used for the purpose of treating Tuberculosis.
+**1.**[^c-a8ea8915a6ffc20e4113e405eaf5a463] Any of the following drugs or preparations containing these drugs, used for the purpose of treating Tuberculosis.
 
 - Capreomycin
 - Cylocersine
@@ -417,18 +423,18 @@ Regulation 7(1)(g)
 - Rifampicin
 - Streptomycin
 
-**2.** Any of the following drugs or preparations containing these drugs, used for the purpose of treating drug resistant Tuberculosis or associated infections:
+**2.**[^c-d7017d5d3b12e7ba3b66fa5ea9cdd506] Any of the following drugs or preparations containing these drugs, used for the purpose of treating drug resistant Tuberculosis or associated infections:
 
 - Amikacin
 - Macrolides
 - Quinolones
 - Protionamide
 
-**3.** The following drug or preparation used prophylactically, when treating Tuberculosis:
+**3.**[^c-9a2ecc52658bd1a6ee74e1a63348a12b] The following drug or preparation used prophylactically, when treating Tuberculosis:
 
 - Pyridoxine
 
-## SCHEDULE 5 — REVOCATIONS
+## SCHEDULE 5 — REVOCATIONS[^c-7d31e65ed8b901a78348d2d6c4174cf4]
 
 Regulation 10
 
@@ -499,6 +505,10 @@ Schedule 5 lists the regulations revoked by these Regulations.
 
 [^f00001]: Footnote: [1978 c. 29](https://www.legislation.gov.uk/ukpga/1978/29); section 25(2) was amended by the European Communities (Medical, Dental and Nursing Professions) (Linguistic Knowledge) Order 1981 (S.I. [1981/432](https://www.legislation.gov.uk/uksi/1981/432)), article 4(3), the Health and Medicines Act [1988 (c. 49)](https://www.legislation.gov.uk/ukpga/1988/49), Schedule 2, paragraph 11, the National Health Service and Community Care Act [1990 (c. 19)](https://www.legislation.gov.uk/ukpga/1990/19) (“The 1990 Act”), section 40(2) and Schedule 9, paragraph 19(6), the National Health Service (Primary Care) Act [1997 (c. 46)](https://www.legislation.gov.uk/ukpga/1997/46), Schedule 2, paragraph 43 and Schedule 3, Part I and the Health Act [1999 (c. 8)](https://www.legislation.gov.uk/ukpga/1999/8) (“the 1999 Act”), section 56(3); section 27(2) was substituted by the National Health Service (Amendment) Act [1986 (c. 66)](https://www.legislation.gov.uk/ukpga/1986/66), section 3(3) amended by 1990 Act, Schedule 9, Part I, paragraph 19(7); section 105(7), which was amended by the Health Services Act [1980 (c. 41)](https://www.legislation.gov.uk/ukpga/1980/41), Schedule 6, paragraph 5(1) and Schedule 7, the Health and Social Services and Social Security Adjudications Act [1983 (c. 41)](https://www.legislation.gov.uk/ukpga/1983/41), Schedule 9, paragraph 24, and by the 1999 Act, Schedule 4, paragraph 60, contains provisions relevant to the making of these regulations; section 108(1) contains definitions of “prescribed” and “regulations” relevant to the exercise of the statutory powers under which these Regulations are made. See section 66(1) of the 1999 Act in relation to any provision of that Act being taken to be a pre-commencement enactment within the meaning of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46) (“the 1998 Act”). The functions of the Secretary of State were transferred to the Scottish Ministers, by virtue of section 53 of the 1998 Act.
 
+[^c-fbe42db6031db2769af88d35b0a20895]: Commencement: Reg. 1 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-d2afe7790afead40809d02631aea37c1]: Commencement: Reg. 2 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
 [^f00002]: Footnote: [S.S.I. 2001/430](https://www.legislation.gov.uk/ssi/2001/430), amended by [S.S.I. 2002/100](https://www.legislation.gov.uk/ssi/2002/100), [2003/130](https://www.legislation.gov.uk/ssi/2003/130) and [295](https://www.legislation.gov.uk/ssi/2003/295), [2004/66](https://www.legislation.gov.uk/ssi/2004/66) and [212](https://www.legislation.gov.uk/ssi/2004/212), [S.S.I. 2005/124](https://www.legislation.gov.uk/ssi/2005/124), [326](https://www.legislation.gov.uk/ssi/2005/326) and [617](https://www.legislation.gov.uk/ssi/2005/617), and [2006/149](https://www.legislation.gov.uk/ssi/2006/149) and [246](https://www.legislation.gov.uk/ssi/2006/246); and S.I. [2004/1771](https://www.legislation.gov.uk/uksi/2004/1771).
 
 [^f00003]: Footnote: [S.S.I. 2007/139](https://www.legislation.gov.uk/ssi/2007/139), amended by [S.S.I. 2007/317](https://www.legislation.gov.uk/ssi/2007/317).
@@ -545,12 +555,42 @@ Schedule 5 lists the regulations revoked by these Regulations.
 
 [^f00024]: Footnote: [S.S.I. 2004/163](https://www.legislation.gov.uk/ssi/2004/163).
 
+[^c-f88d821f4a96d4104c48f108f5ac5ec5]: Commencement: Reg. 3 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-1b5b151fb33a4c0aa24d31522364223f]: Commencement: Reg. 4 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
 [^f00025]: Footnote: [S.S.I. 2004/115](https://www.legislation.gov.uk/ssi/2004/115). Paragraph 44 of Schedule 5 was amended by [S.S.I. 2007/206](https://www.legislation.gov.uk/ssi/2007/206) and [392](https://www.legislation.gov.uk/ssi/2007/392).
 
 [^f00026]: Footnote: [S.S.I. 2004/116](https://www.legislation.gov.uk/ssi/2004/116). Paragraph 15 of Schedule 1 was amended by [S.S.I. 2007/205](https://www.legislation.gov.uk/ssi/2007/205) and [393](https://www.legislation.gov.uk/ssi/2007/393).
+
+[^c-c16865aca876321b2440afb563a6863b]: Commencement: Reg. 5 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-ae84a5d5dbf42aafc97adbb0ed218ca6]: Commencement: Reg. 6 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-15e8777bfecbdb4df8cd68b960506b90]: Commencement: Reg. 7 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
 
 [^f00027]: Footnote: Paragraph 7 of Schedule 11 was inserted by the Health Services Act [1980 (c. 53)](https://www.legislation.gov.uk/ukpga/1980/53), section 26(2) and Schedule 5, Part II, paragraph 8.
 
 [^f00028]: Footnote: [1965 c. 49](https://www.legislation.gov.uk/ukpga/1965/49).
 
+[^c-9a000f5c8edbfed11e4dbf41dc926d47]: Commencement: Reg. 8 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-330a883a17e4949df855853a767580bf]: Commencement: Reg. 9 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-70136c42d76f91e75f60f2969dc627c8]: Commencement: Reg. 10 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
 [^f00029]: Footnote: [1978 c. 30](https://www.legislation.gov.uk/ukpga/1978/30).
+
+[^c-b684610c26a0bebadd4088857ab90800]: Commencement: Sch. 1 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-bfa80ff4ee46d6415d0a257d4cb3de23]: Commencement: Sch. 2 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-e740f1ed316c1aa515dbba28d502b259]: Commencement: Sch. 3 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-a8ea8915a6ffc20e4113e405eaf5a463]: Commencement: Sch. 4 para. 1 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-d7017d5d3b12e7ba3b66fa5ea9cdd506]: Commencement: Sch. 4 para. 2 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-9a2ecc52658bd1a6ee74e1a63348a12b]: Commencement: Sch. 4 para. 3 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)
+
+[^c-7d31e65ed8b901a78348d2d6c4174cf4]: Commencement: Sch. 5 in force at 1.10.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/389/regulation/1)

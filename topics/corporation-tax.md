@@ -15,18 +15,19 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Finance Act 2021](../uk-parliament/acts/public/2021/26-finance-act-2021/README.md) *(changes pending)* — 24 regulations on this topic made under it
 - [Income Tax Act 2007](../uk-parliament/acts/public/2007/3-income-tax-act-2007/README.md) *(changes pending)* — 21 regulations on this topic made under it
 - [Finance Act 2005](../uk-parliament/acts/public/2005/7-finance-act-2005/README.md) — 18 regulations on this topic made under it
-- [Finance Act 1998](../uk-parliament/acts/public/1998/36-finance-act-1998/README.md) *(changes pending)* — 14 regulations on this topic made under it
+- [Finance Act 1998](../uk-parliament/acts/public/1998/36-finance-act-1998/README.md) *(changes pending)* — 15 regulations on this topic made under it
 - [Finance Act 2007](../uk-parliament/acts/public/2007/11-finance-act-2007/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Finance (No. 2) Act 2005](../uk-parliament/acts/public/2005/22-finance-no-2-act-2005/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Finance Act 2012](../uk-parliament/acts/public/2012/14-finance-act-2012/README.md) — 10 regulations on this topic made under it
 
 ## Regulations
 
-523 in force.
+524 in force.
 
 **2026**
 
 - [The Corporate Interest Restriction (Electronic Communications) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/352-the-corporate-interest-restriction-electronic-communications-amendment-regulatio.md) *(as originally made)*
+- [The Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1343-the-corporation-tax-treatment-of-unrelieved-surplus-advance-corporation-tax-amen.md) *(as originally made)*
 - [The Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/196-the-corporation-tax-treatment-of-unrelieved-surplus-advance-corporation-tax-amen.md) *(as originally made)*
 - [The Designation of Special Tax Sites (Glasgow City Region Investment Zone) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/92-the-designation-of-special-tax-sites-glasgow-city-region-investment-zone-regulat.md) *(as originally made)*
 - [The Designation of Special Tax Sites (North East of Scotland Investment Zone) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/90-the-designation-of-special-tax-sites-north-east-of-scotland-investment-zone-regu.md) *(as originally made)*

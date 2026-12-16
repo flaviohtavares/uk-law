@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 329
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '329'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/329
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 329
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -79,7 +79,7 @@ summary: ''
 - “**patient**” means a person who has, or appears to have, a mental disorder;
 - “**primary**”, in relation to a carer, means the individual who provides all, or most, of the care for, and support for, the person;
 - “**prison**” includes any prison other than a naval, military or air force prison;
-- “**recorded matter**” has the meaning given by section 64(4)(a)(ii) of this Act;
+- “[^c-0352609b35b299f165ff63a61188c6bc]**recorded matter**” means such medical treatment, community care services, relevant services, other treatment, care or service as the Tribunal considers appropriate;
 - “**regulations**” means regulations made by the Scottish Ministers;
 - “**relevant services**” has the meaning given by section 20(2)[^c-b78b19bb44687d2ac2e78aabb2a83624] of the Children (Scotland) Act 1995 (c. 36);
 - “**restriction order**” means an order made under section 59 of the 1995 Act;
@@ -123,6 +123,8 @@ in respect of the patient.
 [^c-906a638cbb25ff155a20c9f8dc3b20c9]: Textual amendment: Words in s. 329(1) substituted (1.4.2011) by [The Public Services Reform (Scotland) Act 2010 (Consequential Modifications) Order 2011 (S.S.I. 2011/211)](https://www.legislation.gov.uk/ssi/2011/211), [art. 1](https://www.legislation.gov.uk/ssi/2011/211/article/1), [sch. 2 para. 8(5)(b)](https://www.legislation.gov.uk/ssi/2011/211/schedule/2/paragraph/8/5/b)
 
 [^c-0126e7b47e755677b376f7e3648ac78d]: Textual amendment: Words in s. 329(1) inserted (30.6.2017) by [Mental Health (Scotland) Act 2015 (asp 9)](https://www.legislation.gov.uk/asp/2015/9), [ss. 22(4)](https://www.legislation.gov.uk/asp/2015/9/section/22/4), [61(2)](https://www.legislation.gov.uk/asp/2015/9/section/61/2); [S.S.I. 2017/197](https://www.legislation.gov.uk/ssi/2017/197), [art. 2](https://www.legislation.gov.uk/ssi/2017/197/article/2), [sch.](https://www.legislation.gov.uk/ssi/2017/197/schedule) (with [arts. 13-15](https://www.legislation.gov.uk/ssi/2017/197/article/13))
+
+[^c-0352609b35b299f165ff63a61188c6bc]: Textual amendment: Words in [s. 329](https://www.legislation.gov.uk/asp/2003/13/section/329) substituted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [6(3)](https://www.legislation.gov.uk/ssi/2026/341/article/6/3)
 
 [^c-b78b19bb44687d2ac2e78aabb2a83624]: Textual amendment: Word in s. 329(1) substituted (1.4.2017) by [Children and Young People (Scotland) Act 2014 (asp 8)](https://www.legislation.gov.uk/asp/2014/8), [s. 102(3)](https://www.legislation.gov.uk/asp/2014/8/section/102/3), [sch. 5 para. 9](https://www.legislation.gov.uk/asp/2014/8/schedule/5/paragraph/9); [S.S.I. 2016/254](https://www.legislation.gov.uk/ssi/2016/254), [art. 3(3)(c)](https://www.legislation.gov.uk/ssi/2016/254/article/3/3/c)
 

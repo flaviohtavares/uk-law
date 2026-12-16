@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 117 regulations on this topic made under it
 - [Communications Act 2003](../uk-parliament/acts/public/2003/21-communications-act-2003/README.md) *(changes pending)* — 109 regulations on this topic made under it
-- [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 19 regulations on this topic made under it
+- [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 20 regulations on this topic made under it
 - [Office of Communications Act 2002](../uk-parliament/acts/public/2002/11-office-of-communications-act-2002.md) — 9 regulations on this topic made under it
 - [Digital Switchover (Disclosure of Information) Act 2007](../uk-parliament/acts/public/2007/8-digital-switchover-disclosure-of-information-act-2007.md) *(changes pending)* — 3 regulations on this topic made under it
 - [Media Act 2024](../uk-parliament/acts/public/2024/15-media-act-2024/README.md) *(changes pending)* — 3 regulations on this topic made under it
@@ -16,13 +16,14 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-358 in force.
+360 in force.
 
 **2026**
 
 - [The Authorisation of Frequency Use for the Provision of Mobile Satellite Services (European Union) (Revocation etc.) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/180-the-authorisation-of-frequency-use-for-the-provision-of-mobile-satellite-service.md) *(as originally made)*
 - [The Communications (Television Licensing) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/104-the-communications-television-licensing-amendment-regulations-2026.md) *(as originally made)*
 - [The Communications Act 2003 (Commencement No. 6) and Media Act 2024 (Commencement No. 4 and Saving Provision) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/715-the-communications-act-2003-commencement-no-6-and-media-act-2024-commencement-no.md) *(as originally made)*
+- [The Crime and Policing Act 2026 (Commencement No. 7) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1347-the-crime-and-policing-act-2026-commencement-no-7-regulations-2026.md) *(as originally made)*
 - [The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/82-the-data-use-and-access-act-2025-commencement-no-6-and-transitional-and-saving-p.md) *(as originally made)*
 - [The Electronic Commerce (Amendment and Consequential Provision) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/407-the-electronic-commerce-amendment-and-consequential-provision-regulations-2026.md) *(as originally made)*
 - [The Electronic Communications and Wireless Telegraphy (Amendment and Saving Provision) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1119-the-electronic-communications-and-wireless-telegraphy-amendment-and-saving-provi.md) *(as originally made)*
@@ -32,6 +33,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Online Safety (CSEA Content Reporting by Regulated User-to-User Service Providers) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/268-the-online-safety-csea-content-reporting-by-regulated-user-to-user-service-provi.md) *(as originally made)*
 - [The Online Safety Act 2023 (Commencement No. 7) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/262-the-online-safety-act-2023-commencement-no-7-regulations-2026.md) *(as originally made)*
 - [The Online Safety Act 2023 (Commencement No. 8) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1201-the-online-safety-act-2023-commencement-no-8-regulations-2026.md) *(as originally made)*
+- [The Online Safety Act 2023 (Data Preservation Notices) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1334-the-online-safety-act-2023-data-preservation-notices-regulations-2026.md) *(as originally made)*
 - [The Online Safety Act 2023 (Exempt User-to-User and Search Services) (Amendment) Regulations 2026](../wales/regulations/2026/0000-0499/69-the-online-safety-act-2023-exempt-user-to-user-and-search-services-amendment-reg.md) *(as originally made)*
 - [The Product Security and Telecommunications Infrastructure Act 2022 (Conferral of Tribunal Jurisdiction under the Landlord and Tenant Act 1954 etc.) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/569-the-product-security-and-telecommunications-infrastructure-act-2022-conferral-of.md) *(as originally made)*
 - [The Radio Selection Services (Designation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1179-the-radio-selection-services-designation-regulations-2026.md) *(as originally made)*

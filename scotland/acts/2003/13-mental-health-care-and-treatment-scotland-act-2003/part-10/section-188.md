@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 188
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '188'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/188
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 188
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -69,8 +69,17 @@ they shall apply to the Tribunal under section 191 of this Act for an order unde
 
 they may apply to the Tribunal under section 191 of this Act for an order under section 193 of this Act conditionally discharging the patient.
 
+(8)[^c-c6490e6f1882da2dcfe3242fb04b5f29] If, having considered the matters mentioned in paragraphs (a) to (d) of subsection (2), the Scottish Ministers are satisfied—
+
+- (a) that the conditions mentioned in section 182(4) continue to apply in respect of the patient; and
+- (b) that it continues to be necessary for the patient to be subject to the compulsion order,
+
+the Scottish Ministers must comply with section 188A.
+
 ## Annotations
 
 [^c-431f1e144c03a0c56f40e4445e7a921a]: Commencement: S. 188 in force at 5.10.2005 by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by [S.S.I. 2005/375](https://www.legislation.gov.uk/ssi/2005/375), art. 2 and as amended (22.9.2005) by [S.S.I. 2005/459](https://www.legislation.gov.uk/ssi/2005/459), art. 2)
 
 [^c-baf5f7ece07264415032fa3f40294842]: Textual amendment: S. 188(4)(b)(ii) substituted (22.3.2007) by [Adult Support and Protection (Scotland) Act 2007 (asp 10)](https://www.legislation.gov.uk/asp/2007/10), [ss. 69(3)](https://www.legislation.gov.uk/asp/2007/10/section/69/3), [79(2)](https://www.legislation.gov.uk/asp/2007/10/section/79/2)
+
+[^c-c6490e6f1882da2dcfe3242fb04b5f29]: Textual amendment: [S. 188(8)](https://www.legislation.gov.uk/asp/2003/13/section/188/8) inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [4(7)](https://www.legislation.gov.uk/ssi/2026/341/article/4/7)

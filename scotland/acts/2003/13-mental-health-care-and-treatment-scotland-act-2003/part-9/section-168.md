@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 168
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '168'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/168
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 168
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -27,7 +27,7 @@ summary: ''
 - (a) that it will be unable to determine the application before the compulsion order to which the application relates ceases to authorise the measures specified in it; and
 - (b) that it is appropriate, pending its determining the application, to—
   - (i) extend the order; or
-  - (ii) extend and vary the order by modifying the measures specified in it,
+  - (ii) extend and vary the order by modifying the measures , or any recorded matter,[^c-a427c506f0b908c561854e818613d49e] specified in it,
 
   make an interim order extending, or extending and varying, the compulsion order for such period not exceeding 28 days as may be specified in the order of the Tribunal.
 
@@ -38,3 +38,5 @@ summary: ''
 [^c-af1ab07e45a512f4d903192aab44c820]: Textual amendment: Words in s. 168 inserted (27.9.2005) by [Mental Health (Care and Treatment) (Scotland) Act 2003 (Modification of Enactments) Order 2005 (S.S.I. 2005/465)](https://www.legislation.gov.uk/ssi/2005/465), [art. 1](https://www.legislation.gov.uk/ssi/2005/465/article/1), [sch. 1 para. 32(16)(a)](https://www.legislation.gov.uk/ssi/2005/465/schedule/1/paragraph/32/16/a)
 
 [^c-de6d61669498444fa6a99ecf8892559e]: Textual amendment: Words in s. 168(1) inserted (27.9.2005) by [Mental Health (Care and Treatment) (Scotland) Act 2003 (Modification of Enactments) Order 2005 (S.S.I. 2005/465)](https://www.legislation.gov.uk/ssi/2005/465), [art. 1](https://www.legislation.gov.uk/ssi/2005/465/article/1), [sch. 1 para. 32(16)(b)](https://www.legislation.gov.uk/ssi/2005/465/schedule/1/paragraph/32/16/b)
+
+[^c-a427c506f0b908c561854e818613d49e]: Textual amendment: Words in [s. 168(2)(b)(ii)](https://www.legislation.gov.uk/asp/2003/13/section/168/2/b/ii) inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [2(13)](https://www.legislation.gov.uk/ssi/2026/341/article/2/13)

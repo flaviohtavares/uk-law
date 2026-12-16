@@ -4,7 +4,11 @@ Laws in force under the legislation.gov.uk subject heading **REGISTRATION OF DEE
 
 ## Regulations
 
-5 in force.
+6 in force.
+
+**2026**
+
+- [The Registration of Deeds (Fees) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/225-the-registration-of-deeds-fees-order-northern-ireland-2026.md) *(as originally made)*
 
 **2011**
 

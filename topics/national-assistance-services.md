@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **NATIONAL ASSISTANCE
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [National Assistance Act 1948](../uk-parliament/acts/public/geo6-11-12/29-national-assistance-act-1948.md) *(changes pending)* — 114 regulations on this topic made under it
+- [National Assistance Act 1948](../uk-parliament/acts/public/geo6-11-12/29-national-assistance-act-1948.md) *(changes pending)* — 113 regulations on this topic made under it
 - [Social Work (Scotland) Act 1968](../uk-parliament/acts/public/1968/49-social-work-scotland-act-1968/README.md) *(changes pending)* — 45 regulations on this topic made under it
 
 ## Regulations
 
-121 in force.
+120 in force.
 
 **2026**
 
@@ -73,7 +73,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The National Assistance (Assessment of Resources and Sums for Personal Requirements) (Amendments) (Wales) Regulations 2007](../wales/regulations/2007/1000-1499/1041-the-national-assistance-assessment-of-resources-and-sums-for-personal-requiremen.md) *(changes pending)*
 - [The National Assistance (Assessment of Resources) Amendment (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/102-the-national-assistance-assessment-of-resources-amendment-scotland-regulations-2.md) *(as originally made)*
 - [The National Assistance (Sums for Personal Requirements and Assessment of Resources) Amendment (England) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/725-the-national-assistance-sums-for-personal-requirements-and-assessment-of-resourc.md) *(as originally made)*
 - [The National Assistance (Sums for Personal Requirements) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/103-the-national-assistance-sums-for-personal-requirements-scotland-regulations-2007.md) *(changes pending)*

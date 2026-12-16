@@ -11,10 +11,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-233 in force.
+234 in force.
 
 **2026**
 
+- [The Administrative Court (Recording and Broadcasting) and Court of Appeal (Recording and Broadcasting) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1335-the-administrative-court-recording-and-broadcasting-and-court-of-appeal-recordin.md) *(as originally made)*
 - [The Civil Procedure (Amendment No. 2) Rules 2026](../uk-parliament/regulations/2026/0500-0999/817-the-civil-procedure-amendment-no-2-rules-2026.md) *(as originally made)*
 - [The Civil Procedure (Amendment) Rules 2026](../uk-parliament/regulations/2026/0000-0499/97-the-civil-procedure-amendment-rules-2026.md) *(as originally made)*
 - [The Civil and Criminal Legal Aid (Remuneration) and Prohibition of Cross-Examination in Person (Fees of Court-Appointed Qualified Legal Representatives) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1240-the-civil-and-criminal-legal-aid-remuneration-and-prohibition-of-cross-examinati.md) *(as originally made)*

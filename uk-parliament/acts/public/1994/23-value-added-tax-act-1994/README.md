@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/ukpga/1994/23
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1994/23/pdfs/ukpga_19940023_en.pdf
 - http://www.legislation.gov.uk/ukpga/1994/23/data.pdf
-pending_changes: 13
+pending_changes: 21
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Value Added Tax Act 1994
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1994/23
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1994/23
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

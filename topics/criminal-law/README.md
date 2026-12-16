@@ -75,11 +75,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1267 in force, by year:
+1268 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 28 |
+| [2026](2026.md) | 29 |
 | [2025](2025.md) | 24 |
 | [2024](2024.md) | 20 |
 | [2023](2023.md) | 22 |

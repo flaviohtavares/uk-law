@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **IMMIGRATION**. Repe
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Immigration and Asylum Act 1999](../uk-parliament/acts/public/1999/33-immigration-and-asylum-act-1999/README.md) *(changes pending)* — 145 regulations on this topic made under it
-- [Immigration Act 1971](../uk-parliament/acts/public/1971/77-immigration-act-1971/README.md) *(changes pending)* — 118 regulations on this topic made under it
+- [Immigration Act 1971](../uk-parliament/acts/public/1971/77-immigration-act-1971/README.md) *(changes pending)* — 119 regulations on this topic made under it
 - [Nationality, Immigration and Asylum Act 2002](../uk-parliament/acts/public/2002/41-nationality-immigration-and-asylum-act-2002/README.md) *(changes pending)* — 92 regulations on this topic made under it
 - [Immigration Act 2014](../uk-parliament/acts/public/2014/22-immigration-act-2014/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Immigration, Asylum and Nationality Act 2006](../uk-parliament/acts/public/2006/13-immigration-asylum-and-nationality-act-2006.md) *(changes pending)* — 50 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-600 in force.
+601 in force.
 
 **2026**
 
@@ -35,6 +35,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Asylum Support (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/209-the-asylum-support-amendment-regulations-2026.md) *(as originally made)*
 - [The Immigration (Certificate of Entitlement to Right of Abode in the United Kingdom) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/95-the-immigration-certificate-of-entitlement-to-right-of-abode-in-the-united-kingd.md) *(as originally made)*
 - [The Immigration (Collection, Use and Retention of Biometric Information and Related Amendments) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/990-the-immigration-collection-use-and-retention-of-biometric-information-and-relate.md) *(as originally made)*
+- [The Immigration (Control of Entry through Republic of Ireland) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1344-the-immigration-control-of-entry-through-republic-of-ireland-amendment-order-202.md) *(as originally made)*
 - [The Immigration (Electronic Travel Authorisations and the Islands) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/87-the-immigration-electronic-travel-authorisations-and-the-islands-regulations-202.md) *(as originally made)*
 - [The Immigration (Isle of Man) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/98-the-immigration-isle-of-man-amendment-order-2026.md) *(as originally made)*
 - [The Immigration (Leave to Enter and Remain) (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/677-the-immigration-leave-to-enter-and-remain-amendment-order-2026.md) *(as originally made)*

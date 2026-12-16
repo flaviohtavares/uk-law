@@ -28,10 +28,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-219 in force.
+220 in force.
 
 **2026**
 
+- [The Abuse Redress Measure 2025 (Commencement No. 1) Order 2026](../uk-parliament/regulations/2026/1000-1499/1319-the-abuse-redress-measure-2025-commencement-no-1-order-2026.md) *(as originally made)*
 - [The Abuse Redress Rules 2026](../uk-parliament/regulations/2026/0500-0999/883-the-abuse-redress-rules-2026.md) *(as originally made)*
 - [The Church Representation Rules (Amendment) Resolution 2026](../uk-parliament/regulations/2026/0000-0499/198-the-church-representation-rules-amendment-resolution-2026.md) *(as originally made)*
 - [The Church of England Pensions (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/200-the-church-of-england-pensions-amendment-regulations-2026.md) *(as originally made)*

@@ -15,10 +15,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-153 in force.
+154 in force.
 
 **2026**
 
+- [The Land Registry (Fees) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/224-the-land-registry-fees-order-northern-ireland-2026.md) *(as originally made)*
 - [The Provision of Information (Contractual Control) (Registered Land) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/615-the-provision-of-information-contractual-control-registered-land-regulations-202.md) *(as originally made)*
 
 **2024**

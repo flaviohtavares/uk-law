@@ -3,7 +3,7 @@ title: Mental Health (Care and Treatment) (Scotland) Act 2003, section 155
 act: Mental Health (Care and Treatment) (Scotland) Act 2003
 section: '155'
 status: revised-with-pending-changes
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2003/13/section/155
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Mental Health (Care and Treatment) (Scotland) Act 2003, section 155
 
-> **Warning: changes not yet applied to this text (21).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/asp/2003/13
 >
 > Extent: Scotland.
 
@@ -39,10 +39,14 @@ summary: ''
 
 - (a) that the patient’s responsible medical officer is proposing to make an application to the Tribunal under section 158 of this Act for an order—
   - (i) extending the compulsion order to which the patient is subject for the period mentioned in section 154(4) of this Act that applies in the patient’s case; and
-  - (ii) varying the compulsion order by modifying the measures specified in it;
-- (b) the modification of the measures specified in that order that the responsible medical officer is proposing; and
+  - (ii) varying the compulsion order by modifying the measures , or any recorded matter,[^c-4b94d19b21cca508133b8cb197d0a303] specified in it;
+- (b) the modification of the measures , or any recorded matter,[^c-eeda164f62d506b2f882d38bb86831a1] specified in that order that the responsible medical officer is proposing; and
 - (c) the patient’s rights in relation to such an application.
 
 ## Annotations
 
 [^c-c7d5326cd9304183fe46b1692e2b8ec1]: Commencement: S. 155 in force at 5.10.2005 by [S.S.I. 2005/161](https://www.legislation.gov.uk/ssi/2005/161), [art. 3](https://www.legislation.gov.uk/ssi/2005/161/article/3) (as substituted (1.7.2005) by [S.S.I. 2005/375](https://www.legislation.gov.uk/ssi/2005/375), art. 2 and as amended (22.9.2005) by [S.S.I. 2005/459](https://www.legislation.gov.uk/ssi/2005/459), art. 2)
+
+[^c-4b94d19b21cca508133b8cb197d0a303]: Textual amendment: Words in [s. 155(4)(a)(ii)](https://www.legislation.gov.uk/asp/2003/13/section/155/4/a/ii) inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [2(5)(a)](https://www.legislation.gov.uk/ssi/2026/341/article/2/5/a)
+
+[^c-eeda164f62d506b2f882d38bb86831a1]: Textual amendment: Words in [s. 155(4)(b)](https://www.legislation.gov.uk/asp/2003/13/section/155/4/b) inserted (13.11.2026) by [The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026 (S.S.I. 2026/341)](https://www.legislation.gov.uk/ssi/2026/341), [arts. 1(2)](https://www.legislation.gov.uk/ssi/2026/341/article/1/2), [2(5)(b)](https://www.legislation.gov.uk/ssi/2026/341/article/2/5/b)

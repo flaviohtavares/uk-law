@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/wsi/2026/39
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2026/39/pdfs/wsi_20260039_mi.pdf
 - http://www.legislation.gov.uk/wsi/2026/39/data.pdf
-pending_changes: 5
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Non-Domestic Rating (Value of Differential Multipliers) (Wales) Regulations 2026
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-02-11. See https://www.legislation.gov.uk/changes/affected/wsi/2026/39
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-02-11. See https://www.legislation.gov.uk/changes/affected/wsi/2026/39
 >
 > Extent: England, Wales.
 

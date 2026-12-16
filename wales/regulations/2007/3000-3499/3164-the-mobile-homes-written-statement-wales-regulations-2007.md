@@ -3,14 +3,14 @@ title: The Mobile Homes (Written Statement) (Wales) Regulations 2007
 id: wsi/2007/3164
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-05'
-text_date: null
-extent: null
+text_date: '2007-11-30'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/3164
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/3164/pdfs/wsi_20073164_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/3164/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/3164/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Mobile Homes (Written Statement) (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-11-30. See https://www.legislation.gov.uk/changes/affected/wsi/2007/3164
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3164 (W.275)
 
@@ -41,7 +45,7 @@ Coming into force
 
 The Welsh Ministers [^f00001] are, in relation to Wales, the appropriate national authority for the purposes of exercising the powers conferred by section 1(2)(e) of the Mobile Homes Act 1983[^f00002] and make the following Regulations in exercise of those powers:
 
-## 1. Title, commencement, and application
+## 1. Title, commencement, and application[^c-9de944dbd793e667822c450d79f734b6]
 
 (1) The title of these Regulations is the Mobile Homes (Written Statement) (Wales) Regulations 2007 and they come into force on 30 November 2007.
 
@@ -50,14 +54,14 @@ The Welsh Ministers [^f00001] are, in relation to Wales, the appropriate nationa
 - (a) for the stationing of a mobile home [^f00003] on a protected site[^f00004], and
 - (b) to which the Mobile Homes Act 1983 will apply.
 
-## 2. Interpretation
+## 2. Interpretation[^c-7977eaa08abc97041a7b4ab765b9837f]
 
 In these Regulations—
 
 - “the 1983 Act” (“*Deddf 1983*”) means the Mobile Homes Act 1983;
 - “written statement” (“*datganiad ysgrifenedig*”) means the written statement that the owner of a protected site is required by section 1(2) of the 1983 Act to give to the proposed occupier.
 
-## 3. Written statement: prescribed requirements
+## 3. Written statement: prescribed requirements[^c-f1305ef40b6e49d39e2fe4e0c66b1c66]
 
 The requirements with which a written statement must comply for the purposes of section 1(2) of the 1983 Act (in addition to the requirements of section 1(2)(a) to (d) of the 1983 Act); are—
 
@@ -66,7 +70,7 @@ The requirements with which a written statement must comply for the purposes of 
   - (ii) the particulars mentioned in Part 1 of that Schedule (so far as not required by section 1(2)(a) to (d) of the 1983 Act) and Parts 2 and 4 of that Schedule; and
 - (b) that it will be in the form set out in that Schedule or a form substantially to the same effect.
 
-## 4. Revocation
+## 4. Revocation[^c-3c90fd64dacf10a885f9b35958292b89]
 
 The Mobile Homes (Written Statement) Regulations 1983[^f00005] are revoked in relation to Wales.
 
@@ -82,40 +86,40 @@ Regulation 3
 
 IMPORTANT — PLEASE READ THIS STATEMENT CAREFULLY AND KEEP IT IN A SAFE PLACE. IT SETS OUT THE TERMS ON WHICH YOU WILL BE ENTITLED TO KEEP YOUR MOBILE HOMES ON SITE AND TELLS YOU ABOUT THE RIGHTS WHICH WILL BE GIVEN TO YOU BY LAW. IF THERE IS ANYTHING YOU DO NOT UNDERSTAND YOU SHOULD GET ADVICE (FOR EXAMPLE FROM A SOLICITOR OR A CITIZENS ADVICE BUREAU)
 
-### PART 1 — Introductory Provisions and Express Terms (other than those specified in Part 5)
+### PART 1 — Introductory Provisions and Express Terms (other than those specified in Part 5)[^c-71d8cde8919ae37dd1c249ee7fbe9442]
 
 [image: see source](https://www.legislation.gov.uk/wsi/2007/3164/images/wsi_20073164_en_001) [image: see source](https://www.legislation.gov.uk/wsi/2007/3164/images/wsi_20073164_en_002) [image: see source](https://www.legislation.gov.uk/wsi/2007/3164/images/wsi_20073164_en_003)
 
 ### PART 2 — Information about your rights
 
-#### 1. The Mobile Homes Act 1983
+#### 1. The Mobile Homes Act 1983[^c-835291f080a1d9754b4ef1c69727408a]
 
 Because you will have an agreement with a site owner which will entitle you to keep your mobile home on the owner’s site and live in it as your home, you will have certain rights under the Mobile Homes Act 1983, affecting in particular your security of tenure, the sale of your home and the review of the pitch fee.
 
-#### 2. Implied terms
+#### 2. Implied terms[^c-fbda93fab19b7461a6eb7fcf788344a0]
 
 These rights, which are contained in the implied terms set out in Part 3 of this statement, will apply automatically and cannot be overridden, so long as your agreement continues to be one to which the 1983 Act applies.
 
-#### 3. Express terms
+#### 3. Express terms[^c-7b92d4a27a8348fc52a84351e5738d06]
 
 If you are not happy with any of the express terms of your proposed agreement (as set out in Part 5 of this statement) you should discuss them with the site owner, who may agree to change them.
 
-#### 4. Right to challenge
+#### 4. Right to challenge[^c-7963628f30d013ef7ecaaa03b2b1c161]
 
 If you enter into the agreement and subsequently become dissatisfied with the express terms of the agreement you can challenge them as explained in paragraph 5. But you must do so within six months of the date on which you enter into the agreement or the date you received the written statement, whichever is the later. If you wish to challenge your agreement, you may wish to consult a solicitor or citizens' advice bureau.
 
-**5.** A challenge can be made either in the county court or before an arbitrator. You can—
+**5.**[^c-5baa4a08b8faadbf45be9f743ed69f23] A challenge can be made either in the county court or before an arbitrator. You can—
 
 - (a) ask for any express terms of the agreement (those set out in Part 5 of this statement) to be changed or deleted; or
 - (b) ask for further terms to be included in the agreement concerning the matters set out in Part 2 of Schedule 1 to the 1983 Act (see paragraph 8 ).
 
 The site owner can also go to court or to an arbitrator to ask for the agreement to be changed in these two ways.
 
-**6.** The appointment of an arbitrator may be provided for in one of the express terms of the agreement. If not, you and the site owner can still agree in writing to appoint an arbitrator to settle a dispute between you.
+**6.**[^c-12c702c7a7b46c4c38d39c7727d19993] The appointment of an arbitrator may be provided for in one of the express terms of the agreement. If not, you and the site owner can still agree in writing to appoint an arbitrator to settle a dispute between you.
 
-**7.** The court or arbitrator must make an order on terms they consider just and equitable in the circumstances.
+**7.**[^c-73758332dae8e43838292ca0d2623e7c] The court or arbitrator must make an order on terms they consider just and equitable in the circumstances.
 
-#### 8. Further terms
+#### 8. Further terms[^c-f97da7cce2d1ff19cc2e68ad724db060]
 
 The matters set out in Part 2 of Schedule 1 to the 1983 Act are—
 
@@ -124,15 +128,15 @@ The matters set out in Part 2 of Schedule 1 to the 1983 Act are—
 - (c) the provision or improvement of services available on the protected site, and the use by the occupier of such services; and
 - (d) the preservation of the amenity of the protected site.
 
-#### 9. Time limit
+#### 9. Time limit[^c-b0704e8ff092ea167b20329b98406571]
 
 If no application to the court or an arbitrator is made within six months of the date on which you entered into the agreement or the date you received the written statement, whichever is the later, both you and the site owner will be bound by the terms of the agreement and will not be able to change them unless both parties agree.
 
-#### 10. Unfair terms
+#### 10. Unfair terms[^c-ef00084de9b22a292e4b8f3500f2846f]
 
 If you consider that any of the express terms of the proposed agreement (as set out in Part 5 of this statement) are unfair, you can, in accordance with the provisions of the Unfair Terms in Consumer Contracts Regulations 1999[^f00006], complain to the Office of Fair Trading or any qualifying body[^f00007].
 
-### PART 3 — Implied Terms
+### PART 3 — Implied Terms[^c-9ccc79776868295a5c0efd177668cd80]
 
 Under the 1983 Act, certain terms will be automatically included in your agreement. These implied terms are set out in Part 1 of Schedule 1 to the 1983 Act. This is set out below and includes the amendments made to Schedule 1 by the Housing Act 2004 and the Mobile Homes Act 1983 (Amendment of Schedule 1) (Wales) Order 2007[^f00008]. The numbering follows that used in the 1983 Act as amended by the 2004 Act and the 2007 Order.
 
@@ -439,7 +443,7 @@ Under the 1983 Act, certain terms will be automatically included in your agreeme
 > - “review date” means the date specified in the written statement as the date on which the pitch fee will be reviewed in each year, or if no such date is specified, each anniversary of the date the agreement commenced; and
 > - “written statement” means the written statement that the owner of the protected site is required to give to the occupier by section 1(2) of this Act.
 
-### PART 4 — Supplementary Provisions
+### PART 4 — Supplementary Provisions[^c-fc4c938ed9a643474459a7e4011fbe8d]
 
 Part 3 of Schedule 1 to the 1983 Act sets out provisions which supplement those in Part 1 of Schedule 1. These are set out below.
 
@@ -469,7 +473,7 @@ Part 3 of Schedule 1 to the 1983 Act sets out provisions which supplement those 
 >
 > (2) The right conferred by sub-paragraph (1) is in addition to any right to bring proceedings, in respect of a breach of any implied term having effect by virtue of paragraph 8 or 9 of Part 1 above, against a person bound by that term.
 
-### PART 5 — Express terms of the agreement
+### PART 5 — Express terms of the agreement[^c-dccce8f9e95b7df7e1e511d8353ce1aa]
 
 *This part of the written statement sets out other terms of the agreement which may be agreed between you and the site owner in addition to the implied terms.*
 
@@ -504,16 +508,52 @@ These Regulations apply in relation to written statements given after 30 Novembe
 
 [^f00002]: Footnote: [1983 c. 34](https://www.legislation.gov.uk/ukpga/1983/34). Section 1 was substituted by section 206(1) of the [Housing Act (c.34)](https://www.legislation.gov.uk/ukpga/2004/34). In relation to Wales, the appropriate national authority is the National Assembly for Wales; see the definition of the “appropriate national authority” in section 5(1) of the 1983 Act, as amended by section 206(3) of the 2004 Act.
 
+[^c-9de944dbd793e667822c450d79f734b6]: Commencement: Reg. 1 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
 [^f00003]: Footnote: For the definition of “mobile home”, *see* section 5(1) of the Mobile Homes Act 1983.
 
 [^f00004]: Footnote: For the definition of “protected site”, *see* section 5(1) of the Mobile Homes Act 1983.
 
+[^c-7977eaa08abc97041a7b4ab765b9837f]: Commencement: Reg. 2 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-f1305ef40b6e49d39e2fe4e0c66b1c66]: Commencement: Reg. 3 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-3c90fd64dacf10a885f9b35958292b89]: Commencement: Reg. 4 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
 [^f00005]: Footnote: S.I. [1983/749](https://www.legislation.gov.uk/uksi/1983/749).
+
+[^c-71d8cde8919ae37dd1c249ee7fbe9442]: Commencement: Sch. Pt. 1 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-835291f080a1d9754b4ef1c69727408a]: Commencement: Sch. para. 1 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-fbda93fab19b7461a6eb7fcf788344a0]: Commencement: Sch. para. 2 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-7b92d4a27a8348fc52a84351e5738d06]: Commencement: Sch. para. 3 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-7963628f30d013ef7ecaaa03b2b1c161]: Commencement: Sch. para. 4 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-5baa4a08b8faadbf45be9f743ed69f23]: Commencement: Sch. para. 5 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-12c702c7a7b46c4c38d39c7727d19993]: Commencement: Sch. para. 6 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-73758332dae8e43838292ca0d2623e7c]: Commencement: Sch. para. 7 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-f97da7cce2d1ff19cc2e68ad724db060]: Commencement: Sch. para. 8 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-b0704e8ff092ea167b20329b98406571]: Commencement: Sch. para. 9 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-ef00084de9b22a292e4b8f3500f2846f]: Commencement: Sch. para. 10 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
 
 [^f00006]: Footnote: S.I. [1999/2083](https://www.legislation.gov.uk/uksi/1999/2083).
 
 [^f00007]: Footnote: For the definition of “qualifying body” *see* S.I. [1999/2083](https://www.legislation.gov.uk/uksi/1999/2083).
 
+[^c-9ccc79776868295a5c0efd177668cd80]: Commencement: Sch. Pt. 3 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
 [^f00008]: Footnote: S.I. [2007/3151 (W.268)](https://www.legislation.gov.uk/wsi/2007/3151).
 
 [^f00009]: Footnote: For the meaning of “the court”, *see* section 5(1) of the Mobile Homes Act 1983.
+
+[^c-fc4c938ed9a643474459a7e4011fbe8d]: Commencement: Sch. Pt. 4 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)
+
+[^c-dccce8f9e95b7df7e1e511d8353ce1aa]: Commencement: Sch. Pt. 5 in force at 30.11.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/3164/regulation/1/1)

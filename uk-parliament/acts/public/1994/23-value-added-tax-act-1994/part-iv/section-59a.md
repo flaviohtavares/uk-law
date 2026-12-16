@@ -12,7 +12,7 @@ summary: ''
 
 # Value Added Tax Act 1994, section 59A
 
-> **Warning: changes not yet applied to this text (13).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1994/23
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1994/23
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
