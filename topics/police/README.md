@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **POLICE**. Repealed 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Police Act 1996](../../uk-parliament/acts/public/1996/16-police-act-1996/README.md) *(changes pending)* — 159 regulations on this topic made under it
-- [Police Act 1997](../../uk-parliament/acts/public/1997/50-police-act-1997/README.md) *(changes pending)* — 131 regulations on this topic made under it
+- [Police Act 1997](../../uk-parliament/acts/public/1997/50-police-act-1997/README.md) *(changes pending)* — 130 regulations on this topic made under it
 - [Police Act 1964](../../uk-parliament/acts/public/1964/48-police-act-1964/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Police (Northern Ireland) Act 1998](../../uk-parliament/acts/public/1998/32-police-northern-ireland-act-1998/README.md) *(changes pending)* — 75 regulations on this topic made under it
 - [Police and Criminal Evidence Act 1984](../../uk-parliament/acts/public/1984/60-police-and-criminal-evidence-act-1984/README.md) *(changes pending)* — 68 regulations on this topic made under it
@@ -34,7 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1111 in force, by year:
+1110 in force, by year:
 
 | year | in force |
 |---|---|
@@ -57,7 +57,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 35 |
 | [2009](2009.md) | 27 |
 | [2008](2008.md) | 46 |
-| [2007](2007.md) | 45 |
+| [2007](2007.md) | 44 |
 | [2006](2006.md) | 45 |
 | [2005](2005.md) | 32 |
 | [2004](2004.md) | 49 |

@@ -3,14 +3,14 @@ title: Bovine Embryo Collection, Production and Transplantation Regulations (Nor
 id: nisr/1996/389
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-21'
-text_date: null
-extent: null
+text_date: '1996-08-21'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/389
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/389/made/data.pdf
-pending_changes: 5
+- http://www.legislation.gov.uk/nisr/1996/389/data.pdf
+pending_changes: 81
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Bovine Embryo Collection, Production and Transplantation Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (81).** Text as at 1996-08-21. See https://www.legislation.gov.uk/changes/affected/nisr/1996/389
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 389
 
@@ -38,11 +44,11 @@ The Department of Agriculture, in exercise of the powers conferred on it by Arti
 
 ## Part I — Introductory
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-a19c9529a971249581984a3c6dc1e33e]
 
 These Regulations may be cited as the Bovine Embryo Collection, Production and Transplantation Regulations (Northern Ireland) 1996 and shall come into operation on 2nd October 1996.
 
-### 2. Interpretation
+### 2. Interpretation[^c-17d3d2b7e48b4e098b5fa740f11e9100]
 
 (1) In these Regulations—
 
@@ -76,7 +82,7 @@ These Regulations may be cited as the Bovine Embryo Collection, Production and T
 
 (2) In relation to any embryo “the donor cow” means the cow from which it is collected and “the recipient cow” means the cow into which it is transplanted.
 
-### 3. Licences
+### 3. Licences[^c-a92243e3609be1084c6bfbd0b080ff87]
 
 (1) Any licence granted under these Regulations—
 
@@ -90,7 +96,7 @@ These Regulations may be cited as the Bovine Embryo Collection, Production and T
 
 (4) An application for a licence for a bovine embryo collection team, production team or transplantation team, or for any facilities used by such a team, or, for the storage of embryos, shall be made in writing to the Department and shall be signed by the team veterinarian or, in the case of storage facilities, by the person in charge thereof.
 
-### 4. Application
+### 4. Application[^c-c30cd09bfedf0f33e5b7c3160214fb8b]
 
 (1) The provisions of these Regulations relating to the collection, production or storage of embryos shall not apply to embryos produced for the purposes of research carried out in accordance with the conditions of a licence issued under the Animals (Scientific Procedures) Act 1986[^f00006].
 
@@ -98,7 +104,7 @@ These Regulations may be cited as the Bovine Embryo Collection, Production and T
 
 ## Part II — Collection, production and processing of embryos
 
-### 5. Licensing of bovine embryo collection teams and their facilities
+### 5. Licensing of bovine embryo collection teams and their facilities[^c-60566393061fb2146d01016ed7d77174]
 
 (1) Upon the Department being satisfied that a bovine embryo collection team complies with Schedule 1, and has at its disposal—
 
@@ -109,7 +115,7 @@ it may licence that team for the purposes of collecting and processing, and thos
 
 (2) Upon the Department being satisfied that a bovine embryo collection team complies with Schedule 1 and has at its disposal mobile laboratory facilities as specified in Part II or Part III of Schedule 2 it may licence that team for the purposes of collecting and processing, and those mobile laboratory facilities for the purposes of processing, embryos which are not intended for intra-Area trade.
 
-### 6. Collection of embryos
+### 6. Collection of embryos[^c-66f0541019e46a97b2437e7adf374214]
 
 (1) Subject to paragraphs (3) and (4), a person shall not collect or process any embryo unless—
 
@@ -140,11 +146,11 @@ it may licence that team for the purposes of collecting and processing, and thos
 
 (4) Where the Department thinks fit, it may licence the collection, by a veterinary surgeon or a member of a bovine embryo collection team licensed under regulation 5(1) or (2) of an embryo not intended for intra-Area trade where the conditions specified in this regulation are not satisfied in relation thereto.
 
-### 7. Licensing of bovine embryo production teams
+### 7. Licensing of bovine embryo production teams[^c-35924bcf530edacfc5b19e75a923a97f]
 
 Upon the Department being satisfied that a bovine embryo production team complies with Schedule 6 it may licence that team for the purposes of the production and processing of embryos in vitro.
 
-### 8. Production of embryos in vitro
+### 8. Production of embryos in vitro[^c-bb02ceeaccf2fe3540664adf312d6cd0]
 
 A person shall not produce or process an embryo in vitro unless—
 
@@ -155,7 +161,7 @@ A person shall not produce or process an embryo in vitro unless—
 
 ## Part III — Storage and transport of embryos
 
-### 9. Storage of embryos for use in intra-Area trade
+### 9. Storage of embryos for use in intra-Area trade[^c-2bc356bc9e18af6f44715693195c82d9]
 
 (1) The Department may, on application, licence a store for the storage of embryos intended for intra-Area trade if it complies with the conditions of this regulation.
 
@@ -169,9 +175,9 @@ A person shall not produce or process an embryo in vitro unless—
 
 (6) Embryos in the store shall be kept at a suitable temperature.
 
-**10.** A person shall not store any embryo for use in intra-Area trade except in a store licensed under regulation 9(1) and in accordance with the conditions of such a licence.
+**10.**[^c-2055aa2e8e27121693b12b25982b61ce] A person shall not store any embryo for use in intra-Area trade except in a store licensed under regulation 9(1) and in accordance with the conditions of such a licence.
 
-### 11. Storage of embryos not intended for intra-Area trade
+### 11. Storage of embryos not intended for intra-Area trade[^c-cfa30fd0578be620395f99dabfd883ee]
 
 (1) The Department may, on application, licence a store for the storage of embryos not intended for intra-Area trade if it complies with the conditions of this regulation.
 
@@ -190,9 +196,9 @@ A person shall not produce or process an embryo in vitro unless—
 - (a) the store may be supervised by a person who is not a veterinary surgeon; and
 - (b) the person to whom the licence is granted under paragraph (1) shall ensure that the conditions of this regulation and any other conditions attached to the licence are complied with and that the embryos in that store are not removed from the premises on which the store is situate.
 
-**12.** A person shall not store any embryo for use other than in intra-Area trade except in a store licensed under Regulations 9(1) or 11(1) and in accordance with the conditions of such a licence.
+**12.**[^c-f7551b5fac922711f52c04a59242fad3] A person shall not store any embryo for use other than in intra-Area trade except in a store licensed under Regulations 9(1) or 11(1) and in accordance with the conditions of such a licence.
 
-### 13. Transport of embryos
+### 13. Transport of embryos[^c-d00f87930ec8dacbf95e78f93f6e7484]
 
 (1) A person shall not transport any embryo except under satisfactory hygienic conditions.
 
@@ -200,7 +206,7 @@ A person shall not produce or process an embryo in vitro unless—
 
 ## Part IV — Transplantation of embryos
 
-### 14. Licensing of bovine embryo transplantation teams
+### 14. Licensing of bovine embryo transplantation teams[^c-14e8e0127e42b4d04744795a9b5e804b]
 
 Upon the Department being satisfied that a bovine embryo transplantation team—
 
@@ -209,7 +215,7 @@ Upon the Department being satisfied that a bovine embryo transplantation team—
 
 it shall licence that team and those facilities for the purposes of the transplantation of embryos.
 
-### 15. Transplantation of embryos
+### 15. Transplantation of embryos[^c-acede3d3b560db38cc96b90437d83c5a]
 
 (1) A person shall not carry out any transplantation unless he is—
 
@@ -245,13 +251,13 @@ it shall licence that team and those facilities for the purposes of the transpla
 
 ## Part V — General
 
-### 16. Requirements to use anaesthetics
+### 16. Requirements to use anaesthetics[^c-023fb592cccfb65262f3bd6b818143d8]
 
 (1) A person shall not *per vaginam* collect any embryo from or transplant any embryo into, a cow for the time being situate on agricultural land unless a general or an epidural anaesthetic has first been administered to the cow.
 
 (2) A person who contravenes paragraph (1) shall be guilty of an offence under section 2 of the Welfare of Animals Act (Northern Ireland) 1972.
 
-### 17. Records at stores
+### 17. Records at stores[^c-12dcca31cd4dbbfc7baa1c6bfadf96e0]
 
 (1) The person supervising a store for embryos shall keep a record in permanent form of the following—
 
@@ -265,7 +271,7 @@ and shall keep the record for the period during which the embryo remains in the 
 
 (2) In the case of embryos derived by in vitro fertilisation, the identification in the record kept under paragraph (1) may be done on the basis of a batch, but must contain details of the date and place of collection of ovaries or oocytes and the identification of the herd of origin of the donor animals.
 
-### 18. Records other than at stores
+### 18. Records other than at stores[^c-593ae554b98a48f6c5ee5718be5ee148]
 
 (1) The team veterinarian of a bovine embryo collection or production team must keep a record of its activities in respect of embryo collection or production for 12 months after collection or production of each embryo, including in particular—
 
@@ -282,7 +288,7 @@ and shall keep the record for the period during which the embryo remains in the 
 - (b) the place of transplantation; and
 - (c) the identification of the embryo together with details of its source, if known.
 
-### 19. Transitional provisions
+### 19. Transitional provisions[^c-a881df4f14a869285c546a389d95106f]
 
 (1) Subject to paragraph (2), after 31st January 1999 a person shall not use any embryo collected before 7th March 1994 except in accordance with a licence issued by the Department.
 
@@ -290,7 +296,7 @@ and shall keep the record for the period during which the embryo remains in the 
 
 (3) In the case of embryos collected before 7th March 1994, it shall be a defence for any person charged with failing to keep any records required under Regulations 17 or 18 to show that the information required thereunder to be recorded was not available.
 
-### 20. Revocation
+### 20. Revocation[^c-5da74fea3115f929c3a8c8fc550ba7f7]
 
 The Bovine Embryo Collection and Transplantation Regulations (Northern Ireland) 1994 are hereby revoked.
 
@@ -300,7 +306,7 @@ P. T. Toal
 
 Assistant Secretary
 
-## SCHEDULE 1 — Conditions for the licensing of bovine embryo collection teams for all purposes including for intra-Area trade
+## SCHEDULE 1 — Conditions for the licensing of bovine embryo collection teams for all purposes including for intra-Area trade[^c-cf72b84ac081fdde34584c395628c2f2]
 
 Regulation 5
 
@@ -312,7 +318,7 @@ Regulation 5
 
 ### Part I — Permanently sited laboratories for all purposes including for intra-Area trade
 
-**1.** The permanently sited laboratory, must have—
+**1.**[^c-6edae409f0445c8e7e5e54a3cd2bf3c3] The permanently sited laboratory, must have—
 
 - (a) a work surface, a microscope and cryogenic equipment;
 - (b) a room where embryos can be manipulated which is adjacent to but physically separate from the area used to handle the donor animals during collection;
@@ -321,16 +327,16 @@ Regulation 5
 
 ### Part II — Mobile laboratories for all purposes including for intra-Area trade
 
-**1.** The mobile laboratory must have—
+**1.**[^c-f17977c23f4e35a05fadb4782eb883ed] The mobile laboratory must have—
 
 - (a) a work surface, a microscope and cryogenic equipment; and
 - (b) two separate sections, one for the examination and manipulation of embryos which shall be a clean section, and the other for accommodating equipment and materials used in contact with the donor animals.
 
-**2.** The mobile laboratory shall always have contact with a permanently sited laboratory to ensure the sterilisation of its equipment and the provision of fluids and other products necessary for the collection and manipulation of embryos.
+**2.**[^c-b09a998daab0d61ed32bdc97fa4a0c79] The mobile laboratory shall always have contact with a permanently sited laboratory to ensure the sterilisation of its equipment and the provision of fluids and other products necessary for the collection and manipulation of embryos.
 
 ### Part III — Mobile laboratories for the purposes of trade within Northern Ireland
 
-**1.** The mobile laboratory shall—
+**1.**[^c-cef319b241454457457b6d9779a1af99] The mobile laboratory shall—
 
 - (a) have separate parts so that there is no contact between used and unused equipment and materials;
 - (b) carry sufficient equipment to enable the examination and manipulation of embryos to be carried out without contaminating them; and
@@ -340,17 +346,17 @@ Regulation 5
 
 Regulation 6(1) and 6(3)
 
-**1.** Embryos shall be processed in either a permanent laboratory facility or a mobile laboratory facility licensed under regulation 5(1) or (2), which is not situated in a zone subject to prohibition or quarantine measures.
+**1.**[^c-107218eedcf8d069bf82b1c1812f2f14] Embryos shall be processed in either a permanent laboratory facility or a mobile laboratory facility licensed under regulation 5(1) or (2), which is not situated in a zone subject to prohibition or quarantine measures.
 
-**2.** All implements which come into contact with the embryos or the donor animal during collection and processing shall be properly disinfected or sterilised before use.
+**2.**[^c-7833da4e1c9c208f119512a7b6604868] All implements which come into contact with the embryos or the donor animal during collection and processing shall be properly disinfected or sterilised before use.
 
-**3.** Products of animal origin used during collection of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are treated before use in such a way that such risk is prevented.
+**3.**[^c-86f56c7e352009c862cbf0a89d3dc8ac] Products of animal origin used during collection of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are treated before use in such a way that such risk is prevented.
 
-**4.** Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of the initial filling operation.
+**4.**[^c-d8488ed06d4e37476987ed0921682389] Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of the initial filling operation.
 
-**5.** The cryogenic agent used shall not have been previously used for other products of animal origin.
+**5.**[^c-51890c68a19abd99036888d430255d06] The cryogenic agent used shall not have been previously used for other products of animal origin.
 
-**6.** Each embryo container and the containers in which they are stored and transported shall be clearly marked with—
+**6.**[^c-5d8a86e030c0c1f4a273e4aba1614868] Each embryo container and the containers in which they are stored and transported shall be clearly marked with—
 
 - (a) the appropriate distinguishing number of the collection team;
 - (b) the date of the collection of the embryo; and
@@ -358,41 +364,41 @@ Regulation 6(1) and 6(3)
   - (i) the breed and identification of the donor sire and donor cow, or
   - (ii) a code from which this information can be readily established.
 
-**7.** Each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time. Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
+**7.**[^c-7b824fcad961b5ad55df799aa0792d41] Each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time. Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
 
-**8.** After the last wash each embryo shall be subjected to microscopic examination over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material.
+**8.**[^c-c84b896a53d55c3012e8afeeff433f88] After the last wash each embryo shall be subjected to microscopic examination over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material.
 
-**9.** Each consignment of embryos that has successfully undergone the examination provided for in paragraph 8 shall be placed in sterile containers marked in accordance with paragraph 6 and which shall be sealed immediately; and in this paragraph “consignment of embryos” means a quantity of embryos removed in one operation from a single donor.
+**9.**[^c-b1fd26405d5e6d782c968c018dd2d243] Each consignment of embryos that has successfully undergone the examination provided for in paragraph 8 shall be placed in sterile containers marked in accordance with paragraph 6 and which shall be sealed immediately; and in this paragraph “consignment of embryos” means a quantity of embryos removed in one operation from a single donor.
 
 ## SCHEDULE 4 — Conditions relating to the collection, processing, storage and transport of embryos for the purposes of intra-Area trade
 
 Regulation 6(1) to (3)
 
-**1.** Embryos shall be collected, processed and packed without coming into contact with any other consignment of embryos not meeting the requirements of these Regulations relating to embryos intended for intra-Area trade.
+**1.**[^c-336921b139991ab51d0c2466751d74c0] Embryos shall be collected, processed and packed without coming into contact with any other consignment of embryos not meeting the requirements of these Regulations relating to embryos intended for intra-Area trade.
 
-**2.** Embryos shall be collected in a place which is isolated from other parts of the premises or holding and which must be in good repair and easy to cleanse and disinfect.
+**2.**[^c-93883145b6a300f247f8d0bf65f5011a] Embryos shall be collected in a place which is isolated from other parts of the premises or holding and which must be in good repair and easy to cleanse and disinfect.
 
-**3.** Embryos shall be processed in either a permanent laboratory facility or a mobile laboratory facility licensed under regulation 5(1), which is not situated in a zone subject to veterinary prohibition or quarantine measures.
+**3.**[^c-18d4f3e2277745131dbbf4d6416210e1] Embryos shall be processed in either a permanent laboratory facility or a mobile laboratory facility licensed under regulation 5(1), which is not situated in a zone subject to veterinary prohibition or quarantine measures.
 
-**4.** All implements which come into contact with the embryos or the donor animal during collection and processing shall be disposable or shall be properly disinfected or sterilised prior to use.
+**4.**[^c-61a4edfb254ed5d305ba26c2fb1fc67b] All implements which come into contact with the embryos or the donor animal during collection and processing shall be disposable or shall be properly disinfected or sterilised prior to use.
 
-**5.** Products of animal origin used during collection of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are to be so treated prior to use so that such risk is prevented. All media and solutions shall be sterilised by approved methods according to the recommendations of the manual of the International Embryo Transfer Society[^f00012]. Antibiotics may be added to the media in accordance with that manual.
+**5.**[^c-409b3173ba97692978222e4347c901a5] Products of animal origin used during collection of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are to be so treated prior to use so that such risk is prevented. All media and solutions shall be sterilised by approved methods according to the recommendations of the manual of the International Embryo Transfer Society[^f00012]. Antibiotics may be added to the media in accordance with that manual.
 
-**6.** Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of each filling operation.
+**6.**[^c-05dc348ce8978f6941c483a6532f3dc5] Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of each filling operation.
 
-**7.** The cryogenic agent used shall not have been previously used for other products of animal origin.
+**7.**[^c-60f6a4afdd60a4a41b7f4c5018f50f2b] The cryogenic agent used shall not have been previously used for other products of animal origin.
 
-**8.** Each embryo container and the containers in which they are stored and transported shall be clearly code-marked in such a way that the date of collection of the embryos and the breed and identification of the donor sire and donor cow, as well as the distinguishing number of the team can be readily established.
+**8.**[^c-ee3e7a4576c2320f7532397bf6869178] Each embryo container and the containers in which they are stored and transported shall be clearly code-marked in such a way that the date of collection of the embryos and the breed and identification of the donor sire and donor cow, as well as the distinguishing number of the team can be readily established.
 
-**9.** Each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time and which shall contain tryspin, in accordance with internationally recognised procedures. Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
+**9.**[^c-58686c62c150d4d85b9f8d0281154928] Each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time and which shall contain tryspin, in accordance with internationally recognised procedures. Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
 
-**10.** After the last wash each embryo shall be subjected to microscopic examination at a magnification of at least 50x over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material. Any micro-manipulation which involves penetration of the *zona pellucida* must be carried out after the last wash and examination in the facilities approved for the purpose. Such micro-manipulation may only be carried out on an embryo having an intact *zona pellucida.*
+**10.**[^c-4bbe4d6127911c604748db041116a517] After the last wash each embryo shall be subjected to microscopic examination at a magnification of at least 50x over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material. Any micro-manipulation which involves penetration of the *zona pellucida* must be carried out after the last wash and examination in the facilities approved for the purpose. Such micro-manipulation may only be carried out on an embryo having an intact *zona pellucida.*
 
-**11.** Each consignment of embryos that has successfully undergone the examination provided for in the preceding paragraph shall be placed in a sterile container marked in accordance with paragraph 8 and sealed immediately.
+**11.**[^c-6307763ba35f26fb4879203ba8134adf] Each consignment of embryos that has successfully undergone the examination provided for in the preceding paragraph shall be placed in a sterile container marked in accordance with paragraph 8 and sealed immediately.
 
-**12.** Each embryo shall, where appropriate, be frozen as soon as possible and stored in a place which is under the control of the team veterinarian and which is subject to regular inspection by a veterinary officer of the Department.
+**12.**[^c-b77c1f2f46a447652c334eea46b16caf] Each embryo shall, where appropriate, be frozen as soon as possible and stored in a place which is under the control of the team veterinarian and which is subject to regular inspection by a veterinary officer of the Department.
 
-**13.** Each collection team must submit routine samples of flushing fluids, washing fluids, disintegrated embryos, non-fertilised ova etc, resulting from its activities to the Department for official examination for bacterial and viral contamination.
+**13.**[^c-6726a35548af31447e37d85dc17744c1] Each collection team must submit routine samples of flushing fluids, washing fluids, disintegrated embryos, non-fertilised ova etc, resulting from its activities to the Department for official examination for bacterial and viral contamination.
 
 ## SCHEDULE 5 — Conditions relating to donor animals for the purposes of Regulation 6 or 8
 
@@ -400,83 +406,83 @@ Regulation 6(2) and 8(*d*)
 
 ### Part I — Collection from live animals
 
-**1.** The donor cow must have spent at least the previous six months in an EEA State or, in the case of any other country, in the country of collection.
+**1.**[^c-1d9b9822aec3a2c162e7fc55eb887c77] The donor cow must have spent at least the previous six months in an EEA State or, in the case of any other country, in the country of collection.
 
-**2.** The donor cow must have been present in the herd of origin for at least 30 days prior to collection.
+**2.**[^c-db0b089bcb57460032f2ca37b6b4c286] The donor cow must have been present in the herd of origin for at least 30 days prior to collection.
 
-**3.** The donor cow must come from a herd which is—
+**3.**[^c-eee0abdbee66f068fb1d1f5ae3c81a7d] The donor cow must come from a herd which is—
 
 - (a) officially tuberculosis free;
 - (b) officially brucellosis free or brucellosis free; and
 - (c) either enzootic bovine leucosis free or for which certification has been obtained that there has not been any clinical case of enzootic bovine leucosis during the past three years.
 
-**4.** During the year before collection of the embryo, the donor cow must not have been present in a herd (or herds) which have shown any clinical sign of infectious bovine rhinotracheitis or infectious pustular vulvovaginitis.
+**4.**[^c-35314b5251ef68d4c49b55f4d6e659d5] During the year before collection of the embryo, the donor cow must not have been present in a herd (or herds) which have shown any clinical sign of infectious bovine rhinotracheitis or infectious pustular vulvovaginitis.
 
-**5.** On the day of embryo collection the donor cow—
+**5.**[^c-fa17dec292bb7dcba723b9b115925368] On the day of embryo collection the donor cow—
 
 - (a) shall be kept in a holding which is not subject to veterinary prohibition or quarantine measures;
 - (b) shall show no clinical sign of disease.
 
 ### Part II — Collection after slaughter
 
-**1.** The donor cow shall not have been designated for slaughter as part of a national disease eradication programme, nor shall it have come from a holding subject to veterinary prohibition or restriction.
+**1.**[^c-63cf227ddcd11e34a630f2fdcde6fa05] The donor cow shall not have been designated for slaughter as part of a national disease eradication programme, nor shall it have come from a holding subject to veterinary prohibition or restriction.
 
-**2.** The abattoir where the ovaries and other tissues are collected must not be situated in a zone subject to veterinary prohibition or quarantine measures.
+**2.**[^c-f9fcc102178e7a3a105ac28d3dd2119b] The abattoir where the ovaries and other tissues are collected must not be situated in a zone subject to veterinary prohibition or quarantine measures.
 
 ## SCHEDULE 6 — Conditions for the licensing of bovine embryo production teams
 
 Regulation 7
 
-**1.** The production, processing and storage of embryos must be carried out either by the team veterinarian or under his authority by one or more technicians who are competent and trained by the team veterinarian in methods and techniques of hygiene.
+**1.**[^c-62ee84059181530907a31319c6be353f] The production, processing and storage of embryos must be carried out either by the team veterinarian or under his authority by one or more technicians who are competent and trained by the team veterinarian in methods and techniques of hygiene.
 
-**2.** The production team personnel must be trained in appropriate disease control and laboratory techniques, particularly in procedures for working in sterile conditions.
+**2.**[^c-697b83832a604d13eabd44da2ea5c94a] The production team personnel must be trained in appropriate disease control and laboratory techniques, particularly in procedures for working in sterile conditions.
 
-**3.** The team must have at its disposal a permanently-sited processing laboratory which must—
+**3.**[^c-bca691a7dd3d275d25218c21acf28460] The team must have at its disposal a permanently-sited processing laboratory which must—
 
 - (a) have adequate equipment and facilities, including a separate room for recovering oocytes from ovaries, and separate rooms or areas for processing oocytes and embryos, and storing embryos;
 - (b) have laminar-flow facilities.
 
-**4.** Where oocytes and other tissues are to be collected in an abattoir, the production team must have at its disposal suitable equipment for the collection and transport of the ovaries and other tissues to the processing laboratory in a hygienic and safe manner.
+**4.**[^c-112b19fd0f9a47fb1d7f271341b1e483] Where oocytes and other tissues are to be collected in an abattoir, the production team must have at its disposal suitable equipment for the collection and transport of the ovaries and other tissues to the processing laboratory in a hygienic and safe manner.
 
 ## SCHEDULE 7 — Conditions relating to the production of embryos
 
 Regulation 8(*c*)
 
-**1.** Embryos shall be produced by a licensed bovine embryo production team, and, in the case of embryos intended for intra-Area trade, without coming into contact with any other consignment of embryos not meeting the requirements of these Regulations relating to embryos intended for intra-Area trade.
+**1.**[^c-a228a7416ca1ebe514b38e3f8e35471e] Embryos shall be produced by a licensed bovine embryo production team, and, in the case of embryos intended for intra-Area trade, without coming into contact with any other consignment of embryos not meeting the requirements of these Regulations relating to embryos intended for intra-Area trade.
 
-**2.** Ovaries, oocytes and other tissues intended to be used in embryo production shall be collected in a place which is isolated from other parts of the premises or holding and which must be in good repair and easy to cleanse and disinfect.
+**2.**[^c-11fd55e5e6c3ba1e5aad9b763807e074] Ovaries, oocytes and other tissues intended to be used in embryo production shall be collected in a place which is isolated from other parts of the premises or holding and which must be in good repair and easy to cleanse and disinfect.
 
-**3.** Each bovine embryo production team must submit routine samples of flushing fluids, washing fluids, disintegrated embryos, non-fertilised ova etc, resulting from its activities to the Department for official examination for bacterial and viral contamination.
+**3.**[^c-99d94f1c2ebcd717e00ae017ec2be590] Each bovine embryo production team must submit routine samples of flushing fluids, washing fluids, disintegrated embryos, non-fertilised ova etc, resulting from its activities to the Department for official examination for bacterial and viral contamination.
 
-**4.** When ovaries, oocytes, and other tissues are to be collected at an abattoir, the abattoir should be officially approved and under the control of a veterinary officer of the Department who shall carry out ante- and post-morten inspection of donors.
+**4.**[^c-427fad3f7ca9e8a43c260a8e51a7b564] When ovaries, oocytes, and other tissues are to be collected at an abattoir, the abattoir should be officially approved and under the control of a veterinary officer of the Department who shall carry out ante- and post-morten inspection of donors.
 
-**5.** Materials and equipment coming into direct contact with ovaries, oocytes and other tissues shall be sterilised before use, and after sterilisation, used exclusively for those purposes. Separate equipment shall be used to handle oocytes and embryos from different batches of donor animals. All laminar-flow facilities shall be properly cleansed and disinfected between batches.
+**5.**[^c-d6ea0ef06249a4d7c76d88937fc7bd3e] Materials and equipment coming into direct contact with ovaries, oocytes and other tissues shall be sterilised before use, and after sterilisation, used exclusively for those purposes. Separate equipment shall be used to handle oocytes and embryos from different batches of donor animals. All laminar-flow facilities shall be properly cleansed and disinfected between batches.
 
-**6.** Embryos shall be produced, processed and placed in identifiable and sterile containers in a permanent laboratory facility which is not situated in a zone subject to prohibition or quarantine measures.
+**6.**[^c-688d2a10ae18fa77e2501330c1c00203] Embryos shall be produced, processed and placed in identifiable and sterile containers in a permanent laboratory facility which is not situated in a zone subject to prohibition or quarantine measures.
 
-**7.** Products of animal origin used during production of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are to be so treated prior to use so that such risk is prevented. All media and solutions shall be sterilised by approved methods according to the recommendations of the manual of the International Embryo Transfer Society. Antibiotics may be added to the media in accordance with that manual.
+**7.**[^c-fdea4287de2a3a7b226a787d14e33bc6] Products of animal origin used during production of the embryos and in the transport medium shall be obtained from sources which present no animal health risk or are to be so treated prior to use so that such risk is prevented. All media and solutions shall be sterilised by approved methods according to the recommendations of the manual of the International Embryo Transfer Society. Antibiotics may be added to the media in accordance with that manual.
 
-**8.** Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of each filling operation.
+**8.**[^c-f07dbc78dd0693b47974cc25a4dcadfe] Storage flasks and transport flasks shall be properly disinfected or sterilised before the commencement of each filling operation.
 
-**9.** The cryogenic agent used shall not have been previously used for other products of animal origin.
+**9.**[^c-c49b2540b5d4bf303a6f2b2174c886cb] The cryogenic agent used shall not have been previously used for other products of animal origin.
 
-**10.** Oocytes, semen and embryos shall be processed using the laminar-flow facility. However, the centrifugation of semen may be carried out outside the laminar-flow facility, as long as full hygienic precautions are taken.
+**10.**[^c-d26a1bce2b1c9571e7758eeff3a76a0b] Oocytes, semen and embryos shall be processed using the laminar-flow facility. However, the centrifugation of semen may be carried out outside the laminar-flow facility, as long as full hygienic precautions are taken.
 
-**11.** Once the embryo has been produced, each embryo container and the containers in which they are stored and transported shall be clearly code-marked in such a way that the date of collection of the embryos and the breed and identification of the donor sire and donor dam or batch, as well as the registration number of the team can be readily established.
+**11.**[^c-2010eb635088bf8254decebecf8436f1] Once the embryo has been produced, each embryo container and the containers in which they are stored and transported shall be clearly code-marked in such a way that the date of collection of the embryos and the breed and identification of the donor sire and donor dam or batch, as well as the registration number of the team can be readily established.
 
-**12.** After the culture procedure has been completed, each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time (and which shall, for embryos intended for intra-Area trade, contain tryspin, in accordance with internationally recognised procedures). Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
+**12.**[^c-37ccc66d5b72993cbc557c9f8254adb2] After the culture procedure has been completed, each embryo shall be washed at least 10 times in a special fluid for embryos which shall be changed each time (and which shall, for embryos intended for intra-Area trade, contain tryspin, in accordance with internationally recognised procedures). Each wash shall be a 100-fold dilution of the previous wash and a sterile micropipette shall be used to transfer the embryo on each occasion.
 
-**13.** After the last wash each embryo shall be subjected to microscopic examination at a magnification of at least 50x over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material. Any micro-manipulation which involves penetration of the *zona pellucida* must be carried out in the facilities approved for the purpose, and after the last wash and examination. Such micro-manipulation may only be carried out on an embryo having an intact *zona pellucida.*
+**13.**[^c-d014dcd936f571102627938b00e5e710] After the last wash each embryo shall be subjected to microscopic examination at a magnification of at least 50x over its entire surface to determine that the *zona pellucida* is intact and is free from any adherent material. Any micro-manipulation which involves penetration of the *zona pellucida* must be carried out in the facilities approved for the purpose, and after the last wash and examination. Such micro-manipulation may only be carried out on an embryo having an intact *zona pellucida.*
 
-**14.** Each consignment of embryos that has successfully undergone the examination provided for in the preceding paragraph shall be placed in a sterile container marked in accordance with this Schedule and which shall be sealed immediately.
+**14.**[^c-e50e583be0b807be96d695b60b9121d3] Each consignment of embryos that has successfully undergone the examination provided for in the preceding paragraph shall be placed in a sterile container marked in accordance with this Schedule and which shall be sealed immediately.
 
-**15.** Each embryo shall, where appropriate, be frozen as soon as possible and stored in a place which is under the control of the team veterinarian and which is subject to regular inspection by a veterinary officer of the Department.
+**15.**[^c-8847bbd335210b780df364cb7daad6b5] Each embryo shall, where appropriate, be frozen as soon as possible and stored in a place which is under the control of the team veterinarian and which is subject to regular inspection by a veterinary officer of the Department.
 
-**16.** Ovaries, oocytes and other tissues shall not be allowed to enter the processing laboratory until completion of the post-mortem inspection of the batch of donors. If any disease that might be transmitted in the material and make it unsuitable for producing embryos is found in the batch of donors, or in any animals slaughtered in that abattoir on that day, all tissues from the batch must be traced and discarded.
+**16.**[^c-5e64921ab2ea9de74352b4b1a0718d4e] Ovaries, oocytes and other tissues shall not be allowed to enter the processing laboratory until completion of the post-mortem inspection of the batch of donors. If any disease that might be transmitted in the material and make it unsuitable for producing embryos is found in the batch of donors, or in any animals slaughtered in that abattoir on that day, all tissues from the batch must be traced and discarded.
 
-**17.** Only embryos from the same batch of donors should be stored in the same ampoule or straw.
+**17.**[^c-1ce84cb8bd12c71f8c8be4d35f732ac7] Only embryos from the same batch of donors should be stored in the same ampoule or straw.
 
-## SCHEDULE 8 — Bovine embryo transfer
+## SCHEDULE 8 — Bovine embryo transfer[^c-719b62fe77e7f642e9e07b55420d4535]
 
 Regulation 15(4)
 
@@ -512,17 +518,47 @@ Any person who fails to comply with any condition subject to which a licence und
 
 [^f00002]: Footnote: [1972 c. 7 (N.I.)](https://www.legislation.gov.uk/apni/1972/7) as amended by S.I. [1994/1891 (N.I. 6)](https://www.legislation.gov.uk/nisi/1994/1891) Art. 10
 
+[^c-a19c9529a971249581984a3c6dc1e33e]: Commencement: Reg. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-17d3d2b7e48b4e098b5fa740f11e9100]: Commencement: Reg. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
 [^f00003]: Footnote: O.J. No. L302, 19.10.89, p. 1 as amended by Council Directive [90/425/EEC](https://www.legislation.gov.uk/european/directive/1990/0425) (O.J. No. L224, 18.8.90, p. 29), Council Directive [93/52/EEC](https://www.legislation.gov.uk/european/directive/1993/0052) (O.J. No. L175, 19.7.93, p. 21) and Commission Decision [94/113/EEC](https://www.legislation.gov.uk/european/decision/1994/0113) (O.J. No. L53, 24.2.94, p. 23)
 
 [^f00004]: Footnote: O.J. No. L1, 3.1.94, p. 1
 
 [^f00005]: Footnote: [1966 c. 36](https://www.legislation.gov.uk/ukpga/1966/36)
 
+[^c-a92243e3609be1084c6bfbd0b080ff87]: Commencement: Reg. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-c30cd09bfedf0f33e5b7c3160214fb8b]: Commencement: Reg. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
 [^f00006]: Footnote: [1986 c. 14](https://www.legislation.gov.uk/ukpga/1986/14)
+
+[^c-60566393061fb2146d01016ed7d77174]: Commencement: Reg. 5 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-66f0541019e46a97b2437e7adf374214]: Commencement: Reg. 6 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
 
 [^f00007]: Footnote: O.J. No. L194, 22.7.88, p. 10 as amended by Council Directive [90/120/EEC](https://www.legislation.gov.uk/european/directive/1990/0120) (O.J. No. L71, 17.3.90, p. 37), Council Directive [90/425/EEC](https://www.legislation.gov.uk/european/directive/1990/0425) (O.J. No. L224, 18.8.90, p. 29) and Council Directive [93/60/EEC](https://www.legislation.gov.uk/european/directive/1993/0060) (O.J. No. L186, 28.7.93, p. 28)
 
+[^c-35924bcf530edacfc5b19e75a923a97f]: Commencement: Reg. 7 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-bb02ceeaccf2fe3540664adf312d6cd0]: Commencement: Reg. 8 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-2bc356bc9e18af6f44715693195c82d9]: Commencement: Reg. 9 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-2055aa2e8e27121693b12b25982b61ce]: Commencement: Reg. 10 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-cfa30fd0578be620395f99dabfd883ee]: Commencement: Reg. 11 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-f7551b5fac922711f52c04a59242fad3]: Commencement: Reg. 12 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-d00f87930ec8dacbf95e78f93f6e7484]: Commencement: Reg. 13 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
 [^f00008]: Footnote: [S.R. 1995 No. 52](https://www.legislation.gov.uk/nisr/1995/52)
+
+[^c-14e8e0127e42b4d04744795a9b5e804b]: Commencement: Reg. 14 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-acede3d3b560db38cc96b90437d83c5a]: Commencement: Reg. 15 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
 
 [^f00009]: Footnote: [S.R. 1994 No. 35](https://www.legislation.gov.uk/nisr/1994/35)
 
@@ -530,4 +566,126 @@ Any person who fails to comply with any condition subject to which a licence und
 
 [^f00011]: Footnote: [S.R. 1985 No. 161](https://www.legislation.gov.uk/nisr/1985/161) as amended by [S.R. 1995 No. 315](https://www.legislation.gov.uk/nisr/1995/315)
 
+[^c-023fb592cccfb65262f3bd6b818143d8]: Commencement: Reg. 16 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-12dcca31cd4dbbfc7baa1c6bfadf96e0]: Commencement: Reg. 17 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-593ae554b98a48f6c5ee5718be5ee148]: Commencement: Reg. 18 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-a881df4f14a869285c546a389d95106f]: Commencement: Reg. 19 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-5da74fea3115f929c3a8c8fc550ba7f7]: Commencement: Reg. 20 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-cf72b84ac081fdde34584c395628c2f2]: Commencement: Sch. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-6edae409f0445c8e7e5e54a3cd2bf3c3]: Commencement: Sch. 2 Pt. I para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-f17977c23f4e35a05fadb4782eb883ed]: Commencement: Sch. 2 Pt. 2 para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-b09a998daab0d61ed32bdc97fa4a0c79]: Commencement: Sch. 2 para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-cef319b241454457457b6d9779a1af99]: Commencement: Sch. 2 Pt. III para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-107218eedcf8d069bf82b1c1812f2f14]: Commencement: Sch. 3 para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-7833da4e1c9c208f119512a7b6604868]: Commencement: Sch. 3 para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-86f56c7e352009c862cbf0a89d3dc8ac]: Commencement: Sch. 3 para. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-d8488ed06d4e37476987ed0921682389]: Commencement: Sch. 3 para. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-51890c68a19abd99036888d430255d06]: Commencement: Sch. 3 para. 5 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-5d8a86e030c0c1f4a273e4aba1614868]: Commencement: Sch. 3 para. 6 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-7b824fcad961b5ad55df799aa0792d41]: Commencement: Sch. 3 para. 7 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-c84b896a53d55c3012e8afeeff433f88]: Commencement: Sch. 3 para. 8 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-b1fd26405d5e6d782c968c018dd2d243]: Commencement: Sch. 3 para. 9 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-336921b139991ab51d0c2466751d74c0]: Commencement: Sch. 4 para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-93883145b6a300f247f8d0bf65f5011a]: Commencement: Sch. 4 para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-18d4f3e2277745131dbbf4d6416210e1]: Commencement: Sch. 4 para. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-61a4edfb254ed5d305ba26c2fb1fc67b]: Commencement: Sch. 4 para. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-409b3173ba97692978222e4347c901a5]: Commencement: Sch. 4 para. 5 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
 [^f00012]: Footnote: Edited by D. A. Stringfellow and S. M. Siedel and published in November 1990 by the International Embryo Transfer Society. It is obtainable from their headquarters at 309 West Clark Street, Champaign, Illinois, USA
+
+[^c-05dc348ce8978f6941c483a6532f3dc5]: Commencement: Sch. 4 para. 6 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-60f6a4afdd60a4a41b7f4c5018f50f2b]: Commencement: Sch. 4 para. 7 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-ee3e7a4576c2320f7532397bf6869178]: Commencement: Sch. 4 para. 8 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-58686c62c150d4d85b9f8d0281154928]: Commencement: Sch. 4 para. 9 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-4bbe4d6127911c604748db041116a517]: Commencement: Sch. 4 para. 10 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-6307763ba35f26fb4879203ba8134adf]: Commencement: Sch. 4 para. 11 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-b77c1f2f46a447652c334eea46b16caf]: Commencement: Sch. 4 para. 12 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-6726a35548af31447e37d85dc17744c1]: Commencement: Sch. 4 para. 13 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-1d9b9822aec3a2c162e7fc55eb887c77]: Commencement: Sch. 5 Pt. I para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-db0b089bcb57460032f2ca37b6b4c286]: Commencement: Sch. 5 Pt. I para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-eee0abdbee66f068fb1d1f5ae3c81a7d]: Commencement: Sch. 5 para. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-35314b5251ef68d4c49b55f4d6e659d5]: Commencement: Sch. 5 para. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-fa17dec292bb7dcba723b9b115925368]: Commencement: Sch. 5 para. 5 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-63cf227ddcd11e34a630f2fdcde6fa05]: Commencement: Sch. 5 Pt. II para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-f9fcc102178e7a3a105ac28d3dd2119b]: Commencement: Sch. 5 Pt. II para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-62ee84059181530907a31319c6be353f]: Commencement: Sch. 6 para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-697b83832a604d13eabd44da2ea5c94a]: Commencement: Sch. 6 para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-bca691a7dd3d275d25218c21acf28460]: Commencement: Sch. 6 para. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-112b19fd0f9a47fb1d7f271341b1e483]: Commencement: Sch. 6 para. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-a228a7416ca1ebe514b38e3f8e35471e]: Commencement: Sch. 7 para. 1 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-11fd55e5e6c3ba1e5aad9b763807e074]: Commencement: Sch. 7 para. 2 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-99d94f1c2ebcd717e00ae017ec2be590]: Commencement: Sch. 7 para. 3 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-427fad3f7ca9e8a43c260a8e51a7b564]: Commencement: Sch. 7 para. 4 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-d6ea0ef06249a4d7c76d88937fc7bd3e]: Commencement: Sch. 7 para. 5 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-688d2a10ae18fa77e2501330c1c00203]: Commencement: Sch. 7 para. 6 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-fdea4287de2a3a7b226a787d14e33bc6]: Commencement: Sch. 7 para. 7 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-f07dbc78dd0693b47974cc25a4dcadfe]: Commencement: Sch. 7 para. 8 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-c49b2540b5d4bf303a6f2b2174c886cb]: Commencement: Sch. 7 para. 9 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-d26a1bce2b1c9571e7758eeff3a76a0b]: Commencement: Sch. 7 para. 10 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-2010eb635088bf8254decebecf8436f1]: Commencement: Sch. 7 para. 11 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-37ccc66d5b72993cbc557c9f8254adb2]: Commencement: Sch. 7 para. 12 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-d014dcd936f571102627938b00e5e710]: Commencement: Sch. 7 para. 13 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-e50e583be0b807be96d695b60b9121d3]: Commencement: Sch. 7 para. 14 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-8847bbd335210b780df364cb7daad6b5]: Commencement: Sch. 7 para. 15 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-5e64921ab2ea9de74352b4b1a0718d4e]: Commencement: Sch. 7 para. 16 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-1ce84cb8bd12c71f8c8be4d35f732ac7]: Commencement: Sch. 7 para. 17 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)
+
+[^c-719b62fe77e7f642e9e07b55420d4535]: Commencement: Sch. 8 in operation at 2.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/389/regulation/1)

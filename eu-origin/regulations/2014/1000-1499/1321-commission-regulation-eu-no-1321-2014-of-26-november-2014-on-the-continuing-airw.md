@@ -8431,11 +8431,11 @@ This Annex establishes the requirements to be met by a combined airworthiness or
 
 **No longer in force.**
 
-[^c000016]CAO.A.015
+CAO.A.015
 
 **Application**
 
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CAOs shall apply for the issuance of, or change to, a CAO approval to the competent authority in a form and manner established by that authority.
 
 CAO.A.017
 
@@ -10268,8 +10268,6 @@ Appendix I
 
 [^c-5b85e02944fb98507ea8096d4c7417ef]: Textual amendment: [Annex 5d point CAO.1(1)](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) omitted (31.12.2020) by virtue of [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(3)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/3)
 
-[^c000016]: Textual amendment: Deleted by [Commission Implementing Regulation (EU) 2020/270 of 25 February 2020 amending Regulation (EU) No 1321/2014 as regards transitional measures for organisations involved in the continuing airworthiness for general aviation and continuing airworthiness management and correcting that Regulation (Text with EEA relevance)](https://www.legislation.gov.uk/eur/2020/270).
-
 [^c-a90402e32e3f3d367e44140eb8323314]: Textual amendment: Word in [Annex 5d point CAO.A.017(a)](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) substituted (31.12.2020) by [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(4)(a)(i)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/4/a/i)
 
 [^c-057833417c9835a0dc852182f77dcc84]: Textual amendment: Word in [Annex 5d point CAO.A.017(b)](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) substituted (31.12.2020) by [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(4)(a)(ii)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/4/a/ii)
@@ -10349,6 +10347,8 @@ Appendix I
 [^c-d2917d8e0d0ea6681ce9c92db5bb9577]: Textual amendment: [Annex 5d point CAO.B.040](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) omitted (31.12.2020) by virtue of [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(5)(g)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/5/g)
 
 [^c-b0e8cbf382f6a117b3ef7ef6d1fd81bd]: Textual amendment: Word in [Annex 5d point CAO.B.045](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) substituted (31.12.2020) by [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(5)(h)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/5/h)
+
+[^c000016]: Textual amendment: Deleted by [Commission Implementing Regulation (EU) 2020/270 of 25 February 2020 amending Regulation (EU) No 1321/2014 as regards transitional measures for organisations involved in the continuing airworthiness for general aviation and continuing airworthiness management and correcting that Regulation (Text with EEA relevance)](https://www.legislation.gov.uk/eur/2020/270).
 
 [^c-5aeb31ce04deb7193c6c0e3ab58cadbd]: Textual amendment: Word in [Annex 5d point CAO.B.050(a)](https://www.legislation.gov.uk/eur/2014/1321/annex/5d) substituted (31.12.2020) by [The Aviation Safety (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1116)](https://www.legislation.gov.uk/uksi/2020/1116), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/1/2), [78(5)(i)(i)(aa)](https://www.legislation.gov.uk/uksi/2020/1116/regulation/78/5/i/i/aa)
 

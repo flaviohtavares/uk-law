@@ -3,33 +3,35 @@ title: Act of Sederunt (Registration Appeal Court) 2007
 id: ssi/2007/113
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '2007-02-21'
-text_date: '2007-03-14'
+text_date: '2009-02-09'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/113
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/113/pdfs/ssi_20070113_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/113/data.pdf
-pending_changes: 2
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # Act of Sederunt (Registration Appeal Court) 2007
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2007-03-14. See https://www.legislation.gov.uk/changes/affected/ssi/2007/113
+> This law has been repealed or revoked.
 >
 > Extent: Scotland.
 
 *Extent: S*
 
+**No longer in force.**
+
 2007 No. 113
 
 COURT OF SESSION
 
-Act of Sederunt (Registration Appeal Court) 2007
+Act of Sederunt (Registration Appeal Court) 2007 (revoked)[^c-32b8292b085fb3c0a78a880148eadf69]
 
 Made
 
@@ -39,38 +41,24 @@ Coming into force
 
 14th March 2007
 
-The Lords of Council and Session, under and by virtue of the powers conferred upon them by section 57(2) of the Representation of the People Act 1983[^f00001] and of all other powers enabling them in that behalf, do hereby enact and declare:
+[^c-32b8292b085fb3c0a78a880148eadf69]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement[^c-900c8d1c5c2cfbf41dc642aa861410e6]
+**No longer in force.**
 
-(1) This Act of Sederunt may be cited as the Act of Sederunt (Registration Appeal Court) 2007 and shall come into force on 14th March 2007.
+## 1. Citation and commencement[^c-32b8292b085fb3c0a78a880148eadf69]
 
-(2) This Act of Sederunt shall be inserted in the Books of Sederunt.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 2. Registration Appeal Court[^c-9b3df2184a04eb449896c9d5e1b895e9]
+## 2. Registration Appeal Court[^c-32b8292b085fb3c0a78a880148eadf69]
 
-(1) The court for hearing appeals under section 57(1)(b) of the Representation of the People Act 1983 shall consist of the Right Honourable Lord Johnston, the Right Honourable Lord Nimmo Smith and the Honourable Lord Emslie.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) The Act of Sederunt (Registration Appeal Court) (No. 2) 2005[^f00002] is revoked.
+[^c-32b8292b085fb3c0a78a880148eadf69]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-A. C. Hamilton
+**May not be in force at this date. Check the source.**
 
-Lord President I.P.D.
-
-Edinburgh
-
-21st February 2007
-
-(This note is not part of the Act of Sederunt)
-
-This Act of Sederunt appoints three judges to hear registration appeals under section 57 of the Registration of the People Act 1983 and revokes the Act of Sederunt (Registration Appeal Court) (No. 2) 2005.
+[^c-32b8292b085fb3c0a78a880148eadf69]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [1983 c. 2](https://www.legislation.gov.uk/ukpga/1983/2).
-
-[^c-900c8d1c5c2cfbf41dc642aa861410e6]: Commencement: Para. 1 in force at 14.3.2007, see [para. 1(1)](https://www.legislation.gov.uk/ssi/2007/113/paragraph/1/1)
-
-[^c-9b3df2184a04eb449896c9d5e1b895e9]: Commencement: Para. 2 in force at 14.3.2007, see [para. 1(1)](https://www.legislation.gov.uk/ssi/2007/113/paragraph/1/1)
-
-[^f00002]: Footnote: [S.S.I. 2005/382](https://www.legislation.gov.uk/ssi/2005/382).
+[^c-32b8292b085fb3c0a78a880148eadf69]: Textual amendment: [Instrument](https://www.legislation.gov.uk/ssi/2007/113) revoked (9.2.2009) by [Act of Sederunt (Registration Appeal Court) 2009 (revoked) 2009 (S.S.I. 2009/12)](https://www.legislation.gov.uk/ssi/2009/12), [paras. 1(1)](https://www.legislation.gov.uk/ssi/2009/12/paragraph/1), [2(2)](https://www.legislation.gov.uk/ssi/2009/12/paragraph/2)

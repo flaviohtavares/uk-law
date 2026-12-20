@@ -3,7 +3,7 @@ title: Police, Crime, Sentencing and Courts Act 2022, SCHEDULE 3
 act: Police, Crime, Sentencing and Courts Act 2022
 section: schedule-3
 status: revised-with-pending-changes
-text_date: '2026-10-01'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2022/32/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Police, Crime, Sentencing and Courts Act 2022, SCHEDULE 3
 
-> **Warning: changes not yet applied to this text (69).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2022/32
+> **Warning: changes not yet applied to this text (69).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2022/32
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -49,9 +49,9 @@ Section 44
 
 - An officer of Revenue and Customs.
 - A person designated as a general customs official or a customs revenue official under the Borders, Citizenship and Immigration Act 2009 (see sections 3 and 11 of that Act).
-- An officer of the department of the Secretary of State for Business and Trade.[^c-d466325b9876b605372d9a94b7d9be4c]
+- An officer of the department of the Secretary of State for Business, Innovation, Science and Trade.[^c-3661c48ff777f53204610aaeb6ea1207][^c-d466325b9876b605372d9a94b7d9be4c]
 - An officer of the department of the Secretary of State for Energy Security and Net Zero.
-- An officer of the department of the Secretary of State for Science, Innovation and Technology.
+- [^c-3e62497d6f5fff72e537119374c9acb9]...
 - A member of the Serious Fraud Office.
 - A person appointed by the Financial Conduct Authority under the Financial Services and Markets Act 2000 to conduct an investigation.
 - An officer of the Competition and Markets Authority.
@@ -83,6 +83,10 @@ Section 44
 
 [^c-f46c9d58bac9082160c24730b056e6dd]: Commencement: Sch. 3 Pt. 3 not in force at Royal Assent, see [s. 208(1)](https://www.legislation.gov.uk/ukpga/2022/32/section/208/1)
 
-[^c-aac55079d5ff33a355f35b8115939208]: Commencement: [Sch. 3 Pt. 3](https://www.legislation.gov.uk/ukpga/2022/32/schedule/3/part/3) in force at 8.11.2022 by [S.I. 2022/1075](https://www.legislation.gov.uk/uksi/2022/1075), [reg. 5(h)](https://www.legislation.gov.uk/uksi/2022/1075/regulation/5/h)
+[^c-aac55079d5ff33a355f35b8115939208]: Commencement: Sch. 3 Pt. 3 in force at 8.11.2022 by [S.I. 2022/1075](https://www.legislation.gov.uk/uksi/2022/1075), [reg. 5(h)](https://www.legislation.gov.uk/uksi/2022/1075/regulation/5/h)
 
-[^c-d466325b9876b605372d9a94b7d9be4c]: Textual amendment: Words in [Sch. 3 Pt. 3](https://www.legislation.gov.uk/ukpga/2022/32/schedule/3/part/3) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 22](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/22) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-3661c48ff777f53204610aaeb6ea1207]: Textual amendment: Words in Sch. 3 Pt. 3 substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 17(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/17/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-d466325b9876b605372d9a94b7d9be4c]: Textual amendment: Words in Sch. 3 Pt. 3 substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 22](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/22) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-3e62497d6f5fff72e537119374c9acb9]: Textual amendment: Words in Sch. 3 Pt. 3 omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 17(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/17/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))

@@ -320,7 +320,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Advice and Assistance (Limits, Conditions and Representation) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/251-the-advice-and-assistance-limits-conditions-and-representation-scotland-regulati.md) *(as originally made)*
 - [The Assistance by Way of Representation (District Court Financial Limit) (Scotland) Order 2008](../scotland/regulations/2008/0000-0499/416-the-assistance-by-way-of-representation-district-court-financial-limit-scotland.md) *(as originally made)*
-- [The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/240-the-criminal-legal-assistance-fees-and-information-etc-scotland-regulations-2008.md) *(changes pending)*
+- [The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008](../scotland/regulations/2008/0000-0499/240-the-criminal-legal-assistance-fees-and-information-etc-scotland-regulations-2008.md)
 - [The Legal Aid in Criminal Proceedings (Costs) (Amendment) Rules (Northern Ireland) 2008](../northern-ireland/regulations/2008/0000-0499/248-the-legal-aid-in-criminal-proceedings-costs-amendment-rules-northern-ireland-200.md) *(as originally made)*
 
 **2007**

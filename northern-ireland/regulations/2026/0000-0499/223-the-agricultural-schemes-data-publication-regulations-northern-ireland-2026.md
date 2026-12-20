@@ -3,15 +3,15 @@ title: The Agricultural Schemes (Data Publication) Regulations (Northern Ireland
 id: nisr/2026/223
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-12-10'
-text_date: null
-extent: null
+text_date: '2026-12-10'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/223
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/223/pdfs/nisrem_20260223_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/223/pdfs/nisr_20260223_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/223/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/223/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,13 @@ summary: ''
 
 # The Agricultural Schemes (Data Publication) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-10.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 223
 
@@ -38,11 +44,11 @@ Coming into operation
 
 The Department of Agriculture, Environment and Rural Affairs, in exercise of the powers conferred by section 48 of, and paragraph 5(4) of Schedule 6 to the Agriculture Act 2020[^f00001], makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-4d0f599718541545abe40a729afcd8e5]
 
 The Regulations may be cited as the Agricultural Schemes (Data Publication) Regulations (Northern Ireland) 2026 and shall come into operation on 1 January 2027.
 
-## 2. Interpretation
+## 2. Interpretation[^c-7e8fdae45ffc65e50cd22ffc3b9a9f3a]
 
 (1) In these Regulations—
 
@@ -51,7 +57,7 @@ The Regulations may be cited as the Agricultural Schemes (Data Publication) Regu
 
 (2) The Interpretation Act (Northern Ireland) 1954[^f00004] shall apply to these Regulations as it applies to an Act of the Assembly.
 
-## 3. Amendment of the Horizontal Regulation
+## 3. Amendment of the Horizontal Regulation[^c-6140bdcf97e44a6c4df0b2335a67f379]
 
 (1) The Horizontal Regulation is amended as follows.
 
@@ -64,7 +70,7 @@ The Regulations may be cited as the Agricultural Schemes (Data Publication) Regu
 
 (3) In Article 112, for the words “EUR 1250” substitute “£1114”.
 
-## 4. Amendment of the Commission Implementing Regulation
+## 4. Amendment of the Commission Implementing Regulation[^c-bbffefd9321803c35a8e78cf0b4243ba]
 
 (1) The Commission Implementing Regulation is amended as follows.
 
@@ -94,8 +100,16 @@ Regulation 4 amends the Commission Implementing Regulation.
 
 [^f00001]: Footnote: [2020 c. 21](https://www.legislation.gov.uk/ukpga/2020/21)
 
+[^c-4d0f599718541545abe40a729afcd8e5]: Commencement: Reg. 1 in operation at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/223/regulation/1)
+
+[^c-7e8fdae45ffc65e50cd22ffc3b9a9f3a]: Commencement: Reg. 2 in operation at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/223/regulation/1)
+
 [^f00002]: Footnote: [EUR 2014/908](https://www.legislation.gov.uk/european/regulation/2014/0908)
 
 [^f00003]: Footnote: [EUR 2013/1306](https://www.legislation.gov.uk/european/regulation/2013/1306)
 
 [^f00004]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
+
+[^c-6140bdcf97e44a6c4df0b2335a67f379]: Commencement: Reg. 3 in operation at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/223/regulation/1)
+
+[^c-bbffefd9321803c35a8e78cf0b4243ba]: Commencement: Reg. 4 in operation at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/223/regulation/1)

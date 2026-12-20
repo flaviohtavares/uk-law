@@ -587,7 +587,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1996**
 
-- [Electricity (Non-Fossil Fuel Sources) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/407-electricity-non-fossil-fuel-sources-order-northern-ireland-1996.md) *(as originally made)*
+- [Electricity (Non-Fossil Fuel Sources) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/407-electricity-non-fossil-fuel-sources-order-northern-ireland-1996.md) *(changes pending)*
 - [The Electricity (Restrictive Trade Practices Act 1976) (Exemptions) Order 1996](../uk-parliament/regulations/1996/1000-1499/1327-the-electricity-restrictive-trade-practices-act-1976-exemptions-order-1996/README.md) *(as originally made)*
 - [The Electricity (Scottish Nuclear Limited) (Target Investment Limit) Order 1996](../uk-parliament/regulations/1996/3000-3499/3221-the-electricity-scottish-nuclear-limited-target-investment-limit-order-1996.md) *(as originally made)*
 - [The Electricity Act 1989 (Disclosure of Information) (Licence Holders) Order 1996](../uk-parliament/regulations/1996/2500-2999/2716-the-electricity-act-1989-disclosure-of-information-licence-holders-order-1996.md) *(as originally made)*

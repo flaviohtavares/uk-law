@@ -3,13 +3,13 @@ title: General Ophthalmic Services (Amendment No. 2) Regulations (Northern Irela
 id: nisr/1996/416
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-09-10'
-text_date: null
-extent: null
+text_date: '1996-10-07'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/416
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/416/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/416/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # General Ophthalmic Services (Amendment No. 2) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 1996-10-07. See https://www.legislation.gov.uk/changes/affected/nisr/1996/416
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 416
 
@@ -36,13 +40,13 @@ Coming into operation
 
 The Department of Health and Social Services, in exercise of the powers conferred on it by Articles 62, 106 and 107(6) of the Health and Personal Social Services (Northern Ireland) Order 1972[^f00001], and of all other powers enabling it in that behalf, and in conjunction with the Department of Finance and Personnel and after consultation with such organisations as appeared to the Department to be representative of medical practitioners practising as ophthalmic medical practitioners, and ophthalmic opticians, as required by Article 62(3) of the said Order, hereby makes the following Regulations:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-a59daa5fbd4e2c6ce2718c0ee3d81421]
 
 (1) These Regulations may be cited as the General Ophthalmic Services (Amendment No. 2) Regulations (Northern Ireland) 1996 and shall come into operation on 7th October 1996.
 
 (2) In these Regulations, the “principal Regulations” means the General Ophthalmic Services Regulations (Northern Ireland) 1986[^f00002].
 
-## 2. Amendment of regulation 2 of the principal Regulations
+## 2. Amendment of regulation 2 of the principal Regulations[^c-4416c64f492519e69976bdf2d3eaf132]
 
 In regulation 2(1) of the principal Regulations (interpretation), after the definition of “general ophthalmic services”[^f00003] there shall be inserted—
 
@@ -50,7 +54,7 @@ In regulation 2(1) of the principal Regulations (interpretation), after the defi
 
 .
 
-## 3. Amendment of regulation 15 of the principal Regulations
+## 3. Amendment of regulation 15 of the principal Regulations[^c-130643adeda49f4de6341fb3dccbd819]
 
 (1) Regulation 15 of the principal Regulations (sight tests-eligibility)[^f00005] shall be amended as follows.
 
@@ -96,11 +100,17 @@ Regulation 3(2)(*b*) and (3) extends the categories of eligibility for general o
 
 [^f00001]: Footnote: S.I. [1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265) as amended by S.I. [1978/1907 (N.I. 26)](https://www.legislation.gov.uk/nisi/1978/1907) Article 13; S.I. [1984/1158 (N.I. 8)](https://www.legislation.gov.uk/nisi/1984/1158) Article 3(1) and (2), paragraph 1 of Schedule 1, Article 17 and Part I of Schedule 6; S.I. [1988/2249 (N.I. 24)](https://www.legislation.gov.uk/nisi/1988/2249) Article 8(1) and (2); S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194) Part I of Schedule 5
 
+[^c-a59daa5fbd4e2c6ce2718c0ee3d81421]: Commencement: Reg. 1 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/416/regulation/1/1)
+
 [^f00002]: Footnote: [S.R. 1986 No. 163](https://www.legislation.gov.uk/nisr/1986/163); relevant amending Regulations are [S.R. 1989 No. 113](https://www.legislation.gov.uk/nisr/1989/113) and [S.R. 1995 No. 115](https://www.legislation.gov.uk/nisr/1995/115)
+
+[^c-4416c64f492519e69976bdf2d3eaf132]: Commencement: Reg. 2 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/416/regulation/1/1)
 
 [^f00003]: Footnote: The definition of “general ophthalmic services” was inserted by [S.R. 1989 No. 113](https://www.legislation.gov.uk/nisr/1989/113)
 
 [^f00004]: Footnote: S.I. [1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705)
+
+[^c-130643adeda49f4de6341fb3dccbd819]: Commencement: Reg. 3 in operation at 7.10.1996, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1996/416/regulation/1/1)
 
 [^f00005]: Footnote: Regulation 15 was substituted by [S.R. 1989 No. 113](https://www.legislation.gov.uk/nisr/1989/113) and amended by [S.R. 1995 No. 115](https://www.legislation.gov.uk/nisr/1995/115)
 

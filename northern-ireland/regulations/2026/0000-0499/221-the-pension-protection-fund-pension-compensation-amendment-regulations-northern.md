@@ -3,16 +3,16 @@ title: The Pension Protection Fund (Pension Compensation) (Amendment) Regulation
 id: nisr/2026/221
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-10'
-text_date: null
-extent: null
+text_date: '2026-12-10'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/221
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/221/pdfs/nisrem_20260221_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/221/pdfs/nisr_20260221_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/221/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/221/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-12-10. See https://www.legislation.gov.uk/changes/affected/nisr/2026/221
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 221
 
@@ -36,7 +42,7 @@ Coming into operation in accordance with regulation 1
 
 The Department for Communities makes the following Regulations in exercise of the powers conferred by Articles 73(6) and 166(1) and (2) of the Pensions (Northern Ireland) Order 1995[^f00001], and now vested in it[^f00002], Article 287(2) and (3) of, and paragraph 28(3), (6) and (7) of Schedule 6 to, the Pensions (Northern Ireland) Order 2005[^f00003] and section 113(2) of, and paragraph 17(6A) and (6B) of Schedule 4 to, the Pensions (No. 2) Act (Northern Ireland) 2008[^f00004].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-f2445a79d371420c43fdb41bccefcfa7]
 
 (1) These Regulations may be cited as the Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026.
 
@@ -68,7 +74,7 @@ The Department for Communities makes the following Regulations in exercise of th
 
 (10) In this regulation, “**pension scheme**” means an occupational pension scheme within the meaning given in section 1 of the Pension Schemes (Northern Ireland) Act 1993[^f00008] in relation to which the Board of the Pension Protection Fund has assumed responsibility giving rise to an entitlement to compensation.
 
-## 2. Amendment of the Pension Protection Fund (Compensation) Regulations
+## 2. Amendment of the Pension Protection Fund (Compensation) Regulations[^c-ac5966278e46a294b24b42950e9e6d77]
 
 In regulation 22 of the Pension Protection Fund (Compensation) Regulations (Northern Ireland) 2005[^f00009](annual increase in periodic compensation: post-1997 and pre-1997 service)—
 
@@ -95,11 +101,11 @@ In regulation 22 of the Pension Protection Fund (Compensation) Regulations (Nort
   - (i) in sub-paragraphs (a) and (b) for “6th April 1997 or on or after that date” substitute “6th April 1997, in the period beginning with 6th April 1988 and ending with 5th April 1997, or on or after 6th April 1997”;
   - (ii) in the closing words for “6th April 1997 and on or after that date” substitute “6th April 1997, in the period beginning with 6th April 1988 and ending with 5th April 1997 and on or after 6th April 1997”.
 
-## 3. Amendment of the Occupational Pension Schemes (Winding Up, etc.) Regulations
+## 3. Amendment of the Occupational Pension Schemes (Winding Up, etc.) Regulations[^c-1f8f8231b20cdf4b6f8c86bcb6a0bc09]
 
 In regulation 4(2)(a) of the Occupational Pension Schemes (Winding Up, etc.) Regulations (Northern Ireland) 2005[^f00010] (corresponding PPF liability: modifications of the pension compensation provisions, etc.), after “25,” insert “25A,”.
 
-## 4. Amendment of the Pension Protection Fund (Pension Compensation Sharing and Attachment on Divorce etc.) Regulations
+## 4. Amendment of the Pension Protection Fund (Pension Compensation Sharing and Attachment on Divorce etc.) Regulations[^c-8df10b3759d1fbbf1e7d0a190cf8994d][^c-f1c464b7d5f4388c0d4654a7ba8ec26c]
 
 For regulation 29 of the Pension Protection Fund (Pension Compensation Sharing and Attachment on Divorce etc.) Regulations (Northern Ireland) 2011[^f00011] (determination of indexed proportion) substitute—
 
@@ -136,7 +142,7 @@ For regulation 29 of the Pension Protection Fund (Pension Compensation Sharing a
 
 .
 
-## 5. Prescribed percentage for the purposes of the definition of “notional pre-1997 underlying rate”
+## 5. Prescribed percentage for the purposes of the definition of “notional pre-1997 underlying rate”[^c-c35c8a637c8afd1a3d4796388adb7327]
 
 (1) Paragraph (2) sets out the—
 
@@ -180,6 +186,8 @@ Regulation 5 sets out the percentage of pre-1997 service which is to be subject 
 
 [^f00004]: Footnote: [2008 c. 13 (N.I.)](https://www.legislation.gov.uk/nia/2008/13); sub-paragraphs (6A) and (6B) are inserted into paragraph 17 of Schedule 4 by section 110 of the Pension Schemes Act [2026 (c. 22)](https://www.legislation.gov.uk/ukpga/2026/22)
 
+[^c-f2445a79d371420c43fdb41bccefcfa7]: Commencement: Reg. 1 in operation at 31.12.2026, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/2)
+
 [^f00005]: Footnote: Schedule 4 was amended by paragraphs 29 to 36 of Schedule 4 to the Pensions Act (Northern Ireland) [2012 (c. 3 (N.I.))](https://www.legislation.gov.uk/nia/2012/3) and section 110(4) to (6) of the Pension Schemes Act [2026 (c. 22)](https://www.legislation.gov.uk/ukpga/2026/22)
 
 [^f00006]: Footnote: *See* section 87 of the Pensions (No. 2) Act (Northern Ireland) [2008 (c. 13 (N.I.))](https://www.legislation.gov.uk/nia/2008/13) for the meaning of “transferor”
@@ -188,15 +196,25 @@ Regulation 5 sets out the percentage of pre-1997 service which is to be subject 
 
 [^f00008]: Footnote: [1993 c. 49](https://www.legislation.gov.uk/ukpga/1993/49). The definition of “occupational pension scheme” was substituted by Article 216(3) of the Pensions (Northern Ireland) Order 2005 ([S.I. 2005/255 (N.I. 1)](https://www.legislation.gov.uk/nisi/2005/255)) and was amended by [S.I. 2019/193](https://www.legislation.gov.uk/uksi/2019/193)
 
+[^c-ac5966278e46a294b24b42950e9e6d77]: Commencement: Reg. 2 in operation at 31.12.2027, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/3)
+
 [^f00009]: Footnote: [S.R. 2005 No. 149](https://www.legislation.gov.uk/nisr/2005/149)
 
+[^c-1f8f8231b20cdf4b6f8c86bcb6a0bc09]: Commencement: Reg. 3 in operation at 31.12.2026, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/2)
+
 [^f00010]: Footnote: [S.R. 2005 No. 171](https://www.legislation.gov.uk/nisr/2005/171)
+
+[^c-8df10b3759d1fbbf1e7d0a190cf8994d]: Commencement: Reg. 4 in operation at 31.12.2026 for specified purposes, see [reg. 1(4)(a)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/4/a)
+
+[^c-f1c464b7d5f4388c0d4654a7ba8ec26c]: Commencement: Reg. 4 in operation at 31.12.2027 in so far as not already in force, see [reg. 1(4)(b)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/4/b)
 
 [^f00011]: Footnote: [S.R. 2011 No. 113](https://www.legislation.gov.uk/nisr/2011/113)
 
 [^f00012]: Footnote: *See* section 89 of the Pensions (No. 2) Act (Northern Ireland) [2008 (c. 13 (N.I.))](https://www.legislation.gov.uk/nia/2008/13) (creation of pension compensation debits and credits) which provides that a pension compensation credit is the amount a person becomes entitled to on the taking effect of a pension compensation sharing order or provision
 
 [^f00013]: Footnote: *See* section 78 of the Pensions (No. 2) Act (Northern Ireland) [2008 (c. 13 (N.I.))](https://www.legislation.gov.uk/nia/2008/13) for the meaning of “pensionable service”
+
+[^c-c35c8a637c8afd1a3d4796388adb7327]: Commencement: Reg. 5 in operation at 31.12.2027, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/221/regulation/1/3)
 
 [^f00014]: Footnote: [S.I. 2005/255 (N.I. 1)](https://www.legislation.gov.uk/nisi/2005/255); paragraph 28(3) was amended by paragraph 27(2) of Schedule 4 to the Pensions Act (Northern Ireland) [2012 (c. 3 (N.I.))](https://www.legislation.gov.uk/nia/2012/3) and section 110 of the Pension Schemes Act [2026 (c. 22)](https://www.legislation.gov.uk/ukpga/2026/22)
 

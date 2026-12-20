@@ -3,13 +3,13 @@ title: Electricity (Non-Fossil Fuel Sources) Order (Northern Ireland) 1996
 id: nisr/1996/407
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-09-03'
-text_date: null
-extent: null
+text_date: '1996-09-05'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/407
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/407/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/407/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Electricity (Non-Fossil Fuel Sources) Order (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 1996-09-05. See https://www.legislation.gov.uk/changes/affected/nisr/1996/407
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 407
 
@@ -36,7 +40,7 @@ Coming into operation
 
 The Department of Economic Development, in exercise of the powers conferred on it by Article 35(1) of the Electricity (Northern Ireland) Order 1992[^f00001] and of every other power enabling it in that behalf, after consultation in accordance with the requirements of that article, hereby makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-003318694a395d0a28fa8b6fc7445bd1]
 
 (1) This Order may be cited as the Electricity (Non-Fossil Fuel Sources) Order (Northern Ireland) 1996 and shall come into operation on 5th September 1996.
 
@@ -87,11 +91,11 @@ The Department of Economic Development, in exercise of the powers conferred on i
 
 (3) Any reference in this Order to relevant arrangements shall be construed as a reference to any arrangements evidence of the making of which is produced to the Director General of Electricity Supply for Northern Ireland in accordance with Article 2.
 
-## 2. Requirements to make arrangements in relation to generating capacity from non-fossil fuel generating stations
+## 2. Requirements to make arrangements in relation to generating capacity from non-fossil fuel generating stations[^c-41272717ec77c8fa0e811dc1742ccc00]
 
 The company shall before 5th September 1996 make (in so far as it has not already done so) and produce to the Director evidence showing that it has made such additional arrangements as will secure that for each period shown in Schedule 1 (specified aggregate amounts of generating capacity) the aggregate amount of generating capacity available to it from non-fossil fuel generating stations of the descriptions specified in that Schedule will be not less than the amount for that period shown opposite each such description.
 
-**3.** (1) Where any relevant arrangements—
+**3.**[^c-beb70c0574b140286a7b5554ce5763e8] (1) Where any relevant arrangements—
 
 - (a) provide that the availability of some or all of the capacity of the non-fossil fuel generating station in question is conditional upon the satisfaction of any condition precedent; and
 - (b) result, on the first day of any specified period, in part or all of such condition precedent not being satisfied as was due to have been satisfied under those arrangements on or prior to that day,
@@ -113,7 +117,7 @@ W. D. A. Haire
 
 Assistant Secretary
 
-## SCHEDULE 1 — Specified aggregate amounts of generating capacity
+## SCHEDULE 1 — Specified aggregate amounts of generating capacity[^c-7824372a8da8a03287bf2621cd53ea2c]
 
 Articles 1(2), 2 and 3(1) and (2)
 
@@ -136,7 +140,7 @@ Articles 1(2), 2 and 3(1) and (2)
 </tbody>
 </table>
 
-## SCHEDULE 2 — Conditions precedent
+## SCHEDULE 2 — Conditions precedent[^c-b6c0b6d6606afbc236ca62e9a4bf966e]
 
 Article 1(2)
 
@@ -156,7 +160,7 @@ The conditions precedent are—
 - (b) establish the external physical conditions outside the control of the operator which are necessary for the operation of such station or which control the amount of electricity produced by the station; and
 - (c) establish the operating parameters within which such station can be operated in accordance with practices, methods and procedures which are or should be adopted by a person exercising that degree of judgement, skill, diligence and foresight which would ordinarily and reasonably be expected from a skilled and experienced operator engaged in the business of operating such a station lawfully.
 
-## SCHEDULE 3 — Termination events
+## SCHEDULE 3 — Termination events[^c-400d2cc25b86190c2f25cb5901b160dc]
 
 Article 1(2)
 
@@ -179,3 +183,15 @@ Article 3 makes provision whereby, if certain conditions precedent described in 
 ## Annotations
 
 [^f00001]: Footnote: S.I. [1992/231 (N.I. 1)](https://www.legislation.gov.uk/nisi/1992/231) to which there are amendments which are not relevant
+
+[^c-003318694a395d0a28fa8b6fc7445bd1]: Commencement: Art. 1 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)
+
+[^c-41272717ec77c8fa0e811dc1742ccc00]: Commencement: Art. 2 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)
+
+[^c-beb70c0574b140286a7b5554ce5763e8]: Commencement: Art. 3 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)
+
+[^c-7824372a8da8a03287bf2621cd53ea2c]: Commencement: Sch. 1 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)
+
+[^c-b6c0b6d6606afbc236ca62e9a4bf966e]: Commencement: Sch. 2 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)
+
+[^c-400d2cc25b86190c2f25cb5901b160dc]: Commencement: Sch. 3 in operation at 5.9.1996, see [art. 1(1)](https://www.legislation.gov.uk/nisr/1996/407/article/1/1)

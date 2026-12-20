@@ -3,15 +3,15 @@ title: The Occupational Pensions (Revaluation) Order (Northern Ireland) 2026
 id: nisr/2026/222
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-12-10'
-text_date: null
-extent: null
+text_date: '2026-12-10'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/222
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/222/pdfs/nisrem_20260222_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/222/pdfs/nisr_20260222_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/222/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/222/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,13 @@ summary: ''
 
 # The Occupational Pensions (Revaluation) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-10.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 2026 No. 222
 
@@ -42,13 +48,13 @@ The Secretary of State for Work and Pensions has made an Order[^f00003] under pa
 
 Accordingly the Department for Communities makes the following Order:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-d2a36ca137548556cc0b66dcd77fcbc2]
 
 (1) This Order may be cited as the Occupational Pensions (Revaluation) Order (Northern Ireland) 2026 and shall come into operation on 1st January 2027.
 
 (2) The Interpretation Act (Northern Ireland) 1954[^f00005] shall apply to this Order as it applies to an Act of the Assembly.
 
-## 2. The higher and lower revaluation percentages for each revaluation period
+## 2. The higher and lower revaluation percentages for each revaluation period[^c-90e83d326a2893d9ee59b5e29597fb8f]
 
 For the purposes of paragraph 2(1) of Schedule 2 to the Pension Schemes (Northern Ireland) Act 1993 (methods of revaluing accrued pension benefits), for each revaluation period specified in column 1 of the Schedule—
 
@@ -65,7 +71,7 @@ David Tarr
 
 A senior officer of the Department for Communities
 
-## Schedule 1
+## Schedule 1[^c-38be5d248b06c3d8f242ef06b6d783ae]
 
 Article 2
 
@@ -130,4 +136,10 @@ This Order, which corresponds to an Order ([S.I. 2026/1243](https://www.legislat
 
 [^f00004]: Footnote: [1993 c. 48](https://www.legislation.gov.uk/ukpga/1993/48)
 
+[^c-d2a36ca137548556cc0b66dcd77fcbc2]: Commencement: Art. 1 in operation at 1.1.2027, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/222/article/1/1)
+
 [^f00005]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
+
+[^c-90e83d326a2893d9ee59b5e29597fb8f]: Commencement: Art. 2 in operation at 1.1.2027, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/222/article/1/1)
+
+[^c-38be5d248b06c3d8f242ef06b6d783ae]: Commencement: Sch. 1 in operation at 1.1.2027, see [art. 1(1)](https://www.legislation.gov.uk/nisr/2026/222/article/1/1)

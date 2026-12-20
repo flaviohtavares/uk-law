@@ -10,10 +10,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-45 in force.
+46 in force.
 
 **2026**
 
+- [The Environmental Regulation (Enforcement Measures) (Scotland) Amendment Order 2026](../scotland/regulations/2026/0000-0499/375-the-environmental-regulation-enforcement-measures-scotland-amendment-order-2026.md) *(as originally made)*
 - [The Public Sector Fraud and Error (Recovery) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/668-the-public-sector-fraud-and-error-recovery-regulations-2026.md) *(as originally made)*
 - [The Taking Control of Goods (Miscellaneous Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/366-the-taking-control-of-goods-miscellaneous-amendments-regulations-2026.md) *(as originally made)*
 

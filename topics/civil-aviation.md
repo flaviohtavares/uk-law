@@ -6,14 +6,14 @@ Laws in force under the legislation.gov.uk subject heading **CIVIL AVIATION**. R
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Civil Aviation Act 1982](../uk-parliament/acts/public/1982/16-civil-aviation-act-1982/README.md) *(changes pending)* — 211 regulations on this topic made under it
+- [Civil Aviation Act 1982](../uk-parliament/acts/public/1982/16-civil-aviation-act-1982/README.md) *(changes pending)* — 212 regulations on this topic made under it
 - [Airports Act 1986](../uk-parliament/acts/public/1986/31-airports-act-1986/README.md) *(changes pending)* — 35 regulations on this topic made under it
 - [Civil Aviation Act 1949](../uk-parliament/acts/public/geo6-12-13-14/67-civil-aviation-act-1949/README.md) *(as originally made)* — 29 regulations on this topic made under it
 - [Carriage by Air Act 1961](../uk-parliament/acts/public/eliz2-9-10/27-carriage-by-air-act-1961/README.md) *(changes pending)* — 21 regulations on this topic made under it
 - [Aviation Security Act 1982](../uk-parliament/acts/public/1982/36-aviation-security-act-1982/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [Civil Aviation Act 1971](../uk-parliament/acts/public/1971/75-civil-aviation-act-1971/README.md) *(as originally made)* — 14 regulations on this topic made under it
 - [Carriage by Air (Supplementary Provisions) Act 1962](../uk-parliament/acts/public/eliz2-10-11/43-carriage-by-air-supplementary-provisions-act-1962.md) *(changes pending)* — 13 regulations on this topic made under it
-- [Air Traffic Management and Unmanned Aircraft Act 2021](../uk-parliament/acts/public/2021/12-air-traffic-management-and-unmanned-aircraft-act-2021/README.md) — 6 regulations on this topic made under it
+- [Air Traffic Management and Unmanned Aircraft Act 2021](../uk-parliament/acts/public/2021/12-air-traffic-management-and-unmanned-aircraft-act-2021/README.md) — 7 regulations on this topic made under it
 - [Aviation and Maritime Security Act 1990](../uk-parliament/acts/public/1990/31-aviation-and-maritime-security-act-1990/README.md) — 5 regulations on this topic made under it
 - [Civil Aviation Act 1980](../uk-parliament/acts/public/1980/60-civil-aviation-act-1980.md) — 5 regulations on this topic made under it
 - [Carriage by Air and Road Act 1979](../uk-parliament/acts/public/1979/28-carriage-by-air-and-road-act-1979/README.md) — 3 regulations on this topic made under it
@@ -21,10 +21,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-541 in force.
+543 in force.
 
 **2026**
 
+- [The Air Navigation (Amendment) (No. 2) Order 2026](../uk-parliament/regulations/2026/1000-1499/1360-the-air-navigation-amendment-no-2-order-2026.md) *(as originally made)*
 - [The Air Navigation (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/99-the-air-navigation-amendment-order-2026.md) *(as originally made)*
 - [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1260-the-air-navigation-dangerous-goods-amendment-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Edinburgh) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1223-the-air-navigation-restriction-of-flying-edinburgh-no-3-regulations-2026.md) *(as originally made)*
@@ -35,9 +36,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1282-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1233-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Stonehenge) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1234-the-air-navigation-restriction-of-flying-stonehenge-no-2-regulations-2026.md) *(as originally made)*
+- [The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1354-the-air-traffic-management-and-unmanned-aircraft-specified-information-etc-revoc.md) *(as originally made)*
 - [The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1228-the-air-traffic-management-and-unmanned-aircraft-specified-information-etc-regul.md) *(as originally made)*
 - [The Airport Noise-related Operating Restrictions (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/332-the-airport-noise-related-operating-restrictions-amendment-regulations-2026.md) *(as originally made)*
 - [The Airports Slot Allocation (Alleviation of Usage Requirements) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/657-the-airports-slot-allocation-alleviation-of-usage-requirements-regulations-2026.md) *(as originally made)*
+- [The Aviation Safety (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1331-the-aviation-safety-amendment-no-2-regulations-2026.md) *(as originally made)*
 - [The Aviation Safety (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/460-the-aviation-safety-amendment-regulations-2026.md) *(as originally made)*
 - [The Aviation Security (Amendment, Revocation and Consequential Provision) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/230-the-aviation-security-amendment-revocation-and-consequential-provision-regulatio.md) *(as originally made)*
 - [The Aviation Security (Instructors, Training Providers and Validators) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1255-the-aviation-security-instructors-training-providers-and-validators-regulations/README.md) *(as originally made)*
@@ -269,7 +272,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Air Navigation (Dangerous Goods) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3159-the-air-navigation-dangerous-goods-amendment-no-2-regulations-2007.md) *(changes pending)*
 - [The Air Navigation (Dangerous Goods) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/28-the-air-navigation-dangerous-goods-amendment-regulations-2007.md) *(as originally made)*
 - [The Air Navigation (Isle of Man) Order 2007](../uk-parliament/regulations/2007/1000-1499/1115-the-air-navigation-isle-of-man-order-2007/README.md) *(changes pending)*
 - [The Air Navigation (Overseas Territories) Order 2007](../uk-parliament/regulations/2007/3000-3499/3468-the-air-navigation-overseas-territories-order-2007/README.md) *(as originally made)*

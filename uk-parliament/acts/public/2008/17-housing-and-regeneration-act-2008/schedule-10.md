@@ -3,7 +3,7 @@ title: Housing and Regeneration Act 2008, SCHEDULE 10
 act: Housing and Regeneration Act 2008
 section: schedule-10
 status: not-yet-in-force
-text_date: '2026-05-01'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2008/17/schedule/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

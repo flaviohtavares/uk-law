@@ -19,9 +19,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Marine (Scotland) Act 2010](../../scotland/acts/2010/5-marine-scotland-act-2010/README.md) — 19 regulations on this topic made under it
 - [Flood and Water Management Act 2010](../../uk-parliament/acts/public/2010/29-flood-and-water-management-act-2010/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [The Environment (Northern Ireland) Order 2002](../../northern-ireland/orders-in-council/2002/3153-the-environment-northern-ireland-order-2002/README.md) — 18 regulations on this topic made under it
-- [Regulatory Reform (Scotland) Act 2014](../../scotland/acts/2014/3-regulatory-reform-scotland-act-2014/README.md) — 16 regulations on this topic made under it
+- [Regulatory Reform (Scotland) Act 2014](../../scotland/acts/2014/3-regulatory-reform-scotland-act-2014/README.md) — 17 regulations on this topic made under it
 - [Control of Pollution (Amendment) Act 1989](../../uk-parliament/acts/public/1989/14-control-of-pollution-amendment-act-1989.md) *(changes pending)* — 14 regulations on this topic made under it
-- [Climate Change (Scotland) Act 2009](../../scotland/acts/2009/12-climate-change-scotland-act-2009/README.md) — 11 regulations on this topic made under it
+- [Climate Change (Scotland) Act 2009](../../scotland/acts/2009/12-climate-change-scotland-act-2009/README.md) — 12 regulations on this topic made under it
 - [Anti-social Behaviour Act 2003](../../uk-parliament/acts/public/2003/38-anti-social-behaviour-act-2003/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [Noise Act 1996](../../uk-parliament/acts/public/1996/37-noise-act-1996.md) — 9 regulations on this topic made under it
 - [Flood Risk Management (Scotland) Act 2009](../../scotland/acts/2009/6-flood-risk-management-scotland-act-2009/README.md) — 5 regulations on this topic made under it
@@ -40,11 +40,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1250 in force, by year:
+1252 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 42 |
+| [2026](2026.md) | 44 |
 | [2025](2025.md) | 42 |
 | [2024](2024.md) | 22 |
 | [2023](2023.md) | 39 |

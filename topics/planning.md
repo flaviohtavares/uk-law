@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **PLANNING**. Repeale
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [The Planning (Northern Ireland) Order 1991](../northern-ireland/orders-in-council/1991/1220-the-planning-northern-ireland-order-1991/README.md) *(changes pending)* — 20 regulations on this topic made under it
+- [The Planning (Northern Ireland) Order 1991](../northern-ireland/orders-in-council/1991/1220-the-planning-northern-ireland-order-1991/README.md) *(changes pending)* — 19 regulations on this topic made under it
 - [The Planning (Amendment) (Northern Ireland) Order 2003](../northern-ireland/orders-in-council/2003/430-the-planning-amendment-northern-ireland-order-2003.md) *(changes pending)* — 4 regulations on this topic made under it
 
 ## Regulations
 
-77 in force.
+76 in force.
 
 **2026**
 
@@ -154,9 +154,5 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **1998**
 
 - [Planning (Control of Advertisements) (Amendment) Regulations (Northern Ireland) 1998](../northern-ireland/regulations/1998/0000-0499/147-planning-control-of-advertisements-amendment-regulations-northern-ireland-1998.md) *(as originally made)*
-
-**1996**
-
-- [Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/248-planning-use-classes-amendment-order-northern-ireland-1996.md) *(changes pending)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

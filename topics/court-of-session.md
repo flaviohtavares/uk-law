@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-396 in force.
+395 in force.
 
 **2026**
 
@@ -261,7 +261,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Act of Sederunt (Fees of Messengers-at-Arms) 2007](../scotland/regulations/2007/0500-0999/532-act-of-sederunt-fees-of-messengers-at-arms-2007.md) *(as originally made)*
 - [Act of Sederunt (Lands Valuation Appeal Court) 2007](../scotland/regulations/2007/0500-0999/539-act-of-sederunt-lands-valuation-appeal-court-2007.md) *(as originally made)*
-- [Act of Sederunt (Registration Appeal Court) 2007](../scotland/regulations/2007/0000-0499/113-act-of-sederunt-registration-appeal-court-2007.md) *(changes pending)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 10) (Miscellaneous) 2007](../scotland/regulations/2007/0500-0999/548-act-of-sederunt-rules-of-the-court-of-session-amendment-no-10-miscellaneous-2007.md) *(as originally made)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 2) (Fees of Solicitors) 2007](../scotland/regulations/2007/0000-0499/86-act-of-sederunt-rules-of-the-court-of-session-amendment-no-2-fees-of-solicitors.md) *(as originally made)*
 - [Act of Sederunt (Rules of the Court of Session Amendment No. 3) (Fees of Shorthand Writers) 2007](../scotland/regulations/2007/0000-0499/234-act-of-sederunt-rules-of-the-court-of-session-amendment-no-3-fees-of-shorthand-w.md) *(as originally made)*

@@ -18,7 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Human Medicines (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/381-the-human-medicines-amendment-regulations-2026.md) *(as originally made)*
 - [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (Commencement) Order of Council 2026](../uk-parliament/regulations/2026/0000-0499/110-the-human-medicines-authorisation-by-pharmacists-and-supervision-by-pharmacy-tec.md) *(as originally made)*
-- [The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/219-the-medicines-pharmacies-applications-for-registration-and-fees-amendment-regula.md) *(as originally made)*
+- [The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/219-the-medicines-pharmacies-applications-for-registration-and-fees-amendment-regula.md)
 
 **2025**
 

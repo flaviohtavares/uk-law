@@ -53,7 +53,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1520 in force, by year:
+1519 in force, by year:
 
 | year | in force |
 |---|---|
@@ -76,7 +76,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 37 |
 | [2009](2009.md) | 37 |
 | [2008](2008.md) | 52 |
-| [2007](2007.md) | 49 |
+| [2007](2007.md) | 48 |
 | [2006](2006.md) | 74 |
 | [2005](2005.md) | 56 |
 | [2004](2004.md) | 38 |

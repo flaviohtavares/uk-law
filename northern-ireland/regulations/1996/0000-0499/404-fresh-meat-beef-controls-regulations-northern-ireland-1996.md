@@ -3,13 +3,13 @@ title: Fresh Meat (Beef Controls) Regulations (Northern Ireland) 1996
 id: nisr/1996/404
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-31'
-text_date: null
-extent: null
+text_date: '1996-09-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/404
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/404/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/404/data.pdf
 pending_changes: 16
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Fresh Meat (Beef Controls) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (16).** Text as at 1996-09-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/404
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 404
 
@@ -45,11 +49,11 @@ Now therefore the said Department concerned, in exercise of the powers conferred
 
 ## Part I — Introduction
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-05eaad19112e26a381f61cb69fc0e593]
 
 These Regulations may be cited as the Fresh Meat (Beef Controls) Regulations (Northern Ireland) 1996 and shall come into operation on 1st September 1996.
 
-### 2. Interpretation
+### 2. Interpretation[^c-52661292354e8d87b67d676e7f90f52b]
 
 In these Regulations—
 
@@ -61,7 +65,7 @@ In these Regulations—
 
 ## Part II — Controls on sale of meat
 
-### 3. Prohibition of sale of meat from older bovine animals
+### 3. Prohibition of sale of meat from older bovine animals[^c-00fff69815d5cc8d9e855bc1443287f0]
 
 (1) Subject to paragraph (3), a person shall not sell for human consumption any meat derived from a bovine animal slaughtered on or after 29th March 1996 and which, at the time of slaughter, was more than 2½ years of age.
 
@@ -78,7 +82,7 @@ In these Regulations—
 
 ## Part III — Beef Assurance Scheme
 
-### 4. Registration of herds
+### 4. Registration of herds[^c-ba8b6aa11d14aaa7e02bf357fef7af41]
 
 (1) The owner of any herd may apply to the Department in writing for that herd to be registered as a member of the Beef Assurance Scheme.
 
@@ -92,13 +96,13 @@ In these Regulations—
 - (a) where it appears to it that, at any time before registration the herd did not meet the conditions of eligibility set out in Part I of Schedule 1; or
 - (b) which fails to meet the conditions of continued eligibility set out in Part II of Schedule 1.
 
-### 5. Duties of owners of registered herds
+### 5. Duties of owners of registered herds[^c-8458b0e11ffe4021b73337e32d673ec6]
 
 (1) The owner of a registered herd shall ensure that any bovine animal from that herd sent for slaughter for human consumption meets the conditions set out in Part III of Schedule 1 and where the animal does so, a veterinary inspector or other officer of the Department shall certify that fact in writing.
 
 (2) The owner of a registered herd shall ensure that the carcase of any slaughtered bovine animal from that herd which is admitted to a slaughterhouse meets the conditions set out in Part IV of Schedule 1 and, where the animal does so, a veterinary inspector or other officer of the Department shall certify the fact in writing.
 
-### 6. Interpretation of Part III
+### 6. Interpretation of Part III[^c-c32439a917047c3ed5135977e199a802]
 
 In this Part—
 
@@ -111,7 +115,7 @@ In this Part—
 
 ## Part IV — General
 
-### 7. Offences and penalties
+### 7. Offences and penalties[^c-ad7efb4f9b9a0c794efb1e4508ae8bff]
 
 (1) If any person—
 
@@ -125,7 +129,7 @@ he shall be guilty of an offence.
 - (a) on summary conviction, to a fine not exceeding the statutory maximum; or
 - (b) on conviction on indictment, to a fine or imprisonment for a term not exceeding two years or to both.
 
-### 8. Application of various provisions of the Order
+### 8. Application of various provisions of the Order[^c-66f2695067a42a641727137ec3b4e512]
 
 The following provisions of the Order shall apply for the purposes of these Regulations as they apply for the purposes of Articles 7, 13 and 14 of the Order and, accordingly, a reference in them to the Order shall be construed as a reference to these Regulations—
 
@@ -135,7 +139,7 @@ The following provisions of the Order shall apply for the purposes of these Regu
 - (d) Article 34 (obstruction, etc., of officers);
 - (e) Article 35 (time limit for prosecutions).
 
-### 9. Enforcement
+### 9. Enforcement[^c-82c1948edf25aa1422f8873c4f934482]
 
 In premises licenced under the Slaughter Houses Act (Northern Ireland) 1953[^f00004] these Regulations shall be enforced and executed by the Department of Agriculture, and in any other case these Regulations shall be enforced and executed by each district council within its district.
 
@@ -151,80 +155,80 @@ Regulation 4(2) and (3) and (5)
 
 ### Part I — Conditions of eligibility
 
-**1.** The conditions of eligibility for a herd (in this Part referred to as “the herd”) to be registered under and for the purposes of the Beef Assurance Scheme are set out in paragraphs 2 to 9.
+**1.**[^c-19c866d1db7b95821bc3f27fc6760be3] The conditions of eligibility for a herd (in this Part referred to as “the herd”) to be registered under and for the purposes of the Beef Assurance Scheme are set out in paragraphs 2 to 9.
 
-**2.** The herd shall be a beef herd.
+**2.**[^c-a73d619bfd514ac7a2ff87e5e008ce46] The herd shall be a beef herd.
 
-**3.** Any other beef herd kept on the same holding shall be managed as a separate herd, so that none of the following are common to the herds: calving facilities, housing or grazing, or bulls, if used.
+**3.**[^c-725d8f477a72459cad4e48e30a24ae75] Any other beef herd kept on the same holding shall be managed as a separate herd, so that none of the following are common to the herds: calving facilities, housing or grazing, or bulls, if used.
 
-**4.** A bovine animal shall not have been kept, reared or used for milk production on the same holding as the herd within the seven years prior to the application for registration of the herd.
+**4.**[^c-5c94d44f4890c5d91e0d2a3523d94bdf] A bovine animal shall not have been kept, reared or used for milk production on the same holding as the herd within the seven years prior to the application for registration of the herd.
 
-**5.** Any bovine animals born or reared in a dairy herd shall be removed from the herd before it is registered.
+**5.**[^c-a2afceb9d6d1701c6e04addcf14c5a19] Any bovine animals born or reared in a dairy herd shall be removed from the herd before it is registered.
 
-**6.** There shall have been no confirmed cases of Bovine Spongiform Encephalopathy—
+**6.**[^c-a6e43db1df28d98561cb69d1857c8fe3] There shall have been no confirmed cases of Bovine Spongiform Encephalopathy—
 
 - (a) in the herd;
 - (b) in any bovine animal originating from the herd;
 - (c) in any other herd to which bovine animals in the herd have ever belonged.
 
-**7.** (1) The herd shall have been in existence for four years.
+**7.**[^c-fdfe94930a2cdcf54d5c114a23c7dc25] (1) The herd shall have been in existence for four years.
 
 (2) The applicant shall produce all records necessary to satisfy the Department on this point.
 
-**8.** Over the seven year period prior to the date of the application for registration of the herd, to the best of the applicant’s knowledge, no bovine animal in the herd shall have been fed any feed containing meat and bone meal. In order to satisfy himself on this point the applicant shall make all necessary enquiries of suppliers of feed to the holding.
+**8.**[^c-d8f8b6ee3c41723fb9f582b02698ea0c] Over the seven year period prior to the date of the application for registration of the herd, to the best of the applicant’s knowledge, no bovine animal in the herd shall have been fed any feed containing meat and bone meal. In order to satisfy himself on this point the applicant shall make all necessary enquiries of suppliers of feed to the holding.
 
-**9.** Over the four year period prior to the date of application for registration of the herd, no bovine animal in the herd shall have been fed any compound feed other than—
+**9.**[^c-090edcd4d39e1cdaa861d1b6483f26c0] Over the four year period prior to the date of application for registration of the herd, no bovine animal in the herd shall have been fed any compound feed other than—
 
 - (a) home mixed feed using no meat and bone meal; or
 - (b) proprietary feed from a mill which only produced feed for ruminants.
 
 ### Part II — Conditions of continued membership
 
-**1.** The conditions of eligibility for a herd (in this Part referred to as “the herd”) to be continued to be registered for the purposes of the Beef Assurance Scheme are set out in paragraphs 2 to 6.
+**1.**[^c-7d9b92dd89eeea102175e2d9aeda873d] The conditions of eligibility for a herd (in this Part referred to as “the herd”) to be continued to be registered for the purposes of the Beef Assurance Scheme are set out in paragraphs 2 to 6.
 
-**2.** All births, movements and deaths of bovine animals in the herd shall be notified to the Department in accordance with the conditions specified by the Department in writing and issued to the owner of the herd.
+**2.**[^c-9cc7ae61b6d05ffab94ec117d3c8b0a0] All births, movements and deaths of bovine animals in the herd shall be notified to the Department in accordance with the conditions specified by the Department in writing and issued to the owner of the herd.
 
-**3.** Bovine animals may only be added to a registered herd where—
+**3.**[^c-c5e0209b1ea5c118b238699d5f32c6af] Bovine animals may only be added to a registered herd where—
 
 - (a) the herd from which the additional animal is obtained is also a registered herd; or
 - (b) the animal is a replacement breeding animal from a beef herd which satisfies the requirements of paragraph 6 of Part I.
 
-**4.** The herd shall continue to meet the requirements set out in paragraphs 2 to 6 of Part I.
+**4.**[^c-93b935e3c460a28e268c5e4d8512a8f8] The herd shall continue to meet the requirements set out in paragraphs 2 to 6 of Part I.
 
-**5.** A bovine animal in the herd shall not be fed—
+**5.**[^c-950becae7e6a87f4f1beb57e77c709c9] A bovine animal in the herd shall not be fed—
 
 - (a) any feed containing meat and bone meal; or
 - (b) any compound feed other than—
   - (i) home mixed feed using no meat and bone meal; or
   - (ii) proprietary feed from a mill which only produces feed for ruminants.
 
-**6.** The owner of a registered herd shall pay to the Department such reasonable charge as the Department may from time to time determine to be the annual membership fee for the Beef Assurance Scheme, which charge shall not exceed the appropriate share of the administration costs of the Scheme.
+**6.**[^c-e1b9d0056961d3aa4343be8a7c95604a] The owner of a registered herd shall pay to the Department such reasonable charge as the Department may from time to time determine to be the annual membership fee for the Beef Assurance Scheme, which charge shall not exceed the appropriate share of the administration costs of the Scheme.
 
 ### Part III — Conditions for the issue of a slaughter certificate
 
-**1.** The animal shall be part of a herd which, at the time of issue of the certificate, is registered under the Beef Assurance Scheme and complies with the conditions of eligibility set out in Part I and Part II.
+**1.**[^c-8bd37577b1777cde081f81c1f5926730] The animal shall be part of a herd which, at the time of issue of the certificate, is registered under the Beef Assurance Scheme and complies with the conditions of eligibility set out in Part I and Part II.
 
-**2.** The animal shall have been born in the herd to which it belongs at the time of issue of the certificate, or in another herd which was registered at the time of slaughter.
+**2.**[^c-4b45f7215a5642eef2699c660d68ed13] The animal shall have been born in the herd to which it belongs at the time of issue of the certificate, or in another herd which was registered at the time of slaughter.
 
-**3.** The animal shall never have formed part of a herd which at that time failed to comply with the conditions of eligibility for membership of the Beef Assurance Scheme set out in Part I or Part II.
+**3.**[^c-f2dc8dc03df71185926bcf1bd199423b] The animal shall never have formed part of a herd which at that time failed to comply with the conditions of eligibility for membership of the Beef Assurance Scheme set out in Part I or Part II.
 
-**4.** The animal shall have two ear tags bearing the official number of the animal, one of which must be readable at a distance.
+**4.**[^c-b5ce81c4ab89bcf7e08d8fef2471ebac] The animal shall have two ear tags bearing the official number of the animal, one of which must be readable at a distance.
 
-**5.** The animal shall not be more than 42 months old at the time of issue of the certificate.
+**5.**[^c-b678d8a60ab117891a38b0eefe1ab4aa] The animal shall not be more than 42 months old at the time of issue of the certificate.
 
 ### Part IV — Conditions for the issue of a veterinary certificate
 
-**1.** The carcase shall be that of an animal forming part of a herd which, at the time of slaughter, was registered and complied with the conditions set out in Part I and Part II.
+**1.**[^c-45a62ba05a1179becca546f27f9bfe87] The carcase shall be that of an animal forming part of a herd which, at the time of slaughter, was registered and complied with the conditions set out in Part I and Part II.
 
-**2.** The carcase shall be that of an animal born in the herd to which it belonged at the time of slaughter, or in another herd which was registered at the time of slaughter.
+**2.**[^c-736f06f2053d83325fb7bd8056c5e65b] The carcase shall be that of an animal born in the herd to which it belonged at the time of slaughter, or in another herd which was registered at the time of slaughter.
 
-**3.** The carcase shall be that of an animal which never formed part of a herd which at that time failed to comply with the conditions of eligibility for membership of the Beef Assurance Scheme set out in Part I or Part II.
+**3.**[^c-71096a84f6e745e7984634246bb87bf5] The carcase shall be that of an animal which never formed part of a herd which at that time failed to comply with the conditions of eligibility for membership of the Beef Assurance Scheme set out in Part I or Part II.
 
-**4.** The carcase shall have two ear tags bearing the official number of the animal.
+**4.**[^c-e4c48f0c07e255e5c4915e38aaea801e] The carcase shall have two ear tags bearing the official number of the animal.
 
-**5.** The carcase shall be that of an animal not more than 42 months old at the time of issue of the certificate.
+**5.**[^c-3476ebf7703c1239e07c250464a3e79a] The carcase shall be that of an animal not more than 42 months old at the time of issue of the certificate.
 
-## SCHEDULE 2 — Countries exempted from regulation 3(1)
+## SCHEDULE 2 — Countries exempted from regulation 3(1)[^c-dc478eba81a158fc93d9fa35fea17c6c]
 
 Regulations 3(3)(*c*)
 
@@ -250,8 +254,78 @@ The operating rules of the Beef Assurance Scheme are set out in Part III of the 
 
 [^f00001]: Footnote: [S.I. 1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762) as amended by [S.I. 1996/1633 (N.I. 12)](https://www.legislation.gov.uk/nisi/1996/1633). *See* Article 2(2) for the definitions of “the Department concerned” and “regulations”
 
+[^c-05eaad19112e26a381f61cb69fc0e593]: Commencement: Reg. 1 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-52661292354e8d87b67d676e7f90f52b]: Commencement: Reg. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
 [^f00002]: Footnote: [S.R. & O. (N.I.) 1964 No. 31](https://www.legislation.gov.uk/nisro/1964/31); the relevant amending Orders are [S.R. & O. (N.I.) 1968 No. 236](https://www.legislation.gov.uk/nisro/1968/236), [S.R. & O. (N.I.) 1973 No. 76](https://www.legislation.gov.uk/nisro/1973/76), [S.R. 1986 No. 48](https://www.legislation.gov.uk/nisr/1986/48) and [S.R. 1994 No. 216](https://www.legislation.gov.uk/nisr/1994/216)
+
+[^c-00fff69815d5cc8d9e855bc1443287f0]: Commencement: Reg. 3 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-ba8b6aa11d14aaa7e02bf357fef7af41]: Commencement: Reg. 4 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-8458b0e11ffe4021b73337e32d673ec6]: Commencement: Reg. 5 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-c32439a917047c3ed5135977e199a802]: Commencement: Reg. 6 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
 
 [^f00003]: Footnote: [S.I. 1981/1115 (N.I. 22)](https://www.legislation.gov.uk/nisi/1981/1115) to which there are amendments not relevant to these Regulations
 
+[^c-ad7efb4f9b9a0c794efb1e4508ae8bff]: Commencement: Reg. 7 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-66f2695067a42a641727137ec3b4e512]: Commencement: Reg. 8 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-82c1948edf25aa1422f8873c4f934482]: Commencement: Reg. 9 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
 [^f00004]: Footnote: [1953 c. 21 (N.I.)](https://www.legislation.gov.uk/apni/1953/21)
+
+[^c-19c866d1db7b95821bc3f27fc6760be3]: Commencement: Sch. 1 Pt. I para. 1 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-a73d619bfd514ac7a2ff87e5e008ce46]: Commencement: Sch. 1 Pt. I para. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-725d8f477a72459cad4e48e30a24ae75]: Commencement: Sch. 1 Pt. I para. 3 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-5c94d44f4890c5d91e0d2a3523d94bdf]: Commencement: Sch. 1 Pt. I para. 4 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-a2afceb9d6d1701c6e04addcf14c5a19]: Commencement: Sch. 1 Pt. I para. 5 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-a6e43db1df28d98561cb69d1857c8fe3]: Commencement: Sch. 1 Pt. I para. 6 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-fdfe94930a2cdcf54d5c114a23c7dc25]: Commencement: Sch. 1 para. 7 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-d8f8b6ee3c41723fb9f582b02698ea0c]: Commencement: Sch. 1 para. 8 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-090edcd4d39e1cdaa861d1b6483f26c0]: Commencement: Sch. 1 para. 9 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-7d9b92dd89eeea102175e2d9aeda873d]: Commencement: Sch. 1 Pt. II para. 1 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-9cc7ae61b6d05ffab94ec117d3c8b0a0]: Commencement: Sch. 1 Pt. II para. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-c5e0209b1ea5c118b238699d5f32c6af]: Commencement: Sch. 1 Pt. II para. 3 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-93b935e3c460a28e268c5e4d8512a8f8]: Commencement: Sch. 1 Pt. II para. 4 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-950becae7e6a87f4f1beb57e77c709c9]: Commencement: Sch. 1 Pt. II para. 5 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-e1b9d0056961d3aa4343be8a7c95604a]: Commencement: Sch. 1 Pt. II para. 6 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-8bd37577b1777cde081f81c1f5926730]: Commencement: Sch. 1 Pt. III para. 1 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-4b45f7215a5642eef2699c660d68ed13]: Commencement: Sch. 1 Pt. III para. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-f2dc8dc03df71185926bcf1bd199423b]: Commencement: Sch. 1 Pt. III para. 3 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-b5ce81c4ab89bcf7e08d8fef2471ebac]: Commencement: Sch. 1 Pt. III para. 4 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-b678d8a60ab117891a38b0eefe1ab4aa]: Commencement: Sch. 1 Pt. III para. 5 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-45a62ba05a1179becca546f27f9bfe87]: Commencement: Sch. 1 Pt. IV para. 1 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-736f06f2053d83325fb7bd8056c5e65b]: Commencement: Sch. 1 Pt. IV para. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-71096a84f6e745e7984634246bb87bf5]: Commencement: Sch. 1 Pt. IV para. 3 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-e4c48f0c07e255e5c4915e38aaea801e]: Commencement: Sch. 1 Pt. IV para. 4 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-3476ebf7703c1239e07c250464a3e79a]: Commencement: Sch. 1 Pt. IV para. 5 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)
+
+[^c-dc478eba81a158fc93d9fa35fea17c6c]: Commencement: Sch. 2 in operation at 1.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/404/regulation/1)

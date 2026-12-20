@@ -3,16 +3,16 @@ title: The Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs)
 id: uksi/2007/3297
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-11-21'
-text_date: null
-extent: null
+text_date: '2007-12-19'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/3297
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3297/pdfs/uksiem_20073297_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3297/pdfs/uksi_20073297_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3297/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/3297/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs) (England and Wales) (Amendment) (No. 4) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-12-19. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3297
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 3297
 
@@ -48,7 +52,7 @@ The Secretary of State and the Welsh Ministers are designated[^f00001] for the p
 
 Acting jointly, the Secretary of State and the Welsh Ministers (the Welsh Ministers acting in relation to Wales only), in exercise of the powers conferred on them by that section, make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-a7e38ea0fec4f4497399a8a22e3f9682]
 
 (1) These Regulations may be cited as the Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs) (England and Wales) (Amendment) (No. 4) Regulations 2007.
 
@@ -57,11 +61,11 @@ Acting jointly, the Secretary of State and the Welsh Ministers (the Welsh Minist
 - (a) regulation 4 which comes into force on 19th March 2008; and
 - (b) regulation 5 which comes into force on 6th April 2008.
 
-## 2. Amendments
+## 2. Amendments[^c-15d046bb43c7ef80bb7a2994756ea8ee]
 
 The Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs) (England and Wales) Regulations 2005[^f00003] are amended in accordance with these Regulations.
 
-## 3. Amendments coming into force on 19th December 2007
+## 3. Amendments coming into force on 19th December 2007[^c-6641ff0bc6cdc896357ac9f21edb8849]
 
 (1) In Schedule 1 (pesticide residues), for the entry for Deltamethrin, substitute the entry for Deltamethrin set out in Schedule 1 to these Regulations.
 
@@ -77,7 +81,9 @@ The Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs) (Engla
 - (a) in paragraph 4 (oil seeds), in column 2, beneath “Poppy seed”, insert “Pumpkin seed”; and
 - (b) in paragraph 8 (cereals), in column 2, beneath “Rice”, insert “Spelt”.
 
-## 4. Amendments coming into force on 19th March 2008
+## 4. Amendments coming into force on 19th March 2008[^c-d56bdec4e99e19c6e27de3bd675393e6]
+
+**Not yet in force.**
 
 (1) In Schedule 1 (pesticide residues)—
 
@@ -91,7 +97,9 @@ The Pesticides (Maximum Residue Levels in Crops, Food and Feeding Stuffs) (Engla
 - (c) in the appropriate place in the alphabetical sequence, insert the columns and corresponding entries relating to the pesticides Dithiocarbamates, Propineb, Thiram and Ziram set out in Schedule 2 to these Regulations; and
 - (d) at the end, add as footnote 53, the footnote numbered (53) set out in Schedule 2 to these Regulations.
 
-## 5. Amendments coming into force on 6th April 2008
+## 5. Amendments coming into force on 6th April 2008[^c-c3efeaf7fafee4e6ebebb8bbc6f6e5ca]
+
+**Not yet in force.**
 
 (1) In Schedule 1 (pesticide residues), in the appropriate place in the alphabetical sequence, insert the entries for the pesticides Bifenazate, Pethoxamid, Pyrimethanil and Rimsulfuron set out in Schedule 1 to these Regulations.
 
@@ -111,7 +119,7 @@ Minister for Rural Affairs, one of the Welsh Ministers
 
 12th November 2007
 
-## SCHEDULE 1 — Entries substituted or inserted in Schedule 1
+## SCHEDULE 1 — Entries substituted or inserted in Schedule 1[^c-537397abbf553a798d21e4d095996ecd]
 
 Regulations 3(1), 4(1) and 5(1)
 
@@ -133,7 +141,7 @@ Regulations 3(1), 4(1) and 5(1)
 </tbody>
 </table>
 
-## SCHEDULE 2 — Entries substituted or inserted in Schedule 2
+## SCHEDULE 2 — Entries substituted or inserted in Schedule 2[^c-f4d7c72f9df4f0886cd348925aa4c975]
 
 Regulations 3(2), 4(2), and 5(2)
 
@@ -876,7 +884,21 @@ A Regulatory Impact Assessment (RIA) was prepared for the 2005 Regulations and p
 
 [^f00002]: Footnote: [1972 c. 68](https://www.legislation.gov.uk/ukpga/1972/68).
 
+[^c-a7e38ea0fec4f4497399a8a22e3f9682]: Commencement: Reg. 1 in force at 19.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2)
+
+[^c-15d046bb43c7ef80bb7a2994756ea8ee]: Commencement: Reg. 2 in force at 19.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2)
+
 [^f00003]: Footnote: [S.I. 2005/3286](https://www.legislation.gov.uk/uksi/2005/3286) as amended by [S.I. 2006/985](https://www.legislation.gov.uk/uksi/2006/985), [2006/1742](https://www.legislation.gov.uk/uksi/2006/1742), [2006/2922](https://www.legislation.gov.uk/uksi/2006/2922), [2007/971](https://www.legislation.gov.uk/uksi/2007/971), [2007/2083](https://www.legislation.gov.uk/uksi/2007/2083) and [2007/2998](https://www.legislation.gov.uk/uksi/2007/2998).
+
+[^c-6641ff0bc6cdc896357ac9f21edb8849]: Commencement: Reg. 3 in force at 19.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2)
+
+[^c-d56bdec4e99e19c6e27de3bd675393e6]: Commencement: Reg. 4 in force at 19.3.2008, see [reg. 1(2)(a)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2/a)
+
+[^c-c3efeaf7fafee4e6ebebb8bbc6f6e5ca]: Commencement: Reg. 5 in force at 6.4.2008, see [reg. 1(2)(b)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2/b)
+
+[^c-537397abbf553a798d21e4d095996ecd]: Commencement: Sch. 1 in force at 19.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2)
+
+[^c-f4d7c72f9df4f0886cd348925aa4c975]: Commencement: Sch. 2 in force at 19.12.2007, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2007/3297/regulation/1/2)
 
 [^f01010]: Footnote: (13)
 

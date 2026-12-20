@@ -3,15 +3,15 @@ title: The Carbon Border Adjustment Mechanism (Emissions and Verification) Regul
 id: uksi/2026/995
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-09-08'
-text_date: null
-extent: null
+text_date: '2026-09-08'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/995
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/995/pdfs/uksiem_20260995_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/995/pdfs/uksi_20260995_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/995/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2026/995/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,13 @@ summary: ''
 
 # The Carbon Border Adjustment Mechanism (Emissions and Verification) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-09-08.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 This Statutory Instrument has been made partly in consequence of a defect in [S.I. 2026/802](https://www.legislation.gov.uk/uksi/2026/802) and is being issued free of charge to all known recipients of that Statutory Instrument.
 
@@ -46,15 +52,17 @@ The Treasury make regulations 1 to 5 and 7 in exercise of the powers conferred b
 
 The Commissioners for His Majesty’s Revenue and Customs make regulations 1, 2, 6, 7, 8 and 9 to 17 in exercise of the powers conferred by sections 154(4) and 157(1) and (2) of, and paragraphs 7(3), 10, 13 and 14 of Schedule 17 to, the Finance Act 2026[^f00002].
 
+**Not yet in force.**
+
 ## Part 1 — Preliminary matters
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-514744ff32481bf86a2b7d7bcfb88aa9]
 
 (1) These Regulations may be cited as the Carbon Border Adjustment Mechanism (Emissions and Verification) Regulations 2026.
 
 (2) These Regulations come into force on 1st January 2027.
 
-### 2. Interpretation
+### 2. Interpretation[^c-fd0620dd2a638ea099a2c18666bb4cda]
 
 In these Regulations—
 
@@ -89,15 +97,15 @@ In these Regulations—
 
 ## Part 2 — Calculating embodied emissions
 
-### 3. Emissions attributable to the production of a CBAM good
+### 3. Emissions attributable to the production of a CBAM good[^c-a8431856df0587e38f19aba25c265163]
 
 For the purposes of section 148 of FA 2026, emissions that are attributable to the production of a CBAM good means an amount, in tonnes of carbon dioxide equivalent, which must be determined in accordance with this Part.
 
-### 4. Default values
+### 4. Default values[^c-dd0b0febd7d50d8612f49268a78e46d8]
 
 Where a default value is being used to determine emissions for the CBAM good, the emissions are the weight of the good multiplied by the default value.
 
-### 5. Actual emissions
+### 5. Actual emissions[^c-232f0b8f6ec21fd3cb95a30b81ead08c]
 
 (1) Where no default value is being used for the CBAM good (“imported CBAM good”), the emissions must be calculated in accordance with the following steps—
 
@@ -166,18 +174,18 @@ Where a default value is being used to determine emissions for the CBAM good, th
 
 (8) In this regulation, “**multifunctional goods**” means CBAM goods which meet the conditions set out in a notice published by the Treasury.
 
-### 6. Attribution
+### 6. Attribution[^c-bd3be0b692ce94dbe27b87914a6c569b]
 
 The Commissioners may publish a notice specifying how to attribute emissions produced by an installation in a monitoring period to the production of a type of CBAM good.
 
-### 7. Precursor emissions
+### 7. Precursor emissions[^c-e571a78a5a1db397d568b5ae51bb4a94]
 
 In regulation 5, “**precursor emissions**” means—
 
 - (a) where actual emissions are being used for a precursor good, an amount of emissions for a precursor good used in the production of a CBAM good to which regulation 5 applies determined in accordance with a notice published by the Commissioners and expressed in tonnes of carbon dioxide equivalent, or
 - (b) where a default value is being used for a precursor good, an amount determined by multiplying the default value for a precursor good by the weight of the precursor good used by the installation that produced the imported CBAM good to produce that type of CBAM good in the monitoring period for the imported CBAM good.
 
-### 8. Emissions conversion table
+### 8. Emissions conversion table[^c-35e3c1538210071c6048d7cfc12a52fe]
 
 For the purposes of section 154(3) of FA 2026, one tonne of an emission in the first column of the table is equivalent to the number of tonnes of carbon dioxide equivalent in the second column of the table—
 
@@ -190,7 +198,7 @@ For the purposes of section 154(3) of FA 2026, one tonne of an emission in the f
 
 ## Part 3 — Monitoring and verification of emissions data
 
-### 9. Period for monitoring relevant emissions
+### 9. Period for monitoring relevant emissions[^c-708a8ae45bc228d5ff3289fce511ced2]
 
 (1) Relevant emissions must be monitored over a period of a calendar year (a “monitoring period”).
 
@@ -211,7 +219,7 @@ For the purposes of section 154(3) of FA 2026, one tonne of an emission in the f
 
 (5) The Commissioners may publish a notice specifying further provision about monitoring periods, including further provision about the application of paragraph (4) to different classes of precursor goods.
 
-### 10. Verified emissions data
+### 10. Verified emissions data[^c-d82e6c6e3c80b2ebc9a968489704825f]
 
 Verified emissions data means data about relevant emissions—
 
@@ -219,7 +227,7 @@ Verified emissions data means data about relevant emissions—
 - (b) which meet the requirements imposed under regulation 11, and
 - (c) for which a verifier has given a verification opinion statement that the data are sufficiently accurate to be used as verified emissions data.
 
-### 11. Methodology for measuring relevant emissions
+### 11. Methodology for measuring relevant emissions[^c-0c097504cde813a10190a05e1c08d0ed]
 
 (1) The Commissioners may publish a notice specifying requirements—
 
@@ -239,7 +247,7 @@ Verified emissions data means data about relevant emissions—
 - (i) make provision about information that operators must provide to a verifier;
 - (j) make provision about how the operator determines the amount of CBAM goods produced during a monitoring period.
 
-### 12. Requirements to be a verifier
+### 12. Requirements to be a verifier[^c-3bd491b74730f6e3dc0a0067cdaa3f50]
 
 (1) All verified emissions data for a CBAM good must be verified by a person (“a verifier”) who—
 
@@ -267,7 +275,7 @@ Verified emissions data means data about relevant emissions—
 - (h) requirements about information which must be provided to an accreditation body;
 - (i) further standards that a verifier must meet to be independent in accordance with paragraph (1)(a).
 
-### 13. Verification of data
+### 13. Verification of data[^c-6f3305277f18ee5e4a9627cfd8e29379]
 
 (1) Verified emissions data must be verified by a verifier in accordance with requirements specified in a notice published by the Commissioners.
 
@@ -278,7 +286,7 @@ Verified emissions data means data about relevant emissions—
 - (c) set out requirements on the activities verifiers must undertake to ensure that data provided by operators meets the requirements imposed by or under regulations 9 and 11;
 - (d) make provision about the steps a verifier must take if the verifier identifies discrepancies in the data provided by an operator of an installation.
 
-### 14. Verification report
+### 14. Verification report[^c-0478c1d335fabd6fe8b66373b7c59327]
 
 (1) A verifier must provide a report (“a verification report”) to the operator of an installation in respect of each monitoring period that the verifier verifies.
 
@@ -298,7 +306,7 @@ Verified emissions data means data about relevant emissions—
 - (c) how the verifier may conclude that emissions data are sufficiently accurate to be used as verified emissions data;
 - (d) the form and manner in which the report must be given to the operator of an installation.
 
-### 15. Accreditation bodies
+### 15. Accreditation bodies[^c-d5ce02df14ab18264f0851e20c896196]
 
 (1) A person (“an accreditation body”) must—
 
@@ -318,7 +326,7 @@ Verified emissions data means data about relevant emissions—
 
 ## Part 4 — Record keeping
 
-### 16. Record keeping requirements
+### 16. Record keeping requirements[^c-2db92f1a5b8edb066667f6bc868eb497]
 
 (1) A registered person or registrable person[^f00010] who makes a return to HMRC for a CBAM good must keep the verification report or good-specific verification summary for the emissions intensity submitted on the return.
 
@@ -330,7 +338,7 @@ Verified emissions data means data about relevant emissions—
 
 ## Part 5 — Amendments
 
-### 17. Amendment of the Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026
+### 17. Amendment of the Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026[^c-c447ccf61a185e5905592f327bd67f47]
 
 (1) The Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026[^f00011] are amended as follows.
 
@@ -376,6 +384,8 @@ Two of the Commissioners for His Majesty’s Revenue and Customs
 
 7th September 2026
 
+**Not yet in force.**
+
 Explanatory Note
 
 (This note is not part of the Regulations)
@@ -404,6 +414,10 @@ A Tax Information and Impact Note covering this instrument was published on 26th
 
 [^f00002]: Footnote: Section 155(1) of FA 2026 provides that references to “**the Commissioners**” are references to the Commissioners for His Majesty’s Revenue and Customs.
 
+[^c-514744ff32481bf86a2b7d7bcfb88aa9]: Commencement: Reg. 1 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-fd0620dd2a638ea099a2c18666bb4cda]: Commencement: Reg. 2 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
 [^f00003]: Footnote: “**CBAM good**” has the meaning given by section 143 of FA 2026
 
 [^f00004]: Footnote: “**FA 2026**” has the meaning given by section 278 of FA 2026.
@@ -416,9 +430,39 @@ A Tax Information and Impact Note covering this instrument was published on 26th
 
 [^f00008]: Footnote: A CBAM good is imported into the United Kingdom for the purposes of CBAM if it meets the description in section 144 of FA 2026.
 
+[^c-a8431856df0587e38f19aba25c265163]: Commencement: Reg. 3 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-dd0b0febd7d50d8612f49268a78e46d8]: Commencement: Reg. 4 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-232f0b8f6ec21fd3cb95a30b81ead08c]: Commencement: Reg. 5 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-bd3be0b692ce94dbe27b87914a6c569b]: Commencement: Reg. 6 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-e571a78a5a1db397d568b5ae51bb4a94]: Commencement: Reg. 7 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-35e3c1538210071c6048d7cfc12a52fe]: Commencement: Reg. 8 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-708a8ae45bc228d5ff3289fce511ced2]: Commencement: Reg. 9 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-d82e6c6e3c80b2ebc9a968489704825f]: Commencement: Reg. 10 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-0c097504cde813a10190a05e1c08d0ed]: Commencement: Reg. 11 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-3bd491b74730f6e3dc0a0067cdaa3f50]: Commencement: Reg. 12 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
 [^f00009]: Footnote: “**Importer**” has the meaning given by section 146 of FA 2026.
 
+[^c-6f3305277f18ee5e4a9627cfd8e29379]: Commencement: Reg. 13 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-0478c1d335fabd6fe8b66373b7c59327]: Commencement: Reg. 14 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-d5ce02df14ab18264f0851e20c896196]: Commencement: Reg. 15 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
+[^c-2db92f1a5b8edb066667f6bc868eb497]: Commencement: Reg. 16 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
+
 [^f00010]: Footnote: “Registered person” and “registrable person” have the meaning given by paragraph 2(10) of Schedule 17 to FA 2026.
+
+[^c-c447ccf61a185e5905592f327bd67f47]: Commencement: Reg. 17 in force at 1.1.2027, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/995/regulation/1/2)
 
 [^f00011]: Footnote: [S.I. 2026/802](https://www.legislation.gov.uk/uksi/2026/802).
 

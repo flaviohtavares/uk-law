@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2008-07-22'
-text_date: '2026-05-01'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2008/17
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Housing and Regeneration Act 2008
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-05-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2008/17
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2008/17
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

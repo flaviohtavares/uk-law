@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-186 in force.
+187 in force.
 
 **2026**
 
@@ -36,6 +36,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Heat Networks (Market Framework) (Great Britain) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/7-the-heat-networks-market-framework-great-britain-amendment-regulations-2026.md) *(as originally made)*
 - [The Oil and Gas Authority (Levy and Fees) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/181-the-oil-and-gas-authority-levy-and-fees-regulations-2026.md) *(as originally made)*
 - [The Renewable Heat Incentive Scheme (Closure) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/155-the-renewable-heat-incentive-scheme-closure-regulations-northern-ireland-2026.md)
+- [The Utilities Act 2000 (Amendment of Section 105) (No. 2) Order 2026](../uk-parliament/regulations/2026/1000-1499/1359-the-utilities-act-2000-amendment-of-section-105-no-2-order-2026.md) *(as originally made)*
 - [The Utilities Act 2000 (Amendment of Section 105) Order 2026](../uk-parliament/regulations/2026/0000-0499/149-the-utilities-act-2000-amendment-of-section-105-order-2026.md) *(as originally made)*
 
 **2025**

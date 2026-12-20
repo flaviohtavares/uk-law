@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2016-11-29'
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2016/25
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Investigatory Powers Act 2016
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-09-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2016/25
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2016/25
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

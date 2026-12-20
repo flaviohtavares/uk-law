@@ -3,13 +3,13 @@ title: The Specified Bovine Material (Treatment and Disposal) (No. 3) Regulation
 id: nisr/1996/390
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-26'
-text_date: null
-extent: null
+text_date: '1996-08-26'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/390
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/390/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/390/data.pdf
 pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # The Specified Bovine Material (Treatment and Disposal) (No. 3) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 1996-08-26. See https://www.legislation.gov.uk/changes/affected/nisr/1996/390
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 390
 
@@ -43,11 +47,11 @@ to make the following regulations;
 
 Now therefore the said Department concerned, in exercise of the powers conferred by Articles 15(1) and (3), 16(1), 18(1), 25, 26(3) and 47(2) of the Food Safety (Northern Ireland) Order 1991[^f00001] and of every other power enabling it in that behalf, and after consultation, in accordance with Article 47(3) of that Order, with such organisations that appear to it to be representative of interests substantially affected by the Regulations, hereby makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-960056a9232cbd5ee39fb8966582950f]
 
 These Regulations, which relate to material which may contain the agent causing bovine spongiform encephalopathy and which implement paragraph 3(*a*) of Article 3 of Commission Decision [94/474/EC](https://www.legislation.gov.uk/european/decision/1994/0474) (concerning certain protection measures relating to bovine spongiform encephalopathy and repealing Decision [89/469/EEC](https://www.legislation.gov.uk/european/decision/1989/0469) and [90/200/EEC](https://www.legislation.gov.uk/european/decision/1990/0200)[^f00002] may be cited as the Specified Bovine Material (Treatment and Disposal) (No. 3) Regulations (Northern Ireland) 1996 and shall come into operation on 26th August 1996.
 
-## 2. Interpretation
+## 2. Interpretation[^c-8ab8ed292a2772697cdb584cc8854d9a]
 
 (1) In these Regulations—
 
@@ -80,13 +84,13 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (4) For the purposes of these Regulations, material shall be treated as a feeding stuff whether it is used or intended for use as a feeding stuff by itself or as an ingredient or additive in something which is so used or intended for such use.
 
-## 3. Approvals
+## 3. Approvals[^c-49c574503ffadab22366fa11a8922051]
 
 (1) The Department may, on application, approve any premises for the purposes of these Regulations if it is satisfied that such premises are properly equipped to carry out the functions to which the approval relates and comply with the requirements of these Regulations.
 
 (2) Any approval granted under these Regulations shall be in writing and may be made subject to conditions and be amended, suspended or revoked at any time by notice in writing served on the person to whom the approval was granted if the Department is satisfied that the conditions of these Regulations, or any additional conditions in the approval are not being complied with.
 
-## 4. Specified bovine material for human consumption
+## 4. Specified bovine material for human consumption[^c-b6d562844bea5028f8389f310ba85b79]
 
 (1) A person shall not sell any specified bovine material, or any food containing specified bovine material, for human consumption.
 
@@ -96,7 +100,7 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (4) For the purposes of this regulation “specified bovine material” includes anything derived from it.
 
-## 5. Prohibitions applying to the vertebral column
+## 5. Prohibitions applying to the vertebral column[^c-3cb06ed42aa04eff802102d0c36ab651]
 
 (1) A person shall not use the vertebral column of a bovine animal in the recovery of meat by mechanical means.
 
@@ -104,7 +108,7 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (3) A person shall not use the vertebral column of a bovine animal from which meat has been cut, to produce food other than fat or gelatin for sale for human consumption.
 
-## 6. Registration of premises on which meat is recovered by mechanical means from bovine animals
+## 6. Registration of premises on which meat is recovered by mechanical means from bovine animals[^c-65b1b043bc170df81bc6e74b2178d734]
 
 (1) A person shall not on any premises recover meat by mechanical means from the carcase of a bovine animal unless his name and the address of those premises are registered with the Department.
 
@@ -121,7 +125,7 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (5) A person whose name is registered in respect of any premises shall notify the Department in writing of any change in the particulars previously notified to it under paragraph (4) within 14 days of any such change.
 
-## 7. Initial treatment of bovine carcases in a slaughterhouse
+## 7. Initial treatment of bovine carcases in a slaughterhouse[^c-066dd25e8376e5a1154a2389212d24b9]
 
 (1) When a bovine animal is slaughtered in a slaughterhouse, or slaughtered elsewhere than in a slaughterhouse but brought immediately to a slaughterhouse to be dressed for human consumption, the occupier of the slaughterhouse (in this regulation referred to as “the occupier”) shall ensure that all specified bovine material is removed from the rest of the carcase.
 
@@ -139,7 +143,7 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (8) In the case of a scheme animal, the occupier shall ensure that, once the specified bovine material has been removed, the remainder of the carcase (excluding the hide) is stained immediately with a 0.5% weight/volume solution of the colouring agent Tartrazine E102, Colour Index No. 19140, in such a way that the colouring is clearly visible over the whole surface.
 
-## 8. Initial treatment of specified bovine material elsewhere than at a slaughterhouse
+## 8. Initial treatment of specified bovine material elsewhere than at a slaughterhouse[^c-a5ef5edd658f0b5d41f4b059d5d334ba]
 
 (1) Subject to the provisions of this regulation, when specified bovine material is removed from the carcase of a bovine animal elsewhere than in a slaughterhouse, the occupier of the premises at which the specified bovine material is removed (in this regulation referred to as “the occupier”) shall ensure that it is stained immediately, and in any event before it is frozen.
 
@@ -151,7 +155,7 @@ These Regulations, which relate to material which may contain the agent causing 
 
 (5) The provisions of this regulation shall not apply in the case of a post-mortem examination carried out by a veterinary surgeon or a veterinary practitioner provided that he makes arrangements for the disposal of the whole carcase by burial.
 
-## 9. Exceptions from the requirement to stain specified bovine material
+## 9. Exceptions from the requirement to stain specified bovine material[^c-e818d35d2f6b79a647af261e387281f4]
 
 (1) The requirements in regulations 6 and 7 to stain the specified bovine material shall not apply—
 
@@ -178,7 +182,7 @@ and shall keep such records for two years from the date of arrival.
 
 (5) When any specified bovine material is no longer needed, the person to whom it was consigned in accordance with this regulation shall ensure that any residual specified bovine material is buried or effectively destroyed and shall keep a record for two years of the place and method of burial or destruction.
 
-## 10. Prohibition on the removal of the brain and eyes of a bovine animal
+## 10. Prohibition on the removal of the brain and eyes of a bovine animal[^c-2b79cb20f762e21258fcd748614d95f5]
 
 (1) A person shall not in any premises remove the brain or eyes from the head of a bovine animal except—
 
@@ -187,7 +191,7 @@ and shall keep such records for two years from the date of arrival.
 
 (2) The prohibition in paragraph (1) shall not apply to the removal under Article 29 of the Order of the eyeballs of bovine animals at the place of slaughter by a veterinary inspector or other authorised officer of the Department for the purposes of analysis under Article 31(1) of the Order.
 
-## 11. Prohibition on the removal of the spinal cord of a bovine animal
+## 11. Prohibition on the removal of the spinal cord of a bovine animal[^c-de91e6d0f712ff9880f039495a6388d2]
 
 (1) A person shall not remove the spinal cord from the vertebral column of a bovine animal aged six months or over except in a slaughterhouse or for the purposes of veterinary or scientific examination.
 
@@ -195,7 +199,7 @@ and shall keep such records for two years from the date of arrival.
 
 (3) If the spinal cord is removed from a bovine animal at any premises other than a slaughterhouse for the purposes of veterinary or scientific examination, after such examination both the spinal cord and vertebral column shall be disposed of as specified bovine material in accordance with the provisions of these Regulations.
 
-## 12. Approved incinerators
+## 12. Approved incinerators[^c-c99b27744bf0bf4d5af2430528eb4930]
 
 (1) Any person delivering specified bovine material to an approved incinerator shall state in writing to the operator of the incinerator the place from which that specified bovine material was collected for delivery to that incinerator.
 
@@ -220,7 +224,7 @@ and shall keep such records for two years from the date of arrival.
 
 (5) A person shall not remove specified bovine material from an approved incinerator unless it has been completely incinerated.
 
-## 13. Disposal of processed specified bovine material
+## 13. Disposal of processed specified bovine material[^c-8d50aea6fb0d6430a5a12b5e68d17678]
 
 (1) After the specified bovine material has been processed and separated into protein and tallow in a rendering plant licensed under Article 6(1) of the SBM Order the operator of the rendering plant shall ensure that—
 
@@ -237,7 +241,7 @@ and shall keep such records for two years from the date of arrival.
 
 (3) The operator of a rendering plant licensed under Article 6 of the SBM Order shall keep a record for two years of the weight of protein consigned and a separate record of the weight of tallow consigned, and in each case the date of such consignment and the place of destination.
 
-## 14. Approved premises not connected with food and feeding stuffs
+## 14. Approved premises not connected with food and feeding stuffs[^c-9d4cf65bc78f4ede92be3f4b46475b7e]
 
 (1) This regulation shall apply to premises approved by the Department as being suitable to process specified bovine material for use in a manufacturing process, provided that such manufacture is not in any way connected with food or feeding stuffs and does not pose a risk to human or animal health.
 
@@ -253,27 +257,27 @@ and shall keep such records for two years from the date of arrival.
 
 and shall keep such records for two years from the date of arrival.
 
-## 15. Powers to give directions
+## 15. Powers to give directions[^c-5e3196a1ede067b244425d4052bd7209]
 
 (1) If the Department is satisfied that specified bovine material cannot be disposed of in accordance with these Regulations, whether for reason of mechanical breakdown of equipment or otherwise, it may give written directions to the owner or person in control of the specified bovine material for its disposal in a safe manner.
 
 (2) In the event of any person not complying with those directions, the Department may make arrangements for the disposal of the specified bovine material at the expense of the owner.
 
-## 16. Storage
+## 16. Storage[^c-fe5b77b3d345e3df886f338171e0db57]
 
 (1) Subject to paragraph (2), a person shall not store specified bovine material in the same room as food or feeding stuff.
 
 (2) The requirement in paragraph (1) shall not apply where an authorised officer or an officer of the Department has approved the storage of specified bovine material in the same room as food or feeding stuff on being satisfied that the arrangements for storage will ensure the adequate separation of the specified bovine material from the food or feeding stuff.
 
-## 17. Offences
+## 17. Offences[^c-66c4bf2710479730423d2a755b14b98d]
 
 A person who contravenes these Regulations or any direction given under these Regulations, shall be guilty of an offence and shall be liable on summary conviction to a fine not exceeding level 5 on the Standard Scale.
 
-## 18. Enforcement
+## 18. Enforcement[^c-15aad2c2b3d7319f58f0194b6e7f5c31]
 
 These Regulations shall be enforced and executed by the Department.
 
-## 19. Application of the Order
+## 19. Application of the Order[^c-0ffba86774d45e7920df061c27705a27]
 
 (1) The provisions of the Order set out in paragraph (2) shall apply for the purposes of these Regulations as they apply for the purposes of the Order and, accordingly, any reference in the provisions set out in paragraph (2) to the Order shall be construed as including a reference to these Regulations.
 
@@ -285,7 +289,7 @@ These Regulations shall be enforced and executed by the Department.
 - (d) Article 34 (obstruction, etc., of officers);
 - (e) Article 35 (time limit for prosecutions).
 
-## 20. Savings
+## 20. Savings[^c-8e346ca0a843afa1ff88caa2bc1fbd85]
 
 (1) Any approval granted under any provision of the Specified Bovine Material (Treatment and Disposal) (No. 2) Regulations (Northern Ireland) 1996[^f00008] (“the 1996 (No. 2) Regulations”) shall continue to operate as if granted under the equivalent provision of these Regulations.
 
@@ -297,7 +301,7 @@ P. T. Toal
 
 Assistant Secretary
 
-## SCHEDULE — Application of the Regulations to Scheme Animals
+## SCHEDULE — Application of the Regulations to Scheme Animals[^c-38ddd18c65faac8892a787c5f28c9061]
 
 Regulation 2(3)
 
@@ -324,7 +328,11 @@ These Regulations re-enact the Specified Bovine Material (Treatment and Disposal
 
 [^f00001]: Footnote: [S.I. 1991 No. 762 (N.I. 77)](https://www.legislation.gov.uk/nisi/1991/762) as amended by [S.I. 1996 No. 1933 (N.I. 12)](https://www.legislation.gov.uk/nisi/1996/1933)
 
+[^c-960056a9232cbd5ee39fb8966582950f]: Commencement: Reg. 1 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
 [^f00002]: Footnote: O.J. No. L194, 29.7.94, p. 96
+
+[^c-8ab8ed292a2772697cdb584cc8854d9a]: Commencement: Reg. 2 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
 
 [^f00003]: Footnote: [1979 c. 40](https://www.legislation.gov.uk/ukpga/1979/40), the definition of “feeding stuff” in section 66 was substituted by regulation 20(1) of the Feeding Stuffs Regulations (Northern Ireland) 1995 ([S.R. 1995 No. 451](https://www.legislation.gov.uk/nisr/1995/451)); regulation 3 of those Regulations prescribes descriptions of animals for the purpose of the definition
 
@@ -334,6 +342,44 @@ These Regulations re-enact the Specified Bovine Material (Treatment and Disposal
 
 [^f00006]: Footnote: Colour Index is published by the Society of Dyers and Colourists at Perkin House, 82 Grattan Road, Bradford, West Yorkshire BD1 2JB
 
+[^c-49c574503ffadab22366fa11a8922051]: Commencement: Reg. 3 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-b6d562844bea5028f8389f310ba85b79]: Commencement: Reg. 4 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-3cb06ed42aa04eff802102d0c36ab651]: Commencement: Reg. 5 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-65b1b043bc170df81bc6e74b2178d734]: Commencement: Reg. 6 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-066dd25e8376e5a1154a2389212d24b9]: Commencement: Reg. 7 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-a5ef5edd658f0b5d41f4b059d5d334ba]: Commencement: Reg. 8 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-e818d35d2f6b79a647af261e387281f4]: Commencement: Reg. 9 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-2b79cb20f762e21258fcd748614d95f5]: Commencement: Reg. 10 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-de91e6d0f712ff9880f039495a6388d2]: Commencement: Reg. 11 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-c99b27744bf0bf4d5af2430528eb4930]: Commencement: Reg. 12 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-8d50aea6fb0d6430a5a12b5e68d17678]: Commencement: Reg. 13 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
 [^f00007]: Footnote: [S.I. 1978/1049 (N.I. 19)](https://www.legislation.gov.uk/nisi/1978/1049)
 
+[^c-9d4cf65bc78f4ede92be3f4b46475b7e]: Commencement: Reg. 14 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-5e3196a1ede067b244425d4052bd7209]: Commencement: Reg. 15 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-fe5b77b3d345e3df886f338171e0db57]: Commencement: Reg. 16 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-66c4bf2710479730423d2a755b14b98d]: Commencement: Reg. 17 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-15aad2c2b3d7319f58f0194b6e7f5c31]: Commencement: Reg. 18 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-0ffba86774d45e7920df061c27705a27]: Commencement: Reg. 19 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
+[^c-8e346ca0a843afa1ff88caa2bc1fbd85]: Commencement: Reg. 20 in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)
+
 [^f00008]: Footnote: [S.R. 1996 No. 134](https://www.legislation.gov.uk/nisr/1996/134)
+
+[^c-38ddd18c65faac8892a787c5f28c9061]: Commencement: Sch. in operation at 26.8.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/390/regulation/1)

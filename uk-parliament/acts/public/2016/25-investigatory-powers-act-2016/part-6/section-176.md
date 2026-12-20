@@ -3,7 +3,7 @@ title: Investigatory Powers Act 2016, section 176
 act: Investigatory Powers Act 2016
 section: '176'
 status: revised-with-pending-changes
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2016/25/section/176
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Investigatory Powers Act 2016, section 176
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-09-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2016/25
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2016/25
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

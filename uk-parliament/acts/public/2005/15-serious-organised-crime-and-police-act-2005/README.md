@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2005-04-07'
-text_date: '2026-10-15'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2005/15
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Serious Organised Crime and Police Act 2005
 
-> **Warning: changes not yet applied to this text (8).** Text as at 2026-10-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/15
+> **Warning: changes not yet applied to this text (8).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2005/15
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

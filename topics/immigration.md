@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **IMMIGRATION**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Immigration and Asylum Act 1999](../uk-parliament/acts/public/1999/33-immigration-and-asylum-act-1999/README.md) *(changes pending)* — 145 regulations on this topic made under it
+- [Immigration and Asylum Act 1999](../uk-parliament/acts/public/1999/33-immigration-and-asylum-act-1999/README.md) *(changes pending)* — 147 regulations on this topic made under it
 - [Immigration Act 1971](../uk-parliament/acts/public/1971/77-immigration-act-1971/README.md) *(changes pending)* — 119 regulations on this topic made under it
 - [Nationality, Immigration and Asylum Act 2002](../uk-parliament/acts/public/2002/41-nationality-immigration-and-asylum-act-2002/README.md) *(changes pending)* — 92 regulations on this topic made under it
 - [Immigration Act 2014](../uk-parliament/acts/public/2014/22-immigration-act-2014/README.md) *(changes pending)* — 91 regulations on this topic made under it
 - [Immigration, Asylum and Nationality Act 2006](../uk-parliament/acts/public/2006/13-immigration-asylum-and-nationality-act-2006.md) *(changes pending)* — 50 regulations on this topic made under it
-- [Immigration Act 2016](../uk-parliament/acts/public/2016/19-immigration-act-2016/README.md) *(changes pending)* — 33 regulations on this topic made under it
+- [Immigration Act 2016](../uk-parliament/acts/public/2016/19-immigration-act-2016/README.md) *(changes pending)* — 34 regulations on this topic made under it
 - [UK Borders Act 2007](../uk-parliament/acts/public/2007/30-uk-borders-act-2007.md) *(changes pending)* — 30 regulations on this topic made under it
 - [Immigration Act 1988](../uk-parliament/acts/public/1988/14-immigration-act-1988.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Asylum and Immigration Act 1996](../uk-parliament/acts/public/1996/49-asylum-and-immigration-act-1996.md) *(changes pending)* — 12 regulations on this topic made under it
@@ -27,16 +27,18 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-601 in force.
+604 in force.
 
 **2026**
 
 - [The Asylum Seekers (Reception Conditions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/500-the-asylum-seekers-reception-conditions-amendment-regulations-2026.md) *(as originally made)*
 - [The Asylum Support (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/209-the-asylum-support-amendment-regulations-2026.md) *(as originally made)*
+- [The Detention Centre (Amendment) Rules 2026](../uk-parliament/regulations/2026/1000-1499/1356-the-detention-centre-amendment-rules-2026.md) *(as originally made)*
 - [The Immigration (Certificate of Entitlement to Right of Abode in the United Kingdom) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/95-the-immigration-certificate-of-entitlement-to-right-of-abode-in-the-united-kingd.md) *(as originally made)*
 - [The Immigration (Collection, Use and Retention of Biometric Information and Related Amendments) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/990-the-immigration-collection-use-and-retention-of-biometric-information-and-relate.md) *(as originally made)*
 - [The Immigration (Control of Entry through Republic of Ireland) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1344-the-immigration-control-of-entry-through-republic-of-ireland-amendment-order-202.md) *(as originally made)*
 - [The Immigration (Electronic Travel Authorisations and the Islands) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/87-the-immigration-electronic-travel-authorisations-and-the-islands-regulations-202.md) *(as originally made)*
+- [The Immigration (Guidance on Detention of Vulnerable Persons) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1355-the-immigration-guidance-on-detention-of-vulnerable-persons-regulations-2026.md) *(as originally made)*
 - [The Immigration (Isle of Man) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/98-the-immigration-isle-of-man-amendment-order-2026.md) *(as originally made)*
 - [The Immigration (Leave to Enter and Remain) (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/677-the-immigration-leave-to-enter-and-remain-amendment-order-2026.md) *(as originally made)*
 - [The Immigration (Passenger Transit Visa) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/208-the-immigration-passenger-transit-visa-amendment-order-2026.md) *(as originally made)*
@@ -47,6 +49,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Police and Criminal Evidence (Northern Ireland) Order 1989 (Application to Immigration Officers and Designated Customs Officials in Northern Ireland) and Consequential Amendments Regulations 2026](../uk-parliament/regulations/2026/0000-0499/117-the-police-and-criminal-evidence-northern-ireland-order-1989-application-to-immi.md)
 - [The Sentencing Act 2026 (Commencement No. 2 and Transitional Provision) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/217-the-sentencing-act-2026-commencement-no-2-and-transitional-provision-regulations.md) *(as originally made)*
 - [The Sham Marriage and Civil Partnership (Referral of Proposed Marriages and Civil Partnerships) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/85-the-sham-marriage-and-civil-partnership-referral-of-proposed-marriages-and-civil.md) *(as originally made)*
+- [The Short-term Holding Facility (Amendment) Rules 2026](../uk-parliament/regulations/2026/1000-1499/1357-the-short-term-holding-facility-amendment-rules-2026.md) *(as originally made)*
 
 **2025**
 

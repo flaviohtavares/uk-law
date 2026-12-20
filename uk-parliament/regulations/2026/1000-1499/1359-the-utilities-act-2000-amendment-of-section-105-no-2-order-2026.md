@@ -1,0 +1,81 @@
+---
+title: The Utilities Act 2000 (Amendment of Section 105) (No. 2) Order 2026
+id: uksi/2026/1359
+type: UnitedKingdomStatutoryInstrument
+category: secondary
+status: as-enacted
+made_date: '2026-12-16'
+text_date: null
+extent: null
+source_url: https://www.legislation.gov.uk/uksi/2026/1359
+pdf_urls:
+- http://www.legislation.gov.uk/uksi/2026/1359/pdfs/uksiem_20261359_en_001.pdf
+- http://www.legislation.gov.uk/uksi/2026/1359/pdfs/uksi_20261359_en.pdf
+- http://www.legislation.gov.uk/uksi/2026/1359/made/data.pdf
+pending_changes: 0
+repealed_on: null
+attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
+summary: ''
+---
+
+# The Utilities Act 2000 (Amendment of Section 105) (No. 2) Order 2026
+
+> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+
+2026 No. 1359
+
+ENERGY
+
+The Utilities Act 2000 (Amendment of Section 105) (No. 2) Order 2026
+
+Made
+
+at 11.00 a.m. on 16th December 2026
+
+Laid before Parliament
+
+at 2.00 p.m. on 16th December 2026
+
+Coming into force
+
+6th January 2027
+
+The Secretary of State makes this Order in exercise of the powers conferred by [section 105](https://www.legislation.gov.uk/ukpga/2000/27/section/105)[(7)](https://www.legislation.gov.uk/ukpga/2000/27/section/105) of the [Utilities Act 2000](https://www.legislation.gov.uk/ukpga/2000/27/contents)[^f00001].
+
+## 1. Citation, commencement and extent
+
+(1) This Order may be cited as the Utilities Act 2000 (Amendment of Section 105) (No. 2) Order 2026 and comes into force on 6th January 2027.
+
+(2) This Order extends to England and Wales and Scotland.
+
+## 2. Amendment of the [Utilities Act 2000](https://www.legislation.gov.uk/ukpga/2000/27/contents)
+
+In [section 105](https://www.legislation.gov.uk/ukpga/2000/27/section/105)[(3)](https://www.legislation.gov.uk/ukpga/2000/27/section/105) of the [Utilities Act 2000](https://www.legislation.gov.uk/ukpga/2000/27/contents) (disapplication of restriction on disclosure of information)[^f00002], after [paragraph (b)](https://www.legislation.gov.uk/ukpga/2000/27/section/105), insert—
+
+> - (bza) it is made for the purpose of facilitating the performance of any functions of any person under regulations under section 38A(1) of the 1989 Act[^f00003];
+
+.
+
+Michael Shanks
+
+Minister of State
+
+Department for Energy Security and Net Zero
+
+at 11.00 a.m. on 16th December 2026
+
+Explanatory Note
+
+(This note is not part of the Order)
+
+This Order inserts a new sub-paragraph into section 105(3) of the Utilities Act [2000 (c. 27)](https://www.legislation.gov.uk/ukpga/2000/27) (“**the Act**”). The effect of this insertion is to create an exemption to the prohibition on the disclosure of information in section 105(1) of the Act where the disclosure is for the purpose of facilitating the performance of the functions of any person under regulations under section 38A(1) of the Electricity Act [1989 (c. 29)](https://www.legislation.gov.uk/ukpga/1989/29). Those functions relate to schemes under which electricity suppliers provide financial benefits to persons with a connection to qualifying premises.
+
+A full impact assessment has not been produced for this instrument as no, or no significant, impact on the private, voluntary or public sector is foreseen.
+
+## Annotations
+
+[^f00001]: Footnote: [2000 c. 27](https://www.legislation.gov.uk/ukpga/2000/27/contents).
+
+[^f00002]: Footnote: Section 105(3) was amended by [section 186](https://www.legislation.gov.uk/ukpga/2004/20/section/186)[(b)](https://www.legislation.gov.uk/ukpga/2004/20/section/186) of the [Energy Act 2004 (c. 20)](https://www.legislation.gov.uk/ukpga/2004/20/contents), [paragraph 15](https://www.legislation.gov.uk/ukpga/2008/32/schedule/5/paragraph/15)[(b)](https://www.legislation.gov.uk/ukpga/2008/32/schedule/5/paragraph/15) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2008/32/schedule/5) to the [Energy Act 2008 (c. 32)](https://www.legislation.gov.uk/ukpga/2008/32/contents), [paragraph 16](https://www.legislation.gov.uk/ukpga/2010/27/schedule/paragraph/16)[(b)](https://www.legislation.gov.uk/ukpga/2010/27/schedule/paragraph/16) of [the Schedule](https://www.legislation.gov.uk/ukpga/2010/27/schedule) to the [Energy Act 2010 (c. 27)](https://www.legislation.gov.uk/ukpga/2010/27/contents), [paragraph 9](https://www.legislation.gov.uk/ukpga/2011/16/schedule/1/paragraph/9) of [Schedule 1](https://www.legislation.gov.uk/ukpga/2011/16/schedule/1) to the [Energy Act 2011 (c. 16)](https://www.legislation.gov.uk/ukpga/2011/16/contents), [section 52](https://www.legislation.gov.uk/ukpga/2013/32/section/52)[(b)](https://www.legislation.gov.uk/ukpga/2013/32/section/52) of the [Energy Act 2013 (c. 32)](https://www.legislation.gov.uk/ukpga/2013/32/contents), [S.I. 2014/631](https://www.legislation.gov.uk/uksi/2014/631/contents), [S.I. 2014/892](https://www.legislation.gov.uk/uksi/2014/892/contents), [section 51](https://www.legislation.gov.uk/ukpga/2015/7/section/51)[(9)](https://www.legislation.gov.uk/ukpga/2015/7/section/51) of the [Infrastructure Act 2015 (c. 7)](https://www.legislation.gov.uk/ukpga/2015/7/contents), [S.I. 2015/862](https://www.legislation.gov.uk/uksi/2015/862/contents), [section 60](https://www.legislation.gov.uk/ukpga/2016/11/section/60)[(13)](https://www.legislation.gov.uk/ukpga/2016/11/section/60) of the [Scotland Act 2016 (c. 11)](https://www.legislation.gov.uk/ukpga/2016/11/contents), [S.I. 2019/931](https://www.legislation.gov.uk/uksi/2019/931/contents), [S.I. 2020/106](https://www.legislation.gov.uk/uksi/2020/106/contents), [section 2](https://www.legislation.gov.uk/ukpga/2022/15/section/2)[(3)](https://www.legislation.gov.uk/ukpga/2022/15/section/2) of the [Nuclear Energy (Financing) Act 2022 (c. 15)](https://www.legislation.gov.uk/ukpga/2022/15/contents), [section 27](https://www.legislation.gov.uk/ukpga/2022/44/section/27)[(8)](https://www.legislation.gov.uk/ukpga/2022/44/section/27) of and [paragraph 6](https://www.legislation.gov.uk/ukpga/2022/44/schedule/7/paragraph/6)[(b)](https://www.legislation.gov.uk/ukpga/2022/44/schedule/7/paragraph/6) of [Schedule 7](https://www.legislation.gov.uk/ukpga/2022/44/schedule/7) to the [Energy Prices Act 2022 (c. 44)](https://www.legislation.gov.uk/ukpga/2022/44/contents), [S.I. 2022/34](https://www.legislation.gov.uk/uksi/2022/34/contents), [paragraph 5](https://www.legislation.gov.uk/uksi/2022/34/schedule/5/paragraph/5)[(6)](https://www.legislation.gov.uk/uksi/2022/34/schedule/5/paragraph/5) of [Schedule 5](https://www.legislation.gov.uk/uksi/2022/34/schedule/5), [paragraph 26](https://www.legislation.gov.uk/ukpga/2023/52/schedule/15/paragraph/26) of [Schedule 15](https://www.legislation.gov.uk/ukpga/2023/52/schedule/15) and [paragraph 35](https://www.legislation.gov.uk/ukpga/2023/52/schedule/16/paragraph/35) of [Schedule 16](https://www.legislation.gov.uk/ukpga/2023/52/schedule/16) to the [Energy Act 2023 (c. 52)](https://www.legislation.gov.uk/ukpga/2023/52/contents), [S.I. 2024/706](https://www.legislation.gov.uk/uksi/2024/706/contents) and [S.I. 2026/149](https://www.legislation.gov.uk/uksi/2026/149/contents).
+
+[^f00003]: Footnote: See [section 106](https://www.legislation.gov.uk/ukpga/2000/27/section/106)[(1)](https://www.legislation.gov.uk/ukpga/2000/27/section/106) of the [Utilities Act 2000](https://www.legislation.gov.uk/ukpga/2000/27/contents) for the definition of “the 1989 Act”. [Section 38A](https://www.legislation.gov.uk/ukpga/1989/29/section/38A) of the [Electricity Act 1989 (c. 29)](https://www.legislation.gov.uk/ukpga/1989/29/contents) was inserted by [section 27](https://www.legislation.gov.uk/ukpga/2025/34/section/27)[(2)](https://www.legislation.gov.uk/ukpga/2025/34/section/27) of the [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34/contents).

@@ -3,16 +3,16 @@ title: The Registration of Deeds (Fees) Order (Northern Ireland) 2026
 id: nisr/2026/225
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-10'
-text_date: null
-extent: null
+text_date: '2026-12-10'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/225
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/225/pdfs/nisrem_20260225_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/225/pdfs/nisr_20260225_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/225/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/225/data.pdf
+pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Registration of Deeds (Fees) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2026-12-10. See https://www.legislation.gov.uk/changes/affected/nisr/2026/225
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 Order laid before the Assembly under section 16(1) of the Registration of Deeds Act (Northern Ireland) 1970, subject to affirmative resolution procedure of the Assembly.
 
@@ -40,11 +46,11 @@ Coming into operation
 
 The Department of Finance[^f00001], in exercise of the powers conferred by section 16(1) of the Registration of Deeds Act (Northern Ireland) 1970[^f00002] and now vested in it[^f00003], hereby makes the following Order.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-34eaf8382cb2dee8c9cdd2855dbe8884]
 
 This Order may be cited as the Registration of Deeds (Fees) Order (Northern Ireland) 2026 and shall come into operation on 6th August 2027.
 
-## 2. Interpretation
+## 2. Interpretation[^c-1004d3441a249e57a92ed91a10eccf5b]
 
 In this Order—
 
@@ -57,25 +63,25 @@ In this Order—
 - “**order charging land**” has the same meaning as in Article 46(1) of the Judgments Enforcement (Northern Ireland) Order 1981[^f00005];
 - “**the Regulations**” means the Registration of Deeds Regulations (Northern Ireland) 1997[^f00006] and a reference by number to a regulation is a reference to the regulation bearing that number in the Regulations.
 
-## 3. Fees
+## 3. Fees[^c-7fdd4d5d25434b56eaa577f585650cae]
 
 Subject to the following provisions of this Order, the fees to be taken in the registry of deeds and set out in Schedule 1 shall be payable for the items set out therein.
 
-## 4. Reduction of fees
+## 4. Reduction of fees[^c-83d0d85a4650f237670e85b637bc6e0f]
 
 Where the registration of a document is refused or withdrawn, there shall be payable the sum of £14, or such lesser sum as may have been paid in respect of the registration.
 
-## 5. Manner in which fees are to be taken
+## 5. Manner in which fees are to be taken[^c-ee683eedeff693da1933d66507c92f09]
 
 (1) Fees shall be payable at the time when a document or other matter in relation to which a fee is to be taken is presented to the registry of deeds.
 
 (2) Every fee shall be paid by means of electronic monetary transfer, in cash or by means of a banker’s draft, money order, postal order or cheque except for fees paid using the registry of deeds direct access service which shall be paid by means of electronic monetary transfer.
 
-## 6. Exemption from fees
+## 6. Exemption from fees[^c-76d33ad68e265584b89fe87856bd79e1]
 
 No fee shall be payable in respect of any matter mentioned in Schedule 2.
 
-## 7. Revocation
+## 7. Revocation[^c-203201907bc201c1a1aaf907bd3dbd0b]
 
 The Registration of Deeds (Fees) Order (Northern Ireland) 2011[^f00007] is hereby revoked.
 
@@ -89,7 +95,7 @@ Department of Finance
 
 Schedules
 
-## Schedule 1
+## Schedule 1[^c-f58035ff4171e5b7e0751466ea225f88]
 
 Article 3
 
@@ -125,7 +131,7 @@ Article 3
 
 [^f00008][^f00009]
 
-## Schedule 2 — MATTERS WHICH ARE EXEMPT FROM FEES
+## Schedule 2 — MATTERS WHICH ARE EXEMPT FROM FEES[^c-7e866efc5c916081ea872858524f64c5]
 
 Article 6
 
@@ -165,14 +171,32 @@ The main changes effected by the Order are:
 
 [^f00003]: Footnote: [S.I. 1982/338 (N.I. 6)](https://www.legislation.gov.uk/nisi/1982/338) Article 5 and Part II of Schedule I and the Departments (Transfer and Assignment of Functions) Order (Northern Ireland) 1999, [S.R. 1999 No. 481](https://www.legislation.gov.uk/nisr/1999/481), Article 6 and Part II of Schedule. 4
 
+[^c-34eaf8382cb2dee8c9cdd2855dbe8884]: Commencement: Art. 1 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
+[^c-1004d3441a249e57a92ed91a10eccf5b]: Commencement: Art. 2 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
 [^f00004]: Footnote: [2001 c. 9 (N.I.)](https://www.legislation.gov.uk/nia/2001/9)
 
 [^f00005]: Footnote: [1981 No. 226 (N.I. 6)](https://www.legislation.gov.uk/nisi/1981/226)
 
 [^f00006]: Footnote: [S.R. 1997 No. 28](https://www.legislation.gov.uk/nisr/1997/28) as amended by [S.R 2026 No. 206](https://www.legislation.gov.uk/nisr/2026/206)
 
+[^c-7fdd4d5d25434b56eaa577f585650cae]: Commencement: Art. 3 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
+[^c-83d0d85a4650f237670e85b637bc6e0f]: Commencement: Art. 4 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
+[^c-ee683eedeff693da1933d66507c92f09]: Commencement: Art. 5 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
+[^c-76d33ad68e265584b89fe87856bd79e1]: Commencement: Art. 6 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
+[^c-203201907bc201c1a1aaf907bd3dbd0b]: Commencement: Art. 7 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
+
 [^f00007]: Footnote: [S.R. 2011 No. 347](https://www.legislation.gov.uk/nisr/2011/347)
+
+[^c-f58035ff4171e5b7e0751466ea225f88]: Commencement: Sch. 1 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)
 
 [^f00008]: Footnote: [S.I. 1998 No. 1071 (N.I. 6)](https://www.legislation.gov.uk/nisi/1998/1071)
 
 [^f00009]: Footnote: [S.R. 1997 No. 28](https://www.legislation.gov.uk/nisr/1997/28) as amended by [S.R. 2026 No.206](https://www.legislation.gov.uk/nisr/2026/206)
+
+[^c-7e866efc5c916081ea872858524f64c5]: Commencement: Sch. 2 in operation at 6.8.2027, see [art. 1](https://www.legislation.gov.uk/nisr/2026/225/article/1)

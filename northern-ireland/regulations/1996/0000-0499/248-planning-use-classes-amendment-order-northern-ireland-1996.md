@@ -3,34 +3,34 @@ title: Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996
 id: nisr/1996/248
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '1996-06-25'
-text_date: '1996-06-25'
+text_date: '2004-11-29'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/248
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1996/248/data.pdf
-pending_changes: 3
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996
 
-> **Warning: changes not yet applied to this text (3).** Text as at 1996-06-25. See https://www.legislation.gov.uk/changes/affected/nisr/1996/248
+> This law has been repealed or revoked.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 1996 No. 248
 
 PLANNING
 
-Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996
+Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996 (revoked)[^c-46b90c310f2308506a18de2fbb773854]
 
 Made
 
@@ -40,39 +40,24 @@ Coming into operation
 
 5th August 1996
 
-The Department of the Environment, in exercise of the powers conferred on it by Article 11(2)(*e*) of the Planning (Northern Ireland) Order 1991[^f00001] and all other powers enabling it in that behalf, hereby makes the following Order:
+[^c-46b90c310f2308506a18de2fbb773854]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 1. Citation and commencement[^c-72fcb28c7496a8254894c4208a66cd74]
+**No longer in force.**
 
-This Order may be cited as the Planning (Use Classes) (Amendment) Order (Northern Ireland) 1996 and shall come into operation on 5th August 1996.
+## 1. Citation and commencement[^c-46b90c310f2308506a18de2fbb773854]
 
-## 2. Amendment[^c-1e426494ce379d3b680cf1fc87216298]
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Planning (Use Classes) Order (Northern Ireland) 1989[^f00002] is amended as follows—
+## 2. Amendment[^c-46b90c310f2308506a18de2fbb773854]
 
-- (a) in Class 5 (General Industrial) of the Schedule, omit “or Classes 7 to 10”; and
-- (b) omit Classes 7 to 10 (Special Industrial) of the Schedule.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Sealed with the Official Seal of the Department of the Environment on
+[^c-46b90c310f2308506a18de2fbb773854]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-J. McConnell
+**May not be in force at this date. Check the source.**
 
-Assistant Secretary
-
-25th June 1996.
-
-(This note is not part of the Order.)
-
-This Order further amends the Planning (Use Classes) Order (Northern Ireland) 1989 by omitting Classes 7 to 10 (Special Industrial) from the Schedule.
-
-Industrial processes previously within Classes 7 to 10 will fall within Class 5 (General Industrial).
+[^c-46b90c310f2308506a18de2fbb773854]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: S.I. [1991/1220 (N.I. 11)](https://www.legislation.gov.uk/nisi/1991/1220); *see* Article 2(2) for the definition of “Department”
-
-[^c-72fcb28c7496a8254894c4208a66cd74]: Commencement: Art. 1 in operation at 5.8.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/248/article/1)
-
-[^c-1e426494ce379d3b680cf1fc87216298]: Commencement: Art. 2 in operation at 5.8.1996, see [art. 1](https://www.legislation.gov.uk/nisr/1996/248/article/1)
-
-[^f00002]: Footnote: [S.R. 1989 No. 290](https://www.legislation.gov.uk/nisr/1989/290); relevant amending instrument is [S.R. 1993 No. 462](https://www.legislation.gov.uk/nisr/1993/462)
+[^c-46b90c310f2308506a18de2fbb773854]: Textual amendment: [Order](https://www.legislation.gov.uk/nisr/1996/248) revoked (29.11.2004) by [Planning (Use Classes) Order (Northern Ireland) 2004 (revoked) 2004 (S.R. 2004/458)](https://www.legislation.gov.uk/nisr/2004/458), [arts. 1](https://www.legislation.gov.uk/nisr/2004/458/article/1), [4(d)](https://www.legislation.gov.uk/nisr/2004/458/article/4/d)

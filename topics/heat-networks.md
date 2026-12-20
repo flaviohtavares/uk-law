@@ -10,7 +10,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-5 in force.
+6 in force.
+
+**2026**
+
+- [The Heat Networks (Applications for Authorisation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1337-the-heat-networks-applications-for-authorisation-regulations-2026.md) *(as originally made)*
 
 **2023**
 

@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2022-04-28'
-text_date: '2026-10-01'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2022/32
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Police, Crime, Sentencing and Courts Act 2022
 
-> **Warning: changes not yet applied to this text (69).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2022/32
+> **Warning: changes not yet applied to this text (69).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2022/32
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

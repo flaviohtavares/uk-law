@@ -196,7 +196,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1996**
 
-- [The Domestic Energy Efficiency Grants (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/417-the-domestic-energy-efficiency-grants-amendment-regulations-northern-ireland-199.md) *(as originally made)*
+- [The Domestic Energy Efficiency Grants (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/417-the-domestic-energy-efficiency-grants-amendment-regulations-northern-ireland-199.md) *(changes pending)*
 - [The Energy Conservation Act 1996 (Commencement No. 1) (Scotland) Order 1996](../uk-parliament/regulations/1996/2500-2999/2796-the-energy-conservation-act-1996-commencement-no-1-scotland-order-1996.md) *(as originally made)*
 - [The Energy Conservation Act 1996 (Commencement) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/559-the-energy-conservation-act-1996-commencement-order-northern-ireland-1996.md) *(as originally made)*
 - [The Energy Information (Tumble Driers) Regulations 1996](../uk-parliament/regulations/1996/0500-0999/601-the-energy-information-tumble-driers-regulations-1996.md) *(as originally made)*

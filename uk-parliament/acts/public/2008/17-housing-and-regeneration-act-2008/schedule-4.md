@@ -3,7 +3,7 @@ title: Housing and Regeneration Act 2008, SCHEDULE 4
 act: Housing and Regeneration Act 2008
 section: schedule-4
 status: revised-with-pending-changes
-text_date: '2026-05-01'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2008/17/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Housing and Regeneration Act 2008, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-05-01. See https://www.legislation.gov.uk/changes/affected/ukpga/2008/17
+> **Warning: changes not yet applied to this text (6).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2008/17
 >
 > Extent: England, Wales.
 
@@ -134,10 +134,10 @@ by virtue of a notice served by that agency or authority under[^c-dbde474472d011
 
 (3) Sub-paragraphs (1) and (2) do not apply where paragraphs 12 and 13 of Part 2 of Schedule 3 apply (orders under paragraph 3 of that Schedule which relate to electronic communications apparatus).
 
-(4)[^c-e38f884da7e710426033cacc13a45cc3] Where paragraph 1 has effect as mentioned in sub-paragraphs (1) and (2) above—
+(4) Where paragraph 1 has effect as mentioned in sub-paragraphs (1) and (2) above—
 
 - (a) any reference in this Part of this Schedule to statutory undertakers has effect as a reference to the operator of the electronic communications code network, and
-- (b) any reference in this Part of this Schedule to the appropriate Minister has effect as a reference to the Secretary of State for Science, Innovation and Technology[^c-e94520e899da91c870b63c0aa486c27c].
+- (b)[^c-172916f8ce90630d56ff0a720261895d] any reference in this Part of this Schedule to the appropriate Minister has effect as a reference to the Secretary of State for Digital, Culture, Media and Sport[^c-76d520183ef9a2ab14fdffede654765d].
 
 ### Part 2 — Powers for undertakers to carry out works[^c-9dfcfa96f5c8aad0163ddaf5bb9f07f7][^c-681042f814721d4a8963b23f442af8d7][^c-b9e0e62414cf6187be05c27d19852ae9][^c-105372cfe5112c0e3f7ba5a6ce047f0b][^c-9287d33a61aec71de45296c7ec57d31e][^c-fd561baf7319f24c8bac1a9e8c81925f][^c-de500512fe62e09a86b522a30f066e48][^c-3f85a422a536735ec331f45f9d456dba][^c-b295e31dc7a4ed32196fbb9dbbeb9efd][^c-1d82d9b2e331aa204280fcb017d1907b][^c-9e2c9b374b0497335d44bf7fa0e45423]
 
@@ -213,7 +213,7 @@ by virtue of a notice served by that agency or authority under[^c-dbde474472d011
 (2) Where paragraph 9(1)(a) has effect as mentioned in sub-paragraph (1) above—
 
 - (a) any reference in this Part of this Schedule to statutory undertakers has effect as a reference to the operator of the electronic communications code network, and
-- (b)[^c-e38f884da7e710426033cacc13a45cc3] any reference in this Part of this Schedule to the appropriate Minister has effect as a reference to the Secretary of State for Science, Innovation and Technology[^c-ce065dfca7fddea5bbdabffe64ae94ba].
+- (b)[^c-ef2620fc2ec8ca624c120fe340295f9a] any reference in this Part of this Schedule to the appropriate Minister has effect as a reference to the Secretary of State for Digital, Culture, Media and Sport[^c-6c417ae82da8fb24559f388ab351a7fd].
 
 ### Part 3 — Extension or modification of functions of undertakers[^c-9dfcfa96f5c8aad0163ddaf5bb9f07f7][^c-681042f814721d4a8963b23f442af8d7][^c-b9e0e62414cf6187be05c27d19852ae9][^c-105372cfe5112c0e3f7ba5a6ce047f0b][^c-9287d33a61aec71de45296c7ec57d31e][^c-fd561baf7319f24c8bac1a9e8c81925f][^c-de500512fe62e09a86b522a30f066e48][^c-3f85a422a536735ec331f45f9d456dba][^c-b295e31dc7a4ed32196fbb9dbbeb9efd][^c-1d82d9b2e331aa204280fcb017d1907b][^c-9e2c9b374b0497335d44bf7fa0e45423]
 
@@ -500,7 +500,7 @@ if the objector takes advantage of the opportunity mentioned in sub-paragraph (1
 **40.**[^c-1d5245556d047956ceb5de311911fcb3] (1) The power of—
 
 - (a) the Secretary of State and the appropriate Minister,
-- (b) The Secretary of State and the Secretary of State for Science, Innovation and Technology[^c-ff4c7ecc07564b3d51eb1f4bc556912b], or
+- (b)[^c-d51f813a67a0d35dd58efbd2847413a2] The Secretary of State and the Secretary of State for Digital, Culture, Media and Sport[^c-286bebadb5c94e241e688d8e0a5f9277], or
 - (c) the appropriate Minister,
 
 to make orders under this Schedule includes power to vary or revoke such orders and to make supplementary, incidental, consequential, transitional, transitory or saving provision.
@@ -684,9 +684,9 @@ to give directions under this Schedule includes power to vary or revoke such dir
 
 [^c-a7496f4b1c33e0dff1d104b20bcf6b9f]: Commencement: Sch. 4 para. 8 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))
 
-[^c-e38f884da7e710426033cacc13a45cc3]: Modification: Sch. 4 para. 15(2)(b) transfer of functions (13.4.2011) by [Transfer of Functions (Media and Telecommunications etc.) Order 2011 (S.I. 2011/741)](https://www.legislation.gov.uk/uksi/2011/741), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2011/741/article/1/2), [3](https://www.legislation.gov.uk/uksi/2011/741/article/3), [Sch. 1](https://www.legislation.gov.uk/uksi/2011/741/schedule/1) (with [art. 5](https://www.legislation.gov.uk/uksi/2011/741/article/5))
+[^c-172916f8ce90630d56ff0a720261895d]: Modification: Sch. 4 para. 8(4)(b): transfer of functions (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [6(3)(a)](https://www.legislation.gov.uk/uksi/2026/1147/article/6/3/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
-[^c-e94520e899da91c870b63c0aa486c27c]: Textual amendment: Words in [Sch. 4 para. 8(4)(b)](https://www.legislation.gov.uk/ukpga/2008/17/schedule/4/paragraph/8/4/b) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 15(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/15/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-76d520183ef9a2ab14fdffede654765d]: Textual amendment: Words in Sch. 4 para. 8(4)(b) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 11(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/11/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-28148ad2f6a072cbfa2948c18cfc7be5]: Commencement: Sch. 4 para. 9 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))
 
@@ -750,7 +750,9 @@ to give directions under this Schedule includes power to vary or revoke such dir
 
 [^c-d72fe6cff647e0d2760e01bf5a01fd21]: Commencement: Sch. 4 para. 15 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))
 
-[^c-ce065dfca7fddea5bbdabffe64ae94ba]: Textual amendment: Words in [Sch. 4 para. 15(2)(b)](https://www.legislation.gov.uk/ukpga/2008/17/schedule/4/paragraph/15/2/b) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 15(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/15/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-ef2620fc2ec8ca624c120fe340295f9a]: Modification: Sch. 4 para. 15(2)(b): transfer of functions (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [6(3)(a)](https://www.legislation.gov.uk/uksi/2026/1147/article/6/3/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-6c417ae82da8fb24559f388ab351a7fd]: Textual amendment: Words in Sch. 4 para. 15(2)(b) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 11(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/11/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-fbe5a169f3a5876098d65c98fbe576bb]: Commencement: Sch. 4 para. 16 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))
 
@@ -848,6 +850,8 @@ to give directions under this Schedule includes power to vary or revoke such dir
 
 [^c-1d5245556d047956ceb5de311911fcb3]: Commencement: Sch. 4 para. 40 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))
 
-[^c-ff4c7ecc07564b3d51eb1f4bc556912b]: Textual amendment: Words in [Sch. 4 para. 40(1)(b)](https://www.legislation.gov.uk/ukpga/2008/17/schedule/4/paragraph/40/1/b) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 15(c)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/15/c) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-d51f813a67a0d35dd58efbd2847413a2]: Modification: Sch. 4 para. 40(1)(b): transfer of functions (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [6(3)(b)](https://www.legislation.gov.uk/uksi/2026/1147/article/6/3/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-286bebadb5c94e241e688d8e0a5f9277]: Textual amendment: Words in Sch. 4 para. 40(1)(b) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 11(c)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/11/c) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-5cc473c3d929cb627a47637545840a48]: Commencement: Sch. 4 para. 41 in force at 1.12.2008 by [S.I. 2008/3068](https://www.legislation.gov.uk/uksi/2008/3068), [art. 2(1)(g)](https://www.legislation.gov.uk/uksi/2008/3068/article/2/1/g) (with [arts. 6-13](https://www.legislation.gov.uk/uksi/2008/3068/article/6))

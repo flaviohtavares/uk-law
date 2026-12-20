@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **INFRASTRUCTURE PLAN
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 414 regulations on this topic made under it
+- [Planning Act 2008](../uk-parliament/acts/public/2008/29-planning-act-2008/README.md) *(changes pending)* — 415 regulations on this topic made under it
 - [Infrastructure (Wales) Act 2024](../wales/acts/2024/3-infrastructure-wales-act-2024/README.md) *(changes pending)* — 14 regulations on this topic made under it
 
 ## Regulations
 
-445 in force.
+446 in force.
 
 **2026**
 
@@ -21,6 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The A66 Northern Trans-Pennine Development Consent (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/422-the-a66-northern-trans-pennine-development-consent-amendment-order-2026.md) *(as originally made)*
 - [The Beacon Fen Energy Park Order 2026](../uk-parliament/regulations/2026/1000-1499/1025-the-beacon-fen-energy-park-order-2026/README.md) *(as originally made)*
 - [The Biodiversity Gain Site Register (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/494-the-biodiversity-gain-site-register-amendment-regulations-2026.md) *(as originally made)*
+- [The Cambridge Waste Water Treatment Plant Relocation (Correction) Order 2026](../uk-parliament/regulations/2026/1000-1499/1351-the-cambridge-waste-water-treatment-plant-relocation-correction-order-2026.md) *(as originally made)*
 - [The Cory Decarbonisation Project (Correction) Order 2026](../uk-parliament/regulations/2026/0500-0999/606-the-cory-decarbonisation-project-correction-order-2026.md) *(as originally made)*
 - [The Dean Moor Solar Farm Order 2026](../uk-parliament/regulations/2026/0500-0999/754-the-dean-moor-solar-farm-order-2026/README.md) *(as originally made)*
 - [The Dogger Bank South East and West Offshore Wind Farms Order 2026](../uk-parliament/regulations/2026/0500-0999/577-the-dogger-bank-south-east-and-west-offshore-wind-farms-order-2026/README.md) *(as originally made)*

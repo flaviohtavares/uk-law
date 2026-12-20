@@ -6,18 +6,19 @@ Laws in force under the legislation.gov.uk subject heading **DANGEROUS DRUGS**. 
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Misuse of Drugs Act 1971](../uk-parliament/acts/public/1971/38-misuse-of-drugs-act-1971.md) — 183 regulations on this topic made under it
+- [Misuse of Drugs Act 1971](../uk-parliament/acts/public/1971/38-misuse-of-drugs-act-1971.md) — 184 regulations on this topic made under it
 - [Drugs Act 2005](../uk-parliament/acts/public/2005/17-drugs-act-2005.md) *(changes pending)* — 5 regulations on this topic made under it
 
 ## Regulations
 
-215 in force.
+216 in force.
 
 **2026**
 
 - [The Controlled Drugs (Drug Precursors) (Amendment and Revocation) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/607-the-controlled-drugs-drug-precursors-amendment-and-revocation-regulations-2026.md) *(as originally made)*
 - [The Criminal Justice (International Co-operation) Act 1990 (Amendment) Order 2026](../uk-parliament/regulations/2026/0500-0999/589-the-criminal-justice-international-co-operation-act-1990-amendment-order-2026.md) *(as originally made)*
 - [The Misuse of Drugs Act 1971 (Temporary Class Drug) Order 2026](../uk-parliament/regulations/2026/0500-0999/613-the-misuse-of-drugs-act-1971-temporary-class-drug-order-2026.md) *(as originally made)*
+- [The Misuse of Drugs and Misuse of Drugs (Designation) (England and Wales and Scotland) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1353-the-misuse-of-drugs-and-misuse-of-drugs-designation-england-and-wales-and-scotla.md) *(as originally made)*
 
 **2024**
 

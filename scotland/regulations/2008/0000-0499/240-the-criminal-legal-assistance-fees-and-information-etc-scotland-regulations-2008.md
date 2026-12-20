@@ -3,16 +3,16 @@ title: The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regu
 id: ssi/2008/240
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-06-06'
-text_date: '2023-11-15'
+text_date: '2026-12-14'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/240
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssien_20080240_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/240/pdfs/ssi_20080240_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/240/data.pdf
-pending_changes: 15
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Criminal Legal Assistance (Fees and Information etc.) (Scotland) Regulations 2008
 
-> **Warning: changes not yet applied to this text (15).** Text as at 2023-11-15. See https://www.legislation.gov.uk/changes/affected/ssi/2008/240
+> Text as at 2026-12-14.
 >
 > Extent: Scotland.
 
@@ -58,6 +58,8 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 In these Regulations—
 
+- “[^c-b6d3179bb7b2762f3e46abcf434aa60f]**the Act**” means the Legal Aid (Scotland) Act 1986,
+- “**the 1996 Regulations**” means the Criminal Legal Aid (Scotland) Regulations 1996,
 - “**court holiday**” means a day prescribed as such (including an additional court holiday) in accordance with section 8(2) of the Criminal Procedure (Scotland) Act 1995; and
 - “**holiday court sitting**” means a sitting of a sheriff court on a court holiday, a Saturday or a Sunday by virtue of an order under section 28 or 29 of the Courts Reform (Scotland) Act 2014.
 
@@ -334,7 +336,7 @@ In these Regulations—
 
 ### 5. Supply of information by assisted persons etc.[^c-d948aeba57a9b0b504c99909401eb09f]
 
-(1) A person who is receiving, or has received, criminal legal assistance must supply the Board with such information (including documents) as the Board may require from the person for the purposes of performing its functions under the Legal Aid (Scotland) Act 1986.
+(1) A person who is receiving, or has received, criminal legal assistance must supply the Board with such information (including documents) as the Board may require from the person for the purposes of performing its functions under the Act[^c-9ad739f10fefb421bb1a9f2f81df2d2a].
 
 (2) The Board may recover from the person any amounts that have been paid out of the Fund in respect of the fees and outlays of the person’s solicitor in the case (and, if counsel is acting, of counsel) if the person has–
 
@@ -345,12 +347,14 @@ In these Regulations—
 
 ### 6. Withholding payment in certain summary criminal matters[^c-2f38520cbccd7e498b35317df4544fcc]
 
-(1) Paragraphs (2) and (3) apply where, under the Legal Aid (Scotland) Act 1986–
+(1) Paragraphs (2) and (3) apply where, under the Act[^c-064cd4ee942c0e8f38d15b34681aa923]–
 
-- (a) advice and assistance has been provided in relation to a criminal matter or assistance by way of representation has been provided in relation to a summary criminal matter; and
+- (a) advice and assistance has been provided in relation to a criminal matter or criminal legal aid has been made available under section 22(1)(c), (d), (da) or (db) of the Act or regulation 15(A1) of the 1996 Regulations (special urgency in certain cases)[^c-ef5a216baaeec2c6c854f4e67660ac61] in relation to a summary criminal matter; and
 - (b) the Board finds that the provision–
-  - (i) was not (wholly or partly) in accordance with the relevant rules applying by virtue of that Act; or
-  - (ii) was otherwise unjustified in the circumstances of the case (including by reason of inadequate assessment or verification of any relevant factor).
+  - (i) was not (wholly or partly) in accordance with the relevant rules applying by virtue of the Act (including any requirement to give notice of any matter to the Board)[^c-6509e9f26b1127db2fabfe653ab56a77]; or
+  - (ii) was otherwise unjustified in the circumstances of the case (including by reason of inadequate assessment or verification of of—[^c-7956259a7c32c9a70a5f1eee9b10c177]
+    - (aa) any factor identified by the Board as relevant for the purposes of determining whether it is satisfied as to the matters specified in section 24(1)(a) or (b) of the Act, or
+    - (bb) any other relevant factor).).
 
 (2) In considering whether or not the provision was in accordance with those rules, the Board may have regard to any relevant guidance it has issued in relation to their application.
 
@@ -361,19 +365,23 @@ In these Regulations—
 
 ### 7. Single payment in summary criminal cases[^c-1dd0519e0a6d3af64f928343df8c4cff]
 
-(1) Paragraphs (3) and (4) apply where, under the Legal Aid (Scotland) Act 1986, more than one relevant type of criminal legal assistance is made to the same person in respect of the same matter.
+(1) Paragraphs (3) to (4A)[^c-912186985832c24c57861dd324636520] apply where, under the Act[^c-5fcf97e3ffda6d7316c32de39ea62277], more than one relevant type of criminal legal assistance in relation to summary criminal proceedings,[^c-0390bd1ce4aefe2eb73ba016c1048a69] is made to the same person in respect of the same matter.
 
-(2) Here, the relevant types of criminal legal assistance are (in order from first to third)–
+(2)[^c-365058bdc16937487c84562a1d5aa0a5] For the purposes of this regulation the relevant types of criminal legal assistance are (in order first to fifth)—
 
-- (a) advice and assistance (whether concerning a fixed penalty, compensation or work offer under section 302, 302A or 303ZA of the Criminal Procedure (Scotland) Act 1995 or any complaint or otherwise);
-- (b) assistance by way of representation in relation to summary criminal proceedings;
-- (c) criminal legal aid in relation to summary proceedings.
+- (a) advice and assistance (whether concerning a fixed penalty, compensation or work offer under section 302, 302A or 303ZA of the Criminal Procedure (Scotland) Act 1995 or any complaint or otherwise),
+- (b) criminal legal aid automatically available under section 22(1)(c) or (d) of the Act,
+- (c) criminal legal aid automatically available under section 22(1)(da) or (db) of the Act,
+- (d) criminal legal aid made available by virtue of regulation 15(A1) of the 1996 Regulations,
+- (e) criminal legal aid made available under section 24 of the Act.
 
-(3) Where the first and second types of assistance are provided (but not the third type), any entitlement to payment in respect of fees and outlays attributable to the provision (or payment of any fixed fees) is restricted to payment in respect of the second type.
+(3) Where the fifth type of assistance and any other of the first to fourth types are provided, any entitlement to payment in respect of fees and outlays attributable to the provision (or payment of any fixed payment) is restricted to payment of the fifth type.
 
-(4) Where the third type of assistance and either or both of the first and second types are provided, any entitlement to payment in respect of fees and outlays attributable to the provision (or payment of any fixed fees) is restricted to payment in respect of the third type.
+(4) Where the second and third types of assistance are provided, and the fixed payment for the second type is, or includes, the payment specified in Part 1 of Schedule 3 of the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999, entitlement to payment is restricted to payment of the second type.
 
-(5) However, paragraphs (3) and (4) do not affect any entitlement to separate payment in respect of–
+(4A) Subject to the other provisions of this regulation, where the first type is provided in addition to any other type or types, the payment is restricted to the payment due in respect of that other type or types.
+
+(5) However, paragraphs (3) to (4A)[^c-a6326099eb7d744242f89cb1dda1df2b] do not affect any entitlement to separate payment in respect of–
 
 - (a)[^c-8b41e50d1f7ee0771ccc4c8ce0988f2b] the provision of advice and assistance to a person to whom section 32 (right to have solicitor present) of the Criminal Justice (Scotland) Act 2016 applies;
 - (aa) the provision of assistance by way of representation to a person who:
@@ -386,14 +394,15 @@ In these Regulations—
   - (iii)[^c-18b92fec6b7286da276a04336812d098] paragraph 15(6) of schedule 6 of the National Security Act 2023 applies,
 - (ac) the provision of assistance by way of representation in proceedings in connection with an application for a warrant of further detention, or for an extension of such a warrant, under paragraph 29 or 36 of Schedule 8 to the Terrorism Act 2000 “, or under paragraph 37 or 44 of schedule 6 of the National Security Act 2023[^c-a0e1bef9c80113237c8cd48b1c1771c5];
 - (b) an appeal under section 174(1) of the Criminal Procedure (Scotland) Act 1995 ,[^c-fe8b23044b215dc864694fc09130128f]
-- (c) any supplementary fee payable to a solicitor for a holiday court sitting under regulation 6 or schedule 1 of the Criminal Legal Aid (Scotland) (Fees) Regulations 1989, schedule 3 of the Advice and Assistance (Scotland) Regulations 1996 or schedule 1B of the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999.
+- (c) any supplementary fee payable to a solicitor for a holiday court sitting under regulation 6 or schedule 1 of the Criminal Legal Aid (Scotland) (Fees) Regulations 1989, schedule 3 of the Advice and Assistance (Scotland) Regulations 1996 or schedule 3[^c-01214a1200467b4fa05f9128a15d8202] of the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999;
+- (d)[^c-78f3276a4c9f1a95a6241164f94d5811] the provision of criminal legal aid by more than one solicitor under regulation 4(7AA) or (7AB) of the Criminal Legal Aid (Fixed Payments) (Scotland) Regulations 1999.
 
 (6) Accordingly–
 
 - (a) any requirement of the Board to make payment to a solicitor is (by reference to this regulation) qualified;
 - (b) if the total of any payments made from the Fund exceeds that which is allowed by virtue of this regulation, the Board may recover the excess.
 
-(7) The Board may disregard any claim by a solicitor for payment in respect of the first type of assistance until such time as it believes that provision of the second or third type will not be (or is unlikely to be) required in respect of the same matter.
+(7) The Board may disregard any claim by a solicitor for payment in respect of the first to fourth[^c-5bf5a9be2aa09f5f79d5e8920105cf55] type of assistance until such time as it believes that provision of the fifth[^c-3c076ccb0e2a10e39573bf89210c5660] type will not be (or is unlikely to be) required in respect of the same matter.
 
 ## Miscellaneous
 
@@ -499,6 +508,8 @@ They make provision to allow for a single (consolidated) payment where different
 
 [^c-b5473cc17b5d0e72b913fa7cdc4c7cc5]: Textual amendment: Reg. 1A inserted (1.4.2022) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) Regulations 2022 (S.S.I. 2022/30)](https://www.legislation.gov.uk/ssi/2022/30), [regs. 1](https://www.legislation.gov.uk/ssi/2022/30/regulation/1), [8(2)](https://www.legislation.gov.uk/ssi/2022/30/regulation/8/2) (with [reg. 2(1)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/1)[(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/3))
 
+[^c-b6d3179bb7b2762f3e46abcf434aa60f]: Textual amendment: Words in [reg. 1A](https://www.legislation.gov.uk/ssi/2008/240/regulation/1A) inserted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/2) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
 [^c-305a31e5de66bdd7f6d28d919cb5888d]: Commencement: Reg. 2 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
 [^f00002]: Footnote: S.I. [1999/491](https://www.legislation.gov.uk/uksi/1999/491).
@@ -515,9 +526,29 @@ They make provision to allow for a single (consolidated) payment where different
 
 [^c-d948aeba57a9b0b504c99909401eb09f]: Commencement: Reg. 5 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
+[^c-9ad739f10fefb421bb1a9f2f81df2d2a]: Textual amendment: Word in [reg. 5](https://www.legislation.gov.uk/ssi/2008/240/regulation/5) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/3) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
 [^c-2f38520cbccd7e498b35317df4544fcc]: Commencement: Reg. 6 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 
+[^c-064cd4ee942c0e8f38d15b34681aa923]: Textual amendment: Word in [reg. 6](https://www.legislation.gov.uk/ssi/2008/240/regulation/6) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/3) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-ef5a216baaeec2c6c854f4e67660ac61]: Textual amendment: Words in [reg. 6(1)(a)](https://www.legislation.gov.uk/ssi/2008/240/regulation/6/1/a) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(4)(a)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/4/a) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-6509e9f26b1127db2fabfe653ab56a77]: Textual amendment: Words in [reg. 6(1)(b)(i)](https://www.legislation.gov.uk/ssi/2008/240/regulation/6/1/b/i) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(4)(b)(i)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/4/b/i) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-7956259a7c32c9a70a5f1eee9b10c177]: Textual amendment: Words in [reg. 6(1)(b)(ii)](https://www.legislation.gov.uk/ssi/2008/240/regulation/6/1/b/ii) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(4)(b)(ii)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/4/b/ii) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
 [^c-1dd0519e0a6d3af64f928343df8c4cff]: Commencement: Reg. 7 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
+
+[^c-912186985832c24c57861dd324636520]: Textual amendment: Words in [reg. 7(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/1) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(a)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/a) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-5fcf97e3ffda6d7316c32de39ea62277]: Textual amendment: Word in [reg. 7](https://www.legislation.gov.uk/ssi/2008/240/regulation/7) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/3) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-0390bd1ce4aefe2eb73ba016c1048a69]: Textual amendment: Words in [reg. 7(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/1) inserted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(b)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/b) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-365058bdc16937487c84562a1d5aa0a5]: Textual amendment: Reg. 7(2)-(4A) substituted for reg. 7(2)-(4) (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(c)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/c) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-a6326099eb7d744242f89cb1dda1df2b]: Textual amendment: Words in [reg. 7(5)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/5) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(a)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/a) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
 
 [^c-8b41e50d1f7ee0771ccc4c8ce0988f2b]: Textual amendment: Reg. 7(5)(a)(aa) substituted for reg. 7(5)(a)(ab) (25.1.2018) by [The Criminal Legal Assistance (Miscellaneous Amendments) (Scotland) Regulations 2017 (S.S.I. 2017/466)](https://www.legislation.gov.uk/ssi/2017/466), [regs. 1](https://www.legislation.gov.uk/ssi/2017/466/regulation/1), [8](https://www.legislation.gov.uk/ssi/2017/466/regulation/8)
 
@@ -528,6 +559,14 @@ They make provision to allow for a single (consolidated) payment where different
 [^c-a0e1bef9c80113237c8cd48b1c1771c5]: Textual amendment: Words in [reg. 7(5)(ac)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/5/ac) inserted (15.11.2023) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) (No. 4) Regulations 2023 (S.S.I. 2023/313)](https://www.legislation.gov.uk/ssi/2023/313), [regs. 1](https://www.legislation.gov.uk/ssi/2023/313/regulation/1), [8(b)](https://www.legislation.gov.uk/ssi/2023/313/regulation/8/b)
 
 [^c-fe8b23044b215dc864694fc09130128f]: Textual amendment: Reg. 7(5)(c) inserted (1.4.2022) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) Regulations 2022 (S.S.I. 2022/30)](https://www.legislation.gov.uk/ssi/2022/30), [regs. 1](https://www.legislation.gov.uk/ssi/2022/30/regulation/1), [8(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/8/3) (with [reg. 2(1)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/1)[(3)](https://www.legislation.gov.uk/ssi/2022/30/regulation/2/3))
+
+[^c-01214a1200467b4fa05f9128a15d8202]: Textual amendment: Words in [reg. 7(5)(c)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/5/c) substituted (14.12.2026) by [S.I. 2026/107](https://www.legislation.gov.uk/uksi/2026/107), [reg. 9(5)(ca)](https://www.legislation.gov.uk/uksi/2026/107/regulation/9/5/ca) (as inserted by [The Legal Aid and Advice and Assistance (Fees) (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/144)](https://www.legislation.gov.uk/ssi/2026/144), [regs. 1(4)](https://www.legislation.gov.uk/ssi/2026/144/regulation/1/4), [11(3)](https://www.legislation.gov.uk/ssi/2026/144/regulation/11/3) (with [reg. 2](https://www.legislation.gov.uk/ssi/2026/144/regulation/2)))
+
+[^c-78f3276a4c9f1a95a6241164f94d5811]: Textual amendment: Reg. 7(5)(d) inserted (14.12.2026) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/3), [5(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/5/2)
+
+[^c-5bf5a9be2aa09f5f79d5e8920105cf55]: Textual amendment: Words in [reg. 7(7)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/7) inserted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(d)(i)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/d/i) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
+
+[^c-3c076ccb0e2a10e39573bf89210c5660]: Textual amendment: Word in [reg. 7(7)](https://www.legislation.gov.uk/ssi/2008/240/regulation/7/7) substituted (14.12.2026) by [The Criminal Legal Aid and Assistance by Way of Representation (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/107)](https://www.legislation.gov.uk/ssi/2026/107), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/107/regulation/1/3), [9(5)(d)(ii)](https://www.legislation.gov.uk/ssi/2026/107/regulation/9/5/d/ii) (with [reg. 2(2)](https://www.legislation.gov.uk/ssi/2026/107/regulation/2/2))
 
 [^c-0733953233131348d5c1e0e325fda7cf]: Commencement: Reg. 8 in force at 30.6.2008, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2008/240/regulation/1/1)
 

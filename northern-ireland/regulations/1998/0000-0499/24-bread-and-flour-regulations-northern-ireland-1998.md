@@ -3,14 +3,14 @@ title: Bread and Flour Regulations (Northern Ireland) 1998
 id: nisr/1998/24
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1998-01-28'
-text_date: '2024-12-13'
+text_date: '2026-12-13'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1998/24
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1998/24/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # Bread and Flour Regulations (Northern Ireland) 1998
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2024-12-13. See https://www.legislation.gov.uk/changes/affected/nisr/1998/24
+> Text as at 2026-12-13.
 >
 > Extent: Northern Ireland.
 
@@ -149,6 +149,13 @@ Each district council shall enforce and execute these Regulations within its dis
 
 The provisions of the Order specified in column 1 of the table in Schedule 5 apply, with the modifications specified in column 2 of that table, for the purposes of these Regulations.
 
+## 10A. Transitional provisions[^c-38207424fc34b3a31883e4a2a18a8cdf]
+
+An authorised officer of a district council must not serve an improvement notice under Article 9(1) of the Order, as applied and modified by regulation 10, as read with Schedule 5, if—
+
+- (a) the improvement notice would relate to a product that was placed on the market or labelled before 13th<sup></sup>December 2026; and
+- (b) the matters constituting the alleged contravention would not have constituted an offence under the Bread and Flour Regulations as they applied immediately before 13th December 2026.
+
 ## 11. Amendments[^c-5bc9a33381623c146bb632c667233ebb]
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -165,31 +172,27 @@ Assistant Secretary
 
 28th January 1998.
 
-## SCHEDULE 1 — Essential Ingredients of Flour[^c-d4f748e5f79dd4dcfdc2d3b4c47e25c3]
+## SCHEDULE 1 — Essential Ingredients of Flour[^c-d0d68d7b6d8404fcba057beb18d6cfa3]
 
 Regulation 4(1), (2), (3) and (5)
 
 <table>
 <thead>
-<tr><th>Column 1</th><th>Column 2</th></tr>
-<tr><th>Substance</th><th>Required quantity, in milligrams per hundred grams of flour, and conditions of use</th></tr>
+<tr><th></th><th><em>Column 1</em><br><em>Substance</em></th><th><em>Column 2</em><br><em>Required quantity, in milligrams per hundred grams of flour, and conditions of use</em></th></tr>
 </thead>
+<tfoot>
+<tr><td colspan="3">(a)<br>OJ L 83, 22.3.2012, p. 1–295</td></tr>
+</tfoot>
 <tbody>
-<tr><td>1. Calcium carbonate</td><td>(a) not less than 235, and<br>(b) not more than 390,<br>(c) conforming to the following—</td></tr>
-<tr><td>Description</td><td>Fine white microcrystalline or amorphous powder.</td></tr>
-<tr><td>Content</td><td>Not less than 97 per cent of CaCO<sub>3</sub> on a volatile matter-free basis.</td></tr>
-<tr><td>Volatile matter</td><td>Not more than 1 per cent (determined by drying at 105°C to constant weight).</td></tr>
-<tr><td>Matter insoluble in hydrochloric acid</td><td>Shall comply with the requirement for aluminium, iron, phosphate and matter insoluble in hydrochloric acid in the monograph for chalk in the British Pharmacopoeia 1973 at page 93.</td></tr>
-<tr><td>Arsenic</td><td>Not more than 5 mg per kg.</td></tr>
-<tr><td>Lead</td><td>Not more than 20 mg per kg.</td></tr>
-<tr><td>Other inorganic impurities</td><td>Not more than 100 mg per kg of any of the following substances, namely antimony, copper, chromium, zinc or barium sulphate, or more than 200 mg per kg of any combination of those substances.</td></tr>
-<tr><td>Particle size</td><td>Not more than 0.1 per cent to remain on a sieve of nominal aperture size 150μm and not more than 0.2 per cent to remain on a sieve of nominal aperture size 63μm.</td></tr>
-<tr><td>2. Iron</td><td>(a) not less than 1.65<br>(b) in the form of any, or any combination of two or more, of the following—<br>(i) ferric ammonium citrate conforming to the criteria in the monograph for ferric ammonium citrate contained in the British Pharmacopoeia 1973 at page 201;<br>(ii) green ferric ammonium citrate conforming to the criteria for ammonium ferric citrate contained in the British Pharmaceutical Codex 1973 at page 194;<br>(iii) ferrous sulphate conforming to the criteria in the monograph for ferrous sulphate contained in the British Pharmacopoeia 1988 at page 245;<br>(iv) dried ferrous sulphate conforming to the criteria in the monograph for dried ferrous sulphate contained in the British Pharmacopoeia 1988 at page 245;<br>(v) iron powder conforming to the description, specification and requirements contained in Schedule 2.</td></tr>
-<tr><td>3. Thiamin (Vitamin B<sub>1</sub>)</td><td>(a) not less than 0.24<br>(b) in a form conforming to the criteria in the monograph for thiamine hydrochloride contained in the British Pharmacopoeia 1980 at page 451.</td></tr>
-<tr><td>4. Nicotinic acid</td><td>(a) not less than 1.60<br>(b) in a form conforming to the criteria in the monograph for nicotinic acid contained in the British Pharmacopoeia 1973 at page 318.</td></tr>
-<tr><td><em>or</em> Nicotinamide</td><td>(a) not less than 1.60<br>(b) in a form conforming to the criteria in the monograph for nicotinamide contained in the British Pharmacopoeia 1980 at page 303.</td></tr>
+<tr><td>(1)</td><td>Calcium carbonate</td><td>(a) not less than 300, and<br>(b) not more than 455,<br>(c) conforming with the criteria for E 170 calcium carbonate in the Annex to Commission <a href="https://www.legislation.gov.uk/european/regulation/2012/0231">Regulation (EU)231/2012</a> laying down specifications for food additives listed in Annexes 2 and 3 to Regulation <a href="https://www.legislation.gov.uk/european/regulation/2008/1333">(EC) No 1333/2008</a> of the European Parliament and of the Council.</td></tr>
+<tr><td>(2)</td><td>Iron</td><td>(a) not less than 2.10,<br>(b) in the form of any, or any combination of two or more, of the following—<br>(i) ferric ammonium citrate conforming to the criteria in the monograph for ferric ammonium citrate contained in the British Pharmacopoeia 1973 at page 201;<br>(ii) ferrous sulphate conforming to the criteria in the monograph for ferrous sulfate heptahydrate contained in the British Pharmacopoeia 2023 at page I-1037;<br>(iii) dried ferrous sulphate conforming to the criteria in the monograph for dried ferrous sulfate contained in the British Pharmacopoeia 2023 at page I-1036;<br>(iv) iron powder conforming to the description, specification and requirements contained in Schedule 2.</td></tr>
+<tr><td>(3)</td><td>Thiamin (Vitamin B1)</td><td>(a) not less than 0.24,<br>(b) in a form conforming to the criteria in the monograph for thiamine hydrochloride contained in the British Pharmacopoeia 2023 at page II-1129.</td></tr>
+<tr><td>(4)</td><td>Niacin</td><td>(a) not less than 2.40,<br>(b) in a form conforming to the criteria in the monograph for nicotinic acid contained in the British Pharmacopoeia 2023 at page II-404, or in a form conforming to the criteria in the monograph for nicotinamide contained in the British Pharmacopoeia 2023 at page II-399.</td></tr>
+<tr><td>(5)</td><td>Folic Acid</td><td>(a) 0.250,<br>(b) in the form of pteroylmonoglutamic acid conforming to the criteria in the monograph for folic acid hydrate contained in the British Pharmacopoeia 2023 at page I-1110.</td></tr>
 </tbody>
 </table>
+
+[^f01000]
 
 ## SCHEDULE 2 — Specification for Iron Powder[^c-ce16fc07ac478c8c3dd707171ea43dca]
 
@@ -352,11 +355,17 @@ These Regulations were notified in draft to the European Commission pursuant to 
 
 [^c-935e93b9187d5d49b5270a62f5203953]: Textual amendment: [Reg. 10](https://www.legislation.gov.uk/nisr/1998/24/regulation/10) substituted (13.12.2024) by [The Bread and Flour (Amendment) Regulations (Northern Ireland) 2024 (S.R. 2024/196)](https://www.legislation.gov.uk/nisr/2024/196), [regs. 2(1)(b)](https://www.legislation.gov.uk/nisr/2024/196/regulation/2/1/b), [3(6)](https://www.legislation.gov.uk/nisr/2024/196/regulation/3/6)
 
+[^c-38207424fc34b3a31883e4a2a18a8cdf]: Textual amendment: [Reg. 10A](https://www.legislation.gov.uk/nisr/1998/24/regulation/10A) inserted (13.12.2026) by [The Bread and Flour (Amendment) Regulations (Northern Ireland) 2024 (S.R. 2024/196)](https://www.legislation.gov.uk/nisr/2024/196), [regs. 2(2)(a)](https://www.legislation.gov.uk/nisr/2024/196/regulation/2/2/a), [3(7)](https://www.legislation.gov.uk/nisr/2024/196/regulation/3/7)
+
 [^c-5bc9a33381623c146bb632c667233ebb]: Textual amendment: [Reg. 11](https://www.legislation.gov.uk/nisr/1998/24/regulation/11) revoked (13.12.2014) by [The Food Information Regulations (Northern Ireland) 2014 (S.R. 2014/223)](https://www.legislation.gov.uk/nisr/2014/223), [reg. 1(2)](https://www.legislation.gov.uk/nisr/2014/223/regulation/1/2), [Sch. 6 Pt. 1](https://www.legislation.gov.uk/nisr/2014/223/schedule/6/part/1)
 
 [^c-97817c2aca95fb1afbb61dff3b48f523]: Commencement: [Reg. 12](https://www.legislation.gov.uk/nisr/1998/24/regulation/12) in operation at 9.3.1998, see [reg. 1](https://www.legislation.gov.uk/nisr/1998/24/regulation/1)
 
-[^c-d4f748e5f79dd4dcfdc2d3b4c47e25c3]: Commencement: [Sch. 1](https://www.legislation.gov.uk/nisr/1998/24/schedule/1) in operation at 9.3.1998, see [reg. 1](https://www.legislation.gov.uk/nisr/1998/24/regulation/1)
+[^c-d0d68d7b6d8404fcba057beb18d6cfa3]: Textual amendment: [Sch. 1](https://www.legislation.gov.uk/nisr/1998/24/schedule/1) substituted (13.12.2026) by [The Bread and Flour (Amendment) Regulations (Northern Ireland) 2024 (S.R. 2024/196)](https://www.legislation.gov.uk/nisr/2024/196), [regs. 2(2)(a)](https://www.legislation.gov.uk/nisr/2024/196/regulation/2/2/a), [3(8)](https://www.legislation.gov.uk/nisr/2024/196/regulation/3/8), [Sch. 1](https://www.legislation.gov.uk/nisr/2024/196/schedule/1)
+
+[^f01000]: Footnote: (a)[^c-d0d68d7b6d8404fcba057beb18d6cfa3]
+
+    OJ L 83, 22.3.2012, p. 1–295
 
 [^c-ce16fc07ac478c8c3dd707171ea43dca]: Commencement: [Sch. 2](https://www.legislation.gov.uk/nisr/1998/24/schedule/2) in operation at 9.3.1998, see [reg. 1](https://www.legislation.gov.uk/nisr/1998/24/regulation/1)
 

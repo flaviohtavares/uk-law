@@ -3,13 +3,13 @@ title: The Domestic Energy Efficiency Grants (Amendment) Regulations (Northern I
 id: nisr/1996/417
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-09-10'
-text_date: null
-extent: null
+text_date: '1996-10-07'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/417
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/417/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/417/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # The Domestic Energy Efficiency Grants (Amendment) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 1996-10-07. See https://www.legislation.gov.uk/changes/affected/nisr/1996/417
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 417
 
@@ -36,22 +40,22 @@ Coming into operation
 
 The Department of Economic Development, in exercise of the powers conferred on it by Article 17(1), (2), (3), (4), (5), (6), (7) and (10) of the Social Security (Northern Ireland) Order 1990[^f00001], and of every other power enabling it in that behalf, with the consent of the Department of Finance and Personnel, hereby makes the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-b343f40f04acd6c32cbc8bb7046013a5]
 
 These Regulations may be cited as the Domestic Energy Efficiency Grants (Amendment) Regulations (Northern Ireland) 1996 and shall come into operation on 7th October 1996.
 
-## 2. Interpretation
+## 2. Interpretation[^c-996cd4b01273783b69564310b9e825ec]
 
 In these Regulations—
 
 - “the 1992 Act” means the Social Security Contributions and Benefits (Northern Ireland) Act 1992[^f00002]; and
 - “war disablement pension” means any retired pay, pension or allowance granted in respect of any disablement under powers conferred by or under the Air Force (Constitution) Act 1917, the Personal Injuries (Emergency Provisions) Act 1939, the Pensions (Navy, Army, Air Force and Mercantile Marine) Act 1939, the Polish Resettlement Act 1947 or Part VII or section 151 of the Reserve Forces Act 1980.
 
-## 3. Amendments
+## 3. Amendments[^c-a46a66b0ac657ec9d8cee461ef6c5716]
 
 The Domestic Energy Efficiency Grants Regulations (Northern Ireland) 1994[^f00003] shall be amended in accordance with the following Regulations.
 
-## 4. Persons who may apply for grant
+## 4. Persons who may apply for grant[^c-811277a3a7ab4eed6e68c695161534ce]
 
 (1) For regulation 4(1)(*b*) (persons who may apply for grant) substitute—
 
@@ -84,18 +88,18 @@ The Domestic Energy Efficiency Grants Regulations (Northern Ireland) 1994[^f0000
 
   .
 
-## 5. Grant applications
+## 5. Grant applications[^c-563042b2372d2b10ec253c5cb99ba029]
 
 In regulation 5(3) (application for grant)—
 
 - (a) in sub-paragraphs (*a*) and (*b*) for “in a case where the applicant proposes to carry out the works himself” substitute “in a case where the applicant proposes that the works will not be carried out, or arranged to be carried out, by a network installer”; and
 - (b) for paragraph (*d*)(ii) substitute “the applicant specified the name of a network installer as required by regulation 5(3)(*a*), and”.
 
-## 6. Procedure after applying to administering agency
+## 6. Procedure after applying to administering agency[^c-0768b2eb308a8ad64e79f8c958c96d3f]
 
 In regulation 9(2) (procedure after application to administering agency) for “Except in a case where the applicant proposes to carry out the works himself” substitute “Except in a case where the applicant proposes that someone who is not a network installer will carry out or arrange to carry out the works”.
 
-## 7. Claiming and paying grant
+## 7. Claiming and paying grant[^c-8a6980dc8be4ae10987e107541f0b23a]
 
 In regulation 11 (claim for and payment of grant)—
 
@@ -104,7 +108,7 @@ In regulation 11 (claim for and payment of grant)—
   - (ii) in sub-paragraph (*c*)(ii) for “where the applicant carried out the work himself” substitute “where a network installer did not carry out or arrange to carry out the work”; and
 - (b) in paragraph (4) for “where the work has been carried out by the applicant himself” substitute “where the work has not been carried out or arranged to have been carried out by a network installer”.
 
-## 8. Application
+## 8. Application[^c-d376a3e61796e491c34e95d9d3393a28]
 
 Any amendment made by these Regulations shall not have effect in a case where an application has been made under regulation 5 of the Domestic Energy Efficiency Grants Regulations (Northern Ireland) 1994 (application for a grant to administering agency) before the amendment comes into operation.
 
@@ -134,9 +138,17 @@ Regulations 5, 6, 7(*a*)(i) and (ii) and (*b*) replace references to cases where
 
 [^f00001]: Footnote: S.I. [1990/1511 (N.I. 15)](https://www.legislation.gov.uk/nisi/1990/1511)
 
+[^c-b343f40f04acd6c32cbc8bb7046013a5]: Commencement: Reg. 1 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
+[^c-996cd4b01273783b69564310b9e825ec]: Commencement: Reg. 2 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
 [^f00002]: Footnote: [1992 c. 7](https://www.legislation.gov.uk/ukpga/1992/7)
 
+[^c-a46a66b0ac657ec9d8cee461ef6c5716]: Commencement: Reg. 3 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
 [^f00003]: Footnote: [S.R. 1994 No. 306](https://www.legislation.gov.uk/nisr/1994/306)
+
+[^c-811277a3a7ab4eed6e68c695161534ce]: Commencement: Reg. 4 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
 
 [^f00004]: Footnote: S.I. [1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705)
 
@@ -145,3 +157,11 @@ Regulations 5, 6, 7(*a*)(i) and (ii) and (*b*) replace references to cases where
 [^f00006]: Footnote: S.I. [1983/883](https://www.legislation.gov.uk/uksi/1983/883); Article 26A was inserted by S.I. [1983/1116](https://www.legislation.gov.uk/uksi/1983/1116) and amended by S.I. [1983/1521](https://www.legislation.gov.uk/uksi/1983/1521), S.I. [1986/592](https://www.legislation.gov.uk/uksi/1986/592), [1990/1308](https://www.legislation.gov.uk/uksi/1990/1308), [1991/766](https://www.legislation.gov.uk/uksi/1991/766), [1992/710](https://www.legislation.gov.uk/uksi/1992/710) and [1995/766](https://www.legislation.gov.uk/uksi/1995/766)
 
 [^f00007]: Footnote: Article 25A was inserted by S.I. [1983/1164](https://www.legislation.gov.uk/uksi/1983/1164) and amended by S.I. [1983/1540](https://www.legislation.gov.uk/uksi/1983/1540), [1986/628](https://www.legislation.gov.uk/uksi/1986/628), [1990/1300](https://www.legislation.gov.uk/uksi/1990/1300), [1991/708](https://www.legislation.gov.uk/uksi/1991/708) and [1992/702](https://www.legislation.gov.uk/uksi/1992/702); Article 48A was inserted by S.I. [1984/1289](https://www.legislation.gov.uk/uksi/1984/1289)
+
+[^c-563042b2372d2b10ec253c5cb99ba029]: Commencement: Reg. 5 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
+[^c-0768b2eb308a8ad64e79f8c958c96d3f]: Commencement: Reg. 6 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
+[^c-8a6980dc8be4ae10987e107541f0b23a]: Commencement: Reg. 7 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)
+
+[^c-d376a3e61796e491c34e95d9d3393a28]: Commencement: Reg. 8 in operation at 7.10.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/417/regulation/1)

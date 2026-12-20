@@ -3,13 +3,13 @@ title: Education (Assessment Arrangements for Key Stage 3) Order (Northern Irela
 id: nisr/1996/364
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-08-06'
-text_date: null
-extent: null
+text_date: '1996-09-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/364
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/364/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1996/364/data.pdf
 pending_changes: 8
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Education (Assessment Arrangements for Key Stage 3) Order (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (8).** Text as at 1996-09-01. See https://www.legislation.gov.uk/changes/affected/nisr/1996/364
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1996 No. 364
 
@@ -34,19 +38,19 @@ Coming into operation in accordance with Article 1
 
 The Department of Education, in exercise of the powers conferred on it by Article 7(1)(*b*), (2)(*a*)(ii) and (6) of the Education Reform (Northern Ireland) Order 1989[^f00001] and of every other power enabling it in that behalf, hereby makes the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-498ecc1e72ea10af42ae369c50f0dce1]
 
 (1) This Order may be cited as the Education (Assessment Arrangements for Key Stage 3) Order (Northern Ireland) 1996 and, subject to paragraph (2), shall come into operation on 1st September 1996.
 
 (2) This Order shall not take effect until 1st August 1997 insofar as it applies to pupils who are in an Irish speaking school.
 
-## 2. Application
+## 2. Application[^c-f8d9bf219ad76526bd0575bb36bf1b9c]
 
 (1) Subject to paragraph (2) the provisions of this Order shall apply in respect of pupils in grant-aided schools who are in the third year of the third key stage.
 
 (2) This Order shall not have effect in relation to a pupil in respect of whom a board is maintaining a statement of special educational needs under Article 31 of the 1986 Order and who, on the making of an assessment of his special educational needs, has been assessed by that board under Article 29 of that Order as having severe learning difficulties.
 
-## 3. Interpretation
+## 3. Interpretation[^c-4fc8f0652d4cf84a19ddaea707c3b64b]
 
 In this Order—
 
@@ -59,13 +63,13 @@ In this Order—
 - “the 1986 Order” means the Education and Libraries (Northern Ireland) Order 1986[^f00004];
 - “the 1989 Order” means the Education Reform (Northern Ireland) Order 1989.
 
-## 4. Duty to carry out assessment
+## 4. Duty to carry out assessment[^c-1ddcc0bcb548bb309c990bbf1756ddbb]
 
 (1) It shall be the duty of the principal of the school to make arrangements for an assessment of each pupil’s attainment in the relevant subjects specified in paragraph (2) to be carried out in accordance with the provisions of this Order.
 
 (2) Each pupil shall be assessed in English, Mathematics and Science at or near the end of the third key stage for the purpose of ascertaining what he has achieved in relation to the attainment targets for that key stage.
 
-## 5. Assessment by teachers
+## 5. Assessment by teachers[^c-15fc2732129f6b5e0a343470970033d5]
 
 (1) In relation to each relevant subject, each pupil shall be assessed by a teacher in accordance with this Article in the period commencing on 1st January and ending on a date in the same school year specified in the Assessment Document (both dates inclusive) and a record of the results shall be made by that teacher not later than a date specified in the Assessment Document.
 
@@ -77,11 +81,11 @@ In this Order—
 
 (5) In making an assessment of a pupil under this Article a teacher shall take into account the results of assessment units taken by that pupil under paragraph (3) and may also take into account the results of any other assessment units taken by that pupil other than those taken under that paragraph and any previous assessment of that pupil (whether or not made by that teacher).
 
-## 6. Information to be provided to the Council
+## 6. Information to be provided to the Council[^c-7198af5af3ac6705fd06e565d14234af]
 
 It shall be the duty of the principal of the school, in respect of each pupil, to send notification to the Council comprising the information, in the form and by the dates, specified in the Assessment Document.
 
-## 7. Calculation of pupils' levels of attainment
+## 7. Calculation of pupils' levels of attainment[^c-dff0a31087f60f5df9eef81f2536e6e0]
 
 (1) Subject to paragraph (2) each pupil’s level of attainment in each relevant subject shall be calculated in accordance with the arrangements specified in the Assessment Document and the Council shall send notification to the school comprising the following information—
 
@@ -97,7 +101,7 @@ It shall be the duty of the principal of the school, in respect of each pupil, t
 
 (3) Where the average calculated under paragraph (2) is not a whole number it shall be rounded to the nearest whole number, the fraction of one half being rounded upwards to the next whole number.
 
-## 8. Arrangements for review
+## 8. Arrangements for review[^c-b54c56fb2b2c3e19f4ee0496c4cbe210]
 
 (1) The Council shall set in place arrangements to review the information sent to the Council under Article 6.
 
@@ -106,7 +110,7 @@ It shall be the duty of the principal of the school, in respect of each pupil, t
 - (a) to determine whether the standards of assessment in a school are appropriate; and
 - (b) to review the marking of assessment units.
 
-## 9. External tests
+## 9. External tests[^c-95f45fe230f0832ab6e5ef78b54d354f]
 
 (1) Subject to Article 10(4) and (5) it shall be the duty of the principal of the school to make arrangements for each pupil to take tests set by the Council in each relevant subject at a date and time and in accordance with arrangements specified in the Assessment Document.
 
@@ -116,7 +120,7 @@ It shall be the duty of the principal of the school, in respect of each pupil, t
 - (b) the percentage of pupils at the school in the third year of the third key stage achieving each level of attainment; and
 - (c) the percentage of all pupils in Northern Ireland at the third key stage achieving each level of attainment.
 
-## 10. Exemptions
+## 10. Exemptions[^c-ff009a9a599094bcae4bbfa845b15c11]
 
 (1) Where, under Articles 14 (development work and experiments), 15 (exceptions by regulations), 16 (pupils with statements of special educational needs) or 17 (temporary exceptions for individual pupils) of the 1989 Order, a pupil has been exempted from one or more attainment targets in a relevant subject that pupil shall be assessed by a teacher in accordance with Article 5 only in relation to the remaining attainment targets in that subject and where a pupil has been exempted from a relevant subject as a whole Article 4 shall not apply in respect of that subject.
 
@@ -138,7 +142,7 @@ Assistant Secretary
 
 Article 3
 
-### Part 1
+### Part 1[^c-764fa2d25605ab07d0992dfa462bdab9]
 
 - English
   - Key Stages 3 and 4
@@ -150,7 +154,7 @@ Article 3
   - Key Stages 3 and 4
   - Programmes of Study and Attainment Targets[^f00007]
 
-### Part 2
+### Part 2[^c-d9deae0d4c326d9408ca09487d6978b1]
 
 - The Curriculum (Programme of Study and Attainment Targets in English at Key Stages 3 and 4) Order (Northern Ireland) 1996[^f00008]
 - The Curriculum (Programme of Study and Attainment Targets in Mathematics at Key Stages 3 and 4) Order (Northern Ireland) 1996[^f00009]
@@ -174,17 +178,41 @@ The Order also provides for other matters of detail of the assessment arrangemen
 
 [^f00001]: Footnote: S.I. [1989/2406 (N.I. 20)](https://www.legislation.gov.uk/nisi/1989/2406) as amended by S.I. [1996/274 (N.I. 1)](https://www.legislation.gov.uk/nisi/1996/274) Article 35(2)
 
+[^c-498ecc1e72ea10af42ae369c50f0dce1]: Commencement: Art. 1 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-f8d9bf219ad76526bd0575bb36bf1b9c]: Commencement: Art. 2 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-4fc8f0652d4cf84a19ddaea707c3b64b]: Commencement: Art. 3 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
 [^f00002]: Footnote: ISBN 0 337 04309 4
 
 [^f00003]: Footnote: Established under S.I. [1989/2406 (N.I. 20)](https://www.legislation.gov.uk/nisi/1989/2406) Article 17A as inserted by S.I. [1993/2810 (N.I. 12)](https://www.legislation.gov.uk/nisi/1993/2810) Article 34
 
 [^f00004]: Footnote: S.I. [1986/594 (N.I. 3)](https://www.legislation.gov.uk/nisi/1986/594)
 
+[^c-1ddcc0bcb548bb309c990bbf1756ddbb]: Commencement: Art. 4 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-15fc2732129f6b5e0a343470970033d5]: Commencement: Art. 5 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-7198af5af3ac6705fd06e565d14234af]: Commencement: Art. 6 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-dff0a31087f60f5df9eef81f2536e6e0]: Commencement: Art. 7 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-b54c56fb2b2c3e19f4ee0496c4cbe210]: Commencement: Art. 8 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-95f45fe230f0832ab6e5ef78b54d354f]: Commencement: Art. 9 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-ff009a9a599094bcae4bbfa845b15c11]: Commencement: Art. 10 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
+[^c-764fa2d25605ab07d0992dfa462bdab9]: Commencement: Sch. Pt. 1 in operation at 1.9.1996 with effect in accordance with art. 1(2)
+
 [^f00005]: Footnote: ISBN 0 337 04295 4
 
 [^f00006]: Footnote: ISBN 0 337 04294 2
 
 [^f00007]: Footnote: ISBN 0 337 04295 0
+
+[^c-d9deae0d4c326d9408ca09487d6978b1]: Commencement: Sch. Pt. 2 in operation at 1.9.1996 with effect in accordance with art. 1(2)
 
 [^f00008]: Footnote: [S.R. 1996 No. 340](https://www.legislation.gov.uk/nisr/1996/340)
 

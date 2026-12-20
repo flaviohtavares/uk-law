@@ -309,7 +309,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **1996**
 
 - [Disability Discrimination (Guidance and Code of Practice) (Appointed Day) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/549-disability-discrimination-guidance-and-code-of-practice-appointed-day-order-nort.md) *(as originally made)*
-- [The Disability Discrimination (Employment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/419-the-disability-discrimination-employment-regulations-northern-ireland-1996.md) *(as originally made)*
+- [The Disability Discrimination (Employment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/419-the-disability-discrimination-employment-regulations-northern-ireland-1996.md) *(changes pending)*
 - [The Disability Discrimination (Employment) Regulations 1996](../uk-parliament/regulations/1996/1000-1499/1456-the-disability-discrimination-employment-regulations-1996.md) *(as originally made)*
 - [The Disability Discrimination (Guidance and Code Of Practice) (Appointed Day) Order 1996](../uk-parliament/regulations/1996/1500-1999/1996-the-disability-discrimination-guidance-and-code-of-practice-appointed-day-order.md) *(as originally made)*
 - [The Disability Discrimination (Meaning of Disability) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/421-the-disability-discrimination-meaning-of-disability-regulations-northern-ireland.md) *(as originally made)*

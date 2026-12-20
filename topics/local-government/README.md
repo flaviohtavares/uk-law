@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **LOCAL GOVERNMENT**.
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Local Government Act 1992](../../uk-parliament/acts/public/1992/19-local-government-act-1992.md) — 618 regulations on this topic made under it
-- [Local Democracy, Economic Development and Construction Act 2009](../../uk-parliament/acts/public/2009/20-local-democracy-economic-development-and-construction-act-2009/README.md) *(changes pending)* — 418 regulations on this topic made under it
+- [Local Democracy, Economic Development and Construction Act 2009](../../uk-parliament/acts/public/2009/20-local-democracy-economic-development-and-construction-act-2009/README.md) *(changes pending)* — 420 regulations on this topic made under it
 - [Local Government Act 1972](../../uk-parliament/acts/public/1972/70-local-government-act-1972/README.md) *(changes pending)* — 403 regulations on this topic made under it
 - [Local Government Act 1988](../../uk-parliament/acts/public/1988/9-local-government-act-1988/README.md) *(changes pending)* — 241 regulations on this topic made under it
 - [Local Government Act 2000](../../uk-parliament/acts/public/2000/22-local-government-act-2000/README.md) *(changes pending)* — 212 regulations on this topic made under it
@@ -56,11 +56,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-3612 in force, by year:
+3614 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 58 |
+| [2026](2026.md) | 60 |
 | [2025](2025.md) | 42 |
 | [2024](2024.md) | 52 |
 | [2023](2023.md) | 73 |

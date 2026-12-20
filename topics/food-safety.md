@@ -15,7 +15,7 @@ Laws in force under the legislation.gov.uk subject heading **FOOD SAFETY**. Repe
 
 - [The Heads of Sheep and Goats (Treatment and Disposal) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/428-the-heads-of-sheep-and-goats-treatment-and-disposal-regulations-northern-ireland.md) *(as originally made)*
 - [The Specified Bovine Material (Treatment and Disposal) (No. 3) (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/594-the-specified-bovine-material-treatment-and-disposal-no-3-amendment-regulations.md) *(as originally made)*
-- [The Specified Bovine Material (Treatment and Disposal) (No. 3) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/390-the-specified-bovine-material-treatment-and-disposal-no-3-regulations-northern-i.md) *(as originally made)*
+- [The Specified Bovine Material (Treatment and Disposal) (No. 3) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/390-the-specified-bovine-material-treatment-and-disposal-no-3-regulations-northern-i.md) *(changes pending)*
 
 **1994**
 
