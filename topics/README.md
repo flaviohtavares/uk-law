@@ -104,7 +104,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Civil Partnership](civil-partnership.md) | 6 | 132 |
 | [Civil Proceedings](civil-proceedings.md) | 0 | 24 |
 | [Civil Registration](civil-registration.md) | 1 | 13 |
-| [Clean Air](clean-air.md) | 2 | 98 |
+| [Clean Air](clean-air.md) | 2 | 97 |
 | [Clerk of the Crown in Chancery](clerk-of-the-crown-in-chancery.md) | 2 | 12 |
 | [Climate Change](climate-change.md) | 3 | 121 |
 | [Climate Change Levy](climate-change-levy.md) | 1 | 66 |
@@ -191,7 +191,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Drainage](drainage.md) | 0 | 4 |
 | [Ecclesiastical Law](ecclesiastical-law.md) | 19 | 220 |
 | [Economic Development](economic-development.md) | 0 | 5 |
-| [Education](education/README.md) | 76 | 4614 |
+| [Education](education/README.md) | 76 | 4613 |
 | [Electoral Commission](electoral-commission.md) | 0 | 16 |
 | [Electricity](electricity.md) | 12 | 559 |
 | [Electromagnetic Compatibility](electromagnetic-compatibility.md) | 0 | 22 |
@@ -435,7 +435,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Payment Scheme](payment-scheme.md) | 2 | 37 |
 | [Peace Treaties](peace-treaties.md) | 0 | 5 |
 | [Pension](pension.md) | 0 | 11 |
-| [Pensions](pensions/README.md) | 47 | 2051 |
+| [Pensions](pensions/README.md) | 47 | 2050 |
 | [Pensions (Northern Ireland)](pensions-northern-ireland.md) | 0 | 6 |
 | [Period Products (Free Provision)](period-products-free-provision.md) | 0 | 10 |
 | [Pesticides](pesticides.md) | 0 | 76 |

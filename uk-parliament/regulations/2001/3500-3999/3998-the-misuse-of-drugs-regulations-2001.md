@@ -3,15 +3,15 @@ title: The Misuse of Drugs Regulations 2001
 id: uksi/2001/3998
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2001-12-13'
-text_date: '2026-06-11'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2001/3998
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2001/3998/pdfs/uksi_20013998_en.pdf
 - http://www.legislation.gov.uk/uksi/2001/3998/data.pdf
-pending_changes: 17
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Misuse of Drugs Regulations 2001
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2026-06-11. See https://www.legislation.gov.uk/changes/affected/uksi/2001/3998
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -93,7 +93,7 @@ These Regulations may be cited as the Misuse of Drugs Regulations 2001 and shall
 - [^c-6d7740dade1b9d05ad8433f7f2ea28e6]...
 - “[^c-4e0b5972f9329b1363575b145c8f0f1a]**medical purposes**” means the purposes of preventative medicine, medical diagnosis, medical research or the provision of medical care and treatment;
 - “medicinal product” has the same meaning as in the Human Medicines Regulations 2012;
-- “[^c-867713794134d7e93830339065809f2c]NHS Business Services Authority” means the special health authority established under Article 2 of the NHS Business Services Authority (Awdurdod Gwasanaethau Busnes y GIG) (Establishment and Constitution) Order 2005;
+- “NHS Business Services Authority” means the special health authority established under Article 2 of the NHS Business Services Authority (Awdurdod Gwasanaethau Busnes y GIG) (Establishment and Constitution) Order 2005;[^c-867713794134d7e93830339065809f2c]
 - “**nitrous oxide**” includes any preparation or other product containing nitrous oxide;
 - “the Northern Ireland Central Services Agency for the Health and Social Services” means the body established under Article 26 of the Health and Personal Social Services (Northern Ireland) Order 1972;
 - “nurse independent prescriber” has the same meaning as in[^c-e5d29733eb1a2ef3ab87777b1a4ecd68] the Human Medicines Regulations 2012, and such a person may only prescribe controlled drugs in accordance with regulation 6B;
@@ -107,6 +107,7 @@ These Regulations may be cited as the Misuse of Drugs Regulations 2001 and shall
 - “patient group direction” has the same meaning as in[^c-a43c9df514c716414e65c4d86a9ee351] the Human Medicines Regulations 2012;
 - “pharmacist” has the same meaning as in[^c-198b11b7c33ba32e1dff54b108cfc404] the Human Medicines Regulations 2012[^c-c6b12340d1a9e5c0b7a6aed0ff83553d];
 - “pharmacist independent prescriber” has the same meaning as in[^c-b2916900b6f79e9039223c9894d49031] the Human Medicines Regulations 2012, and such a person may only prescribe controlled drugs in accordance with regulation 6B;
+- “[^c-c0af07147a2601025c44d2191d8015f4]**pharmacy technician**” means a person registered in Part 2 of the register of pharmacists and pharmacy technicians maintained under article 19(1) and (2) of the Pharmacy Order 2010;
 - “[^c-d959df314b99d91fe27e0ef46b1abb62]**physiotherapist independent prescriber**” has the same meaning as in the Human Medicines Regulations 2012;
 - “**podiatrist independent prescriber**” has the same meaning as in the Human Medicines Regulations 2012”;
 - “prescriber identification number” means the number recorded against a person’s name by the relevant National Health Service agency for the purposes of that person’s private prescribing;
@@ -129,8 +130,8 @@ These Regulations may be cited as the Misuse of Drugs Regulations 2001 and shall
 - registered physiotherapist” has the same meaning as in[^c-0eadb1a1c0d1d077b6e457779fefa183] the Human Medicines Regulations 2012;
 - “[^c-be4f325a797191c27e5a9b189b2d837e]**registered podiatrist**” has the same meaning as in the Human Medicines Regulations 2012 (but see regulation 8(8A) of these Regulations);
 - “registered radiographer” has the same meaning as in the Human Medicines Regulations 2012;
-- “relevant National Health Service agency” means, for England and Wales, the[^c-04d98e805ab608fe74fa2eb5c09284ae] NHS Business Services Authority; for Scotland, the Common Services Agency for the health service; and for Northern Ireland, the Northern Ireland Central Services Agency for the Health and Social Services;
-- “retail dealer” means a person lawfully conducting a retail pharmacy business or a pharmacist engaged in supplying drugs to the public at a health centre within the meaning of the Medicines Act 1968;
+- “relevant National Health Service agency” means, for England and Wales, the NHS Business Services Authority; for Scotland, the Common Services Agency for the health service; and for Northern Ireland, the Northern Ireland Central Services Agency for the Health and Social Services;[^c-04d98e805ab608fe74fa2eb5c09284ae]
+- “retail dealer” means a person lawfully conducting a retail pharmacy business or a pharmacist or pharmacy technician[^c-e8331128e2b4a058e4839b0827fbbd1e] engaged in supplying drugs to the public at a health centre within the meaning of the Medicines Act 1968;
 - [^c-2ecb3f0ee140e418b1d549768e0d5405]...
 - “specialist community public health nurse” means a registered nurse or midwife who is also registered in the Specialist Community Public Health Nurses' Part of the professional register and against whose name in that Part of the register there is an annotation that she has a qualification in health visiting;[^c-3b295519f50988e43dc0d66a67e0081d]
 - [^c-2ecb3f0ee140e418b1d549768e0d5405]...
@@ -227,11 +228,11 @@ Where any person is authorised by a licence of the Secretary of State issued und
 
 (1) Notwithstanding the provisions of section 4(1)(b) of the Act, any person who is lawfully in possession of a controlled drug may supply that drug to the person from whom he obtained it.
 
-(2) Notwithstanding the provisions of section 4(1)(b) of the Act, any person who has in his possession a drug specified in Schedule 2, 3, 4 or 5 which has been supplied by or on the prescription of a practitioner ,[^c-a78be0cc0a9fbcb76898e15e00a466ae] [^c-77489b6d29b40eb728781452fdac11a0]... a registered nurse, a pharmacist independent prescriber,[^c-c46f1b606858000511a41e0b826f66a0] a physiotherapist independent prescriber, a chiropodist independent prescriber,[^c-676e30e045d0d759c53dc7f7212a74a3] a supplementary prescriber[^c-bc9a05d9be16a98600c3faff4a316ec2] , a paramedic independent prescriber, a therapeutic radiographer independent prescriber[^c-079b3549a642bedca814a9bfb68f3eb8] or a person specified in Schedule 8 acting in accordance with a patient group direction[^c-47f178057a60ee936d4ea80227665c94] for the treatment of that person, or of a person whom he represents, may supply that drug to any doctor, dentist or pharmacist for the purpose of destruction.
+(2) Notwithstanding the provisions of section 4(1)(b) of the Act, any person who has in his possession a drug specified in Schedule 2, 3, 4 or 5 which has been supplied by or on the prescription of a practitioner ,[^c-a78be0cc0a9fbcb76898e15e00a466ae] [^c-77489b6d29b40eb728781452fdac11a0]... a registered nurse, a pharmacist independent prescriber,[^c-c46f1b606858000511a41e0b826f66a0] a physiotherapist independent prescriber, a chiropodist independent prescriber,[^c-676e30e045d0d759c53dc7f7212a74a3] a supplementary prescriber[^c-bc9a05d9be16a98600c3faff4a316ec2] , a paramedic independent prescriber, a therapeutic radiographer independent prescriber[^c-079b3549a642bedca814a9bfb68f3eb8] or a person specified in Schedule 8 acting in accordance with a patient group direction[^c-47f178057a60ee936d4ea80227665c94] for the treatment of that person, or of a person whom he represents, may supply that drug to any doctor, dentist , pharmacist or pharmacy technician[^c-c740da9a6d276ad322a94075069b93ff] for the purpose of destruction.
 
-(2A)[^c-bb27357fbc345de564b375331d24522f] Notwithstanding the provisions of section 4(1)(b) of the Act, a person who is in possession of a drug specified in Schedule 5 and who has been supplied that drug by a registered chiropodist or registered podiatrist, may supply that drug to any doctor, dentist or pharmacist for the purpose of destruction.
+(2A)[^c-bb27357fbc345de564b375331d24522f] Notwithstanding the provisions of section 4(1)(b) of the Act, a person who is in possession of a drug specified in Schedule 5 and who has been supplied that drug by a registered chiropodist or registered podiatrist, may supply that drug to any doctor, dentist , pharmacist or pharmacy technician[^c-439b4af7eb09e9f3e340fa1be4458c1f] for the purpose of destruction.
 
-(3) Notwithstanding the provisions of section 4(1)(b) of the Act, any person who is lawfully in possession of a drug specified in Schedule 2, 3, 4 or 5 which has been supplied by or on the prescription of a veterinary practitioner or veterinary surgeon for the treatment of animals may supply that drug to any veterinary practitioner, veterinary surgeon or pharmacist for the purpose of destruction.
+(3) Notwithstanding the provisions of section 4(1)(b) of the Act, any person who is lawfully in possession of a drug specified in Schedule 2, 3, 4 or 5 which has been supplied by or on the prescription of a veterinary practitioner or veterinary surgeon for the treatment of animals may supply that drug to any veterinary practitioner, veterinary surgeon , pharmacist or pharmacy technician[^c-fa0b0ca607b6174272afb66e170a7e90] for the purpose of destruction.
 
 (4) It shall not by virtue of section 4(1)(b) or 5(1) of the Act be unlawful for any person in respect of whom a licence has been granted and is in force under section 16(1) of the Wildlife and Countryside Act 1981 [^c15821361] to supply, offer to supply or have in his possession any drug specified in Schedule 2 or 3 for the purposes for which that licence was granted.
 
@@ -264,7 +265,7 @@ Where any person is authorised by a licence of the Secretary of State issued und
 (2) The persons referred to in paragraph (1) are—
 
 - (a) a practitioner;
-- (b) a pharmacist;
+- (b) a pharmacist or pharmacy technician[^c-8c64b78c3ddeeed67dc3b4f9179c4444];
 - (c) a person employed or engaged in the lawful provision of drug treatment services
 - (d)[^c-279e8ca7abc4ac5289900c5ee8e3070f] a supplementary prescriber acting under and in accordance with the terms of a clinical management plan ; and[^c-f7eefbceeed9a8562cc65cd9bdaf7f29]
 - (e) a nurse independent prescriber.
@@ -354,7 +355,7 @@ Where any person is authorised by a licence of the Secretary of State issued und
 
 (1) Notwithstanding the provisions of section 4(1)(a) of the Act—
 
-- (a) a practitioner or pharmacist, acting in his capacity as such, may manufacture or compound any drug specified in Schedule 2 or 5;
+- (a) a practitioner , pharmacist or pharmacy technician,[^c-60f7a8df0769a84198e70fe3db2f574a] acting in his capacity as such, may manufacture or compound any drug specified in Schedule 2 or 5;
 - (b) a person lawfully conducting a retail pharmacy business and acting in his capacity as such may, at the registered pharmacy at which he carries on that business, manufacture or compound any drug specified in Schedule 2 or 5;
 - (c)[^c-f6e09db01251896c26c295fb9476b971] a nurse independent prescriber acting in her capacity as such, or a supplementary prescriber acting under and in accordance with the terms of a clinical management plan, may compound any drug specified in Schedule 2 or 5 for the purposes of administration in accordance with regulation 7;
 - (d) any person acting in accordance with the written directions of a doctor, a dentist, a nurse independent prescriber, a pharmacist independent prescriber, paramedic independent prescriber, therapeutic radiographer independent prescriber[^c-408b03e3f26f95b8657ffc341655621a] or a supplementary prescriber acting under and in accordance with the terms of a clinical management plan, may compound any drug specified in Schedule 2 or 5 for the purposes of administration in accordance with regulation 7
@@ -362,7 +363,7 @@ Where any person is authorised by a licence of the Secretary of State issued und
 (2) Notwithstanding the provisions of section 4(1)(b) of the Act, any of the following persons, that is to say—
 
 - (a) a practitioner;
-- (b) a pharmacist;
+- (b) a pharmacist or pharmacy technician[^c-7a3a2bcd904215d04f5a60041746b1b9];
 - (c) a person lawfully conducting a retail pharmacy business;
 - (d) the person in charge or acting person in charge of a hospital or care home[^c-52c9820aef2742c35aac0c514a7d6a2d] which is wholly or mainly maintained by a public authority out of public funds or by a charity or by voluntary subscriptions;
 - (da)[^c-54fff748c91eaff19dec6150ae28f2e2] the person in charge or acting person in charge of an organisation providing ambulance services;
@@ -377,7 +378,7 @@ Where any person is authorised by a licence of the Secretary of State issued und
 
 may, when acting in his capacity as such, supply or offer to supply any drug specified in Schedule 2 or 5 to any person who may lawfully have that drug in his possession, except that nothing in this paragraph authorises—
 
-- (i) the person in charge or acting person in charge of a hospital, organisation providing ambulance services[^c-3e3cd79ba85a181e592edceb73c2a6ae] or care home, having a pharmacist responsible for the dispensing and supply of medicines, to supply or offer to supply any drug; [^c-a2c02ce8771bbcfd2a246b0224072d1b]...
+- (i) the person in charge or acting person in charge of a hospital, organisation providing ambulance services[^c-3e3cd79ba85a181e592edceb73c2a6ae] or care home, having a pharmacist or pharmacy technician[^c-cbc1a526eb8a19cfb2ef46778ffe7500] responsible for the dispensing and supply of medicines, to supply or offer to supply any drug; [^c-a2c02ce8771bbcfd2a246b0224072d1b]...
 - (ii) a senior registered nurse, acting senior registered nurse or registered midwife[^c-703ee859e1a4d5de30536ff5d3a2d34c] for the time being in charge of a ward, theatre or other department to supply any drug otherwise than for administration to a patient in that ward, theatre or department in accordance with the directions of a doctor, dentist, supplementary prescriber acting under and in accordance with the terms of a clinical management plan or, subject to paragraph (2A), a nurse independent prescriber[^c-04d0e86a9fe0b1d4e8a734a82a0b2efb] or a pharmacist independent prescriber[^c-ece2e3b3243405e19f1a1bdc0ef6df92]; or
 - (iii)[^c-b8f72e314d861a6b28c06228c5b01785] an operating department practitioner to supply any drug otherwise than for administration to a patient in a ward, theatre or other department in accordance with the directions of a doctor, dentist, supplementary prescriber acting under and in accordance with the terms of a clinical management plan or, subject to paragraph (2A), a nurse independent prescriber or a pharmacist independent prescriber[^c-902017a0c0cd3be4dbcde54792f2a055].
 - (iv)[^c-f935305936b654a5a91ecc68e3d5e20d] the person in charge or acting person in charge of an organisation providing ambulance services to supply any drugs other than directly to employees of the organisation for the immediate treatment of sick or injured persons.
@@ -426,7 +427,7 @@ may supply or offer to supply any drug specified in Schedule 2 or 5—
 
 (1) Notwithstanding the provisions of section 4(1)(a) of the Act—
 
-- (a) a practitioner or pharmacist, acting in his capacity as such, may manufacture or compound any drug specified in Schedule 3 or 4;
+- (a) a practitioner , pharmacist or pharmacy technician,[^c-dbd25be0257bc45e3670d60621478b36] acting in his capacity as such, may manufacture or compound any drug specified in Schedule 3 or 4;
 - (b) a person lawfully conducting a retail pharmacy business and acting in his capacity as such may, at the registered pharmacy at which he carries on that business, manufacture or compound any drug specified in Schedule 3 or 4;
 - (c) a person who is authorised by a written authority issued by the Secretary of State under and for the purposes of this sub-paragraph and for the time being in force may, at the premises specified in that authority and in compliance with any conditions so specified, produce any drug specified in Schedule 3 or 4;
 - (d)[^c-f9df490ae9d087006bce2013f4e97367] a nurse independent prescriber acting in her capacity as such, or a supplementary prescriber acting under and in accordance with the terms of a clinical management plan, may compound any drug specified in Schedule 3 or 4 for the purposes of administration in accordance with regulation 7;
@@ -435,7 +436,7 @@ may supply or offer to supply any drug specified in Schedule 2 or 5—
 (2) Notwithstanding the provisions of section 4(1)(b) of the Act, any of the following persons, that is to say—
 
 - (a) a practitioner;
-- (b) a pharmacist;
+- (b) a pharmacist or pharmacy technician[^c-7baf8fa4c196efe53b0f59599ff16615];
 - (c) a person lawfully conducting a retail pharmacy business;
 - (d) a person in charge of a laboratory the recognised activities of which consist in, or include, the conduct of scientific education or research;
 - (e) a public analyst appointed under section 27 of the Food Safety Act 1990;
@@ -455,7 +456,7 @@ may, when acting in his capacity as such, supply or offer to supply any drug spe
 
 may, when acting in his capacity as such, supply or offer to supply any drug specified in Schedule 3, or any drug specified in Schedule 4 [^c-142b28925f923d1dd13dab26358911bd]..., to any person who may lawfully have that drug in his possession, except that nothing in this paragraph authorises—
 
-- (i) the person in charge or acting person in charge of a hospital, organisation providing ambulance services[^c-9cfc0e77313182e05a79b5ad2fa50103] or care home[^c-8363e08063c8016bfb2cedd5a23e5707], having a pharmacist responsible for the dispensing and supply of medicines, to supply or offer to supply any drug;
+- (i) the person in charge or acting person in charge of a hospital, organisation providing ambulance services[^c-9cfc0e77313182e05a79b5ad2fa50103] or care home[^c-8363e08063c8016bfb2cedd5a23e5707], having a pharmacist or pharmacy technician[^c-200e936a4c4d127b3bb0e1dea6925456] responsible for the dispensing and supply of medicines, to supply or offer to supply any drug;
 - (ii) a senior registered nurse, acting senior registered nurse or registered midwife[^c-d0bbf3a1cdb9d8c14e37477ee1c65d70] for the time being in charge of a ward, theatre or other department to supply any drug otherwise than for administration to a patient in that ward, theatre or department in accordance with the directions of a doctor, dentist, supplementary prescriber acting under and in accordance with the terms of a clinical management plan or, subject to paragraph (3A), a nurse independent prescriber[^c-486e2bc7101a49fdbfeee401ceba87c4] or a pharmacist independent prescriber[^c-6bfd8ee4fa4ac7a46768eb17852d9292]; or
 - (iii)[^c-1a8a17d54acb15f881818f5e33d40042] an operating department practitioner to supply any drug otherwise than for administration to a patient in a ward, theatre or other department in accordance with the directions of a doctor, dentist, supplementary prescriber acting under and in accordance with the terms of a clinical management plan or, subject to paragraph (3A), a nurse independent prescriber or a pharmacist independent prescriber[^c-2bad3c5857b2e4c6a2c88ce7f259ecc3].
 - (iv)[^c-0f907a9c95f3a6cd745e684e979b4ee8] the person in charge or acting person in charge of an organisation providing ambulance services to supply any drugs other than directly to employees of the organisation for the immediate treatment of sick or injured persons.
@@ -674,7 +675,7 @@ and any requisition obtained for the purposes of this paragraph shall be retaine
 
 (1A)[^c-94a459eaaa9e3cdf390eeec33fea5c02] [^c-20caf67cd5c418cb5a6aa8d8a097c107]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1B) Nothing in this regulation prevents the issue of a prescription, other than a health prescription, which is not written on a prescription form provided by NHS England[^c-c27d7bb285d198c1e68cc77725b4e512] or an equivalent body for the purposes of private prescribing, containing a controlled drug other than a drug specified in Schedule 4 or 5, where the person issuing the prescription believes on reasonable grounds that the drug will be supplied by a pharmacist in a hospital.
+(1B) Nothing in this regulation prevents the issue of a prescription, other than a health prescription, which is not written on a prescription form provided by NHS England[^c-c27d7bb285d198c1e68cc77725b4e512] or an equivalent body for the purposes of private prescribing, containing a controlled drug other than a drug specified in Schedule 4 or 5, where the person issuing the prescription believes on reasonable grounds that the drug will be supplied by a pharmacist or pharmacy technician[^c-876f7e4175f432bcca50cf7107b238ce] in a hospital.
 
 (2)[^c-70d1c5a22f561e82f08af2972537eee8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -718,7 +719,7 @@ and any requisition obtained for the purposes of this paragraph shall be retaine
 - (d) before the appropriate date[^c-a14bafc9994ce61bee41c055bf23b1d9];
 - (e) subject to paragraph (4)[^c-0ebe54d9563ac5cf1ff5d04d3d97f3a6], later than twenty-eight days[^c-6727953dc8a69312261b702848c88919] after the appropriate date.
 
-(1A)[^c-0e0beb04deb6cd7761c1088d29046262] A pharmacist may supply a controlled drug other than a drug specified in Schedule 4 or 5 [^c-7d970ff5fcb71759db12be5bb51c0c51]... if the prescription contains minor typographical errors or spelling mistakes or if it does not comply with the provisions of regulation 15 in the way specified in paragraph (1B), provided that—
+(1A)[^c-0e0beb04deb6cd7761c1088d29046262] A pharmacist or pharmacy technician[^c-e4534b16c3c04f6cdb91a0af361b06e3] may supply a controlled drug other than a drug specified in Schedule 4 or 5 [^c-7d970ff5fcb71759db12be5bb51c0c51]... if the prescription contains minor typographical errors or spelling mistakes or if it does not comply with the provisions of regulation 15 in the way specified in paragraph (1B), provided that—
 
 - (a) having exercised all due diligence, he is satisfied on reasonable grounds that the prescription is genuine;
 - (b) having exercised all due diligence, he is satisfied on reasonable grounds that he is supplying the drug in accordance with the intention of the person issuing the prescription;
@@ -727,7 +728,7 @@ and any requisition obtained for the purposes of this paragraph shall be retaine
 
 (1B) The way specified in paragraph (1A) is that, in relation to regulation 15(1)(f), the total quantity of the preparation or of the controlled drug or the number of dosage units as the case may be is specified in either words or figures but not both.
 
-(1C) A pharmacist may supply a controlled drug other than a drug specified in Schedule 4 or 5 on a prescription other than a health prescription in a hospital if it does not comply with regulation 15 in the ways specified in paragraph (1D).
+(1C) A pharmacist or pharmacy technician[^c-5c8356406356b43e9d3c0a0f6fed09af] may supply a controlled drug other than a drug specified in Schedule 4 or 5 on a prescription other than a health prescription in a hospital if it does not comply with regulation 15 in the ways specified in paragraph (1D).
 
 (1D) The ways specified in paragraph (1C) are—
 
@@ -843,7 +844,7 @@ Nothing in regulations 15 and 16 shall have effect in relation to a prescription
 
 (3) The foregoing provisions of this regulation shall not have effect in relation to—
 
-- (a) in the case of a drug supplied to him for the purpose of destruction in pursuance of regulation 6(2) or (3), a practitioner or pharmacist;
+- (a) in the case of a drug supplied to him for the purpose of destruction in pursuance of regulation 6(2) or (3), a practitioner , pharmacist or pharmacy technician[^c-6ef7b2ba936fbdb92c949e8727be8b98];
 - (b) a person licensed under regulation 5 to supply any drug, where the licence so directs; or
 - (c)[^c-ba7ceffecee24df91cb983d4d3b8eb44] the senior registered nurse, acting senior registered nurse or registered midwife, for the time being in charge of a ward, theatre or other department in a hospital, care home or prison.
 
@@ -966,7 +967,7 @@ Nothing in regulations 19 to 24 shall have effect in relation to any exempt prod
 
 (5) Nothing in paragraph (1) or (3) shall apply to any person who is required to keep records only by virtue of regulation 22(2), (3) or (5) or 24(3)[^c-a1b55433abf39b1687c6bd3ea4c4c701].
 
-(6) Nothing in paragraph (1) or (3) shall apply to the destruction of a drug which has been supplied to a practitioner or pharmacist for that purpose in pursuance of regulation 6(2) or (3).
+(6) Nothing in paragraph (1) or (3) shall apply to the destruction of a drug which has been supplied to a practitioner , pharmacist or pharmacy technician[^c-f6603f2f22a17f9a0d7e3e3d6e37197b] for that purpose in pursuance of regulation 6(2) or (3).
 
 ## 28. Revocations
 
@@ -1758,6 +1759,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-b2916900b6f79e9039223c9894d49031]: Textual amendment: Words in reg. 2(1) inserted (23.4.2012) by [The Misuse of Drugs (Amendment No.2) (England, Wales and Scotland) Regulations 2012 (S.I. 2012/973)](https://www.legislation.gov.uk/uksi/2012/973), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/973/regulation/1/1), [3(b)](https://www.legislation.gov.uk/uksi/2012/973/regulation/3/b)
 
+[^c-c0af07147a2601025c44d2191d8015f4]: Textual amendment: Words in reg. 2(1) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(2)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/2/b); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-d959df314b99d91fe27e0ef46b1abb62]: Textual amendment: Words in reg. 2(1) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [3(d)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/3/d)
 
 [^c-82220e4453c249e309f38c3faeff339a]: Textual amendment: Words in reg. 2(1) inserted (15.10.2003) by [The Misuse of Drugs (Amendment) (No. 3) Regulations 2003 (S.I. 2003/2429)](https://www.legislation.gov.uk/uksi/2003/2429), [regs. 1](https://www.legislation.gov.uk/uksi/2003/2429/regulation/1), [2(2)(c)](https://www.legislation.gov.uk/uksi/2003/2429/regulation/2/2/c)
@@ -1804,6 +1807,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-04d98e805ab608fe74fa2eb5c09284ae]: Textual amendment: Words in reg. 2(1) inserted (7.7.2006) by [The Misuse of Drugs (Amendment No. 2) Regulations 2006 (S.I. 2006/1450)](https://www.legislation.gov.uk/uksi/2006/1450), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/2/1), [4(j)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/4/j) (with [regs. 12](https://www.legislation.gov.uk/uksi/2006/1450/regulation/12), [13](https://www.legislation.gov.uk/uksi/2006/1450/regulation/13))
 
+[^c-e8331128e2b4a058e4839b0827fbbd1e]: Textual amendment: Words in reg. 2(1) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(2)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/2/a); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-2ecb3f0ee140e418b1d549768e0d5405]: Textual amendment: Words in reg. 2(1) revoked (16.8.2007) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/1), [4(2)(h)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/2/h)
 
 [^c-3b295519f50988e43dc0d66a67e0081d]: Textual amendment: Words in reg. 2(1) substituted (1.8.2004) by [The Health Act 1999 (Consequential Amendments) (Nursing and Midwifery) Order 2004 (S.I. 2004/1771)](https://www.legislation.gov.uk/uksi/2004/1771), [art. 1(1)](https://www.legislation.gov.uk/uksi/2004/1771/article/1/1), [Sch. para. 24(a)(i)](https://www.legislation.gov.uk/uksi/2004/1771/schedule/paragraph/24/a/i)
@@ -1838,11 +1843,17 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-bc9a05d9be16a98600c3faff4a316ec2]: Textual amendment: Words in reg. 6(2) inserted (14.3.2005) by [The Misuse of Drugs (Amendment) Regulations 2005 (S.I. 2005/271)](https://www.legislation.gov.uk/uksi/2005/271), [regs. 1](https://www.legislation.gov.uk/uksi/2005/271/regulation/1), [2(3)](https://www.legislation.gov.uk/uksi/2005/271/regulation/2/3)
 
-[^c-079b3549a642bedca814a9bfb68f3eb8]: Textual amendment: Words in [reg. 6(2)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/6/2) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [4(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/4/a)
+[^c-079b3549a642bedca814a9bfb68f3eb8]: Textual amendment: Words in reg. 6(2) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [4(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/4/a)
 
 [^c-47f178057a60ee936d4ea80227665c94]: Textual amendment: Words in reg. 6(2) inserted (23.4.2012) by [The Misuse of Drugs (Amendment No.2) (England, Wales and Scotland) Regulations 2012 (S.I. 2012/973)](https://www.legislation.gov.uk/uksi/2012/973), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/973/regulation/1/1), [5(b)](https://www.legislation.gov.uk/uksi/2012/973/regulation/5/b)
 
-[^c-bb27357fbc345de564b375331d24522f]: Textual amendment: [Reg. 6(2A)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/6/2A) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [4(b)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/4/b)
+[^c-c740da9a6d276ad322a94075069b93ff]: Textual amendment: Words in reg. 6(2) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/3); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
+[^c-bb27357fbc345de564b375331d24522f]: Textual amendment: Reg. 6(2A) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [4(b)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/4/b)
+
+[^c-439b4af7eb09e9f3e340fa1be4458c1f]: Textual amendment: Words in reg. 6(2A) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/3); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
+[^c-fa0b0ca607b6174272afb66e170a7e90]: Textual amendment: Words in reg. 6(3) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/3); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c15821361]: Marginal citation: [1981 c. 69](https://www.legislation.gov.uk/ukpga/1981/69).
 
@@ -1855,6 +1866,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 [^c-517c65737490508a4384d47cd4952a8c]: Textual amendment: Reg. 6A inserted (1.8.2003) by [The Misuse of Drugs (Amendment) (No. 2) Regulations 2003 (S.I. 2003/1653)](https://www.legislation.gov.uk/uksi/2003/1653), [regs. 1](https://www.legislation.gov.uk/uksi/2003/1653/regulation/1), [2(2)](https://www.legislation.gov.uk/uksi/2003/1653/regulation/2/2)
 
 [^c-abb141cf51f1dda55e9e4d480bf4bb94]: Textual amendment: Reg. 6A(1)(f) inserted (14.11.2005) by [The Misuse of Drugs and the Misuse of Drugs (Supply to Addicts) (Amendment) Regulations 2005 (S.I. 2005/2864)](https://www.legislation.gov.uk/uksi/2005/2864), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2005/2864/regulation/1/1), [4](https://www.legislation.gov.uk/uksi/2005/2864/regulation/4)
+
+[^c-8c64b78c3ddeeed67dc3b4f9179c4444]: Textual amendment: Words in reg. 6A(2)(b) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(4)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/4); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-279e8ca7abc4ac5289900c5ee8e3070f]: Textual amendment: Reg. 6A(2)(d) inserted (14.3.2005) by [The Misuse of Drugs (Amendment) Regulations 2005 (S.I. 2005/271)](https://www.legislation.gov.uk/uksi/2005/271), [regs. 1](https://www.legislation.gov.uk/uksi/2005/271/regulation/1), [2(4)](https://www.legislation.gov.uk/uksi/2005/271/regulation/2/4)
 
@@ -1882,9 +1895,13 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-57f22e9678e1201278e4a315b3587727]: Textual amendment: [Reg. 7(10)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/7/10)[(11)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/7/11) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [6](https://www.legislation.gov.uk/uksi/2023/1345/regulation/6)
 
+[^c-60f7a8df0769a84198e70fe3db2f574a]: Textual amendment: Words in reg. 8(1)(a) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(5)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/5/a); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-f6e09db01251896c26c295fb9476b971]: Textual amendment: Reg. 8(1)(c)(d) inserted (23.4.2012) by [The Misuse of Drugs (Amendment No.2) (England, Wales and Scotland) Regulations 2012 (S.I. 2012/973)](https://www.legislation.gov.uk/uksi/2012/973), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/973/regulation/1/1), [9(a)](https://www.legislation.gov.uk/uksi/2012/973/regulation/9/a)
 
-[^c-408b03e3f26f95b8657ffc341655621a]: Textual amendment: Words in [reg. 8(1)(d)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/8/1/d) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [7(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/7/a)
+[^c-408b03e3f26f95b8657ffc341655621a]: Textual amendment: Words in reg. 8(1)(d) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [7(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/7/a)
+
+[^c-7a3a2bcd904215d04f5a60041746b1b9]: Textual amendment: Words in reg. 8(2)(b) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(5)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/5/b); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-52c9820aef2742c35aac0c514a7d6a2d]: Textual amendment: Words in reg. 8(2) substituted (16.8.2007) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/1), [4(3)(a)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/3/a)
 
@@ -1901,6 +1918,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 [^c-48131bfe56c615bad6ae49ee3d727522]: Textual amendment: Reg. 8(2)(k) inserted (14.3.2005) by [The Misuse of Drugs (Amendment) Regulations 2005 (S.I. 2005/271)](https://www.legislation.gov.uk/uksi/2005/271), [regs. 1](https://www.legislation.gov.uk/uksi/2005/271/regulation/1), [2(6)](https://www.legislation.gov.uk/uksi/2005/271/regulation/2/6)
 
 [^c-3e3cd79ba85a181e592edceb73c2a6ae]: Textual amendment: Words in reg. 8(2)(i) substituted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [7(c)](https://www.legislation.gov.uk/uksi/2015/891/regulation/7/c)
+
+[^c-cbc1a526eb8a19cfb2ef46778ffe7500]: Textual amendment: Words in reg. 8(2)(i) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/5/c); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-a2c02ce8771bbcfd2a246b0224072d1b]: Textual amendment: Word in reg. 8(2)(i) revoked (16.8.2007) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/1), [4(5)(b)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/5/b)
 
@@ -1938,9 +1957,13 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-6afc8d8d54230ed9b4995e476dc3c430]: Textual amendment: Reg. 8(9) inserted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [7(g)](https://www.legislation.gov.uk/uksi/2015/891/regulation/7/g)
 
+[^c-dbd25be0257bc45e3670d60621478b36]: Textual amendment: Words in reg. 9(1)(a) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(6)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/6/a); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-f9df490ae9d087006bce2013f4e97367]: Textual amendment: Reg. 9(1)(d)(e) inserted (23.4.2012) by [The Misuse of Drugs (Amendment No.2) (England, Wales and Scotland) Regulations 2012 (S.I. 2012/973)](https://www.legislation.gov.uk/uksi/2012/973), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/973/regulation/1/1), [10(a)](https://www.legislation.gov.uk/uksi/2012/973/regulation/10/a)
 
-[^c-68106cd089e7d2181dbf7addffb23767]: Textual amendment: Words in [reg. 9(1)(e)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/9/1/e) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [8(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/8/a)
+[^c-68106cd089e7d2181dbf7addffb23767]: Textual amendment: Words in reg. 9(1)(e) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [8(a)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/8/a)
+
+[^c-7baf8fa4c196efe53b0f59599ff16615]: Textual amendment: Words in reg. 9(2)(b) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(6)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/6/b); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-191a7f6cdd698b73bad2b97ec5d04797]: Textual amendment: Words in reg. 9(2)(h) substituted (27.9.2010) by [The Pharmacy Order 2010 (S.I. 2010/231)](https://www.legislation.gov.uk/uksi/2010/231), [art. 1(5)](https://www.legislation.gov.uk/uksi/2010/231/article/1/5), [Sch. 4 para. 34(3)](https://www.legislation.gov.uk/uksi/2010/231/schedule/4/paragraph/34/3) (with [Sch. 5](https://www.legislation.gov.uk/uksi/2010/231/schedule/5)); [S.I. 2010/1621](https://www.legislation.gov.uk/uksi/2010/1621), [art. 2(1)](https://www.legislation.gov.uk/uksi/2010/1621/article/2/1), [Sch.](https://www.legislation.gov.uk/uksi/2010/1621/schedule)
 
@@ -1959,6 +1982,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 [^c-9cfc0e77313182e05a79b5ad2fa50103]: Textual amendment: Words in reg. 9(3)(i) substituted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [8(c)](https://www.legislation.gov.uk/uksi/2015/891/regulation/8/c)
 
 [^c-8363e08063c8016bfb2cedd5a23e5707]: Textual amendment: Words in reg. 9(3) substituted (16.8.2007) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/1), [4(4)(b)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/4/b)
+
+[^c-200e936a4c4d127b3bb0e1dea6925456]: Textual amendment: Words in reg. 9(3)(i) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(6)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/6/c); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-d0bbf3a1cdb9d8c14e37477ee1c65d70]: Textual amendment: Words in reg. 9(3)(ii) substituted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [8(d)](https://www.legislation.gov.uk/uksi/2015/891/regulation/8/d)
 
@@ -1980,7 +2005,7 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-c3298a86f9ae1448a81bc9be271db9fc]: Textual amendment: Reg. 9(7)(8) inserted (15.10.2003) by [The Misuse of Drugs (Amendment) (No. 3) Regulations 2003 (S.I. 2003/2429)](https://www.legislation.gov.uk/uksi/2003/2429), [regs. 1](https://www.legislation.gov.uk/uksi/2003/2429/regulation/1), [2(6)](https://www.legislation.gov.uk/uksi/2003/2429/regulation/2/6)
 
-[^c-6214df968ad73b3d610aecd77043f7cf]: Textual amendment: [Reg. 9(7A)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/9/7A) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [8(b)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/8/b)
+[^c-6214df968ad73b3d610aecd77043f7cf]: Textual amendment: Reg. 9(7A) inserted (31.12.2023) by [The Misuse of Drugs (England and Wales and Scotland) (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1345)](https://www.legislation.gov.uk/uksi/2023/1345), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/1/2), [8(b)](https://www.legislation.gov.uk/uksi/2023/1345/regulation/8/b)
 
 [^c-b1f77a83717114733361bc5e434e91df]: Textual amendment: Words in reg. 9(8) inserted (1.1.2008) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(3)(b)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/3/b), [4(6)(e)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/6/e)
 
@@ -2100,6 +2125,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-c27d7bb285d198c1e68cc77725b4e512]: Textual amendment: Words in reg. 15(1B) substituted (1.4.2013) by [The National Treatment Agency (Abolition) and the Health and Social Care Act 2012 (Consequential, Transitional and Saving Provisions) Order 2013 (S.I. 2013/235)](https://www.legislation.gov.uk/uksi/2013/235), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/235/article/1/2), [Sch. 2 para. 50(3)(c)](https://www.legislation.gov.uk/uksi/2013/235/schedule/2/paragraph/50/3/c) (with [Sch. 3 para. 5](https://www.legislation.gov.uk/uksi/2013/235/schedule/3/paragraph/5))
 
+[^c-876f7e4175f432bcca50cf7107b238ce]: Textual amendment: Words in reg. 15(1B) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(7)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/7); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-70d1c5a22f561e82f08af2972537eee8]: Textual amendment: Reg. 15(2) revoked (14.11.2005) by [The Misuse of Drugs and the Misuse of Drugs (Supply to Addicts) (Amendment) Regulations 2005 (S.I. 2005/2864)](https://www.legislation.gov.uk/uksi/2005/2864), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2005/2864/regulation/1/1), [9(2)](https://www.legislation.gov.uk/uksi/2005/2864/regulation/9/2)
 
 [^c-9c909da850c842c66caca905dbdca08e]: Textual amendment: Words in reg. 15(3) substituted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [11(f)](https://www.legislation.gov.uk/uksi/2015/891/regulation/11/f)
@@ -2120,7 +2147,11 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 
 [^c-0e0beb04deb6cd7761c1088d29046262]: Textual amendment: Reg. 16(1A)-(1D) inserted (7.7.2006 for E.S. and for W. in so far as inserting reg. 16(1A)(1B), 1.1.2007 in so far as not already in force) by [The Misuse of Drugs (Amendment No. 2) Regulations 2006 (S.I. 2006/1450)](https://www.legislation.gov.uk/uksi/2006/1450), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/2/1)[(3)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/2/3), [6(5)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/6/5) (with [regs. 12](https://www.legislation.gov.uk/uksi/2006/1450/regulation/12), [13](https://www.legislation.gov.uk/uksi/2006/1450/regulation/13))
 
+[^c-e4534b16c3c04f6cdb91a0af361b06e3]: Textual amendment: Words in reg. 16(1A) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(8)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/8/a); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-7d970ff5fcb71759db12be5bb51c0c51]: Textual amendment: Words in reg. 16(1A) omitted (1.6.2015) by virtue of [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [12](https://www.legislation.gov.uk/uksi/2015/891/regulation/12)
+
+[^c-5c8356406356b43e9d3c0a0f6fed09af]: Textual amendment: Words in reg. 16(1C) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(8)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/8/b); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-7f9d613ecad3b79fcba08ad4ba266f3c]: Textual amendment: Words in reg. 16(1D)(a) substituted (1.4.2013) by [The National Treatment Agency (Abolition) and the Health and Social Care Act 2012 (Consequential, Transitional and Saving Provisions) Order 2013 (S.I. 2013/235)](https://www.legislation.gov.uk/uksi/2013/235), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/235/article/1/2), [Sch. 2 para. 50(4)](https://www.legislation.gov.uk/uksi/2013/235/schedule/2/paragraph/50/4) (with [Sch. 3 para. 5](https://www.legislation.gov.uk/uksi/2013/235/schedule/3/paragraph/5))
 
@@ -2151,6 +2182,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 [^c-699ffd9a1d07929c3961a1e4627b05f9]: Textual amendment: Reg. 19(2A) inserted (7.7.2006) by [The Misuse of Drugs (Amendment No. 2) Regulations 2006 (S.I. 2006/1450)](https://www.legislation.gov.uk/uksi/2006/1450), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/2/1), [7(2)](https://www.legislation.gov.uk/uksi/2006/1450/regulation/7/2) (with [regs. 12](https://www.legislation.gov.uk/uksi/2006/1450/regulation/12), [13](https://www.legislation.gov.uk/uksi/2006/1450/regulation/13))
 
 [^c-18e16eb74992cd743860a407b32357b1]: Textual amendment: Words in reg. 19(2A) substituted (1.2.2008) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(4)(a)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/4/a), [4(9)(d)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/9/d)
+
+[^c-6ef7b2ba936fbdb92c949e8727be8b98]: Textual amendment: Words in reg. 19(3)(a) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(9)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/9); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-ba7ceffecee24df91cb983d4d3b8eb44]: Textual amendment: Reg. 19(3)(c) substituted (1.6.2015) by [The Misuse of Drugs (Amendment) (No. 2) (England, Wales and Scotland) Regulations 2015 (S.I. 2015/891)](https://www.legislation.gov.uk/uksi/2015/891), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2015/891/regulation/1/1), [13](https://www.legislation.gov.uk/uksi/2015/891/regulation/13)
 
@@ -2211,6 +2244,8 @@ Two changes of substance are made by the Regulations. One is the addition of thi
 [^c-e9623be4323c7681ad7c9a5709909d86]: Textual amendment: Reg. 27(1A) inserted (16.8.2007) by [The Misuse of Drugs and Misuse of Drugs (Safe Custody) (Amendment) Regulations 2007 (S.I. 2007/2154)](https://www.legislation.gov.uk/uksi/2007/2154), [regs. 2(1)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/2/1), [4(12)(b)](https://www.legislation.gov.uk/uksi/2007/2154/regulation/4/12/b)
 
 [^c-a1b55433abf39b1687c6bd3ea4c4c701]: Textual amendment: Words in reg. 27(5) substituted (10.4.2013) by [The Misuse of Drugs (Amendment No. 2) (England, Wales and Scotland) Regulations 2013 (S.I. 2013/625)](https://www.legislation.gov.uk/uksi/2013/625), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2013/625/regulation/1/1), [5](https://www.legislation.gov.uk/uksi/2013/625/regulation/5)
+
+[^c-f6603f2f22a17f9a0d7e3e3d6e37197b]: Textual amendment: Words in reg. 27(6) substituted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [10(10)](https://www.legislation.gov.uk/uksi/2025/1249/article/10/10); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c15821411]: Marginal citation: [S.I. 1985/2066](https://www.legislation.gov.uk/uksi/1985/2066).
 

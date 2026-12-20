@@ -261,7 +261,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Criminal Justice (International Co-operation) Act 1990 (Modification) Order 2001](../uk-parliament/regulations/2001/3500-3999/3933-the-criminal-justice-international-co-operation-act-1990-modification-order-2001.md) *(as originally made)*
 - [The Misuse of Drugs (Designation) Order 2001](../uk-parliament/regulations/2001/3500-3999/3997-the-misuse-of-drugs-designation-order-2001.md) *(as originally made)*
 - [The Misuse of Drugs Act 1971 (Modification) Order 2001](../uk-parliament/regulations/2001/3500-3999/3932-the-misuse-of-drugs-act-1971-modification-order-2001.md) *(as originally made)*
-- [The Misuse of Drugs Regulations 2001](../uk-parliament/regulations/2001/3500-3999/3998-the-misuse-of-drugs-regulations-2001.md) *(changes pending)*
+- [The Misuse of Drugs Regulations 2001](../uk-parliament/regulations/2001/3500-3999/3998-the-misuse-of-drugs-regulations-2001.md)
 
 **1999**
 

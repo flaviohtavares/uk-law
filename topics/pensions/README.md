@@ -8,7 +8,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [Pension Schemes Act 1993](../../uk-parliament/acts/public/1993/48-pension-schemes-act-1993/README.md) *(changes pending)* — 279 regulations on this topic made under it
 - [Superannuation Act 1972](../../uk-parliament/acts/public/1972/11-superannuation-act-1972/README.md) *(changes pending)* — 247 regulations on this topic made under it
-- [Pensions Act 2004](../../uk-parliament/acts/public/2004/35-pensions-act-2004/README.md) *(changes pending)* — 196 regulations on this topic made under it
+- [Pensions Act 2004](../../uk-parliament/acts/public/2004/35-pensions-act-2004/README.md) *(changes pending)* — 195 regulations on this topic made under it
 - [Pension Schemes (Northern Ireland) Act 1993](../../uk-parliament/acts/public/1993/49-pension-schemes-northern-ireland-act-1993/README.md) *(changes pending)* — 190 regulations on this topic made under it
 - [The Pensions (Northern Ireland) Order 2005](../../northern-ireland/orders-in-council/2005/255-the-pensions-northern-ireland-order-2005/README.md) *(changes pending)* — 145 regulations on this topic made under it
 - [Pensions Act 1995](../../uk-parliament/acts/public/1995/26-pensions-act-1995/README.md) *(changes pending)* — 129 regulations on this topic made under it
@@ -56,7 +56,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2051 in force, by year:
+2050 in force, by year:
 
 | year | in force |
 |---|---|
@@ -79,7 +79,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 63 |
 | [2009](2009.md) | 58 |
 | [2008](2008.md) | 51 |
-| [2007](2007.md) | 55 |
+| [2007](2007.md) | 54 |
 | [2006](2006.md) | 111 |
 | [2005](2005.md) | 172 |
 | [2004](2004.md) | 30 |

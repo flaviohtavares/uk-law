@@ -3,16 +3,16 @@ title: The Local Authorities (Functions and Responsibilities) (England) (Amendme
 id: uksi/2008/516
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2008-02-26'
-text_date: null
-extent: null
+text_date: '2008-11-28'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/516
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/516/pdfs/uksiem_20080516_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/516/pdfs/uksi_20080516_en.pdf
-- http://www.legislation.gov.uk/uksi/2008/516/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/uksi/2008/516/data.pdf
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Local Authorities (Functions and Responsibilities) (England) (Amendment) Regulations 2008
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2008-11-28.
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2008 No. 516
 
@@ -48,7 +52,7 @@ for the purpose of regulation 7(a)
 
 The Secretary of State, in exercise of the powers conferred by sections 13 and 105 of the Local Government Act 2000[^f00001] makes the following Regulations:
 
-## 1. Citation, commencement and application
+## 1. Citation, commencement and application[^c-9a032155ae9b14d0bb9613d6706d08c4]
 
 (1) These Regulations may be cited as the Local Authorities (Functions and Responsibilities) (England) (Amendment) Regulations 2008, and shall come into force—
 
@@ -57,11 +61,11 @@ The Secretary of State, in exercise of the powers conferred by sections 13 and 1
 
 (2) These Regulations apply in relation to local authorities in England.
 
-## 2. Amendment
+## 2. Amendment[^c-34c2a703a38d53ef19428e3818c9c3be]
 
 The Local Authorities (Functions and Responsibilities) (England) Regulations 2000[^f00002] are amended as follows.
 
-## 3. Interpretation
+## 3. Interpretation[^c-30464fc9b2da1d84d5fb4facaca5302a]
 
 (1) In paragraph (3) of regulation 1 (citation, commencement, application and interpretation)—
 
@@ -79,7 +83,7 @@ The Local Authorities (Functions and Responsibilities) (England) Regulations 200
 
   [^f00003].
 
-## 4. Functions not to be the responsibility of an authority’s executive
+## 4. Functions not to be the responsibility of an authority’s executive[^c-4adf65b9a65f4423efa5f3a44c851541]
 
 In regulation 2 (functions not to be the responsibility of an authority’s executive)—
 
@@ -92,29 +96,20 @@ In regulation 2 (functions not to be the responsibility of an authority’s exec
   >
   > (6B) The function of passing a resolution to change a scheme for elections under section 32(1), 37(1) or 39(1) (resolutions for schemes for elections) of the 2007 Act is not to be the responsibility of an executive of the authority.
   >
-  > (6C) The functions of—
+  > (6C)[^c-eeef6d44fe2e944496954f5d56491c06] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   >
-  > - (a) deciding whether to make proposals for a change in governance arrangements of the kind set out in sections 33A and 33B of the 2000 Act[^f00005];
-  > - (b) deciding whether a change of the kind set out in section 33A of the 2000 Act should be subject to approval in a referendum under section 33E(5) of the Act; and
-  > - (c) passing a resolution to make a change in governance arrangements under section 33F of that Act,
-  >
-  > are not to be the responsibility of an executive of the authority.
-  >
-  > (6D) The functions of—
-  >
-  > - (a) including provision in executive arrangements for the council to remove the executive leader by resolution under section 44C(1) of the 2000 Act; and
-  > - (b) passing a resolution to remove the executive leader under 44C(2) of that Act,
-  >
-  > are not to be the responsibility of an executive of the authority.
+  > (6D)[^c-eeef6d44fe2e944496954f5d56491c06] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
   >
   > (6E) The function of making an order giving effect to recommendations made in a community governance review under section 86 (reorganisation of community governance) of the 2007 Act is not to be the responsibility of an authority’s executive.
   >
   > (6F) The duty to make a change in governance arrangements under paragraph 3 or 8 of Schedule 4 to the 2007 Act is not to be the responsibility of an authority’s executive.
 
   .
-- (c) In paragraph (7), for “paragraph (5) or (6)(a) to (c)”, substitute “paragraph (5), (6)(a) to (c) or (6A) to (6F)”
+- (c)[^c-367afa9806708d95e10c700e6931ebcf] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.** In Schedule 1 (functions not to be the responsibility of an authority’s executive)—
+## 5.[^c-fed721da4899eb46c1d55b7c32aed5f4]
+
+In Schedule 1 (functions not to be the responsibility of an authority’s executive)—
 
 - (a) in paragraph D, after item 17, insert—
 
@@ -157,7 +152,7 @@ In regulation 2 (functions not to be the responsibility of an authority’s exec
 
   .
 
-## 6. Functions not to be the sole responsibility of an authority’s executive
+## 6. Functions not to be the sole responsibility of an authority’s executive[^c-0d4b84d200dd043b9194db4ca225a5fe]
 
 (1) In regulation 4 (functions not to be the sole responsibility of an authority’s executive) in paragraph (1), for sub-paragraph (b) substitute—
 
@@ -174,12 +169,12 @@ In regulation 2 (functions not to be the responsibility of an authority’s exec
 - (e) in column (1), in the appropriate place, insert “Sustainable Community Strategy”; and
 - (f) in column (2), in relation to the words inserted by sub-paragraph (e), insert “Section 4 of the 2000 Act.”.
 
-## 7. Functions which may be (but need not be) the responsibility of an authority’s executive
+## 7. Functions which may be (but need not be) the responsibility of an authority’s executive[^c-3a75f99515d2cc11602faa714446e9ac][^c-22872b1d0bb3b0d557e18b93e669e066]
 
 In Schedule 2, (functions which may be (but need not be) the responsibility of an authority’s executive)—
 
-- (a) omit paragraph 9[^f00008]; and
-- (b) insert at the end—
+- (a)[^c-3a75f99515d2cc11602faa714446e9ac] omit paragraph 9[^f00008]; and
+- (b)[^c-22872b1d0bb3b0d557e18b93e669e066] insert at the end—
 
   > **22.** Functions under sections 106, 110, 111 and 113 of the 2007 Act relating to local area agreements.
 
@@ -223,16 +218,34 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^f00001]: Footnote: [2000 c.22](https://www.legislation.gov.uk/ukpga/2000/22). For the application of sections 13 and 105 of the Local Government Act 2000 to Wales, *see* section 106 of that Act.
 
+[^c-9a032155ae9b14d0bb9613d6706d08c4]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2008/516/regulation/1) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
+
+[^c-34c2a703a38d53ef19428e3818c9c3be]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2008/516/regulation/2) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
+
 [^f00002]: Footnote: [S.I. 2000/2853](https://www.legislation.gov.uk/uksi/2000/2853), to which relevant amendments have been made by [S.I. 2004/1158](https://www.legislation.gov.uk/uksi/2004/1158), [S.I. 2005/929](https://www.legislation.gov.uk/uksi/2005/929), [S.I. 2006/886](https://www.legislation.gov.uk/uksi/2006/886), [S.I. 2007/2593](https://www.legislation.gov.uk/uksi/2007/2593), [2007/1557](https://www.legislation.gov.uk/uksi/2007/1557) and [S.I. 2007/1950](https://www.legislation.gov.uk/uksi/2007/1950). There are other amendments not relevant to these Regulations.
+
+[^c-30464fc9b2da1d84d5fb4facaca5302a]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2008/516/regulation/3) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
 
 [^f00003]: Footnote: [2007 c.28](https://www.legislation.gov.uk/ukpga/2007/28).
 
+[^c-4adf65b9a65f4423efa5f3a44c851541]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2008/516/regulation/4) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
+
 [^f00004]: Footnote: [1992 c.19](https://www.legislation.gov.uk/ukpga/1992/19). Section 14A of the Local Government Act 1992 was inserted by section 55 of the Local Government and Public Involvement in Health Act 2007.
 
-[^f00005]: Footnote: Sections 33A, 33B, 33E, 33F, 44A, 44B and 44C of the Local Government Act 2000 were inserted by sections 64 and 67 of the Local Government and Public Involvement in Health Act 2007.
+[^c-eeef6d44fe2e944496954f5d56491c06]: Textual amendment: [Reg. 4(b)](https://www.legislation.gov.uk/uksi/2008/516/regulation/4/b) revoked in part (28.11.2008) by [The Local Authorities (Functions and Responsibilities) (England) (Amendment No. 3) Regulations 2008 (S.I. 2008/2787)](https://www.legislation.gov.uk/uksi/2008/2787), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2008/2787/regulation/1/1), [7(a)](https://www.legislation.gov.uk/uksi/2008/2787/regulation/7/a)
+
+[^c-367afa9806708d95e10c700e6931ebcf]: Textual amendment: [Reg. 4(c)](https://www.legislation.gov.uk/uksi/2008/516/regulation/4/c) revoked (28.11.2008) by [The Local Authorities (Functions and Responsibilities) (England) (Amendment No. 3) Regulations 2008 (S.I. 2008/2787)](https://www.legislation.gov.uk/uksi/2008/2787), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2008/2787/regulation/1/1), [7(b)](https://www.legislation.gov.uk/uksi/2008/2787/regulation/7/b)
+
+[^c-fed721da4899eb46c1d55b7c32aed5f4]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2008/516/regulation/5) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
 
 [^f00006]: Footnote: Sections 33G, 33H, 33I, 33K and 33N of the Local Government Act 2000 were inserted by section 64 of the Local Government and Public Involvement in Health Act 2007.
 
+[^c-0d4b84d200dd043b9194db4ca225a5fe]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/2008/516/regulation/6) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
+
 [^f00007]: Footnote: *See* section 7 of the Sustainable Communities Act [2007 (c.23)](https://www.legislation.gov.uk/ukpga/2007/23) which provides for a community strategy under section 4 of the Local Government Act 2000 to be re-named a sustainable community strategy.
+
+[^c-3a75f99515d2cc11602faa714446e9ac]: Commencement: [Reg. 7(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/7/a) in force at 1.4.2008, see [reg. 1(1)(b)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/b)
+
+[^c-22872b1d0bb3b0d557e18b93e669e066]: Commencement: [Reg. 7(b)](https://www.legislation.gov.uk/uksi/2008/516/regulation/7/b) in force at 31.3.2008, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2008/516/regulation/1/1/a)
 
 [^f00008]: Footnote: *See* section 5 of the Local Government Act [1999 (c.27)](https://www.legislation.gov.uk/ukpga/1999/27) which is repealed by section 40 of, and Schedule 18 to, the Local Government and Public Involvement in Health Act [2007 (c.28)](https://www.legislation.gov.uk/ukpga/2007/28).

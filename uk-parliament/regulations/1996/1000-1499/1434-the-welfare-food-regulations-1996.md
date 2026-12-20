@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1996-06-04'
-text_date: '2021-03-21'
+text_date: '2026-11-12'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1996/1434
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1996/1434/data.pdf
-pending_changes: 26
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Welfare Food Regulations 1996
 
-> **Warning: changes not yet applied to this text (26).** Text as at 2021-03-21. See https://www.legislation.gov.uk/changes/affected/uksi/1996/1434
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-11-12. See https://www.legislation.gov.uk/changes/affected/uksi/1996/1434
 >
 > Extent: England, Wales, Scotland.
 
@@ -57,6 +57,12 @@ These Regulations may be cited as the Welfare Food Regulations 1996 and shall co
 - “approved price” in relation to milk supplied against a milk token means the lowest price which in the ordinary course of business a supplier charges, during the week in which that milk token was used, any of his retail customers for a 568 millilitre measure of milk or, if he supplies milk in multiples of 500 millilitres only, for a 500 millilitre measure of milk[^f00003];
 - “beneficiary” means a person entitled to milk, dried milk or vitamins by virtue of regulation 3, 4 or 5; *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
 - [^c-35dd266ff1c79afc82a9091de57f389f]...
+- “ *(Extent: E.W.)*[^c-7cf9ac38d147813a322c93ddc98b9e67]**childcare *(Extent: E.W.)***”— *(Extent: E.W.)*
+  - (a) in relation to England, has the same meaning as in section 18 of the Childcare Act 2006; *(Extent: E.W.)*
+  - (b) in relation to Wales, means— *(Extent: E.W.)*
+    - (i) child minding or day care for children within the meaning of section 19(2) and (3) of the Children and Families (Wales) Measure 2010; or *(Extent: E.W.)*
+    - (ii) care provided to a child at a school which is not day care for the purposes of Part 2 of that Measure by virtue of article 14 of the Child Minding and Day Care Exceptions (Wales) Order 2010; *(Extent: E.W.)*
+- “ *(Extent: E.W.)***childcare provider *(Extent: E.W.)***” means a childcare provider specified in regulation 18(2); *(Extent: E.W.)*
 - “clinic” means— *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
   - (a) in relation to England and Wales— *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
     - (i) any maternity or child health clinic provided *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf] [^c-99040b2f655695355d7b15e39e46f67b]... by a Primary Care Trust[^c-16556ec7f869147e23f73be39947ac1c] *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf] or by an NHS trust *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf] or NHS foundation trust[^c-ec8986ccec10d462f7c075e84484ac74] *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf] on behalf of the Secretary of State; or *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
@@ -64,11 +70,11 @@ These Regulations may be cited as the Welfare Food Regulations 1996 and shall co
   - (b) in relation to Scotland— *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
     - (i) any maternity or child health clinic provided by a Health Board or by an NHS trust on behalf of the Secretary of State; or *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
     - (ii) any premises approved by a Health Board or by an NHS trust as a welfare food distribution centre; *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
-- “day care” in relation to England and Wales has the same meaning as in section 18(4) of the Children Act 1989[^f00004] and in relation to Scotland has the same meaning as in section 79(b) of that Act;
-- “day care provider” means a day care provider specified in regulation 18(2);
+- “day care” in relation to England and Wales has the same meaning as in section 18(4) of the Children Act 1989 *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660][^f00004] and in relation to Scotland has the same meaning as in section 79(b) of that Act; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
+- “day care provider” means a day care provider specified in regulation 18(2); *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
 - “dried milk” means any infant formula specified in Schedule 1;[^c-c2e63d1911949acbfd136c6d29a78bb8] *(Extent: E+W)* *(affected by repeal, see note)*[^c-3027ca989a90acdac55e43627a9e546d]“ *(Extent: E+W)***dried milk *(Extent: E+W)***” means a food based on cow's milk intended for particular nutritional use from birth by infants in good health, and satisfying by itself the nutritional requirements of such infants, which has been concentrated to the form of powder, granule or solid by the removal of water; *(Extent: E+W)*
-- “exempt establishment” means a home or other establishment which, though providing day care, is exempt from registration with a local authority under section 71(1)(b) of the Children Act 1989 by virtue of paragraph 4 of Schedule 9 to that Act;
-- “exempt school” means a school or play centre which, though providing day care, is exempt from registration with a local authority under section 71(1)(b) of the Children Act 1989 by virtue of paragraph 3 of Schedule 9 to that Act;
+- “exempt establishment” means a home or other establishment which, though providing day care, is exempt from registration with a local authority under section 71(1)(b) of the Children Act 1989 by virtue of paragraph 4 of Schedule 9 to that Act; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
+- “exempt school” means a school or play centre which, though providing day care, is exempt from registration with a local authority under section 71(1)(b) of the Children Act 1989 by virtue of paragraph 3 of Schedule 9 to that Act; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
 - “family” has the meaning given by section 137(1) of the Social Security Contributions and Benefits Act 1992 for the purposes of Part VII of the Act (income-related benefits); *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
 - [^c-35923c2e7223a37b1927c8b178e4b5d5]...
 - [^c-be8ea8be870cd065dad248fa431254a6]...
@@ -83,10 +89,10 @@ These Regulations may be cited as the Welfare Food Regulations 1996 and shall co
 - “NHS trust” in relation to England and Wales has the same meaning as in the National Health Service and Community Care Act 1990 *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf][^f00008] and in relation to Scotland has the same meaning as in the National Health Service (Scotland) Act 1978 *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf][^f00009];
 - “period of validity” in relation to a milk token means the period indicated on it in accordance with regulation 10(3) as that during which it may be used;
 - “Primary Care Trust” has the same meaning as in section 16A of the National Health Service Act 1977;[^c-f0e0728ff2e3741b3d5433aa4c954284] *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
-- “registered child minder” means a person who is registered with a local authority under section 71(1)(a) of the Children Act 1989;
-- “registered day care provider” means a person who is registered with a local authority under section 71(1)(b) of the Children Act 1989;
+- “registered child minder” means a person who is registered with a local authority under section 71(1)(a) of the Children Act 1989; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
+- “registered day care provider” means a person who is registered with a local authority under section 71(1)(b) of the Children Act 1989; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
 - “relevant income” has the same meaning as in section 7(3) of Part 1 of the Tax Credits Act 2002[^c-ff1b7a3c761c83724d1381106feedc64] *(affected by repeal, see note)*[^c-029bfa54614a0ddc43d9c13e97eb9ccf]
-- “school milk subsidy” means a European Community school milk subsidy under Council Regulation (EEC) no. 1842/83 (supply of milk and certain milk products at reduced prices to school children);
+- “school milk subsidy” means a European Community school milk subsidy under Council Regulation (EEC) no. 1842/83 (supply of milk and certain milk products at reduced prices to school children); *(Extent: E.W.)* *(affected by repeal, see note)*[^c-4e28e23c5c84da477aea35a3f61b7660]
 - “special reimbursement” means reimbursement in respect of which a special percentage applies under regulation 17;
 - “supplier” means a person who supplies milk or dried milk under these Regulations, and for the purposes of the function of the Secretary of State of paying suppliers’ invoices for the supply of vitamins to a Primary Care Trust, NHS trust, NHS foundation trust, Local Health Board or Health Board, a person who supplies vitamins;[^c-2998240c889905bf11df4ef2f3ee5962]
 - “total retail milk supply” means the total of—
@@ -359,24 +365,25 @@ is entitled to receive dried milk or milk for personal consumption, in accordanc
 
 (6) Where the Secretary of State has determined a special percentage for a supplier under paragraph (3) and during the year specified in the determination the supplier submits to him a milk token together with a claim in writing which includes the information and declaration specified in Schedule 4, the Secretary of State shall reimburse the supplier with an amount equal to the approved price of the milk which the supplier has supplied against the milk token or for which he has made an allowance in accordance with regulation 14(2), less the special percentage.
 
-## PART V — CHILDREN IN DAY CARE
+## PART V — CHILDREN IN DAY CARE (affected by repeal, see note) PROVIDED WITH CHILDCARE[^c-8de6b73c2dfbad2dd0c5f8e1d94b62111][^c-8de6b73c2dfbad2dd0c5f8e1d94b6211][^c-8de6b73c2dfbad2dd0c5f8e1d94b62111][^c-8de6b73c2dfbad2dd0c5f8e1d94b62112][^c-8de6b73c2dfbad2dd0c5f8e1d94b62112]
 
-### 18. Milk or dried milk for children in day care[^M_E_9bukvcw2-39ze-ymnd-w64b-698b0e4de7158][^c-ef9e4d3f0252f779ada3a915970ca904]
+*Extent: E.W.*
+
+### 18. Milk or dried milk for children provided with childcare[^M_E_9bukvcw2-39ze-ymnd-w64b-698b0e4de7158][^c-ef9e4d3f0252f779ada3a915970ca904][^c-30f450f0f4245ef3cee6d0042c951270][^c-052e3954b5d3b3097cb6e953a3c99226]
 
 *Extent: E+W*
 
-(1) [^c-c8d87e5c0d264d1832a668ea4ce5cd1d]... [^c-b1f59536b117b9071322b0e6dab96bba]..., a child who is under the age of five years on each day that he is looked after for two hours or more, or is provided with day care for two hours or more, by any day care provider who is approved as a supplier in accordance with regulation 19, shall be entitled, free of charge—
+(1) A child who is under the age of five years on each day that the child is provided with childcare for two hours or more, by any childcare provider who is approved as a supplier in accordance with regulation 19, is entitled, free of charge—
 
-- (a) if he has attained the age of one year, to 189 millilitres[^f00013] of milk or, where milk is supplied in containers of 200 millilitres only, to 200 millilitres of milk;
-- (b) if he has not attained the age of one year, dried milk[^c-99f8cd20d43b3b2dd0da108d58e37335] made up to provide 189 millilitres.
+- (a) if that child has attained the age of one year, to 189 millilitres of milk or, where milk is supplied in containers of 200 millilitres only, to 200 millilitres of milk; or
+- (b) if that child has not attained the age of one year, dried milk made up to provide 189 millilitres.
 
-(2) For the purposes of paragraph (1) a day care provider is—
+(2) For the purposes of paragraph (1) a childcare provider is—
 
-- (a) a registered child minder;
-- (b) a registered day care provider;
-- (c) a local authority to the extent it is providing day care under section 18 of the Children Act 1989 or under section 12 of the Social Work (Scotland) Act 1968[^f00014];
-- (d) an exempt school; or
-- (e) an exempt establishment to the extent that day care is being provided to children as part of the activities of the establishment only because the children are children of persons carrying on or employed to work at that establishment.
+- (a) in relation to England, an early years provider to whom section 40 of the Childcare Act 2006 (duty to implement Early Years Foundation Stage) applies; or
+- (b) in relation to Wales—
+  - (i) a person registered as a child minder or provider of day care under Part 2 of the Children and Families (Wales) Measure 2010; or
+  - (ii) a person who provides care to a child at a school which is not day care for the purposes of Part 2 of the Children and Families (Wales) Measure 2010 by virtue of article 14 of the Child Minding and Day Care Exceptions (Wales) Order 2010.
 
 ### 18. Milk or dried milk for children in day care[^M_E_fv5ok9k6-q4lt-tc9l-53ib-698b0e4de70f9][^V_S_62b0e020-1baf-a7c0-b3ef-ba760837039b]
 
@@ -401,21 +408,17 @@ is entitled to receive dried milk or milk for personal consumption, in accordanc
 
 *Extent: E+W*
 
-(1) Any day care provider may apply to the Secretary of State, or to a person authorised by him, for approval as a supplier in accordance with paragraph (3).
+(1) Any childcare[^c-fa61ab551478eff7a60c12e67cd83ecf] provider may apply to the Secretary of State, or to a person authorised by him, for approval as a supplier in accordance with paragraph (3).
 
-(2) An application for approval under paragraph (1) shall be in writing and the application—
+(2)[^c-0599fa522df3fcbaab048ffee39e993b] An application for approval under paragraph (1) must be in writing and the application shall include the information specified in paragraph 1(a) to (g) of Schedule 5.
 
-- (a) shall include the information specified in paragraph 1(a) to (f) of Schedule 5;
-- (b) in the case of a registered child minder or a registered day care provider, it shall also be accompanied by the document specified in paragraph 1(g) of Schedule 5; and
-- (c) in the case of an exempt school or an exempt establishment, shall also include the relevant declaration specified in paragraph 1(h) or (i) of Schedule 5.
+(3) The Secretary of State or a person authorised by him shall give his approval if he is satisfied that the applicant is providing childcare for[^c-fcbc6110900c9e7a0aa7065085a87ecc] children under the age of five.
 
-(3) The Secretary of State or a person authorised by him shall give his approval if he is satisfied that the applicant is providing day care, or looking after, children under the age of five.
-
-(4) Any day care provider approved as a supplier under paragraph (3) shall notify the Secretary of State, or person authorised by him, of any material change to the information in the declaration or otherwise included in his application for approval under paragraph (2).
+(4) Any childcare[^c-897280c6530af1ddba8aa216bc699806] provider approved as a supplier under paragraph (3) shall notify the Secretary of State, or person authorised by him, of any material change to the information in the declaration or otherwise included in his application for approval under paragraph (2).
 
 (5) The Secretary of State or person authorised to give approvals on his behalf may withdraw the approval of a supplier if he ceases to be satisfied—
 
-- (a) that the supplier is a day care provider; or
+- (a) that the supplier is a childcare[^c-31d0653804b0752f9ba5f372b66748df] provider; or
 - (b) that he is making adequate arrangements for the supply of milk or dried milk to children entitled to it under regulation 18(1).
 
 ### 19. Approval of suppliers[^M_E_9kjvd4af-ru75-9l06-ssad-698b141f51333][^V_S_6ec186e4-714e-0475-2f43-26d00657e76c]
@@ -445,13 +448,13 @@ is entitled to receive dried milk or milk for personal consumption, in accordanc
 
 *Extent: E+W*
 
-(1) Subject to paragraphs (2) to (4), a day care provider approved as a supplier under regulation 19 who supplies or secures the supply of milk or dried milk to children who are entitled under regulation 18(1) and who submits a claim for reimbursement including the information specified in paragraph 2 of Schedule 5, shall be reimbursed by the Secretary of State with an amount equal to the cost to that person of purchasing the milk or dried milk.
+(1) Subject to paragraphs (2) and (3)[^c-26e0878321666f2ae5905ac6becddec4], a childcare[^c-e4f15dbc71eaf9c4ad55f8117eeec5b0] provider approved as a supplier under regulation 19 who supplies or secures the supply of milk or dried milk to children who are entitled under regulation 18(1) and who submits a claim for reimbursement including the information specified in paragraph 2 of Schedule 5, shall be reimbursed by the Secretary of State with an amount equal to the cost to that person of purchasing the milk or dried milk.
 
 (2) Claims for reimbursement shall, so far as reasonably practicable, be made at intervals of four months and in respect of milk supplied in the period of four months immediately preceding the claim.
 
 (3) No amount shall be reimbursed in respect of milk supplied more than six months[^c-f682db47845ab7f4d82e86b9568b0933] before the date of the claim for reimbursement.
 
-(4) An exempt school which has purchased and supplied milk to children entitled to it under regulation 18(1) shall not be reimbursed in respect of that part of the cost of the milk for which the school may claim a school milk subsidy.
+(4)[^c-679d7fe7026d8b10520f7205802eff15] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 20. Reimbursement of approved suppliers[^M_E_ekmlrdbv-fm0e-xvam-glph-698b1487a6a12][^V_S_78d552b5-a2b9-2fd1-fab5-40aaa795c3a7]
 
@@ -493,7 +496,7 @@ to furnish him, or an officer duly authorised in that behalf, with such informat
 
 (1) When requested by the Secretary of State, the NHS Business Services Authority shall have the function, on behalf of the Secretary of State, of—
 
-- (a) carrying out administrative functions relating to the supply of milk or dried milk by a day care provider approved as a supplier under Part V;
+- (a) carrying out administrative functions relating to the supply of milk or dried milk by a childcare[^c-6630ab480b886d321d611f7ffa634e6a] provider approved as a supplier under Part V;
 - (b) requesting and receiving information referred to in regulation 21;
 - (c)[^c-05abcbcfa7a02711c93c1e3af07811c0] carrying out administrative functions relating to the approval of suppliers under Part V;
 - (d) administering the Nursery Milk Scheme.
@@ -681,35 +684,41 @@ Regulation 17(2) and (3)
 - (a) where regulation 17(3)(a) applies, the period of 52 consecutive weeks;
 - (b) where regulation 17(3)(b) applies, the period of 13 or more consecutive weeks during which the supplier has carried on a retail trade in milk.
 
-## SCHEDULE 5 — CHILDREN IN DAY CARE—SUPPLIERS’ APPLICATIONS FOR APPROVAL AND CLAIMS FOR REIMBURSEMENT
+## SCHEDULE 5 — CHILDREN IN DAY CARE (affected by repeal, see note) PROVIDED WITH CHILDCARE (Extent: E+W) —SUPPLIERS’ APPLICATIONS FOR APPROVAL AND CLAIMS FOR REIMBURSEMENT[^c-5b52cf6dc28813f75c94feac2a64b966]
 
 Regulations 19(2) and 20(1)
 
 ### 1. Information and declaration or document to be provided by a supplier on an application for approval[^c-ff8d696df2c29eb02794e1ff87029b0a]
 
 - (a) full name of applicant;
-- (b) category of day care provider specified in regulation 18(2);
+- (b (Extent: E.W.) (affected by repeal, see note))[^c-8c0ccc931be4f912cfd333fb3a5f120a] category of day care provider specified in regulation 18(2); *(Extent: E.W.)* *(affected by repeal, see note)*[^c-8c0ccc931be4f912cfd333fb3a5f120a]
+- (b (Extent: E.W.)) information sufficient to identify the type of childcare provision provided by the applicant; *(Extent: E.W.)*
 - (c) address where children are to be cared for;
-- (d) number of day care sessions each week and duration of a session;
-- (e) maximum number of children aged under five likely to be cared for at a session;
+- (d (Extent: E.W.) (affected by repeal, see note))[^c-ce498ed375b9c9c1eb8fc2dcd8e15637] number of day care sessions each week and duration of a session; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-ce498ed375b9c9c1eb8fc2dcd8e15637]
+- (d (Extent: E.W.)) the hours each week during which the applicant provides childcare; *(Extent: E.W.)*
+- (e) maximum number of children aged under five likely to be cared for at a session *(Extent: E.W.)* *(affected by repeal, see note)*[^c-9a8e75214a94d42858a5fa44324b4bcb] reasonably expected to be provided with childcare for two hours or more a day for the day for which a claim is being made *(Extent: E.W.)*;
 - (f) the name and address of the person who is to receive reimbursement;
-- (g) in the case of an application by a registered child minder or registered day care provider, a copy of the certificate of registration issued by the local authority or, if the Secretary of State so requires, the original certificate;
-- (h) in the case of an application by an exempt school, a declaration that the applicant—
-  - (i) is carrying on an exempt school and is providing day care as part of the exempt school’s activities; or
-  - (ii) is employed to work at an exempt school and is authorised to provide day care as part of the exempt school’s activities;
-- (i) in the case of an application by an exempt establishment, a declaration that the applicant is—
-  - (i) carrying on an exempt establishment and that the provision of day care is made as part of the establishment’s activities for the children of persons carrying on or employed to work at the establishment; or
-  - (ii) employed to work at such an establishment and is authorised to make such provision of day care as part of the establishment’s activities.
+- (g (Extent: E.W.) (affected by repeal, see note))[^c-aa593391a87429925e1a5a9e909bb4c2] in the case of an application by a registered child minder or registered day care provider, a copy of the certificate of registration issued by the local authority or, if the Secretary of State so requires, the original certificate; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-aa593391a87429925e1a5a9e909bb4c2]
+- (g (Extent: E.W.)) either— *(Extent: E.W.)*
+  - (i (Extent: E.W.)) the reference number assigned to the applicant, or *(Extent: E.W.)*
+  - (ii (Extent: E.W.)) a copy of the certificate or other document evidencing that the applicant falls within regulation 18(2), or if the Secretary of State so requires it, the original of that certificate or document; *(Extent: E.W.)*
+- (h) in the case of an application by an exempt school, a declaration that the applicant— *(Extent: E.W.)* *(affected by repeal, see note)*[^c-441f1fa0b4010bb5acc014ed17c905d8]
+  - (i (Extent: E.W.) (affected by repeal, see note))[^c-441f1fa0b4010bb5acc014ed17c905d8] is carrying on an exempt school and is providing day care as part of the exempt school’s activities; or *(Extent: E.W.)* *(affected by repeal, see note)*[^c-441f1fa0b4010bb5acc014ed17c905d8]
+  - (ii (Extent: E.W.) (affected by repeal, see note))[^c-441f1fa0b4010bb5acc014ed17c905d8] is employed to work at an exempt school and is authorised to provide day care as part of the exempt school’s activities; *(Extent: E.W.)* *(affected by repeal, see note)*[^c-441f1fa0b4010bb5acc014ed17c905d8]
+- (i) in the case of an application by an exempt establishment, a declaration that the applicant is— *(Extent: E.W.)* *(affected by repeal, see note)*[^c-5b7d0052abcbc87b608811740156ff26]
+  - (i (Extent: E.W.) (affected by repeal, see note))[^c-5b7d0052abcbc87b608811740156ff26] carrying on an exempt establishment and that the provision of day care is made as part of the establishment’s activities for the children of persons carrying on or employed to work at the establishment; or *(Extent: E.W.)* *(affected by repeal, see note)*[^c-5b7d0052abcbc87b608811740156ff26]
+  - (ii (Extent: E.W.) (affected by repeal, see note))[^c-5b7d0052abcbc87b608811740156ff26] employed to work at such an establishment and is authorised to make such provision of day care as part of the establishment’s activities. *(Extent: E.W.)* *(affected by repeal, see note)*[^c-5b7d0052abcbc87b608811740156ff26]
 
 ### 2. Information to be provided by a supplier on a claim for reimbursement[^c-6b19d5cc45ffe55c1ea54a575aff483c]
 
 - (a) name of person claiming reimbursement;
-- (b) address where children are cared for;
+- (b) address where children are cared for *(Extent: E.W.)* *(affected by repeal, see note)*[^c-9e2370e23d051fa35997de6382435067] childcare is provided *(Extent: E.W.)*;
 - (c) name and address of person who is to receive reimbursement;
 - (d) period of claim;
-- (e) number of sessions each week;
+- (e (Extent: E.W.) (affected by repeal, see note))[^c-11659e9ad1e716c033066ad57c3305eb] number of sessions each week *(Extent: E.W.)* *(affected by repeal, see note)*[^c-11659e9ad1e716c033066ad57c3305eb];
+- (e (Extent: E.W.)) the hours each week during which the applicant provides childcare *(Extent: E.W.)*;
 - (f) the quantity, price and total cost, for the period of the claim, of milk supplied to children entitled under regulation 18(1);
-- (g) in the case of a claim from an exempt school whether the school is obtaining a school milk subsidy in respect of the cost of the milk for which reimbursement is claimed.
+- (g) in the case of a claim from an exempt school whether the school is obtaining a school milk subsidy in respect of the cost of the milk for which reimbursement is claimed. *(Extent: E.W.)* *(affected by repeal, see note)*[^c-de41d1325ab9e922c737f370cfc4e17e]
 
 ## SCHEDULE 6 — ENACTMENTS APPLIED FOR THE PURPOSES OF THESE REGULATIONS[^c-d8baaba03bb61fc9a14defab295305c1]
 
@@ -798,6 +807,8 @@ These Regulations do not impose a charge on business.
 
 [^c-35dd266ff1c79afc82a9091de57f389f]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1) omitted (27.11.2006) by virtue of [The Healthy Start Scheme and Welfare Food (Amendment No. 2) Regulations 2006 (S.I. 2006/2818)](https://www.legislation.gov.uk/uksi/2006/2818), [regs. 1](https://www.legislation.gov.uk/uksi/2006/2818/regulation/1), [11(1)(b)](https://www.legislation.gov.uk/uksi/2006/2818/regulation/11/1/b) (with [reg. 12](https://www.legislation.gov.uk/uksi/2006/2818/regulation/12))
 
+[^c-7cf9ac38d147813a322c93ddc98b9e67]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1) inserted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [3(a)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/3/a)
+
 [^c-99040b2f655695355d7b15e39e46f67b]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1) deleted (6.10.2003) by [The Welfare Food (Amendment No. 2) Regulations 2003 (S.I. 2003/1864)](https://www.legislation.gov.uk/uksi/2003/1864), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2003/1864/regulation/1/2), [2(b)](https://www.legislation.gov.uk/uksi/2003/1864/regulation/2/b)
 
 [^c-16556ec7f869147e23f73be39947ac1c]: Textual amendment: Words in [reg. 2(1)(a)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1/a) inserted (1.4.2000) by [The Health Act 1999 (Supplementary, Consequential etc. Provisions) (No. 2) Order 2000 (S.I. 2000/694)](https://www.legislation.gov.uk/uksi/2000/694), [art. 1](https://www.legislation.gov.uk/uksi/2000/694/article/1), [Sch. para. 8(a)(i)](https://www.legislation.gov.uk/uksi/2000/694/schedule/paragraph/8/a/i) (with [art. 2(3)](https://www.legislation.gov.uk/uksi/2000/694/article/2/3))
@@ -805,6 +816,8 @@ These Regulations do not impose a charge on business.
 [^c-ec8986ccec10d462f7c075e84484ac74]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1) inserted (1.4.2004) by [The Health and Social Care (Community Health and Standards) Act 2003 (Supplementary and Consequential Provision) (NHS Foundation Trusts) Order 2004 (S.I. 2004/696)](https://www.legislation.gov.uk/uksi/2004/696), [arts. 1(1)(b)](https://www.legislation.gov.uk/uksi/2004/696/article/1/1/b), [3(2)](https://www.legislation.gov.uk/uksi/2004/696/article/3/2), [Sch. 2](https://www.legislation.gov.uk/uksi/2004/696/schedule/2)
 
 [^c-faab3ceb709f5a9f15e5e291678d99b7]: Textual amendment: Words in [reg. 2(1)(a)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1/a) inserted (1.4.2000) by [The Health Act 1999 (Supplementary, Consequential etc. Provisions) (No. 2) Order 2000 (S.I. 2000/694)](https://www.legislation.gov.uk/uksi/2000/694), [art. 1](https://www.legislation.gov.uk/uksi/2000/694/article/1), [Sch. para. 8(a)(ii)](https://www.legislation.gov.uk/uksi/2000/694/schedule/paragraph/8/a/ii) (with [art. 2(3)](https://www.legislation.gov.uk/uksi/2000/694/article/2/3))
+
+[^c-4e28e23c5c84da477aea35a3f61b7660]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/2/1) omitted (E.W.) (12.11.2026) by virtue of [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [3(b)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/3/b)
 
 [^f00004]: Footnote: [1989 c. 41](https://www.legislation.gov.uk/ukpga/1989/41).
 
@@ -988,19 +1001,19 @@ These Regulations do not impose a charge on business.
 
 [^c-2a2c86c30df2937fde15168fa78d659a]: Textual amendment: [Reg. 17(1A)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/17/1A) inserted (S.) (21.3.2021) by [The Milk and Healthy Snack Scheme (Scotland) Regulations 2021 (S.S.I. 2021/82)](https://www.legislation.gov.uk/ssi/2021/82), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2021/82/regulation/1/2), [24(1)(d)](https://www.legislation.gov.uk/ssi/2021/82/regulation/24/1/d)
 
+[^c-8de6b73c2dfbad2dd0c5f8e1d94b62111]: Extent: This version of this provision extends to E+W+S+E.W. only. A new version of this provision has been created for E.W.
+
+[^c-8de6b73c2dfbad2dd0c5f8e1d94b6211]: Textual amendment: Words in [Pt. 5](https://www.legislation.gov.uk/uksi/1996/1434/part/V) heading substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [4](https://www.legislation.gov.uk/uksi/2026/1092/regulation/4)
+
+[^c-8de6b73c2dfbad2dd0c5f8e1d94b62112]: Extent: This version of this provision extends to E.W. only. The original version of this provision exists for E+W+S+E.W.
+
 [^M_E_9bukvcw2-39ze-ymnd-w64b-698b0e4de7158]: Extent: This version of this provision extends to England and Wales only; a separate version has been created for Scotland only
 
 [^c-ef9e4d3f0252f779ada3a915970ca904]: Commencement: Reg. 18 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
 
-[^c-c8d87e5c0d264d1832a668ea4ce5cd1d]: Textual amendment: Words in [reg. 18(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18/1) omitted (27.11.2006) by virtue of [The Healthy Start Scheme and Welfare Food (Amendment No. 2) Regulations 2006 (S.I. 2006/2818)](https://www.legislation.gov.uk/uksi/2006/2818), [regs. 1](https://www.legislation.gov.uk/uksi/2006/2818/regulation/1), [11(3)](https://www.legislation.gov.uk/uksi/2006/2818/regulation/11/3) (with [reg. 12](https://www.legislation.gov.uk/uksi/2006/2818/regulation/12))
+[^c-30f450f0f4245ef3cee6d0042c951270]: Textual amendment: [Reg. 18](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [5(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/5/2)
 
-[^c-b1f59536b117b9071322b0e6dab96bba]: Textual amendment: Words in [reg. 18(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18/1) deleted (28.11.2005) by [The Healthy Start Scheme and Welfare Food (Amendment) Regulations 2005 (S.I. 2005/3262)](https://www.legislation.gov.uk/uksi/2005/3262), [regs. 1](https://www.legislation.gov.uk/uksi/2005/3262/regulation/1), [18(4)](https://www.legislation.gov.uk/uksi/2005/3262/regulation/18/4)
-
-[^f00013]: Footnote: 189 millilitres is equivalent to a third of a pint.
-
-[^c-99f8cd20d43b3b2dd0da108d58e37335]: Textual amendment: Words in [reg. 18(1)(b)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18/1/b) substituted (E.W.) (6.4.2020) by [The Healthy Start Scheme and Welfare Food (Miscellaneous Amendments) Regulations 2020 (S.I. 2020/267)](https://www.legislation.gov.uk/uksi/2020/267), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/267/regulation/1/2), [21](https://www.legislation.gov.uk/uksi/2020/267/regulation/21)
-
-[^f00014]: Footnote: [1968 c. 49](https://www.legislation.gov.uk/ukpga/1968/49).
+[^c-052e3954b5d3b3097cb6e953a3c99226]: Textual amendment: Words in [reg. 18](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18) heading substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [5(1)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/5/1)
 
 [^M_E_fv5ok9k6-q4lt-tc9l-53ib-698b0e4de70f9]: Extent: This version of this provision extends to Scotland only; a separate version has been created for England and Wales only
 
@@ -1010,11 +1023,25 @@ These Regulations do not impose a charge on business.
 
 [^V_S_992f80c7-7298-5fcf-d29d-87b928ab0bca]: Textual amendment: Words in [reg. 18(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18/1) deleted (28.11.2005) by [The Healthy Start Scheme and Welfare Food (Amendment) Regulations 2005 (S.I. 2005/3262)](https://www.legislation.gov.uk/uksi/2005/3262), [regs. 1](https://www.legislation.gov.uk/uksi/2005/3262/regulation/1), [18(4)](https://www.legislation.gov.uk/uksi/2005/3262/regulation/18/4)
 
+[^f00013]: Footnote: 189 millilitres is equivalent to a third of a pint.
+
 [^c-29ae923987ac3403a190490e9757eb0c]: Textual amendment: [Reg. 18(1A)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/18/1A) inserted (S.) (21.3.2021) by [The Milk and Healthy Snack Scheme (Scotland) Regulations 2021 (S.S.I. 2021/82)](https://www.legislation.gov.uk/ssi/2021/82), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2021/82/regulation/1/2), [24(1)(e)](https://www.legislation.gov.uk/ssi/2021/82/regulation/24/1/e)
+
+[^f00014]: Footnote: [1968 c. 49](https://www.legislation.gov.uk/ukpga/1968/49).
 
 [^M_E_agwk2c4g-fpop-gqp0-brur-698b141f513b7]: Extent: This version of this provision extends to England and Wales only; a separate version has been created for Scotland only
 
 [^c-56a5ce052a3f400054f40fe725ab1046]: Commencement: Reg. 19 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
+
+[^c-fa61ab551478eff7a60c12e67cd83ecf]: Textual amendment: Word in [reg. 19(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/19/1) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [6(a)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/6/a)
+
+[^c-0599fa522df3fcbaab048ffee39e993b]: Textual amendment: [Reg. 19(2)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/19/2) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [6(b)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/6/b)
+
+[^c-fcbc6110900c9e7a0aa7065085a87ecc]: Textual amendment: Words in [reg. 19(3)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/19/3) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [6(c)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/6/c)
+
+[^c-897280c6530af1ddba8aa216bc699806]: Textual amendment: Word in [reg. 19(4)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/19/4) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [6(d)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/6/d)
+
+[^c-31d0653804b0752f9ba5f372b66748df]: Textual amendment: Word in [reg. 19(5)(a)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/19/5/a) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [6(e)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/6/e)
 
 [^M_E_9kjvd4af-ru75-9l06-ssad-698b141f51333]: Extent: This version of this provision extends to Scotland only; a separate version has been created for England and Wales only
 
@@ -1026,7 +1053,13 @@ These Regulations do not impose a charge on business.
 
 [^c-b9bc4391b93ad6d6e875fbee0675e071]: Commencement: Reg. 20 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
 
+[^c-26e0878321666f2ae5905ac6becddec4]: Textual amendment: Words in [reg. 20(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/20/1) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [7(a)(i)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/7/a/i)
+
+[^c-e4f15dbc71eaf9c4ad55f8117eeec5b0]: Textual amendment: Word in [reg. 20(1)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/20/1) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [7(a)(ii)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/7/a/ii)
+
 [^c-f682db47845ab7f4d82e86b9568b0933]: Textual amendment: Words in [reg. 20(3)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/20/3) substituted (1.10.2015) by [The Welfare Food (Amendment No. 2) Regulations 2015 (S.I. 2015/1580)](https://www.legislation.gov.uk/uksi/2015/1580), [regs. 1](https://www.legislation.gov.uk/uksi/2015/1580/regulation/1), [2](https://www.legislation.gov.uk/uksi/2015/1580/regulation/2)
+
+[^c-679d7fe7026d8b10520f7205802eff15]: Textual amendment: [Reg. 20(4)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/20/4) omitted (E.W.) (12.11.2026) by virtue of [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [7(b)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/7/b)
 
 [^M_E_ekmlrdbv-fm0e-xvam-glph-698b1487a6a12]: Extent: This version of this provision extends to Scotland only; a separate version has been created for England and Wales only
 
@@ -1041,6 +1074,8 @@ These Regulations do not impose a charge on business.
 [^M_E_khbx84zi-i3e9-azxy-i18a-698b0efd5def6]: Extent: This version of this provision extends to England and Wales only; a separate version has been created for Scotland only
 
 [^c-8cbb933fb2f8e2be82312ea0363c9ad6]: Textual amendment: [Reg. 21A](https://www.legislation.gov.uk/uksi/1996/1434/regulation/21A) inserted (27.11.2017) by [The Healthy Start Scheme and Welfare Food (Miscellaneous Amendments) Regulations 2017 (S.I. 2017/1032)](https://www.legislation.gov.uk/uksi/2017/1032), [regs. 1](https://www.legislation.gov.uk/uksi/2017/1032/regulation/1), [3(2)](https://www.legislation.gov.uk/uksi/2017/1032/regulation/3/2)
+
+[^c-6630ab480b886d321d611f7ffa634e6a]: Textual amendment: Word in [reg. 21A(1)(a)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/21A/1/a) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [8](https://www.legislation.gov.uk/uksi/2026/1092/regulation/8)
 
 [^c-05abcbcfa7a02711c93c1e3af07811c0]: Textual amendment: [Reg. 21A(1)(c)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/21A/1/c)[(d)](https://www.legislation.gov.uk/uksi/1996/1434/regulation/21A/1/d) inserted (E.W.) (6.4.2020) by [The Healthy Start Scheme and Welfare Food (Miscellaneous Amendments) Regulations 2020 (S.I. 2020/267)](https://www.legislation.gov.uk/uksi/2020/267), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2020/267/regulation/1/2), [22(a)](https://www.legislation.gov.uk/uksi/2020/267/regulation/22/a)
 
@@ -1100,9 +1135,29 @@ These Regulations do not impose a charge on business.
 
 [^c-85e918942f26e1f60127fa073b821e4a]: Commencement: Sch. 4 para. 4 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
 
+[^c-5b52cf6dc28813f75c94feac2a64b966]: Textual amendment: Words in [Sch. 5](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5) heading substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(a)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/a)
+
 [^c-ff8d696df2c29eb02794e1ff87029b0a]: Commencement: Sch. 5 para. 1 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
 
+[^c-8c0ccc931be4f912cfd333fb3a5f120a]: Textual amendment: [Sch. 5 para. 1(b)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/b) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(i)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/i)
+
+[^c-ce498ed375b9c9c1eb8fc2dcd8e15637]: Textual amendment: [Sch. 5 para. 1(d)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/d) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(ii)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/ii)
+
+[^c-9a8e75214a94d42858a5fa44324b4bcb]: Textual amendment: Words in [Sch. 5 para. 1(e)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/e) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(iii)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/iii)
+
+[^c-aa593391a87429925e1a5a9e909bb4c2]: Textual amendment: [Sch. 5 para. 1(g)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/g) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(iv)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/iv)
+
+[^c-441f1fa0b4010bb5acc014ed17c905d8]: Textual amendment: [Sch. 5 para. 1(h)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/h) omitted (E.W.) (12.11.2026) by virtue of [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(v)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/v)
+
+[^c-5b7d0052abcbc87b608811740156ff26]: Textual amendment: [Sch. 5 para. 1(i)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/1/i) omitted (E.W.) (12.11.2026) by virtue of [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(b)(vi)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/b/vi)
+
 [^c-6b19d5cc45ffe55c1ea54a575aff483c]: Commencement: Sch. 5 para. 2 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
+
+[^c-9e2370e23d051fa35997de6382435067]: Textual amendment: Words in [Sch. 5 para. 2(b)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/2/b) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(c)(i)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/c/i)
+
+[^c-11659e9ad1e716c033066ad57c3305eb]: Textual amendment: [Sch. 5 para. 2(e)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/2/e) substituted (E.W.) (12.11.2026) by [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(c)(ii)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/c/ii)
+
+[^c-de41d1325ab9e922c737f370cfc4e17e]: Textual amendment: [Sch. 5 para. 2(g)](https://www.legislation.gov.uk/uksi/1996/1434/schedule/5/paragraph/2/g) omitted (E.W.) (12.11.2026) by virtue of [The Welfare Food (Amendment) (England and Wales) Regulations 2026 (S.I. 2026/1092)](https://www.legislation.gov.uk/uksi/2026/1092), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/1/2), [9(c)(iii)](https://www.legislation.gov.uk/uksi/2026/1092/regulation/9/c/iii)
 
 [^c-d8baaba03bb61fc9a14defab295305c1]: Commencement: Sch. 6 in force at 27.6.1996, see [reg. 1](https://www.legislation.gov.uk/uksi/1996/1434/regulation/1)
 
