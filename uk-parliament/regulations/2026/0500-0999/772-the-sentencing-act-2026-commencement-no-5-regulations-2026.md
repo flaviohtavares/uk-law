@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2026-07-01'
-text_date: '2026-09-01'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/772
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Sentencing Act 2026 (Commencement No. 5) Regulations 2026
 
-> Text as at 2026-09-01.
+> Text as at 2026-12-14.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -95,11 +95,11 @@ The following provisions of the Act come into force on 5th October 2026—
 - (a) section 6(1) (finding of domestic abuse);
 - (b) section 6(2) (finding of domestic abuse in the service justice system).
 
-## 5. Provisions coming into force on 18th January 2027[^c-a3c74a6524c268e5be1db81b37b17951]
+## 5. Provisions coming into force on 4th May 2027[^c-a3c74a6524c268e5be1db81b37b17951][^c-84db9d8c50ecf8d859b3c17edbb81bc6]
 
 *Extent: E+W*
 
-Section 37 of the Act (number of hours of work required by unpaid work requirement) comes into force on 18th January 2027.
+Section 37 of the Act (number of hours of work required by unpaid work requirement) comes into force on 4th May[^c-5409589839b6216232e1fe7332504a49] 2027.
 
 Signed by the authority of the Secretary of State
 
@@ -173,3 +173,7 @@ The following provisions of the Sentencing Act 2026 have been brought into force
 [^c-4ddf9a796123a9630e073f5f96e521d3]: Commencement: Reg. 4 in force at made date
 
 [^c-a3c74a6524c268e5be1db81b37b17951]: Commencement: Reg. 5 in force at made date
+
+[^c-84db9d8c50ecf8d859b3c17edbb81bc6]: Textual amendment: Words in reg. 5 heading substituted (14.12.2026) by [The Sentencing Act 2026 (Commencement No. 5) (Amendment) (No. 2) Regulations 2026 (S.I. 2026/1346)](https://www.legislation.gov.uk/uksi/2026/1346), [reg. 2(2)](https://www.legislation.gov.uk/uksi/2026/1346/regulation/2/2)
+
+[^c-5409589839b6216232e1fe7332504a49]: Textual amendment: Words in reg. 5 substituted (14.12.2026) by [The Sentencing Act 2026 (Commencement No. 5) (Amendment) (No. 2) Regulations 2026 (S.I. 2026/1346)](https://www.legislation.gov.uk/uksi/2026/1346), [reg. 2(2)](https://www.legislation.gov.uk/uksi/2026/1346/regulation/2/2)

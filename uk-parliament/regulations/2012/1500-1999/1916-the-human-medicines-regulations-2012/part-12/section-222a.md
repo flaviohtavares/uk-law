@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 222A
 act: The Human Medicines Regulations 2012
 section: 222A
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/222A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 222A
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -51,11 +51,13 @@ summary: ''
 
 (3) The definitions of “sell” and “supply” in regulation 213(1) do not apply for the purposes of this regulation.
 
-(4) Where both B1 and B2 are retail pharmacy businesses and a pharmacist may, pursuant to regulation 217B, 217BA or 226A, change an order for the sale or supply of a medicinal product, the final decision as regards whether or not that change is to be made for the sale or supply to or for the use of P is for a pharmacist acting on behalf of B1, even if—
+(4) Where both B1 and B2 are retail pharmacy businesses and a pharmacist or (where this may be delegated to them) a registered pharmacy technician[^c-db391d212d035f5e9f73b48b875fd4b7] may, pursuant to regulation 217B, 217BA or 226A, change an order for the sale or supply of a medicinal product, the final decision as regards whether or not that change is to be made for the sale or supply to or for the use of P is for a pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B1, even if—
 
-- (a) an initial decision, in accordance with which a retail sale was made by B2 to B1, was made by a pharmacist acting on behalf of B2; and
-- (b) the final decision by the pharmacist acting on behalf of B1 is by way of a confirmation of what the pharmacist acting on behalf of B2 initially decided.
+- (a) an initial decision, in accordance with which a retail sale was made by B2 to B1, was made by a pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B2; and
+- (b) the final decision by the pharmacist or (where this may be delegated to them) a registered pharmacy techniciana cting on behalf of B1 is by way of a confirmation of what the pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B2 initially decided.
 
 ## Annotations
 
-[^c-f2ea0d2f96ff7130a21215337c5d82ea]: Textual amendment: [Regs. 222A](https://www.legislation.gov.uk/uksi/2012/1916/regulation/222A), [222B](https://www.legislation.gov.uk/uksi/2012/1916/regulation/222B) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [9](https://www.legislation.gov.uk/uksi/2025/758/regulation/9)
+[^c-f2ea0d2f96ff7130a21215337c5d82ea]: Textual amendment: Regs. 222A, 222B inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [9](https://www.legislation.gov.uk/uksi/2025/758/regulation/9)
+
+[^c-db391d212d035f5e9f73b48b875fd4b7]: Textual amendment: Words in reg. 222A(4) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(11)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/11); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)

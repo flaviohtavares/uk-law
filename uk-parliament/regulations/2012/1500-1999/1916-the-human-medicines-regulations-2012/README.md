@@ -3,16 +3,16 @@ title: The Human Medicines Regulations 2012
 id: uksi/2012/1916
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2012-07-19'
-text_date: '2026-03-31'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2012/1916/pdfs/uksiem_20121916_en.pdf
 - http://www.legislation.gov.uk/uksi/2012/1916/pdfs/uksi_20121916_en.pdf
 - http://www.legislation.gov.uk/uksi/2012/1916/data.pdf
-pending_changes: 9
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -58,6 +58,7 @@ The Secretary of State and the Minister for Health, Social Services and Public S
 - [Section 3 — Scope of these Regulations: special provisions](part-1/section-3.md)
 - [Section 3A — Preparation and assembly of medicinal products used for vaccination against an infectious disease or in the reformulation of such products](part-1/section-3a.md)
 - [Section 4 — Special provisions for pharmacies etc](part-1/section-4.md)
+- [Section 4A — Special provisions for registered pharmacy technicians at hospital aseptic facilities](part-1/section-4a.md)
 - [Section 5 — Classification of medicinal products](part-1/section-5.md)
 - [Section 6 — The licensing authority and the Ministers](part-1/section-6.md)
 - [Section 7 — Advertisements relating to medicinal products](part-1/section-7.md)
@@ -586,6 +587,7 @@ The Secretary of State and the Minister for Health, Social Services and Public S
 ##### Medicines not subject to general sale
 
 - [Section 220 — Sale or supply of medicinal products not subject to general sale](part-12/section-220.md)
+- [Section 220A — Authorisations given by pharmacists to registered pharmacy technicians](part-12/section-220a.md)
 
 ##### General sale medicines
 

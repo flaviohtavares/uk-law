@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2007-07-26'
-text_date: '2024-10-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2007/19
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Corporate Manslaughter and Corporate Homicide Act 2007
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2024-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2007/19
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2007/19
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -696,20 +696,22 @@ Section 1
 - Crown Prosecution Service
 - [^c-c98799f7626580a2d41b74545ffdc1dc]...
 - [^c-a6707480eec3f6176b39f1d45df055ae]...
-- Department for Business and Trade[^c-87c5f6ffb1301f0ce7ea51c1c1e8db52]
+- Department for Business, Innovation, Science and Trade[^c-21978e9a46861eeefac98331fbd59712]
+- [^c-73406a4851345abb5f02675714994d59]...
 - [^c-bbe8af56b664eb9aa5e6b7354f34bc9e]...
 - [^c-f4f70c4a950f0bb0ba2fbf8c1be0dfdd]...
 - [^c-969d1745567b9331398a3e5e9ff7dc48]...
 - [^c-45e5102d18c480faf4c7a0adbb256922]...
-- Department for Culture, Media and Sport
+- [^c-73406a4851345abb5f02675714994d59]...
+- Department for Digital, Culture, Media and Sport
 - Department for Education[^c-5730b1aed0aff30c259e67ac9aad2fb8]
 - [^c-45e5102d18c480faf4c7a0adbb256922]...
-- Department for Energy Security and Net Zero
+- Department for Energy Security and Net Zero[^c-87c5f6ffb1301f0ce7ea51c1c1e8db52]
 - Department for Environment, Food and Rural Affairs
 - [^c-7b31b7580b935bc5fd09e8f6c8931923]...
 - [^c-6a9ea969546b8ac05156449db4e307fd]...
 - [^c-22e0434c298d874690e53954fa9d9514]...
-- Department for Science, Innovation and Technology
+- [^c-73406a4851345abb5f02675714994d59]...
 - Department for Transport
 - Department for Work and Pensions
 - [^c-bbe8af56b664eb9aa5e6b7354f34bc9e]...
@@ -934,9 +936,11 @@ Section 26
 
 [^c-c98799f7626580a2d41b74545ffdc1dc]: Textual amendment: Sch. 1 entry omitted (13.11.2009) by virtue of [Secretary of State for Business, Innovation and Skills Order 2009 (S.I. 2009/2748)](https://www.legislation.gov.uk/uksi/2009/2748), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/2748/article/1/2), [Sch. para. 8(b)](https://www.legislation.gov.uk/uksi/2009/2748/schedule/paragraph/8/b) (with [art. 7](https://www.legislation.gov.uk/uksi/2009/2748/article/7))
 
-[^c-a6707480eec3f6176b39f1d45df055ae]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/ukpga/2007/19/schedule/1) omitted (3.5.2023) by virtue of [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 14(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/14/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-a6707480eec3f6176b39f1d45df055ae]: Textual amendment: Words in Sch. 1 omitted (3.5.2023) by virtue of [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 14(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/14/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 
-[^c-87c5f6ffb1301f0ce7ea51c1c1e8db52]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/ukpga/2007/19/schedule/1) inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 14(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/14/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-21978e9a46861eeefac98331fbd59712]: Textual amendment: Words in Sch. 1 inserted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 10(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/10/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-73406a4851345abb5f02675714994d59]: Textual amendment: Words in Sch. 1 omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 10(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/10/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-bbe8af56b664eb9aa5e6b7354f34bc9e]: Textual amendment: Words in Sch. 1 omitted (9.11.2016) by virtue of [The Secretaries of State for Business, Energy and Industrial Strategy, for International Trade and for Exiting the European Union and the Transfer of Functions (Education and Skills) Order 2016 (S.I. 2016/992)](https://www.legislation.gov.uk/uksi/2016/992), [art. 1(2)](https://www.legislation.gov.uk/uksi/2016/992/article/1/2), [Sch. para. 12(b)](https://www.legislation.gov.uk/uksi/2016/992/schedule/paragraph/12/b) (with [art. 13](https://www.legislation.gov.uk/uksi/2016/992/article/13))
 
@@ -948,19 +952,21 @@ Section 26
 
 [^c-5730b1aed0aff30c259e67ac9aad2fb8]: Textual amendment: Words in Sch. 1 inserted (18.8.2010) by [The Secretary of State for Education Order 2010 (S.I. 2010/1836)](https://www.legislation.gov.uk/uksi/2010/1836), [art. 1(2)](https://www.legislation.gov.uk/uksi/2010/1836/article/1/2), [Sch. para. 4(b)](https://www.legislation.gov.uk/uksi/2010/1836/schedule/paragraph/4/b)
 
+[^c-87c5f6ffb1301f0ce7ea51c1c1e8db52]: Textual amendment: Words in Sch. 1 inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 14(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/14/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
 [^c-7b31b7580b935bc5fd09e8f6c8931923]: Textual amendment: Sch. 1 entry omitted (13.11.2009) by virtue of [Secretary of State for Business, Innovation and Skills Order 2009 (S.I. 2009/2748)](https://www.legislation.gov.uk/uksi/2009/2748), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/2748/article/1/2), [Sch. para. 8(c)](https://www.legislation.gov.uk/uksi/2009/2748/schedule/paragraph/8/c) (with [art. 7](https://www.legislation.gov.uk/uksi/2009/2748/article/7))
 
 [^c-6a9ea969546b8ac05156449db4e307fd]: Textual amendment: Words in Sch. 1 omitted (30.9.2020) by virtue of [The Transfer of Functions (Secretary of State for Foreign, Commonwealth and Development Affairs) Order 2020 (S.I. 2020/942)](https://www.legislation.gov.uk/uksi/2020/942), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/942/article/1/2), [Sch. para. 6(a)](https://www.legislation.gov.uk/uksi/2020/942/schedule/paragraph/6/a)
 
-[^c-22e0434c298d874690e53954fa9d9514]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/ukpga/2007/19/schedule/1) omitted (30.10.2024) by virtue of [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 10(a)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/10/a) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
+[^c-22e0434c298d874690e53954fa9d9514]: Textual amendment: Words in Sch. 1 omitted (30.10.2024) by virtue of [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 10(a)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/10/a) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
 
 [^c-eb5587767844c6f3d63d4683ffe2b0a0]: Textual amendment: Words in Sch. 1 inserted (11.4.2018) by [The Secretaries of State for Health and Social Care and for Housing, Communities and Local Government and Transfer of Functions (Commonhold Land) Order 2018 (S.I. 2018/378)](https://www.legislation.gov.uk/uksi/2018/378), [art. 1(2)](https://www.legislation.gov.uk/uksi/2018/378/article/1/2), [Sch. para. 13(b)](https://www.legislation.gov.uk/uksi/2018/378/schedule/paragraph/13/b) (with [art. 14](https://www.legislation.gov.uk/uksi/2018/378/article/14))
 
 [^c-0b46c4db77a8d6d89f9b0ed1172a2bd0]: Textual amendment: Words in Sch. 1 substituted (30.9.2020) by [The Transfer of Functions (Secretary of State for Foreign, Commonwealth and Development Affairs) Order 2020 (S.I. 2020/942)](https://www.legislation.gov.uk/uksi/2020/942), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/942/article/1/2), [Sch. para. 6(b)](https://www.legislation.gov.uk/uksi/2020/942/schedule/paragraph/6/b)
 
-[^c-b1bd18d9be72bbf5f54651dc67ae24cb]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/ukpga/2007/19/schedule/1) omitted (8.12.2021) by virtue of [The Transfer of Functions (Secretary of State for Levelling Up, Housing and Communities) Order 2021 (S.I. 2021/1265)](https://www.legislation.gov.uk/uksi/2021/1265), [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1265/article/1/2), [Sch. 2 para. 18(a)](https://www.legislation.gov.uk/uksi/2021/1265/schedule/2/paragraph/18/a) (with [art. 12](https://www.legislation.gov.uk/uksi/2021/1265/article/12))
+[^c-b1bd18d9be72bbf5f54651dc67ae24cb]: Textual amendment: Words in Sch. 1 omitted (8.12.2021) by virtue of [The Transfer of Functions (Secretary of State for Levelling Up, Housing and Communities) Order 2021 (S.I. 2021/1265)](https://www.legislation.gov.uk/uksi/2021/1265), [art. 1(2)](https://www.legislation.gov.uk/uksi/2021/1265/article/1/2), [Sch. 2 para. 18(a)](https://www.legislation.gov.uk/uksi/2021/1265/schedule/2/paragraph/18/a) (with [art. 12](https://www.legislation.gov.uk/uksi/2021/1265/article/12))
 
-[^c-5317f645688a68cefa39c053fbf87731]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/ukpga/2007/19/schedule/1) inserted (30.10.2024) by [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 10(b)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/10/b) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
+[^c-5317f645688a68cefa39c053fbf87731]: Textual amendment: Words in Sch. 1 inserted (30.10.2024) by [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 10(b)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/10/b) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
 
 [^c-468eed82ae91896655e585a32d18cbe6]: Textual amendment: Words in Sch. 1 inserted (6.4.2008) by [Corporate Manslaughter and Corporate Homicide Act 2007 (Amendment of Schedule 1) Order 2008 (S.I. 2008/396)](https://www.legislation.gov.uk/uksi/2008/396), [arts. 1](https://www.legislation.gov.uk/uksi/2008/396/article/1), [2(2)](https://www.legislation.gov.uk/uksi/2008/396/article/2/2)
 

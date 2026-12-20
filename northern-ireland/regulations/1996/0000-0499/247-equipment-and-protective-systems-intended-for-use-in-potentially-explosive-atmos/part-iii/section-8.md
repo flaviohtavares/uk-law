@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 8
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: '8'
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,21 +12,18 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 8
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 8. General duty relating to the placing on the market of components by a responsible person
+## 8. General duty relating to the placing on the market of components by a responsible person[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Subject to regulation 9(*a*), a responsible person shall not place on the market any component to which these Regulations apply unless the requirements of paragraph (2) have been complied with in relation thereto.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) The requirements of this paragraph, in respect of any component, are that—
+## Annotations
 
-- (a) the appropriate conformity assessment procedure, in accordance with regulation 10(2), has been carried out by the person specified in regulation 6(2)(*b*); and
-- (b) it is accompanied by a certificate which has been issued by the manufacturer or his authorised representative established in the Community and which—
-  - (i) declares the conformity of the component with the provisions of the ATEX Directive which apply to it; and
-  - (ii) states its characteristics and how it must be incorporated into equipment or protective systems to assist compliance with the essential health and safety requirements applicable to finished equipment or protective systems.
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

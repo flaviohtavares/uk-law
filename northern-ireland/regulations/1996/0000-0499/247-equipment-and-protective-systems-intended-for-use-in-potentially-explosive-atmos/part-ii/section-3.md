@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 3
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: '3'
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,28 +12,18 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 3
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 3. Equipment, protective systems, devices and components
+## 3. Equipment, protective systems, devices and components[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Subject to regulations 4 and 5, these Regulations apply to equipment and protective systems intended for use in potentially explosive atmospheres, devices and components.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) For the purposes of these Regulations—
+## Annotations
 
-- (a) “equipment” means machines, apparatus, fixed or mobile devices, control components and instrumentation thereof and detection or prevention systems which, separately or jointly, are intended for the generation, transfer, storage, measurement, control and conversion of energy or the processing of material and which are capable of causing an explosion through their own potential sources of ignition;
-- (b) “protective systems” means design units which are intended to do either or both of the following—
-  - (i) to halt incipient explosions immediately;
-  - (ii) to limit the effective range of explosion flames and explosion pressures,
-
-  and such protective systems may be integrated into equipment or separately placed on the market for use as autonomous systems;
-- (c) “devices” means safety devices, controlling devices and regulating devices intended for use outside potentially explosive atmospheres but required for or contributing to the safe functioning of equipment and protective systems with respect to the risks of explosion;
-- (d) “component” means any item essential to the safe functioning of equipment and protective systems but with no autonomous function;
-- (e) “intended use” means the use of equipment, protective systems and devices in accordance with the equipment-group and category and with all the information supplied by the manufacturer which is required for the safe functioning of equipment, protective systems and devices;
-- (f) “explosive atmosphere” means the mixture with air, under atmospheric conditions, of flammable substances in the form of gases, vapours, mists or dusts in which, after ignition has occurred, combustion spreads to the entire unburned mixture; and
-- (g) “potentially explosive atmosphere” means an atmosphere which could become explosive due to local and operational conditions.
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

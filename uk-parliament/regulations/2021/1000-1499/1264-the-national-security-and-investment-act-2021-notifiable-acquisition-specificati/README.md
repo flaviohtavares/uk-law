@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2021-11-10'
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2021/1264
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

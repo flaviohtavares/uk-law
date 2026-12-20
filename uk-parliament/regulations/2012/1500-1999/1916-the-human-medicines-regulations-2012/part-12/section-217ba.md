@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 217BA
 act: The Human Medicines Regulations 2012
 section: 217BA
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: NI
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/217BA
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 217BA
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: NI.
 
@@ -46,4 +46,4 @@ until those Regulations expressly apply paragraphs (1) to (3) to those supplies.
 
 [^c-7cb4c2f50a2154d71230f0d1129fa023]: Textual amendment: Regs. 217B, 217C inserted (E.W.S.) (11.10.2023) by [The Human Medicines (Amendment Relating to Original Pack Dispensing) (England and Wales and Scotland) Regulations 2023 (S.I. 2023/1015)](https://www.legislation.gov.uk/uksi/2023/1015), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1015/regulation/1/2), [2(2)](https://www.legislation.gov.uk/uksi/2023/1015/regulation/2/2)
 
-[^c-b92c75e3869c4035a4d7d50cf99fd313]: Textual amendment: Words in [reg. 217BA(2)(b)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/217BA/2/b) substituted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(8)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/8)
+[^c-b92c75e3869c4035a4d7d50cf99fd313]: Textual amendment: Words in reg. 217BA(2)(b) substituted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(8)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/8)

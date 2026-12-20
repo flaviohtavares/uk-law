@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, SCHEDULE 1
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: schedule-1
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,40 +12,36 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, SCHEDULE 1
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 1 — The CE marking and other inscriptions
+## SCHEDULE 1 — The CE marking and other inscriptions[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 Regulations 2(2) and 6(2)(*c*)
 
-**1.** The CE conformity marking shall consist of the initials ‘CE' taking the following form:
+**1.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-[image: see source](https://www.legislation.gov.uk/nisr/1996/247/images/nisr_19960247_en_001)
+**2.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**2.** If the marking is reduced or enlarged, the proportions given in the above graduated drawing must be respected.
+**3.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.** The various components of the CE marking must have substantially the same vertical dimension, which may not be less than 5 mm.
+**4.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-This minimum dimension may be waived for small-scale equipment, protective systems or devices referred to in Article 1(2) of the ATEX Directive.
+**5.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**4.** The CE marking shall be followed by the identification number of the notified body where such body is involved in the production control stage.
+**6.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**5.** The CE marking shall be affixed distinctly, visibly, legibly and indelibly to equipment and protective systems, supplementary to the provisions of requirement 1.0.5 of Annex II to the ATEX Directive[^f00022].
+**7.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**6.** Subject to paragraph 7, where equipment, a protective system or device is the subject of other Community Directives covering other aspects and which also provide for the affixing of the CE marking, such marking shall indicate that the equipment, protective system or device in question is also presumed to conform with the provisions of those other Directives.
+**8.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**7.** Where one or more of the other Directives referred to in paragraph 6 allow the manufacturer, during a transitional period, to choose which arrangements to apply, the CE marking shall indicate conformity only with the Directives applied by the manufacturer. In this case, particulars of the Directives applied, as published in the Official Journal of the European Communities, must be given in the documents, notices or instructions required by the Directives and accompanying such equipment, protective system or device.
-
-**8.** Where equipment or protective systems are designed for a particular explosive atmosphere, they must be marked accordingly.
-
-**9.** The affixing of markings on the equipment or protective systems which are likely to deceive third parties as to the meaning and form of the CE marking shall be prohibited. Any other marking may be affixed to the equipment or protective systems, provided that the visibility and legibility of the CE marking is not thereby reduced.
+**9.**[^c-99d6006ec8f9f66c9550da3e8aa3a52f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00022]: Footnote: *See* Schedule 2 to these Regulations
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

@@ -3,7 +3,7 @@ title: The National Security and Investment Act 2021 (Notifiable Acquisition) (S
 act: The National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021
 section: schedule-16
 status: revised
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2021/1264/schedule/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021, SCHEDULE 16
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

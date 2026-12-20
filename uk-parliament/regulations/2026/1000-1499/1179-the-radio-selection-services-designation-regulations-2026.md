@@ -91,7 +91,7 @@ Explanatory Note
 
 (This note is not part of the Regulations)
 
-These Regulations designate a number of radio selection services for the purposes of Part 3B of the Communications Act [2023 (c. 21)](https://www.legislation.gov.uk/ukpga/2023/21) (regulation of radio selection services).
+These Regulations designate a number of radio selection services for the purposes of Part 3B of the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21) (regulation of radio selection services).
 
 A full impact assessment has not been produced for this instrument as no, or no significant, impact on the private, voluntary sector or community bodies is foreseen. Instead a de minimis assessment has been prepared as this instrument is likely to entail some costs for businesses, but the net impact is estimated to be below £10 million per year. An Explanatory Memorandum is available alongside the instrument on the UK legislation website, www.legislation.gov.uk.
 

@@ -5,13 +5,13 @@ type: NorthernIrelandOrderInCouncil
 category: secondary
 status: revised-with-pending-changes
 made_date: '2002-12-17'
-text_date: '2026-03-02'
+text_date: '2026-10-16'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisi/2002/3150
 pdf_urls:
 - http://www.legislation.gov.uk/nisi/2002/3150/pdfs/uksi_20023150_en.pdf
 - http://www.legislation.gov.uk/nisi/2002/3150/data.pdf
-pending_changes: 10
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Company Directors Disqualification (Northern Ireland) Order 2002
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-03-02. See https://www.legislation.gov.uk/changes/affected/nisi/2002/3150
+> **Warning: changes not yet applied to this text (4).** Text as at 2026-10-16. See https://www.legislation.gov.uk/changes/affected/nisi/2002/3150
 >
 > Extent: Northern Ireland.
 
@@ -229,7 +229,7 @@ the Department may accept the undertaking.
 
 ## Disqualification for unfitness
 
-### 9. Duty of High Court to disqualify unfit directors ...[^c21433781][^c-5cb6e6fd6561ece2e5a5f283afd6b367]
+### 9. Duty of High Court to disqualify unfit directors ...[^c21433781][^c-b3f3d3d11070d7dcb6847a04b57080d4][^c-5cb6e6fd6561ece2e5a5f283afd6b367]
 
 (1) The High Court shall make a disqualification order against a person in any case where, on an application under this Article[^c-b084c6ca15ed7e4f820eb96b9a4b9bce]...—
 
@@ -623,7 +623,7 @@ was the result of the main transgressor acting in accordance with P's directions
 
 - (a) for the purposes of sub-paragraphs (a)(i), (b)(i), (c)(i) and (d)(i) of paragraph (1A), the High Court,
 - (b) for the purposes of paragraph (1A)(a)(ii)—
-  - (i) the court by which the person was adjudged bankrupt, or
+  - (i)[^c-b6b82f119943db730b47bc15e2d8f435] the court by which the bankruptcy order was made or (if the order was not made by a court) the court to which a debtor may appeal against a refusal to make a bankruptcy order, or
   - (ii) in Scotland, the court by which sequestration of the person's estate was awarded or, if awarded other than by the court, the court which would have jurisdiction in respect of sequestration of the person's estate,
 - (c) for the purposes of paragraph (1A)(b)(ii)—
   - (i) the court which made the order,
@@ -900,14 +900,14 @@ In proceedings against a person for an offence under this Order nothing in this 
 
 ### 24. Interaction with the Insolvency (Northern Ireland) Order 1989[^c21434391]
 
-(1) Articles 4, 8A to 14, 17A[^c-8cba5bf3f59ecf0a27b08bc2b7cc00fa] , 18, 19 to 19C[^c-724932eaed1f3466773dc2401e2d09a3] and 23 and Schedule 1, and Articles 3 and 21 as they apply for the purposes of those provisions, are deemed included in Parts II to VII of the Insolvency (Northern Ireland) Order 1989[^c21434471] for the purposes of the following Articles of that Order—
+(1) Articles 4, 8A to 14, 17A[^c-8cba5bf3f59ecf0a27b08bc2b7cc00fa] , 18, 19 to 20[^c-828c61b0cca4e7d4f88bd8b12f150d39] and 22 to 23A[^c-5eb52d037a2e8c7bac4809cd360cf668] and Schedule 1, and Articles 3 and 21 as they apply for the purposes of those provisions, are deemed included in Parts II to VII of the Insolvency (Northern Ireland) Order 1989[^c21434471] for the purposes of the following Articles of that Order—
 
 - Article 359 (power to make insolvency rules);
 - Article 361 (fees orders);
 - Article 364 (orders extending provisions about insolvent companies to insolvent partnerships);
 - Article 366 (modifications of such provisions in their application to recognised banks).
 
-(2) Article 378 of that Order (Crown application) applies to Articles 4, 8A to 14, 17A , 18, 19 to 19C and 23 and Schedule 1, and Articles 3 and 21 as they apply for the purposes of those provisions, as it does to the provisions of that Order which are there mentioned.
+(2) Article 378 of that Order (Crown application) applies to Articles 4, 8A to 14, 17A, 18, 19 to 20[^c-d854bdf6a9b08fda725d56b9aa282dc1] and 22 to 23A[^c-d45a633579fceefaa54831f1242f6ccb] and Schedule 1, and Articles 3 and 21 as they apply for the purposes of those provisions, as it does to the provisions of that Order which are there mentioned.
 
 ### 24A. Bank insolvency[^c21434201]
 
@@ -1264,6 +1264,8 @@ and any rights, priorities, liabilities, reliefs, obligations, requirements, pow
 
 [^c21433781]: Modification: Art. 9 applied by [S.I. 1989/638](https://www.legislation.gov.uk/uksi/1989/638), [reg. 20(2)](https://www.legislation.gov.uk/uksi/1989/638/regulation/20/2) (as inserted (1.10.2009) by [European Economic Interest Grouping (Amendment) Regulations 2009 (S.I. 2009/2399)](https://www.legislation.gov.uk/uksi/2009/2399)), {reg. 21(4)} (with reg. 2))
 
+[^c-b3f3d3d11070d7dcb6847a04b57080d4]: Modification: [Art. 9](https://www.legislation.gov.uk/nisi/2002/3150/article/9) applied with modifications by S.R. 1995/225, Sch. 8 (as amended (16.10.2026 for specified purposes) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 4 para. 84](https://www.legislation.gov.uk/nia/2026/6/schedule/4/paragraph/84); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(w)(xxxi)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/w/xxxi))
+
 [^c-5cb6e6fd6561ece2e5a5f283afd6b367]: Textual amendment: Words in [art. 9](https://www.legislation.gov.uk/nisi/2002/3150/article/9) heading omitted (15.12.2021 for specified purposes, 15.2.2022 in so far as not already in force) by virtue of [Rating (Coronavirus) and Directors Disqualification (Dissolved Companies) Act 2021 (c. 34)](https://www.legislation.gov.uk/ukpga/2021/34), [ss. 3(2)(a)](https://www.legislation.gov.uk/ukpga/2021/34/section/3/2/a), [4(4)(c)](https://www.legislation.gov.uk/ukpga/2021/34/section/4/4/c)[(5)](https://www.legislation.gov.uk/ukpga/2021/34/section/4/5) (with [s. 3(13)](https://www.legislation.gov.uk/ukpga/2021/34/section/3/13))
 
 [^c-b084c6ca15ed7e4f820eb96b9a4b9bce]: Textual amendment: Words in [art. 9(1)](https://www.legislation.gov.uk/nisi/2002/3150/article/9/1) omitted (15.12.2021 for specified purposes, 15.2.2022 in so far as not already in force) by virtue of [Rating (Coronavirus) and Directors Disqualification (Dissolved Companies) Act 2021 (c. 34)](https://www.legislation.gov.uk/ukpga/2021/34), [ss. 3(2)(b)(i)](https://www.legislation.gov.uk/ukpga/2021/34/section/3/2/b/i), [4(4)(c)](https://www.legislation.gov.uk/ukpga/2021/34/section/4/4/c)[(5)](https://www.legislation.gov.uk/ukpga/2021/34/section/4/5) (with [s. 3(13)](https://www.legislation.gov.uk/ukpga/2021/34/section/3/13))
@@ -1376,6 +1378,8 @@ and any rights, priorities, liabilities, reliefs, obligations, requirements, pow
 
 [^c-7427dc08e3f8eea9d29bbf8182cbfe57]: Textual amendment: Words in [art. 15(1A)(b)(ii)](https://www.legislation.gov.uk/nisi/2002/3150/article/15/1A/b/ii) inserted (30.11.2016) by [The Bankruptcy (Scotland) Act 2016 (Consequential Provisions and Modifications) Order 2016 (S.I. 2016/1034)](https://www.legislation.gov.uk/uksi/2016/1034), [art. 1](https://www.legislation.gov.uk/uksi/2016/1034/article/1), [Sch. 1 para. 38](https://www.legislation.gov.uk/uksi/2016/1034/schedule/1/paragraph/38)
 
+[^c-b6b82f119943db730b47bc15e2d8f435]: Textual amendment: [Art. 15(1B)(b)(i)](https://www.legislation.gov.uk/nisi/2002/3150/article/15/1B/b/i) substituted (16.10.2026) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 20](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/20); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)(v)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2/v)
+
 [^c21433951]: Textual amendment: Art. 15(3) added (1.10.2009) by [Companies Act 2006 (Consequential Amendments, Transitional Provisions and Savings) Order 2009 (S.I. 2009/1941)](https://www.legislation.gov.uk/uksi/2009/1941), [art. 2(1)](https://www.legislation.gov.uk/uksi/2009/1941/article/2/1), [Sch. 1 para. 210](https://www.legislation.gov.uk/uksi/2009/1941/schedule/1/paragraph/210) (with [art. 10](https://www.legislation.gov.uk/uksi/2009/1941/article/10))
 
 [^c-355c777251ac53a80b1b735911158f9a]: Textual amendment: [Art. 15A](https://www.legislation.gov.uk/nisi/2002/3150/article/15A) inserted (26.10.2023 for specified purposes, 4.3.2024 in so far as not already in force) by [Economic Crime and Corporate Transparency Act 2023 (c. 56)](https://www.legislation.gov.uk/ukpga/2023/56), [ss. 38(2)](https://www.legislation.gov.uk/ukpga/2023/56/section/38/2), [219(1)](https://www.legislation.gov.uk/ukpga/2023/56/section/219/1)[(2)(b)](https://www.legislation.gov.uk/ukpga/2023/56/section/219/2/b); [S.I. 2024/269](https://www.legislation.gov.uk/uksi/2024/269), [reg. 2(z2)](https://www.legislation.gov.uk/uksi/2024/269/regulation/2/z2)
@@ -1462,9 +1466,15 @@ and any rights, priorities, liabilities, reliefs, obligations, requirements, pow
 
 [^c-8cba5bf3f59ecf0a27b08bc2b7cc00fa]: Textual amendment: Words in art. 24(1)(2) substituted (1.10.2015) by [Small Business, Enterprise and Employment Act 2015 (c. 26)](https://www.legislation.gov.uk/ukpga/2015/26), [s. 164(1)](https://www.legislation.gov.uk/ukpga/2015/26/section/164/1), [Sch. 8 para. 9(15)(a)](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/9/15/a); [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h); [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h)
 
-[^c-724932eaed1f3466773dc2401e2d09a3]: Textual amendment: Words in art. 24(1)(2) inserted (1.10.2015) by virtue of [Small Business, Enterprise and Employment Act 2015 (c. 26)](https://www.legislation.gov.uk/ukpga/2015/26), [s. 164(1)](https://www.legislation.gov.uk/ukpga/2015/26/section/164/1), [Sch. 8 para. 9(15)(b)](https://www.legislation.gov.uk/ukpga/2015/26/schedule/8/paragraph/9/15/b); [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h); [S.I. 2015/1689](https://www.legislation.gov.uk/uksi/2015/1689), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2015/1689/regulation/2/h)
+[^c-828c61b0cca4e7d4f88bd8b12f150d39]: Textual amendment: Words in [art. 24(1)](https://www.legislation.gov.uk/nisi/2002/3150/article/24/1) substituted (16.10.2026) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 9(1)(a)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/9/1/a); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2)
+
+[^c-5eb52d037a2e8c7bac4809cd360cf668]: Textual amendment: Words in [art. 24(1)](https://www.legislation.gov.uk/nisi/2002/3150/article/24/1) substituted (16.10.2026) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 9(1)(b)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/9/1/b); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2)
 
 [^c21434471]: Textual amendment: Words in art. 24(1) substituted (1.10.2009) by [Companies Act 2006 (Consequential Amendments, Transitional Provisions and Savings) Order 2009 (S.I. 2009/1941)](https://www.legislation.gov.uk/uksi/2009/1941), [art. 2(1)](https://www.legislation.gov.uk/uksi/2009/1941/article/2/1), [Sch. 1 para. 209](https://www.legislation.gov.uk/uksi/2009/1941/schedule/1/paragraph/209) (with [art. 10](https://www.legislation.gov.uk/uksi/2009/1941/article/10))
+
+[^c-d854bdf6a9b08fda725d56b9aa282dc1]: Textual amendment: Words in [art. 24(2)](https://www.legislation.gov.uk/nisi/2002/3150/article/24/2) substituted (16.10.2026) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 9(1)(a)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/9/1/a); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2)
+
+[^c-d45a633579fceefaa54831f1242f6ccb]: Textual amendment: Words in [art. 24(2)](https://www.legislation.gov.uk/nisi/2002/3150/article/24/2) substituted (16.10.2026) by [Insolvency (Amendment) Act (Northern Ireland) 2026 (c. 6)](https://www.legislation.gov.uk/nia/2026/6), [s. 120(2)](https://www.legislation.gov.uk/nia/2026/6/section/120/2), [Sch. 3 para. 9(1)(b)](https://www.legislation.gov.uk/nia/2026/6/schedule/3/paragraph/9/1/b); [S.R. 2026/180](https://www.legislation.gov.uk/nisr/2026/180), [art. 2(1)](https://www.legislation.gov.uk/nisr/2026/180/article/2/1)[(2)(v)(iv)](https://www.legislation.gov.uk/nisr/2026/180/article/2/2)
 
 [^c21434201]: Textual amendment: Art. 24A inserted (21.2.2009) by virtue of [Banking Act 2009 (c. 1)](https://www.legislation.gov.uk/ukpga/2009/1), [ss. 121(4)](https://www.legislation.gov.uk/ukpga/2009/1/section/121/4), [134](https://www.legislation.gov.uk/ukpga/2009/1/section/134), [263(1)](https://www.legislation.gov.uk/ukpga/2009/1/section/263/1) (with [s. 247](https://www.legislation.gov.uk/ukpga/2009/1/section/247)); [S.I. 2009/296](https://www.legislation.gov.uk/uksi/2009/296), [art. 3](https://www.legislation.gov.uk/uksi/2009/296/article/3), [Sch. para. 2](https://www.legislation.gov.uk/uksi/2009/296/schedule/paragraph/2)
 

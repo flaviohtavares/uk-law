@@ -13,7 +13,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Pensions (Northern Ireland) Order 2005](../../northern-ireland/orders-in-council/2005/255-the-pensions-northern-ireland-order-2005/README.md) *(changes pending)* — 145 regulations on this topic made under it
 - [Pensions Act 1995](../../uk-parliament/acts/public/1995/26-pensions-act-1995/README.md) *(changes pending)* — 129 regulations on this topic made under it
 - [Social Security Pensions Act 1975](../../uk-parliament/acts/public/1975/60-social-security-pensions-act-1975/README.md) — 107 regulations on this topic made under it
-- [The Pensions (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/3213-the-pensions-northern-ireland-order-1995/README.md) *(changes pending)* — 107 regulations on this topic made under it
+- [The Pensions (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/3213-the-pensions-northern-ireland-order-1995/README.md) *(changes pending)* — 106 regulations on this topic made under it
 - [Pensions (Increase) Act 1971](../../uk-parliament/acts/public/1971/56-pensions-increase-act-1971/README.md) — 75 regulations on this topic made under it
 - [Pensions Act 2008](../../uk-parliament/acts/public/2008/30-pensions-act-2008/README.md) *(changes pending)* — 64 regulations on this topic made under it
 - [Social Security (Miscellaneous Provisions) Act 1977](../../uk-parliament/acts/public/1977/5-social-security-miscellaneous-provisions-act-1977.md) — 56 regulations on this topic made under it
@@ -56,7 +56,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2052 in force, by year:
+2051 in force, by year:
 
 | year | in force |
 |---|---|
@@ -90,7 +90,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [1999](1999.md) | 33 |
 | [1998](1998.md) | 36 |
 | [1997](1997.md) | 76 |
-| [1996](1996.md) | 81 |
+| [1996](1996.md) | 80 |
 | [1995](1995.md) | 49 |
 | [1994](1994.md) | 22 |
 | [1993](1993.md) | 26 |

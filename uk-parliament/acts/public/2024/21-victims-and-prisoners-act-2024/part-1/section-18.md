@@ -2,8 +2,8 @@
 title: Victims and Prisoners Act 2024, section 18
 act: Victims and Prisoners Act 2024
 section: '18'
-status: not-yet-in-force
-text_date: '2026-09-15'
+status: revised-with-pending-changes
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2024/21/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Victims and Prisoners Act 2024, section 18
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2024/21
 >
 > Extent: England, Wales.
 
-## 18. Restricting parental responsibility where one parent kills the other[^c-96e722485c71af194f4df36d0cd3b08e]
+## 18. Restricting parental responsibility where one parent kills the other[^c-96e722485c71af194f4df36d0cd3b08e][^c-e481e04a7d4ede1f7de60bfa83f13757]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 (1) The Children Act 1989 is amended in accordance with subsections (2) to (7).
 
@@ -121,3 +119,5 @@ summary: ''
 ## Annotations
 
 [^c-96e722485c71af194f4df36d0cd3b08e]: Commencement: S. 18 not in force at Royal Assent, see [s. 81(2)](https://www.legislation.gov.uk/ukpga/2024/21/section/81/2)
+
+[^c-e481e04a7d4ede1f7de60bfa83f13757]: Commencement: [S. 18](https://www.legislation.gov.uk/ukpga/2024/21/section/18) in force at 18.12.2026 by [S.I. 2026/1126](https://www.legislation.gov.uk/uksi/2026/1126), [reg. 2](https://www.legislation.gov.uk/uksi/2026/1126/regulation/2) (with [reg. 3](https://www.legislation.gov.uk/uksi/2026/1126/regulation/3))

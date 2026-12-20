@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 346
 act: The Human Medicines Regulations 2012
 section: '346'
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/346
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 346
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -82,6 +82,7 @@ summary: ''
   - (xxviiic) 217A,
   - (xxviiid) 218(2)(b) and (c), (3) and (5),
   - (xxviiie)[^c-d1da95ebf923f469ab85416e9fafc71c] 219 and 219A,
+  - (xxviiieza)[^c-00476bd238a916d17f5d3ad09b16662b] 220A,
   - (xxviiiezb)[^c-5b73d1614655f5055bcc8d0d615351d7] 220B,
   - (xxviiiea)[^c-1da02e687a44cfcf24073d622aa3fa1a] 223(3)(b),
   - (xxviiieb)[^c-82d092fafd8efe7b41514b350de80f55] 226A,
@@ -192,6 +193,8 @@ are implemented in other member States in relation to the subject matter of the 
 [^c-de8fea94f0025e56193ffb7704083b42]: Textual amendment: Words in reg. 346(2)(c)(xxviiiba) inserted (1.4.2018) by [The Human Medicines (Amendment) Regulations 2018 (S.I. 2018/199)](https://www.legislation.gov.uk/uksi/2018/199), [regs. 1](https://www.legislation.gov.uk/uksi/2018/199/regulation/1), [11(2)(a)(i)](https://www.legislation.gov.uk/uksi/2018/199/regulation/11/2/a/i) and words in reg. 346(2)(c)(xxviiiba) inserted (N.I.) (1.4.2018) by [The Human Medicines (Amendment) Regulations 2018 (S.R. 2018/64)](https://www.legislation.gov.uk/nisr/2018/64), [regs. 1](https://www.legislation.gov.uk/nisr/2018/64/regulation/1), [11(2)(a)(i)](https://www.legislation.gov.uk/nisr/2018/64/regulation/11/2/a/i)
 
 [^c-d1da95ebf923f469ab85416e9fafc71c]: Textual amendment: Reg. 346(2)(c)(xxviiie) substituted (1.7.2015) by [The Human Medicines (Amendment) (No. 2) Regulations 2015 (S.I. 2015/903)](https://www.legislation.gov.uk/uksi/2015/903), [regs. 1](https://www.legislation.gov.uk/uksi/2015/903/regulation/1), [8](https://www.legislation.gov.uk/uksi/2015/903/regulation/8) and reg. 346(2)(c)(xxviiie) substituted (1.7.2015) by [The Human Medicines (Amendment) (No. 2) Regulations 2015 (S.R. 2015/259)](https://www.legislation.gov.uk/nisr/2015/259), [regs. 1](https://www.legislation.gov.uk/nisr/2015/259/regulation/1), [8](https://www.legislation.gov.uk/nisr/2015/259/regulation/8)
+
+[^c-00476bd238a916d17f5d3ad09b16662b]: Textual amendment: Reg. 346(2)(c)(xxviiieza) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(16)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/16/a); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-5b73d1614655f5055bcc8d0d615351d7]: Textual amendment: Reg. 346(2)(c)(xxviiiezb) inserted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(16)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/16/b)
 

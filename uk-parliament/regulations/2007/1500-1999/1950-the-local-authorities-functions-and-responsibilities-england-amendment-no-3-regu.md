@@ -3,16 +3,16 @@ title: The Local Authorities (Functions and Responsibilities) (England) (Amendme
 id: uksi/2007/1950
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-10'
-text_date: '2007-08-01'
+text_date: '2007-10-02'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2007/1950
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1950/pdfs/uksiem_20071950_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1950/pdfs/uksi_20071950_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1950/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Local Authorities (Functions and Responsibilities) (England) (Amendment No. 3) Regulations 2007
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2007-08-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1950
+> Text as at 2007-10-02.
 >
 > Extent: England, Wales.
 
@@ -63,7 +63,7 @@ The Secretary of State, in exercise of the powers conferred by sections 13 and 1
 
 ## 2. Amendment[^c-3a648024f3127fa21abe76a5905d6bd3][^c-50ffd26861e66b65b00a37004991ca06]
 
-(1) The Local Authorities (Functions and Responsibilities) (England) Regulations 2000[^f00002] are amended as follows.
+(1)[^c-3a648024f3127fa21abe76a5905d6bd3] The Local Authorities (Functions and Responsibilities) (England) Regulations 2000[^f00002] are amended as follows.
 
 (2) In regulation 1(3), after the definition of the 2005 Act insert—
 
@@ -133,21 +133,17 @@ The Secretary of State, in exercise of the powers conferred by sections 13 and 1
   > Section 39 of the 2005 Act.
 
   ;
-- (m) in column (1), after item 14C insert—
+- (m)[^c-3a648024f3127fa21abe76a5905d6bd3] in column (1), after item 14C insert—
 
   > 14CA Power to make order disapplying section 279 or 282(1) of the 2005 Act in relation to specified premises.
 
   ;
-- (n) in column (2), in relation to the entry in column (1) for item 14CA—
+- (n)[^c-3a648024f3127fa21abe76a5905d6bd3] in column (2), in relation to the entry in column (1) for item 14CA—
 
   > Section 284 of the 2005 Act.
 
   ;
-- (o) in the entry in column (1) for item 14E omit—
-
-  > for offences under section 342 of the 2005 Act
-
-  ;
+- (o)[^c-2678b9a78448190452a7f166d2cc5ca8] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (p) in column (1), after item 14F insert—
 
   > 14G Functions relating to the registration and regulation of small society lotteries.
@@ -191,8 +187,10 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^c-3a648024f3127fa21abe76a5905d6bd3]: Commencement: [Reg. 2(1)(3)(m)(n)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/1/3/m/n) in force at 1.8.2007, see [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/a)
 
-[^c-50ffd26861e66b65b00a37004991ca06]: Commencement: [Reg. 2(2)(3)(a)-(l)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/2/3/a)(o)-(q) in force at 1.9.2007, see [reg. 1(1)(b)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/b)
+[^c-50ffd26861e66b65b00a37004991ca06]: Commencement: [Reg. 2(2)(3)(a)-(l)(o)-(q)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/2/3/a) in force at 1.9.2007, see [reg. 1(1)(b)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/1/1/b)
 
 [^f00002]: Footnote: [S.I. 2000/2853](https://www.legislation.gov.uk/uksi/2000/2853), to which relevant amendments have been made by [S.I. 2004/2748](https://www.legislation.gov.uk/uksi/2004/2748), [S.I. 2005/929](https://www.legislation.gov.uk/uksi/2005/929), [S.I. 2006/886](https://www.legislation.gov.uk/uksi/2006/886), [S.I. 2007/1284](https://www.legislation.gov.uk/uksi/2007/1284) and [S.I. 2007/1284](https://www.legislation.gov.uk/uksi/2007/1284). There are other amendments not relevant to these Regulations.
 
 [^f00003]: Footnote: [S.I. 2006/3272](https://www.legislation.gov.uk/uksi/2006/3272), to which there are amendments not relevant to these Regulations.
+
+[^c-2678b9a78448190452a7f166d2cc5ca8]: Textual amendment: [Reg. 2(3)(o)](https://www.legislation.gov.uk/uksi/2007/1950/regulation/2/3/o) revoked (2.10.2007) by [The Local Authorities (Functions and Responsibilities) (England) (Amendment No. 4) Regulations 2007 (S.I. 2007/2593)](https://www.legislation.gov.uk/uksi/2007/2593), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2007/2593/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/2007/2593/regulation/3)

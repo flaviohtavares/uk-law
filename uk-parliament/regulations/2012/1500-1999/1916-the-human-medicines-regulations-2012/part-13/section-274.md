@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 274
 act: The Human Medicines Regulations 2012
 section: '274'
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/274
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 274
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -24,7 +24,7 @@ summary: ''
 
 (2) Sale or supply is in accordance with this paragraph if the sale or supply is carried out—
 
-- (a) by or under the supervision of a pharmacist;
+- (a) by or under the supervision of a pharmacist or, in Great Britain, a registered pharmacy technician pursuant to an authorisation (under regulation 220A) given by a pharmacist[^c-5a293d1edc739670f2a1c89861be6896];
 - (b) at or from premises[^c-a5d35e1fdfb218dbbd51755d3f359a6f] which are a registered pharmacy; and
 - (c) either—
   - (i) in accordance with a prescription given by an appropriate practitioner where it is not reasonably practicable to provide the regulated medicinal products in containers that are both opaque or dark tinted and child resistant, or
@@ -38,4 +38,6 @@ summary: ''
 
 ## Annotations
 
-[^c-a5d35e1fdfb218dbbd51755d3f359a6f]: Textual amendment: Words in [reg. 274(2)(b)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/274/2/b) substituted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [10](https://www.legislation.gov.uk/uksi/2025/758/regulation/10)
+[^c-5a293d1edc739670f2a1c89861be6896]: Textual amendment: Words in reg. 274(2)(a) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(15)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/15) (with [reg. 12(19)(a)](https://www.legislation.gov.uk/uksi/2025/1249/regulation/12/19/a)); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
+[^c-a5d35e1fdfb218dbbd51755d3f359a6f]: Textual amendment: Words in reg. 274(2)(b) substituted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [10](https://www.legislation.gov.uk/uksi/2025/758/regulation/10)

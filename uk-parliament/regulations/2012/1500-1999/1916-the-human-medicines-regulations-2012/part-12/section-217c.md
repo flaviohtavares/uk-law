@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 217C
 act: The Human Medicines Regulations 2012
 section: 217C
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/217C
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 217C
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland.
 
@@ -44,6 +44,6 @@ summary: ''
 
 [^c-7cb4c2f50a2154d71230f0d1129fa023]: Textual amendment: Regs. 217B, 217C inserted (E.W.S.) (11.10.2023) by [The Human Medicines (Amendment Relating to Original Pack Dispensing) (England and Wales and Scotland) Regulations 2023 (S.I. 2023/1015)](https://www.legislation.gov.uk/uksi/2023/1015), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2023/1015/regulation/1/2), [2(2)](https://www.legislation.gov.uk/uksi/2023/1015/regulation/2/2)
 
-[^c-78f9497a43047111521ae624e7d9d2a0]: Textual amendment: [Reg. 217C(2)(a)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/217C/2/a) substituted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(9)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/9/a) (with [reg. 12(19)(c)](https://www.legislation.gov.uk/uksi/2025/1249/regulation/12/19/c))
+[^c-78f9497a43047111521ae624e7d9d2a0]: Textual amendment: Reg. 217C(2)(a) substituted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(9)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/9/a) (with [reg. 12(19)(c)](https://www.legislation.gov.uk/uksi/2025/1249/regulation/12/19/c))
 
-[^c-dcd611b3247ae01e438dcffd8e5fc2a3]: Textual amendment: Words in [reg. 217C(2)(b)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/217C/2/b) inserted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(9)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/9/b)
+[^c-dcd611b3247ae01e438dcffd8e5fc2a3]: Textual amendment: Words in reg. 217C(2)(b) inserted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(c)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/c), [12(9)(b)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/9/b)

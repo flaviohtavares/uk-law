@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 167
 act: The Human Medicines Regulations 2012
 section: '167'
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/167
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 167
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -30,7 +30,7 @@ summary: ''
 (2) Condition A is that the medicinal product is supplied—
 
 - (a) to a doctor, dentist, nurse independent prescriber, pharmacist independent prescriber or supplementary prescriber; or
-- (b) for use under the supervision of a pharmacist in a registered pharmacy, a hospital or a health centre.
+- (b) for use under the supervision of a pharmacist or, in Great Britain, a registered pharmacy technician[^c-19a829e26ed2204d4849e2477e47c78a] in a registered pharmacy, a hospital or a health centre.
 
 (3) Condition B is that no advertisement relating to the medicinal product is published by any person.
 
@@ -69,15 +69,17 @@ and it is imported by the holder of a wholesale dealer’s licence in relation t
 
 ## Annotations
 
-[^c-5621758a33f9e7b224c48ab19ec99ae7]: Textual amendment: Words in [reg. 167(6)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/167/6) inserted (23.7.2025) by [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/2)
+[^c-19a829e26ed2204d4849e2477e47c78a]: Textual amendment: Words in reg. 167(2)(b) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(6)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/6); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
+[^c-5621758a33f9e7b224c48ab19ec99ae7]: Textual amendment: Words in reg. 167(6) inserted (23.7.2025) by [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/2)
 
 [^c-bd4b490317f212d5b20ae305583f350a]: Textual amendment: Words in reg. 167(6) substituted (31.12.2020) by [S.I. 2019/775](https://www.legislation.gov.uk/uksi/2019/775), [reg. 135ZA(a)](https://www.legislation.gov.uk/uksi/2019/775/regulation/135ZA/a) (as inserted by [The Human Medicines (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1488)](https://www.legislation.gov.uk/uksi/2020/1488), [reg. 1](https://www.legislation.gov.uk/uksi/2020/1488/regulation/1), [Sch. 2 para. 102](https://www.legislation.gov.uk/uksi/2020/1488/schedule/2/paragraph/102))
 
-[^c-9346671b2cc98f16c5679ff0e3ecb047]: Textual amendment: [Reg. 167(6A)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/167/6A)[(6B)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/167/6B) inserted (23.7.2025) by [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(3)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/3)
+[^c-9346671b2cc98f16c5679ff0e3ecb047]: Textual amendment: Reg. 167(6A)(6B) inserted (23.7.2025) by [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(3)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/3)
 
 [^c-7a9b8b763e4e95fcfdd8b303429f42f1]: Textual amendment: Words in reg. 167(7) substituted (31.12.2020) by [S.I. 2019/775](https://www.legislation.gov.uk/uksi/2019/775), [reg. 135ZA(b)(i)](https://www.legislation.gov.uk/uksi/2019/775/regulation/135ZA/b/i) (as inserted by [The Human Medicines (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1488)](https://www.legislation.gov.uk/uksi/2020/1488), [reg. 1](https://www.legislation.gov.uk/uksi/2020/1488/regulation/1), [Sch. 2 para. 102](https://www.legislation.gov.uk/uksi/2020/1488/schedule/2/paragraph/102))
 
-[^c-22bf171f95d71f8da7718ac0722e423c]: Textual amendment: Words in [reg. 167(7)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/167/7) omitted (23.7.2025) by virtue of [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(4)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/4)
+[^c-22bf171f95d71f8da7718ac0722e423c]: Textual amendment: Words in reg. 167(7) omitted (23.7.2025) by virtue of [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [19(4)](https://www.legislation.gov.uk/uksi/2025/87/regulation/19/4)
 
 [^c-4b7f73bf9b7014b9748d6c141c757f4f]: Textual amendment: Reg. 167(7)(a) substituted (31.12.2020) by [S.I. 2019/775](https://www.legislation.gov.uk/uksi/2019/775), [reg. 135ZA(b)(ii)](https://www.legislation.gov.uk/uksi/2019/775/regulation/135ZA/b/ii) (as inserted by [The Human Medicines (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1488)](https://www.legislation.gov.uk/uksi/2020/1488), [reg. 1](https://www.legislation.gov.uk/uksi/2020/1488/regulation/1), [Sch. 2 para. 102](https://www.legislation.gov.uk/uksi/2020/1488/schedule/2/paragraph/102))
 

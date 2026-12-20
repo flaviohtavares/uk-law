@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 8
 act: The Human Medicines Regulations 2012
 section: '8'
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 8
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -178,6 +178,7 @@ summary: ''
 - “**the licensing authority**” has the meaning given by regulation 6(2);
 - “**listed NIMAR product**” means a product included in a list maintained in accordance with regulation 167B on the date it is dispatched from Great Britain to Northern Ireland;
 - “[^c-6cb0a679b3a9aa04f0d7cf2432fa748b]**local naloxone provider**” is to be construed in accordance with regulation 237A(3);
+- “[^c-a99f4a871eee20b1a625144734607869]**magistral formula product**” means a medicinal product that is prepared pursuant to a detailed specification for it that has been provided by an appropriate practitioner;
 - “**manufacture**”, in relation to a medicinal product, includes any process carried out in the course of making the product, but does not include dissolving or dispersing the product in, or diluting or mixing it with, a substance used as a vehicle for the purpose of administering it;
 - “**manufacturer's licence**” has the meaning given by regulation 17(1);
 - “[^c-845442067ac07eba009ac72d00645a4e]**manufacturer’s licence (MM)**” means a manufacturer’s licence that relates to the manufacture or assembly of MM medicinal products specified in that licence;
@@ -228,6 +229,7 @@ summary: ''
   - (b) is noted in the professional register as qualified to order drugs, medicines and appliances as a nurse independent prescriber or a nurse independent / supplementary prescriber;
 - “nursing home” has the meaning given by article 11 of the Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003;
 - “[^c-20c6774184a37436a5c0814f2b3c8ee9]**occupational health vaccinator**” means a person who is employed or engaged by a person operating an occupational health scheme, who is an individual belonging to one of the classes of individuals specified in Part 4 of Schedule 16;
+- “**officinal formula product**” means a medicinal product that is prepared pursuant to a detailed specification for it that is in an official pharmacopoeia;
 - “**optometrist independent prescriber**” means a person—
   - (a) who is a registered optometrist; and
   - (b) against whose name is recorded in the relevant register an annotation signifying that the person is qualified to order drugs, medicines and appliances as an optometrist independent prescriber;
@@ -308,6 +310,7 @@ summary: ''
 - “**registered pharmacy**” means—
   - (a) in relation to Great Britain, premises entered in the register required to be kept under article 19 of the Pharmacy Order 2010 for the purposes of sections 74A and 74J of the Medicines Act 1968 [^c21328271]; and
   - (b) in relation to Northern Ireland, premises entered in the register required to be kept under section 75 [^c21328281] of the Medicines Act 1968;
+- “**registered pharmacy technician**” has the meaning given in regulation 213(1);
 - “registered physiotherapist” means a person registered in Part 9 of the Health and Care Professions Council register;[^c-aa5931753bf2065853a9ec553a58ab87]
 - “registered podiatrist” means a person registered in Part 2 of the Health and Care Professions Council register;
 - “registered radiographer” means a person registered in Part 11 of the Health and Care Professions Council register;
@@ -544,6 +547,8 @@ summary: ''
 [^c-0012a1723ab34e24dd6dec4fb0c2b49f]: Textual amendment: Words in reg. 8(1) inserted (31.12.2020) by [The Human Medicines (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/775)](https://www.legislation.gov.uk/uksi/2019/775), [regs. 1](https://www.legislation.gov.uk/uksi/2019/775/regulation/1), [10(3)(c)](https://www.legislation.gov.uk/uksi/2019/775/regulation/10/3/c); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
 [^c-6cb0a679b3a9aa04f0d7cf2432fa748b]: Textual amendment: Words in reg. 8(1) inserted (2.12.2024) by [The Human Medicines (Amendments Relating to Naloxone and Transfers of Functions) Regulations 2024 (S.I. 2024/1125)](https://www.legislation.gov.uk/uksi/2024/1125), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/1125/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2024/1125/regulation/3)
+
+[^c-a99f4a871eee20b1a625144734607869]: Textual amendment: Words in reg. 8(1) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/2); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
 
 [^c-845442067ac07eba009ac72d00645a4e]: Textual amendment: Words in reg. 8(1) inserted (23.7.2025) by [The Human Medicines (Amendment) (Modular Manufacture and Point of Care) Regulations 2025 (S.I. 2025/87)](https://www.legislation.gov.uk/uksi/2025/87), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/87/regulation/1/2), [4](https://www.legislation.gov.uk/uksi/2025/87/regulation/4)
 

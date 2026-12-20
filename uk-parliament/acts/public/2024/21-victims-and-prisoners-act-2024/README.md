@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2024-05-24'
-text_date: '2026-09-15'
+text_date: '2026-12-18'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2024/21
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2024/21/pdfs/ukpgaen_20240021_en.pdf
 - http://www.legislation.gov.uk/ukpga/2024/21/pdfs/ukpga_20240021_en.pdf
 - http://www.legislation.gov.uk/ukpga/2024/21/data.pdf
-pending_changes: 6
+pending_changes: 5
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Victims and Prisoners Act 2024
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2026-09-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2024/21
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2024/21
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

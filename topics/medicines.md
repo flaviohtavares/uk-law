@@ -123,7 +123,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2012**
 
-- [The Human Medicines Regulations 2012](../uk-parliament/regulations/2012/1500-1999/1916-the-human-medicines-regulations-2012/README.md) *(changes pending)*
+- [The Human Medicines Regulations 2012](../uk-parliament/regulations/2012/1500-1999/1916-the-human-medicines-regulations-2012/README.md)
 - [The Medicines (Products for Human Use) (Fees) Regulations 2012](../northern-ireland/regulations/2012/0000-0499/134-the-medicines-products-for-human-use-fees-regulations-2012/README.md) *(as originally made)*
 
 **2011**

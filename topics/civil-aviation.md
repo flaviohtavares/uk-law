@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-543 in force.
+544 in force.
 
 **2026**
 
@@ -32,6 +32,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Air Navigation (Restriction of Flying) (Edinburgh) (No. 3) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1223-the-air-navigation-restriction-of-flying-edinburgh-no-3-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1253-the-air-navigation-restriction-of-flying-helicopter-flight-no-12-regulations-202.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1229-the-air-navigation-restriction-of-flying-portmoak-perth-and-kinross-emergency-re.md) *(as originally made)*
+- [The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1362-the-air-navigation-restriction-of-flying-prohibited-places-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Spring Park, Wiltshire) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1220-the-air-navigation-restriction-of-flying-spring-park-wiltshire-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1282-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1233-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*

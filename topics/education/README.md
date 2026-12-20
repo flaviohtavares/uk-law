@@ -12,7 +12,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Education Act 2002](../../uk-parliament/acts/public/2002/32-education-act-2002/README.md) *(changes pending)* — 397 regulations on this topic made under it
 - [Teaching and Higher Education Act 1998](../../uk-parliament/acts/public/1998/30-teaching-and-higher-education-act-1998/README.md) *(changes pending)* — 303 regulations on this topic made under it
 - [Further and Higher Education Act 1992](../../uk-parliament/acts/public/1992/13-further-and-higher-education-act-1992/README.md) *(changes pending)* — 276 regulations on this topic made under it
-- [Education (Scotland) Act 1980](../../uk-parliament/acts/public/1980/44-education-scotland-act-1980/README.md) *(changes pending)* — 222 regulations on this topic made under it
+- [Education (Scotland) Act 1980](../../uk-parliament/acts/public/1980/44-education-scotland-act-1980/README.md) *(changes pending)* — 220 regulations on this topic made under it
 - [Education and Inspections Act 2006](../../uk-parliament/acts/public/2006/40-education-and-inspections-act-2006/README.md) *(changes pending)* — 146 regulations on this topic made under it
 - [Higher Education and Research Act 2017](../../uk-parliament/acts/public/2017/29-higher-education-and-research-act-2017/README.md) *(changes pending)* — 128 regulations on this topic made under it
 - [Further and Higher Education (Scotland) Act 1992](../../uk-parliament/acts/public/1992/37-further-and-higher-education-scotland-act-1992/README.md) — 94 regulations on this topic made under it
@@ -85,7 +85,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4616 in force, by year:
+4614 in force, by year:
 
 | year | in force |
 |---|---|
@@ -108,7 +108,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 118 |
 | [2009](2009.md) | 102 |
 | [2008](2008.md) | 130 |
-| [2007](2007.md) | 197 |
+| [2007](2007.md) | 195 |
 | [2006](2006.md) | 170 |
 | [2005](2005.md) | 192 |
 | [2004](2004.md) | 154 |

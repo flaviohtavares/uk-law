@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 222B
 act: The Human Medicines Regulations 2012
 section: 222B
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/222B
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 222B
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -63,4 +63,4 @@ bear the meanings they bear in those provisions of the Data Protection Act 2018.
 
 ## Annotations
 
-[^c-f2ea0d2f96ff7130a21215337c5d82ea]: Textual amendment: [Regs. 222A](https://www.legislation.gov.uk/uksi/2012/1916/regulation/222A), [222B](https://www.legislation.gov.uk/uksi/2012/1916/regulation/222B) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [9](https://www.legislation.gov.uk/uksi/2025/758/regulation/9)
+[^c-f2ea0d2f96ff7130a21215337c5d82ea]: Textual amendment: Regs. 222A, 222B inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [9](https://www.legislation.gov.uk/uksi/2025/758/regulation/9)

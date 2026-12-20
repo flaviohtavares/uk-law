@@ -3,7 +3,7 @@ title: Regulation of Investigatory Powers Act 2000, SCHEDULE 1
 act: Regulation of Investigatory Powers Act 2000
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/23/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Regulation of Investigatory Powers Act 2000, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-09-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/23
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/23
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -154,11 +154,13 @@ The Department for Transport.
 
 [^c21264191]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**15C.**[^c-5caf390de8ccdda543c616d87b0bff53] The Department for Business and Trade.
+**15C.**[^c-6c38aa65de9ac80f2cc6dc2f1d594af3] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**15D.** The Department for Energy Security and Net Zero.
+**15D.**[^c-5caf390de8ccdda543c616d87b0bff53] The Department for Energy Security and Net Zero.
 
-**15E.** The Department for Science, Innovation and Technology.
+**15E.**[^c-4f0def445860521d9f9912c29b9dbef3] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+**15F.**[^c-aa97586259396a889afe31e4b1285d91] The Department for Business, Innovation, Science and Trade.
 
 #### The Welsh Assembly Government[^c19938571]
 
@@ -352,7 +354,7 @@ The Department for Transport.
 
 [^M_F_5e1d8170-a806-4be0-9cb8-15b748fb19fb]: Textual amendment: Sch. 1 para. 9ZB omitted (9.11.2016) by [The Secretaries of State for Business, Energy and Industrial Strategy, for International Trade and for Exiting the European Union and the Transfer of Functions (Education and Skills) Order 2016 (S.I. 2016/992)](https://www.legislation.gov.uk/uksi/2016/992), [Sch. para. 8(b)](https://www.legislation.gov.uk/uksi/2016/992/schedule/paragraph/8/b)
 
-[^c-78f77d942d9da13561ea892d7a938159]: Textual amendment: [Sch. 1 para. 9ZC](https://www.legislation.gov.uk/ukpga/2000/23/schedule/1/paragraph/9ZC) omitted (3.5.2023) by virtue of [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 9(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/9/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-78f77d942d9da13561ea892d7a938159]: Textual amendment: Sch. 1 para. 9ZC omitted (3.5.2023) by virtue of [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 9(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/9/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 
 [^c-67520482a85dba1d29d226016648477b]: Textual amendment: Sch. 1 para. 9A substituted (30.10.2024) by [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 7](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/7) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
 
@@ -376,7 +378,13 @@ The Department for Transport.
 
 [^c21264191]: Textual amendment: By [The Regulation of Investigatory Powers (Directed Surveillance and Covert Human Intelligence Sources) Order 2010 (S.I. 2010/521)](https://www.legislation.gov.uk/uksi/2010/521), [art. 2(2)(c)](https://www.legislation.gov.uk/uksi/2010/521/article/2/2/c) (with [art. 9](https://www.legislation.gov.uk/uksi/2010/521/article/9)) it is provided (6.4.2010) that, in Pt. 1 of Sch. 1, "para. 15B (the Department for Work and Pensions)" is omitted.
 
-[^c-5caf390de8ccdda543c616d87b0bff53]: Textual amendment: [Sch. 1 paras. 15C-15E](https://www.legislation.gov.uk/ukpga/2000/23/schedule/1/paragraph/15C) inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 9(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/9/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-6c38aa65de9ac80f2cc6dc2f1d594af3]: Textual amendment: Sch. 1 para. 15C omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 8(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/8/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-5caf390de8ccdda543c616d87b0bff53]: Textual amendment: Sch. 1 paras. 15C-15E inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 9(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/9/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-4f0def445860521d9f9912c29b9dbef3]: Textual amendment: Sch. 1 para. 15E omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 8(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/8/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-aa97586259396a889afe31e4b1285d91]: Textual amendment: Sch. 1 para. 15F inserted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 8(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/8/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c19938571]: Textual amendment: Sch. 1 para. 16 and cross-heading substituted (the amendment coming into force immediately after the end of "the initial period" (which ended with the day of the first appointment of a First Minister on 25.5.2007) in accordance with art. 1(2)(3) of the amending S.I. and see ss. 46, 161(5) of [Government of Wales Act 2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32)) by [The Government of Wales Act 2006 (Consequential Modifications and Transitional Provisions) Order 2007 (S.I. 2007/1388)](https://www.legislation.gov.uk/uksi/2007/1388), [arts. 1(2)(3)](https://www.legislation.gov.uk/uksi/2007/1388/article/1/2/3), [3](https://www.legislation.gov.uk/uksi/2007/1388/article/3), [Sch. 1 para. 76(3)](https://www.legislation.gov.uk/uksi/2007/1388/schedule/1/paragraph/76/3)
 
@@ -396,7 +404,7 @@ The Department for Transport.
 
 [^c-9eb8f68b3a84ba48ad3d6ef254aa6a90]: Textual amendment: Sch. 1 para. 19 omitted (10.8.2021 for specified purposes, 15.9.2021 for specified purposes, 30.9.2021 in so far as not already in force) by virtue of [Covert Human Intelligence Sources (Criminal Conduct) Act 2021 (c. 4)](https://www.legislation.gov.uk/ukpga/2021/4), [s. 9(2)](https://www.legislation.gov.uk/ukpga/2021/4/section/9/2), [Sch. para. 9(3)(k)](https://www.legislation.gov.uk/ukpga/2021/4/schedule/paragraph/9/3/k); [S.I. 2021/605](https://www.legislation.gov.uk/uksi/2021/605), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/a)[(b)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/b)[(c)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/c)
 
-[^c-d8bac7b35ebe5aaebc8d74f6d5940244]: Textual amendment: [Sch. 1 para. 19B](https://www.legislation.gov.uk/ukpga/2000/23/schedule/1/paragraph/19B) inserted (19.6.2023) by [The Service Police (Complaints etc.) Regulations 2023 (S.I. 2023/624)](https://www.legislation.gov.uk/uksi/2023/624), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2023/624/regulation/1/1), [Sch. 1 para. 10(12)](https://www.legislation.gov.uk/uksi/2023/624/schedule/1/paragraph/10/12)
+[^c-d8bac7b35ebe5aaebc8d74f6d5940244]: Textual amendment: Sch. 1 para. 19B inserted (19.6.2023) by [The Service Police (Complaints etc.) Regulations 2023 (S.I. 2023/624)](https://www.legislation.gov.uk/uksi/2023/624), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2023/624/regulation/1/1), [Sch. 1 para. 10(12)](https://www.legislation.gov.uk/uksi/2023/624/schedule/1/paragraph/10/12)
 
 [^c-d3bdfc0553ed9f161971ce26d6b3a6b8]: Textual amendment: Sch. 1 para. 20 omitted (10.8.2021 for specified purposes, 15.9.2021 for specified purposes, 30.9.2021 in so far as not already in force) by virtue of [Covert Human Intelligence Sources (Criminal Conduct) Act 2021 (c. 4)](https://www.legislation.gov.uk/ukpga/2021/4), [s. 9(2)](https://www.legislation.gov.uk/ukpga/2021/4/section/9/2), [Sch. para. 9(3)(l)](https://www.legislation.gov.uk/ukpga/2021/4/schedule/paragraph/9/3/l); [S.I. 2021/605](https://www.legislation.gov.uk/uksi/2021/605), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/a)[(b)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/b)[(c)](https://www.legislation.gov.uk/uksi/2021/605/regulation/2/c)
 
@@ -408,7 +416,7 @@ The Department for Transport.
 
 [^c19932661]: Textual amendment: Sch. 1 paras. 20E, 20F inserted (26.7.2006) by [The Regulation of Investigatory Powers (Directed Surveillance and Covert Human Intelligence Sources) (Amendment) Order 2006 (S.I. 2006/1874)](https://www.legislation.gov.uk/uksi/2006/1874), [arts. 1](https://www.legislation.gov.uk/uksi/2006/1874/article/1), [2](https://www.legislation.gov.uk/uksi/2006/1874/article/2)
 
-[^c-a3aec0788d9f46d3a4c16f8717b840ac]: Textual amendment: [Sch. 1 para. 20E](https://www.legislation.gov.uk/ukpga/2000/23/schedule/1/paragraph/20E) omitted (7.4.2026) by virtue of [Employment Rights Act 2025 (c. 36)](https://www.legislation.gov.uk/ukpga/2025/36), [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3), [Sch. 10 para. 72](https://www.legislation.gov.uk/ukpga/2025/36/schedule/10/paragraph/72) (with [s. 147](https://www.legislation.gov.uk/ukpga/2025/36/section/147), [Sch. 11](https://www.legislation.gov.uk/ukpga/2025/36/schedule/11)); [S.I. 2026/323](https://www.legislation.gov.uk/uksi/2026/323), [reg. 4(1)(55)(c)](https://www.legislation.gov.uk/uksi/2026/323/regulation/4/55/c)
+[^c-a3aec0788d9f46d3a4c16f8717b840ac]: Textual amendment: Sch. 1 para. 20E omitted (7.4.2026) by virtue of [Employment Rights Act 2025 (c. 36)](https://www.legislation.gov.uk/ukpga/2025/36), [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3), [Sch. 10 para. 72](https://www.legislation.gov.uk/ukpga/2025/36/schedule/10/paragraph/72) (with [s. 147](https://www.legislation.gov.uk/ukpga/2025/36/section/147), [Sch. 11](https://www.legislation.gov.uk/ukpga/2025/36/schedule/11)); [S.I. 2026/323](https://www.legislation.gov.uk/uksi/2026/323), [reg. 4(1)(55)(c)](https://www.legislation.gov.uk/uksi/2026/323/regulation/4/55/c)
 
 [^c20353591]: Textual amendment: Sch. 1 para. 20F substituted (1.4.2009) by [Health and Social Care Act 2008 (c. 14)](https://www.legislation.gov.uk/ukpga/2008/14), [ss. 95](https://www.legislation.gov.uk/ukpga/2008/14/section/95), [170](https://www.legislation.gov.uk/ukpga/2008/14/section/170), [Sch. 5 para. 72](https://www.legislation.gov.uk/ukpga/2008/14/schedule/5/paragraph/72); [S.I. 2009/462](https://www.legislation.gov.uk/uksi/2009/462), [art. 2](https://www.legislation.gov.uk/uksi/2009/462/article/2), [Sch. 1 para. 35(x)](https://www.legislation.gov.uk/uksi/2009/462/schedule/1/paragraph/35/x)
 

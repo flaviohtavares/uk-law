@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 13
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: '13'
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/section/13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,27 +12,18 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 13
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 13. Fees
+## 13. Fees[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Without prejudice to the power of the Department, where it is a notified body, to charge fees pursuant to Regulations made under section 56 of the Finance Act 1973[^f00014] and subject to paragraphs (2) and (3), a notified body appointed by the Department other than the Department may charge such fees in connection with, or incidental to, carrying out its duties in relation to the functions referred to in regulation 12(2)(*c*) as it may determine.
-
-(2) The fees mentioned in paragraph (1) shall not exceed the sum of the following—
-
-- (a) the costs incurred or to be incurred by the notified body in performing the relevant function; and
-- (b) an amount on account of profit which is reasonable in the circumstances having regard to—
-  - (i) the character and extent of the work done or to be done by the body on behalf of the applicant; and
-  - (ii) the commercial rate normally charged on account of profit for that work or similar work.
-
-(3) The power in paragraph (1) includes the power to require the payment of fees or a reasonable estimate thereof in advance of carrying out the work requested by the applicant.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00014]: Footnote: [1973 c. 51](https://www.legislation.gov.uk/ukpga/1973/51)
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

@@ -7,14 +7,14 @@ Laws in force under the legislation.gov.uk subject heading **INDUSTRIAL TRAINING
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Industrial Training Act 1964](../uk-parliament/acts/public/1964/16-industrial-training-act-1964.md) — 38 regulations on this topic made under it
-- [The Industrial Training (Northern Ireland) Order 1984](../northern-ireland/orders-in-council/1984/1159-the-industrial-training-northern-ireland-order-1984.md) — 35 regulations on this topic made under it
+- [The Industrial Training (Northern Ireland) Order 1984](../northern-ireland/orders-in-council/1984/1159-the-industrial-training-northern-ireland-order-1984.md) — 34 regulations on this topic made under it
 - [Industrial Training Act 1982](../uk-parliament/acts/public/1982/10-industrial-training-act-1982.md) — 25 regulations on this topic made under it
 - [Employment and Training Act 1981](../uk-parliament/acts/public/1981/57-employment-and-training-act-1981.md) — 16 regulations on this topic made under it
 - [Employment And Training Act 1973](../uk-parliament/acts/public/1973/50-employment-and-training-act-1973.md) *(changes pending)* — 12 regulations on this topic made under it
 
 ## Regulations
 
-98 in force.
+97 in force.
 
 **2026**
 
@@ -141,7 +141,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1996**
 
-- [Industrial Training Levy (Construction Industry) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/276-industrial-training-levy-construction-industry-order-northern-ireland-1996.md) *(changes pending)*
 - [Industrial Tribunals (Constitution and Rules of Procedure) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/173-industrial-tribunals-constitution-and-rules-of-procedure-regulations-northern-ir.md) *(changes pending)*
 
 **1991**

@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 221
 act: The Human Medicines Regulations 2012
 section: '221'
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/221
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 221
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -35,8 +35,8 @@ summary: ''
 
 ## Annotations
 
-[^c-83fa8174276ad9c991fd049ab58cb3ad]: Textual amendment: Words in [reg. 221(1)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/221/1) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/2)
+[^c-83fa8174276ad9c991fd049ab58cb3ad]: Textual amendment: Words in reg. 221(1) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/2)
 
-[^c-8f532135278c8cffafd22ae97feda06d]: Textual amendment: Words in [reg. 221(2)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/221/2) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(3)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/3)
+[^c-8f532135278c8cffafd22ae97feda06d]: Textual amendment: Words in reg. 221(2) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(3)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/3)
 
-[^c-71ad2fb86f9df782b4fc3a1924411ec8]: Textual amendment: Words in [reg. 221(3)(a)](https://www.legislation.gov.uk/uksi/2012/1916/regulation/221/3/a) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(4)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/4)
+[^c-71ad2fb86f9df782b4fc3a1924411ec8]: Textual amendment: Words in reg. 221(3)(a) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [8(4)](https://www.legislation.gov.uk/uksi/2025/758/regulation/8/4)

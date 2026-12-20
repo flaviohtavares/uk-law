@@ -3,7 +3,7 @@ title: The National Security and Investment Act 2021 (Notifiable Acquisition) (S
 act: The National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021
 section: schedule-9
 status: revised
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2021/1264/schedule/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021, SCHEDULE 9
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -66,21 +66,21 @@ Table
 | The Electoral Commission |
 | UK Statistics Authority |
 |  |
-| Department for Business and Trade[^c-55cd704df03cec011a6c8543d86e55cc] |
+| Department for Business, Innovation, Science and Trade[^c-7fa8d83b2f3eec1bc4d4f9537a82d730][^c-55cd704df03cec011a6c8543d86e55cc] |
 | Competition and Markets Authority |
 | HM Land Registry |
 | UK Export Finance (also known as the Exports Credit Guarantee Department) |
 | Department for Energy Security and Net Zero |
 | Office of Gas and Electricity Markets (Ofgem) |
 | Nuclear Decommissioning Authority |
-| Department for Science, Innovation and Technology |
+| [^c-4300b2d2f76f122f69ee0902f9bab8a5]. . . |
 |  |
 | Information Commission[^c-f6e303a47313d084dc48e5677f27503a] |
 | Intellectual Property Office |
 | Meteorological Office |
 | Office of Communications (Ofcom) |
 | United Kingdom Space Agency |
-| Department for Culture, Media and Sport |
+| Department for Digital, Culture, Media and Sport[^c-6025bb817961693b0e8e666a5a3e9641] |
 | The National Archives |
 |  |
 | Department for Education |
@@ -225,9 +225,15 @@ A qualifying entity carrying on any of the activities set out in paragraph 4.
 
 [^c-3da1e4f05b1c70f6db1830c97cc28908]: Commencement: Sch. 9 para. 2 in force at 4.1.2022, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2021/1264/regulation/1/2)
 
+[^c-7fa8d83b2f3eec1bc4d4f9537a82d730]: Textual amendment: Words in Sch. 9 para. 2 table substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 57(2)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/57/2) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
 [^c-55cd704df03cec011a6c8543d86e55cc]: Textual amendment: Words in Sch. 9 para. 2 table substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 73(3)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/73/3) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 
+[^c-4300b2d2f76f122f69ee0902f9bab8a5]: Textual amendment: Words in Sch. 9 para. 2 table omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 57(3)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/57/3) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
 [^c-f6e303a47313d084dc48e5677f27503a]: Textual amendment: Words in Sch. 9 para. 2 table substituted (30.9.2026) by [The Data (Use and Access) Act 2025 (Consequential Amendments and Transitional Provision) Regulations 2026 (S.I. 2026/386)](https://www.legislation.gov.uk/uksi/2026/386), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/386/regulation/1/2), [Sch. 3 para. 28](https://www.legislation.gov.uk/uksi/2026/386/schedule/3/paragraph/28); [S.I. 2026/1015](https://www.legislation.gov.uk/uksi/2026/1015), [reg. 2(c)](https://www.legislation.gov.uk/uksi/2026/1015/regulation/2/c)
+
+[^c-6025bb817961693b0e8e666a5a3e9641]: Textual amendment: Words in Sch. 9 para. 2 table substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 57(4)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/57/4) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-6ced291b6aeaab77f06dbdea0ac97f86]: Textual amendment: Words in Sch. 9 para. 2 table omitted (3.5.2023) by virtue of [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 73(2)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/73/2) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 

@@ -107,7 +107,7 @@ In regulation 1 (citation and commencement)—
 - (j) for the definition of “relevant year”, substitute—
 
   > - “**relevant year**” means—
-  >   - (i) the period beginning on 1st October 2027 and ending on 31st December 2028 (“first relevant year”), or
+  >   - (i) the period beginning on 1 October 2027 and ending on 31 December 2028 (“first relevant year”), or
   >   - (ii) the calendar year beginning with 1 January 2029 or any subsequent calendar year,
 
   ,
@@ -152,7 +152,7 @@ In regulation 1 (citation and commencement)—
 >
 > - (a) is made wholly or mainly from the same scheme material as the item of scheme packaging,
 > - (b) is of the same size as the item of scheme packaging, and
-> - (c) is marketed, offered for sale or sold to consumers in a scheme multipack, if the item of scheme packaging item was market, offered for sale or sold to a consumer in a multipack.
+> - (c) is marketed, offered for sale or sold to consumers in a scheme multipack, if the item of scheme packaging item was marketed, offered for sale or sold to a consumer in a multipack.
 
 .
 
@@ -331,7 +331,7 @@ For regulation 16 (obligations of a scheme administrator), substitute—
 >
 > (2) The scheme administrator must submit an annual report to the Scottish Ministers and to SEPA for each relevant year.
 >
-> (3) The annual report must set out how, and the extent to which, the scheme administrator has in the relevant year acted in accordance with its operational plan.
+> (3) The annual report must set out how, and the extent to which, the scheme administrator has in the relevant year acted in accordance with its approved operational plan.
 >
 > (4) The annual report must be submitted to the Scottish Ministers and to SEPA as soon as is reasonably practicable, and in any event within a period of 6 weeks beginning with the end of the relevant year to which it relates.
 >
@@ -352,7 +352,7 @@ For regulation 16 (obligations of a scheme administrator), substitute—
 >
 > (3) The scheme administrator must pay hospitality retailers from whom it collects any scheme packaging the total amount of sums equal to the deposits which have been paid by those hospitality retailers in respect of the collected scheme packaging.
 >
-> (4) The scheme administrator must pay each takeback service provider from whom it collects, or accepts, scheme packaging or returnable packaging the sum equal to the deposit for each item of scheme packaging or returnable packaging that it collects, or accepts, from takeback service provider.
+> (4) The scheme administrator must pay each takeback service provider from whom it collects, or accepts, scheme packaging or returnable packaging the sum equal to the deposit for each item of scheme packaging or returnable packaging that it collects, or accepts, from the takeback service provider.
 >
 > (5) The scheme administrator must make any payment required under paragraphs (2)(a), (3) or (4)—
 >
@@ -366,7 +366,7 @@ For regulation 16 (obligations of a scheme administrator), substitute—
 > (1) A scheme administrator must—
 >
 > - (a) supply returns data to its registered producers,
-> - (b) inform each registered producer, in such manner and at such intervals as are determined in accordance with its operational plan, of how many of each of the producer’s scheme articles were returned to the scheme administrator and in respect of which sums equal to the deposit were paid, within a particular time period, and
+> - (b) inform each registered producer, in such manner and at such intervals as are determined in accordance with its approved operational plan, of how many of each of the producer’s scheme articles were returned to the scheme administrator and in respect of which sums equal to the deposit were paid, within a particular time period, and
 > - (c) make available the returns data to SEPA.
 >
 > (2) In paragraph (1) “**returns data**” means—
@@ -384,7 +384,7 @@ For regulation 19[^f00015] (retailer obligations), substitute—
 
 > **19.** (1) A retailer must comply with the obligations in regulation 5(2), (3), (3B), (3C), (3D) and (3F).
 >
-> (2) A groceries retailer must operate a return point at any retail premises in Scotland at which a scheme article is marketed, offered by sale or sold by that groceries retailer, unless—
+> (2) A groceries retailer must operate a return point at any retail premises in Scotland at which a scheme article is marketed, offered for sale or sold by that groceries retailer, unless—
 >
 > - (a) those retail premises of the groceries retailer have limited retail space and are situated in an urban area,
 > - (b) those retail premises are an export shop,
@@ -469,24 +469,24 @@ After regulation 20 (return points) insert—
 > - (a) comply with the obligations in regulation 20, and
 > - (b) notify the scheme administrator of any material change in the information provided in accordance with paragraph (2) within 28 days of the date of the change.
 >
-> **20ZB. Effect of making an application for a return point exemption: applications ongoing at 1st October 2027**
+> **20ZB. Effect of making an application for a return point exemption: applications ongoing at 1 October 2027**
 >
 > (1) This regulation applies where—
 >
-> - (a) a groceries retailer applies for an exemption under regulation 20ZA before 1st October 2027, and
-> - (b) the scheme administrator has not made a decision on that application by the end of 30th September 2027.
+> - (a) a groceries retailer applies for an exemption under regulation 20ZA before 1 October 2027, and
+> - (b) the scheme administrator has not made a decision on that application by the end of 30 September 2027.
 >
 > (2) Irrespective of the final outcome of the exemption application, the groceries retailer is not required to operate a return point in respect of the premises specified in the exemption application during the period—
 >
-> - (a) beginning with 1st October 2027, and
+> - (a) beginning with 1 October 2027, and
 > - (b) ending—
 >   - (i) if the return point exemption is granted, immediately before the exemption takes effect,
 >   - (ii) if the return point exemption is refused and the groceries retailer has asked the scheme administrator to review its decision under article 20 (internal review of decisions made by the scheme administrator) of the Designation Order 2025, at the end of the period during which the review is carried out,
 >   - (iii) if the return point exemption is refused and the groceries retailer has not asked the scheme administrator to review its decision under article 20 of the Designation Order 2025, at the end of the period within which the groceries retailer could have asked the scheme administrator to review its decision under article 20 of the Designation Order 2025.
 >
-> **20ZC. Effect of making an application for a return point exemption: person becoming a groceries retailer on or after 1st October 2027**
+> **20ZC. Effect of making an application for a return point exemption: person becoming a groceries retailer on or after 1 October 2027**
 >
-> (1) This regulation applies where a person who becomes a groceries retailer on or after 1st October 2027 applies for an exemption under regulation 20ZA.
+> (1) This regulation applies where a person who becomes a groceries retailer on or after 1 October 2027 applies for an exemption under regulation 20ZA.
 >
 > (2) The groceries retailer is not required to operate a return point in respect of the premises specified in the exemption application during the period—
 >
@@ -604,9 +604,9 @@ In regulation 25 (voluntary return point operators)—
 - (e) in paragraph (9), for ‘of receipt’ to the end substitute “on which the registration takes effect”,
 - (f) omit paragraphs (10) and (11).
 
-## 25. Appeals and reviews
+## 25. Appeals or reviews
 
-Omit Part 6 (appeals and reviews).
+Omit Part 6 (appeals or reviews).
 
 ## 26. Enforcement authority
 
@@ -728,7 +728,7 @@ In schedule 1 (producer registration: Information to be contained in an applicat
 > **7.** The number of scheme articles that the producer anticipates it will place on the market, offer for sale or sell for the purposes of retail sale in Scotland in any relevant year, or within any time period as reasonably determined by the scheme administrator, together with information about—
 >
 > - (a) whether the scheme packaging in which those scheme articles are to be contained or sold is to be made wholly or mainly from PET plastic, steel or aluminium,
-> - (b) the sizes of the scheme packaging in which those scheme articles are to contained or sold, and
+> - (b) the sizes of the scheme packaging in which those scheme articles are to be contained or sold, and
 > - (c) if any of the scheme articles are to be made available in multipacks, the size of those multipacks.
 >
 > **8.** In relation to any low volume drink product produced by the producer, the number of low volume drink products that the producer anticipates it will place on the market, offer for sale or sell for the purposes of retail sale in Scotland in any relevant year, or within any time period as reasonably determined by the scheme administrator, together with information about—

@@ -3,14 +3,14 @@ title: The Income-Related Benefits and Social Fund (Miscellaneous Amendments) Re
 id: nisr/1996/405
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-09-03'
-text_date: null
-extent: null
+text_date: '1996-09-03'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/405
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/405/made/data.pdf
-pending_changes: 5
+- http://www.legislation.gov.uk/nisr/1996/405/data.pdf
+pending_changes: 13
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # The Income-Related Benefits and Social Fund (Miscellaneous Amendments) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (13).** Text as at 1996-09-03. See https://www.legislation.gov.uk/changes/affected/nisr/1996/405
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 405
 
@@ -34,7 +40,7 @@ Coming into operation in accordance with regulation 1
 
 The Department of Health and Social Services for Northern Ireland, in exercise of the powers conferred on it by sections 122(1), 127(3), 128(6), 129(2) to (4), 131(1), 132(3) and (4)(*a*) and (*b*), 133(2)(*a*), (*d*), (*i*) and (*l*) of the Social Security Contributions and Benefits (Northern Ireland) Act 1992[^f00001], sections 61 and 74(2) of the Social Security Administration (Northern Ireland) Act 1992[^f00002] and Articles 36(1) and 39(1) of the Jobseekers (Northern Ireland) Order 1995[^f00003] and of all other powers enabling it in that behalf, with the consent of the Department of the Environment for Northern Ireland[^f00004] in so far as relates to regulations 4 and 8 of these Regulations, and after agreement by the Social Security Advisory Committee that proposals in respect of these Regulations should not be referred to it[^f00005], hereby makes the following Regulations:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-aef8fedc6f39ded4116c3f64c5c845ad]
 
 (1) These Regulations may be cited as the Income-Related Benefits and Social Fund (Miscellaneous Amendments) Regulations (Northern Ireland) 1996 and, subject to paragraphs (2) to (4), shall come into operation as follows—
 
@@ -62,7 +68,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 (9) The Interpretation Act (Northern Ireland) 1954[^f00013] shall apply to these Regulations as it applies to a Measure of the Northern Ireland Assembly.
 
-## 2. Amendment of the Disability Working Allowance Regulations
+## 2. Amendment of the Disability Working Allowance Regulations[^c-6c5ee2a76460ccf72ba7d02cf7b220f3]
 
 (1) The Disability Working Allowance Regulations shall be amended in accordance with paragraphs (2) and (3).
 
@@ -70,7 +76,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 (3) In regulation 56(2)[^f00014] (overlapping awards) after “beginning” there shall be inserted “on or”.
 
-## 3. Amendment of the Family Credit Regulations
+## 3. Amendment of the Family Credit Regulations[^c-538f89dca5b3cc81d58d945b0e3e14a2]
 
 (1) The Family Credit Regulations shall be amended in accordance with paragraphs (2) and (3).
 
@@ -81,7 +87,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 (3) In regulation 51(2)[^f00016] (overlapping awards) after “beginning” there shall be inserted “on or”.
 
-## 4. Amendment of the Family Credit Regulations
+## 4. Amendment of the Family Credit Regulations[^c-b6fbd6852d2fa1485e31495317bc6ed5]
 
 (1) The Family Credit Regulations shall be amended in accordance with paragraphs (2) to (7).
 
@@ -147,7 +153,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 (7) Regulation 55(1)(*d*) (calculation of covenant income where no grant income or no contribution is assessed) shall be omitted.
 
-## 5. Amendment of the Income Support Regulations
+## 5. Amendment of the Income Support Regulations[^c-fb33c3e2ac2d1985d612cdfc3a8b0b43]
 
 (1) The Income Support Regulations shall be amended in accordance with paragraphs (2) to (11).
 
@@ -272,7 +278,7 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
   .
 
-## 6. Amendment of the Social Fund (Recovery by Deductions from Benefits) Regulations
+## 6. Amendment of the Social Fund (Recovery by Deductions from Benefits) Regulations[^c-150316a93c9e70af714b409651670af3]
 
 In regulation 2 of the Social Fund (Recovery by Deductions from Benefits) Regulations (Northern Ireland) 1988[^f00042] (benefits from which an award may be recovered)—
 
@@ -284,7 +290,7 @@ In regulation 2 of the Social Fund (Recovery by Deductions from Benefits) Regula
   [^f00043];
 - (c) in paragraphs (*o*) and (*p*) “unemployment benefit,” shall be omitted.
 
-## 7. Amendment of the Income Support (General) (Jobseeker’s Allowance Consequential Amendments) Regulations
+## 7. Amendment of the Income Support (General) (Jobseeker’s Allowance Consequential Amendments) Regulations[^c-4449c07e77d451a0d21c687438913bb5]
 
 In regulation 32 of the Income Support (General) (Jobseeker’s Allowance Consequential Amendments) Regulations (Northern Ireland) 1996 (continuity with jobseeker’s allowance) for the words from “income support” in the first place where they occur to the end there shall be substituted—
 
@@ -295,7 +301,7 @@ In regulation 32 of the Income Support (General) (Jobseeker’s Allowance Conseq
 
 .
 
-## 8. Amendment of the Housing Benefit (General) (Amendment No. 2) Regulations
+## 8. Amendment of the Housing Benefit (General) (Amendment No. 2) Regulations[^c-e1c104afe904cae2ec239d81bcfd7834]
 
 In regulation 16(6) of the Housing Benefit (General) (Amendment No. 2) Regulations (Northern Ireland) 1996[^f00044] in the definition of—
 
@@ -359,6 +365,8 @@ In so far as these Regulations are required, for the purposes of regulations 4 a
 
 [^f00005]: Footnote: *See* section 150(1)(*b*) of the Social Security Administration (Northern Ireland) Act 1992
 
+[^c-aef8fedc6f39ded4116c3f64c5c845ad]: Commencement: Reg. 1 in operation at 7.10.1996, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1996/405/regulation/1/1/a)
+
 [^f00006]: Footnote: [S.R. 1996 No. 334](https://www.legislation.gov.uk/nisr/1996/334)
 
 [^f00007]: Footnote: [S.R. 1996 No. 181](https://www.legislation.gov.uk/nisr/1996/181)
@@ -375,11 +383,17 @@ In so far as these Regulations are required, for the purposes of regulations 4 a
 
 [^f00013]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
+[^c-6c5ee2a76460ccf72ba7d02cf7b220f3]: Commencement: Reg. 2 in operation at 8.10.1996, see [reg. 1(1)(b)](https://www.legislation.gov.uk/nisr/1996/405/regulation/1/1/b)
+
 [^f00014]: Footnote: Regulation 56 was substituted by regulation 4(8) of [S.R. 1994 No. 327](https://www.legislation.gov.uk/nisr/1994/327)
+
+[^c-538f89dca5b3cc81d58d945b0e3e14a2]: Commencement: Reg. 3 in operation at 8.10.2026, see [reg. 1(1)(b)](https://www.legislation.gov.uk/nisr/1996/405/regulation/1/1/b)
 
 [^f00015]: Footnote: Sub-paragraph (*f*) was amended by regulation 2(*c*) of [S.R. 1996 No. 291](https://www.legislation.gov.uk/nisr/1996/291)
 
 [^f00016]: Footnote: Regulation 51 was substituted by regulation 3(10) of [S.R. 1994 No. 327](https://www.legislation.gov.uk/nisr/1994/327)
+
+[^c-b6fbd6852d2fa1485e31495317bc6ed5]: Commencement: Reg. 4 comes into force in accordance with reg. 1(1)(a)(2)(3)
 
 [^f00017]: Footnote: Regulation 7A was inserted by regulation 2(1) of [S.R. 1994 No. 80](https://www.legislation.gov.uk/nisr/1994/80) and amended by regulation 3(1) of [S.R. 1994 No. 266](https://www.legislation.gov.uk/nisr/1994/266) and regulation 5 of [S.R. 1996 No. 11](https://www.legislation.gov.uk/nisr/1996/11)
 
@@ -402,6 +416,8 @@ In so far as these Regulations are required, for the purposes of regulations 4 a
 [^f00026]: Footnote: [S.R. 1987 No. 420](https://www.legislation.gov.uk/nisr/1987/420)
 
 [^f00027]: Footnote: Relevant amending Regulations are [S.R. 1996 No. 291](https://www.legislation.gov.uk/nisr/1996/291)
+
+[^c-fb33c3e2ac2d1985d612cdfc3a8b0b43]: Commencement: Reg. 5 comes into force in accordance with reg. 1(1)(a)(4)
 
 [^f00028]: Footnote: Paragraph (1) was amended by regulation 3 of [S.R. 1991 No. 338](https://www.legislation.gov.uk/nisr/1991/338)
 
@@ -431,8 +447,14 @@ In so far as these Regulations are required, for the purposes of regulations 4 a
 
 [^f00041]: Footnote: [1966 c. 45](https://www.legislation.gov.uk/ukpga/1966/45); section 2 was amended by section 2 of the Army Act 1992
 
+[^c-150316a93c9e70af714b409651670af3]: Commencement: Reg. 6 comes into force in accordance with reg. 1(1)(a)(4)
+
 [^f00042]: Footnote: [S.R. 1988 No. 21](https://www.legislation.gov.uk/nisr/1988/21); relevant amending Regulations are [S.R. 1992 No. 6](https://www.legislation.gov.uk/nisr/1992/6) and [S.R. 1995 No. 150](https://www.legislation.gov.uk/nisr/1995/150)
 
 [^f00043]: Footnote: [S.I. 1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705)
+
+[^c-4449c07e77d451a0d21c687438913bb5]: Commencement: Reg. 7 comes into force in accordance with reg. 1(1)(a)(4)
+
+[^c-e1c104afe904cae2ec239d81bcfd7834]: Commencement: Reg. 8 in operation at 7.10.1996, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1996/405/regulation/1/1/a)
 
 [^f00044]: Footnote: [S.R. 1996 No. 111](https://www.legislation.gov.uk/nisr/1996/111)

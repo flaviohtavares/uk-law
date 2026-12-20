@@ -12,8 +12,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Planning (Listed Buildings and Conservation Areas) Act 1990](../uk-parliament/acts/public/1990/9-planning-listed-buildings-and-conservation-areas-act-1990/README.md) *(changes pending)* — 44 regulations on this topic made under it
 - [Town and Country Planning Act 1971](../uk-parliament/acts/public/1971/78-town-and-country-planning-act-1971/README.md) *(as originally made)* — 44 regulations on this topic made under it
 - [Planning etc. (Scotland) Act 2006](../scotland/acts/2006/17-planning-etc-scotland-act-2006/README.md) — 27 regulations on this topic made under it
+- [Planning (Scotland) Act 2019](../scotland/acts/2019/13-planning-scotland-act-2019/README.md) *(changes pending)* — 23 regulations on this topic made under it
 - [Planning and Compensation Act 1991](../uk-parliament/acts/public/1991/34-planning-and-compensation-act-1991/README.md) *(changes pending)* — 23 regulations on this topic made under it
-- [Planning (Scotland) Act 2019](../scotland/acts/2019/13-planning-scotland-act-2019/README.md) *(changes pending)* — 22 regulations on this topic made under it
 - [Planning (Listed Buildings and Conservation Areas) (Scotland) Act 1997](../uk-parliament/acts/public/1997/9-planning-listed-buildings-and-conservation-areas-scotland-act-1997/README.md) *(changes pending)* — 18 regulations on this topic made under it
 - [Planning (Hazardous Substances) Act 1990](../uk-parliament/acts/public/1990/10-planning-hazardous-substances-act-1990.md) *(changes pending)* — 17 regulations on this topic made under it
 - [Housing and Planning Act 1986](../uk-parliament/acts/public/1986/63-housing-and-planning-act-1986/README.md) *(changes pending)* — 16 regulations on this topic made under it
@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-896 in force.
+897 in force.
 
 **2026**
 
@@ -39,6 +39,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Levelling-up and Regeneration Act 2023 (Commencement No. 11 and Saving and Transitional Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/333-the-levelling-up-and-regeneration-act-2023-commencement-no-11-and-saving-and-tra.md) *(as originally made)*
 - [The Levelling-up and Regeneration Act 2023 (Commencement No. 11 and Saving and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/169-the-levelling-up-and-regeneration-act-2023-commencement-no-11-and-saving-and-tra.md)
 - [The Nature Restoration Levy Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1020-the-nature-restoration-levy-regulations-2026.md) *(as originally made)*
+- [The Planning (Scotland) Act 2019 (Ancillary Provision) Regulations 2026](../scotland/regulations/2026/0000-0499/385-the-planning-scotland-act-2019-ancillary-provision-regulations-2026.md) *(as originally made)*
 - [The Planning (Scotland) Act 2019 (Commencement No. 15) Regulations 2026](../scotland/regulations/2026/0000-0499/280-the-planning-scotland-act-2019-commencement-no-15-regulations-2026.md) *(as originally made)*
 - [The Planning Data (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/420-the-planning-data-england-regulations-2026.md) *(as originally made)*
 - [The Planning and Compulsory Purchase Act 2004 (Local Planning) (Modification and Consequential Amendments) (England) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/350-the-planning-and-compulsory-purchase-act-2004-local-planning-modification-and-co.md) *(as originally made)*

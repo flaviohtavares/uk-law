@@ -16,7 +16,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/asc/2026/9/pdfs/asc_20260009_en.pdf
 - http://www.legislation.gov.uk/asc/2026/9/pdfs/asc_20260009_mi.pdf
 - http://www.legislation.gov.uk/asc/2026/9/data.pdf
-pending_changes: 25
+pending_changes: 21
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -24,7 +24,7 @@ summary: ''
 
 # Senedd Cymru (Member Accountability and Elections) Act 2026
 
-> **Warning: changes not yet applied to this text (25).** Text as at 2026-11-01. See https://www.legislation.gov.uk/changes/affected/asc/2026/9
+> **Warning: changes not yet applied to this text (21).** Text as at 2026-11-01. See https://www.legislation.gov.uk/changes/affected/asc/2026/9
 >
 > Extent: England, Wales.
 

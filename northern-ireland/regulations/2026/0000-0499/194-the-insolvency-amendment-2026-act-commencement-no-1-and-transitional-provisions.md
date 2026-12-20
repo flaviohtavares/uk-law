@@ -3,14 +3,14 @@ title: The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitiona
 id: nisr/2026/194
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-11-18'
-text_date: null
-extent: null
+text_date: '2026-11-19'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/194
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/194/pdfs/nisr_20260194_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/194/made/data.pdf
+- http://www.legislation.gov.uk/nisr/2026/194/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-11-19.
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 2026 No. 194 (C. 11)
 
@@ -33,13 +37,13 @@ Made
 
 The Department for the Economy[^f00001] makes the following order in exercise of the powers conferred by section 120(2) and (3) of the Insolvency (Amendment) Act (Northern Ireland) 2026[^f00002].
 
-## 1. Citation and Interpretation
+## 1. Citation and Interpretation[^c-57ecdde32f8cfd11ae456d5cf4c9b1cd]
 
 (1) This Order may be cited as the Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026.
 
 (2) This Order comes into operation on 19th November 2026.
 
-## 2. Amendment of the Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) Order (Northern Ireland) 2026
+## 2. Amendment of the Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) Order (Northern Ireland) 2026[^c-50e73807aac624874a12043c5cc4b0c5]
 
 (1) The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) Order (Northern Ireland) 2026[^f00003] is amended in accordance with paragraphs (2) to (4).
 
@@ -53,7 +57,7 @@ The Department for the Economy[^f00001] makes the following order in exercise of
 - (b) in paragraph (7) for “16th October 2026” in each place where it occurs substitute “24th December 2026” and after the words “such a case” insert “paragraphs (1) to (3) and (5) and (6) in”;
 - (c) in paragraph (8), for “the modified version of Article 10A” substitute “paragraph (4) in the modified version of Article 10”.
 
-**3.** The amendments made by Article 2(2), (3) and (4)(c) have effect from 16th October 2026.
+**3.**[^c-06399912fdc63887bd8530f495a687e5] The amendments made by Article 2(2), (3) and (4)(c) have effect from 16th October 2026.
 
 Sealed with the Official Seal of the Department for the Economy on 18th November 2026
 
@@ -61,7 +65,7 @@ Dr Caoimhe Archibald
 
 Minister for the Economy
 
-## SCHEDULE — TEXT TO BE SUBSTITUTED FOR ARTICLE 4(2) OF THE INSOLVENCY (AMENDMENT) (2026 ACT) (COMMENCEMENT No. 1 AND TRANSITIONAL PROVISIONS) ORDER (NORTHERN IRELAND) 2026
+## SCHEDULE — TEXT TO BE SUBSTITUTED FOR ARTICLE 4(2) OF THE INSOLVENCY (AMENDMENT) (2026 ACT) (COMMENCEMENT No. 1 AND TRANSITIONAL PROVISIONS) ORDER (NORTHERN IRELAND) 2026[^c-10ae4689dafd48a3e81107d7acb578e5]
 
 Article 2(3)
 
@@ -138,4 +142,12 @@ Article 3 of this Order provides for the amendments made by Article 2 to Article
 
 [^f00002]: Footnote: [2026 c.6 (N.I.)](https://www.legislation.gov.uk/nia/2026/6).
 
+[^c-57ecdde32f8cfd11ae456d5cf4c9b1cd]: Commencement: Art. 1 in operation at 19.11.2026, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2)
+
+[^c-50e73807aac624874a12043c5cc4b0c5]: Commencement: Art. 2 in operation at 19.11.2026, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2)
+
 [^f00003]: Footnote: [2026 No. 180 (C. 10)](https://www.legislation.gov.uk/nisr/2026/180).
+
+[^c-06399912fdc63887bd8530f495a687e5]: Commencement: Art. 3 in operation at 19.11.2026, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2)
+
+[^c-10ae4689dafd48a3e81107d7acb578e5]: Commencement: Sch. in operation at 19.11.2026, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2026/194/article/1/2)

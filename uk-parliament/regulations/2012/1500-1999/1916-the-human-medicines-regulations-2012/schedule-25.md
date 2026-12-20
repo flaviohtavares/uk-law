@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, SCHEDULE 25
 act: The Human Medicines Regulations 2012
 section: schedule-25
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/schedule/25
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, SCHEDULE 25
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -44,9 +44,9 @@ Regulation 258
 
 - (a) paragraph 2, B1, as defined in regulation 222A(1)(b), is the person who sells or supplies the product;
 - (b) paragraph 3, the date is instead the date on which the product is ready for sale or supply to or for the patient for whom it is dispensed; and
-- (c) paragraphs 4 to 6, the final form of the particulars to be included for the final sale or supply to or for the use of a patient is to be determined by a pharmacist acting on behalf of B1, even if—
-  - (i) the inclusion of the particulars was done by or under the supervision of a pharmacist acting on behalf of B2, as defined in regulation 222A(1)(b), and
-  - (ii) the determination by the pharmacist acting on behalf of B1 is by way of a confirmation of what was done by or under the supervision of a pharmacist acting on behalf of B2.
+- (c) paragraphs 4 to 6, the final form of the particulars to be included for the final sale or supply to or for the use of a patient is to be determined by a pharmacist or (where this may be delegated to them) a registered pharmacy technician[^c-54ab9ac07cc50e48f8d22a7d8860e467] acting on behalf of B1, even if—
+  - (i) the inclusion of the particulars was done by or under the supervision of a pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B2, as defined in regulation 222A(1)(b), and
+  - (ii) the determination by the pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B1 is by way of a confirmation of what was done by or under the supervision of a pharmacist or (where this may be delegated to them) a registered pharmacy technician acting on behalf of B2.
 
 ### PART 2 — Transport, delivery and storage
 
@@ -96,4 +96,6 @@ Regulation 258
 
 ## Annotations
 
-[^c-2e98c0b317eeec9edeed7e010180d102]: Textual amendment: [Sch. 25 para. 6A](https://www.legislation.gov.uk/uksi/2012/1916/schedule/25/paragraph/6A) inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [11](https://www.legislation.gov.uk/uksi/2025/758/regulation/11)
+[^c-2e98c0b317eeec9edeed7e010180d102]: Textual amendment: Sch. 25 para. 6A inserted (1.10.2025) by [The Human Medicines (Amendments Relating to Hub and Spoke Dispensing etc.) Regulations 2025 (S.I. 2025/758)](https://www.legislation.gov.uk/uksi/2025/758), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/758/regulation/1/2), [11](https://www.legislation.gov.uk/uksi/2025/758/regulation/11)
+
+[^c-54ab9ac07cc50e48f8d22a7d8860e467]: Textual amendment: Words in Sch. 25 para. 6A inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [12(17)](https://www.legislation.gov.uk/uksi/2025/1249/article/12/17); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)

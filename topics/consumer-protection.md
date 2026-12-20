@@ -9,7 +9,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Consumer Protection Act 1987](../uk-parliament/acts/public/1987/43-consumer-protection-act-1987/README.md) *(changes pending)* — 95 regulations on this topic made under it
 - [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 34 regulations on this topic made under it
 - [Consumer Rights Act 2015](../uk-parliament/acts/public/2015/15-consumer-rights-act-2015/README.md) *(changes pending)* — 14 regulations on this topic made under it
-- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 13 regulations on this topic made under it
+- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Tobacco Advertising and Promotion Act 2002](../uk-parliament/acts/public/2002/36-tobacco-advertising-and-promotion-act-2002.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Consumer Safety Act 1978](../uk-parliament/acts/public/1978/38-consumer-safety-act-1978.md) *(as originally made)* — 8 regulations on this topic made under it
 - [Consumers, Estate Agents and Redress Act 2007](../uk-parliament/acts/public/2007/17-consumers-estate-agents-and-redress-act-2007/README.md) *(changes pending)* — 8 regulations on this topic made under it
@@ -20,7 +20,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-369 in force.
+370 in force.
 
 **2026**
 
@@ -28,6 +28,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1275-the-consumer-subscription-contracts-cancellation-and-information-regulations-202.md) *(as originally made)*
 - [The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/109-the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substan.md) *(as originally made)*
 - [The Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/23-the-cosmetic-products-regulation-ec-no-1223-2009-restriction-of-chemical-substan.md) *(as originally made)*
+- [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1373-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/259-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/263-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Fees) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/290-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*

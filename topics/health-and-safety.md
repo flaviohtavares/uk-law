@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-613 in force.
+612 in force.
 
 **2026**
 
@@ -503,7 +503,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **1996**
 
 - [Construction (Health, Safety and Welfare) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/510-construction-health-safety-and-welfare-regulations-northern-ireland-1996/README.md) *(as originally made)*
-- [Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/247-equipment-and-protective-systems-intended-for-use-in-potentially-explosive-atmos/README.md) *(changes pending)*
 - [Gas Safety (Management) Regulations 1996](../uk-parliament/regulations/1996/0500-0999/551-gas-safety-management-regulations-1996.md)
 - [Health and Safety (Consultation with Employees) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/511-health-and-safety-consultation-with-employees-regulations-northern-ireland-1996.md) *(as originally made)*
 - [Health and Safety (Medical Devices) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/109-health-and-safety-medical-devices-regulations-northern-ireland-1996.md) *(as originally made)*

@@ -711,7 +711,7 @@ and have regard to the views expressed in responses to the consultation.
 (9) The scheme administrator may cancel the registration of a voluntary return point operator where it appears to it that—
 
 - (a) the voluntary return point operator has failed to comply with one or more of their obligations as a voluntary return point operator under the Regulations,
-- (b) there has been a material change in the information provided in accordance regulation 25(8)(b) of the Regulations, or
+- (b) there has been a material change in the information provided in accordance with regulation 25(8)(b) of the Regulations, or
 - (c) the operation of the voluntary return point is no longer viable.
 
 (10) Before cancelling the registration under paragraph (8), the scheme administrator must give the voluntary return point operator a written notice which—
@@ -725,9 +725,9 @@ and have regard to the views expressed in responses to the consultation.
 
 (12) The scheme administrator must notify the voluntary return point operator of its decision.
 
-(13) Where the scheme administrator decides to proceed with the cancellation of a person’s registration as a voluntary return point, the scheme administrator must give that person a notice in writing which—
+(13) Where the scheme administrator decides to proceed with the cancellation of a person’s registration as a voluntary return point operator, the scheme administrator must give that person a notice in writing which—
 
-- (a) states that the person’s registration as a voluntary return point is being cancelled and the reasons why,
+- (a) states that the person’s registration as a voluntary return point operator is being cancelled and the reasons why,
 - (b) specifies the date on which the cancellation of the registration will take effect, and
 - (c) states that the person has under article 20 to ask the scheme administrator to review its decision.
 

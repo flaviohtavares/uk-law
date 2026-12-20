@@ -3,7 +3,7 @@ title: Regulation of Investigatory Powers Act 2000, section 9
 act: Regulation of Investigatory Powers Act 2000
 section: '9'
 status: repealed
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/23/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

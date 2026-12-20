@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2000-07-28'
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/23
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Regulation of Investigatory Powers Act 2000
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-09-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/23
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/23
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

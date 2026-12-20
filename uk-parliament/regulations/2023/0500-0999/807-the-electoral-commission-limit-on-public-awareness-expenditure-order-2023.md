@@ -3,16 +3,16 @@ title: The Electoral Commission (Limit on Public Awareness Expenditure) Order 20
 id: uksi/2023/807
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2023-07-14'
-text_date: null
-extent: null
+text_date: '2023-08-08'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2023/807
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2023/807/pdfs/uksiem_20230807_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2023/807/pdfs/uksi_20230807_en.pdf
-- http://www.legislation.gov.uk/uksi/2023/807/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2023/807/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Electoral Commission (Limit on Public Awareness Expenditure) Order 2023
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2023-08-08. See https://www.legislation.gov.uk/changes/affected/uksi/2023/807
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2023 No. 807
 
@@ -42,7 +46,7 @@ Coming into force
 
 The Secretary of State makes this Order in exercise of the powers conferred by sections 13(6) and 156(5) of the Political Parties, Elections and Referendums Act 2000[^f00001] with the consent of the Treasury.
 
-## 1. Citation, commencement, interpretation, extent and application
+## 1. Citation, commencement, interpretation, extent and application[^c-16e43299f352ede4c238578ec9374c12]
 
 (1) This Order may be cited as the Electoral Commission (Limit on Public Awareness Expenditure) Order 2023.
 
@@ -60,7 +64,7 @@ The Secretary of State makes this Order in exercise of the powers conferred by s
 - “**the Act**” means the Political Parties, Elections and Referendums Act 2000;
 - “**devolved Scottish functions**” has the meaning given by section 4A(8)(a) of the Act[^f00002].
 
-## 2. Maximum sum to be incurred on public awareness
+## 2. Maximum sum to be incurred on public awareness[^c-0e77bb78231e4e3d651d5774a9b77619]
 
 The sum specified for the purposes of section 13(6) of the Act (maximum sum which the Electoral Commission may incur in any financial year in performing their functions under section 13(1) of the Act)[^f00003]—
 
@@ -68,7 +72,7 @@ The sum specified for the purposes of section 13(6) of the Act (maximum sum whic
 - (b) in the financial year ending with 31st March 2025, is £17,000,000; and
 - (c) in any subsequent financial year, is £12,000,000.
 
-## 3. Revocation and savings
+## 3. Revocation and savings[^c-286117e704c40a35a8c4a045d09129da]
 
 The Electoral Commission (Limit on Public Awareness Expenditure) Order 2014[^f00004] is revoked, save to the extent it applies to expenditure incurred by the Electoral Commission in performing their devolved Scottish functions.
 
@@ -110,8 +114,14 @@ A full impact assessment has not been prepared for this instrument as no impact 
 
 [^f00001]: Footnote: [2000 c. 41](https://www.legislation.gov.uk/ukpga/2000/41). Section 13 was amended by paragraph 61 of Schedule 10 to the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32), section 8 of the Political Parties and Elections Act [2009 (c. 12)](https://www.legislation.gov.uk/ukpga/2009/12), section 15(3) of the Local Electoral Administration (Scotland) Act [2011 (asp 10)](https://www.legislation.gov.uk/asp/2011/10), and section 28(7) of and paragraph 13 of Schedule 2 to the Senedd and Elections (Wales) Act 2020 (anaw 1), and [S.I. 2018/644](https://www.legislation.gov.uk/uksi/2018/644). Section 156(5) was amended by section 7(13) of the Scotland Act [2016 (c. 11)](https://www.legislation.gov.uk/ukpga/2016/11). There are other amendments that are not relevant to this Order.
 
+[^c-16e43299f352ede4c238578ec9374c12]: Commencement: Art. 1 in force at 8.8.2023, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/807/article/1/2)
+
 [^f00002]: Footnote: Section 4A was inserted by section 16 of the Elections Act [2022 (c. 37)](https://www.legislation.gov.uk/ukpga/2022/37).
 
+[^c-0e77bb78231e4e3d651d5774a9b77619]: Commencement: Art. 2 in force at 8.8.2023, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/807/article/1/2)
+
 [^f00003]: Footnote: Section 13(1) was amended by section 8 of the Political Parties and Elections Act [2009 (c. 12)](https://www.legislation.gov.uk/ukpga/2009/12) and by [S.I. 2004/366](https://www.legislation.gov.uk/uksi/2004/366).
+
+[^c-286117e704c40a35a8c4a045d09129da]: Commencement: Art. 3 in force at 8.8.2023, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/807/article/1/2)
 
 [^f00004]: Footnote: [S.I. 2014/510](https://www.legislation.gov.uk/uksi/2014/510).

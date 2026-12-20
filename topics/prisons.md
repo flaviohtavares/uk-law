@@ -15,7 +15,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-188 in force.
+189 in force.
 
 **2026**
 
@@ -25,6 +25,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Parole Board (Scotland) Amendment Rules 2026](../scotland/regulations/2026/0000-0499/82-the-parole-board-scotland-amendment-rules-2026.md) *(as originally made)*
 - [The Prison (Governor’s and Adjudicators’ Punishments) (Amendment) Rules 2026](../uk-parliament/regulations/2026/0500-0999/664-the-prison-governors-and-adjudicators-punishments-amendment-rules-2026.md) *(as originally made)*
 - [The Prisoners (Early Release) (Miscellaneous Amendment and Transitional Provisions) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/168-the-prisoners-early-release-miscellaneous-amendment-and-transitional-provisions.md) *(as originally made)*
+- [The Sentencing Act 2020 (Prison Sanctions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1364-the-sentencing-act-2020-prison-sanctions-regulations-2026.md) *(as originally made)*
 - [The Victims, Witnesses, and Justice Reform (Scotland) Act 2025 (Commencement No. 1 and Transitional Provision) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/66-the-victims-witnesses-and-justice-reform-scotland-act-2025-commencement-no-1-and.md) *(as originally made)*
 
 **2025**

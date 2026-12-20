@@ -3,16 +3,16 @@ title: The Housing Benefit and Council Tax Benefit (Electronic Communications) O
 id: uksi/2006/2968
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2006-11-14'
-text_date: '2006-11-14'
+text_date: '2013-04-01'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2006/2968
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2006/2968/pdfs/uksiem_20062968_en.pdf
 - http://www.legislation.gov.uk/uksi/2006/2968/pdfs/uksi_20062968_en.pdf
 - http://www.legislation.gov.uk/uksi/2006/2968/data.pdf
-pending_changes: 8
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Housing Benefit and Council Tax Benefit (Electronic Communications) Order 2006
 
-> **Warning: changes not yet applied to this text (8).** Text as at 2006-11-14. See https://www.legislation.gov.uk/changes/affected/uksi/2006/2968
+> Text as at 2013-04-01.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2006 No. 2968
 
@@ -122,75 +120,13 @@ This Order may be cited as the Housing Benefit and Council Tax Benefit (Electron
 
 (5) After Schedule 9 (prescribed authorities) insert as Schedule 10 the Schedule set out in the Schedule to this Order.
 
-## 4. Amendment of the Council Tax Benefit Regulations 2006[^c-a255b8355100ea22c6a2c37cf675bd12]
+## 4. Amendment of the Council Tax Benefit Regulations 2006[^c-7a4a246c559f7d10316e84601ebaff8c]
 
-(1) The Council Tax Benefit Regulations 2006[^f00004] are amended as follows.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In regulation 2(1) (interpretation)—
+## 5. Amendment of the Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^c-28ff1f436432f7f4f2a126768b7cf8e9]
 
-- (a) after the definition of “the 1992 Act” insert—
-
-  > - “the 2000 Act” means the Electronic Communications Act 2000;
-
-  ; and
-- (b) after the definition of “the Eileen Trust” insert—
-
-  > - “electronic communication” has the same meaning as in section 15(1) of the 2000 Act;
-
-  .
-
-(3) After regulation 69 (time and manner in which claims are to be made) insert—
-
-> **69A. Electronic claims for benefit**
->
-> A claim for council tax benefit may be made by means of an electronic communication in accordance with Schedule 9.
-
-.
-
-(4) After regulation 74 (duty to notify changes of circumstances) insert—
-
-> **74A. Notice of changes of circumstances given electronically**
->
-> A person may give notice of a change of circumstances required to be notified under regulation 74 by means of an electronic communication in accordance with Schedule 9.
-
-.
-
-(5) After Schedule 8 (prescribed authorities) insert as Schedule 9 the Schedule set out in the Schedule to this Order.
-
-## 5. Amendment of the Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^c-870ae919c22441ae895fe6681179335b]
-
-(1) The Council Tax Benefit (Persons who have attained the qualifying age for state pension credit) Regulations 2006[^f00005] are amended as follows.
-
-(2) In regulation 2(1) (interpretation)—
-
-- (a) after the definition of “the 1992 Act” insert—
-
-  > - “the 2000 Act” means the Electronic Communications Act 2000;
-
-  ; and
-- (b) after the definition of “the Eileen Trust” insert—
-
-  > - “electronic communication” has the same meaning as in section 15(1) of the 2000 Act;
-
-  .
-
-(3) After regulation 53 (time and manner in which claims are to be made) insert—
-
-> **53A. Electronic claims for benefit**
->
-> A claim for council tax benefit may be made by means of an electronic communication in accordance with Schedule 8.
-
-.
-
-(4) After regulation 59 (duty to notify changes of circumstances) insert—
-
-> **59A. Notice of changes of circumstances given electronically**
->
-> A person may give notice of a change of circumstances required to be notified under regulation 59 by means of an electronic communication in accordance with Schedule 8.
-
-.
-
-(5) After Schedule 7 (prescribed authorities) insert as Schedule 8 the Schedule set out in the Schedule to this Order.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Signed by authority of the Secretary of State for Work and Pensions.
 
@@ -299,22 +235,18 @@ A full regulatory impact assessment has not been carried out in respect of this 
 
 [^f00001]: Footnote: [2000 c.7](https://www.legislation.gov.uk/ukpga/2000/7).
 
-[^c-66fbb72f0bbe98db645d6b331f3394b1]: Commencement: Art. 1 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+[^c-66fbb72f0bbe98db645d6b331f3394b1]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1) in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
 
-[^c-b119d35187eeeb15dccd17b887f98f01]: Commencement: Art. 2 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+[^c-b119d35187eeeb15dccd17b887f98f01]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2006/2968/article/2) in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
 
 [^f00002]: Footnote: [S.I. 2006/213](https://www.legislation.gov.uk/uksi/2006/213).
 
-[^c-9f77c9e332ac33fee5d2ddc463c4426b]: Commencement: Art. 3 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+[^c-9f77c9e332ac33fee5d2ddc463c4426b]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2006/2968/article/3) in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
 
 [^f00003]: Footnote: [S.I. 2006/214](https://www.legislation.gov.uk/uksi/2006/214).
 
-[^c-a255b8355100ea22c6a2c37cf675bd12]: Commencement: Art. 4 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+[^c-7a4a246c559f7d10316e84601ebaff8c]: Textual amendment: [Art. 4](https://www.legislation.gov.uk/uksi/2006/2968/article/4) revoked (1.4.2013) by [The Council Tax Benefit Abolition (Consequential Provision) Regulations 2013 (S.I. 2013/458)](https://www.legislation.gov.uk/uksi/2013/458), [reg. 1](https://www.legislation.gov.uk/uksi/2013/458/regulation/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2013/458/schedule/1)
 
-[^f00004]: Footnote: [S.I. 2006/215](https://www.legislation.gov.uk/uksi/2006/215).
+[^c-28ff1f436432f7f4f2a126768b7cf8e9]: Textual amendment: [Art. 5](https://www.legislation.gov.uk/uksi/2006/2968/article/5) revoked (1.4.2013) by [The Council Tax Benefit Abolition (Consequential Provision) Regulations 2013 (S.I. 2013/458)](https://www.legislation.gov.uk/uksi/2013/458), [reg. 1](https://www.legislation.gov.uk/uksi/2013/458/regulation/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2013/458/schedule/1)
 
-[^c-870ae919c22441ae895fe6681179335b]: Commencement: Art. 5 in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
-
-[^f00005]: Footnote: [S.I. 2006/216](https://www.legislation.gov.uk/uksi/2006/216).
-
-[^c-f648ed469cccc0c20bcbaf0ed5997b98]: Commencement: Sch. in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)
+[^c-f648ed469cccc0c20bcbaf0ed5997b98]: Commencement: [Sch.](https://www.legislation.gov.uk/uksi/2006/2968/schedule) in force at 20.12.2006, see [art. 1](https://www.legislation.gov.uk/uksi/2006/2968/article/1)

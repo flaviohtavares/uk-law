@@ -3,16 +3,16 @@ title: The Land Registry (Fees) Order (Northern Ireland) 2026
 id: nisr/2026/224
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-10'
-text_date: null
-extent: null
+text_date: '2026-12-10'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/224
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/224/pdfs/nisrem_20260224_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/224/pdfs/nisr_20260224_en.pdf
-- http://www.legislation.gov.uk/nisr/2026/224/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nisr/2026/224/data.pdf
+pending_changes: 14
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Land Registry (Fees) Order (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (14).** Text as at 2026-12-10. See https://www.legislation.gov.uk/changes/affected/nisr/2026/224
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 Order laid before the Assembly under section 84 (1) of the Land Registration Act (Northern Ireland) 1970, and subject to affirmative resolution of the Assembly.
 
@@ -38,7 +44,7 @@ Coming into operation in accordance with Article 1
 
 The Department of Finance[^f00001], in exercise of the powers conferred by section 84(1) of the Land Registration Act (Northern Ireland) 1970 (“**the 1970 Act**”)[^f00002], and now vested in it[^f00003], section 26(1) of the Ground Rents Act (Northern Ireland) 2001[^f00004] and of every other power enabling it in that behalf and after consultation with the Land Registry Rules Committee established by section 85 of the 1970 Act, hereby makes the following Order.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-7c9763261586ae2dd454a05b67324c63]
 
 This Order may be cited as The Land Registry (Fees) Order (Northern Ireland) 2026 and shall come into operation as follows—
 
@@ -46,7 +52,7 @@ This Order may be cited as The Land Registry (Fees) Order (Northern Ireland) 202
 - (b) for the purposes of Article 5, Part 1, 2 and 3 of Schedule 1 and Schedule 2 on 28 June 2028;
 - (c) for all other purposes on 6th August 2027.
 
-## 2. Interpretation
+## 2. Interpretation[^c-d2105b5952ccf9e850677b8fa938edbb]
 
 (1) Words and expressions used in this Order and defined in the Rules have the same meaning as in the Rules.
 
@@ -73,11 +79,11 @@ This Order may be cited as The Land Registry (Fees) Order (Northern Ireland) 202
   - (e) one instrument filed in connection with any entry or cancellation on the Land Register or the Statutory Charges Register or the Ground Rents Register; or
   - (f) one entry or application filed in the Statutory Charges Register.
 
-## 3. Fees
+## 3. Fees[^c-fed328d5b4c1679187f12275180447db]
 
 Subject to Article 1 and Article 8 of this Order, the fees set out in Schedule 1 shall be payable.
 
-## 4. Value
+## 4. Value[^c-0d7efb012eda7d4a8e99509d8de944b2]
 
 (1) For the purposes of this Order, the value of any estate in land shall be determined in accordance with paragraphs (2) to (6).
 
@@ -91,21 +97,21 @@ Subject to Article 1 and Article 8 of this Order, the fees set out in Schedule 1
 
 (6) Where an application relates solely to the estate of a person entitled as a tenant in common, joint tenant or coparcener, the value of the estate in land to which the application relates shall be the value of that person’s estate; and where a registered owner transfers his estate to himself and another as co-owners, the value of the estate in land to which the application relates shall be the value of the estate passing to the other person.
 
-## 5. Reduction of fees
+## 5. Reduction of fees[^c-7a4440ec044e82c8bb7527b758b99ef1]
 
 Where an application or dealing is refused, abandoned or withdrawn, there shall be payable the sum of £60 or such lesser sum as may have been paid in respect of the application or dealing.
 
-## 6. Exemption from fees
+## 6. Exemption from fees[^c-d01da4544676b7c7f2fb7c7de460956f]
 
 Subject to Article 8, no fee shall be payable in respect of any matter mentioned in Schedule 2.
 
-## 7. Payment of fees
+## 7. Payment of fees[^c-ae52db6ffa2bba827e5f7d145d860f12]
 
 (1) Fees shall be payable at the time when an application, dealing or other matter in relation to which a fee is to be taken, is presented to the Registry.
 
 (2) Every fee shall be paid by means of electronic monetary transfer, in cash or by means of a banker’s draft, money order, postal order or cheque except for fees paid using the Land Registry direct access service which shall be paid by means of electronic monetary transfer.
 
-## 8. Revocation and Transitional Provisions
+## 8. Revocation and Transitional Provisions[^c-c3e5f3428bc8cf59065848036a0d885b]
 
 (1) Subject to paragraph (2), The Land Registry (Fees) Order (Northern Ireland) 2014[^f00007] (“**2014 Order**”) is hereby revoked.
 
@@ -116,7 +122,7 @@ Subject to Article 8, no fee shall be payable in respect of any matter mentioned
 - (c) the 2014 Order shall continue to have effect for fees payable for transactions on the Land Register and shall cease to have effect on 28th June 2028; and
 - (d) Schedule 2 of the 2014 Order shall continue to have effect and shall cease to have effect on 28th June 2028.
 
-## 9. Application to the Crown
+## 9. Application to the Crown[^c-ecbca0c89f1063c46d30e413a9ca8338]
 
 Subject to the provisions of the 1970 Act, this Order shall bind the Crown to the full extent authorised or permitted by the constitutional laws of Northern Ireland.
 
@@ -134,7 +140,7 @@ Schedules
 
 Article 3
 
-### Part 1 — LAND REGISTER — SCALE FEES
+### Part 1 — LAND REGISTER — SCALE FEES[^c-e07ea3192dd42f081042122b4dd6280b]
 
 <table>
 <thead>
@@ -165,7 +171,7 @@ Article 3
 
 [^f00009]
 
-### Part 2 — LAND REGISTER -REGISTRATION FIXED FEES
+### Part 2 — LAND REGISTER -REGISTRATION FIXED FEES[^c-4bda087c28f43f8fce58ce29a6e80400]
 
 <table>
 <thead>
@@ -216,7 +222,7 @@ Article 3
 
 [^f00010][^f00011][^f00012][^f00013][^f00014][^f00015]
 
-### Part 3 — LAND REGISTER SERVICES – INSPECTIONS, COPIES AND SEARCHES
+### Part 3 — LAND REGISTER SERVICES – INSPECTIONS, COPIES AND SEARCHES[^c-4c4d76f4eb0f9c942782e9206fe2acc2]
 
 <table>
 <thead>
@@ -243,7 +249,7 @@ Article 3
 </tbody>
 </table>
 
-### Part 4 — STATUTORY CHARGES REGISTER
+### Part 4 — STATUTORY CHARGES REGISTER[^c-cf68921a2c5163d4fe5a087d5a9d298c]
 
 <table>
 <thead>
@@ -264,7 +270,7 @@ Article 3
 </tbody>
 </table>
 
-### Part 5 — GROUND RENTS REGISTER
+### Part 5 — GROUND RENTS REGISTER[^c-447a9f6ea800ac3c908bbe338c79b985]
 
 <table>
 <thead>
@@ -284,7 +290,7 @@ Article 3
 </tbody>
 </table>
 
-## Schedule 2 — MATTERS WHICH ARE EXEMPT FROM FEES
+## Schedule 2 — MATTERS WHICH ARE EXEMPT FROM FEES[^c-9266452b92d709a27083bf42e611fcab]
 
 Article 6
 
@@ -370,15 +376,37 @@ The main changes effected by the Order are:
 
 [^f00004]: Footnote: [2001 c. 5 (N.I.)](https://www.legislation.gov.uk/nia/2001/5),
 
+[^c-7c9763261586ae2dd454a05b67324c63]: Commencement: Art. 1 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-d2105b5952ccf9e850677b8fa938edbb]: Commencement: Art. 2 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
 [^f00005]: Footnote: [2001 c. 9 (N.I.)](https://www.legislation.gov.uk/nia/2001/9)
 
 [^f00006]: Footnote: [S.R. 1994 No.424](https://www.legislation.gov.uk/nisr/1994/424) as amended by [S.R. 2000 No.165](https://www.legislation.gov.uk/nisr/2000/165), [S.R. 2002 No.229](https://www.legislation.gov.uk/nisr/2002/229), [S.R. 2007 No.4](https://www.legislation.gov.uk/nisr/2007/4), [S.R. 2011 No.141](https://www.legislation.gov.uk/nisr/2011/141) and [S.R. 2026 No.206](https://www.legislation.gov.uk/nisr/2026/206)
+
+[^c-fed328d5b4c1679187f12275180447db]: Commencement: Art. 3 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-0d7efb012eda7d4a8e99509d8de944b2]: Commencement: Art. 4 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-7a4440ec044e82c8bb7527b758b99ef1]: Commencement: Art. 5 in operation at 28.6.2028, see [art. 1(b)](https://www.legislation.gov.uk/nisr/2026/224/article/1/b)
+
+[^c-d01da4544676b7c7f2fb7c7de460956f]: Commencement: Art. 6 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-ae52db6ffa2bba827e5f7d145d860f12]: Commencement: Art. 7 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-c3e5f3428bc8cf59065848036a0d885b]: Commencement: Art. 8 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
 
 [^f00007]: Footnote: [S.R. 2014 No.139](https://www.legislation.gov.uk/nisr/2014/139)
 
 [^f00008]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
+[^c-ecbca0c89f1063c46d30e413a9ca8338]: Commencement: Art. 9 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-e07ea3192dd42f081042122b4dd6280b]: Commencement: Sch. 1 Pt. 1 in operation at 28.6.2028, see [art. 1(b)](https://www.legislation.gov.uk/nisr/2026/224/article/1/b)
+
 [^f00009]: Footnote: [1970 c. 18 (N.I.)](https://www.legislation.gov.uk/apni/1970/18); section 36 was amended by Article 17 of The Registration (Land and Deeds) (Northern Ireland) Order 1992, ([S.I. 1992/811 (N.I. 7)](https://www.legislation.gov.uk/nisi/1992/811))
+
+[^c-4bda087c28f43f8fce58ce29a6e80400]: Commencement: Sch. 1 Pt. 2 in operation at 28.6.2028, see [art. 1(b)](https://www.legislation.gov.uk/nisr/2026/224/article/1/b)
 
 [^f00010]: Footnote: Section 53 was amended by Article 76(2) of, and paragraph 4 of Schedule 3 to the Limitation (Northern Ireland) Order 1989 ([S.I. 1989/1339 (N.I. 11)](https://www.legislation.gov.uk/nisi/1989/1339).
 
@@ -391,6 +419,14 @@ The main changes effected by the Order are:
 [^f00014]: Footnote: S.I. [1984 No.1984(N.I. 14)](https://www.legislation.gov.uk/nisi/1984/1984)
 
 [^f00015]: Footnote: S.I. [1998 No.1071(N.I.6)](https://www.legislation.gov.uk/nisi/1998/1071)
+
+[^c-4c4d76f4eb0f9c942782e9206fe2acc2]: Commencement: Sch. 1 Pt. 3 in operation at 28.6.2026, see [art. 1(b)](https://www.legislation.gov.uk/nisr/2026/224/article/1/b)
+
+[^c-cf68921a2c5163d4fe5a087d5a9d298c]: Commencement: Sch. 1 Pt. 4 in operation at 22.11.2027, see [art. 1(a)](https://www.legislation.gov.uk/nisr/2026/224/article/1/a)
+
+[^c-447a9f6ea800ac3c908bbe338c79b985]: Commencement: Sch. 1 Pt. 5 in operation at 6.8.2027, see [art. 1(c)](https://www.legislation.gov.uk/nisr/2026/224/article/1/c)
+
+[^c-9266452b92d709a27083bf42e611fcab]: Commencement: Sch. 2 in operation at 28.6.2028, see [art. 1(b)](https://www.legislation.gov.uk/nisr/2026/224/article/1/b)
 
 [^f00016]: Footnote: Section 67A was inserted into the Land Registration Act (Northern Ireland) 1970, [1970 c.18 (N.I.)](https://www.legislation.gov.uk/apni/1970/18), by Article 381 (2) of, and paragraph 72 of Part II of Schedule 9 to, the Insolvency (Northern Ireland) Order 1989, ([S.I. 1989/2405 (N.I. 19)](https://www.legislation.gov.uk/nisi/1989/2405) and was amended by Article 51 of, and paragraphs 2(1) and 4(4) of Schedule 1 to, The Registration (Land and Deeds) (Northern Ireland) Order 1992, ([S.I. 1992/811 (N.I. 7)](https://www.legislation.gov.uk/nisi/1992/811)).
 

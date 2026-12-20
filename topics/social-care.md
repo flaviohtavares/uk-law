@@ -7,9 +7,9 @@ Laws in force under the legislation.gov.uk subject heading **SOCIAL CARE**. Repe
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Care Standards Act 2000](../uk-parliament/acts/public/2000/14-care-standards-act-2000/README.md) *(changes pending)* — 99 regulations on this topic made under it
-- [Social Services and Well-being (Wales) Act 2014](../wales/acts/2014/4-social-services-and-well-being-wales-act-2014/README.md) *(changes pending)* — 82 regulations on this topic made under it
+- [Social Services and Well-being (Wales) Act 2014](../wales/acts/2014/4-social-services-and-well-being-wales-act-2014/README.md) *(changes pending)* — 83 regulations on this topic made under it
 - [Regulation of Care (Scotland) Act 2001](../scotland/acts/2001/8-regulation-of-care-scotland-act-2001/README.md) *(changes pending)* — 57 regulations on this topic made under it
-- [Regulation and Inspection of Social Care (Wales) Act 2016](../wales/acts/2016/2-regulation-and-inspection-of-social-care-wales-act-2016/README.md) *(changes pending)* — 54 regulations on this topic made under it
+- [Regulation and Inspection of Social Care (Wales) Act 2016](../wales/acts/2016/2-regulation-and-inspection-of-social-care-wales-act-2016/README.md) *(changes pending)* — 55 regulations on this topic made under it
 - [Care Act 2014](../uk-parliament/acts/public/2014/23-care-act-2014/README.md) *(changes pending)* — 47 regulations on this topic made under it
 - [Adoption and Children Act 2002](../uk-parliament/acts/public/2002/38-adoption-and-children-act-2002/README.md) *(changes pending)* — 41 regulations on this topic made under it
 - [Health and Social Care Act 2008](../uk-parliament/acts/public/2008/14-health-and-social-care-act-2008/README.md) *(changes pending)* — 31 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-629 in force.
+631 in force.
 
 **2026**
 
@@ -54,7 +54,9 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Independent Review of Determinations (Adoption and Fostering) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/31-the-independent-review-of-determinations-adoption-and-fostering-wales-regulation.md)
 - [The Local Authorities (Annual Sufficiency Plans) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/116-the-local-authorities-annual-sufficiency-plans-wales-regulations-2026.md) *(as originally made)*
 - [The Regulated Adoption Services (Service Providers and Responsible Individuals) and Adoption Support Services (Local Authorities) (Miscellaneous Amendments) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/53-the-regulated-adoption-services-service-providers-and-responsible-individuals-an.md) *(as originally made)*
+- [The Regulated Services (Providers of Restricted Children’s Services) (Transitional Restrictions) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/152-the-regulated-services-providers-of-restricted-childrens-services-transitional-r.md) *(as originally made)*
 - [The Regulated Services (Registration) (Wales) (Amendment) (No. 2) Regulations 2026](../wales/regulations/2026/0000-0499/38-the-regulated-services-registration-wales-amendment-no-2-regulations-2026.md) *(as originally made)*
+- [The Social Care Negotiating Body for Wales (Establishment) Regulations 2026](../wales/regulations/2026/0000-0499/151-the-social-care-negotiating-body-for-wales-establishment-regulations-2026.md) *(as originally made)*
 - [The Social Care Wales (Proceedings before Panels) (Amendment) Regulations 2026](../wales/regulations/2026/0000-0499/28-the-social-care-wales-proceedings-before-panels-amendment-regulations-2026.md) *(as originally made)*
 - [The Social Care and Social Work Improvement Scotland (Cancellation of Registration) Order 2026](../scotland/regulations/2026/0000-0499/64-the-social-care-and-social-work-improvement-scotland-cancellation-of-registratio.md) *(as originally made)*
 

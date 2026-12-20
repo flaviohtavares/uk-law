@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 20
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: '20'
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/section/20
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,24 +12,18 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, section 20
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 20. Consequential amendment of the Provision and Use of Work Equipment Regulations (Northern Ireland) 1993
+## 20. Consequential amendment of the Provision and Use of Work Equipment Regulations (Northern Ireland) 1993[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) In Schedule 1 to the Provision and Use of Work Equipment Regulations (Northern Ireland) 1993[^f00021] after paragraph 22 there shall be added the following paragraph—
-
-> **23.** European Parliament and Council Directive No. [94/9/EC](https://www.legislation.gov.uk/european/directive/1994/0009) on the approximation of the laws of the Member States concerning equipment and protective systems intended for use in potentially explosive atmospheres (O.J. No. L100, 19.4.94, p. 1).
-
-.
-
-(2) These Regulations shall have effect for the purposes of the enforcement of regulation 10 of the Provision and Use of Work Equipment Regulations (Northern Ireland) 1993 as if the addition of the reference to the ATEX Directive in Schedule 1, effected by paragraph (1), had been made by means of Regulations made under Article 17 of the Health and Safety at Work (Northern Ireland) Order 1978.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00021]: Footnote: [S.R. 1993 No. 19](https://www.legislation.gov.uk/nisr/1993/19); Schedule 1 was substituted by [S.R. 1995 No. 26](https://www.legislation.gov.uk/nisr/1995/26) and amended by [S.R. 1996 No. 109](https://www.legislation.gov.uk/nisr/1996/109)
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

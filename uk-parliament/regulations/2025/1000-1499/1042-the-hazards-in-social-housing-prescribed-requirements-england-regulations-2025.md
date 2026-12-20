@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2025-09-23'
-text_date: '2025-10-27'
+text_date: '2026-11-30'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/1042
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Hazards in Social Housing (Prescribed Requirements) (England) Regulations 2025
 
-> Text as at 2025-10-27.
+> Text as at 2026-11-30.
 >
 > Extent: England, Wales.
 
@@ -97,15 +97,19 @@ In these Regulations—
 (1) In these Regulations—
 
 - (a) “**significant hazard**” means, in relation to a social home, a relevant hazard that poses a significant risk of harm to the health or safety of an occupier of the social home;
-- (b) “**significant risk of harm**” means a risk of harm to the occupier’s health or safety that a reasonable lessor with the relevant knowledge would take steps to make safe as a matter of urgency (but not within 24 hours);
+- (b) “**significant risk of harm**” means a risk of harm to the occupier’s health or safety that a reasonable lessor with the relevant knowledge would make safe within 15 working days[^c-ff93b39f367284e7a72438b11b575053] (but not within 24 hours);
 - (c) “**emergency hazard**” means, in relation to a social home, a relevant hazard that poses an imminent and significant risk of harm to the health or safety of an occupier of the social home;
-- (d) “**imminent and significant risk of harm**” means a risk of harm to the occupier’s health or safety that a reasonable lessor with the relevant knowledge would take steps to make safe within 24 hours.
+- (d) “**imminent and significant risk of harm**” means a risk of harm to the occupier’s health or safety that a reasonable lessor with the relevant knowledge would [^c-f85ed7a1ff07fceb724c109f87246ea0]... make safe within 24 hours.
 
-(2) In paragraph (1)—
+(2) In this regulation[^c-84aeb3cbdfe50e8e31187866128c39fc]—
 
+- “[^c-24e6e4a75333cb612cc53a576af68c19]**excluded fire hazard**” means a prescribed hazard where the risk of harm—
+  - (a) is associated with exposure to uncontrolled fire and associated smoke and fumes, and
+  - (b) arises from a deficiency in a FSO-regulated part of a building that contains two or more sets of domestic premises (within the meaning given in article 2 of the Regulatory Reform (Fire Safety) Order 2005);
+- “**FSO-regulated part of a building**” means any part of a building to which the Regulatory Reform (Fire Safety) Order 2005 applies by virtue of article 6(1A) of that Order;
 - “**relevant hazard**” means a hazard affecting a social home that—
-  - (a) is a prescribed hazard[^f00003] where—
-    - (i) in relation to a significant hazard, the risk of harm is associated with exposure to damp, mould or fungal growth, or
+  - (a) is a prescribed hazard[^f00003] that is not an excluded fire hazard[^c-f5e30603b93e3c4a9b7a89a95f5ea218] where—
+    - (i) in relation to a significant hazard, the risk of harm is associated with exposure to damp, mould or fungal growths or any matter or circumstance referred to in paragraph 2, 3, 14A, 18A, 21, 22, 23, 23A or 29 of Schedule 1 to the Housing Health and Safety Rating System (England) Regulations 2005[^c-23857b8371fd3ec4c58463ffd254eec4], or
     - (ii) in relation to an emergency hazard, the risk of harm is not associated with a lack of adequate space for living and sleeping (or either of those things),
   - (b) arises from a deficiency in the social home, or in any building, part of a building or land in the vicinity of the social home, for which the lessor is responsible, and
   - (c) is not wholly or mainly attributable to—
@@ -135,7 +139,7 @@ In these Regulations—
       - (bb) an express covenant of the lessee of substantially the same effect as that duty,
     - (ii) to rebuild or reinstate the dwelling in the case of destruction or damage by fire, storm, flood or other inevitable accident, or
     - (iii) to keep in repair or maintain anything which the lessee is entitled to remove from the dwelling;
-- “**work**” includes any action to make a home safe.
+- “**work**” includes any action to make a home safe but does not include any action required under the Fire Safety (Residential Evacuation Plans) (England) Regulations 2025[^c-50694b0f4949702dfa638d1f93011735].
 
 ## PART 2 — Requirement to take emergency action
 
@@ -477,7 +481,10 @@ Where in any proceedings before a court it is alleged that a lessor is in breach
 - (c) after the definition of “relevant matter” there were inserted—
 
   > - “**relevant time**” means, in relation to a relevant matter in relation to a social home—
-  >   - (a) 27th October 2025, or
+  >   - (a) 27th October 2025 in relation to—[^c-7b679d25306c19d6011dc379b24d076f]
+  >     - a significant hazard where the risk of harm is associated with exposure to damp, mould or fungal growths, or
+  >     - an emergency hazard,
+  >   - (aa) 30th November 2026 in relation to a significant hazard where the risk of harm is associated with a matter or circumstance referred to in paragraph 2, 3, 14A, 18A, 21, 22, 23, 23A or 29 of Schedule 1 to the Housing Health and Safety Rating System (England) Regulations 2005, or
   >   - (b) if later, the time that these Regulations begin to apply in relation to that social home;
 
   .
@@ -628,13 +635,27 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^f00002]: Footnote: [1971 c. 80](https://www.legislation.gov.uk/ukpga/1971/80). Schedule 1 to the Act specifies the days that are bank holidays in England and Wales. Section 1(2) and (3) makes provision allowing His Majesty to, by proclamation, appoint different or additional bank holidays.
 
-[^c-a56068f522553505ae1243c1f34542f7]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2025/1042/regulation/3) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+[^c-a56068f522553505ae1243c1f34542f7]: Commencement: Reg. 3 in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+
+[^c-ff93b39f367284e7a72438b11b575053]: Textual amendment: Words in reg. 3(1)(b) substituted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(2)(a)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/2/a)
+
+[^c-f85ed7a1ff07fceb724c109f87246ea0]: Textual amendment: Words in reg. 3(1)(d) omitted (30.11.2026) by virtue of [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(2)(b)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/2/b)
+
+[^c-84aeb3cbdfe50e8e31187866128c39fc]: Textual amendment: Words in reg. 3(2) substituted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(3)(a)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/3/a)
+
+[^c-24e6e4a75333cb612cc53a576af68c19]: Textual amendment: Words in reg. 3(2) inserted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(3)(b)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/3/b)
 
 [^f00003]: Footnote: See section 10A(7) of the Landlord and Tenant Act 1985 for the definition of “prescribed hazard”.
 
+[^c-f5e30603b93e3c4a9b7a89a95f5ea218]: Textual amendment: Words in reg. 3(2) inserted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(3)(c)(i)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/3/c/i)
+
+[^c-23857b8371fd3ec4c58463ffd254eec4]: Textual amendment: Words in reg. 3(2) substituted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [3(3)(c)(ii)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/3/c/ii)
+
 [^f00004]: Footnote: See section 10A(7) of the Landlord and Tenant Act 1985 for the definition of “lessee”.
 
-[^c-209b8053e8eeeebcaac7b0485369350a]: Commencement: [Reg. 4](https://www.legislation.gov.uk/uksi/2025/1042/regulation/4) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+[^c-209b8053e8eeeebcaac7b0485369350a]: Commencement: Reg. 4 in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+
+[^c-50694b0f4949702dfa638d1f93011735]: Textual amendment: Words in reg. 4 inserted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [4](https://www.legislation.gov.uk/uksi/2026/1195/regulation/4)
 
 [^c-494840db439c1355568e9f458bfa3aa7]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/2025/1042/regulation/5) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
 
@@ -668,7 +689,9 @@ A full impact assessment of the effect that this instrument will have on the cos
 
 [^c-f9fd8fc7cbc099c347c856ac6006886e]: Commencement: [Reg. 20](https://www.legislation.gov.uk/uksi/2025/1042/regulation/20) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
 
-[^c-e42c1f2d131c988b46eb952ad649c283]: Commencement: [Reg. 21](https://www.legislation.gov.uk/uksi/2025/1042/regulation/21) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+[^c-e42c1f2d131c988b46eb952ad649c283]: Commencement: Reg. 21 in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
+
+[^c-7b679d25306c19d6011dc379b24d076f]: Textual amendment: Words in reg. 21(2)(c) substituted (30.11.2026) by [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026 (S.I. 2026/1195)](https://www.legislation.gov.uk/uksi/2026/1195), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1195/regulation/1/2), [5](https://www.legislation.gov.uk/uksi/2026/1195/regulation/5)
 
 [^c-d1cec119a9d84eaa87f46f99c47e2fbe]: Commencement: [Reg. 22](https://www.legislation.gov.uk/uksi/2025/1042/regulation/22) in force at 27.10.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1042/regulation/1/2)
 

@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2024-11-13'
-text_date: '2026-10-15'
+text_date: '2026-11-13'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2024/1180
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2024/1180/pdfs/uksiem_20241180_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2024/1180/pdfs/uksi_20241180_en.pdf
 - http://www.legislation.gov.uk/uksi/2024/1180/data.pdf
-pending_changes: 3
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Essex (Electoral Changes) Order 2024
 
-> **Warning: changes not yet applied to this text (3).** Text as at 2026-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/2024/1180
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/uksi/2024/1180
 >
 > Extent: England, Wales.
 
@@ -98,21 +98,31 @@ The Commission makes the following Order in exercise of the power conferred by s
 
 (4) The number of councillors to be elected for each parish ward is the number specified in relation to that parish ward in the second column of the table in Schedule 2.
 
-## 5. Parish wards of the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford[^c-6d65e8815c53b6d6ff49bf7d761d7708]
+## 5. Parish wards of the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford (affected by repeal, see note) Parish wards of the parishes of Chelmsford Garden and Ramsey & Parkeston[^c-6d65e8815c53b6d6ff49bf7d761d7708][^c-5db5cb3b296eb0264a0545414e8ea239]
 
-(1) The existing parish wards of the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford are abolished.
+(1) The existing parish wards of the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford are abolished. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(2) The parish of Chelmsford Garden is divided into the five parish wards listed in the first column of Table 1 in Schedule 3. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(3) The parish of Ramsey & Parkeston is divided into the three parish wards listed in the first column of Table 2 in Schedule 3. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(4) The parish of Rayleigh is divided into the eight parish wards listed in the first column of Table 3 in Schedule 3. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(5) The parish of Rochford is divided into the four parish wards listed in the first column of Table 4 in Schedule 3. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(6) Each parish ward comprises the area identified on the map by reference to the name of the parish ward. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(7) The number of councillors to be elected for each parish ward is the number specified in relation to that parish ward in the second column of the relevant table in Schedule 3. *(affected by repeal, see note)*[^c-5db5cb3b296eb0264a0545414e8ea239]
+
+(1) The existing parish wards of the parishes of Chelmsford Garden and Ramsey & Parkeston are abolished.
 
 (2) The parish of Chelmsford Garden is divided into the five parish wards listed in the first column of Table 1 in Schedule 3.
 
-(3) The parish of Ramsey & Parkeston is divided into the three parish wards listed in the first column of Table 2 in Schedule 3.
+(3) The parish of Ramsey & Parkeston is divided into the three parish wards listed in the first column of Table 2 in Schedule 3.
 
-(4) The parish of Rayleigh is divided into the eight parish wards listed in the first column of Table 3 in Schedule 3.
+(4) Each parish ward comprises the area identified on the map by reference to the name of the parish ward.
 
-(5) The parish of Rochford is divided into the four parish wards listed in the first column of Table 4 in Schedule 3.
-
-(6) Each parish ward comprises the area identified on the map by reference to the name of the parish ward.
-
-(7) The number of councillors to be elected for each parish ward is the number specified in relation to that parish ward in the second column of the relevant table in Schedule 3.
+(5) The number of councillors to be elected for each parish ward is the number specified in relation to that parish ward in the second column of the relevant table in Schedule 3.
 
 ## 6. Parish wards of the parish of Billericay[^c-77b63d6e707c53ad70d238b811235b30]
 
@@ -320,15 +330,69 @@ Article 4
 | Wickford North | 7 |
 | Wickford Park | 4 |
 
-## Schedule 3 — Names of parish wards and number of councillors for the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
+## Schedule 3 — Names of parish wards and number of councillors for the parishes of Chelmsford Garden, Ramsey & Parkeston, Rayleigh and Rochford (affected by repeal, see note) Names of parish wards and number of councillors for the parishes of Chelmsford Garden and Ramsey & Parkeston[^c-c3f9f37fa8a9ea23934c4d9a7470255f][^c-432b01365d129b0611ba1069a3a7d75a]
 
 Article 5
 
-### Table 1
+### Table 1 (affected by repeal, see note)[^c-432b01365d129b0611ba1069a3a7d75a]
 
 [^c-c3f9f37fa8a9ea23934c4d9a7470255f]
 
-**Parish wards of the parish of Chelmsford Garden and number of councillors**
+**Parish wards of the parish of Chelmsford Garden and number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a]**
+
+| (1) Name of parish ward *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | (2) Number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] |
+| --- | --- |
+| Central *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 2 |
+| East *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 1 |
+| North *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 1 |
+| South *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 6 |
+| South West *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 3 |
+
+### Table 2 (affected by repeal, see note)[^c-432b01365d129b0611ba1069a3a7d75a]
+
+[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
+
+**Parish wards of the parish of Ramsey & Parkeston and number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a]**
+
+| (1) Name of parish ward *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | (2) Number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] |
+| --- | --- |
+| Hewitt Road *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 2 |
+| Parkeston *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 4 |
+| Ramsey *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 5 |
+
+### Table 3 (affected by repeal, see note)[^c-432b01365d129b0611ba1069a3a7d75a]
+
+[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
+
+**Parish wards of the parish of Rayleigh and number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a]**
+
+| (1) Name of parish ward *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | (2) Number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] |
+| --- | --- |
+| Grange *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 5 |
+| King Georges *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 2 |
+| Lodge *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 4 |
+| Sweyne Park *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 3 |
+| Trinity *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 5 |
+| Victoria *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 1 |
+| Wheatley *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 2 |
+| Whitehouse *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 1 |
+
+### Table 4 (affected by repeal, see note)[^c-432b01365d129b0611ba1069a3a7d75a]
+
+[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
+
+**Parish wards of the parish of Rochford and number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a]**
+
+| (1) Name of parish ward *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | (2) Number of councillors *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] |
+| --- | --- |
+| King Edmund *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 4 |
+| South *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 3 |
+| South East *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 3 |
+| Waterman *(affected by repeal, see note)*[^c-432b01365d129b0611ba1069a3a7d75a] | 2 |
+
+Table 1
+
+Parish wards of the parish of Chelmsford Garden and number of councillors
 
 | (1) Name of parish ward | (2) Number of councillors |
 | --- | --- |
@@ -338,47 +402,15 @@ Article 5
 | South | 6 |
 | South West | 3 |
 
-### Table 2
+Table 2
 
-[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
-
-**Parish wards of the parish of Ramsey & Parkeston and number of councillors**
+Parish wards of the parish of Ramsey & Parkeston and number of councillors
 
 | (1) Name of parish ward | (2) Number of councillors |
 | --- | --- |
 | Hewitt Road | 2 |
 | Parkeston | 4 |
 | Ramsey | 5 |
-
-### Table 3
-
-[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
-
-**Parish wards of the parish of Rayleigh and number of councillors**
-
-| (1) Name of parish ward | (2) Number of councillors |
-| --- | --- |
-| Grange | 5 |
-| King Georges | 2 |
-| Lodge | 4 |
-| Sweyne Park | 3 |
-| Trinity | 5 |
-| Victoria | 1 |
-| Wheatley | 2 |
-| Whitehouse | 1 |
-
-### Table 4
-
-[^c-c3f9f37fa8a9ea23934c4d9a7470255f]
-
-**Parish wards of the parish of Rochford and number of councillors**
-
-| (1) Name of parish ward | (2) Number of councillors |
-| --- | --- |
-| King Edmund | 4 |
-| South | 3 |
-| South East | 3 |
-| Waterman | 2 |
 
 ## Schedule 4 — Names of parish wards and number of councillors for the parish of Billericay[^c-7bc42d9313229351f1efadc38119482a]
 
@@ -431,7 +463,9 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^c-0a1ba7379f3206c33df17d632bad13e0]: Commencement: Art. 4 in force at 15.10.2025 for specified purposes and on the ordinary day of election of councillors in England in 2026 otherwise, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/4)
 
-[^c-6d65e8815c53b6d6ff49bf7d761d7708]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2024/1180/article/5) in force at 15.10.2026 for specified purposes and on the ordinary day of election of councillors in England in 2027 otherwise, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/5)
+[^c-6d65e8815c53b6d6ff49bf7d761d7708]: Commencement: Art. 5 in force at 15.10.2026 for specified purposes and on the ordinary day of election of councillors in England in 2027 otherwise, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/5)
+
+[^c-5db5cb3b296eb0264a0545414e8ea239]: Textual amendment: Art. 5 substituted (13.11.2026 for specified purposes) by [The Essex (Electoral Changes) (Amendment) Order 2026 (S.I. 2026/1276)](https://www.legislation.gov.uk/uksi/2026/1276), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2026/1276/article/1/3), [2](https://www.legislation.gov.uk/uksi/2026/1276/article/2)
 
 [^c-77b63d6e707c53ad70d238b811235b30]: Commencement: Art. 6 in force at 15.10.2027 for specified purposes and on the ordinary day of election of councillors in England in 2028 otherwise, see [art. 1(6)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/6)
 
@@ -441,6 +475,8 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^c-1bc8fd95ee4647a0dc02acaa437b32a1]: Commencement: Sch. 2 in force at 15.10.2025 for specified purposes and on the ordinary day of election of councillors in England in 2026 otherwise, see [art. 1(4)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/4)
 
-[^c-c3f9f37fa8a9ea23934c4d9a7470255f]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/2024/1180/schedule/3) in force at 15.10.2026 for specified purposes and on the ordinary day of election of councillors in England in 2027 otherwise, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/5)
+[^c-c3f9f37fa8a9ea23934c4d9a7470255f]: Commencement: Sch. 3 in force at 15.10.2026 for specified purposes and on the ordinary day of election of councillors in England in 2027 otherwise, see [art. 1(5)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/5)
+
+[^c-432b01365d129b0611ba1069a3a7d75a]: Textual amendment: Sch. 3 substituted (13.11.2026 for specified purposes) by [The Essex (Electoral Changes) (Amendment) Order 2026 (S.I. 2026/1276)](https://www.legislation.gov.uk/uksi/2026/1276), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2026/1276/article/1/3), [5](https://www.legislation.gov.uk/uksi/2026/1276/article/5)
 
 [^c-7bc42d9313229351f1efadc38119482a]: Commencement: Sch. 4 in force at 15.10.2027 for specified purposes and on the ordinary day of election of councillors in England in 2028 otherwise, see [art. 1(6)](https://www.legislation.gov.uk/uksi/2024/1180/article/1/6)

@@ -3,16 +3,16 @@ title: The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) Regula
 id: uksi/2007/1940
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-07-07'
-text_date: '2007-07-07'
+text_date: '2007-09-01'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/1940
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/1940/pdfs/uksiem_20071940_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1940/pdfs/uksi_20071940_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/1940/data.pdf
-pending_changes: 5
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) Regulations 2007
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2007-07-07. See https://www.legislation.gov.uk/changes/affected/uksi/2007/1940
+> Text as at 2007-09-01.
 >
 > Extent: England, Wales, Scotland.
 
 *Extent: E+W+S*
-
-**Not yet in force.**
 
 2007 No. 1940
 
@@ -63,9 +61,9 @@ The Secretary of State makes the following Regulations in exercise of the powers
 
 (1) This regulation applies to the provision of facilities for equal chance gaming in accordance with section 279 of the Act, and prescribes, for the purposes of subsection (2)(a) of that section, requirements in relation to limiting amounts that may be staked.
 
-(2) Subject to paragraphs (3) and (4), the amount that may be staked by a person on any game of chance[^f00002], except dominoes and cribbage, must not exceed £5.
+(2) Subject to paragraph (3)[^c-cd023139fd6596d39cb63ef17835d66a], the amount that may be staked by a person on any game of chance[^f00002], except dominoes and cribbage, must not exceed £5.
 
-(3) Subject to paragraph (4) the aggregate of the amounts that may be staked on games of poker in any one day must not exceed £100.
+(3) [^c-a6533f8a5764e305085d297a10c35080]... The aggregate of the amounts that may be staked on games of poker in any one day must not exceed £100.
 
 ## 3. Requirements in relation to poker prize[^c-32ee7a13f7da41e17288c362f19cdccb]
 
@@ -97,10 +95,14 @@ A full Regulatory Impact Assessment of the costs and benefits of these Regulatio
 
 [^f00001]: Footnote: [2005 c.19](https://www.legislation.gov.uk/ukpga/2005/19); for the meaning of “prescribed” in section 279(2) of the Act, see section 280(1) of the Act.
 
-[^c-89f6dc96a35667d01c15677b98b7eff2]: Commencement: Reg. 1 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+[^c-89f6dc96a35667d01c15677b98b7eff2]: Commencement: [Reg. 1](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
 
-[^c-ab5111b18907ce50c5ba300403e8d911]: Commencement: Reg. 2 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+[^c-ab5111b18907ce50c5ba300403e8d911]: Commencement: [Reg. 2](https://www.legislation.gov.uk/uksi/2007/1940/regulation/2) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+
+[^c-cd023139fd6596d39cb63ef17835d66a]: Textual amendment: Words in [reg. 2(2)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/2/2) substituted (1.9.2007) by [The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) (Amendment) Regulations 2007 (S.I. 2007/2240)](https://www.legislation.gov.uk/uksi/2007/2240), [regs. 1](https://www.legislation.gov.uk/uksi/2007/2240/regulation/1), [2(2)](https://www.legislation.gov.uk/uksi/2007/2240/regulation/2/2)
 
 [^f00002]: Footnote: For the meaning of “game of chance” see section 6 of the Act.
 
-[^c-32ee7a13f7da41e17288c362f19cdccb]: Commencement: Reg. 3 in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)
+[^c-a6533f8a5764e305085d297a10c35080]: Textual amendment: Words in [reg. 2(3)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/2/3) omitted (1.9.2007) by virtue of [The Gambling Act 2005 (Exempt Gaming in Alcohol-Licensed Premises) (Amendment) Regulations 2007 (S.I. 2007/2240)](https://www.legislation.gov.uk/uksi/2007/2240), [regs. 1](https://www.legislation.gov.uk/uksi/2007/2240/regulation/1), [2(3)](https://www.legislation.gov.uk/uksi/2007/2240/regulation/2/3)
+
+[^c-32ee7a13f7da41e17288c362f19cdccb]: Commencement: [Reg. 3](https://www.legislation.gov.uk/uksi/2007/1940/regulation/3) in force at 1.9.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/1940/regulation/1/1)

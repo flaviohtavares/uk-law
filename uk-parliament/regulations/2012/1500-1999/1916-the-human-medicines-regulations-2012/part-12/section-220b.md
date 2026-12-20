@@ -2,8 +2,8 @@
 title: The Human Medicines Regulations 2012, section 220B
 act: The Human Medicines Regulations 2012
 section: 220B
-status: revised-with-pending-changes
-text_date: '2026-03-31'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2012/1916/section/220B
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Human Medicines Regulations 2012, section 220B
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2026-03-31. See https://www.legislation.gov.uk/changes/affected/uksi/2012/1916
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -47,4 +47,4 @@ summary: ''
 
 ## Annotations
 
-[^c-590f4ed31ea5a22c73805e3c0442c0ab]: Textual amendment: [Reg. 220B](https://www.legislation.gov.uk/uksi/2012/1916/regulation/220B) inserted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/a), [7(4)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/4)
+[^c-590f4ed31ea5a22c73805e3c0442c0ab]: Textual amendment: Reg. 220B inserted (7.1.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/2)[(5)(a)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/5/a), [7(4)](https://www.legislation.gov.uk/uksi/2025/1249/article/7/4)

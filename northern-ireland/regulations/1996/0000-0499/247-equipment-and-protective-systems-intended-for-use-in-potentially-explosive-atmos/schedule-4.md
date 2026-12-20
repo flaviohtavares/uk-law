@@ -2,8 +2,8 @@
 title: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, SCHEDULE 4
 act: Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996
 section: schedule-4
-status: not-yet-in-force
-text_date: '1996-06-24'
+status: repealed
+text_date: '2017-07-10'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/247/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,26 +12,20 @@ summary: ''
 
 # Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 1996, SCHEDULE 4
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 4 — Excluded equipment, protective systems and devices
+## SCHEDULE 4 — Excluded equipment, protective systems and devices[^c-99d6006ec8f9f66c9550da3e8aa3a52f]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 Regulation 4
 
-- Medical devices intended for use in a medical environment.
-- Equipment and protective systems where the explosion hazard results exclusively from the presence of explosive substances or unstable chemical substances.
-- Equipment intended for use in domestic and non-commercial environments where potentially explosive atmospheres may only rarely be created, solely as a result of the accidental leakage of fuel gas.
-- Personal protective equipment covered by Directive No. [89/686/EEC](https://www.legislation.gov.uk/european/directive/1989/0686)[^f00024].
-- Seagoing vessels and mobile offshore units together with equipment on board such vessels or units.
-- Means of transport, ie vehicles and their trailers intended solely for transporting passengers by air or by road, rail or water networks, as well as means of transport in so far as such means are designed for transporting goods by air, by public road or rail networks or by water. Vehicles intended for use in a potentially explosive atmosphere shall not be excluded.
-- The equipment covered by Article 223(1)(b) of the Treaty establishing the European Community.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00024]: Footnote: O.J. No. L399, 30.12.89, p. 18
+[^c-99d6006ec8f9f66c9550da3e8aa3a52f]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/247) revoked (10.7.2017) by [The Equipment and Protective Systems Intended for Use in Potentially Explosive Atmospheres Regulations (Northern Ireland) 2017 (S.R. 2017/90)](https://www.legislation.gov.uk/nisr/2017/90), [reg. 1](https://www.legislation.gov.uk/nisr/2017/90/regulation/1), [Sch. 8](https://www.legislation.gov.uk/nisr/2017/90/schedule/8) (with [reg. 72(3)](https://www.legislation.gov.uk/nisr/2017/90/regulation/72/3)); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

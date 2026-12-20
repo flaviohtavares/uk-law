@@ -16,7 +16,7 @@ Laws in force under the legislation.gov.uk subject heading **ELECTORAL COMMISSIO
 **2023**
 
 - [The Elections Act 2022 (Commencement No. 8) Regulations 2023](../uk-parliament/regulations/2023/0500-0999/552-the-elections-act-2022-commencement-no-8-regulations-2023.md) *(as originally made)*
-- [The Electoral Commission (Limit on Public Awareness Expenditure) Order 2023](../uk-parliament/regulations/2023/0500-0999/807-the-electoral-commission-limit-on-public-awareness-expenditure-order-2023.md) *(as originally made)*
+- [The Electoral Commission (Limit on Public Awareness Expenditure) Order 2023](../uk-parliament/regulations/2023/0500-0999/807-the-electoral-commission-limit-on-public-awareness-expenditure-order-2023.md) *(changes pending)*
 - [The Political Parties, Elections and Referendums Act 2000 (Non-Party Campaigner Code of Practice) (Appointed Day) Order 2023](../uk-parliament/regulations/2023/1000-1499/1301-the-political-parties-elections-and-referendums-act-2000-non-party-campaigner-co.md) *(as originally made)*
 
 **2022**

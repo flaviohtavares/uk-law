@@ -3,7 +3,7 @@ title: Victims and Prisoners Act 2024, section 8
 act: Victims and Prisoners Act 2024
 section: '8'
 status: not-yet-in-force
-text_date: '2026-09-15'
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2024/21/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
