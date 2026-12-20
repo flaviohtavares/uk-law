@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2000-11-30'
-text_date: '2026-10-08'
+text_date: '2026-12-11'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/36
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2000/36/pdfs/ukpgaen_20000036_en.pdf
 - http://www.legislation.gov.uk/ukpga/2000/36/pdfs/ukpga_20000036_en.pdf
 - http://www.legislation.gov.uk/ukpga/2000/36/data.pdf
-pending_changes: 5
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Freedom of Information Act 2000
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-10-08. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
+> **Warning: changes not yet applied to this text (4).** Text as at 2026-12-11. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

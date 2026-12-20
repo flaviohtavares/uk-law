@@ -3,7 +3,7 @@ title: Freedom of Information Act 2000, SCHEDULE 1
 act: Freedom of Information Act 2000
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2026-10-08'
+text_date: '2026-12-11'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/36/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Freedom of Information Act 2000, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-10-08. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
+> **Warning: changes not yet applied to this text (4).** Text as at 2026-12-11. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -1145,6 +1145,7 @@ in respect of information relating to the exercise by any person appointed on hi
 - The Statute Law Committee for Northern Ireland.
 - [^c-6881a0623c6d27115f3279aa6cdcb36e]...
 - The Training and Employment Agency. *(affected by repeal, see note)*[^c19796461]
+- The Truth Recovery Redress Service, in relation to its administrative functions.[^c-944b2c151202eed10855c745ca61f529]
 - Ulster Supported Employment Ltd.
 - The Victims’ Payments Board, in relation to its administrative functions.[^c-85ed342f9c605ee115f2a0ac9e1c6fe4]
 - The Warrenpoint Harbour Authority.[^c18409321]
@@ -2240,6 +2241,8 @@ in respect of information relating to the exercise by any person appointed on hi
 [^c-500b0a6cdbf73fc020f9b0b0044524d8]: Textual amendment: Words in Sch. 1 Pt. 7 repealed (31.3.2017) by [The Welfare Reform (Northern Ireland) Order 2015 (S.I. 2015/2006)](https://www.legislation.gov.uk/nisi/2015/2006), [art. 2(2)](https://www.legislation.gov.uk/nisi/2015/2006/article/2/2), [Sch. 12 Pt. 7](https://www.legislation.gov.uk/nisi/2015/2006/schedule/12/part/7); [S.R. 2016/411](https://www.legislation.gov.uk/nisr/2016/411), [art. 3(3)(c)](https://www.legislation.gov.uk/nisr/2016/411/article/3/3/c)
 
 [^c-f64741c810c21433abb820237eac02d8]: Textual amendment: Words in Sch. 1 Pt. 7 inserted (17.2.2016) by [The Welfare Reform (Northern Ireland) Order 2015 (S.I. 2015/2006 (N.I. 1))](https://www.legislation.gov.uk/nisi/2015/2006), [arts. 2(2)](https://www.legislation.gov.uk/nisi/2015/2006/article/2/2), [136(9)](https://www.legislation.gov.uk/nisi/2015/2006/article/136/9); [S.R. 2016/46](https://www.legislation.gov.uk/nisr/2016/46), [art. 3(5)(f)](https://www.legislation.gov.uk/nisr/2016/46/article/3/5/f)
+
+[^c-944b2c151202eed10855c745ca61f529]: Textual amendment: Words in Sch. 1 Pt. 7 inserted (11.12.2026) by [Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026 (c. 9)](https://www.legislation.gov.uk/nia/2026/9), [s. 47(2)](https://www.legislation.gov.uk/nia/2026/9/section/47/2), [Sch. 1 para. 15](https://www.legislation.gov.uk/nia/2026/9/schedule/1/paragraph/15); [S.R. 2026/220](https://www.legislation.gov.uk/nisr/2026/220), [art. 2](https://www.legislation.gov.uk/nisr/2026/220/article/2)
 
 [^c-85ed342f9c605ee115f2a0ac9e1c6fe4]: Textual amendment: Sch. 1 Pt. 7: entry inserted (24.2.2020) by [The Victims Payments Regulations 2020 (S.I. 2020/103)](https://www.legislation.gov.uk/uksi/2020/103), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2020/103/regulation/1/2), [Sch. 3 para. 4](https://www.legislation.gov.uk/uksi/2020/103/schedule/3/paragraph/4)
 

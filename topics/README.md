@@ -66,7 +66,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Broadcasting](broadcasting.md) | 7 | 202 |
 | [Broads Authority](broads-authority.md) | 1 | 6 |
 | [Budget Responsibility](budget-responsibility.md) | 1 | 5 |
-| [Building and Buildings](building-and-buildings.md) | 5 | 250 |
+| [Building and Buildings](building-and-buildings.md) | 5 | 251 |
 | [Building Regulations](building-regulations.md) | 1 | 14 |
 | [Building Societies](building-societies.md) | 4 | 175 |
 | [Burial](burial.md) | 1 | 14 |
@@ -135,7 +135,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Consular Rights and Privileges](consular-rights-and-privileges.md) | 1 | 11 |
 | [Consultant Lobbying](consultant-lobbying.md) | 1 | 5 |
 | [Consumer Credit](consumer-credit.md) | 2 | 104 |
-| [Consumer Protection](consumer-protection.md) | 11 | 368 |
+| [Consumer Protection](consumer-protection.md) | 11 | 369 |
 | [Contamination of Food](contamination-of-food.md) | 0 | 20 |
 | [Continental Shelf](continental-shelf.md) | 1 | 12 |
 | [Contracting Out](contracting-out.md) | 1 | 50 |
@@ -144,7 +144,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Copyright](copyright.md) | 2 | 137 |
 | [Coroners](coroners.md) | 2 | 104 |
 | [Corporation Tax](corporation-tax.md) | 13 | 524 |
-| [Council Tax](council-tax.md) | 3 | 419 |
+| [Council Tax](council-tax.md) | 3 | 420 |
 | [Countryside](countryside.md) | 4 | 204 |
 | [County Court](county-court.md) | 0 | 91 |
 | [County Courts](county-courts.md) | 7 | 453 |
@@ -155,7 +155,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Cremation](cremation.md) | 2 | 20 |
 | [Criminal Evidence](criminal-evidence.md) | 2 | 14 |
 | [Criminal Justice](criminal-justice.md) | 0 | 8 |
-| [Criminal Law](criminal-law/README.md) | 66 | 1268 |
+| [Criminal Law](criminal-law/README.md) | 66 | 1270 |
 | [Criminal Law, England and Wales Criminal Law](criminal-law-england-and-wales-criminal-law.md) | 1 | 6 |
 | [Criminal Procedure](criminal-procedure.md) | 9 | 122 |
 | [Crofters, Cottars and Small Landholders](crofters-cottars-and-small-landholders.md) | 2 | 28 |
@@ -165,7 +165,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Customs](customs.md) | 4 | 290 |
 | [Customs and Excise](customs-and-excise.md) | 10 | 443 |
 | [Damages](damages.md) | 4 | 37 |
-| [Dangerous Drugs](dangerous-drugs.md) | 2 | 216 |
+| [Dangerous Drugs](dangerous-drugs.md) | 2 | 219 |
 | [Dangerous Wild Animals](dangerous-wild-animals.md) | 1 | 5 |
 | [Data](data.md) | 1 | 5 |
 | [Data Protection](data-protection.md) | 3 | 66 |
@@ -191,7 +191,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Drainage](drainage.md) | 0 | 4 |
 | [Ecclesiastical Law](ecclesiastical-law.md) | 19 | 220 |
 | [Economic Development](economic-development.md) | 0 | 5 |
-| [Education](education/README.md) | 76 | 4614 |
+| [Education](education/README.md) | 76 | 4616 |
 | [Electoral Commission](electoral-commission.md) | 0 | 16 |
 | [Electricity](electricity.md) | 12 | 559 |
 | [Electromagnetic Compatibility](electromagnetic-compatibility.md) | 0 | 22 |
@@ -210,7 +210,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Enterprise](enterprise.md) | 2 | 14 |
 | [Enterprise Zones](enterprise-zones.md) | 0 | 16 |
 | [Environment](environment.md) | 0 | 8 |
-| [Environmental Protection](environmental-protection/README.md) | 31 | 1252 |
+| [Environmental Protection](environmental-protection/README.md) | 31 | 1255 |
 | [Equal Opportunities](equal-opportunities.md) | 0 | 13 |
 | [Equal Opportunities and Human Rights](equal-opportunities-and-human-rights.md) | 1 | 7 |
 | [Equality](equality.md) | 3 | 82 |
@@ -239,7 +239,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Finance](finance.md) | 0 | 15 |
 | [Financial Assistance](financial-assistance.md) | 0 | 37 |
 | [Financial Services](financial-services.md) | 4 | 242 |
-| [Financial Services and Markets](financial-services-and-markets.md) | 7 | 463 |
+| [Financial Services and Markets](financial-services-and-markets.md) | 7 | 464 |
 | [Fire and Rescue Services](fire-and-rescue-services.md) | 3 | 145 |
 | [Fire Precautions](fire-precautions.md) | 1 | 20 |
 | [Fire Safety](fire-safety.md) | 1 | 8 |
@@ -248,9 +248,10 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Fish Farming](fish-farming.md) | 1 | 23 |
 | [Fisheries](fisheries.md) | 1 | 127 |
 | [Flood Risk Management](flood-risk-management.md) | 3 | 45 |
-| [Food](food/README.md) | 13 | 1251 |
+| [Food](food/README.md) | 13 | 1249 |
 | [Food Safety](food-safety.md) | 0 | 11 |
 | [Foreign Compensation](foreign-compensation.md) | 1 | 35 |
+| [Forensic Medical Services](forensic-medical-services.md) | 1 | 4 |
 | [Forestry](forestry.md) | 2 | 49 |
 | [Freedom of Information](freedom-of-information.md) | 3 | 71 |
 | [Friendly Societies](friendly-societies.md) | 4 | 77 |
@@ -285,7 +286,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Horse Racing and Betting](horse-racing-and-betting.md) | 0 | 1 |
 | [Horticulture](horticulture.md) | 1 | 40 |
 | [Houses in Multiple Occupation](houses-in-multiple-occupation.md) | 0 | 9 |
-| [Housing](housing/README.md) | 44 | 1519 |
+| [Housing](housing/README.md) | 44 | 1520 |
 | [Housing, England and Wales Housing](housing-england-and-wales-housing.md) | 1 | 7 |
 | [Hovercraft](hovercraft.md) | 1 | 27 |
 | [Human Fertilisation and Embryology](human-fertilisation-and-embryology.md) | 2 | 39 |
@@ -304,7 +305,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Industrial Relations](industrial-relations.md) | 1 | 17 |
 | [Industrial Training](industrial-training.md) | 5 | 98 |
 | [Industrial Tribunals](industrial-tribunals.md) | 2 | 26 |
-| [Infrastructure Planning](infrastructure-planning.md) | 2 | 446 |
+| [Infrastructure Planning](infrastructure-planning.md) | 2 | 447 |
 | [Inheritance Tax](inheritance-tax.md) | 2 | 162 |
 | [Injuries in War Compensation](injuries-in-war-compensation.md) | 0 | 15 |
 | [Inquiries](inquiries.md) | 1 | 4 |
@@ -317,7 +318,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Intelligence Services](intelligence-services.md) | 1 | 4 |
 | [International Criminal Court](international-criminal-court.md) | 2 | 16 |
 | [International Development](international-development.md) | 1 | 79 |
-| [International Immunities and Privileges](international-immunities-and-privileges.md) | 5 | 134 |
+| [International Immunities and Privileges](international-immunities-and-privileges.md) | 5 | 136 |
 | [International Monetary Fund](international-monetary-fund.md) | 1 | 7 |
 | [Investigatory Powers](investigatory-powers.md) | 5 | 123 |
 | [Iron and Steel](iron-and-steel.md) | 1 | 21 |
@@ -329,7 +330,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Judicial Appointments and Removals](judicial-appointments-and-removals.md) | 0 | 7 |
 | [Judicial Committee](judicial-committee.md) | 4 | 40 |
 | [Juries](juries.md) | 2 | 17 |
-| [Justice](justice.md) | 3 | 106 |
+| [Justice](justice.md) | 3 | 107 |
 | [Justice of the Peace Court](justice-of-the-peace-court.md) | 0 | 48 |
 | [Justice of the Peace Courts](justice-of-the-peace-courts.md) | 1 | 14 |
 | [Justices of the Peace](justices-of-the-peace.md) | 1 | 113 |
@@ -341,7 +342,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Land Registration](land-registration.md) | 6 | 154 |
 | [Land Transaction Tax](land-transaction-tax.md) | 1 | 23 |
 | [Landfill Tax](landfill-tax.md) | 3 | 84 |
-| [Landlord and Tenant](landlord-and-tenant.md) | 21 | 418 |
+| [Landlord and Tenant](landlord-and-tenant.md) | 21 | 419 |
 | [Landmines](landmines.md) | 1 | 5 |
 | [Lands Tribunal](lands-tribunal.md) | 1 | 46 |
 | [Legal Aid and Advice](legal-aid-and-advice.md) | 4 | 804 |
@@ -358,7 +359,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Licensing (Marine)](licensing-marine.md) | 1 | 55 |
 | [Limited Liability Partnerships](limited-liability-partnerships.md) | 2 | 44 |
 | [Local Authorities](local-authorities.md) | 1 | 18 |
-| [Local Government](local-government/README.md) | 47 | 3614 |
+| [Local Government](local-government/README.md) | 47 | 3615 |
 | [Local Government, England and Wales London Government](local-government-england-and-wales-london-government.md) | 0 | 9 |
 | [Local Loans](local-loans.md) | 3 | 12 |
 | [London Government](london-government.md) | 6 | 259 |
@@ -377,7 +378,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Mediation](mediation.md) | 0 | 4 |
 | [Medical Devices](medical-devices.md) | 1 | 11 |
 | [Medical Profession](medical-profession.md) | 3 | 84 |
-| [Medicines](medicines.md) | 3 | 450 |
+| [Medicines](medicines.md) | 3 | 451 |
 | [Mental Capacity](mental-capacity.md) | 1 | 69 |
 | [Mental Health](mental-health.md) | 9 | 213 |
 | [Mental Health Services](mental-health-services.md) | 1 | 3 |
@@ -521,7 +522,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [River, England and Wales River](river-england-and-wales-river.md) | 0 | 6 |
 | [Road and Railway Transport](road-and-railway-transport.md) | 0 | 30 |
 | [Road Traffic](road-traffic/README.md) | 29 | 2564 |
-| [Road Traffic and Vehicles](road-traffic-and-vehicles.md) | 7 | 470 |
+| [Road Traffic and Vehicles](road-traffic-and-vehicles.md) | 7 | 469 |
 | [Roads](roads.md) | 3 | 63 |
 | [Roads and Bridges](roads-and-bridges.md) | 2 | 85 |
 | [Safeguarding Vulnerable Groups](safeguarding-vulnerable-groups.md) | 1 | 24 |
@@ -555,9 +556,9 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Sheriff Court](sheriff-court.md) | 22 | 574 |
 | [Shops and Offices](shops-and-offices.md) | 1 | 9 |
 | [Smallholdings and Allotments](smallholdings-and-allotments.md) | 0 | 6 |
-| [Social Care](social-care.md) | 18 | 628 |
+| [Social Care](social-care.md) | 18 | 629 |
 | [Social Partnership](social-partnership.md) | 1 | 5 |
-| [Social Security](social-security/README.md) | 70 | 3776 |
+| [Social Security](social-security/README.md) | 70 | 3774 |
 | [Social Services](social-services.md) | 1 | 48 |
 | [Social Work](social-work.md) | 1 | 33 |
 | [Soft Drinks Industry Levy](soft-drinks-industry-levy.md) | 1 | 6 |
@@ -613,7 +614,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Trusts](trusts.md) | 0 | 7 |
 | [United Nations](united-nations.md) | 1 | 210 |
 | [Universities and Colleges](universities-and-colleges.md) | 0 | 7 |
-| [Urban Development](urban-development.md) | 1 | 134 |
+| [Urban Development](urban-development.md) | 1 | 135 |
 | [Value Added Tax](value-added-tax.md) | 3 | 670 |
 | [Veterinary Surgeons](veterinary-surgeons.md) | 1 | 73 |
 | [Video Recordings](video-recordings.md) | 2 | 20 |
@@ -640,6 +641,6 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Young Offender Institutions](young-offender-institutions.md) | 1 | 38 |
 | [Young Offenders Institutions](young-offenders-institutions.md) | 1 | 14 |
 
-[574 headings used on fewer than 5 laws](other.md).
+[573 headings used on fewer than 5 laws](other.md).
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

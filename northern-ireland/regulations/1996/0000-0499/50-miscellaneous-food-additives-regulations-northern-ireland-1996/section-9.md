@@ -2,8 +2,8 @@
 title: Miscellaneous Food Additives Regulations (Northern Ireland) 1996, section 9
 act: Miscellaneous Food Additives Regulations (Northern Ireland) 1996
 section: '9'
-status: not-yet-in-force
-text_date: '1996-02-28'
+status: repealed
+text_date: '2010-01-20'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/50/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,22 +12,18 @@ summary: ''
 
 # Miscellaneous Food Additives Regulations (Northern Ireland) 1996, section 9
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 9. Application of various provisions of the Order
+## 9. Application of various provisions of the Order[^c-43e592013d6b94963e82cdcb516d55a9]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-The following provisions of the Order shall apply for the purposes of these Regulations as they apply for the purposes of Articles 7, 13 and 14 of the Order and any reference in them to the Order shall be construed as a reference to these Regulations:
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) Articles 2(4) and 3 (extended meaning of “sale” etc.);
-- (b) Article 4 (presumptions that food intended for human consumption);
-- (c) Article 19 (offences due to fault of another person);
-- (d) Article 20 (defence of due diligence);
-- (e) Article 21 (defence of publication in the course of business);
-- (f) Article 30(8) (which relates to documentary evidence);
-- (g) Article 34 (obstruction, etc., of officers).
+## Annotations
+
+[^c-43e592013d6b94963e82cdcb516d55a9]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/50) revoked (20.1.2010) by [The Food Additives Regulations (Northern Ireland) 2009 (S.R. 2009/416)](https://www.legislation.gov.uk/nisr/2009/416), [regs. 1](https://www.legislation.gov.uk/nisr/2009/416/regulation/1), [20](https://www.legislation.gov.uk/nisr/2009/416/regulation/20), [Sch. 2](https://www.legislation.gov.uk/nisr/2009/416/schedule/2); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

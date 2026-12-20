@@ -5,14 +5,14 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2011-01-06'
-text_date: '2026-03-30'
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2011/1
 pdf_urls:
 - http://www.legislation.gov.uk/asp/2011/1/pdfs/aspen_20110001_en.pdf
 - http://www.legislation.gov.uk/asp/2011/1/pdfs/asp_20110001_en.pdf
 - http://www.legislation.gov.uk/asp/2011/1/data.pdf
-pending_changes: 266
+pending_changes: 261
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Children's Hearings (Scotland) Act 2011
 
-> **Warning: changes not yet applied to this text (266).** Text as at 2026-03-30. See https://www.legislation.gov.uk/changes/affected/asp/2011/1
+> **Warning: changes not yet applied to this text (261).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/asp/2011/1
 >
 > Extent: Scotland.
 
@@ -185,6 +185,11 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 - [Section 55 — Application to justice of the peace](part-5/section-55.md)
 - [Section 56 — Constable's power to remove child to place of safety](part-5/section-56.md)
 - [Section 57 — Sections 55 and 56: regulations](part-5/section-57.md)
+
+#### Emergency placement of child in secure accommodation[^c-c9bf752adb320ccaf21ef1dd2cddea75]
+
+- [Section 57A — Emergency placement of child in secure accommodation: pre-conditions](part-5/section-57a.md)
+- [Section 57B — Emergency placement of child in secure accommodation: regulations](part-5/section-57b.md)
 
 #### Implementation of orders: welfare of child
 
@@ -589,3 +594,5 @@ The Bill for this Act of the Scottish Parliament was passed by the Parliament on
 [^c-eb5c48723e479fe61c0ff5b452d647c8]: Modification: [Act](https://www.legislation.gov.uk/asp/2011/1) applied (with modifications) (9.2.2026) by [The Cross-border Placement of Children (Requirements, Effect and Enforcement) (Scotland) Regulations 2026 (S.S.I. 2026/31)](https://www.legislation.gov.uk/ssi/2026/31), [regs. 1](https://www.legislation.gov.uk/ssi/2026/31/regulation/1), [47](https://www.legislation.gov.uk/ssi/2026/31/regulation/47)
 
 [^c-d86d252a790a00c5e84bade64fa36a02]: Modification: Pt. 2 applied by S.S.I. 2003/179, reg. 3A (as inserted (24.6.2013) by [The Children's Legal Assistance (Scotland) Regulations 2013 (S.S.I. 2013/200)](https://www.legislation.gov.uk/ssi/2013/200), [regs. 1](https://www.legislation.gov.uk/ssi/2013/200/regulation/1), [3(3)](https://www.legislation.gov.uk/ssi/2013/200/regulation/3/3))
+
+[^c-c9bf752adb320ccaf21ef1dd2cddea75]: Textual amendment: Ss. 57A, 57B and cross-heading inserted (1.12.2026 for specified purposes) by [Children (Care and Justice) (Scotland) Act 2024 (asp 5)](https://www.legislation.gov.uk/asp/2024/5), [ss. 3(7)](https://www.legislation.gov.uk/asp/2024/5/section/3/7), [38(3)](https://www.legislation.gov.uk/asp/2024/5/section/38/3); [S.S.I. 2026/335](https://www.legislation.gov.uk/ssi/2026/335), [reg. 2(c)](https://www.legislation.gov.uk/ssi/2026/335/regulation/2/c)

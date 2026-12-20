@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, SCHEDULE 11
 act: Local Audit and Accountability Act 2014
 section: schedule-11
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/schedule/11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, SCHEDULE 11
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -31,13 +31,19 @@ Section 36
 
 (2) This Schedule also applies to information relating to a particular body or person that is obtained by an authority within sub-paragraph (3) in connection with the exercise of the authority's functions under or by virtue of this Act.
 
+(3)[^c-8d5a814d4ff5b858f652a3d3f09c5817] Those authorities are— *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+
+- (a) a recognised supervisory body, *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+- (b) a recognised qualifying body, *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+- (c) a body performing functions for the purposes of arrangements within paragraph 23(1) (independent monitoring of certain audits) or 24(1) (independent investigation of public interest cases) of Schedule 10 to the Companies Act 2006 as it has effect by virtue of Schedule 5, *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+- (d) the Secretary of State, and *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+- (e) a body designated by the Secretary of State under section 1252 of the Companies Act 2006 (delegation of the Secretary of State's functions) as it has effect by virtue of Schedule 5. *(affected by repeal, see note)*[^c-8d5a814d4ff5b858f652a3d3f09c5817]
+
 (3) Those authorities are—
 
-- (a) a recognised supervisory body,
-- (b) a recognised qualifying body,
-- (c) a body performing functions for the purposes of arrangements within paragraph 23(1) (independent monitoring of certain audits) or 24(1) (independent investigation of public interest cases) of Schedule 10 to the Companies Act 2006 as it has effect by virtue of Schedule 5,
-- (d) the Secretary of State, and
-- (e) a body designated by the Secretary of State under section 1252 of the Companies Act 2006 (delegation of the Secretary of State's functions) as it has effect by virtue of Schedule 5.
+- (a) the Local Audit Office,
+- (b) an external registration body, or
+- (c) any person given functions by rules or arrangements made for the purposes of Schedule 1C.
 
 ### General bar on disclosure and exceptions
 
@@ -110,6 +116,8 @@ Section 36
 [^M_I_b6586bd7-dba1-4252-df18-2e9616c1d84c]: Commencement: Sch. 11 in force at 4.4.2014 for specified purposes by [S.I. 2014/900](https://www.legislation.gov.uk/uksi/2014/900), art. 2(e)
 
 [^c-5a823493e1adecd4cce374d93986be8b]: Commencement: Sch. 11 para. 1 in force at 1.4.2015 in so far as not already in force by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(v)](https://www.legislation.gov.uk/uksi/2015/841/article/3/v) (with [Sch. para. 6](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/6)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
+
+[^c-8d5a814d4ff5b858f652a3d3f09c5817]: Textual amendment: Sch. 11 para. 1(3) substituted (27.11.2026 except in relation to para. 1(3)(d)) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 31](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/31); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-4e27f5e8483e395ca702eb13be8db89b]: Commencement: Sch. 11 para. 2 in force at 1.4.2015 in so far as not already in force by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(v)](https://www.legislation.gov.uk/uksi/2015/841/article/3/v) (with [Sch. para. 6](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/6)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
 

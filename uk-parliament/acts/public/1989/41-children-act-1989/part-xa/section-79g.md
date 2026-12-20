@@ -3,7 +3,7 @@ title: Children Act 1989, section 79G
 act: Children Act 1989
 section: 79G
 status: repealed
-text_date: '2026-09-01'
+text_date: '2026-12-16'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/79G
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

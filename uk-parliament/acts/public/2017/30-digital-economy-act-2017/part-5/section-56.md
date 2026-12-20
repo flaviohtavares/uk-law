@@ -3,7 +3,7 @@ title: Digital Economy Act 2017, section 56
 act: Digital Economy Act 2017
 section: '56'
 status: revised
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2017/30/section/56
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Digital Economy Act 2017, section 56
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W+S+N.I.*
 
-(1)[^c-6430dd1929a8d417d760aad701086234] A specified person may disclose information held by the person in connection with any of the person's functions to another specified person for the purposes of the taking of action in connection with fraud against a public authority.
+(1)[^c-6430dd1929a8d417d760aad701086234][^c-74d86660c74368f58bba1a9587979350] A specified person may disclose information held by the person in connection with any of the person's functions to another specified person for the purposes of the taking of action in connection with fraud against a public authority.
 
 (2)[^c-6dc1f29bd8f4ad91376170019d89853d] In this section and in Schedule 8 “**fraud against a public authority**” means a fraud offence which involves—
 
@@ -93,6 +93,8 @@ summary: ''
 [^c-a7b1ce65ddd76f32d0ca4102c07e6858]: Commencement: [S. 56](https://www.legislation.gov.uk/ukpga/2017/30/section/56) in force at 12.2.2026 for N.I. by [S.I. 2026/126](https://www.legislation.gov.uk/uksi/2026/126), [reg. 2(o)](https://www.legislation.gov.uk/uksi/2026/126/regulation/2/o)
 
 [^c-6430dd1929a8d417d760aad701086234]: Modification: S. 56(1): functions transferred (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [7(3)](https://www.legislation.gov.uk/uksi/2023/424/article/7/3), [9(3)](https://www.legislation.gov.uk/uksi/2023/424/article/9/3/a), [11(2)](https://www.legislation.gov.uk/uksi/2023/424/article/11/2/c), [13(4)](https://www.legislation.gov.uk/uksi/2023/424/article/13/4) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-74d86660c74368f58bba1a9587979350]: Modification: [S. 56(1)](https://www.legislation.gov.uk/ukpga/2017/30/section/56/1): transfer of functions (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [4(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/4/2), [6(5)(a)](https://www.legislation.gov.uk/uksi/2026/1147/article/6/5/a), [8](https://www.legislation.gov.uk/uksi/2026/1147/article/8)(with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-6dc1f29bd8f4ad91376170019d89853d]: Modification: S. 56(2): functions transferred in part (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [11(2)](https://www.legislation.gov.uk/uksi/2023/424/article/11/2) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 

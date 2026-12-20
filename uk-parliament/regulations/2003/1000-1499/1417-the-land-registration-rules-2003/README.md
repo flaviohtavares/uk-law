@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2003-05-19'
-text_date: '2024-03-07'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2003/1417
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Land Registration Rules 2003
 
-> **Warning: changes not yet applied to this text (14).** Text as at 2024-03-07. See https://www.legislation.gov.uk/changes/affected/uksi/2003/1417
+> **Warning: changes not yet applied to this text (14).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/uksi/2003/1417
 >
 > Extent: England, Wales.
 

@@ -3,7 +3,7 @@ title: Freedom of Information Act 2000, section 68
 act: Freedom of Information Act 2000
 section: '68'
 status: revised-with-pending-changes
-text_date: '2026-10-08'
+text_date: '2026-12-11'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/36/section/68
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Freedom of Information Act 2000, section 68
 
-> **Warning: changes not yet applied to this text (5).** Text as at 2026-10-08. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
+> **Warning: changes not yet applied to this text (4).** Text as at 2026-12-11. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

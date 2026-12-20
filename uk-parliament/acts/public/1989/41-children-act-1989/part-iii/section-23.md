@@ -3,7 +3,7 @@ title: Children Act 1989, section 23
 act: Children Act 1989
 section: '23'
 status: revised-with-pending-changes
-text_date: '2026-09-01'
+text_date: '2026-12-16'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/23
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Children Act 1989, section 23
 
-> **Warning: changes not yet applied to this text (96).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1989/41
+> **Warning: changes not yet applied to this text (81).** Text as at 2026-12-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1989/41
 >
 > Extent: England, Wales.
 

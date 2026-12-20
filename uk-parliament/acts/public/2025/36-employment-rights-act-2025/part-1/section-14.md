@@ -3,7 +3,7 @@ title: Employment Rights Act 2025, section 14
 act: Employment Rights Act 2025
 section: '14'
 status: not-yet-in-force
-text_date: '2026-10-30'
+text_date: '2026-12-09'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/2025/36/section/14
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

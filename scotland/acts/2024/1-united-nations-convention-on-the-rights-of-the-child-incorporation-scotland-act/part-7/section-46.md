@@ -3,7 +3,7 @@ title: United Nations Convention on the Rights of the Child (Incorporation) (Sco
 act: United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024
 section: '46'
 status: revised-with-pending-changes
-text_date: '2024-07-16'
+text_date: '2026-12-03'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2024/1/section/46
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024, section 46
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2024-07-16. See https://www.legislation.gov.uk/changes/affected/asp/2024/1
+> **Warning: changes not yet applied to this text (9).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/asp/2024/1
 >
 > Extent: Scotland.
 

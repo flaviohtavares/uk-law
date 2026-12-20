@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1989-11-16'
-text_date: '2026-09-01'
+text_date: '2026-12-16'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1989/41
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/1989/41/pdfs/ukpga_19890041_en.pdf
 - http://www.legislation.gov.uk/ukpga/1989/41/data.pdf
-pending_changes: 96
+pending_changes: 81
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Children Act 1989
 
-> **Warning: changes not yet applied to this text (96).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1989/41
+> **Warning: changes not yet applied to this text (81).** Text as at 2026-12-16. See https://www.legislation.gov.uk/changes/affected/ukpga/1989/41
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -234,6 +234,8 @@ Be it enacted by the Queen’s most Excellent Majesty, by and with the advice an
 - [Section 32 — Period within which application for order under this Part must be disposed of.](part-iv/section-32.md)
 
 #### Care orders
+
+*Extent: E+W*
 
 - [Section 33 — Effect of care order.](part-iv/section-33.md)
 - [Section 34 — Parental contact etc. with children in care.](part-iv/section-34.md)

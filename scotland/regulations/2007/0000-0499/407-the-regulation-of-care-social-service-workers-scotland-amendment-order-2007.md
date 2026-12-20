@@ -3,15 +3,15 @@ title: The Regulation of Care (Social Service Workers) (Scotland) Amendment Orde
 id: ssi/2007/407
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-04'
-text_date: null
-extent: null
+text_date: '2007-10-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/407
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/407/pdfs/ssien_20070407_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/407/pdfs/ssi_20070407_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/407/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/407/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Regulation of Care (Social Service Workers) (Scotland) Amendment Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-10-01. See https://www.legislation.gov.uk/changes/affected/ssi/2007/407
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 407
 
@@ -44,15 +48,15 @@ The Scottish Ministers make the following Order in exercise of the powers confer
 
 They have consulted with the Scottish Social Services Council[^f00002] and such other persons or groups of persons as they consider appropriate in accordance with section 44(4) of that Act.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-b09e5267aa68520c71c9465af59772dd]
 
 This Order may be cited as the Regulation of Care (Social Service Workers) (Scotland) Amendment Order 2007 and comes into force on 1st October 2007.
 
-## 2. Amendments to the Regulation of Care (Social Service Workers) (Scotland) Order 2005
+## 2. Amendments to the Regulation of Care (Social Service Workers) (Scotland) Order 2005[^c-653df771761e31cd1290b8131cd587d7]
 
 The Regulation of Care (Social Service Workers) (Scotland) Order 2005[^f00003] is amended in accordance with articles 3 and 4.
 
-## 3. Amendment of article 1
+## 3. Amendment of article 1[^c-371a1fdceaf8920482f4f2283fcbade6]
 
 In article 1(2) (interpretation)–
 
@@ -68,7 +72,7 @@ In article 1(2) (interpretation)–
 
   .
 
-## 4. Amendment of article 2
+## 4. Amendment of article 2[^c-a4d3ecab8582efb4d44c4fa6691e93a9]
 
 In article 2 (description of a social service worker)–
 
@@ -117,4 +121,12 @@ No Regulatory Impact Assessment has been prepared in respect of this Order.
 
 [^f00002]: Footnote: Constituted by section 43 of the Act.
 
+[^c-b09e5267aa68520c71c9465af59772dd]: Commencement: Art. 1 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/407/article/1)
+
+[^c-653df771761e31cd1290b8131cd587d7]: Commencement: Art. 2 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/407/article/1)
+
 [^f00003]: Footnote: [S.S.I. 2005/318](https://www.legislation.gov.uk/ssi/2005/318) as amended by [S.S.I. 2005/611](https://www.legislation.gov.uk/ssi/2005/611) and [2006/453](https://www.legislation.gov.uk/ssi/2006/453).
+
+[^c-371a1fdceaf8920482f4f2283fcbade6]: Commencement: Art. 3 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/407/article/1)
+
+[^c-a4d3ecab8582efb4d44c4fa6691e93a9]: Commencement: Art. 4 in force at 1.10.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/407/article/1)

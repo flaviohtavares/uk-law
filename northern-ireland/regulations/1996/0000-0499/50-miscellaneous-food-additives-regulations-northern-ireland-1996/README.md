@@ -3,34 +3,34 @@ title: Miscellaneous Food Additives Regulations (Northern Ireland) 1996
 id: nisr/1996/50
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: repealed
 made_date: '1996-02-28'
-text_date: '1996-02-28'
+text_date: '2010-01-20'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/50
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1996/50/data.pdf
-pending_changes: 23
-repealed_on: null
+pending_changes: 0
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # Miscellaneous Food Additives Regulations (Northern Ireland) 1996
 
-> **Warning: changes not yet applied to this text (23).** Text as at 1996-02-28. See https://www.legislation.gov.uk/changes/affected/nisr/1996/50
+> This law has been repealed or revoked.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
 1996 No. 50
 
 FOOD
 
-Miscellaneous Food Additives Regulations (Northern Ireland) 1996
+Miscellaneous Food Additives Regulations (Northern Ireland) 1996 (revoked)[^c-43e592013d6b94963e82cdcb516d55a9]
 
 Made
 
@@ -40,7 +40,7 @@ Coming into operation
 
 22nd April 1996
 
-The Department of Health and Social Services and the Department of Agriculture being the Departments concerned[^f00001] in exercise of the powers conferred on them by Articles 15(1)(*a*), 16(1), 17(1), 25(1) and (3), 26(3) and 47(2) of, and paragraph 1 of Schedule 1 to, the Food Safety (Northern Ireland) Order 1991[^f00002] and of all other powers enabling them in that behalf and after consultation in accordance with Article 47(3) of that Order with such organisations as appear to them to be representative of interests likely to be substantially affected by these Regulations, hereby make the following Regulations:
+[^c-43e592013d6b94963e82cdcb516d55a9]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Contents
 
@@ -68,56 +68,16 @@ The Department of Health and Social Services and the Department of Agriculture b
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-Sealed with the Official Seal of the Department of Health and Social Services on 28th February 1996.
-
-D. A. Baker
-
-Assistant Secretary
-
-Sealed with the Official Seal of the Department of Agriculture on 28th February 1996.
-
-P. T. Toal
-
-Assistant Secretary
+[^c-43e592013d6b94963e82cdcb516d55a9]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**May not be in force at this date. Check the source.**
 
-(This note is not part of the Regulations.)
-
-These Regulations implement European Parliament and Council Directive 95/2/EC (O.J. No. L61, 18.3.95, p. 1) on food additives other than colours and sweeteners (which has to be read with Council Directive 89/107/EEC (O.J. No. L40, 11.2.89, p. 27) on the approximation of the laws of the Member States concerning food additives authorised for use in foodstuffs intended for human consumption.
-
-The principal provisions of the Regulations—
-
-(1) prohibit the use in or on any food of any miscellaneous additive (as defined in regulation 2(1)) other than a permitted miscellaneous additive (also defined in regulation 2(1)) (regulation 3(1));
-
-(2) prohibit the use in or on any food of any permitted miscellaneous additive otherwise than in accordance with the Regulations (regulation 3(2) to (5) and (7));
-
-(3) restrict the use of miscellaneous additives primarily as a carrier or carrier solvent (regulation 3(6)) and the presence of such additives in certain food (regulation 3(8));
-
-(4) prohibit the sale for use in or on food, or the sale direct to the consumer, of any miscellaneous additive other than a permitted miscellaneous additive (regulation 5(1) and (3));
-
-(5) restrict the sale of miscellaneous additives for use primarily as a carrier or carrier solvent (regulation 5(2)) and the sale of food additives in combination with miscellaneous additives which have been so used (regulation 5(5));
-
-(6) prohibit the sale of any food containing any added miscellaneous additive other than a permitted miscellaneous additive used or present in accordance with regulation 3 (regulation 5(4)).
-
-Pending adoption of specific purity criteria for all permitted miscellaneous additives in accordance with Article 3(3)(*a*) of Directive 89/107/EEC, the purity criteria specified or referred to in Schedule 5 apply (definition of “purity criteria” in regulation 2(1)).
-
-The Regulations also—
-
-- (a) make provision in relation to compound foods (regulation 4);
-- (b) make provision in relation to the condemnation of food (regulation 6);
-- (c) create offences, prescribe a penalty and provide for enforcement of the Regulations (regulation 7);
-- (d) provide a defence in relation to exports, in implementation of Articles 2 and 3 of Council Directive [89/397/EEC](https://www.legislation.gov.uk/european/directive/1989/0397) (O.J. No. L186, 30.6.89, p. 23) on the official control of foodstuffs, as read with the ninth recital to that Directive (regulation 8);
-- (e) incorporate specified provisions of the Food Safety (Northern Ireland) Order 1991 (regulation 9);
-- (f) revoke the Regulations and order specified in Schedule 9 to the extent specified in that Schedule, and make consequential amendments (regulation 10);
-- (g) contain a transitional provision and exemptions (regulation 11).
+[^c-43e592013d6b94963e82cdcb516d55a9]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: *See* [S.I. 1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762) Article 2(2) for the definitions of “the Department concerned” and “regulations” and with respect to the powers conferred on each Department jointly and severally by virtue of those definitions
-
-[^f00002]: Footnote: [S.I. 1991/762 (N.I. 7)](https://www.legislation.gov.uk/nisi/1991/762)
+[^c-43e592013d6b94963e82cdcb516d55a9]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/50) revoked (20.1.2010) by [The Food Additives Regulations (Northern Ireland) 2009 (S.R. 2009/416)](https://www.legislation.gov.uk/nisr/2009/416), [regs. 1](https://www.legislation.gov.uk/nisr/2009/416/regulation/1), [20](https://www.legislation.gov.uk/nisr/2009/416/regulation/20), [Sch. 2](https://www.legislation.gov.uk/nisr/2009/416/schedule/2); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

@@ -3,7 +3,7 @@ title: Employment Rights Act 2025, section 142
 act: Employment Rights Act 2025
 section: '142'
 status: revised-with-pending-changes
-text_date: '2026-10-30'
+text_date: '2026-12-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2025/36/section/142
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Employment Rights Act 2025, section 142
 
-> **Warning: changes not yet applied to this text (7).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/36
+> **Warning: changes not yet applied to this text (16).** Text as at 2026-12-09. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

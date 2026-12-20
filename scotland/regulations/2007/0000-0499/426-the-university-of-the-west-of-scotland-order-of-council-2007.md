@@ -3,16 +3,16 @@ title: The University of the West of Scotland Order of Council 2007
 id: ssi/2007/426
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-13'
-text_date: null
-extent: null
+text_date: '2007-09-13'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/426
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/426/pdfs/ssien_20070426_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/426/pdfs/ssi_20070426_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/426/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/426/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The University of the West of Scotland Order of Council 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-09-13. See https://www.legislation.gov.uk/changes/affected/ssi/2007/426
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 426
 
@@ -46,11 +52,11 @@ By the Lords of Her Majesty’s Most Honourable Privy Council
 
 Their Lordships, in exercise of the powers conferred on Them by sections 45 and 60 of the Further and Higher Education (Scotland) Act 1992[^f00001] and all other powers enabling Them to do so, are pleased to order as follows.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-7afdb12b1fad0bdc955b508c49996c1c]
 
 This Order may be cited as the University of the West of Scotland Order of Council 2007 and comes into force on 30th November 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-bd606287dc252d51d0953c419a498c3a]
 
 In this Order–
 
@@ -60,14 +66,14 @@ In this Order–
 - “Court of the University of Paisley” means the governing body of the University of Paisley constituted and incorporated by the 1954 Scheme; and
 - “University of Paisley” means the University constituted by the 1954 Scheme and being an institution designated under section 44 of the Act.
 
-## 3. Name
+## 3. Name[^c-418a9e1c7585d6431793022c769b40f8]
 
 The following name changes have effect–
 
 - (a) the University of Paisley is renamed the “University of the West of Scotland[^f00007]”; and
 - (b) the Court of the University of Paisley is renamed the “Court of the University of the West of Scotland”.
 
-## 4. Amendment of the 1993 Order
+## 4. Amendment of the 1993 Order[^c-eeedf6bbc033da7b721692614f6507f9]
 
 (1) In article 2 of the 1993 Order, for “University of Paisley”, substitute “University of the West of Scotland”.
 
@@ -95,11 +101,11 @@ The following name changes have effect–
 - (a) for “ , shall be known as” substitute “and”; and
 - (b) after “Court of the University of Paisley”, insert “shall be known as the “Court of the University of the West of Scotland””.
 
-## 5. Amendment of the 1954 Scheme
+## 5. Amendment of the 1954 Scheme[^c-f8199d7eb0c9058151e1574acceab440]
 
 In Schedule 3 to the 1993 Order (variations and revocations of provisions of Paisley College of Technology Scheme 1954), in paragraphs 1 (the first two times it appears), 2 and 4, for “University of Paisley”, including where it appears in the phrase “Court of the University of Paisley”, substitute “University of the West of Scotland”.
 
-## 6. Saving
+## 6. Saving[^c-9e09567b3d468ff30b658dbe9f2e4cd9]
 
 For the avoidance of doubt, nothing in this Order shall be taken to affect the continuance of the governing body as a body corporate in accordance with the 1954 Scheme.
 
@@ -117,6 +123,10 @@ Article 3 confirms the new names of the University and its governing body. Artic
 
 [^f00001]: Footnote: [1992 c. 37](https://www.legislation.gov.uk/ukpga/1992/37); to which there are amendments not relevant to this Order.
 
+[^c-7afdb12b1fad0bdc955b508c49996c1c]: Commencement: Art. 1 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)
+
+[^c-bd606287dc252d51d0953c419a498c3a]: Commencement: Art. 2 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)
+
 [^f00002]: Footnote: The 1954 Scheme was framed and confirmed by the Secretary of State and approved by Order of Council on 19th October 1954 under section 123 of the Education (Scotland) Act [1946 (c. 72)](https://www.legislation.gov.uk/ukpga/1946/72).
 
 [^f00003]: Footnote: S.I. [1973/1811](https://www.legislation.gov.uk/uksi/1973/1811).
@@ -127,4 +137,12 @@ Article 3 confirms the new names of the University and its governing body. Artic
 
 [^f00006]: Footnote: S.I. [1993/558](https://www.legislation.gov.uk/uksi/1993/558).
 
+[^c-418a9e1c7585d6431793022c769b40f8]: Commencement: Art. 3 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)
+
 [^f00007]: Footnote: The name of the institution was changed in accordance with section 49 of the Act by resolution of the governing body on 17th October 2006 and consent of the Privy Council on 18th July 2007 with effect for any and all purposes from the commencement of this Order.
+
+[^c-eeedf6bbc033da7b721692614f6507f9]: Commencement: Art. 4 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)
+
+[^c-f8199d7eb0c9058151e1574acceab440]: Commencement: Art. 5 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)
+
+[^c-9e09567b3d468ff30b658dbe9f2e4cd9]: Commencement: Art. 6 in force at 30.11.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/426/article/1)

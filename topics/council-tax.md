@@ -6,13 +6,13 @@ Laws in force under the legislation.gov.uk subject heading **COUNCIL TAX**. Repe
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Local Government Finance Act 1992](../uk-parliament/acts/public/1992/14-local-government-finance-act-1992/README.md) *(changes pending)* — 376 regulations on this topic made under it
+- [Local Government Finance Act 1992](../uk-parliament/acts/public/1992/14-local-government-finance-act-1992/README.md) *(changes pending)* — 377 regulations on this topic made under it
 - [Local Government in Scotland Act 2003](../scotland/acts/2003/1-local-government-in-scotland-act-2003.md) — 6 regulations on this topic made under it
 - [Local Government Finance (Wales) Act 2024](../wales/acts/2024/6-local-government-finance-wales-act-2024.md) — 4 regulations on this topic made under it
 
 ## Regulations
 
-419 in force.
+420 in force.
 
 **2026**
 
@@ -22,6 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/8-the-council-tax-discounts-disregards-and-exemptions-wales-regulations-2026.md) *(changes pending)*
 - [The Council Tax (Dwellings and Part Residential Subjects) (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/72-the-council-tax-dwellings-and-part-residential-subjects-scotland-amendment-regul.md) *(as originally made)*
 - [The Council Tax (Exceptions to Higher Amounts) (Wales) (Amendment) Regulations 2026](../wales/regulations/2026/0000-0499/89-the-council-tax-exceptions-to-higher-amounts-wales-amendment-regulations-2026.md) *(as originally made)*
+- [The Council Tax (Revaluation Year) (Amendment) (Wales) Order 2026](../wales/regulations/2026/0000-0499/150-the-council-tax-revaluation-year-amendment-wales-order-2026.md) *(as originally made)*
 - [The Council Tax (Variation for Unoccupied Dwellings) (Scotland) Amendment Regulations 2026](../scotland/regulations/2026/0000-0499/169-the-council-tax-variation-for-unoccupied-dwellings-scotland-amendment-regulation.md) *(as originally made)*
 - [The Council Tax Reduction (Miscellaneous Amendment) (No. 2) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/259-the-council-tax-reduction-miscellaneous-amendment-no-2-scotland-regulations-2026.md) *(as originally made)*
 - [The Council Tax Reduction (Miscellaneous Amendment) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/56-the-council-tax-reduction-miscellaneous-amendment-scotland-regulations-2026.md) *(as originally made)*

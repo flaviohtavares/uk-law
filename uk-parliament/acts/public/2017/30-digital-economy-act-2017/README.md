@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised
 made_date: '2017-04-27'
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2017/30
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # Digital Economy Act 2017
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

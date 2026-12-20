@@ -196,7 +196,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Seed (Scotland) (Amendments for Tests and Trials etc.) Regulations 2007](../scotland/regulations/2007/0000-0499/224-the-seed-scotland-amendments-for-tests-and-trials-etc-regulations-2007.md) *(as originally made)*
 - [The Seed (Wales) (Amendments for Tests and Trials etc.) Regulations 2007](../wales/regulations/2007/0000-0499/119-the-seed-wales-amendments-for-tests-and-trials-etc-regulations-2007.md) *(as originally made)*
 - [The Seed Potatoes (Fees) (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0500-0999/520-the-seed-potatoes-fees-scotland-amendment-regulations-2007.md) *(as originally made)*
-- [The Seed Potatoes (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/418-the-seed-potatoes-scotland-amendment-regulations-2007.md) *(as originally made)*
+- [The Seed Potatoes (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/418-the-seed-potatoes-scotland-amendment-regulations-2007.md) *(changes pending)*
 - [The Seeds (Fees) (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/184-the-seeds-fees-scotland-amendment-regulations-2007.md) *(as originally made)*
 - [The Seeds (Fees) (Scotland) Regulations 2007](../scotland/regulations/2007/0500-0999/536-the-seeds-fees-scotland-regulations-2007.md) *(as originally made)*
 - [The Vegetable Seeds Amendment (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/305-the-vegetable-seeds-amendment-scotland-regulations-2007.md) *(as originally made)*

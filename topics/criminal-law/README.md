@@ -43,15 +43,15 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Human Trafficking and Exploitation (Scotland) Act 2015](../../scotland/acts/2015/12-human-trafficking-and-exploitation-scotland-act-2015.md) *(changes pending)* — 10 regulations on this topic made under it
 - [Drug Trafficking Offences Act 1986](../../uk-parliament/acts/public/1986/32-drug-trafficking-offences-act-1986.md) — 9 regulations on this topic made under it
 - [Justice and Security (Northern Ireland) Act 2007](../../uk-parliament/acts/public/2007/6-justice-and-security-northern-ireland-act-2007/README.md) *(changes pending)* — 9 regulations on this topic made under it
+- [Management of Offenders (Scotland) Act 2019](../../scotland/acts/2019/14-management-of-offenders-scotland-act-2019/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [Victims and Prisoners Act 2024](../../uk-parliament/acts/public/2024/21-victims-and-prisoners-act-2024/README.md) *(changes pending)* — 9 regulations on this topic made under it
-- [Management of Offenders (Scotland) Act 2019](../../scotland/acts/2019/14-management-of-offenders-scotland-act-2019/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Criminal Justice Act 1987](../../uk-parliament/acts/public/1987/38-criminal-justice-act-1987.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Criminal Justice and Courts Act 2015](../../uk-parliament/acts/public/2015/2-criminal-justice-and-courts-act-2015/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Drug Trafficking Act 1994](../../uk-parliament/acts/public/1994/37-drug-trafficking-act-1994/README.md) *(changes pending)* — 7 regulations on this topic made under it
+- [Sentencing Act 2026](../../uk-parliament/acts/public/2026/2-sentencing-act-2026/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Serious Crime Act 2015](../../uk-parliament/acts/public/2015/9-serious-crime-act-2015/README.md) *(changes pending)* — 7 regulations on this topic made under it
 - [Crime and Punishment (Scotland) Act 1997](../../uk-parliament/acts/public/1997/48-crime-and-punishment-scotland-act-1997/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Criminal Justice (Scotland) Act 2016](../../scotland/acts/2016/1-criminal-justice-scotland-act-2016/README.md) *(changes pending)* — 6 regulations on this topic made under it
-- [Sentencing Act 2026](../../uk-parliament/acts/public/2026/2-sentencing-act-2026/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Administration of Justice (Miscellaneous Provisions) Act 1933](../../uk-parliament/acts/public/geo5-23-24/36-administration-of-justice-miscellaneous-provisions-act-1933.md) — 5 regulations on this topic made under it
 - [Air Weapons and Licensing (Scotland) Act 2015](../../scotland/acts/2015/10-air-weapons-and-licensing-scotland-act-2015/README.md) — 5 regulations on this topic made under it
 - [Bail Act 1976](../../uk-parliament/acts/public/1976/63-bail-act-1976/README.md) *(changes pending)* — 5 regulations on this topic made under it
@@ -75,11 +75,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1268 in force, by year:
+1270 in force, by year:
 
 | year | in force |
 |---|---|
-| [2026](2026.md) | 29 |
+| [2026](2026.md) | 31 |
 | [2025](2025.md) | 24 |
 | [2024](2024.md) | 20 |
 | [2023](2023.md) | 22 |

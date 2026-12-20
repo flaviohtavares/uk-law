@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, SCHEDULE 7
 act: Local Audit and Accountability Act 2014
 section: schedule-7
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, SCHEDULE 7
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -48,6 +48,7 @@ Section 24
 (3) A recommendation must be sent at the time it is made—
 
 - (a) to the Secretary of State,
+- (aa)[^c-bb11e053791b243e64f43c7443e6ac1c] to the Local Audit Office,
 - (b) where the recommendation relates to an entity connected with the relevant authority, to that entity and to any other relevant authority with which the entity is connected,
 - (c) where the relevant authority is itself a connected entity, to its related authority or authorities,
 - (d) where the relevant authority is a health service body[^c-2f377d587e9fc39380339e08f14f9973], to NHS England[^c-820c327b89329b7e45740983e01d9f4d], and
@@ -77,6 +78,7 @@ Section 24
 (2) The local auditor must also send the report—
 
 - (a) to the Secretary of State,
+- (aa)[^c-b5722a1165f7bebd91db089e9f01a513] to the Local Audit Office,
 - (b) where the relevant authority is itself a connected entity, to its related authority or authorities,
 - (c) where the relevant authority is a health service body[^c-3c4c28b361f49ead3a2e7f28d3adcd06], to NHS England, and
 - (d) where the relevant authority is—
@@ -300,13 +302,17 @@ Section 24
 
 [^c-c00511d414dc9addcfe38d9c6515374c]: Commencement: [Sch. 7 para. 1](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/1) in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(p)](https://www.legislation.gov.uk/uksi/2015/841/article/3/p) (with [Sch. para. 1](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/1)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
 
-[^c-da81ce27e015e7cd5bb75357535d7f81]: Commencement: [Sch. 7 para. 2](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/2) in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(p)](https://www.legislation.gov.uk/uksi/2015/841/article/3/p) (with [Sch. para. 1](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/1)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
+[^c-da81ce27e015e7cd5bb75357535d7f81]: Commencement: Sch. 7 para. 2 in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(p)](https://www.legislation.gov.uk/uksi/2015/841/article/3/p) (with [Sch. para. 1](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/1)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
 
-[^c-2f377d587e9fc39380339e08f14f9973]: Textual amendment: Words in [Sch. 7 para. 2(3)(d)](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/2/3/d) substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 7 para. 29(2)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/7/paragraph/29/2); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))
+[^c-bb11e053791b243e64f43c7443e6ac1c]: Textual amendment: Sch. 7 para. 2(3)(aa) inserted (27.11.2026) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 29(3)(a)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/29/3/a); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xi)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xi) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
-[^c-820c327b89329b7e45740983e01d9f4d]: Textual amendment: Words in [Sch. 7](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7) substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 1 para. 1(1)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/1/paragraph/1/1)[(2)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/1/paragraph/1/2); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))
+[^c-2f377d587e9fc39380339e08f14f9973]: Textual amendment: Words in Sch. 7 para. 2(3)(d) substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 7 para. 29(2)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/7/paragraph/29/2); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))
+
+[^c-820c327b89329b7e45740983e01d9f4d]: Textual amendment: Words in Sch. 7 substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 1 para. 1(1)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/1/paragraph/1/1)[(2)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/1/paragraph/1/2); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))
 
 [^c-8e6599ba1e0a049e76ee784033f64abd]: Commencement: [Sch. 7 para. 3](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/3) in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(p)](https://www.legislation.gov.uk/uksi/2015/841/article/3/p) (with [Sch. para. 1](https://www.legislation.gov.uk/uksi/2015/841/schedule/paragraph/1)) (as amended (27.6.2016) by [S.I. 2016/675](https://www.legislation.gov.uk/uksi/2016/675), art. 2)
+
+[^c-b5722a1165f7bebd91db089e9f01a513]: Textual amendment: [Sch. 7 para. 3(2)(aa)](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/3/2/aa) inserted (27.11.2026) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 29(4)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/29/4); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xi)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xi) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-3c4c28b361f49ead3a2e7f28d3adcd06]: Textual amendment: Words in [Sch. 7 para. 3(2)(c)](https://www.legislation.gov.uk/ukpga/2014/2/schedule/7/paragraph/3/2/c) substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 7 para. 29(3)](https://www.legislation.gov.uk/ukpga/2022/31/schedule/7/paragraph/29/3); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))
 

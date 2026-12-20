@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, section 33A
 act: Local Audit and Accountability Act 2014
 section: 33A
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/section/33A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, section 33A
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -62,4 +62,4 @@ summary: ''
 
 ## Annotations
 
-[^c-571ca40f69bc3713a473b5a45656601b]: Textual amendment: [S. 33A](https://www.legislation.gov.uk/ukpga/2014/2/section/33A) inserted (29.4.2026 for specified purposes, 15.7.2026 for specified purposes) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 94](https://www.legislation.gov.uk/ukpga/2026/23/section/94), [108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6); [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(1)(c)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/1/c)
+[^c-571ca40f69bc3713a473b5a45656601b]: Textual amendment: S. 33A inserted (29.4.2026 for specified purposes, 15.7.2026 for specified purposes) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 94](https://www.legislation.gov.uk/ukpga/2026/23/section/94), [108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6); [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(1)(c)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/1/c)

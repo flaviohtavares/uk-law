@@ -5,7 +5,7 @@ type: ScottishAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2024-01-16'
-text_date: '2024-07-16'
+text_date: '2026-12-03'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2024/1
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024
 
-> **Warning: changes not yet applied to this text (9).** Text as at 2024-07-16. See https://www.legislation.gov.uk/changes/affected/asp/2024/1
+> **Warning: changes not yet applied to this text (9).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/asp/2024/1
 >
 > Extent: Scotland.
 

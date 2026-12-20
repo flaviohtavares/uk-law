@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, SCHEDULE 4
 act: Local Audit and Accountability Act 2014
 section: schedule-4
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -175,19 +175,9 @@ and for this purpose “**partner**” means a spouse, civil partner or someone 
 
 **7.**[^c-46caf0b0ef360b978240d8c200f8c6c1] A relevant authority must meet the reasonable expenses of its auditor panel incurred by the panel when acting as such.
 
-### Connected entities[^c-c84b47c5831cdc57298abbaf49ea2284]
+### ...[^c-8605c9e03479cf6df28f84fa7b4a5835]
 
-**8.**[^c-8a95c0af71efe63b90079c7a657cb1cc][^c-26b8a0c66d8163da5c660e8779574f90] (1) For the purposes of this Act, an entity (“E”) is connected with a relevant authority at any time if E is an entity other than the relevant authority and the relevant authority considers that, in accordance with proper practices in force at that time—
-
-- (a) the financial transactions, reserves, assets and liabilities of E are to be consolidated into the relevant authority's statement of accounts for the financial year in which that time falls,
-- (b) the relevant authority's share of the financial transactions, reserves, assets and liabilities of E is to be consolidated into the relevant authority's statement of accounts for that financial year, or
-- (c) the relevant authority's share of the net assets or net liabilities of E, and of the profit or loss of E, are to be brought into the relevant authority's statement of accounts for that financial year.
-
-(2) In sub-paragraph (1) “**entity**” means any entity, whether or not a legal person.
-
-(3) The Secretary of State may by regulations amend sub-paragraph (1) or (2).
-
-(4) In sub-paragraph (1) as it applies in relation to a health service body, the reference to the relevant authority's statement of accounts is to be read as a reference to the body's accounts.
+**8.**[^c-8605c9e03479cf6df28f84fa7b4a5835] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
@@ -223,8 +213,4 @@ and for this purpose “**partner**” means a spouse, civil partner or someone 
 
 [^c-46caf0b0ef360b978240d8c200f8c6c1]: Commencement: Sch. 4 para. 7 in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(h)](https://www.legislation.gov.uk/uksi/2015/841/article/3/h)
 
-[^c-c84b47c5831cdc57298abbaf49ea2284]: Textual amendment: Sch. 4 para. 8 cross-heading substituted (12.11.2014) by [The Local Audit (Auditor Panel Independence) Regulations 2014 (S.I. 2014/2845)](https://www.legislation.gov.uk/uksi/2014/2845), [reg. 1](https://www.legislation.gov.uk/uksi/2014/2845/article/1) [2(6)](https://www.legislation.gov.uk/uksi/2014/2845/regulation/2/6)
-
-[^c-8a95c0af71efe63b90079c7a657cb1cc]: Commencement: Sch. 4 para. 8(3) in force at 4.4.2014 for specified purposes by [S.I. 2014/900](https://www.legislation.gov.uk/uksi/2014/900), [art. 2(i)](https://www.legislation.gov.uk/uksi/2014/900/article/2/i)
-
-[^c-26b8a0c66d8163da5c660e8779574f90]: Commencement: Sch. 4 para. 8 in force at 1.4.2015 in so far as not already in force by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(h)](https://www.legislation.gov.uk/uksi/2015/841/article/3/h)
+[^c-8605c9e03479cf6df28f84fa7b4a5835]: Textual amendment: Sch. 4 para. 8 and cross-heading omitted (27.11.2026) by virtue of [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 26(8)](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/26/8); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(ix)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/ix) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

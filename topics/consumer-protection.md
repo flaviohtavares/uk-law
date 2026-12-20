@@ -9,7 +9,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Consumer Protection Act 1987](../uk-parliament/acts/public/1987/43-consumer-protection-act-1987/README.md) *(changes pending)* — 95 regulations on this topic made under it
 - [Enterprise Act 2002](../uk-parliament/acts/public/2002/40-enterprise-act-2002/README.md) *(changes pending)* — 34 regulations on this topic made under it
 - [Consumer Rights Act 2015](../uk-parliament/acts/public/2015/15-consumer-rights-act-2015/README.md) *(changes pending)* — 14 regulations on this topic made under it
-- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 12 regulations on this topic made under it
+- [Digital Markets, Competition and Consumers Act 2024](../uk-parliament/acts/public/2024/13-digital-markets-competition-and-consumers-act-2024/README.md) *(changes pending)* — 13 regulations on this topic made under it
 - [Tobacco Advertising and Promotion Act 2002](../uk-parliament/acts/public/2002/36-tobacco-advertising-and-promotion-act-2002.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Consumer Safety Act 1978](../uk-parliament/acts/public/1978/38-consumer-safety-act-1978.md) *(as originally made)* — 8 regulations on this topic made under it
 - [Consumers, Estate Agents and Redress Act 2007](../uk-parliament/acts/public/2007/17-consumers-estate-agents-and-redress-act-2007/README.md) *(changes pending)* — 8 regulations on this topic made under it
@@ -20,7 +20,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-368 in force.
+369 in force.
 
 **2026**
 
@@ -34,6 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Information) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/293-the-digital-markets-competition-and-consumers-act-2024-alternative-dispute-resol.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 3 and Transitional Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1040-the-digital-markets-competition-and-consumers-act-2024-commencement-no-3-and-tra.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 3 and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/284-the-digital-markets-competition-and-consumers-act-2024-commencement-no-3-and-tra.md)
+- [The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 4) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1365-the-digital-markets-competition-and-consumers-act-2024-commencement-no-4-regulat.md) *(as originally made)*
 - [The Digital Markets, Competition and Consumers Act 2024 (Subscription Contracts) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1279-the-digital-markets-competition-and-consumers-act-2024-subscription-contracts-co.md) *(as originally made)*
 - [The Enterprise Act 2002 (Bodies Designated to make Super-complaints) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/257-the-enterprise-act-2002-bodies-designated-to-make-super-complaints-amendment-ord.md) *(as originally made)*
 - [The Package Travel and Linked Travel Arrangements (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/455-the-package-travel-and-linked-travel-arrangements-amendment-regulations-2026.md) *(as originally made)*

@@ -3,7 +3,7 @@ title: Digital Economy Act 2017, section 48
 act: Digital Economy Act 2017
 section: '48'
 status: revised
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2017/30/section/48
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Digital Economy Act 2017, section 48
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W+S+N.I.*
 
-(1)[^c-d2d2dd211ec0dd3714b72660e3924dff] A specified person may disclose information held by the person in connection with any of the person's functions to another specified person for the purposes of the taking of action in connection with debt owed to a public authority or to the Crown.
+(1)[^c-d2d2dd211ec0dd3714b72660e3924dff][^c-1e9f4efaabce17236f2885477224581f] A specified person may disclose information held by the person in connection with any of the person's functions to another specified person for the purposes of the taking of action in connection with debt owed to a public authority or to the Crown.
 
 (2) For the purposes of this section and Schedule 7 debt is owed to a public authority or to the Crown if—
 
@@ -79,6 +79,8 @@ summary: ''
 [^c-aa60d82069e3b8635639fcdb3501b13e]: Commencement: [S. 48](https://www.legislation.gov.uk/ukpga/2017/30/section/48) in force at 12.2.2026 for N.I. by [S.I. 2026/126](https://www.legislation.gov.uk/uksi/2026/126), [reg. 2(h)](https://www.legislation.gov.uk/uksi/2026/126/regulation/2/h)
 
 [^c-d2d2dd211ec0dd3714b72660e3924dff]: Modification: S. 48(1): transfer of functions (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [7(3)](https://www.legislation.gov.uk/uksi/2023/424/article/7/3), [9(3)](https://www.legislation.gov.uk/uksi/2023/424/article/9/3/a), [11(2)](https://www.legislation.gov.uk/uksi/2023/424/article/11/2/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-1e9f4efaabce17236f2885477224581f]: Modification: [S. 48(1)](https://www.legislation.gov.uk/ukpga/2017/30/section/48/1): transfer of functions (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [4(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/4/2) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-c82186afa737ff18f095646238b2d970]: Textual amendment: S. 48(4A) inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(3)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/3) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
 

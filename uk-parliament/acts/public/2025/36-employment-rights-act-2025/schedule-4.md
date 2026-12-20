@@ -2,8 +2,8 @@
 title: Employment Rights Act 2025, Schedule 4
 act: Employment Rights Act 2025
 section: schedule-4
-status: not-yet-in-force
-text_date: '2026-10-30'
+status: revised-with-pending-changes
+text_date: '2026-12-09'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/36/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Employment Rights Act 2025, Schedule 4
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (16).** Text as at 2026-12-09. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/36
 >
 > Extent: England, Wales.
 
@@ -20,11 +20,9 @@ summary: ''
 
 *Extent: E+W*
 
-**Not yet in force.**
-
 Section 38
 
-### 1. The School Support Staff Negotiating Body[^c-9b2cc90ac7832af25b67fe410c9e9aec]
+### 1. The School Support Staff Negotiating Body[^c-9b2cc90ac7832af25b67fe410c9e9aec][^c-31e47c7dbd76ef60e52d7161861527b4]
 
 In the Education Act 2002, after Part 8 insert—
 
@@ -371,7 +369,7 @@ In the Education Act 2002, after Part 8 insert—
 >
 > (3) Any reference in this Part to an agreement that has been ratified is, in a case where the agreement is ratified in part, a reference to so much of the agreement as has been ratified.
 
-**2.**[^c-974d8e3a32fd0ad2b67991f2ac52e48b] In the Education Act 2002, after Schedule 12 insert—
+**2.**[^c-974d8e3a32fd0ad2b67991f2ac52e48b][^c-cfe73b1d33e989dba7e2ab18a31e1147] In the Education Act 2002, after Schedule 12 insert—
 
 > **Schedule 12A — The School Support Staff Negotiating Body**
 >
@@ -448,13 +446,13 @@ In the Education Act 2002, after Part 8 insert—
 > - “**school support staff organisation**” means an organisation that, in the opinion of the Secretary of State, represents the interests of school support staff;
 > - “**school support staff employer organisation**” means an organisation that, in the opinion of the Secretary of State, represents the interests of employers of school support staff.
 
-### 3. Consequential amendments[^c-1e059044cf6f4bfcdeeb4b41ffbff2ee]
+### 3. Consequential amendments[^c-1e059044cf6f4bfcdeeb4b41ffbff2ee][^c-cbdab7f69a319c40da02f893e072ad5c]
 
 In the House of Commons Disqualification Act 1975, in Part 3 of Schedule 1 (other disqualifying offices), at the appropriate place insert—
 
 > - Person appointed to chair the School Support Staff Negotiating Body.
 
-**4.**[^c-fe352057bd550482d6594d2619360c70] In Schedule 2 to the Education Act 2002 (effect on staffing of suspension of delegated budget)—
+**4.**[^c-fe352057bd550482d6594d2619360c70][^c-1c49c11074a4f59c439888e51466e06e] In Schedule 2 to the Education Act 2002 (effect on staffing of suspension of delegated budget)—
 
 - (a) after paragraph 10 insert—
 
@@ -466,7 +464,7 @@ In the House of Commons Disqualification Act 1975, in Part 3 of Schedule 1 (othe
   ;
 - (b) omit paragraph 11.
 
-### 5. Pre-commencement consultation[^c-628bf7b1e36c1a1cc1d9ddb40120a48b]
+### 5. Pre-commencement consultation[^c-628bf7b1e36c1a1cc1d9ddb40120a48b][^c-6cbde234a30f554b6b66a6e66dd37501]
 
 If, before the coming into force of paragraph 2 (which inserts Schedule 12A to the Education Act 2002), any consultation takes place which would have satisfied the requirement for consultation under paragraph 1(5) of that Schedule to any extent if it had been in force, that requirement is to be taken as having been satisfied to that extent.
 
@@ -474,10 +472,20 @@ If, before the coming into force of paragraph 2 (which inserts Schedule 12A to t
 
 [^c-9b2cc90ac7832af25b67fe410c9e9aec]: Commencement: Sch. 4 para. 1 not in force at Royal Assent, see [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3)
 
+[^c-31e47c7dbd76ef60e52d7161861527b4]: Commencement: [Sch. 4 para. 1](https://www.legislation.gov.uk/ukpga/2025/36/schedule/4/paragraph/1) in force at 9.12.2026 for specified purposes by [S.I. 2026/1293](https://www.legislation.gov.uk/uksi/2026/1293), [reg. 3(1)(a)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/1/a)[(2)(b)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/2/b)
+
 [^c-974d8e3a32fd0ad2b67991f2ac52e48b]: Commencement: Sch. 4 para. 2 not in force at Royal Assent, see [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3)
+
+[^c-cfe73b1d33e989dba7e2ab18a31e1147]: Commencement: [Sch. 4 para. 2](https://www.legislation.gov.uk/ukpga/2025/36/schedule/4/paragraph/2) in force at 9.12.2026 for specified purposes by [S.I. 2026/1293](https://www.legislation.gov.uk/uksi/2026/1293), [reg. 3(1)(a)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/1/a)[(2)(b)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/2/b)
 
 [^c-1e059044cf6f4bfcdeeb4b41ffbff2ee]: Commencement: Sch. 4 para. 3 not in force at Royal Assent, see [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3)
 
+[^c-cbdab7f69a319c40da02f893e072ad5c]: Commencement: [Sch. 4 para. 3](https://www.legislation.gov.uk/ukpga/2025/36/schedule/4/paragraph/3) in force at 9.12.2026 for specified purposes by [S.I. 2026/1293](https://www.legislation.gov.uk/uksi/2026/1293), [reg. 3(1)(a)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/1/a)[(2)(b)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/2/b)
+
 [^c-fe352057bd550482d6594d2619360c70]: Commencement: Sch. 4 para. 4 not in force at Royal Assent, see [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3)
 
+[^c-1c49c11074a4f59c439888e51466e06e]: Commencement: [Sch. 4 para. 4](https://www.legislation.gov.uk/ukpga/2025/36/schedule/4/paragraph/4) in force at 9.12.2026 for specified purposes by [S.I. 2026/1293](https://www.legislation.gov.uk/uksi/2026/1293), [reg. 3(1)(a)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/1/a)[(2)(b)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/2/b)
+
 [^c-628bf7b1e36c1a1cc1d9ddb40120a48b]: Commencement: Sch. 4 para. 5 not in force at Royal Assent, see [s. 159(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159/3)
+
+[^c-6cbde234a30f554b6b66a6e66dd37501]: Commencement: [Sch. 4 para. 5](https://www.legislation.gov.uk/ukpga/2025/36/schedule/4/paragraph/5) in force at 9.12.2026 for specified purposes by [S.I. 2026/1293](https://www.legislation.gov.uk/uksi/2026/1293), [reg. 3(1)(a)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/1/a)[(2)(b)](https://www.legislation.gov.uk/uksi/2026/1293/regulation/3/2/b)

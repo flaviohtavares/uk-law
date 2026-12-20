@@ -10,7 +10,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-134 in force.
+135 in force.
 
 **2026**
 
@@ -18,6 +18,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Greater Cambridge Development Corporation (Establishment) Order 2026](../uk-parliament/regulations/2026/9780348283500-9780348283999/9780348283952-the-greater-cambridge-development-corporation-establishment-order-2026.md) *(as originally made)*
 - [The Greater Cambridge Development Corporation (Establishment) Order 2026](../uk-parliament/regulations/2026/0500-0999/902-the-greater-cambridge-development-corporation-establishment-order-2026.md) *(as originally made)*
 - [The Levelling-up and Regeneration Act 2023 (Commencement No. 10) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/168-the-levelling-up-and-regeneration-act-2023-commencement-no-10-regulations-2026.md) *(as originally made)*
+- [The Levelling-up and Regeneration Act 2023 (Commencement No. 13) and Planning and Infrastructure Act 2025 (Commencement No. 6) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1349-the-levelling-up-and-regeneration-act-2023-commencement-no-13-and-planning-and-i.md) *(as originally made)*
 - [The Levelling-up and Regeneration Act 2023 (Consequential Amendments and Transitional Provisions) (No. 3) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/206-the-levelling-up-and-regeneration-act-2023-consequential-amendments-and-transiti.md) *(as originally made)*
 - [The Oxford Street Development Corporation (Functions) Order 2026](../uk-parliament/regulations/2026/0500-0999/831-the-oxford-street-development-corporation-functions-order-2026.md) *(as originally made)*
 - [The Planning and Infrastructure Act 2025 (Commencement No. 4 and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/641-the-planning-and-infrastructure-act-2025-commencement-no-4-and-transitional-prov.md) *(as originally made)*

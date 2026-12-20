@@ -14,7 +14,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-250 in force.
+251 in force.
 
 **2026**
 
@@ -23,6 +23,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Building Act 1984 (Amendment of Commencement Order No. 1) and Building Safety Act 2022 (Amendment of Commencement Regulations No. 6) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/20-the-building-act-1984-amendment-of-commencement-order-no-1-and-building-safety-a.md) *(as originally made)*
 - [The Building Regulations etc. (Amendment) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/335-the-building-regulations-etc-amendment-england-regulations-2026.md) *(as originally made)*
 - [The Building Safety (Responsible Actors Scheme and Prohibitions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/509-the-building-safety-responsible-actors-scheme-and-prohibitions-amendment-regulat.md) *(as originally made)*
+- [The Building Safety (Wales) Act 2026 (Commencement No. 1) Order 2026](../wales/regulations/2026/0000-0499/149-the-building-safety-wales-act-2026-commencement-no-1-order-2026.md) *(as originally made)*
 - [The Building Safety Act 2022 (Consequential Amendments) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/55-the-building-safety-act-2022-consequential-amendments-wales-regulations-2026.md) *(as originally made)*
 - [The Building Safety Levy (Amendment) (England) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1034-the-building-safety-levy-amendment-england-regulations-2026.md) *(as originally made)*
 - [The Building Safety Regulator (Establishment of New Body and Transfer of Functions etc.) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/20-the-building-safety-regulator-establishment-of-new-body-and-transfer-of-function.md) *(as originally made)*

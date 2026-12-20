@@ -3,29 +3,35 @@ title: The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) 
 id: uksi/2026/1224
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: repealed
 made_date: '2026-11-20'
-text_date: null
-extent: null
+text_date: '2026-11-23'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/1224
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/1224/pdfs/uksi_20261224_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/1224/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2026/1224/data.pdf
 pending_changes: 0
-repealed_on: null
+repealed_on: unknown
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
 ---
 
 # The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This law has been repealed or revoked.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**No longer in force.**
 
 2026 No. 1224
 
 CIVIL AVIATION
 
-The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) Regulations 2026
+The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) Regulations 2026 (revoked)[^c-e0e306376f4d66753f4ae7922c11bd9c]
 
 Made
 
@@ -33,47 +39,34 @@ at 1.13 p.m. on 20th November 2026
 
 Coming into force with immediate effect
 
-The Secretary of State for a reason affecting the public interest deems it necessary to restrict flying in the area specified in the Schedule by reason of an emergency having arisen in that area.
+[^c-e0e306376f4d66753f4ae7922c11bd9c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The Secretary of State makes the following Regulations in exercise of the powers conferred by article 239 of the Air Navigation Order 2016[^f00001].
+**No longer in force.**
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-e0e306376f4d66753f4ae7922c11bd9c]
 
-These Regulations may be cited as the Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) Regulations 2026 and come into force with immediate effect.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 2. Restricted airspace
+## 2. Restricted airspace[^c-e0e306376f4d66753f4ae7922c11bd9c]
 
-No unmanned aircraft is to fly below 2,200 feet above mean sea level over the area specified in Column 1 of the Schedule, being an area bounded by a circle of the radius specified in Column 2 and centred on the position specified in Column 3.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.** These Regulations do not apply to any unmanned aircraft flying in accordance with directions given by Police Scotland.
+**3.**[^c-e0e306376f4d66753f4ae7922c11bd9c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Signed by authority of the Secretary of State for Transport
+[^c-e0e306376f4d66753f4ae7922c11bd9c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Karen L Michaels
+**No longer in force.**
 
-Grade 7
-
-at 1.13 p.m. on 20th November 2026
-
-Department for Transport
-
-## Schedule
+## Schedule[^c-e0e306376f4d66753f4ae7922c11bd9c]
 
 Regulation 2
 
-Table 1
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-| Column 1 | Column 2 | Column 3 |
-| --- | --- | --- |
-| Specified area | Radius of circle | Position of centre of circle (latitude and longitude) |
-| Portmoak, Perth and Kinross | 1 nautical mile | 561034N 0032122W |
+**May not be in force at this date. Check the source.**
 
-Explanatory Note
-
-(This note is not part of the Regulations)
-
-These Regulations impose restrictions of an emergency nature on flying in the area specified in the Schedule. They are intended to be of temporary duration and will be revoked as soon as the emergency in question has passed.
+[^c-e0e306376f4d66753f4ae7922c11bd9c]. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^f00001]: Footnote: [S.I. 2016/765](https://www.legislation.gov.uk/uksi/2016/765), amended by [S.I. 2024/990](https://www.legislation.gov.uk/uksi/2024/990); there are other amending instruments but none is relevant.
+[^c-e0e306376f4d66753f4ae7922c11bd9c]: Textual amendment: [Regulations](https://www.legislation.gov.uk/uksi/2026/1224) revoked (23.11.2026 at 2.40 p.m.) by [The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026 (S.I. 2026/1229)](https://www.legislation.gov.uk/uksi/2026/1229), [regs. 1](https://www.legislation.gov.uk/uksi/2026/1229/regulation/1), [2](https://www.legislation.gov.uk/uksi/2026/1229/regulation/2)

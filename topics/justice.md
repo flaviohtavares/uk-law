@@ -12,13 +12,14 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-106 in force.
+107 in force.
 
 **2026**
 
 - [The Coronavirus Act 2020 (Extension of Provisions Relating to Live Links for Courts and Tribunals) (No.2) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/161-the-coronavirus-act-2020-extension-of-provisions-relating-to-live-links-for-cour.md)
 - [The Coronavirus Act 2020 (Extension of Provisions Relating to Live Links for Courts and Tribunals) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/55-the-coronavirus-act-2020-extension-of-provisions-relating-to-live-links-for-cour.md)
 - [The Disclosure of Victims’ and Witnesses’ Information (Prescribed Bodies) (Amendment) Regulations (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/10-the-disclosure-of-victims-and-witnesses-information-prescribed-bodies-amendment.md)
+- [The Justice (2011 Act) (Amendment of Schedule 4) Order (Northern Ireland) 2026](../northern-ireland/regulations/2026/0000-0499/230-the-justice-2011-act-amendment-of-schedule-4-order-northern-ireland-2026.md) *(changes pending)*
 
 **2025**
 

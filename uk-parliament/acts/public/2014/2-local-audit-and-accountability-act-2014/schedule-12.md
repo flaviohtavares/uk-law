@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, SCHEDULE 12
 act: Local Audit and Accountability Act 2014
 section: schedule-12
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/schedule/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, SCHEDULE 12
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -637,17 +637,9 @@ Section 45
 
 **77.**[^c-08e13841aa301d8521dfc58262c3d76c] In paragraph 12(2)(b) of Schedule 3 to the National Health Service (Wales) Act 2006 (NHS trusts established under section 18 of that Act: reports and other information) omit “section 8 of the Audit Commission Act 1998 (c. 18) or”.
 
-### Companies Act 2006 (c. 46)
+### ...[^c-55ffd0b64909503b86eb8ebdc8330152]
 
-**78.**[^c-55e9c8c522f4d2af57df3d7839d9edef] In Part 1 of Schedule 11A to the Companies Act 2006 (specified persons for the purposes of the disclosure provisions in section 1224A of that Act), after paragraph 17 insert—
-
-> **17A.** A recognised supervisory body as defined in section 1217(4) and Schedule 10 as they have effect by virtue of Schedule 5 to the Local Audit and Accountability Act 2014.
->
-> **17B.** A recognised qualifying body as defined in section 1219(13) as it has effect by virtue of that Schedule.
->
-> **17C.** A body designated by the Secretary of State under section 1252 (delegation of the Secretary of State's functions) as it has effect by virtue of that Schedule.
->
-> **17D.** A body with which a recognised supervisory body within the meaning of that Act is participating in arrangements for the purposes of paragraph 23 (independent monitoring of certain audits) or 24 (independent investigation of public interest cases) of Schedule 10 as it has effect by virtue of that Schedule.
+**78.**[^c-55ffd0b64909503b86eb8ebdc8330152] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### Serious Crime Act 2007 (c. 27)
 
@@ -1198,7 +1190,7 @@ Section 45
 
 [^c-08e13841aa301d8521dfc58262c3d76c]: Commencement: Sch. 12 para. 77 in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(x)](https://www.legislation.gov.uk/uksi/2015/841/article/3/x)
 
-[^c-55e9c8c522f4d2af57df3d7839d9edef]: Commencement: Sch. 12 para. 78 in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(x)](https://www.legislation.gov.uk/uksi/2015/841/article/3/x)
+[^c-55ffd0b64909503b86eb8ebdc8330152]: Textual amendment: Sch. 12 para. 78 and cross-heading omitted (27.11.2026) by virtue of [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 32](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/32); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(xiii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/xiii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
 [^c-31d83993900eb987f97e2a38568b0add]: Commencement: Sch. 12 para. 79 in force at 1.4.2015 by [S.I. 2015/841](https://www.legislation.gov.uk/uksi/2015/841), [art. 3(x)](https://www.legislation.gov.uk/uksi/2015/841/article/3/x)
 

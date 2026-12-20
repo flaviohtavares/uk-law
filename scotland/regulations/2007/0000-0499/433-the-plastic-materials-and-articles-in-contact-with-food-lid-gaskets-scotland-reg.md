@@ -3,16 +3,16 @@ title: The Plastic Materials and Articles in Contact with Food (Lid Gaskets) (Sc
 id: ssi/2007/433
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-19'
-text_date: null
-extent: null
+text_date: '2007-09-19'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/433
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/433/pdfs/ssien_20070433_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/433/pdfs/ssi_20070433_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/433/made/data.pdf
-pending_changes: 2
+- http://www.legislation.gov.uk/ssi/2007/433/data.pdf
+pending_changes: 11
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Plastic Materials and Articles in Contact with Food (Lid Gaskets) (Scotland) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (11).** Text as at 2007-09-19. See https://www.legislation.gov.uk/changes/affected/ssi/2007/433
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 433
 
@@ -46,13 +52,13 @@ In accordance with section 48(4A) of that Act, they have had regard to relevant 
 
 There has been consultation as required by Article 9 of Regulation [(EC) No. 178/2002](https://www.legislation.gov.uk/european/regulation/2002/0178) of the European Parliament and of the Council laying down the general principles and requirements of food law, establishing the European Food Safety Authority and laying down procedures in matters of food safety[^f00003].
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-b4125fd1939462a6b704ec818b6a194a]
 
 (1) These Regulations may be cited as the Plastic Materials and Articles in Contact with Food (Lid Gaskets) (Scotland) Regulations 2007 and come into force on 29th October 2007.
 
 (2) These Regulations extend to Scotland only.
 
-## 2. Interpretation
+## 2. Interpretation[^c-ba89d12720728fda2f02089a1605b844]
 
 (1) In these Regulations–
 
@@ -63,11 +69,11 @@ There has been consultation as required by Article 9 of Regulation [(EC) No. 178
 
 (2) Any other expression used in these Regulations and in the Commission Regulation has the same meaning in these Regulations as it has in the Commission Regulation.
 
-## 3. Enforcement
+## 3. Enforcement[^c-57db2d1b13f9cbc370e89dc60fe4ffe4]
 
 Each food authority within its area will execute and enforce these Regulations and the Commission Regulation.
 
-## 4. Offences and penalties
+## 4. Offences and penalties[^c-edb74cfacaa360bbdc89d9878b8c26e0]
 
 (1) Any person who–
 
@@ -87,7 +93,7 @@ is guilty of an offence.
 
 (3) Nothing in paragraph (1)(c) is to be construed as requiring any person to answer any question or give any information if to do so might incriminate that person.
 
-## 5. Time limit for prosecutions
+## 5. Time limit for prosecutions[^c-63a76bebb8df7ddb240437f051a2652a]
 
 (1) No prosecution for an offence under these Regulations may begin after the expiry of three years from the commission of the offence or 1 year from the date on which evidence sufficient in the opinion of the prosecutor to warrant proceedings came to the knowledge of the prosecutor, whichever is the earlier.
 
@@ -95,7 +101,7 @@ is guilty of an offence.
 
 (3) A certificate stating that matter and purporting to be so signed will be deemed to be so signed unless the contrary is proved.
 
-## 6. General defences
+## 6. General defences[^c-346a5c72bfa9508bb2aca1322d0e1aed]
 
 (1) In any proceedings for an offence under these Regulations it will, subject to paragraph (5), be a defence to prove that the accused took all reasonable precautions and exercised all due diligence to avoid the commission of the offence by the accused or by a person under the control of the accused.
 
@@ -127,7 +133,7 @@ will be taken to have established the defence provided by paragraph (1) if the r
 
 the accused has served on the prosecutor a notice in writing giving such information identifying or assisting in the identification of that other person as was then in the possession of the accused.
 
-## 7. Procedure where a sample is to be analysed
+## 7. Procedure where a sample is to be analysed[^c-793b1bd9c3a1bab7a08cee3ec4d51218]
 
 (1) An authorised officer who has procured a sample under section 29 (procurement of samples) of the Act for the purposes mentioned in regulation 3 and who considers it should be analysed will divide the sample into three parts.
 
@@ -141,7 +147,7 @@ the accused has served on the prosecutor a notice in writing giving such informa
 - (d) submit one part for analysis in accordance with section 30 (analysis etc. of samples) of the Act; and
 - (e) retain one part for future submission under regulation 8.
 
-## 8. Secondary analysis by the Government Chemist
+## 8. Secondary analysis by the Government Chemist[^c-e4225210f564ff3788b697e31bce8d20]
 
 (1) Where a sample has been retained under regulation 7 and–
 
@@ -177,7 +183,7 @@ with a certificate of analysis.
 
 (8) In this regulation “accused” includes a person in respect of whom the authorised officer intends to submit a report to the procurator fiscal.
 
-## 9. Application of various sections of the Food Safety Act 1990
+## 9. Application of various sections of the Food Safety Act 1990[^c-24536070e33f4985d145ea647799429a]
 
 The following provisions of the Act will apply for the purposes of these Regulations with the modification that any reference in those provisions to the Act or Part thereof should be construed as a reference to these Regulations–
 
@@ -223,4 +229,22 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00003]: Footnote: O.J. No. L 31, 1.2.02, p.1, as amended by Regulation [(EC) No. 1642/2003](https://www.legislation.gov.uk/european/regulation/2003/1642) of the European Parliament and of the Council (O.J. No. L 245, 29.9.03, p.4) and Commission Regulation [(EC) No. 575/2006](https://www.legislation.gov.uk/european/regulation/2006/0575) (O.J. No. L 100, 7.4.06, p.3).
 
+[^c-b4125fd1939462a6b704ec818b6a194a]: Commencement: Reg. 1 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-ba89d12720728fda2f02089a1605b844]: Commencement: Reg. 2 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
 [^f00004]: Footnote: O.J. No. L 92, 3.4.07, p.9. Recital 2 of the Regulation was corrected by a corrigendum (O.J. No. L 97, 12.4.07).
+
+[^c-57db2d1b13f9cbc370e89dc60fe4ffe4]: Commencement: Reg. 3 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-edb74cfacaa360bbdc89d9878b8c26e0]: Commencement: Reg. 4 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-63a76bebb8df7ddb240437f051a2652a]: Commencement: Reg. 5 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-346a5c72bfa9508bb2aca1322d0e1aed]: Commencement: Reg. 6 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-793b1bd9c3a1bab7a08cee3ec4d51218]: Commencement: Reg. 7 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-e4225210f564ff3788b697e31bce8d20]: Commencement: Reg. 8 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)
+
+[^c-24536070e33f4985d145ea647799429a]: Commencement: Reg. 9 in force at 29.10.2007, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2007/433/regulation/1/1)

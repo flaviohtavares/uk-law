@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2025-12-18'
-text_date: '2026-10-30'
+text_date: '2026-12-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2025/36
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpgaen_20250036_en.pdf
 - http://www.legislation.gov.uk/ukpga/2025/36/pdfs/ukpga_20250036_en.pdf
 - http://www.legislation.gov.uk/ukpga/2025/36/data.pdf
-pending_changes: 7
+pending_changes: 16
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Employment Rights Act 2025
 
-> **Warning: changes not yet applied to this text (7).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/36
+> **Warning: changes not yet applied to this text (16).** Text as at 2026-12-09. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -157,8 +157,6 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 #### Chapter 1 — School support staff
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 - [Section 38 — Pay and conditions of school support staff in England](part-3/section-38.md)
 

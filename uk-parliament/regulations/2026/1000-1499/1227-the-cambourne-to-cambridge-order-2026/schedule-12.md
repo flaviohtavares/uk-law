@@ -893,7 +893,7 @@ Any dispute arising between the undertaker and the Agency under this Part of thi
 - (d) the Transport Act 2000[^f00102], or
 - (e) the Town and Country Planning (General Permitted Development) (England) Order 2015[^f00103],
 
-which shall continue to apply in respect of the exercise of all National Highways’ statutory functions.
+shall continue to apply in respect of the exercise of all National Highways’ statutory functions.
 
 #### 80. Interpretation
 

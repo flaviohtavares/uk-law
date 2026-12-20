@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, section 3
 act: Local Audit and Accountability Act 2014
 section: '3'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, section 3
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -28,7 +28,7 @@ summary: ''
 - (b) to disclose at any time, with reasonable accuracy, the financial position of the authority at that time, and
 - (c) to enable the authority to ensure that any statements of accounts required to be prepared by the authority comply with the requirements imposed by or under this Act.
 
-(3)[^c-eb230e27add430c0980317981c2b2fd3][^c-581376dcd292d2ce20ec1e24819055da][^c-fe40bae8bf08e5a49e7a08c4d8964ca1][^c-5d8fdde670ee46ff2c314586385a2d91][^c-7fd6bc9b4b0700352535e928e0329b6f][^c-7df98834c92dbd4ef2a7bc7cf3afcca3][^c-efb853c6e0ef3f1affd8bc951eaf6621][^c-f800428a63dd50065af2eeb76cefeff9][^c-e5cc7b2c018936c746014ecbb20620f6][^c-159bb840a8f7c14f31bea31a75f02f6c][^c-702ac5dc38f68337e89ab9b813ce2ec3][^c-507760d961e98df14fdcef16abd44fdc][^c-31e0c277fd7c841c51cbd8b1f4dcb18e][^c-b080af31334176aeac9e6ddd589f3654][^c-be76c9ed8aa3cef57884321820d30f52][^M_C_913491c4-9700-466a-99d9-5541f3b479b2][^c-355a0cfe7bfb6f17843567c3af092261] A relevant authority, other than a health service body, must prepare a statement of accounts in respect of each financial year.
+(3)[^c-eb230e27add430c0980317981c2b2fd3][^c-581376dcd292d2ce20ec1e24819055da][^c-fe40bae8bf08e5a49e7a08c4d8964ca1][^c-5d8fdde670ee46ff2c314586385a2d91][^c-7fd6bc9b4b0700352535e928e0329b6f][^c-7df98834c92dbd4ef2a7bc7cf3afcca3][^c-efb853c6e0ef3f1affd8bc951eaf6621][^c-f800428a63dd50065af2eeb76cefeff9][^c-e5cc7b2c018936c746014ecbb20620f6][^c-159bb840a8f7c14f31bea31a75f02f6c][^c-702ac5dc38f68337e89ab9b813ce2ec3][^c-507760d961e98df14fdcef16abd44fdc][^c-31e0c277fd7c841c51cbd8b1f4dcb18e][^c-b080af31334176aeac9e6ddd589f3654][^c-be76c9ed8aa3cef57884321820d30f52][^M_C_913491c4-9700-466a-99d9-5541f3b479b2][^c-355a0cfe7bfb6f17843567c3af092261][^c-632599067eafc806a120292548efcd0d] A relevant authority, other than a health service body, must prepare a statement of accounts in respect of each financial year.
 
 (4) In this Act “**financial year**” means a period of 12 months ending with 31 March.
 
@@ -93,5 +93,7 @@ summary: ''
 [^M_C_913491c4-9700-466a-99d9-5541f3b479b2]: Modification: S. 3(3) excluded (4.6.2026 in respect of the financial year beginning on 1.4.2025) by [The Hampshire and the Solent Combined County Authority Regulations 2026 (S.I. 2026/595)](https://www.legislation.gov.uk/uksi/2026/595), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/595/regulation/1/2), [4(a)](https://www.legislation.gov.uk/uksi/2026/595/regulation/4/a)
 
 [^c-355a0cfe7bfb6f17843567c3af092261]: Modification: [S. 3(3)](https://www.legislation.gov.uk/ukpga/2014/2/section/3/3) modified (4.6.2026 in respect of the financial year beginning on 1.4.2026) by [The Hampshire and the Solent Combined County Authority Regulations 2026 (S.I. 2026/595)](https://www.legislation.gov.uk/uksi/2026/595), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/595/regulation/1/2), [4(b)](https://www.legislation.gov.uk/uksi/2026/595/regulation/4/b)
+
+[^c-632599067eafc806a120292548efcd0d]: Modification: [S. 3(3)](https://www.legislation.gov.uk/ukpga/2014/2/section/3/3) modified (15.12.2026 for the financial year which began on 1.4.2026) by [The Sussex and Brighton Combined County Authority (Transfer of Fire and Rescue Functions) Order 2026 (S.I. 2026/1199)](https://www.legislation.gov.uk/uksi/2026/1199), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/1199/article/1/2), [6(2)](https://www.legislation.gov.uk/uksi/2026/1199/article/6/2) (with [arts. 5](https://www.legislation.gov.uk/uksi/2026/1199/article/5), [7](https://www.legislation.gov.uk/uksi/2026/1199/article/7))
 
 [^c-4f65d1b36df5ac2679e94d0c6c1eba5a]: Textual amendment: [S. 3(9)](https://www.legislation.gov.uk/ukpga/2014/2/section/3/9) substituted (1.7.2022) by [Health and Care Act 2022 (c. 31)](https://www.legislation.gov.uk/ukpga/2022/31), [s. 186(6)](https://www.legislation.gov.uk/ukpga/2022/31/section/186/6), [Sch. 7 para. 16](https://www.legislation.gov.uk/ukpga/2022/31/schedule/7/paragraph/16); [S.I. 2022/734](https://www.legislation.gov.uk/uksi/2022/734), [reg. 2(a)](https://www.legislation.gov.uk/uksi/2022/734/regulation/2/a), [Sch.](https://www.legislation.gov.uk/uksi/2022/734/schedule) (with [regs. 13](https://www.legislation.gov.uk/uksi/2022/734/regulation/13), [29](https://www.legislation.gov.uk/uksi/2022/734/regulation/29), [30](https://www.legislation.gov.uk/uksi/2022/734/regulation/30))

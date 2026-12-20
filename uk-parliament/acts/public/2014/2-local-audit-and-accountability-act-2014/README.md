@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2014-01-30'
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2014/2
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2014/2/pdfs/ukpgaen_20140002_en.pdf
 - http://www.legislation.gov.uk/ukpga/2014/2/pdfs/ukpga_20140002_en.pdf
 - http://www.legislation.gov.uk/ukpga/2014/2/data.pdf
-pending_changes: 173
+pending_changes: 154
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -86,7 +86,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 - [Section 16 — Resignation and removal of local auditor](part-3/section-16.md)
 - [Section 17 — Appointment of auditor by specified person](part-3/section-17.md)
 
-### Part 4 — Eligibility and regulation of local auditors
+### Part 4 (affected by repeal, see note) — Eligibility and regulation of local auditors (affected by repeal, see note)[^c-6caefa8c21a66297be3140834eec1750][^c-6caefa8c21a66297be3140834eec1750]
 
 *Extent: E+W*
 
@@ -102,6 +102,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 
 #### General powers and duties of auditors
 
+- [Section 19A — Requirement to nominate lead partner](part-5/section-19a.md)
 - [Section 20 — General duties of auditors](part-5/section-20.md)
 - [Section 21 — General duties of auditors of accounts of health service bodies](part-5/section-21.md)
 - [Section 22 — Auditors' right to documents and information](part-5/section-22.md)
@@ -167,6 +168,7 @@ Be it enacted by the Queen's most Excellent Majesty, by and with the advice and 
 *Extent: E+W*
 
 - [Section 33A — Audit committees](part-7/section-33a.md)
+- [Section 33B — Review of audit and reporting arrangements at Secretary of State’s request](part-7/section-33b.md)
 - [Section 34 — Best value inspections](part-7/section-34.md)
 - [Section 35 — Examinations by the Comptroller and Auditor General](part-7/section-35.md)
 - [Section 36 — Disclosure of information](part-7/section-36.md)
@@ -241,6 +243,8 @@ SCHEDULES
 
 [^c-d689777b59ea230db37999d939f7cf9b]: Textual amendment: [Pt. 1A](https://www.legislation.gov.uk/ukpga/2014/2/part/1A) inserted (15.7.2026) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 89(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/89/1), [108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6); [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(1)(b)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/1/b)
 
-[^c-dce2fcccd23494fb76c982d335eb4e31]: Textual amendment: Pt. 2A inserted (29.4.2026 for specified purposes) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 90(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/90/1), [108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6)
+[^c-dce2fcccd23494fb76c982d335eb4e31]: Textual amendment: [Pt. 2A](https://www.legislation.gov.uk/ukpga/2014/2/part/2A) inserted (29.4.2026 for specified purposes, 27.11.2026 in so far as not already in force) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [ss. 90(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/90/1), [108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(b)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/b) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
 
-[^c-0620f9600952e1127bee5ffd462e0f76]: Textual amendment: Pt. 5A inserted (29.4.2026 for specified purposes) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 21](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/21)
+[^c-6caefa8c21a66297be3140834eec1750]: Textual amendment: Pt. 4 omitted (27.11.2026 for specified purposes) by virtue of [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 13](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/13); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(ii)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/ii) (with [reg. 6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))
+
+[^c-0620f9600952e1127bee5ffd462e0f76]: Textual amendment: [Pt. 5A](https://www.legislation.gov.uk/ukpga/2014/2/part/5A) inserted (29.4.2026 for specified purposes, 27.11.2026 for specified purposes) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(1)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/1)[(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 36 para. 21](https://www.legislation.gov.uk/ukpga/2026/23/schedule/36/paragraph/21); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(h)(iv)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/h/iv) (with [regs. 4-6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/4))

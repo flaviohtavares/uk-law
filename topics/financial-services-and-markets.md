@@ -7,8 +7,8 @@ Laws in force under the legislation.gov.uk subject heading **FINANCIAL SERVICES 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Financial Services and Markets Act 2000](../uk-parliament/acts/public/2000/8-financial-services-and-markets-act-2000/README.md) *(changes pending)* — 293 regulations on this topic made under it
-- [Financial Services and Markets Act 2023](../uk-parliament/acts/public/2023/29-financial-services-and-markets-act-2023/README.md) *(changes pending)* — 54 regulations on this topic made under it
-- [Financial Services Act 2012](../uk-parliament/acts/public/2012/21-financial-services-act-2012/README.md) *(changes pending)* — 29 regulations on this topic made under it
+- [Financial Services and Markets Act 2023](../uk-parliament/acts/public/2023/29-financial-services-and-markets-act-2023/README.md) *(changes pending)* — 55 regulations on this topic made under it
+- [Financial Services Act 2012](../uk-parliament/acts/public/2012/21-financial-services-act-2012/README.md) *(changes pending)* — 30 regulations on this topic made under it
 - [Financial Services (Banking Reform) Act 2013](../uk-parliament/acts/public/2013/33-financial-services-banking-reform-act-2013/README.md) — 22 regulations on this topic made under it
 - [Banking Act 2009](../uk-parliament/acts/public/2009/1-banking-act-2009/README.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Bank of England Act 1998](../uk-parliament/acts/public/1998/11-bank-of-england-act-1998/README.md) *(changes pending)* — 5 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-463 in force.
+464 in force.
 
 **2026**
 
@@ -40,6 +40,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Over the Counter Derivatives (Intragroup Transactions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1117-the-over-the-counter-derivatives-intragroup-transactions-regulations-2026.md) *(as originally made)*
 - [The Overseas Prudential Requirements Regime (Credit Institutions and Investment Firms) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1116-the-overseas-prudential-requirements-regime-credit-institutions-and-investment-f.md) *(as originally made)*
 - [The Payment and Electronic Money Institution Insolvency (Northern Ireland) Rules 2026](../northern-ireland/regulations/2026/0000-0499/11-the-payment-and-electronic-money-institution-insolvency-northern-ireland-rules-2/README.md)
+- [The Securitisation (Amendment and Miscellaneous Provisions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1372-the-securitisation-amendment-and-miscellaneous-provisions-regulations-2026.md) *(as originally made)*
 - [The Securitisation (Overseas STS Equivalence) (European Union, Iceland, Liechtenstein and Norway) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/550-the-securitisation-overseas-sts-equivalence-european-union-iceland-liechtenstein.md) *(as originally made)*
 
 **2025**

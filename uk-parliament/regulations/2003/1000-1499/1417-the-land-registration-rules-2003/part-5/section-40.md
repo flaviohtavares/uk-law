@@ -3,7 +3,7 @@ title: The Land Registration Rules 2003, section 40
 act: The Land Registration Rules 2003
 section: '40'
 status: revised-with-pending-changes
-text_date: '2024-03-07'
+text_date: '2026-12-03'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2003/1417/section/40
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Land Registration Rules 2003, section 40
 
-> **Warning: changes not yet applied to this text (14).** Text as at 2024-03-07. See https://www.legislation.gov.uk/changes/affected/uksi/2003/1417
+> **Warning: changes not yet applied to this text (14).** Text as at 2026-12-03. See https://www.legislation.gov.uk/changes/affected/uksi/2003/1417
 >
 > Extent: England, Wales.
 

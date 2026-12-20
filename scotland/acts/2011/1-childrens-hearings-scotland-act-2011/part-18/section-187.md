@@ -3,7 +3,7 @@ title: Children's Hearings (Scotland) Act 2011, section 187
 act: Children's Hearings (Scotland) Act 2011
 section: '187'
 status: not-yet-in-force
-text_date: '2026-03-30'
+text_date: '2026-12-01'
 extent: S
 source_url: https://www.legislation.gov.uk/asp/2011/1/section/187
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

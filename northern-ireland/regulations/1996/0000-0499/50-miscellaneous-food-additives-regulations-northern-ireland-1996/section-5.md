@@ -2,8 +2,8 @@
 title: Miscellaneous Food Additives Regulations (Northern Ireland) 1996, section 5
 act: Miscellaneous Food Additives Regulations (Northern Ireland) 1996
 section: '5'
-status: not-yet-in-force
-text_date: '1996-02-28'
+status: repealed
+text_date: '2010-01-20'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/50/section/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,22 +12,18 @@ summary: ''
 
 # Miscellaneous Food Additives Regulations (Northern Ireland) 1996, section 5
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: Northern Ireland.
 
-## 5. Sale of food additives and food containing miscellaneous additives
+## 5. Sale of food additives and food containing miscellaneous additives[^c-43e592013d6b94963e82cdcb516d55a9]
 
 *Extent: N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) No person shall sell any miscellaneous additive for use in or on food unless that additive is a permitted miscellaneous additive.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) No person shall sell any miscellaneous additive for use primarily as a carrier or carrier solvent unless that additive is a permitted miscellaneous additive listed in Schedule 4.
+## Annotations
 
-(3) No person shall sell directly to the consumer any miscellaneous additive other than a permitted miscellaneous additive.
-
-(4) No person shall sell any food having in it or on it any added miscellaneous additive other than a permitted miscellaneous additive which has been used, or is present, in or on that food without contravening any of the provisions of paragraphs (1) to (5), (7) or (8) of regulation 3.
-
-(5) No person shall sell any relevant food additive in combination with a miscellaneous additive which has been used primarily as a carrier or carrier solvent unless that miscellaneous additive has been used in respect of that relevant food additive without contravening the provisions of regulation 3(6).
+[^c-43e592013d6b94963e82cdcb516d55a9]: Textual amendment: [Regulations](https://www.legislation.gov.uk/nisr/1996/50) revoked (20.1.2010) by [The Food Additives Regulations (Northern Ireland) 2009 (S.R. 2009/416)](https://www.legislation.gov.uk/nisr/2009/416), [regs. 1](https://www.legislation.gov.uk/nisr/2009/416/regulation/1), [20](https://www.legislation.gov.uk/nisr/2009/416/regulation/20), [Sch. 2](https://www.legislation.gov.uk/nisr/2009/416/schedule/2); \[Editorial note: No historical revised versions have been created for amendments to this S.R. made prior to its final revocation. A revised version of how the S.R. stood at its first commencement is available and, to see the document content as it originally stood when it was made, select the 'Original (As Made)' version from the left-hand menu. For further details of the amendments see the List of All Changes available in 'More Resources' above\]

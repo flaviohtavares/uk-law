@@ -9,10 +9,10 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Agricultural Holdings Act 1986](../uk-parliament/acts/public/1986/5-agricultural-holdings-act-1986/README.md) *(changes pending)* — 56 regulations on this topic made under it
 - [Housing Act 1980](../uk-parliament/acts/public/1980/51-housing-act-1980/README.md) *(changes pending)* — 51 regulations on this topic made under it
 - [Housing Act 1988](../uk-parliament/acts/public/1988/50-housing-act-1988/README.md) *(changes pending)* — 41 regulations on this topic made under it
-- [Commonhold and Leasehold Reform Act 2002](../uk-parliament/acts/public/2002/15-commonhold-and-leasehold-reform-act-2002/README.md) *(changes pending)* — 36 regulations on this topic made under it
+- [Commonhold and Leasehold Reform Act 2002](../uk-parliament/acts/public/2002/15-commonhold-and-leasehold-reform-act-2002/README.md) *(changes pending)* — 37 regulations on this topic made under it
 - [Rent Act 1977](../uk-parliament/acts/public/1977/42-rent-act-1977/README.md) *(changes pending)* — 30 regulations on this topic made under it
 - [The Private Tenancies (Northern Ireland) Order 2006](../northern-ireland/orders-in-council/2006/1459-the-private-tenancies-northern-ireland-order-2006/README.md) — 28 regulations on this topic made under it
-- [Landlord and Tenant Act 1985](../uk-parliament/acts/public/1985/70-landlord-and-tenant-act-1985.md) *(changes pending)* — 25 regulations on this topic made under it
+- [Landlord and Tenant Act 1985](../uk-parliament/acts/public/1985/70-landlord-and-tenant-act-1985.md) *(changes pending)* — 26 regulations on this topic made under it
 - [Landlord and Tenant Act 1987](../uk-parliament/acts/public/1987/31-landlord-and-tenant-act-1987/README.md) *(changes pending)* — 20 regulations on this topic made under it
 - [Landlord and Tenant Act 1954](../uk-parliament/acts/public/eliz2-2-3/56-landlord-and-tenant-act-1954/README.md) *(changes pending)* — 14 regulations on this topic made under it
 - [Agricultural Holdings (Scotland) Act 2003](../scotland/acts/2003/11-agricultural-holdings-scotland-act-2003/README.md) *(changes pending)* — 12 regulations on this topic made under it
@@ -30,7 +30,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-418 in force.
+419 in force.
 
 **2026**
 
@@ -41,6 +41,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Domestic Abuse (Protection) (Scotland) Act 2021 (Consequential and Supplementary Amendments) Regulations 2026](../scotland/regulations/2026/0000-0499/133-the-domestic-abuse-protection-scotland-act-2021-consequential-and-supplementary.md) *(as originally made)*
 - [The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1195-the-hazards-in-social-housing-prescribed-requirements-england-amendment-regulati.md) *(as originally made)*
 - [The Housing Act 1988 (Assured Tenancies) (Definition of Legal Representative) (England) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/321-the-housing-act-1988-assured-tenancies-definition-of-legal-representative-englan.md) *(as originally made)*
+- [The Landlord and Tenant (Litigation Costs) (England) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1345-the-landlord-and-tenant-litigation-costs-england-regulations-2026.md) *(as originally made)*
 - [The Leasehold and Freehold Reform Act 2024 (Commencement No. 4 and Saving Provision) (England) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1128-the-leasehold-and-freehold-reform-act-2024-commencement-no-4-and-saving-provisio.md) *(as originally made)*
 - [The Private Landlord Redress Schemes (Approval and Designation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1033-the-private-landlord-redress-schemes-approval-and-designation-regulations-2026.md) *(as originally made)*
 - [The Product Security and Telecommunications Infrastructure Act 2022 (Conferral of Tribunal Jurisdiction under the Landlord and Tenant Act 1954 etc.) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/569-the-product-security-and-telecommunications-infrastructure-act-2022-conferral-of.md) *(as originally made)*

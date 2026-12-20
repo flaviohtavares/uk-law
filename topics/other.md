@@ -693,12 +693,6 @@ Headings used on very few laws, often a variant spelling of a bigger topic. [All
 ## Food, England and
 - [The Food Safety (Ships and Aircraft) (England and Scotland) Order 2003](../uk-parliament/regulations/2003/1500-1999/1895-the-food-safety-ships-and-aircraft-england-and-scotland-order-2003.md)
 
-## Forensic Medical Services
-- [Forensic Medical Services (Victims of Sexual Offences) (Scotland) Act 2021](../scotland/acts/2021/3-forensic-medical-services-victims-of-sexual-offences-scotland-act-2021.md)
-- [The Forensic Medical Services (Modification of Functions of Healthcare Improvement Scotland and Supplementary Provision) Regulations 2022](../scotland/regulations/2022/0000-0499/88-the-forensic-medical-services-modification-of-functions-of-healthcare-improvemen.md) *(as originally made)*
-- [The Forensic Medical Services (Self-Referral Evidence Retention Period) (Scotland) Regulations 2022](../scotland/regulations/2022/0000-0499/89-the-forensic-medical-services-self-referral-evidence-retention-period-scotland-r.md) *(as originally made)*
-- [The Forensic Medical Services (Victims of Sexual Offences) (Scotland) Act 2021 Commencement Regulations 2022](../scotland/regulations/2022/0000-0499/24-the-forensic-medical-services-victims-of-sexual-offences-scotland-act-2021-comme.md) *(as originally made)*
-
 ## Forensic Science
 - [The Forensic Science Regulator Act 2021 (Commencement No. 1 and Transitional Provision) Regulations 2022](../uk-parliament/regulations/2022/0500-0999/856-the-forensic-science-regulator-act-2021-commencement-no-1-and-transitional-provi.md) *(as originally made)*
 - [The Forensic Science Regulator Act 2021 (Commencement No. 2) Regulations 2023](../uk-parliament/regulations/2023/1000-1499/1049-the-forensic-science-regulator-act-2021-commencement-no-2-regulations-2023.md) *(as originally made)*

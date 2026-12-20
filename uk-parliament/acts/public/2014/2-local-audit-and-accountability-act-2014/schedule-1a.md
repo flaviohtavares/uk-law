@@ -3,7 +3,7 @@ title: Local Audit and Accountability Act 2014, Schedule 1A
 act: Local Audit and Accountability Act 2014
 section: schedule-1a
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2014/2/schedule/1a
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Audit and Accountability Act 2014, Schedule 1A
 
-> **Warning: changes not yet applied to this text (173).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
+> **Warning: changes not yet applied to this text (154).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2014/2
 >
 > Extent: England, Wales.
 
@@ -220,4 +220,4 @@ The Local Audit Office may do anything it thinks appropriate for the purposes of
 
 ## Annotations
 
-[^c-1421e1d9af7ed19c01e510070345ef94]: Textual amendment: [Sch. 1A](https://www.legislation.gov.uk/ukpga/2014/2/schedule/1A) inserted (15.7.2026 except the insertion of Sch. 1A paras. 13(1)(b)(2)-(4), 14, 15) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 34 para. 1](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/paragraph/1) (with [Sch. 34 Pt. 2](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/part/2)); [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(2)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/2)[(3)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/3)
+[^c-1421e1d9af7ed19c01e510070345ef94]: Textual amendment: [Sch. 1A](https://www.legislation.gov.uk/ukpga/2014/2/schedule/1A) inserted (15.7.2026 except the insertion of Sch. 1A paras. 13(1)(b)(2)-(4), 14, 15, 27.11.2026 in so far as not already in force) by [English Devolution and Community Empowerment Act 2026 (c. 23)](https://www.legislation.gov.uk/ukpga/2026/23), [s. 108(6)](https://www.legislation.gov.uk/ukpga/2026/23/section/108/6), [Sch. 34 para. 1](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/paragraph/1) (with [Sch. 34 Pt. 2](https://www.legislation.gov.uk/ukpga/2026/23/schedule/34/part/2)); [S.I. 2026/812](https://www.legislation.gov.uk/uksi/2026/812), [reg. 2(2)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/2)[(3)](https://www.legislation.gov.uk/uksi/2026/812/regulation/2/3); [S.I. 2026/1242](https://www.legislation.gov.uk/uksi/2026/1242), [reg. 2(f)](https://www.legislation.gov.uk/uksi/2026/1242/regulation/2/f) (with [regs. 3](https://www.legislation.gov.uk/uksi/2026/1242/regulation/3), [6](https://www.legislation.gov.uk/uksi/2026/1242/regulation/6))

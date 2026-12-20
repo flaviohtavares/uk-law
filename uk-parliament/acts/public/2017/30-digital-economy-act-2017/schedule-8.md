@@ -3,7 +3,7 @@ title: Digital Economy Act 2017, SCHEDULE 8
 act: Digital Economy Act 2017
 section: schedule-8
 status: revised
-text_date: '2026-09-30'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2017/30/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Digital Economy Act 2017, SCHEDULE 8
 
-> Text as at 2026-09-30.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -48,7 +48,7 @@ Section 56
 
 *Extent: E+W+S+N.I.*
 
-**6.** The Secretary of State for Business and Trade, in relation to the Secretary of State’s relevant business functions[^c-5d6aa148655474972732e2c2fcf22a2c].
+**6.** The Secretary of State for Business, Innovation, Science and Trade, in relation to the Secretary of State’s relevant business functions and relevant science and innovation functions[^c-35b0734537a0f82f32d6db2a9d3ca5a3].
 
 *Extent: E+W+S+N.I.*
 
@@ -72,11 +72,13 @@ Section 56
 
 *Extent: E+W+S+N.I.*
 
-**12.**[^c-b01cb2b0a0f9562bf63afb916ded7d4a] The Secretary of State for Culture, Media and Sport[^c-004400dab5cef4a4537b588feb6c277d].
+**12.**[^c-b01cb2b0a0f9562bf63afb916ded7d4a] The Secretary of State for Digital, Culture, Media and Sport[^c-c7e45b099de3c66573985e45b842e71c].
 
 **12A.**[^c-24287eb8ab7c5d75560160f763bf7c60] The Secretary of State for Energy Security and Net Zero.
 
-**12B.** The Secretary of State for Science, Innovation and Technology.
+**12B.**[^c-cdfdbd85dc1b4e6cad52297b1d4247fa] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+**12C.**[^c-02fd8684728989b7bb8dd9c12de0cc15] The Chancellor of the Duchy of Lancaster in relation to their relevant CO AI functions.
 
 *Extent: E+W+S+N.I.*
 
@@ -204,7 +206,10 @@ in respect of the taking of action in connection with fraud against a public aut
 **41A.**[^c-71e6f769413d869bdebaa2ea0eaf9719] In this Part of this Schedule—
 
 - “**relevant business function**” has the meaning given in article 11(3) of the 2023 Transfer of Functions Order;
-- “**the 2023 Transfer of Functions Order**” means the Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 ([S.I. 2023/424](https://www.legislation.gov.uk/uksi/2023/424)).
+- “[^c-cece0ef9e571e3c47c2c08e2d845a8ba]**relevant CO AI function**” has the meaning given in article 8(2) of the 2026 Transfer of Functions Order;
+- “**relevant science and innovation function**” has the meaning given in article 4(3) of the 2026 Transfer of Functions Order;
+- “**the 2023 Transfer of Functions Order**” means the Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 ([S.I. 2023/424](https://www.legislation.gov.uk/uksi/2023/424));
+- “[^c-457c1cbb6ceb06c7d811eef4baa36fd2]**the 2026 Transfer of Functions Order**” means the Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147).
 
 ### PART 2 — WELSH BODIES[^c-5fe5d2e7fbff0a76c65263d414f8495e]
 
@@ -296,25 +301,33 @@ in respect of the taking of action in connection with fraud against a public aut
 
 [^c-65eefb99e54cc3cda378856f3ca2d714]: Textual amendment: Sch. 8 Pt. 1 heading inserted (E.W.) (26.4.2018) by [The Digital Government (Welsh Bodies) (Wales) Regulations 2018 (S.I. 2018/551)](https://www.legislation.gov.uk/wsi/2018/551), [reg. 1(2)](https://www.legislation.gov.uk/wsi/2018/551/regulation/1/2), [Sch. para. 5(2)](https://www.legislation.gov.uk/wsi/2018/551/schedule/paragraph/5/2)
 
-[^c-5d6aa148655474972732e2c2fcf22a2c]: Textual amendment: Words in [Sch. 8 para. 6](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/6) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-35b0734537a0f82f32d6db2a9d3ca5a3]: Textual amendment: Words in Sch. 8 para. 6 substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
-[^c-411eb03f6a9cc3db6dd58d4f464f2301]: Textual amendment: Words in [Sch. 8 para. 9](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/9) substituted (30.10.2024) by [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 13(d)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/13/d) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
+[^c-411eb03f6a9cc3db6dd58d4f464f2301]: Textual amendment: Words in Sch. 8 para. 9 substituted (30.10.2024) by [The Transfer of Functions (Secretary of State for Housing, Communities and Local Government) Order 2024 (S.I. 2024/991)](https://www.legislation.gov.uk/uksi/2024/991), [art. 1(2)](https://www.legislation.gov.uk/uksi/2024/991/article/1/2), [Sch. para. 13(d)](https://www.legislation.gov.uk/uksi/2024/991/schedule/paragraph/13/d) (with [art. 7](https://www.legislation.gov.uk/uksi/2024/991/article/7))
 
 [^c-b01cb2b0a0f9562bf63afb916ded7d4a]: Textual amendment: Sch. 8 para. 12 substituted (8.11.2017) by virtue of [The Transfer of Functions (Secretary of State for Digital, Culture, Media and Sport) Order 2017 (S.I. 2017/979)](https://www.legislation.gov.uk/uksi/2017/979), [art. 1(2)](https://www.legislation.gov.uk/uksi/2017/979/article/1/2), [Sch. para. 6(b)](https://www.legislation.gov.uk/uksi/2017/979/schedule/paragraph/6/b) (with [art. 7](https://www.legislation.gov.uk/uksi/2017/979/article/7))
 
-[^c-004400dab5cef4a4537b588feb6c277d]: Textual amendment: Words in [Sch. 8 para. 12](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/12) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-c7e45b099de3c66573985e45b842e71c]: Textual amendment: Words in Sch. 8 para. 12 substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
-[^c-24287eb8ab7c5d75560160f763bf7c60]: Textual amendment: [Sch. 8 paras. 12A](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/12A), [12B](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/12B) inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(c)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/c) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-24287eb8ab7c5d75560160f763bf7c60]: Textual amendment: Sch. 8 paras. 12A, 12B inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(c)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/c) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-cdfdbd85dc1b4e6cad52297b1d4247fa]: Textual amendment: Sch. 8 para. 12B omitted (3.12.2026) by virtue of [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(c)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/c) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-02fd8684728989b7bb8dd9c12de0cc15]: Textual amendment: Sch. 8 para. 12C inserted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(d)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/d) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-394abbe1afdf2c1dc4cfeb2fd0976843]: Textual amendment: Words in Sch. 8 para. 27 substituted (1.8.2019) by [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [14(2)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/14/2)
 
-[^c-51a3312f0451ad9f8e94797d211c60fa]: Textual amendment: [Sch. 8 para. 32A](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/32A) inserted (1.8.2019) by [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [14(3)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/14/3)
+[^c-51a3312f0451ad9f8e94797d211c60fa]: Textual amendment: Sch. 8 para. 32A inserted (1.8.2019) by [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [14(3)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/14/3)
 
-[^c-5c30fcf2c88ab9f491bd3be396d40013]: Textual amendment: [Sch. 8 paras. 33-40](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/33) omitted (1.8.2019) by virtue of [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [14(4)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/14/4)
+[^c-5c30fcf2c88ab9f491bd3be396d40013]: Textual amendment: Sch. 8 paras. 33-40 omitted (1.8.2019) by virtue of [The Higher Education and Research Act 2017 (Further Implementation etc.) Regulations 2019 (S.I. 2019/1027)](https://www.legislation.gov.uk/uksi/2019/1027), [regs. 1](https://www.legislation.gov.uk/uksi/2019/1027/regulation/1), [14(4)](https://www.legislation.gov.uk/uksi/2019/1027/regulation/14/4)
 
 [^c-7cf902cd7f56f6b4212843d3ded37343]: Textual amendment: Sch. 8 para. 41 substituted (26.4.2018) by [The Digital Government (Welsh Bodies) (Wales) Regulations 2018 (S.I. 2018/551)](https://www.legislation.gov.uk/wsi/2018/551), [reg. 1(2)](https://www.legislation.gov.uk/wsi/2018/551/regulation/1/2), [Sch. para. 5(3)](https://www.legislation.gov.uk/wsi/2018/551/schedule/paragraph/5/3)
 
-[^c-71e6f769413d869bdebaa2ea0eaf9719]: Textual amendment: [Sch. 8 para. 41A](https://www.legislation.gov.uk/ukpga/2017/30/schedule/8/paragraph/41A) inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(d)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/d) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-71e6f769413d869bdebaa2ea0eaf9719]: Textual amendment: Sch. 8 para. 41A inserted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 18(8)(d)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/18/8/d) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+
+[^c-cece0ef9e571e3c47c2c08e2d845a8ba]: Textual amendment: Words in Sch. 8 para. 41A inserted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(e)(i)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/e/i) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
+
+[^c-457c1cbb6ceb06c7d811eef4baa36fd2]: Textual amendment: Words in Sch. 8 para. 41A inserted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 14(4)(e)(ii)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/14/4/e/ii) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-5fe5d2e7fbff0a76c65263d414f8495e]: Textual amendment: Sch. 8 Pt. 2 inserted (E.W.) (26.4.2018) by [The Digital Government (Welsh Bodies) (Wales) Regulations 2018 (S.I. 2018/551)](https://www.legislation.gov.uk/wsi/2018/551), [reg. 1(2)](https://www.legislation.gov.uk/wsi/2018/551/regulation/1/2), [Sch. para. 5(4)](https://www.legislation.gov.uk/wsi/2018/551/schedule/paragraph/5/4)
 

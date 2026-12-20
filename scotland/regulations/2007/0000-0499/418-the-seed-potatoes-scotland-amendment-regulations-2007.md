@@ -3,15 +3,15 @@ title: The Seed Potatoes (Scotland) Amendment Regulations 2007
 id: ssi/2007/418
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-09-05'
-text_date: null
-extent: null
+text_date: '2007-09-30'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/418
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/418/pdfs/ssien_20070418_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/418/pdfs/ssi_20070418_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/418/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/418/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Seed Potatoes (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-09-30. See https://www.legislation.gov.uk/changes/affected/ssi/2007/418
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 418
 
@@ -44,15 +48,15 @@ The Scottish Ministers make these Regulations in exercise of the powers conferre
 
 They have consulted with representatives of such interests as appear to them to be concerned in accordance with section 16(1) of that Act.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-f1cefbf1333922410e84642b877c998d]
 
 These Regulations may be cited as the Seed Potatoes (Scotland) Amendment Regulations 2007 and come into force on 30th September 2007.
 
-## 2. Amendments to the Seed Potatoes (Scotland) Regulations 2000
+## 2. Amendments to the Seed Potatoes (Scotland) Regulations 2000[^c-44a3af7156dd24e52201316fb3e92d20]
 
 The Seed Potatoes (Scotland) Regulations 2000[^f00002] are amended in accordance with regulations 3 to 16 of these Regulations.
 
-## 3. Amendment of regulation 2 (interpretation)
+## 3. Amendment of regulation 2 (interpretation)[^c-fbd886774a7666b6b10bb0c9b58898cf]
 
 In regulation 2(1) (interpretation)–
 
@@ -79,7 +83,7 @@ In regulation 2(1) (interpretation)–
   ; and
 - (b) in the definition of “official label”, in paragraphs (a) and (b), both times where it appears, omit “or 2” and insert “, 2 or 2A”.
 
-## 4. Amendment of regulation 4 (classification of seed potatoes)
+## 4. Amendment of regulation 4 (classification of seed potatoes)[^c-1d3125c2c08b16cece3e6d7cf4734f52]
 
 In regulation 4(1) (classification of seed potatoes)–
 
@@ -91,7 +95,7 @@ In regulation 4(1) (classification of seed potatoes)–
 
   .
 
-## 5. Amendment of regulation 8 (marketing of seed potatoes)
+## 5. Amendment of regulation 8 (marketing of seed potatoes)[^c-fc543f3979a2316d60db34e041164e1e]
 
 In regulation 8(1) (marketing of seed potatoes)–
 
@@ -103,7 +107,7 @@ In regulation 8(1) (marketing of seed potatoes)–
 
   .
 
-## 6. Amendment inserting regulations 8A to 8E (marketing of test and trial seed potatoes)
+## 6. Amendment inserting regulations 8A to 8E (marketing of test and trial seed potatoes)[^c-fbbc6227f64f30b9670d6c42f9bda05a]
 
 After regulation 8 insert–
 
@@ -176,7 +180,7 @@ After regulation 8 insert–
 
 .
 
-## 7. Amendment of regulation 9 (labelling of seed potatoes)
+## 7. Amendment of regulation 9 (labelling of seed potatoes)[^c-40b7475edbb44b1cc1a0248e471a14a4]
 
 In regulation 9(1) (labelling of seed potatoes)–
 
@@ -187,19 +191,19 @@ In regulation 9(1) (labelling of seed potatoes)–
   ;
 - (b) in sub-paragraph (c) omit “either” and insert “each”.
 
-## 8. Amendment of regulation 10 (sealing of packages)
+## 8. Amendment of regulation 10 (sealing of packages)[^c-7c3695c9bba2b58ad3dab6aa609c863c]
 
 In regulation 10(1) (sealing of packages), omit “pre-basic or basic”, and insert “pre-basic, basic or test and trial”.
 
-## 9. Amendment of regulation 15 (retail sales of seed potatoes)
+## 9. Amendment of regulation 15 (retail sales of seed potatoes)[^c-3d12b2e8d7c5e413327904abdb8f10c2]
 
 In regulation 15 (retail sales of seed potatoes), in paragraph (1), immediately before “seed potatoes”, where it first appears, insert “pre-basic or basic”.
 
-## 10. Amendment of regulation 17 (information regarding seed potatoes)
+## 10. Amendment of regulation 17 (information regarding seed potatoes)[^c-f58bdb121072136a878014b2f0c4e5fa]
 
 In regulation 17 (information regarding seed potatoes), each time where it appears, omit “pre-basic seed potatoes or basic seed potatoes” and insert “pre-basic, basic or test and trial seed potatoes”.
 
-## 11. Amendment of Schedule 1 (classification: certification conditions)
+## 11. Amendment of Schedule 1 (classification: certification conditions)[^c-a581d6e7285e159bde8bd27c3d25b499]
 
 In Schedule 1 (classification: certification conditions)–
 
@@ -212,7 +216,7 @@ In Schedule 1 (classification: certification conditions)–
   ; and
 - (b) in paragraph 4, in sub-paragraph (c), after “basic” insert “or test and trial”.
 
-## 12. Amendment of Schedule 2 (classification: source material, other requirements and tolerances)
+## 12. Amendment of Schedule 2 (classification: source material, other requirements and tolerances)[^c-5dabb431e8ff3419be9475eab5996589]
 
 In Schedule 2 (classification: source material, other requirements and tolerances) for paragraph 1 substitute–
 
@@ -229,11 +233,11 @@ In Schedule 2 (classification: source material, other requirements and tolerance
 
 .
 
-## 13. Amendment of Schedule 3 (particulars to be specified in a crop inspection report)
+## 13. Amendment of Schedule 3 (particulars to be specified in a crop inspection report)[^c-c2834703e2e7613d86457f7d4c2a3e07]
 
 In Schedule 3 (particulars to be specified in a crop inspection report), in paragraph 5 omit “or “Basic seed potatoes”” and insert “, “Basic seed potatoes” or “Test and trial seed potatoes””.
 
-## 14. Amendment of Schedule 4 (requirements as to varietal purity and size)
+## 14. Amendment of Schedule 4 (requirements as to varietal purity and size)[^c-96a13af750002a39703532dad39bc6b2]
 
 In Schedule 4 (requirements as to varietal purity and size), in paragraph 4–
 
@@ -241,7 +245,7 @@ In Schedule 4 (requirements as to varietal purity and size), in paragraph 4–
 - (b) in sub-paragraph (1)(a), after “basic”, insert “or test and trial”; and
 - (c) in sub-paragraph (4)(a) for “2%” substitute “3%”.
 
-## 15. Amendment to Schedule 6 (official labels)
+## 15. Amendment to Schedule 6 (official labels)[^c-e0171becb01e52be4c761ce4ff9fce90]
 
 In Schedule 6 (official labels)–
 
@@ -275,7 +279,7 @@ In Schedule 6 (official labels)–
   - (i) omit “(1)”; and
   - (ii) omit “or 2” and insert “, 2 or 2A”.
 
-## 16. Amendment of Schedule 7 (tolerances for diseases, pests, damage and defects)
+## 16. Amendment of Schedule 7 (tolerances for diseases, pests, damage and defects)[^c-e46db2b380dd548bafaad9ece32e008b]
 
 In Schedule 7 (tolerances for diseases, pests, damage and defects)–
 
@@ -331,10 +335,42 @@ No Regulatory Impact Assessment has been prepared in respect of these Regulation
 
 [^f00001]: Footnote: [1964 (c. 14)](https://www.legislation.gov.uk/ukpga/1964/14); section 16 was amended by the European Communities Act [1972 (c. 68)](https://www.legislation.gov.uk/ukpga/1972/68), section 4(1) and paragraph 5(1) and (2) of Schedule 4 and by the Agriculture Act [1986 (c. 49)](https://www.legislation.gov.uk/ukpga/1986/49), section 2. Section 16 is applied to seed potatoes by section 29(1); section 29 was amended by the European Communities Act 1972, section 4(1) and paragraph 5(4) of Schedule 4. See section 38 for the definition of “the Minister”. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-f1cefbf1333922410e84642b877c998d]: Commencement: Reg. 1 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-44a3af7156dd24e52201316fb3e92d20]: Commencement: Reg. 2 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
 [^f00002]: Footnote: [S.S.I. 2000/201](https://www.legislation.gov.uk/ssi/2000/201), as amended by [S.S.I. 2005/280](https://www.legislation.gov.uk/ssi/2005/280).
+
+[^c-fbd886774a7666b6b10bb0c9b58898cf]: Commencement: Reg. 3 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
 
 [^f00003]: Footnote: O.J. No. L 362, 9.12.2004, p.21.
 
 [^f00004]: Footnote: S.I. [2001/3510](https://www.legislation.gov.uk/uksi/2001/3510).
 
 [^f00005]: Footnote: O.J. No. L. 268, 18.10.2003, p.1.
+
+[^c-1d3125c2c08b16cece3e6d7cf4734f52]: Commencement: Reg. 4 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-fc543f3979a2316d60db34e041164e1e]: Commencement: Reg. 5 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-fbbc6227f64f30b9670d6c42f9bda05a]: Commencement: Reg. 6 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-40b7475edbb44b1cc1a0248e471a14a4]: Commencement: Reg. 7 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-7c3695c9bba2b58ad3dab6aa609c863c]: Commencement: Reg. 8 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-3d12b2e8d7c5e413327904abdb8f10c2]: Commencement: Reg. 9 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-f58bdb121072136a878014b2f0c4e5fa]: Commencement: Reg. 10 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-a581d6e7285e159bde8bd27c3d25b499]: Commencement: Reg. 11 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-5dabb431e8ff3419be9475eab5996589]: Commencement: Reg. 12 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-c2834703e2e7613d86457f7d4c2a3e07]: Commencement: Reg. 13 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-96a13af750002a39703532dad39bc6b2]: Commencement: Reg. 14 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-e0171becb01e52be4c761ce4ff9fce90]: Commencement: Reg. 15 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
+
+[^c-e46db2b380dd548bafaad9ece32e008b]: Commencement: Reg. 16 in force at 30.9.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/418/regulation/1)
