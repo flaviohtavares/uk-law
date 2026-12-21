@@ -3,16 +3,16 @@ title: The National Health Service (Charges for Drugs and Appliances) and (Trave
 id: uksi/2008/571
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-03-03'
-text_date: '2008-04-01'
+text_date: '2015-04-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/571
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/571/pdfs/uksiem_20080571_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/571/pdfs/uksi_20080571_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/571/data.pdf
-pending_changes: 6
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The National Health Service (Charges for Drugs and Appliances) and (Travel Expenses and Remission of Charges) Amendment Regulations 2008
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2008-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2008/571
+> Text as at 2015-04-01.
 >
 > Extent: England, Wales.
 
@@ -92,86 +92,29 @@ The Secretary of State for Health makes the following Regulations in exercise of
 - (d) for “£150.75”, “£156.60”; and
 - (e) for “£220.50”, “£229.05”.
 
-## 3. Amendment of regulation 2 of the Charges Regulations[^c-97f31417f408281911c7b998a23af6c7]
+## 3. Amendment of regulation 2 of the Charges Regulations[^c-1f4f4e04469526fd774f5b694983398f]
 
-(1) Regulation 2 of the Charges Regulations (interpretation) is amended as follows.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) After the definition of “the 2000 Act”, insert—
+## 4. Amendment of regulation 3 of the Charges Regulations[^c-4d6332c0ad4d48bc1852388eace6ccbc]
 
-> - “the 2006 Act” means the National Health Service Act 2006[^f00004];
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-.
+## 5. Amendment of regulation 4 of the Charges Regulations[^c-74532fdf139a928684a8210be41b7f88]
 
-(3) After the definition of “chemist”, insert—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> - “detainee” means a person who is detained—
->   - (a) under the Immigration Act 1971[^f00005] or section 62 of the Nationality, Immigration and Asylum Act 2002 (detention by the Secretary of State)[^f00006]; and
->   - (b) in a removal centre in which medical, dental, ophthalmic, pharmaceutical or nursing services are provided under the 2006 Act by, or under arrangements made by, a Primary Care Trust otherwise than by virtue of section 21(5) of the 2006 Act (provision of services etc),
->
->   and for the purposes of this definition, “removal centre” has the same meaning as in section 147 of the Immigration and Asylum Act 1999 (interpretation of Part VIII)[^f00007];.
+## 6. Amendment of regulation 7A of the Charges Regulations[^c-6fe9deda3b1dfc27716c6da4647dad0c]
 
-.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 4. Amendment of regulation 3 of the Charges Regulations[^c-8fc4aa3e261f5fd7b5250e573eb5b9c9]
+## 7. Amendments of the Charges Regulations concerning detainees[^c-d745b20f278b1b4b74d4d41a784b71fa]
 
-(1) Regulation 3 of the Charges Regulations (supply of drugs and appliances by chemists) is amended as follows.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) In paragraph (1), for “paragraph (3)”, substitute “paragraphs (3) and (3A)”.
+## 8. Transitional provision relating to the Charges Regulations[^c-db9cb0b5358c7d9480bcf92dbd853c96]
 
-(3) After paragraph (3), insert—
-
-> (3A) No charges shall be made and recovered under paragraph (1) where there is exemption under regulation 7A(2).
-
-.
-
-## 5. Amendment of regulation 4 of the Charges Regulations[^c-bacf684d6d8d94fec648eed93601be70]
-
-In regulation 4 of the Charges Regulations (supply of drugs and appliances by doctors), in paragraph (3)—
-
-- (a) at the end of sub-paragraph (c), for the full stop substitute “; or”; and
-- (b) after sub-paragraph (c), insert—
-
-  > - (d) there is exemption under regulation 7A(2).
-
-  .
-
-## 6. Amendment of regulation 7A of the Charges Regulations[^c-5afff4d3146c474b27c6c777578fc9eb]
-
-(1) Regulation 7A of the Charges Regulations (exemption from charges for prisoners)[^f00008] is amended as follows.
-
-(2) Regulation 7A is re-numbered as paragraph (1) of that regulation.
-
-(3) After paragraph (1) as re-numbered insert—
-
-> (2) No charge shall be payable under regulation 3(1) or 4 by a person in respect of the supply of drugs or appliances ordered on a non-electronic prescription form—
->
-> - (a) where that person was a prisoner at the time that the non-electronic prescription form was issued to him by a prescriber; and
-> - (b) where that non-electronic prescription form has printed upon it—
->   - (i) the letters “HMP”; and
->   - (ii) the name and address of the prison in which the prisoner was issued with that non-electronic prescription form.
->
-> (3) For the purposes of paragraph (2), “prisoner” means a person detained in a prison.
-
-.
-
-## 7. Amendments of the Charges Regulations concerning detainees[^c-d41efd6a08d319ad282cedf87fb89ccd]
-
-After regulation 7A of the Charges Regulations (exemption from charges for prisoners), insert—
-
-> **7B. Exemption from charges for detainees**
->
-> A detainee shall not be liable to pay any charge under these Regulations.
-
-.
-
-## 8. Transitional provision relating to the Charges Regulations[^c-fe94ce57aa41ebf237a5df0c8504509f]
-
-Where, on or after 1st April 2008—
-
-- (a) any appliance specified in Schedule 1 to the Charges Regulations is supplied pursuant to an order given before that date; or
-- (b) any pre-payment certificate is granted under regulation 9 of the Charges Regulations pursuant to an application under that regulation which was received before that date,
-
-- the Charges Regulations shall have effect in relation to that supply, or as the case may be, the grant of, or any refund in relation to, that certificate, as if these Regulations had not come into force.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 9. Amendment of regulation 2 of the Travel Expenses and Remission of Charges Regulations[^c-46ddb9394661313ace4905e971435b5a]
 
@@ -241,27 +184,17 @@ A full regulatory impact assessment has not been produced for this instrument as
 
 [^c-50d32fdacd2f6766c918aa9b43d1c861]: Commencement: Reg. 2 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
 
-[^c-97f31417f408281911c7b998a23af6c7]: Commencement: Reg. 3 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
+[^c-1f4f4e04469526fd774f5b694983398f]: Textual amendment: [Reg. 3](https://www.legislation.gov.uk/uksi/2008/571/regulation/3) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
-[^f00004]: Footnote: [2006 c.41](https://www.legislation.gov.uk/ukpga/2006/41).
+[^c-4d6332c0ad4d48bc1852388eace6ccbc]: Textual amendment: [Reg. 4](https://www.legislation.gov.uk/uksi/2008/571/regulation/4) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
-[^f00005]: Footnote: [1971 c.77](https://www.legislation.gov.uk/ukpga/1971/77).
+[^c-74532fdf139a928684a8210be41b7f88]: Textual amendment: [Reg. 5](https://www.legislation.gov.uk/uksi/2008/571/regulation/5) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
-[^f00006]: Footnote: [2002 c.41](https://www.legislation.gov.uk/ukpga/2002/41); section 62 was amended by the Prevention of Terrorism Act [2005 (c.2)](https://www.legislation.gov.uk/ukpga/2005/2), section 16(2)(c).
+[^c-6fe9deda3b1dfc27716c6da4647dad0c]: Textual amendment: [Reg. 6](https://www.legislation.gov.uk/uksi/2008/571/regulation/6) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
-[^f00007]: Footnote: [1999 c.33](https://www.legislation.gov.uk/ukpga/1999/33); section 147 was amended by the Nationality, Immigration and Asylum Act 2002, sections 62(14) and 66.
+[^c-d745b20f278b1b4b74d4d41a784b71fa]: Textual amendment: [Reg. 7](https://www.legislation.gov.uk/uksi/2008/571/regulation/7) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
-[^c-8fc4aa3e261f5fd7b5250e573eb5b9c9]: Commencement: Reg. 4 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
-
-[^c-bacf684d6d8d94fec648eed93601be70]: Commencement: Reg. 5 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
-
-[^c-5afff4d3146c474b27c6c777578fc9eb]: Commencement: Reg. 6 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
-
-[^f00008]: Footnote: Regulation 7A was inserted by [S.I. 2004/663](https://www.legislation.gov.uk/uksi/2004/663).
-
-[^c-d41efd6a08d319ad282cedf87fb89ccd]: Commencement: Reg. 7 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
-
-[^c-fe94ce57aa41ebf237a5df0c8504509f]: Commencement: Reg. 8 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
+[^c-db9cb0b5358c7d9480bcf92dbd853c96]: Textual amendment: [Reg. 8](https://www.legislation.gov.uk/uksi/2008/571/regulation/8) revoked (1.4.2015) by [The National Health Service (Charges for Drugs and Appliances) Regulations 2015 (S.I. 2015/570)](https://www.legislation.gov.uk/uksi/2015/570), [reg. 1](https://www.legislation.gov.uk/uksi/2015/570/regulation/1), [Sch. 3](https://www.legislation.gov.uk/uksi/2015/570/schedule/3)
 
 [^c-46ddb9394661313ace4905e971435b5a]: Commencement: Reg. 9 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/571/regulation/1/1)
 

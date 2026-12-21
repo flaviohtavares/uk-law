@@ -9,7 +9,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [School Standards and Framework Act 1998](../../uk-parliament/acts/public/1998/31-school-standards-and-framework-act-1998/README.md) *(changes pending)* — 720 regulations on this topic made under it
 - [Education Act 1996](../../uk-parliament/acts/public/1996/56-education-act-1996/README.md) *(changes pending)* — 491 regulations on this topic made under it
 - [Education Reform Act 1988](../../uk-parliament/acts/public/1988/40-education-reform-act-1988/README.md) *(changes pending)* — 411 regulations on this topic made under it
-- [Education Act 2002](../../uk-parliament/acts/public/2002/32-education-act-2002/README.md) *(changes pending)* — 396 regulations on this topic made under it
+- [Education Act 2002](../../uk-parliament/acts/public/2002/32-education-act-2002/README.md) *(changes pending)* — 395 regulations on this topic made under it
 - [Teaching and Higher Education Act 1998](../../uk-parliament/acts/public/1998/30-teaching-and-higher-education-act-1998/README.md) *(changes pending)* — 303 regulations on this topic made under it
 - [Further and Higher Education Act 1992](../../uk-parliament/acts/public/1992/13-further-and-higher-education-act-1992/README.md) *(changes pending)* — 276 regulations on this topic made under it
 - [Education (Scotland) Act 1980](../../uk-parliament/acts/public/1980/44-education-scotland-act-1980/README.md) *(changes pending)* — 220 regulations on this topic made under it
@@ -85,7 +85,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4613 in force, by year:
+4612 in force, by year:
 
 | year | in force |
 |---|---|
@@ -108,7 +108,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2010](2010.md) | 118 |
 | [2009](2009.md) | 102 |
 | [2008](2008.md) | 129 |
-| [2007](2007.md) | 195 |
+| [2007](2007.md) | 194 |
 | [2006](2006.md) | 170 |
 | [2005](2005.md) | 192 |
 | [2004](2004.md) | 154 |

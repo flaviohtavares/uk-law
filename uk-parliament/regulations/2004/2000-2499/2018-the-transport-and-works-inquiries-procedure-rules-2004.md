@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2004-07-25'
-text_date: '2023-08-11'
+text_date: '2026-11-20'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2004/2018
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Transport and Works (Inquiries Procedure) Rules 2004
 
-> Text as at 2023-08-11.
+> Text as at 2026-11-20.
 >
 > Extent: England, Wales.
 
@@ -190,7 +190,7 @@ shall within 6 weeks from the date of such notice or, where a pre-inquiry meetin
 - (a) when required by notice in writing from the Secretary of State or the inspector provide such further information about the matters contained in the statement as the Secretary of State or the inspector may specify; and
 - (b) at the same time send a copy of such further information to any other person on whom the statement of case has been served.
 
-(6) Unless a statement of matters has already been served pursuant to rule 6(2), the Secretary of State shall, within 12 weeks from the starting date, serve such a statement on the applicant, each statutory objector and any person from whom he has required a statement of case.
+(6) Unless a statement of matters has already been served pursuant to rule 6(2), the Secretary of State shall, within 12 *(Extent: E.)* *(affected by repeal, see note)*[^c-8d31372444b7ae67f0fdb26a80bee468] 10 *(Extent: E.)* weeks from the starting date, serve such a statement on the applicant, each statutory objector and any person from whom he has required a statement of case.
 
 (7) The Secretary of State may amend a statement of matters served under paragraph (6) or rule 6(2) at any time up to 6 weeks before the commencement of the inquiry.
 
@@ -210,21 +210,34 @@ shall within 6 weeks from the date of such notice or, where a pre-inquiry meetin
 
 (1) Where a pre-inquiry meeting is held pursuant to rule 6, the inspector shall at that meeting—
 
-- (a) propose a timetable for the proceedings at, or at part of, the inquiry, and
+- (a) propose a timetable for the proceedings at, or at part of, the inquiry, and *(Extent: E.)* *(affected by repeal, see note)*[^c-036af533ff3dafdd34782c1b54783887]
+
+*Extent: E.*
+
+- (aa)[^c-03a36a52fe153a9d191f31e2d299eb7b] propose the date on which the inquiry must close, being no later than the date falling three months after the date on which it commences, and
 - (b) specify the date by which any proof of evidence and summary sent in accordance with rule 16(1) shall be received by him,
 
-and shall arrange for written notice to be given of the date so specified to every person entitled to appear at the inquiry.
+and shall arrange for written notice to be given of the date so specified *(Extent: E.)* *(affected by repeal, see note)*[^c-3a1e4da06098e26719ce0a3ff873f2ec] of the date specified under sub-paragraph (b) *(Extent: E.)* to every person entitled to appear at the inquiry.
 
 (2) The inspector shall arrange—
 
-- (a) after the conclusion of a pre-inquiry meeting held pursuant to rule 6 for a copy of the timetable for the proceedings to be sent to the Secretary of State for approval; and
-- (b) following such approval for a copy of the timetable for the proceedings to be sent to every person entitled to appear at the inquiry.
+- (a) after the conclusion of a pre-inquiry meeting held pursuant to rule 6 for a copy of the timetable and the date on which the inquiry must close *(Extent: E.)*[^c-09758706f0e32766434f19295f6ed10b] for the proceedings to be sent to the Secretary of State for approval; and
+- (b) following such approval for a copy of the timetable and the date on which the inquiry must close *(Extent: E.)* for the proceedings to be sent to every person entitled to appear at the inquiry.
 
 (3) The inspector may subsequently vary the timetable mentioned in paragraph (2) but he shall not do so before the start of the inquiry without the approval of the Secretary of State.
 
-(4) Where a pre-inquiry meeting is held pursuant to rule 8 the inspector may arrange a timetable for the proceedings at, or at part of, the inquiry and may at any time vary the timetable.
+(4 (Extent: E.) (affected by repeal, see note))[^c-2a4bf61c3178c63c1df84bd7e93ca27e] Where a pre-inquiry meeting is held pursuant to rule 8 the inspector may arrange a timetable for the proceedings at, or at part of, the inquiry and may at any time vary the timetable. *(Extent: E.)* *(affected by repeal, see note)*[^c-2a4bf61c3178c63c1df84bd7e93ca27e]
+
+(4 (Extent: E.)) Where a pre-inquiry meeting is held pursuant to rule 8, the inspector— *(Extent: E.)*
+
+- (a (Extent: E.)) may arrange a timetable for the proceedings at, or at part of, the inquiry and may at any time vary the timetable; and *(Extent: E.)*
+- (b (Extent: E.)) must set the date on which the inquiry must close, being no later than the date falling three months after the date on which it commences. *(Extent: E.)*
 
 (5) An inspector may specify in a timetable arranged under paragraph (4) a date by which any proof of evidence and summary required by rule 16(1) to be sent to him shall be so sent.
+
+*Extent: E.*
+
+(6)[^c-49ae2a3bd9f6270ca714caa9d8ea6bd3] The inspector may, with the consent of the Secretary of State, subsequently vary or suspend the date on which the inquiry must close.
 
 ## 10. Notification of appointment of assessor[^c-7804fe0ce56ba31f0cdf0eeed3810c3c]
 
@@ -300,7 +313,7 @@ and paragraph (3) shall apply to a variation of a date as it applied to the date
 
 (8) Any notice posted pursuant to paragraph (6) (a) or (b) shall be readily visible to and legible by members of the public provided that where the notice is, without any fault or intention of the applicant, removed, obscured or defaced before the commencement of the inquiry, he shall be treated as having complied with the requirements of those sub-paragraphs if he has taken reasonable steps for the protection of the notice and, if need be, its replacement.
 
-(9) Any notice of inquiry posted or published pursuant to paragraph (6) shall contain a statement of the date, time and place of the inquiry, and of the relevant section under which the application has been made, together with a sufficient description of the proposals in the application to identify their location with or without reference to a specified map.
+(9) Any notice of inquiry posted or published pursuant to paragraph (6) shall contain a statement of the date, time and place *(Extent: E.)* *(affected by repeal, see note)*[^c-1c6627840915638e7e08f0d38265c17f] date, time, the date on which the inquiry must close, and place *(Extent: E.)* of the inquiry, and of the relevant section under which the application has been made, together with a sufficient description of the proposals in the application to identify their location with or without reference to a specified map.
 
 ## 14. Appearances at inquiry[^c-8677775e0dc8dc6a04dc6743292d62a4]
 
@@ -398,11 +411,20 @@ which he considers to be irrelevant or repetitious but, where he refuses to perm
 
 ## 20. Procedure after inquiry[^c-4d1b3d24d53237acafeccc16ea0b31e1]
 
-(1) After the close of an inquiry, the inspector shall make a report in writing to the Secretary of State, which shall include his conclusions and his recommendations or his reasons for not making any recommendations.
+(1) After the close of an inquiry *(Extent: E.)* *(affected by repeal, see note)*[^c-4cbba1848c50f4bdfc5d157a711a4da4] By the end of the period of 3 months beginning with the date on which the inquiry is completed *(Extent: E.)*, the inspector shall make a report in writing to the Secretary of State, which shall include his conclusions and his recommendations or his reasons for not making any recommendations.
 
 (2) Where an assessor has been appointed, he may, after the close of the inquiry, make a report in writing to the inspector in respect of the matters on which he was appointed to advise.
 
 (3) Where an assessor makes a report in accordance with paragraph (2), the inspector shall append it to his own report and shall state in his own report how far he agrees or disagrees with the assessor’s report and, where he disagrees with the assessor, his reasons for that disagreement.
+
+*Extent: E.*
+
+(3A)[^c-27feffa3b37f11ec498e711776a9ab97] The Secretary of State must determine an application by the end of the period of three months beginning with the later of—
+
+- (a) the date on which the Secretary of State receives the report made pursuant to paragraph (1), and
+- (b) the date on which the Secretary of State receives the last of any additional information requested following receipt of that report.
+
+(3B (Extent: E.)) The Secretary of State must notify the applicant and any objector of the date for determination of the application. *(Extent: E.)*
 
 (4) When making his decision the Secretary of State may disregard any written representations, evidence or any other document received after the close of the inquiry.
 
@@ -450,7 +472,13 @@ and is for that reason disposed to disagree with a recommendation made by the in
 
 ## 23. Allowing further time[^c-b674e684b91808c0aa422a406b5d5087]
 
-The Secretary of State may at any time in any particular case allow further time for the taking of any step which is required or enabled to be taken by virtue of these Rules, and references in these Rules to a day by which, or a period within which, any step is required or enabled to be taken shall be construed accordingly.
+(1)[^c-8e6635c91eac90a93a1cf424ce648e8d] The Secretary of State may at any time in any particular case allow further time for the taking of any step which is required or enabled to be taken by virtue of these Rules, and references in these Rules to a day by which, or a period within which, any step is required or enabled to be taken shall be construed accordingly.
+
+(2)[^M_F_65ac2f48-46f2-4b45-9ad6-4b6f19ff61f6] Where the Secretary of State allows further time for the determination of an application, the Secretary of State must notify the applicant and any objector of the revised date for determination of the application.
+
+(3) Without prejudice to the generality of paragraph (1), where an applicant directed to pay the costs of the inquiry or hearing pursuant to section 250(4) and (5) (power to direct inquiries) of the Local Government Act 1972 (as modified by section 11(5) and (6)) fails to pay those costs by the date on which payment should have been received in accordance with the direction, the Secretary of State may extend the date for determination of the application by the extended period.
+
+(4) In this rule, “**the extended period**” means the period beginning with the day after that on which the payment should have been received in accordance with the direction issued pursuant to section 250(4) and (5) of the Local Government Act 1972 and ending with that on which the payment is received.
 
 ## 24. Service of notices[^c-b79596333ddcf7867d8c8d18508cb91c]
 
@@ -540,9 +568,23 @@ A Regulatory Impact Assessment has been prepared in relation to these Rules. It 
 
 [^c-b9425da4e6632be841ad050a5636bf09]: Textual amendment: [Rule 7(2)(b)](https://www.legislation.gov.uk/uksi/2004/2018/rule/7/2/b) substituted (11.8.2023) by [The Transport and Works (Applications, Objections and Inquiries Procedure) (Amendment) (England and Wales) Rules 2023 (S.I. 2023/795)](https://www.legislation.gov.uk/uksi/2023/795), [rules 1(1)](https://www.legislation.gov.uk/uksi/2023/795/rule/1/1), [2(3)](https://www.legislation.gov.uk/uksi/2023/795/rule/2/3) (with [rule 1(5)](https://www.legislation.gov.uk/uksi/2023/795/rule/1/5))
 
+[^c-8d31372444b7ae67f0fdb26a80bee468]: Textual amendment: Word in [art. 7(6)](https://www.legislation.gov.uk/uksi/2004/2018/article/7/6) substituted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(2)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/2) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
 [^c-fe30e1a2a716f66dc5a2b35189c23221]: Commencement: Rule 8 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
 [^c-801429a3c1c0e486457d4739abd8047b]: Commencement: Rule 9 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
+
+[^c-036af533ff3dafdd34782c1b54783887]: Textual amendment: Word in [art. 9(1)(a)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/1/a) omitted (E.) (20.11.2026) by virtue of [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(a)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/a) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-03a36a52fe153a9d191f31e2d299eb7b]: Textual amendment: [Art. 9(1)(aa)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/1/aa) inserted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(b)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/b) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-3a1e4da06098e26719ce0a3ff873f2ec]: Textual amendment: Words in [art. 9(1)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/1) substituted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(c)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/c) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-09758706f0e32766434f19295f6ed10b]: Textual amendment: Words in [art. 9(2)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/2) inserted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(d)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/d) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-2a4bf61c3178c63c1df84bd7e93ca27e]: Textual amendment: [Art. 9(4)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/4) substituted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(e)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/e) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-49ae2a3bd9f6270ca714caa9d8ea6bd3]: Textual amendment: [Art. 9(6)](https://www.legislation.gov.uk/uksi/2004/2018/article/9/6) inserted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(3)(f)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/3/f) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
 
 [^c-7804fe0ce56ba31f0cdf0eeed3810c3c]: Commencement: Rule 10 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
@@ -551,6 +593,8 @@ A Regulatory Impact Assessment has been prepared in relation to these Rules. It 
 [^c-92226b423e4a409a541fdf74404071a5]: Commencement: Rule 12 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
 [^c-6e95cc8402237ed39a7c91debd2d2159]: Commencement: Rule 13 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
+
+[^c-1c6627840915638e7e08f0d38265c17f]: Textual amendment: Words in [art. 13(9)](https://www.legislation.gov.uk/uksi/2004/2018/article/13/9) substituted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(4)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/4) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
 
 [^c-8677775e0dc8dc6a04dc6743292d62a4]: Commencement: Rule 14 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
@@ -566,11 +610,19 @@ A Regulatory Impact Assessment has been prepared in relation to these Rules. It 
 
 [^c-4d1b3d24d53237acafeccc16ea0b31e1]: Commencement: Rule 20 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
+[^c-4cbba1848c50f4bdfc5d157a711a4da4]: Textual amendment: Words in [art. 20(1)](https://www.legislation.gov.uk/uksi/2004/2018/article/20/1) substituted (E.) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(5)(a)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/5/a) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^c-27feffa3b37f11ec498e711776a9ab97]: Textual amendment: [Art. 20(3A)(3B)](https://www.legislation.gov.uk/uksi/2004/2018/article/20/3A/3B) inserted (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(5)(b)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/5/b) (with [reg. 1(5)(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5/6))
+
 [^c-fd70ff42cdb2b5bf9d5d552e1b34005a]: Commencement: Rule 21 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
 [^c-a59f164a5a405d2763bc7dd2ee174f51]: Commencement: Rule 22 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 
 [^c-b674e684b91808c0aa422a406b5d5087]: Commencement: Rule 23 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
+
+[^c-8e6635c91eac90a93a1cf424ce648e8d]: Textual amendment: Rule 23 renumbered as rule 23(1) (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(6)(a)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/6/a) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
+
+[^M_F_65ac2f48-46f2-4b45-9ad6-4b6f19ff61f6]: Textual amendment: Rule 23(2)-(4) inserted (20.11.2026) by [The Transport and Works (Applications, Objections, Listed Buildings, Inquiries and Decisions Procedure) (England and Wales) (Amendment) Regulations 2026 (S.I. 2026/1143)](https://www.legislation.gov.uk/uksi/2026/1143), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/1), [3(6)(b)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/3/6/a) (with [reg. 1(5)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/5)[(6)](https://www.legislation.gov.uk/uksi/2026/1143/regulation/1/6))
 
 [^c-b79596333ddcf7867d8c8d18508cb91c]: Commencement: Rule 24 in force at 23.8.2004, see [rule 1](https://www.legislation.gov.uk/uksi/2004/2018/rule/1)
 

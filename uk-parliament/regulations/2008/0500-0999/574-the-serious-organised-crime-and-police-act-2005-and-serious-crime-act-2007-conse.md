@@ -3,16 +3,16 @@ title: The Serious Organised Crime and Police Act 2005 and Serious Crime Act 200
 id: uksi/2008/574
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-03-04'
-text_date: '2008-04-01'
+text_date: '2014-03-27'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/574
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/574/pdfs/uksiem_20080574_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/574/pdfs/uksi_20080574_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/574/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Serious Organised Crime and Police Act 2005 and Serious Crime Act 2007 (Consequential and Supplementary Amendments to Secondary Legislation) Order 2008
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2008-04-01. See https://www.legislation.gov.uk/changes/affected/uksi/2008/574
+> Text as at 2014-03-27.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -175,7 +175,7 @@ Article 2
 - (c) in paragraph 2 for the words “Assets Recovery Agency” substitute “\[*insert appropriate officer*\]”; and
 - (d) in paragraph 3 for the words “(“the named officer”) who is an officer of the Agency \[and \[*insert name*\], who is an officer of the Agency authorised by the Director of the Agency to accompany the named officer,\]” substitute “\[who is a member of staff of the Director of Public Prosecutions for Northern Ireland\] \[who is a member of staff of the Serious Fraud Office\] \[who is a member of staff of the Serious Organised Crime Agency\]. *(delete as appropriate)*”.
 
-**4.**[^c-6a1ffae33ed15e79d5b65dc875eb5ee5] In paragraph (a) of the definition of “respondent” in regulation 2 of the Special Commissioners (Jurisdiction and Procedure) Regulations 1994[^f00007] (interpretation) for the words “the Director of the Assets Recovery Agency” substitute “the Serious Organised Crime Agency”.
+**4.**[^c-a06ce34dd9550f889e8ceb54e84bf018] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 **5.**[^c-f4939d635afbe6fbe0f7aef253e1d382] (1) The Proceeds of Crime (Northern Ireland) Order 1996[^f00008] is amended as follows.
 
@@ -218,7 +218,7 @@ Article 2
 
 - (a) the entry in relation to the Director of the Assets Recovery Agency is revoked;
 - (b) in relation to the entry for the Director of Public Prosecutions, in column 2 (certificate in Form CIT) after the words “Certificate E” insert “Certificate I”;
-- (c) in relation to the entry for the Director of Revenue and Customs Prosecutions, in column 2 after the words “Certificate H” insert “Certificate I”;
+- (c)[^c-30e1be83102505c7b971817753a991af] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (d) in relation to the entry for the Director of the Serious Fraud Office, in column 2 after the words “Certificate E” insert “Certificate I”; and
 - (e) in relation to the entry for the Director General of the Serious Organised Crime Agency—
   - (i) in column 1 (status of applicant) omit the word “the” before “staff”; and
@@ -311,9 +311,7 @@ Sub-paragraphs 6(2)(d), 6(3)(e)(i), 8(2)(b), 8(3)(b), 8(4)(b) and 8(5) of the Sc
 
 [^f00006]: Footnote: Order 123 was amended by [S.R. 2006/10](https://www.legislation.gov.uk/nisr/2006/10).
 
-[^c-6a1ffae33ed15e79d5b65dc875eb5ee5]: Commencement: Sch. para. 4 in force at 1.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/574/article/1)
-
-[^f00007]: Footnote: [S.I. 1994/1811](https://www.legislation.gov.uk/uksi/1994/1811). The definition of respondent was inserted into regulation 2 by [S.I. 2003/968](https://www.legislation.gov.uk/uksi/2003/968).
+[^c-a06ce34dd9550f889e8ceb54e84bf018]: Textual amendment: [Sch. para. 4](https://www.legislation.gov.uk/uksi/2008/574/schedule/paragraph/4) omitted (1.4.2009) by virtue of [The Transfer of Tribunal Functions and Revenue and Customs Appeals Order 2009 (S.I. 2009/56)](https://www.legislation.gov.uk/uksi/2009/56), [art. 1(2)](https://www.legislation.gov.uk/uksi/2009/56/article/1/2), [Sch. 2 para. 184](https://www.legislation.gov.uk/uksi/2009/56/schedule/2/paragraph/184)
 
 [^c-f4939d635afbe6fbe0f7aef253e1d382]: Commencement: Sch. para. 5 in force at 1.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/574/article/1)
 
@@ -330,6 +328,8 @@ Sub-paragraphs 6(2)(d), 6(3)(e)(i), 8(2)(b), 8(3)(b), 8(4)(b) and 8(5) of the Sc
 [^c-ea99ed4066b65ac28b42b26a411de8d5]: Commencement: Sch. para. 6 in force at 1.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/574/article/1)
 
 [^f00013]: Footnote: [S.I. 2003/1417](https://www.legislation.gov.uk/uksi/2003/1417) as amended by [S.I. 2005/1766](https://www.legislation.gov.uk/uksi/2005/1766) and [S.I. 2006/594](https://www.legislation.gov.uk/uksi/2006/594).
+
+[^c-30e1be83102505c7b971817753a991af]: Textual amendment: [Sch. para. 6(3)(c)](https://www.legislation.gov.uk/uksi/2008/574/schedule/paragraph/6/3/c) omitted (27.3.2014) by virtue of [The Public Bodies (Merger of the Director of Public Prosecutions and the Director of Revenue and Customs Prosecutions) Order 2014 (S.I. 2014/834)](https://www.legislation.gov.uk/uksi/2014/834), [art. 1(1)](https://www.legislation.gov.uk/uksi/2014/834/article/1/1), [Sch. 3 para. 23](https://www.legislation.gov.uk/uksi/2014/834/schedule/3/paragraph/23)
 
 [^c-019bc7c973e097bf2a195e0543e2ea1d]: Commencement: Sch. para. 7 in force at 1.4.2008, see [art. 1](https://www.legislation.gov.uk/uksi/2008/574/article/1)
 

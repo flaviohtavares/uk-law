@@ -3,16 +3,16 @@ title: The Supply of Information (Register of Deaths) (England and Wales) Order 
 id: uksi/2008/570
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-03-03'
-text_date: '2008-03-25'
+text_date: '2014-04-01'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2008/570
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2008/570/pdfs/uksiem_20080570_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/570/pdfs/uksi_20080570_en.pdf
 - http://www.legislation.gov.uk/uksi/2008/570/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Supply of Information (Register of Deaths) (England and Wales) Order 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-03-25. See https://www.legislation.gov.uk/changes/affected/uksi/2008/570
+> Text as at 2014-04-01.
 >
 > Extent: England, Wales.
 
@@ -110,7 +110,16 @@ Article 3
 
 **10.**[^c-5b8b343ef95f906c1aad3507714199e0] An insurer.
 
-**11.**[^c-a41c2bd63c0c82cb70c4dc09ea87da17] A person who holds a licence under the Consumer Credit Act 1974[^f00008].
+**11.**[^c-a41c2bd63c0c82cb70c4dc09ea87da17][^c-b25438275863cf88353628053a9d57c9] (1) A person with permission under the Financial Services and Markets Act 2000 to carry on a regulated activity—
+
+- (a) in relation to or in connection with a contract of the kind mentioned in paragraph 23 or paragraph 23B of Schedule 2 to that Act (credit agreements and contracts for hire of goods) , or
+- (b) of the kind mentioned in paragraph 24B (providing credit reference services) or 24C (providing credit information services) of that Schedule .
+
+(2) Sub-paragraph (1) must be read with—
+
+- (a) section 22 of the Financial Services and Markets Act 2000,
+- (b) any relevant order under that section, and
+- (c) Schedule 2 to that Act.
 
 **12.**[^c-b1d3b20d1e80ce7033ae40320400783e] A bank as defined in the Bankers’ Books Evidence Act 1879[^f00009].
 
@@ -184,7 +193,7 @@ A full impact assessment has not been produced for this instrument as it has no 
 
 [^c-a41c2bd63c0c82cb70c4dc09ea87da17]: Commencement: Sch. para. 11 in force at 25.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/570/article/1/1)
 
-[^f00008]: Footnote: [1974 c.39](https://www.legislation.gov.uk/ukpga/1974/39), see section 21.
+[^c-b25438275863cf88353628053a9d57c9]: Textual amendment: [Sch. para. 11](https://www.legislation.gov.uk/uksi/2008/570/schedule/paragraph/11) substituted (26.7.2013 for specified purposes, 1.4.2014 in so far as not already in force) by [The Financial Services and Markets Act 2000 (Regulated Activities) (Amendment) (No.2) Order 2013 (S.I. 2013/1881)](https://www.legislation.gov.uk/uksi/2013/1881), [art. 1(2)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/2)[(6)](https://www.legislation.gov.uk/uksi/2013/1881/article/1/6), [Sch. para. 35](https://www.legislation.gov.uk/uksi/2013/1881/schedule/paragraph/35)
 
 [^c-b1d3b20d1e80ce7033ae40320400783e]: Commencement: Sch. para. 12 in force at 25.3.2008, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2008/570/article/1/1)
 
