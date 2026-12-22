@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 98
 act: Renters’ Rights Act 2025
 section: '98'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/98
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 98
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
@@ -37,7 +37,7 @@ summary: ''
   ;
 - (b)[^c-6c37efd521a1cb27043021cf36863123] in line 5 of the table in that subsection, in the third column, for “control or management of unlicensed HMO” substitute “offences relating to unlicensed HMOs”;
 - (c)[^c-6c37efd521a1cb27043021cf36863123] in line 6 of the table in that subsection, in the third column, for “control or management of unlicensed house” substitute “offences relating to unlicensed houses”;
-- (d) at the end of the table in that subsection insert—
+- (d)[^c-4136aac8546869e325f96c0803000b16] at the end of the table in that subsection insert—
 
   > <table>
   > <tbody>
@@ -61,8 +61,8 @@ summary: ''
 (5) In section 44 (amount of order: tenants)—
 
 - (a)[^c-accd87e9730a7cc2844a50cf67c5f041] in subsection (2), in the first column of the table—
-  - (i) in the first row, for “or 2” substitute “, 2, 2A or 9”, and
-  - (ii) in the second row, for “3” to “7” substitute “2C, 3, 4, 5, 6, 7, 8 or 10”;
+  - (i)[^c-02be0f87fbeed11fd33f0a8210a4a5d5] in the first row, for “or 2” substitute “, 2, 2A or 9”, and
+  - (ii)[^c-4136aac8546869e325f96c0803000b16] in the second row, for “3” to “7” substitute “2C, 3, 4, 5, 6, 7, 8 or 10”;
 - (b)[^c-6c37efd521a1cb27043021cf36863123] in subsection (2), after the first row of the table insert—
 
   > |  |  |
@@ -82,8 +82,8 @@ summary: ''
 (6) In section 45 (amount of order: local housing authorities)—
 
 - (a)[^c-accd87e9730a7cc2844a50cf67c5f041] in subsection (2), in the first column of the table —
-  - (i) in the first row, for “or 2” substitute “, 2, 2A or 9”, and
-  - (ii) in the second row, for “3” to “7” substitute “2C, 3, 4, 5, 6, 7, 8 or 10”;
+  - (i)[^c-02be0f87fbeed11fd33f0a8210a4a5d5] in the first row, for “or 2” substitute “, 2, 2A or 9”, and
+  - (ii)[^c-4136aac8546869e325f96c0803000b16] in the second row, for “3” to “7” substitute “2C, 3, 4, 5, 6, 7, 8 or 10”;
 - (b)[^c-6c37efd521a1cb27043021cf36863123] in subsection (2), after the first row of the table insert—
 
   > |  |  |
@@ -122,4 +122,8 @@ summary: ''
 
 [^c-6c37efd521a1cb27043021cf36863123]: Commencement: [S. 98(1)(2)(a)-(c)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/1/2/a)(3)(4)(5)(b)(c)(6)(b)(c)(7) in force at 1.5.2026 by [S.I. 2026/421](https://www.legislation.gov.uk/uksi/2026/421), [reg. 3(h)(i)](https://www.legislation.gov.uk/uksi/2026/421/regulation/3/h/i) (with [reg. 11](https://www.legislation.gov.uk/uksi/2026/421/regulation/11))
 
+[^c-4136aac8546869e325f96c0803000b16]: Commencement: [S. 98(2)(d)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/2/d)[(5)(a)(ii)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/5/a/ii)[(6)(a)(ii)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/6/a/ii) in force at 15.12.2026 for specified purposes by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(q)(i)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/q/i)[(iii)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/q/iii)[(v)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/q/v)
+
 [^c-accd87e9730a7cc2844a50cf67c5f041]: Commencement: [S. 98(5)(a)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/5/a)[(6)(a)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/6/a) in force at 1.5.2026 for specified purposes by [S.I. 2026/421](https://www.legislation.gov.uk/uksi/2026/421), [reg. 3(h)(ii)](https://www.legislation.gov.uk/uksi/2026/421/regulation/3/h/ii) (with [reg. 11](https://www.legislation.gov.uk/uksi/2026/421/regulation/11))
+
+[^c-02be0f87fbeed11fd33f0a8210a4a5d5]: Commencement: [S. 98(5)(a)(i)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/5/a/i)[(6)(a)(i)](https://www.legislation.gov.uk/ukpga/2025/26/section/98/6/a/i) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(q)(ii)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/q/ii)[(iv)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/q/iv)

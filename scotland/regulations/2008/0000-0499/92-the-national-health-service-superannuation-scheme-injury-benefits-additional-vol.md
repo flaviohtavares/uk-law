@@ -3,16 +3,16 @@ title: The National Health Service (Superannuation Scheme, Injury Benefits, Addi
 id: ssi/2008/92
 type: ScottishStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2008-03-04'
-text_date: '2008-03-31'
+text_date: '2018-06-01'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2008/92
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2008/92/pdfs/ssien_20080092_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/92/pdfs/ssi_20080092_en.pdf
 - http://www.legislation.gov.uk/ssi/2008/92/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The National Health Service (Superannuation Scheme, Injury Benefits, Additional Voluntary Contributions and Compensation for Premature Retirement) (Scotland) Amendment Regulations 2008
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2008-03-31. See https://www.legislation.gov.uk/changes/affected/ssi/2008/92
+> Text as at 2018-06-01.
 >
 > Extent: Scotland.
 
@@ -419,17 +419,9 @@ In accordance with section 10(4) of that Act, they have consulted with such repr
 
 .
 
-## 4. Amendment of The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^c-6282d6976624b0bd7a318a3271452664]
+## 4. Amendment of The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^c-060c875f4f7165b040e3556cb3298c59]
 
-(1) The National Health Service Superannuation Scheme (Scotland) (Additional Voluntary Contributions) Regulations 1998[^f00009] are amended as follows.
-
-(2) For regulation 21 substitute–
-
-> **21.** (1) The Scottish Ministers shall determine any question concerning any person’s rights or liabilities under these Regulations and their decision shall be final.
->
-> (2) Any dispute shall be resolved in accordance with the dispute resolution procedure issued from time to time by the Scottish Ministers in conformity with section 50 of the Pensions Act 1995.
-
-.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## 5. Amendment of the National Health Service (Compensation for Premature Retirement) (Scotland) Regulations 2003[^c-9a9f9d2e21334e62b419b2ac92ce1140]
 
@@ -547,9 +539,7 @@ Regulation 5(2) amends regulation 15 of the Compensation Regulations to make cle
 
 [^f00008]: Footnote: [1967 c. 28](https://www.legislation.gov.uk/ukpga/1967/28).
 
-[^c-6282d6976624b0bd7a318a3271452664]: Commencement: Reg. 4 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
-
-[^f00009]: Footnote: S.I. [1998/1451](https://www.legislation.gov.uk/uksi/1998/1451), amended by S.I. [2001/3649](https://www.legislation.gov.uk/uksi/2001/3649), [S.S.I. 2001/465](https://www.legislation.gov.uk/ssi/2001/465), [2004/62](https://www.legislation.gov.uk/ssi/2004/62), [2005/544](https://www.legislation.gov.uk/ssi/2005/544) and [2006/307](https://www.legislation.gov.uk/ssi/2006/307).
+[^c-060c875f4f7165b040e3556cb3298c59]: Textual amendment: [Reg. 4](https://www.legislation.gov.uk/ssi/2008/92/regulation/4) revoked (1.6.2018) by [The National Health Service Pension Scheme (Scotland) (Additional Voluntary Contributions) Regulations 2018 (S.S.I. 2018/124)](https://www.legislation.gov.uk/ssi/2018/124), [reg. 1](https://www.legislation.gov.uk/ssi/2018/124/regulation/1), [sch. 2 para. 1(f)](https://www.legislation.gov.uk/ssi/2018/124/schedule/2/paragraph/1/f)
 
 [^c-9a9f9d2e21334e62b419b2ac92ce1140]: Commencement: Reg. 5 in force at 31.3.2008, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2008/92/regulation/1/2)
 

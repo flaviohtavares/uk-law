@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **ELECTRONIC COMMUNIC
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 117 regulations on this topic made under it
+- [Wireless Telegraphy Act 2006](../uk-parliament/acts/public/2006/36-wireless-telegraphy-act-2006/README.md) *(changes pending)* — 116 regulations on this topic made under it
 - [Communications Act 2003](../uk-parliament/acts/public/2003/21-communications-act-2003/README.md) *(changes pending)* — 109 regulations on this topic made under it
 - [Online Safety Act 2023](../uk-parliament/acts/public/2023/50-online-safety-act-2023/README.md) *(changes pending)* — 20 regulations on this topic made under it
 - [Office of Communications Act 2002](../uk-parliament/acts/public/2002/11-office-of-communications-act-2002.md) — 9 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-360 in force.
+359 in force.
 
 **2026**
 
@@ -348,7 +348,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Wireless Telegraphy (Limitation of Number of Grants of Recognised Spectrum Access) Order 2007](../uk-parliament/regulations/2007/0000-0499/394-the-wireless-telegraphy-limitation-of-number-of-grants-of-recognised-spectrum-ac.md) *(as originally made)*
 - [The Wireless Telegraphy (Limitation of Number of Spectrum Access Licences) (No. 2) Order 2007](../uk-parliament/regulations/2007/3000-3499/3381-the-wireless-telegraphy-limitation-of-number-of-spectrum-access-licences-no-2-or.md) *(as originally made)*
 - [The Wireless Telegraphy (Limitation of Number of Spectrum Access Licences) Order 2007](../uk-parliament/regulations/2007/0000-0499/379-the-wireless-telegraphy-limitation-of-number-of-spectrum-access-licences-order-2.md) *(as originally made)*
-- [The Wireless Telegraphy (Radio Frequency Identification Equipment) (Exemption) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/1000-1499/1282-the-wireless-telegraphy-radio-frequency-identification-equipment-exemption-amend.md) *(changes pending)*
 - [The Wireless Telegraphy (Recognised Spectrum Access Charges) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/392-the-wireless-telegraphy-recognised-spectrum-access-charges-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Recognised Spectrum Access) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/393-the-wireless-telegraphy-recognised-spectrum-access-regulations-2007.md) *(as originally made)*
 - [The Wireless Telegraphy (Register) (Amendment) (No. 2) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3389-the-wireless-telegraphy-register-amendment-no-2-regulations-2007.md) *(as originally made)*

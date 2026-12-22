@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.52
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -28,7 +28,7 @@ summary: ''
 - (b) a resolution to establish a liquidation committee;
 - (c) (unless it has been resolved to establish a liquidation committee) a resolution specifying the terms on which the liquidator is to be remunerated, or to defer consideration of that matter;
 - (d) (if, and only if, two or more persons are appointed to act jointly as liquidator) a resolution specifying whether acts are to be done by both or all of them, or by only one;
-- (e) (where the meeting has been requisitioned under section 136), a resolution authorising payment out of the assets, as an expense of the liquidation, of the cost of summoning and holding the meeting and any meeting of contributories so requistioned and held;
+- (e) (where the meeting has been requisitioned under section 136), a resolution authorising payment [^M_F_90b65480-5f9f-4b89-e622-4534d6c790a7]... as an expense of the liquidation, of the cost of summoning and holding the meeting and any meeting of contributories so requistioned and held;
 - (f) a resolution to adjourn the meeting for not more than 3 weeks;
 - (g) any other resolution which the chairman thinks it right to allow for special reasons.
 
@@ -38,4 +38,6 @@ summary: ''
 
 ## Annotations
 
-[^c-b6b20cef588be52f6146f7c3bb8b3703]: Commencement: [Rule 4.52](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.52) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-b6b20cef588be52f6146f7c3bb8b3703]: Commencement: Rule 4.52 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^M_F_90b65480-5f9f-4b89-e622-4534d6c790a7]: Textual amendment: Words in rule 4.52(1)(e) omitted substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(6)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/6)

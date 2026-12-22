@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 63
 act: Renters’ Rights Act 2025
 section: '63'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 63
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 63. Meaning of “residential landlord”[^c-d3d7f8e0c4f9861fdd52b1310898aaaa][^c-e159b2510471f87cfa12ebd3f5364229]
+## 63. Meaning of “residential landlord”[^c-d3d7f8e0c4f9861fdd52b1310898aaaa][^c-e159b2510471f87cfa12ebd3f5364229][^c-59c0fd7d90347d778b4ca6aa1ffe8160]
 
 *Extent: E+W*
 
@@ -34,6 +34,8 @@ summary: ''
 
 - (a) an assured tenancy within the meaning of [the 1988 Act](https://www.legislation.gov.uk/ukpga/1988/50), or
 - (b) a regulated tenancy within the meaning of the [Rent Act 1977](https://www.legislation.gov.uk/ukpga/1977/42).
+
+(3A)[^c-45f23275de87d89c189c8ad3fdb687af] But, for the purposes of Chapter 3, “**relevant tenancy**” does not include any tenancy of supported exempt accommodation within the meaning of section 12 of the Supported Housing (Regulatory Oversight) Act 2023.
 
 (4) The Secretary of State may by regulations amend this Chapter so as to—
 
@@ -63,4 +65,8 @@ summary: ''
 
 [^c-d3d7f8e0c4f9861fdd52b1310898aaaa]: Commencement: S. 63 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
 
-[^c-e159b2510471f87cfa12ebd3f5364229]: Commencement: [S. 63](https://www.legislation.gov.uk/ukpga/2025/26/section/63) in force at 27.12.2025 for specified purposes by [S.I. 2025/1354](https://www.legislation.gov.uk/uksi/2025/1354), [reg. 2(a)(i)](https://www.legislation.gov.uk/uksi/2025/1354/regulation/2/a/i)
+[^c-e159b2510471f87cfa12ebd3f5364229]: Commencement: S. 63 in force at 27.12.2025 for specified purposes by [S.I. 2025/1354](https://www.legislation.gov.uk/uksi/2025/1354), [reg. 2(a)(i)](https://www.legislation.gov.uk/uksi/2025/1354/regulation/2/a/i)
+
+[^c-59c0fd7d90347d778b4ca6aa1ffe8160]: Commencement: S. 63 in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(a)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/a)
+
+[^c-45f23275de87d89c189c8ad3fdb687af]: Textual amendment: S. 63(3A) inserted (15.12.2026) by [The Private Rented Sector Database Regulations 2026 (S.I. 2026/1246)](https://www.legislation.gov.uk/uksi/2026/1246), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1246/regulation/1/2), [3](https://www.legislation.gov.uk/uksi/2026/1246/regulation/3)

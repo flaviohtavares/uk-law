@@ -11,7 +11,7 @@ source_url: https://www.legislation.gov.uk/uksi/1986/1925
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1986/1925/pdfs/uksi_19861925_en.pdf
 - http://www.legislation.gov.uk/uksi/1986/1925/data.pdf
-pending_changes: 1191
+pending_changes: 1152
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Insolvency Rules 1986
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -836,6 +836,11 @@ THE FIRST GROUP OF PARTS
 *Extent: E+W*
 
 - [Section 4.218 — General rule as to priority](group-2-part-4/section-4-218.md)
+- [Section 4.218A — Litigation expenses and property subject to a floating charge — general provisions](group-2-part-4/section-4-218a.md)
+- [Section 4.218B — Litigation expenses and property subject to a floating charge – requirement for approval or authorisation](group-2-part-4/section-4-218b.md)
+- [Section 4.218C — Litigation expenses and property subject to a floating charge – request for approval or authorisation](group-2-part-4/section-4-218c.md)
+- [Section 4.218D — Litigation expenses and property subject to a floating charge – grant of approval or authorisation](group-2-part-4/section-4-218d.md)
+- [Section 4.218E — Litigation expenses and property subject to a floating charge - application to court by the liquidator](group-2-part-4/section-4-218e.md)
 - [Section 4.219 — Winding up commencing as voluntary](group-2-part-4/section-4-219.md)
 - [Section 4.220 — Saving for powers of the court](group-2-part-4/section-4-220.md)
 

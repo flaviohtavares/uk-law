@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.170
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -29,7 +29,7 @@ summary: ''
 
 (2) Subject as follows, a person to whom this Rule applies shall not enter into any transaction whereby he—
 
-- (a) receives out of the company's assets any payment for services given or goods supplied in connection with the administration, or
+- (a) receives as an expense of the liquidation[^M_F_3715e7ea-d6dd-4370-b265-ab75bb7526a1] any payment for services given or goods supplied in connection with the administration, or
 - (b) obtains any profit from the administration, or
 - (c) acquires any asset forming part of the estate.
 
@@ -48,10 +48,14 @@ summary: ''
 
 (6) In the case of a person to whom this Rule applies as an associate of a member of the committee or of a committee-member's representative, the court shall not make any order under paragraph (5), if satisfied that he entered into the relevant transaction without having any reason to suppose that in doing so he would contravene this Rule.
 
-(7) The costs of an application to the court for leave under this Rule are not payable out of the assets, unless the court so orders.
+(7) The costs of an application to the court for leave under this Rule are not payable as an expense of the liquidation[^M_F_fe1c5237-7aa3-4175-f07a-492980be8c32], unless the court so orders.
 
 ## Annotations
 
-[^c-fbc59ea1c75e819650ea3ca4acc283dd]: Commencement: [Rule 4.170](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.170) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-fbc59ea1c75e819650ea3ca4acc283dd]: Commencement: Rule 4.170 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-b457545c3815ab10777342824b2a497a]: Modification: [Rule 4.170](https://www.legislation.gov.uk/uksi/1986/1925/article/4.170) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [132](https://www.legislation.gov.uk/uksi/2009/356/rule/132) (with [rules 3](https://www.legislation.gov.uk/uksi/2009/356/article/3), [114](https://www.legislation.gov.uk/uksi/2009/356/article/114))
+[^c-b457545c3815ab10777342824b2a497a]: Modification: Rule 4.170 applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [132](https://www.legislation.gov.uk/uksi/2009/356/rule/132) (with [rules 3](https://www.legislation.gov.uk/uksi/2009/356/article/3), [114](https://www.legislation.gov.uk/uksi/2009/356/article/114))
+
+[^M_F_3715e7ea-d6dd-4370-b265-ab75bb7526a1]: Textual amendment: Words in rule 4.170(2)(a) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(11)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/11)
+
+[^M_F_fe1c5237-7aa3-4175-f07a-492980be8c32]: Textual amendment: Words in rule 4.170(7) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)

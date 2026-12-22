@@ -24,7 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Rent (Scotland) Act 1984](../uk-parliament/acts/public/1984/58-rent-scotland-act-1984/README.md) *(changes pending)* — 8 regulations on this topic made under it
 - [Tied Pubs (Scotland) Act 2021](../scotland/acts/2021/17-tied-pubs-scotland-act-2021.md) — 6 regulations on this topic made under it
 - [Rent (Agriculture) Act 1976](../uk-parliament/acts/public/1976/80-rent-agriculture-act-1976/README.md) *(changes pending)* — 4 regulations on this topic made under it
-- [Renters’ Rights Act 2025](../uk-parliament/acts/public/2025/26-renters-rights-act-2025/README.md) — 4 regulations on this topic made under it
+- [Renters’ Rights Act 2025](../uk-parliament/acts/public/2025/26-renters-rights-act-2025/README.md) *(changes pending)* — 4 regulations on this topic made under it
 - [Agricultural Holdings (Scotland) Act 1991](../uk-parliament/acts/public/1991/55-agricultural-holdings-scotland-act-1991/README.md) *(changes pending)* — 3 regulations on this topic made under it
 - [Leasehold and Freehold Reform Act 2024](../uk-parliament/acts/public/2024/22-leasehold-and-freehold-reform-act-2024/README.md) *(changes pending)* — 3 regulations on this topic made under it
 

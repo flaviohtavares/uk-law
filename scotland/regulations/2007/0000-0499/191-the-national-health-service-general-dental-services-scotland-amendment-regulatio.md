@@ -3,15 +3,15 @@ title: The National Health Service (General Dental Services) (Scotland) Amendmen
 id: ssi/2007/191
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/191
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/191/pdfs/ssien_20070191_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/191/pdfs/ssi_20070191_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/191/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/191/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The National Health Service (General Dental Services) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2007/191
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 191
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 25(2), 105(7) and 108(1) of the National Health Service (Scotland) Act 1978[^f00001] and of all other powers enabling them in that behalf, hereby make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-517aa79b214f6d21019692c54467f325]
 
 These Regulations may be cited as the National Health Service (General Dental Services) (Scotland) Amendment Regulations 2007 and shall come into force on 1st April 2007.
 
-## 2. Amendment of the National Health Service (General Dental Services) (Scotland) Regulations 1996
+## 2. Amendment of the National Health Service (General Dental Services) (Scotland) Regulations 1996[^c-53598345f499ab641142482e172ec661]
 
 (1) The National Health Service (General Dental Services) (Scotland) Regulations 1996[^f00002] are amended as follows.
 
@@ -108,6 +112,10 @@ Regulation 2(4)(b) also amends paragraph 5 of Schedule 1 to the Regulations to p
 ## Annotations
 
 [^f00001]: Footnote: [1978 c. 29](https://www.legislation.gov.uk/ukpga/1978/29). Section 25(2) was extended by the Health and Medicines Act [1988 (c. 49)](https://www.legislation.gov.uk/ukpga/1988/49), section 17 and amended by the National Health Service and Community Care Act [1990 (c. 19)](https://www.legislation.gov.uk/ukpga/1990/19), section 40(2) and Schedule 9, paragraph 19(6), by the National Health Service (Primary Care) Act [1997 (c. 46)](https://www.legislation.gov.uk/ukpga/1997/46), Schedule 2, paragraph 43 and Schedule 3 and by the Health Act [1999 (c. 8)](https://www.legislation.gov.uk/ukpga/1999/8), section 56(3); section 105(7), which contains provisions relevant to the making of these Regulations, was amended by the Health Services Act [1980 (c. 53)](https://www.legislation.gov.uk/ukpga/1980/53), Schedule 6, paragraph 5 and Schedule 7 and by the Health and Social Services and Social Security Adjudications Act [1983 (c. 41)](https://www.legislation.gov.uk/ukpga/1983/41), Schedule 9, paragraph 24; section 108(1) contains definitions of “prescribed” and “regulations” relevant to the exercise of the statutory powers under which these Regulations are made. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-517aa79b214f6d21019692c54467f325]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/191/regulation/1)
+
+[^c-53598345f499ab641142482e172ec661]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/191/regulation/1)
 
 [^f00002]: Footnote: S.I. [1996/177](https://www.legislation.gov.uk/uksi/1996/177).
 

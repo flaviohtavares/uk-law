@@ -3,16 +3,16 @@ title: The Seeds (Fees) (Scotland) Amendment Regulations 2007
 id: ssi/2007/184
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-03-06'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/184
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/184/pdfs/ssien_20070184_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/184/pdfs/ssi_20070184_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/184/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/184/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Seeds (Fees) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-03-06. See https://www.legislation.gov.uk/changes/affected/ssi/2007/184
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 184
 
@@ -42,11 +48,11 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 16(1), (1A)(e) and (3)(i) and 36 of the Plant Varieties and Seeds Act 1964[^f00001] and of all other powers enabling them in that behalf, after consultation in accordance with section 16(1) of that Act with representatives of such interests as appear to them to be concerned, hereby make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-4d58c0735ef24f345b097e4a653d520e]
 
 These Regulations may be cited as the Seeds (Fees) (Scotland) Amendment Regulations 2007 and shall come into force on 1st July 2007.
 
-## 2. Amendment to Schedule 6 to the Seeds (Fees) (Scotland) Regulations 2002
+## 2. Amendment to Schedule 6 to the Seeds (Fees) (Scotland) Regulations 2002[^c-34fcc615b1d16a5f2d48c098046b0089]
 
 In Schedule 6 to the Seeds (Fees) (Scotland) Regulations 2002[^f00002], Part B (Licensed Seed Testing Stations)–
 
@@ -70,5 +76,9 @@ No Regulatory Impact Assessment has been prepared in respect of these Regulation
 ## Annotations
 
 [^f00001]: Footnote: [1964 c. 14](https://www.legislation.gov.uk/ukpga/1964/14); section 16 was relevantly amended by the European Communities Act [1972 (c. 68)](https://www.legislation.gov.uk/ukpga/1972/68), Schedule 4, paragraph 5(1) and (2); see section 38(1), which was amended by S.I. [1978/272](https://www.legislation.gov.uk/uksi/1978/272), for the definition of “the Minister”. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-4d58c0735ef24f345b097e4a653d520e]: Commencement: Reg. 1 in force at 1.7.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/184/regulation/1)
+
+[^c-34fcc615b1d16a5f2d48c098046b0089]: Commencement: Reg. 2 in force at 1.7.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/184/regulation/1)
 
 [^f00002]: Footnote: [S.S.I. 2002/526](https://www.legislation.gov.uk/ssi/2002/526) as amended by [S.S.I. 2004/317](https://www.legislation.gov.uk/ssi/2004/317), [2005/328](https://www.legislation.gov.uk/ssi/2005/328), [2005/329](https://www.legislation.gov.uk/ssi/2005/329), [2006/70](https://www.legislation.gov.uk/ssi/2006/70) and [2006/313](https://www.legislation.gov.uk/ssi/2006/313).

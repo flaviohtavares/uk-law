@@ -3,16 +3,16 @@ title: The Debt Arrangement Scheme (Scotland) Amendment (No. 2) Regulations 2007
 id: ssi/2007/187
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-07'
-text_date: null
-extent: null
+text_date: '2007-03-07'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/187
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/187/pdfs/ssien_20070187_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/187/pdfs/ssi_20070187_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/187/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/ssi/2007/187/data.pdf
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Debt Arrangement Scheme (Scotland) Amendment (No. 2) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (10).** Text as at 2007-03-07. See https://www.legislation.gov.uk/changes/affected/ssi/2007/187
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2007 No. 187
 
@@ -44,15 +50,15 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 2(3), 4(5), 5(4), 6(1), 7 and 62(2) of the Debt Arrangement and Attachment (Scotland) Act 2002[^f00001] and of all other powers enabling them in that behalf, hereby make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-d687a1f021616de0b41ee1e6b7107be5]
 
 These Regulations may be cited as the Debt Arrangement Scheme (Scotland) Amendment (No .2) Regulations 2007, and come into force on 30th June 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-3aa1b231ddb3a7141dd9eec0c55a1f2d]
 
 In these Regulations “the 2004 Regulations” means the Debt Arrangement Scheme (Scotland) Regulations 2004[^f00002].
 
-## 3. Amendments to the 2004 Regulations
+## 3. Amendments to the 2004 Regulations[^c-57aba5d11704dfe226a028e91c84de31]
 
 (1) The 2004 Regulations are amended in accordance with paragraphs (2) to (33).
 
@@ -293,7 +299,7 @@ In these Regulations “the 2004 Regulations” means the Debt Arrangement Schem
 - (f) for form 8 (application for variation of a debt payment programme), substitute the form set out in Schedule 4 to these Regulations; and
 - (g) for form 10 (application for revocation of a debt payment programme), substitute the form set out in Schedule 5 to these Regulations.
 
-## 4. Saving
+## 4. Saving[^c-7a31fbe3de0ef367753b2377b75f4db4]
 
 Except in so far as these Regulations relate to an application such as is mentioned in regulation 49A(2) of the 2004 Regulations (or relate to any variation consequent upon such an application), nothing in these Regulations affects a debt payment programme in respect of which a request was made under regulation 22(2) of the 2004 Regulations before the date on which these Regulations came into force.
 
@@ -307,31 +313,31 @@ Edinburgh
 
 7th March 2007
 
-## SCHEDULE 1 — The Debt Arrangement Scheme (Scotland) Regulation 20(2) Regulations 2004
+## SCHEDULE 1 — The Debt Arrangement Scheme (Scotland) Regulation 20(2) Regulations 2004[^c-ecc2719527d5ed8ebf9079b7f72ef432]
 
 Regulation 3(33)(b) Regulation 20(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_001) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_002) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_003) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_004) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_005) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_006) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_007) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_008) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_009)
 
-## SCHEDULE 2 — The Debt Arrangement Scheme (Scotland) Regulations 2004
+## SCHEDULE 2 — The Debt Arrangement Scheme (Scotland) Regulations 2004[^c-b1597becd873141d30481b0b1c06dbfc]
 
 Regulation 3(33)(c) Regulation 22(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_010) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_011) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_012) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_013)
 
-## SCHEDULE 3 — The Debt Arrangement Scheme (Scotland) Regulations 2004
+## SCHEDULE 3 — The Debt Arrangement Scheme (Scotland) Regulations 2004[^c-99a5afcc871013a01b7e31041b512bb1]
 
 Regulation 3(33)(d) Regulations 31(4) and 35(2)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_014) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_015) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_016) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_017)
 
-## SCHEDULE 4 — The Debt Arrangement Scheme (Scotland) Regulations 2004
+## SCHEDULE 4 — The Debt Arrangement Scheme (Scotland) Regulations 2004[^c-9e171f50db183f9e4e9f9a7cb8b7084a]
 
 Regulation 3(33)(f) Regulation 37(5)
 
 [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_018) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_019) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_020) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_021) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_022) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_023) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_024) [image: see source](https://www.legislation.gov.uk/ssi/2007/187/images/ssi_20070187_en_025)
 
-## SCHEDULE 5 — The Debt Arrangement Scheme (Scotland) Regulations 2004
+## SCHEDULE 5 — The Debt Arrangement Scheme (Scotland) Regulations 2004[^c-76dcb59e5257b4641b8cb02c7149d8b0]
 
 Regulation 3(33)(g) Regulation 42(2)
 
@@ -347,7 +353,13 @@ These Regulations, which amend the 2004 Regulations, simplify the process under 
 
 [^f00001]: Footnote: [2002 asp 17](https://www.legislation.gov.uk/asp/2002/17). Section 9(1) contains a definition of “prescribed” relevant to the exercise of the statutory powers under which these Regulations are made. Section 2 has been amended by sections 211(2) and 212(2) of the [Bankruptcy and Diligence etc. (Scotland) Act 2007 (asp 3)](https://www.legislation.gov.uk/asp/2007/3) (“the 2007 Act”). Section 4 has been amended by regulation 35(4) of the Debt Arrangement Scheme (Scotland) Regulations 2004 ([S.S.I. 2004/268](https://www.legislation.gov.uk/ssi/2004/268)). Section 5 has been amended by section 212(4) of the 2007 Act. Section 7 has been amended by section 212(5) of the 2007 Act. Section 62 has been amended by section 211(4) of the 2007 Act.
 
+[^c-d687a1f021616de0b41ee1e6b7107be5]: Commencement: Reg. 1 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-3aa1b231ddb3a7141dd9eec0c55a1f2d]: Commencement: Reg. 2 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
 [^f00002]: Footnote: [S.S.I. 2004/468](https://www.legislation.gov.uk/ssi/2004/468), amended by [S.S.I. 2004/470](https://www.legislation.gov.uk/ssi/2004/470).
+
+[^c-57aba5d11704dfe226a028e91c84de31]: Commencement: Reg. 3 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
 
 [^f00003]: Footnote: [1985 c. 66](https://www.legislation.gov.uk/ukpga/1985/66). Section 54 has been amended by the Education (Student Loans) Act [1990 (c. 6)](https://www.legislation.gov.uk/ukpga/1990/6), section 1(5) and Schedule 2, paragraph 6(c)(ii), and is prospectively amended by section 1 of the 2007 Act.
 
@@ -360,3 +372,15 @@ These Regulations, which amend the 2004 Regulations, simplify the process under 
 [^f00007]: Footnote: Sub-paragraph (aa) was inserted by [S.S.I. 2004/470](https://www.legislation.gov.uk/ssi/2004/470), regulation 11(a).
 
 [^f00008]: Footnote: Paragraph (6) was substituted by regulation 14 of the Debt Arrangement Scheme (Scotland) Amendment Regulations 2004 ([S.S.I. 2004/470](https://www.legislation.gov.uk/ssi/2004/470)).
+
+[^c-7a31fbe3de0ef367753b2377b75f4db4]: Commencement: Reg. 4 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-ecc2719527d5ed8ebf9079b7f72ef432]: Commencement: Sch. 1 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-b1597becd873141d30481b0b1c06dbfc]: Commencement: Sch. 2 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-99a5afcc871013a01b7e31041b512bb1]: Commencement: Sch. 3 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-9e171f50db183f9e4e9f9a7cb8b7084a]: Commencement: Sch. 4 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)
+
+[^c-76dcb59e5257b4641b8cb02c7149d8b0]: Commencement: Sch. 5 in force at 30.6.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/187/regulation/1)

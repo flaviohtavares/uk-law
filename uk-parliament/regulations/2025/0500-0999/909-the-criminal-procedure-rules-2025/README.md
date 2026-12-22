@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2025-07-15'
-text_date: '2026-11-30'
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/909
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/909/pdfs/uksiem_20250909_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2025/909/pdfs/uksi_20250909_en.pdf
 - http://www.legislation.gov.uk/uksi/2025/909/data.pdf
-pending_changes: 17
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Criminal Procedure Rules 2025
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2026-11-30. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
+> **Warning: changes not yet applied to this text (10).** Text as at 2026-12-18. See https://www.legislation.gov.uk/changes/affected/uksi/2025/909
 >
 > Extent: England, Wales.
 

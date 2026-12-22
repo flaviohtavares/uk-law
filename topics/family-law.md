@@ -13,14 +13,14 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Family Law (Scotland) Act 1985](../uk-parliament/acts/public/1985/37-family-law-scotland-act-1985.md) — 10 regulations on this topic made under it
 - [Family Law Act 1996](../uk-parliament/acts/public/1996/27-family-law-act-1996/README.md) *(changes pending)* — 6 regulations on this topic made under it
 - [Child Support Act 1995](../uk-parliament/acts/public/1995/34-child-support-act-1995.md) *(changes pending)* — 5 regulations on this topic made under it
-- [Matrimonial Causes (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1045-matrimonial-causes-northern-ireland-order-1978/README.md) — 4 regulations on this topic made under it
 - [Divorce, Dissolution and Separation Act 2020](../uk-parliament/acts/public/2020/11-divorce-dissolution-and-separation-act-2020.md) — 3 regulations on this topic made under it
 - [Family Law (Scotland) Act 2006](../scotland/acts/2006/2-family-law-scotland-act-2006.md) *(changes pending)* — 3 regulations on this topic made under it
 - [Family Law Reform Act 1987](../uk-parliament/acts/public/1987/42-family-law-reform-act-1987/README.md) — 3 regulations on this topic made under it
+- [Matrimonial Causes (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1045-matrimonial-causes-northern-ireland-order-1978/README.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-356 in force.
+355 in force.
 
 **2026**
 
@@ -264,7 +264,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Child Support, Pensions and Social Security Act 2000 (Commencement No. 12) Order 2003](../uk-parliament/regulations/2003/0000-0499/192-the-child-support-pensions-and-social-security-act-2000-commencement-no-12-order.md)
 - [The Child Support, Pensions and Social Security Act 2000 (Commencement No.13) Order 2003](../uk-parliament/regulations/2003/0000-0499/346-the-child-support-pensions-and-social-security-act-2000-commencement-no-13-order.md) *(as originally made)*
 - [The Social Security (Hospital In-Patients and Miscellaneous Amendments) Regulations (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/261-the-social-security-hospital-in-patients-and-miscellaneous-amendments-regulation.md)
-- [The Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/274-the-social-security-work-focused-interviews-regulations-northern-ireland-2003.md) *(changes pending)*
+- [The Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/274-the-social-security-work-focused-interviews-regulations-northern-ireland-2003.md)
 - [The Social Security and Child Support (Decisions and Appeals) (Amendment) Regulations (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/45-the-social-security-and-child-support-decisions-and-appeals-amendment-regulation.md) *(as originally made)*
 - [The Social Security and Child Support (Miscellaneous Amendments) (No. 2) Regulations 2003](../uk-parliament/regulations/2003/1000-1499/1189-the-social-security-and-child-support-miscellaneous-amendments-no-2-regulations.md) *(as originally made)*
 - [The Social Security and Child Support (Miscellaneous Amendments) Regulations (Northern Ireland) 2003](../northern-ireland/regulations/2003/0000-0499/224-the-social-security-and-child-support-miscellaneous-amendments-regulations-north.md)
@@ -407,7 +407,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Child Support Departure Direction and Consequential Amendments Regulations 1996](../uk-parliament/regulations/1996/2500-2999/2907-the-child-support-departure-direction-and-consequential-amendments-regulations-1.md)
 - [The Children (Scotland) Act 1995 (Commencement No.2 and Transitional Provisions) Order 1996](../uk-parliament/regulations/1996/2000-2499/2203-the-children-scotland-act-1995-commencement-no-2-and-transitional-provisions-ord.md) *(as originally made)*
 - [The Divorce etc (Pensions) (Scotland) Regulations 1996](../uk-parliament/regulations/1996/1500-1999/1901-the-divorce-etc-pensions-scotland-regulations-1996.md) *(as originally made)*
-- [The Divorce etc. (Pensions) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/296-the-divorce-etc-pensions-regulations-northern-ireland-1996.md) *(changes pending)*
 - [The Divorce etc. (Pensions) Regulations 1996](../uk-parliament/regulations/1996/1500-1999/1676-the-divorce-etc-pensions-regulations-1996.md) *(as originally made)*
 - [The Family Law (1993 Orders) (Commencement No. 1) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/454-the-family-law-1993-orders-commencement-no-1-order-northern-ireland-1996.md) *(as originally made)*
 - [The Family Proceedings (Amendment) (No. 2) Rules 1996](../uk-parliament/regulations/1996/1500-1999/1674-the-family-proceedings-amendment-no-2-rules-1996.md) *(as originally made)*

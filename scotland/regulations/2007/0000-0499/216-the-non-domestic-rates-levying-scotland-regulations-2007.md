@@ -3,15 +3,15 @@ title: The Non-Domestic Rates (Levying) (Scotland) Regulations 2007
 id: ssi/2007/216
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/216
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/216/pdfs/ssien_20070216_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/216/pdfs/ssi_20070216_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/216/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/216/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Non-Domestic Rates (Levying) (Scotland) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2007/216
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 216
 
@@ -44,11 +48,11 @@ The Scottish Ministers, in exercise of the powers conferred by section 153 of th
 
 ## PART I — INTRODUCTORY
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-a8a0572247b08de81e0f14a15889afad]
 
 These Regulations may be cited as the Non-Domestic Rates (Levying) (Scotland) Regulations 2007 and shall come into force on 1st April 2007.
 
-### 2. Interpretation – general
+### 2. Interpretation – general[^c-58737bc97116740420cf32ad453bfe77]
 
 In these Regulations–
 
@@ -72,7 +76,7 @@ In these Regulations–
 - “the relevant year” means the period of 12 months beginning with 1st April 2007; and
 - “the roll” means a valuation roll made up under section 1 of the 1975 Act[^f00011].
 
-### 3. Interpretation – mergers
+### 3. Interpretation – mergers[^c-837b121772a8606dfcdf4a3813b97e53]
 
 In these Regulations–
 
@@ -81,7 +85,7 @@ In these Regulations–
   - (ii) the merged entry does not show any lands and heritages shown in an old entry, other than in the relevant old entries; and
 - (b) “the relevant old entries”, in relation to a merged entry, means the old entries which showed the lands and heritages shown in the merged entry.
 
-### 4. Interpretation – splits
+### 4. Interpretation – splits[^c-fc5df98e82b08ba66322ff5c22c18f22]
 
 In these Regulations–
 
@@ -90,7 +94,7 @@ In these Regulations–
   - (ii) no lands and heritages shown in the relevant old entry are shown in a new entry, other than in those new entries; and
 - (b) “the relevant old entry”, in relation to a split entry, means the old entry which showed the lands and heritages shown in the split entry.
 
-### 5. Interpretation – reorganisations
+### 5. Interpretation – reorganisations[^c-8c4a55373d0e5d4da110bf3b3202d386]
 
 In these Regulations–
 
@@ -102,7 +106,7 @@ In these Regulations–
 
 ## PART II — LANDS AND HERITAGES ON ROLL ON 1ST APRIL 2007
 
-### 6. Application of Part II
+### 6. Application of Part II[^c-4fb36aea7b543d39cefde83a1e188ca1]
 
 (1) Subject to paragraphs (2) and (3), this Part applies to lands and heritages–
 
@@ -116,7 +120,7 @@ In these Regulations–
 
 (3) This Part shall cease, as from the date of any merged, split or reorganised entry taking effect subsequent to 31st March 2007, to apply to the lands and heritages shown in that entry.
 
-### 7. Amount payable as rates
+### 7. Amount payable as rates[^c-1e4b9f47591ed7a695558372afcfbf29]
 
 Subject to regulation 9, the amount payable as rates in respect of any lands and heritages to which this Part applies, for any day in the relevant year, shall be calculated in accordance with the formula–
 
@@ -128,7 +132,7 @@ where–
 - NL is the notional liability calculated in accordance with regulation 8; and
 - BTA is the base transitional adjustment, being the amount payable as rates in respect of those lands and heritages on 31st March 2007, less the notional liability in respect of those lands and heritages on 31st March 2007 calculated in accordance with the formula contained in regulation 8 of the 2006 Regulations.
 
-### 8. Notional liability
+### 8. Notional liability[^c-024b127ba9717ec138d91be10c667c49]
 
 The notional liability in respect of any lands and heritages to which this Part applies for any day shall be calculated in accordance with the formula–
 
@@ -139,7 +143,7 @@ where–
 - RV is the rateable value for those lands and heritages on that day; and
 - PF is the poundage figure of 0.441.
 
-### 9. Changes in rateable value on or after 1st April 2007
+### 9. Changes in rateable value on or after 1st April 2007[^c-7b9e9b24d579e48604a01c8763728419]
 
 (1) Where, on or after 1st April 2007, the rateable value of lands and heritages to which this Part applies is increased with effect from a day in the relevant year (the “effective day”), the ARP shall not be payable and the amount payable as rates shall, as regards days in that year on and after the effective day, be calculated in accordance with the formula–
 
@@ -168,7 +172,7 @@ where–
 
 ## PART III — MERGERS, SPLITS AND REORGANISATIONS AFTER 31ST MARCH 2007
 
-### 10. Application of Part III
+### 10. Application of Part III[^c-b0227c73100759e19a65fd764befd133]
 
 (1) Subject to paragraph (2), where, subsequent to 31st March 2007, lands and heritages are shown in a merged, split or reorganised entry with effect from a day in the relevant year (the “effective day”), this Part shall apply to those lands and heritages as from that effective day.
 
@@ -181,7 +185,7 @@ where–
   applied for the day immediately prior to the effective day of that entry;
 - (b) in a split entry, if neither regulation 7 nor this Part applied in respect of the lands and heritages shown in the relevant old entry, for the day immediately before the effective day of the split entry.
 
-### 11. Mergers and reorganisations – amount payable as rates
+### 11. Mergers and reorganisations – amount payable as rates[^c-edfe4d4cd800ba46cd929640b9541f7a]
 
 (1) Subject to regulation 13 and Parts IV to VI, where lands and heritages to which this Part applies are shown in a merged or reorganised entry, the amount payable as rates in respect of those lands and heritages for a day in the relevant year shall be calculated in accordance with the formula–
 
@@ -206,7 +210,7 @@ where–
   - RV is the rateable value shown in the old entry; and
   - PF has the same meaning as in regulation 9(1).
 
-### 12. Splits – amount payable as rates
+### 12. Splits – amount payable as rates[^c-a839e7da24a670b27462ba6a9d02bbef]
 
 Subject to regulation 13 and Parts IV to VI, where lands and heritages to which this Part applies are shown in a split entry, the amount payable as rates in respect of those lands and heritages, for a day in the relevant year, shall be calculated in accordance with the formula–
 
@@ -218,7 +222,7 @@ where–
 - RV is the rateable value shown in the split entry; and
 - ORV is the old rateable value, being the rateable value shown in the relevant old entry.
 
-### 13. Changes in rateable value
+### 13. Changes in rateable value[^c-7f18110a681d9be2c6013b15e63988c5]
 
 (1) Where the rateable value of lands and heritages to which this Part applies is increased with effect from a day in the relevant year subsequent to 31st March 2007, the amount payable as rates in respect of those lands and heritages for any day in the relevant year (“the effective day”) on or after that effective day shall, subject to Parts IV to VI, be calculated in accordance with the formula–
 
@@ -244,7 +248,7 @@ where–
 
 ## PART IV — LANDS AND HERITAGES WITH RATEABLE VALUE OF £11,500 OR LESS
 
-### 14. Amount payable as rates
+### 14. Amount payable as rates[^c-b865c69cf6e3676878106aabf317936c]
 
 (1) This regulation applies to lands and heritages on a day in the relevant year where they have a rateable value of £11,500 or less.
 
@@ -278,7 +282,7 @@ then the amount of rate relief shall be restricted to 5% in respect of the rates
 
 ## PART V — LANDS AND HERITAGES WITH RATEABLE VALUE OF MORE THAN £29,000
 
-### 15. Amount payable as rates
+### 15. Amount payable as rates[^c-f72acb3b2720eeae79a86fd673c380a3]
 
 (1) This regulation applies to lands and heritages on any day in the relevant year when they have a rateable value exceeding £29,000.
 
@@ -294,7 +298,7 @@ where–
 
 ## PART VI — REDUCTIONS, REMISSIONS AND EXEMPTIONS
 
-### 16. Charitable and other reductions
+### 16. Charitable and other reductions[^c-6ba47ee88da287e729176477efac8f72]
 
 (1) This regulation has effect for determining the amount payable as rates in respect of lands and heritages for a day in the relevant year where–
 
@@ -310,7 +314,7 @@ where–
 
 (3) For the purpose of paragraph (2), the amount determined under regulation 7 shall include any such additional amounts payable as rates under Part V.
 
-### 17. Partially unoccupied lands and heritages
+### 17. Partially unoccupied lands and heritages[^c-555101808043e7357787361e5c62c89e]
 
 (1) This regulation has effect for determining the amount payable as rates in respect of lands and heritages for a day in the relevant year where–
 
@@ -334,7 +338,7 @@ where–
 
 the amount payable shall be determined in accordance with paragraph (2) of that regulation, but as if for “regulation 7 or Part III, as the case may be,” in that paragraph there were substituted “regulation 17(2)”.
 
-### 18. Exemptions and discretionary reductions and remissions
+### 18. Exemptions and discretionary reductions and remissions[^c-0a5702908898682bd5ea2a5c90ceaa81]
 
 Nothing in these Regulations–
 
@@ -343,7 +347,7 @@ Nothing in these Regulations–
 
 ## PART VII — REVOCATION
 
-### 19. Revocation
+### 19. Revocation[^c-6ef0c09c2e0a7d2def859374bafb4d03]
 
 (1) Subject to paragraph (2) , the 2006 Regulations are hereby revoked.
 
@@ -379,6 +383,10 @@ Part VII revokes the Non–Domestic Rates (Levying) (Scotland) (No. 2) Regulatio
 
 [^f00001]: Footnote: [1994 c. 39](https://www.legislation.gov.uk/ukpga/1994/39). The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
 
+[^c-a8a0572247b08de81e0f14a15889afad]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-58737bc97116740420cf32ad453bfe77]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
 [^f00002]: Footnote: [1962 c. 9](https://www.legislation.gov.uk/ukpga/1962/9).
 
 [^f00003]: Footnote: [1966 c. 51](https://www.legislation.gov.uk/ukpga/1966/51).
@@ -399,6 +407,30 @@ Part VII revokes the Non–Domestic Rates (Levying) (Scotland) (No. 2) Regulatio
 
 [^f00011]: Footnote: Section 1 was repealed in part by the Local Government and Rating Act [1997 (c. 29)](https://www.legislation.gov.uk/ukpga/1997/29), Schedule 4.
 
+[^c-837b121772a8606dfcdf4a3813b97e53]: Commencement: Reg. 3 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-fc5df98e82b08ba66322ff5c22c18f22]: Commencement: Reg. 4 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-8c4a55373d0e5d4da110bf3b3202d386]: Commencement: Reg. 5 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-4fb36aea7b543d39cefde83a1e188ca1]: Commencement: Reg. 6 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-1e4b9f47591ed7a695558372afcfbf29]: Commencement: Reg. 7 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-024b127ba9717ec138d91be10c667c49]: Commencement: Reg. 8 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-7b9e9b24d579e48604a01c8763728419]: Commencement: Reg. 9 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-b0227c73100759e19a65fd764befd133]: Commencement: Reg. 10 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-edfe4d4cd800ba46cd929640b9541f7a]: Commencement: Reg. 11 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-a839e7da24a670b27462ba6a9d02bbef]: Commencement: Reg. 12 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-7f18110a681d9be2c6013b15e63988c5]: Commencement: Reg. 13 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-b865c69cf6e3676878106aabf317936c]: Commencement: Reg. 14 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
 [^f00012]: Footnote: Section 4(2) was amended by the Local Government (Miscellaneous Provisions) (Scotland) Act [1981 (c. 23)](https://www.legislation.gov.uk/ukpga/1981/23), section 5(a) and Schedule 4, the Local Government and Planning (Scotland) Act [1982 (c. 43)](https://www.legislation.gov.uk/ukpga/1982/43), section 5(1)(a), and the Local Government Finance Act [1988 (c. 41)](https://www.legislation.gov.uk/ukpga/1988/41), Schedule 12, paragraph 7.
 
 [^f00013]: Footnote: Section 24 was substituted by the Local Government etc. (Scotland) Act [1994 (c. 39)](https://www.legislation.gov.uk/ukpga/1994/39), section 154.
@@ -409,8 +441,18 @@ Part VII revokes the Non–Domestic Rates (Levying) (Scotland) (No. 2) Regulatio
 
 [^f00016]: Footnote: [1956 c. 50](https://www.legislation.gov.uk/ukpga/1956/50); section 7B was inserted by the Local Government and Housing Act [1989 (c. 42)](https://www.legislation.gov.uk/ukpga/1989/42), section 145 and Schedule 6, paragraph 4.
 
+[^c-f72acb3b2720eeae79a86fd673c380a3]: Commencement: Reg. 15 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-6ba47ee88da287e729176477efac8f72]: Commencement: Reg. 16 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-555101808043e7357787361e5c62c89e]: Commencement: Reg. 17 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
+[^c-0a5702908898682bd5ea2a5c90ceaa81]: Commencement: Reg. 18 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)
+
 [^f00017]: Footnote: Section 4(5) was amended by the Local Government and Planning (Scotland) Act 1982, section 5(1)(b), the Local Government etc. (Scotland) Act [1994 (c. 39)](https://www.legislation.gov.uk/ukpga/1994/39), Schedule 13, paragraph 57, and the Local Government and Rating Act 1997, Schedule 3, paragraph 2(a).
 
 [^f00018]: Footnote: Section 25A was inserted by the Local Government etc. (Scotland) Act [1994 (c. 39)](https://www.legislation.gov.uk/ukpga/1994/39), section 156.
 
 [^f00019]: Footnote: Paragraph 4 was amended by section 28 of the [Local Government in Scotland Act 2003 asp 1](https://www.legislation.gov.uk/asp/2003/1).
+
+[^c-6ef0c09c2e0a7d2def859374bafb4d03]: Commencement: Reg. 19 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/216/regulation/1)

@@ -3,15 +3,15 @@ title: The Inshore Fishing (Prohibited Methods of Fishing) (Loch Creran) Order 2
 id: ssi/2007/185
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-03-29'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/185
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/185/pdfs/ssien_20070185_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/185/pdfs/ssi_20070185_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/185/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/185/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Inshore Fishing (Prohibited Methods of Fishing) (Loch Creran) Order 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-03-29. See https://www.legislation.gov.uk/changes/affected/ssi/2007/185
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 185
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Scottish Ministers, in exercise of the powers conferred by sections 1 and 2A of the Inshore Fishing (Scotland) Act 1984[^f00001] and all other powers enabling them in that behalf, and having consulted such bodies as they consider appropriate, hereby make the following Order:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-12bd4d02a1860edad236278195ea87e3]
 
 This Order may be cited as the Inshore Fishing (Prohibited Methods of Fishing) (Loch Creran) Order 2007 and shall come into force on 29th March 2007.
 
-## 2. Interpretation
+## 2. Interpretation[^c-77ac7797bc42fe1e0e0f88ee4a797360]
 
 In this Order–
 
@@ -61,13 +65,13 @@ In this Order–
 - “Zone 3” means the area of lower Loch Creran bounded by the line defined by joining with straight lines and in alphabetical order points I to AI, by the low water mark of ordinary spring tides, and by a straight line drawn between points AJ and AK; and
 - points A to AR mean the points so identified in the Schedule.
 
-## 3. Prohibited methods of fishing – Loch Creran
+## 3. Prohibited methods of fishing – Loch Creran[^c-0bc0446f46d6684b65e0eaa9ad617c4a]
 
 (1) Fishing in Loch Creran by means of a scallop dredge is prohibited.
 
 (2) Fishing in Loch Creran by vessels of over 10 metres overall length using a trawl is prohibited.
 
-## 4. Additional prohibitions – Zones 1, 2 and 3
+## 4. Additional prohibitions – Zones 1, 2 and 3[^c-a5513c5f90bf3d387b63c2cc22ca4b64]
 
 Fishing by means of–
 
@@ -76,13 +80,13 @@ Fishing by means of–
 
 in Zones 1, 2 and 3 is prohibited.
 
-## 5. Additional prohibitions – upper Loch Creran
+## 5. Additional prohibitions – upper Loch Creran[^c-c8071a9597fbb10e3106aa3ccaeeb046]
 
 (1) Fishing by means of a trawl in upper Loch Creran is prohibited.
 
 (2) Fishing by means of a creel in any part of upper Loch Creran other than the permitted creeling area is prohibited.
 
-## 6. Exception for scientific investigation
+## 6. Exception for scientific investigation[^c-cac86c301b03b58261b3861ee2259676]
 
 The prohibitions in articles 3 to 5 do not apply to any activity carried out by, or authorised by, the Scottish Ministers for the purpose of scientific investigation.
 
@@ -96,7 +100,7 @@ Edinburgh
 
 6th March 2007
 
-## SCHEDULE — Definition of Points
+## SCHEDULE — Definition of Points[^c-04ee401eaf9233b44c7ae804025e40c1]
 
 Article 2
 
@@ -162,3 +166,17 @@ A Regulatory Impact Assessment has been prepared and is available from the Scott
 ## Annotations
 
 [^f00001]: Footnote: [1984 c. 26](https://www.legislation.gov.uk/ukpga/1984/26); section 2A was inserted by the Environment Act [1995 (c. 25)](https://www.legislation.gov.uk/ukpga/1995/25), section 103(2). The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-12bd4d02a1860edad236278195ea87e3]: Commencement: Art. 1 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-77ac7797bc42fe1e0e0f88ee4a797360]: Commencement: Art. 2 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-0bc0446f46d6684b65e0eaa9ad617c4a]: Commencement: Art. 3 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-a5513c5f90bf3d387b63c2cc22ca4b64]: Commencement: Art. 4 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-c8071a9597fbb10e3106aa3ccaeeb046]: Commencement: Art. 5 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-cac86c301b03b58261b3861ee2259676]: Commencement: Art. 6 in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)
+
+[^c-04ee401eaf9233b44c7ae804025e40c1]: Commencement: Sch. in force at 29.3.2007, see [art. 1](https://www.legislation.gov.uk/ssi/2007/185/article/1)

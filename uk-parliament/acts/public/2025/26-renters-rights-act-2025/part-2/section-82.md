@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 82
 act: Renters’ Rights Act 2025
 section: '82'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/82
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 82
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
@@ -40,8 +40,10 @@ summary: ''
 - (a) a person of a description specified in the regulations is to be subject to the duty in subsection (3) instead of the residential landlord;
 - (b) a duty imposed by this section, either does not apply at all or does not apply for a period specified in or determined in accordance with the regulations.
 
-(5) A breach of subsection (1), (2) or (3) does not affect the validity or enforceability of a residential tenancy or other contract by virtue of any rule of law relating to the validity or enforceability of contracts in circumstances involving illegality.
+(5)[^c-4cb31d7d9e6efe4f94a0d645da638bdb] A breach of subsection (1), (2) or (3) does not affect the validity or enforceability of a residential tenancy or other contract by virtue of any rule of law relating to the validity or enforceability of contracts in circumstances involving illegality.
 
 ## Annotations
 
 [^c-0aeaef60981f8f99bab73a35e8a335ec]: Commencement: S. 82 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
+
+[^c-4cb31d7d9e6efe4f94a0d645da638bdb]: Commencement: [S. 82(5)](https://www.legislation.gov.uk/ukpga/2025/26/section/82/5) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(f)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/f)

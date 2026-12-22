@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 99
 act: Renters’ Rights Act 2025
 section: '99'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/99
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 99
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 

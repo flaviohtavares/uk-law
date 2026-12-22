@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2008-12-15'
-text_date: '2025-12-16'
+text_date: '2026-12-03'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/3231
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Export Control Order 2008
 
-> Text as at 2025-12-16.
+> Text as at 2026-12-03.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -645,7 +645,7 @@ or for such longer period as may be specified in the licence or authorisation re
 
 (4) In the event that the Secretary of State decides to amend a licence other than a general licence, and does not do so at the request of the licence holder, the licence holder shall be provided with a written notification setting out the reason or reasons for the decision.
 
-(5) Any person who has a right under any of paragraphs (1) to (4) to a written notification in respect of a decision made by the Secretary of State shall have 28 days beginning with the date of the written notification in which to submit an appeal against the decision in writing to the Secretary of State, Export Control Organisation, Department for Business and Trade[^c-41bc1e2606a6a09bdb8119af26355cc9].
+(5) Any person who has a right under any of paragraphs (1) to (4) to a written notification in respect of a decision made by the Secretary of State shall have 28 days beginning with the date of the written notification in which to submit an appeal against the decision in writing to the Secretary of State, Export Control Organisation, Department for Business, Innovation, Science and Trade[^c-229c73f1edde2615f23311520b73e844].
 
 (6) Any appeal submitted under paragraph (5) shall specify the grounds on which that appeal is made and may provide further information or arguments in support of the appeal.
 
@@ -1172,7 +1172,7 @@ and may be disclosed to any person for use for these purposes.
 
 ### 44. Service of notices
 
-Any notice to be given to the Secretary of State by a person under this Order may be given by an agent of that person; and shall be sent by post or delivered to the Secretary of State at the Export Control Organisation, Department for Business and Trade[^c-35a6b9fc36762bc59ae8e8395dafcf97].
+Any notice to be given to the Secretary of State by a person under this Order may be given by an agent of that person; and shall be sent by post or delivered to the Secretary of State at the Export Control Organisation, Department for Business, Innovation, Science and Trade[^c-9d85042521c72b67157719f13a1cf775].
 
 ### 45. Revocations and transitional arrangements
 
@@ -1397,9 +1397,16 @@ In this Schedule:
 <tr><td colspan="6">“propellants” means substances or mixtures that react chemically to produce large volumes of hot gases at controlled rates to perform mechanical work;</td></tr>
 <tr><td colspan="6">“ pyrotechnics ” means mixtures of solid or liquid fuels and oxidisers which, when ignited, undergo an energetic chemical reaction at a controlled rate intended to produce specific time delays, or quantities of heat, noise, smoke, visible light or infrared radiation; pyrophorics are a subclass of “pyrotechnics”, which contain no oxidisers but ignite spontaneously on contact with air;</td></tr>
 <tr><td colspan="6">“required” as applied to “technology”, refers to only that portion of “technology” which is peculiarly responsible for achieving or exceeding the controlled performance levels, characteristics or functions. Such “required” “technology” may be shared by different goods ...;</td></tr>
-<tr><td colspan="6">“riot control agents” means substances which under the expected conditions of use for riot control purposes, produce rapidly in humans sensory irritation or disabling physical effects which disappear within a short time following termination of exposure;</td></tr>
+<tr><td colspan="6">“<strong>riot control agents</strong>” (“<strong>RCAs</strong>”) means substances which, under the expected conditions of use for riot control purposes, produce rapidly in humans sensory irritation or disabling physical effects which disappear within a short time following termination of exposure;</td></tr>
 <tr><td colspan="6"><em>Technical Note:</em></td></tr>
-<tr><td colspan="6"><em>Tear gases are a subset of “riot control agents”.</em></td></tr>
+<tr><td colspan="6"><em>Tear gases are a subset of “RCAs”.</em></td></tr>
+<tr><td colspan="6"><em>Note: “RCAs” include:</em></td></tr>
+<tr><td colspan="6"><em>1. a-Bromobenzeneacetonitrile, (Bromobenzyl cyanide) (CA) (CAS 5798-79-8);</em></td></tr>
+<tr><td colspan="6"><em>2. [(2-chlorophenyl) methylene] propanedinitrile, (o-Chlorobenzylidenemalononitrile) (CS) (CAS 2698-41-1);</em></td></tr>
+<tr><td colspan="6"><em>3. 2-Chloro-1-phenylethanone, Phenylacyl chloride (ω-chloroacetophenone) (CN) (C reinforced AS 532-27-4);</em></td></tr>
+<tr><td colspan="6"><em>4. Dibenz-(b,f)-1,4-oxazepine, (CR) (CAS 257-07-8);</em></td></tr>
+<tr><td colspan="6"><em>5. 10-Chloro-5,10-dihydrophenarsazine, (Phenarsazine chloride), (Adamsite), (DM) (CAS 578-94-9);</em></td></tr>
+<tr><td colspan="6"><em>6. N-Nonanoylmorpholine, (MPA) (CAS 5299-64-9).</em></td></tr>
 <tr><td colspan="6">“robot” means a manipulation mechanism, which may be of the continuous path or of the point-to-point variety, may use sensors, and which:</td></tr>
 <tr><td colspan="2"></td><td colspan="2">a.</td><td colspan="2">is multifunctional;</td></tr>
 <tr><td colspan="2"></td><td colspan="2">b.</td><td colspan="2">is capable of positioning or orienting material, parts, tools or special devices through variable movements in three dimensional space;</td></tr>
@@ -1433,7 +1440,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-dd391a1766d149741ea355089ac9d083][^c-a009cd528ffd9ecd0352d44a8d2e60c9][^c-72ae350c3169accd32ff97ecb5363cc1][^c-a0a288dcd2f9150253dc49af339f4d73][^c-2ef8bafa7fcbbfda028907f5a343b0b9][^c-ac4ee5194b2d840cd099683a3b7ff856][^c-adcb99653431696c573936c4e965ed5d][^c-07b5689cca0b4fc092d30b6a17b00494][^c-4be66461597d312a6cd30036b111fb89][^c-8dbd628ca0c49f6f0936574f3559606f][^c-b0e27ebfc889badc826802ed7e8783bd][^c-218aedb15429b4bf0b48db9c6f875059][^c-a0094384198fd81e10f786baabc70d62][^c-0bcdf93cb18eceb8445184a5cab72c01][^c-05c3933fccc22e13d4e479e2651a2517][^c-34e655e0c13a41af8109caaa63aa99b5][^c-392a9aa6681c8d7786e8705ba364a7c9][^c-e422140e04325d408d335772cc0e95e7][^c-8381e4332f905784a6a0b6b919fc6756][^c-4311ae4961a0d1c0c00f4e8bdf9b11a7][^c-5023fedb044767d982323018ced20250]
+[^c-dd391a1766d149741ea355089ac9d083][^c-a009cd528ffd9ecd0352d44a8d2e60c9][^c-72ae350c3169accd32ff97ecb5363cc1][^c-a0a288dcd2f9150253dc49af339f4d73][^c-2ef8bafa7fcbbfda028907f5a343b0b9][^c-ac4ee5194b2d840cd099683a3b7ff856][^c-adcb99653431696c573936c4e965ed5d][^c-07b5689cca0b4fc092d30b6a17b00494][^c-4be66461597d312a6cd30036b111fb89][^c-8dbd628ca0c49f6f0936574f3559606f][^c-b0e27ebfc889badc826802ed7e8783bd][^c-218aedb15429b4bf0b48db9c6f875059][^c-a0094384198fd81e10f786baabc70d62][^c-0bcdf93cb18eceb8445184a5cab72c01][^c-955070832f31f77de173147bf230f401][^c-05c3933fccc22e13d4e479e2651a2517][^c-34e655e0c13a41af8109caaa63aa99b5][^c-392a9aa6681c8d7786e8705ba364a7c9][^c-e422140e04325d408d335772cc0e95e7][^c-8381e4332f905784a6a0b6b919fc6756][^c-4311ae4961a0d1c0c00f4e8bdf9b11a7][^c-5023fedb044767d982323018ced20250]
 
 ### Military, Security and Para-military Goods, Software and Technology and Arms, Ammunition and Related Material
 
@@ -1506,7 +1513,7 @@ In this Schedule:
 <tr><td></td><td></td><td></td><td><em>g.</em></td><td colspan="2"><em>Smooth-bore weapons that are not of the following:</em></td></tr>
 <tr><td></td><td></td><td></td><td></td><td><em>1.</em></td><td><em>Specially designed for military use; or</em></td></tr>
 <tr><td></td><td></td><td></td><td></td><td><em>2.</em></td><td><em>Fully Automatic firing type</em></td></tr>
-<tr><td></td><td>b.</td><td colspan="4">The following types of projectors, when specially designed or modified for military use:<br>1. Smoke canister projectors;<br>2. Gas canister projectors;<br>3. Pyrotechnics projectors.<br><em>Note: ML2.b. does not control signal pistols.</em></td></tr>
+<tr><td></td><td>b.</td><td colspan="4">The following types of projectors, when specially designed or modified for military use:<br>1. Smoke canister projectors;<br>2. Gas canister projectors;<br>3. “Pyrotechnics” device or cartridge projectors.<br><em>Note: ML2.b. does not control signal pistols.</em></td></tr>
 <tr><td></td><td>c.</td><td colspan="4">Accessories specially designed for the weapons specified in ML2.a., as follows:</td></tr>
 <tr><td></td><td></td><td>1.</td><td colspan="3">Weapon sights and weapon sight mounts, specially designed for military use;</td></tr>
 <tr><td></td><td></td><td>2.</td><td colspan="3">Signature reduction devices;</td></tr>
@@ -1516,7 +1523,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-35dd7a45b5064d28cac3b50bf93eadd7][^c-cacb0b0916d404eb08659a95a6aa143d][^c-7920149a3844208550f84b4caca3839e][^c-a652367ca1c1ecf9b7c77cf522c40bab][^c-e87a549cc929761ccb368cfc9ba559af][^c-4848fc719bd050fb083467d81f18f44f][^c-fd063c4c9987a159b394edbdd24bdfcd][^c-d1cd4a16d266cefdf01b116859f39827][^c-0cb7bcdfff5f38ff5a9ffad8de2cbe93][^c-1eecb8928179b73134bdf1dbf2ae19a1]
+[^c-35dd7a45b5064d28cac3b50bf93eadd7][^c-cacb0b0916d404eb08659a95a6aa143d][^c-7920149a3844208550f84b4caca3839e][^c-a652367ca1c1ecf9b7c77cf522c40bab][^c-e87a549cc929761ccb368cfc9ba559af][^c-4848fc719bd050fb083467d81f18f44f][^c-fd063c4c9987a159b394edbdd24bdfcd][^c-d1cd4a16d266cefdf01b116859f39827][^c-911a177008226b3eea398d6c787a5868][^c-0cb7bcdfff5f38ff5a9ffad8de2cbe93][^c-1eecb8928179b73134bdf1dbf2ae19a1]
 
 <table>
 <tbody>
@@ -1604,10 +1611,10 @@ In this Schedule:
 
 <table>
 <tbody>
-<tr><td><strong>ML7</strong></td><td colspan="6">Chemical agents, “biological agents”, toxic chemicals and mixtures containing such agents or chemicals, “riot control agents”, radioactive materials, related equipment, components and materials, as follows:</td></tr>
+<tr><td><strong>ML7</strong></td><td colspan="6">Chemical agents, “biological agents”, toxic chemicals and mixtures containing such agents or chemicals, “<strong>Riot Control Agents</strong>” (“<strong>RCAs</strong>”), radioactive materials, related equipment, components and materials, as follows:</td></tr>
 <tr><td></td><td colspan="2"><em>Note:</em></td><td colspan="4"><em>In some instances chemicals are listed by name and Chemical Abstracts Service (CAS) number. Chemicals of the same structural formula (e.g. hydrates, isotopically-labelled forms or all possible stereoisomers) are controlled regardless of name or CAS number. CAS numbers are shown to assist in identifying whether a particular chemical or mixture is controlled, irrespective of nomenclature. CAS numbers cannot be used as unique identifiers because some forms of the listed chemical have different CAS numbers, and mixtures containing a listed chemical may also have different CAS numbers.</em></td></tr>
 <tr><td></td><td>a.</td><td colspan="5">“Biological agents” or radioactive materials selected or modified to increase their effectiveness in producing casualties in humans or animals, degrading equipment or damaging crops or the environment;</td></tr>
-<tr><td></td><td>b.</td><td colspan="5">Chemical warfare (CW) agents including, but not limited to, the following:</td></tr>
+<tr><td></td><td>b.</td><td colspan="5">Chemical Warfare (CW) agents including, but not limited to, the following:</td></tr>
 <tr><td></td><td></td><td>1.</td><td colspan="4">CW nerve agents:</td></tr>
 <tr><td></td><td></td><td></td><td>a.</td><td colspan="3">O-Alkyl (equal to or less than C<sub>10</sub>, including cycloalkyl) alkyl (Methyl, Ethyl, n-Propyl or Isopropyl)-phosphonofluoridates, such as:</td></tr>
 <tr><td></td><td></td><td></td><td></td><td colspan="3">Sarin (GB):O-Isopropyl methylphosphonofluoridate (CAS 107-44-8); and</td></tr>
@@ -1647,14 +1654,8 @@ In this Schedule:
 <tr><td></td><td></td><td></td><td colspan="4">QL: O-Ethyl O-2-di-isopropylaminoethyl methylphosphonite (CAS 57856-11-8);</td></tr>
 <tr><td></td><td></td><td>3.</td><td colspan="4">Chlorosarin: O-Isopropyl methylphosphonochloridate (CAS 1445-76-7);</td></tr>
 <tr><td></td><td></td><td>4.</td><td colspan="4">Chlorosoman: O-Pinacolyl methylphosphonochloridate (CAS 7040-57-5);</td></tr>
-<tr><td></td><td>d.</td><td colspan="5">“Riot control agents”, active constituent chemicals and combinations thereof including:</td></tr>
-<tr><td></td><td></td><td>1.</td><td colspan="4">α-Bromobenzeneacetonitrile, (Bromobenzyl cyanide) (CA) (CAS 5798-79-8);</td></tr>
-<tr><td></td><td></td><td>2.</td><td colspan="4">[(2-chlorophenyl) methylene] propanedinitrile, (o-Chlorobenzylidenemalononitrile) (CS) (CAS 2698-41-1);</td></tr>
-<tr><td></td><td></td><td>3.</td><td colspan="4">2-Chloro-1-phenylethanone, Phenylacyl chloride (ω-chloroacetophenone) (CN) (CAS 532-27-4);</td></tr>
-<tr><td></td><td></td><td>4.</td><td colspan="4">Dibenz-(b,f)-1,4-oxazephine (CR) (CAS 257-07-8);</td></tr>
-<tr><td></td><td></td><td>5.</td><td colspan="4">10-Chloro-5,10-dihydrophenarsazine, (Phenarsazine chloride), (Adamsite), (DM) (CAS 578-94-9);</td></tr>
-<tr><td></td><td></td><td>6.</td><td colspan="4">N-Nonanoylmorpholine, (MPA) (CAS 5299-64-9);</td></tr>
-<tr><td></td><td></td><td><em>Note 1:</em></td><td></td><td colspan="3"><em>ML7.d. does not control “riot control agents” individually packaged for personal self-defence purposes.</em></td></tr>
+<tr><td></td><td>d.</td><td colspan="5">“RCAs”, active constituent chemicals and combinations thereof;</td></tr>
+<tr><td></td><td></td><td><em>Note 1:</em></td><td></td><td colspan="3"><em>ML7.d. does not control “<strong>Riot Control Agents</strong>” (“<strong>RCAs</strong>”) individually packaged for personal self-defence purposes.</em></td></tr>
 <tr><td></td><td></td><td><em>Note 2:</em></td><td></td><td colspan="3"><em>ML7.d. does not control active constituent chemicals and combinations thereof identified and packaged for food production or medical purposes.</em></td></tr>
 <tr><td></td><td>e.</td><td colspan="5">Equipment specially designed or modified for military use, designed or modified for the dissemination of any of the following, and specially designed components therefor:</td></tr>
 <tr><td></td><td></td><td>1.</td><td colspan="4">Materials or agents specified in ML7.a., ML7.b. or ML7.d.;</td></tr>
@@ -1704,7 +1705,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-0b26ba95535c6f58377a65cfd55cb24c][^c-ddc28602733d59929b1ef19cf1af41ab][^c-06f12f4520b3bebe358939a238c13045][^c-3447a5f8547a7f89d819c034ba5ecd46][^c-a4a30f3fa74dac604efbf894a8ef9aee][^c-e503b68b87b06a560c4063a0205be8e0][^c-2eeb53bb28a1a7eb83621c8ada098f7a][^c-0a62a8b5face12b21c5ba29677f8aaa1]
+[^c-0b26ba95535c6f58377a65cfd55cb24c][^c-382dabf827f0baa0039a2a7a618fb68d][^c-ddc28602733d59929b1ef19cf1af41ab][^c-06f12f4520b3bebe358939a238c13045][^c-3447a5f8547a7f89d819c034ba5ecd46][^c-be9c51567bcaff5e81076f79f57bcbf9][^c-753352bc6b253d1424114fa8ddaf1f64][^c-a4a30f3fa74dac604efbf894a8ef9aee][^c-e503b68b87b06a560c4063a0205be8e0][^c-2eeb53bb28a1a7eb83621c8ada098f7a][^c-0a62a8b5face12b21c5ba29677f8aaa1]
 
 <table>
 <tbody>
@@ -1796,7 +1797,7 @@ In this Schedule:
 <tr><td></td><td></td><td></td><td>c.</td><td colspan="4">260 seconds for metallised “propellant”;</td></tr>
 <tr><td></td><td></td><td>2.</td><td colspan="5">This entry is not used;</td></tr>
 <tr><td></td><td></td><td>3.</td><td colspan="5">“Propellants” having a force constant of more than 1,200 kJ/kg;</td></tr>
-<tr><td></td><td></td><td>4.</td><td colspan="5">“Propellants” that can sustain a steady-state linear burning rate of more than 38 mm/s under standard conditions (as measured in the form of an inhibited single strand) of 6.89 MPa (68.9 bar) pressure and 294 K (21<sup>o</sup>C);</td></tr>
+<tr><td></td><td></td><td>4.</td><td colspan="5">“Propellants” that can sustain a steady state linear burning rate of more than 38 mm/s under standard conditions (as measured in the form of an inhibited single strand) of 6.89 MPa (68.9 bar) pressure and 294 K (21<sup>o</sup>C);</td></tr>
 <tr><td></td><td></td><td>5.</td><td colspan="5">Elastomer Modified Cast Double Base (EMCDB) “propellants” with extensibility at maximum stress of more than 5% at 233 K (-40<sup>o</sup>C);</td></tr>
 <tr><td></td><td></td><td>6.</td><td colspan="5">Any “propellant” containing substances specified in ML8.a.;</td></tr>
 <tr><td></td><td></td><td>7.</td><td colspan="5">“Propellants” not specified elsewhere in this Schedule, specially designed for military use.</td></tr>
@@ -1920,7 +1921,7 @@ In this Schedule:
 <tr><td></td><td></td><td>11.</td><td colspan="5">MAPO (tris-1-(2-methyl)aziridinyl phosphine oxide) (CAS 57-39-6), and BOBBA 8 (bis(2-methyl aziridinyl)-2-(2-hydroxypropanoxy) propylamino phosphine oxide); and other MAPO derivatives;</td></tr>
 <tr><td></td><td></td><td>12.</td><td colspan="5">Methyl BAPO (bis(2-methyl aziridinyl) methylamino phosphine oxide) (CAS 85068-72-0);</td></tr>
 <tr><td></td><td></td><td>13.</td><td colspan="5">N-methyl-p-nitroaniline (CAS 100-15-2);</td></tr>
-<tr><td></td><td></td><td>14.</td><td colspan="5">3-Nitraza-1,5-pentane diisocyanate (CAS 7406-61-9);</td></tr>
+<tr><td></td><td></td><td>14.</td><td colspan="5">3-Nitraza-1,5-pentane diisocyanate (CAS 7046-61-9);</td></tr>
 <tr><td></td><td></td><td>15.</td><td colspan="5">Organo-metallic coupling agents as follows:</td></tr>
 <tr><td></td><td></td><td></td><td>a.</td><td colspan="4">Neopentyl[diallyl]oxy, tri[dioctyl]phosphato-titanate (CAS 103850-22-2); also known as titanium IV, 2,2-[bis 2-propenolatomethyl, butanolato, tris (dioctyl) phosphato] (CAS 110438-25-0); or LICA 12 (CAS 103850-22-2);</td></tr>
 <tr><td></td><td></td><td></td><td>b.</td><td colspan="4">Titanium IV, [(2-propenolato-1) methyl, n-propanolatomethyl] butanolato-1, tris[dioctyl] pyrophosphate or KR3538;</td></tr>
@@ -1970,7 +1971,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-446df4e2ca7e66ff8003c78cb5c6d0d4][^c-0015a37350142c080ce86d4ccfadc82a][^c-6569e593a23b2d827b9a6afac9d70adf][^c-f08453f26695889caced6e62ba763bd7][^c-57eb1464c00008f3527185b847534944][^c-d130dbe0d9e7e40d76c3ae5e7b0e272d][^c-5b9e80f8577489f754a0c03ae67c6bc6][^c-e260671d1307b3b23509ddbbceac57bd][^c-b549c03e8253df3fecffc7b1642af931][^c-f8eee7377411f3eb70e18f97ac724395][^c-4451379ec7be2b57e79b6bd92ab2aaa9][^c-66df293191d120044b9fd3a3fc0b58b0][^c-14c3dbf71fcc07e9418288416651e849][^c-77c4d0350c41bdb30d950aea18788831][^c-e61e95a747c69650715f582286933a6f][^c-07e4e122bc2417da4409b3eec0d0e921][^c-b3450ae5fbbb0d2da2dc9a036d26b39d][^c-c9e79f169cb6bb7a41e367afa6d57d3b][^c-88ad713e931040fcb5cd3fcb2993373f][^c-ef61abb044513bb75d03ca95fe1a4081][^c-59c449dab5834a35ed7afee2b4ee92f6][^c-d85235bc9023b69dadd8988624dd770a][^c-95e61522b5529ec521c5861edd850611][^c-52940c78faebbcb9aa9cd8cc7d85caa8]
+[^c-446df4e2ca7e66ff8003c78cb5c6d0d4][^c-0015a37350142c080ce86d4ccfadc82a][^c-6569e593a23b2d827b9a6afac9d70adf][^c-f08453f26695889caced6e62ba763bd7][^c-57eb1464c00008f3527185b847534944][^c-d130dbe0d9e7e40d76c3ae5e7b0e272d][^c-5b9e80f8577489f754a0c03ae67c6bc6][^c-e260671d1307b3b23509ddbbceac57bd][^c-b549c03e8253df3fecffc7b1642af931][^c-f8eee7377411f3eb70e18f97ac724395][^c-256a3124e281e0e71524a4729801be14][^c-4451379ec7be2b57e79b6bd92ab2aaa9][^c-66df293191d120044b9fd3a3fc0b58b0][^c-14c3dbf71fcc07e9418288416651e849][^c-77c4d0350c41bdb30d950aea18788831][^c-e61e95a747c69650715f582286933a6f][^c-07e4e122bc2417da4409b3eec0d0e921][^c-b3450ae5fbbb0d2da2dc9a036d26b39d][^c-c9e79f169cb6bb7a41e367afa6d57d3b][^c-88ad713e931040fcb5cd3fcb2993373f][^c-ef61abb044513bb75d03ca95fe1a4081][^c-59c449dab5834a35ed7afee2b4ee92f6][^c-767e00aae04cd49c506af328708a81dc][^c-d85235bc9023b69dadd8988624dd770a][^c-95e61522b5529ec521c5861edd850611][^c-52940c78faebbcb9aa9cd8cc7d85caa8]
 
 <table>
 <tbody>
@@ -2032,9 +2033,11 @@ In this Schedule:
 <tr><td></td><td></td><td><em>Note:</em></td><td colspan="3"><em>ML10.g. does not control aircrew helmets that do not incorporate, or have mountings or fittings for, equipment specified in this Schedule.</em></td></tr>
 <tr><td></td><td></td><td><em>N.B.:</em></td><td colspan="3"><em>For helmets, see also ML13.c.</em></td></tr>
 <tr><td></td><td>h.</td><td colspan="4">Parachutes, paragliders and related equipment, as follows, and specially designed components therefor:</td></tr>
-<tr><td></td><td></td><td>1.</td><td colspan="3">Parachutes, other than those which form part of items controlled elsewhere in this Schedule;</td></tr>
+<tr><td></td><td></td><td>1.</td><td colspan="3">Cargo or personnel parachutes;</td></tr>
+<tr><td></td><td></td><td></td><td colspan="3"><em>N.B.: For other military parachutes, see the relevant ML entry.</em></td></tr>
 <tr><td></td><td></td><td>2.</td><td colspan="3">Paragliders;</td></tr>
 <tr><td></td><td></td><td>3.</td><td colspan="3">Equipment specially designed for high altitude parachutists;</td></tr>
+<tr><td></td><td></td><td colspan="4"><em>Note: ML10.h.3. includes suits, helmets, breathing systems and navigation equipment.</em></td></tr>
 <tr><td></td><td>i.</td><td colspan="4">Controlled opening equipment or automatic piloting systems designed for parachuted loads;</td></tr>
 <tr><td></td><td>j.</td><td colspan="4">“Sub-orbital craft” and related equipment, as follows, and specially designed or modified components therefor:</td></tr>
 <tr><td></td><td></td><td colspan="3">1.</td><td>“Sub-orbital craft”;</td></tr>
@@ -2044,7 +2047,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-7e57303baaf901bb8c75f6bfead4bcc1][^c-b6f97aa1ed6266e1303ead8f2bf45eb8][^c-90d84669b1a0bfa9b282dee83a679b30][^c-1c531bf48ad7e801d5a14e8f182f37f5][^c-73370def0bba85561cc49ac7f9032bea][^c-3fd4ca91e3a9a22a485a3f139f9b59d2][^c-8ca50dbef5a2b65e9c8fc2401b320dc2][^c-a0c23699a9ece073e9c347d4a0f3fd2d][^c-e052629385ccd58990099137202b6eb7][^c-46f69248298d3d10533cd55ce6fdae0a][^c-e6deb052382c79915b70743c173cbdb3][^c-36053b4d2f1d1e91f0dd1d1d582471c5][^c-fdab5afb900efb180ea4673b33f86230][^c-7a0dbfeb91d93a6f07be059f1abca4e5][^c-3359df58fb674dddf25592b2428ce041]
+[^c-7e57303baaf901bb8c75f6bfead4bcc1][^c-b6f97aa1ed6266e1303ead8f2bf45eb8][^c-90d84669b1a0bfa9b282dee83a679b30][^c-1c531bf48ad7e801d5a14e8f182f37f5][^c-73370def0bba85561cc49ac7f9032bea][^c-3fd4ca91e3a9a22a485a3f139f9b59d2][^c-8ca50dbef5a2b65e9c8fc2401b320dc2][^c-a0c23699a9ece073e9c347d4a0f3fd2d][^c-e052629385ccd58990099137202b6eb7][^c-46f69248298d3d10533cd55ce6fdae0a][^c-e6deb052382c79915b70743c173cbdb3][^c-4ba0cbb32f1887e9098391ad5ad12083][^c-0f5cbb91133c256ed7062c304680ad04][^c-fdab5afb900efb180ea4673b33f86230][^c-7a0dbfeb91d93a6f07be059f1abca4e5][^c-3359df58fb674dddf25592b2428ce041]
 
 <table>
 <tbody>
@@ -2175,11 +2178,27 @@ In this Schedule:
 <tr><td></td><td>d.</td><td>Equipment specially designed for the detection or identification of, or defence against, systems specified in ML19.a. to ML19.c.;</td></tr>
 <tr><td></td><td>e.</td><td>Physical test models for the systems, equipment and components specified in ML19;</td></tr>
 <tr><td></td><td>f.</td><td>“Laser” systems specially designed to cause permanent blindness to un-enhanced vision (i.e. to the naked eye or to the eye with corrective eyesight devices).</td></tr>
+<tr><td colspan="2"><em>Note 1:</em></td><td><em>DEW systems specified in ML19. include systems whose capability is derived from the controlled application of:</em></td></tr>
+<tr><td colspan="2"></td><td><em>a. “Lasers” of sufficient power to effect destruction similar to the manner of conventional ammunition;</em></td></tr>
+<tr><td colspan="2"></td><td><em>b. Particle accelerators which project a charged or neutral particle beam with destructive power;</em></td></tr>
+<tr><td colspan="2"></td><td><em>c. High pulsed power or high average power radio frequency beam transmitters, which produce fields sufficiently intense to disable electronic circuitry at a distant target.</em></td></tr>
+<tr><td colspan="2"><em>Note 2:</em></td><td><em>ML19. includes the following when specially designed for DEW systems:</em></td></tr>
+<tr><td colspan="2"></td><td><em>a. Prime power generation, energy storage, switching, power conditioning or fuel-handling equipment;</em></td></tr>
+<tr><td colspan="2"></td><td><em>b. Target acquisition or tracking systems;</em></td></tr>
+<tr><td colspan="2"></td><td><em>c. Systems capable of assessing target damage, destruction or mission abort;</em></td></tr>
+<tr><td colspan="2"></td><td><em>d. Beam-handling, propagation or pointing equipment;</em></td></tr>
+<tr><td colspan="2"></td><td><em>e. Equipment with rapid beam slew capability for rapid multiple target operations;</em></td></tr>
+<tr><td colspan="2"></td><td><em>f. Adaptive optics and phase conjugators;</em></td></tr>
+<tr><td colspan="2"></td><td><em>g. Current injectors for negative hydrogen ion beams;</em></td></tr>
+<tr><td colspan="2"></td><td><em>h. “Space-qualified” accelerator components;</em></td></tr>
+<tr><td colspan="2"></td><td><em>i. Negative ion beam funnelling equipment;</em></td></tr>
+<tr><td colspan="2"></td><td><em>j. Equipment for controlling and slewing a high energy ion beam;</em></td></tr>
+<tr><td colspan="2"></td><td><em>k. “Space-qualified” foils for neutralising negative hydrogen isotope beams.</em></td></tr>
 <tr><td colspan="2">Technical note:</td><td>For the purposes of ML19, ‘weapon systems’ are designed to damage, destroy or effect mission abort of a target.</td></tr>
 </tbody>
 </table>
 
-[^c-40444c0c13c71cc174e86d7eb4b5e39b][^c-d827688e31020d7f4865bc2b9e8056a1]
+[^c-40444c0c13c71cc174e86d7eb4b5e39b][^c-dabfdeefef3741017b77ae3ad76ecb08][^c-d827688e31020d7f4865bc2b9e8056a1]
 
 <table>
 <tbody>
@@ -2203,7 +2222,7 @@ In this Schedule:
 <tr><td></td><td colspan="2"></td><td colspan="2">1.</td><td>“Software” that is both specially designed for military use and specially designed for modelling, simulating or evaluating military weapons systems;</td></tr>
 <tr><td></td><td colspan="2"></td><td colspan="2">2.</td><td>“Software” that is both specially designed for military use and specially designed for modelling or simulating military operational scenarios;</td></tr>
 <tr><td></td><td colspan="2"></td><td colspan="2">3.</td><td>“Software” for determining the effects of conventional, nuclear, chemical or biological weapons;</td></tr>
-<tr><td></td><td colspan="2"></td><td colspan="2">4.</td><td>“Software” that is both specially designed for military use and specially designed for Command, Communications, Control and Intelligence (C<sup>3</sup>I) applications or Command, Communications, Control, Computer and Intelligence (C<sup>4</sup>I) applications;</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">4.</td><td>“Software” that is both specially designed for military use and specially designed for Command, Communications, Control and Intelligence (C3I) applications or Command, Communications, Control, Computer and Intelligence (C4I) applications;</td></tr>
 <tr><td></td><td colspan="2"></td><td colspan="2">5.</td><td>“Software” specially designed or modified for the conduct of military offensive cyber operations;<br><em>Note 1: ML21.b.5. includes “software” designed to destroy, damage, degrade or disrupt systems, equipment or “software”, specified in this Schedule, and associated cyber reconnaissance and cyber command and control “software”.</em><br><em>Note 2: ML21.b.5. does not apply to a “vulnerability disclosure” or to a “cyber incident response”, limited to non-military defensive cybersecurity readiness or response.</em></td></tr>
 <tr><td></td><td colspan="2">c.</td><td colspan="3">“Software”, not specified in ML21.a. or ML21.b., specially designed or modified to enable equipment not specified in this Schedule to perform the military functions of equipment specified in this Schedule;</td></tr>
 <tr><td></td><td colspan="2"></td><td colspan="2">N.B.:</td><td>For general purpose “digital computers” with installed “software” specified by ML21.c., see systems, equipment or components specified in this schedule.</td></tr>
@@ -2212,7 +2231,7 @@ In this Schedule:
 </tbody>
 </table>
 
-[^c-03e40e2f8088d3bfa441cae67ae4d5e6][^c-d248cec453262e239745640cea8cc720]
+[^c-1ec5c446ebea3eca78fdb3a62eaf7e88][^c-ab68948c4f2835b8682b3e1c3d86944d][^c-03e40e2f8088d3bfa441cae67ae4d5e6][^c-d248cec453262e239745640cea8cc720]
 
 <table>
 <tbody>
@@ -2489,9 +2508,10 @@ Articles 2, 13, 14, 16 and 17
 - [^c-5567bbea8ee1c7101873a61991f90298]...
 - Belarus[^c-f92338f7bffb3a37c789144ec0c7f25b]
 - Burma (Myanmar)
-- Central African Republic[^c-01c2a7e2d5ab27c1b38a55fb1988b95c]
+- [^c-5961942a0c08a10d909de2af95d9e687]...
 - China (People’s Republic other than the Special Administrative Regions)[^c-dfcb73359984641c38646dc1bf6f8a9d]
 - Democratic Republic of the Congo
+- Haiti[^c-e83ab351fce839a6745999c0804a17d4]
 - Hong Kong Special Administrative Region[^c-871758231c83ce5e88b1a55df44b66d9]
 - [^c-55afac7b7ac833ae00022a70b51b3eca]...
 - [^c-3d56b410d2f983b6d2a6e7290c95042e]...
@@ -2512,8 +2532,9 @@ Articles 2, 13, 14, 16 and 17
 - Afghanistan
 - Argentina
 - Burundi
+- Central African Republic[^c-e18e8e463adff9e6493a1890229f00e6]
 - [^c-ea3451274d379184b70fa3750355c927]...
-- Haiti[^c-102e765720b1a4ca8b8ef09e15510d94]
+- [^c-ca25cbdd549dfe57d6544fedcb02ad79]...
 - Iraq
 - [^c-d10bd8dcad472c34c9acfe63c31d01e3]...
 - [^c-bb7709367ad61b9ca0ba5812817cefc5]...
@@ -2965,7 +2986,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-7c0640184f2e728f22e866cf342757f2]: Textual amendment: Word in [art. 32(2)](https://www.legislation.gov.uk/uksi/2008/3231/article/32/2) substituted (11.12.2020) by [The Export Control (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/1502)](https://www.legislation.gov.uk/uksi/2020/1502), [regs. 2(2)](https://www.legislation.gov.uk/uksi/2020/1502/regulation/2/2), [5](https://www.legislation.gov.uk/uksi/2020/1502/regulation/5)
 
-[^c-41bc1e2606a6a09bdb8119af26355cc9]: Textual amendment: Words in [art. 33(5)](https://www.legislation.gov.uk/uksi/2008/3231/article/33/5) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 50(a)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/50/a) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-229c73f1edde2615f23311520b73e844]: Textual amendment: Words in art. 33(5) substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 46(a)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/46/a) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-2da2ba8f37c4a91aa70ec856c6d08cd6]: Textual amendment: [Art. 33A](https://www.legislation.gov.uk/uksi/2008/3231/article/33A) omitted (31.12.2020) by virtue of [The Export Control (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/137)](https://www.legislation.gov.uk/uksi/2019/137), [regs. 1](https://www.legislation.gov.uk/uksi/2019/137/regulation/1), [4(23)](https://www.legislation.gov.uk/uksi/2019/137/regulation/4/23); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
@@ -3199,7 +3220,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-c984f3c01cb59d28810e20a04b1dde4b]: Textual amendment: Words in Order substituted (22.4.2011) by [The Treaty of Lisbon (Changes in Terminology) Order 2011 (S.I. 2011/1043)](https://www.legislation.gov.uk/uksi/2011/1043), [arts. 2](https://www.legislation.gov.uk/uksi/2011/1043/article/2), [3-6](https://www.legislation.gov.uk/uksi/2011/1043/article/3)
 
-[^c-35a6b9fc36762bc59ae8e8395dafcf97]: Textual amendment: Words in [art. 44](https://www.legislation.gov.uk/uksi/2008/3231/article/44) substituted (3.5.2023) by [The Secretaries of State for Energy Security and Net Zero, for Science, Innovation and Technology, for Business and Trade, and for Culture, Media and Sport and the Transfer of Functions (National Security and Investment Act 2021 etc) Order 2023 (S.I. 2023/424)](https://www.legislation.gov.uk/uksi/2023/424), [art. 1(2)](https://www.legislation.gov.uk/uksi/2023/424/article/1/2), [Sch. para. 50(b)](https://www.legislation.gov.uk/uksi/2023/424/schedule/paragraph/50/b) (with [art. 17](https://www.legislation.gov.uk/uksi/2023/424/article/17))
+[^c-9d85042521c72b67157719f13a1cf775]: Textual amendment: Words in art. 44 substituted (3.12.2026) by [The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 (S.I. 2026/1147)](https://www.legislation.gov.uk/uksi/2026/1147), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1147/article/1/2), [Sch. para. 46(b)](https://www.legislation.gov.uk/uksi/2026/1147/schedule/paragraph/46/b) (with [art. 10](https://www.legislation.gov.uk/uksi/2026/1147/article/10))
 
 [^c-2a0a62caab38ff4184e7317a869c4e0b]: Textual amendment: [Art. 46](https://www.legislation.gov.uk/uksi/2008/3231/article/46) omitted (31.12.2020) by virtue of [The Export Control (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/137)](https://www.legislation.gov.uk/uksi/2019/137), [regs. 1](https://www.legislation.gov.uk/uksi/2019/137/regulation/1), [4(30)](https://www.legislation.gov.uk/uksi/2019/137/regulation/4/30); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
@@ -3221,7 +3242,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-72ae350c3169accd32ff97ecb5363cc1]: Textual amendment: Words in Sch. 2 inserted (5.3.2018) by [The Export Control (Amendment) Order 2018 (S.I. 2018/165)](https://www.legislation.gov.uk/uksi/2018/165), [arts. 1](https://www.legislation.gov.uk/uksi/2018/165/article/1), [3(2)(b)](https://www.legislation.gov.uk/uksi/2018/165/article/3/2/b)
 
-[^c-a0a288dcd2f9150253dc49af339f4d73]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) omitted (20.5.2025) by virtue of [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/2)
+[^c-a0a288dcd2f9150253dc49af339f4d73]: Textual amendment: Words in Sch. 2 omitted (20.5.2025) by virtue of [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/2)
 
 [^c-2ef8bafa7fcbbfda028907f5a343b0b9]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(3)(a)](https://www.legislation.gov.uk/uksi/2021/586/article/2/3/a)
 
@@ -3231,7 +3252,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-07b5689cca0b4fc092d30b6a17b00494]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(3)(c)](https://www.legislation.gov.uk/uksi/2021/586/article/2/3/c)
 
-[^c-4be66461597d312a6cd30036b111fb89]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) omitted (20.5.2025) by virtue of [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(3)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/3)
+[^c-4be66461597d312a6cd30036b111fb89]: Textual amendment: Words in Sch. 2 omitted (20.5.2025) by virtue of [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(3)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/3)
 
 [^c-8dbd628ca0c49f6f0936574f3559606f]: Textual amendment: Words in Sch. 2 substituted (13.7.2017) by [The Export Control (Amendment) (No. 3) Order 2017 (S.I. 2017/697)](https://www.legislation.gov.uk/uksi/2017/697), [arts. 1](https://www.legislation.gov.uk/uksi/2017/697/article/1), [2(2)(b)](https://www.legislation.gov.uk/uksi/2017/697/article/2/2/b)
 
@@ -3243,17 +3264,19 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-0bcdf93cb18eceb8445184a5cab72c01]: Textual amendment: Words in Sch. 2 omitted (30.6.2019) by virtue of [The Export Control (Amendment) Order 2019 (S.I. 2019/989)](https://www.legislation.gov.uk/uksi/2019/989), [arts. 1](https://www.legislation.gov.uk/uksi/2019/989/article/1), [2(5)(a)](https://www.legislation.gov.uk/uksi/2019/989/article/2/5/a)
 
+[^c-955070832f31f77de173147bf230f401]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/2)
+
 [^c-05c3933fccc22e13d4e479e2651a2517]: Textual amendment: Words in Sch. 2 omitted (13.7.2017) by virtue of [The Export Control (Amendment) (No. 3) Order 2017 (S.I. 2017/697)](https://www.legislation.gov.uk/uksi/2017/697), [arts. 1](https://www.legislation.gov.uk/uksi/2017/697/article/1), [2(2)(e)](https://www.legislation.gov.uk/uksi/2017/697/article/2/2/e)
 
 [^c-34e655e0c13a41af8109caaa63aa99b5]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(3)(e)](https://www.legislation.gov.uk/uksi/2021/586/article/2/3/e)
 
-[^c-392a9aa6681c8d7786e8705ba364a7c9]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(4)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/4)
+[^c-392a9aa6681c8d7786e8705ba364a7c9]: Textual amendment: Words in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(4)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/4)
 
-[^c-e422140e04325d408d335772cc0e95e7]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/2)
+[^c-e422140e04325d408d335772cc0e95e7]: Textual amendment: Words in Sch. 2 inserted (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/2)
 
 [^c-8381e4332f905784a6a0b6b919fc6756]: Textual amendment: Words in Sch. 2 omitted (3.11.2022) by virtue of [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(2)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/2)
 
-[^c-4311ae4961a0d1c0c00f4e8bdf9b11a7]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(5)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/5)
+[^c-4311ae4961a0d1c0c00f4e8bdf9b11a7]: Textual amendment: Words in Sch. 2 inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(5)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/5)
 
 [^c-5023fedb044767d982323018ced20250]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(3)(f)](https://www.legislation.gov.uk/uksi/2021/586/article/2/3/f)
 
@@ -3267,7 +3290,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-9d7e098a3a8bcf2f76b13e7885a82048]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(4)](https://www.legislation.gov.uk/uksi/2021/586/article/2/4)
 
-[^c-d7180d48380bfed5e1ba1e83309f5e9d]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(6)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/6)
+[^c-d7180d48380bfed5e1ba1e83309f5e9d]: Textual amendment: Word in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(6)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/6)
 
 [^c-a19321adb222c9d3546c1bc7db2bdead]: Textual amendment: Words in Sch. 2 inserted (14.9.2018) by [The Export Control (Amendment) (No. 2) Order 2018 (S.I. 2018/939)](https://www.legislation.gov.uk/uksi/2018/939), [arts. 1](https://www.legislation.gov.uk/uksi/2018/939/article/1), [2(3)(a)(v)](https://www.legislation.gov.uk/uksi/2018/939/article/2/3/a/v)
 
@@ -3275,7 +3298,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-af207739a1d9726eb246d6fd60ba22a5]: Textual amendment: Words in Sch. 2 substituted (14.9.2018) by [The Export Control (Amendment) (No. 2) Order 2018 (S.I. 2018/939)](https://www.legislation.gov.uk/uksi/2018/939), [arts. 1](https://www.legislation.gov.uk/uksi/2018/939/article/1), [2(3)(a)(vii)](https://www.legislation.gov.uk/uksi/2018/939/article/2/3/a/vii)
 
-[^c-1b3eeb43e30f69cede0f0ea00685f59d]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(7)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/7)
+[^c-1b3eeb43e30f69cede0f0ea00685f59d]: Textual amendment: Word in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(7)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/7)
 
 [^c-6609d51551a720c010e071bf82b3fb0d]: Textual amendment: Words in Sch. 2 substituted (3.11.2022) by [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(3)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/3)
 
@@ -3289,11 +3312,13 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-e87a549cc929761ccb368cfc9ba559af]: Textual amendment: Words in Sch. 2 substituted (14.9.2018) by [The Export Control (Amendment) (No. 2) Order 2018 (S.I. 2018/939)](https://www.legislation.gov.uk/uksi/2018/939), [arts. 1](https://www.legislation.gov.uk/uksi/2018/939/article/1), [2(3)(b)(iii)(aa)](https://www.legislation.gov.uk/uksi/2018/939/article/2/3/b/iii/aa)
 
-[^c-4848fc719bd050fb083467d81f18f44f]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(8)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/8)
+[^c-4848fc719bd050fb083467d81f18f44f]: Textual amendment: Word in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(8)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/8)
 
 [^c-fd063c4c9987a159b394edbdd24bdfcd]: Textual amendment: Words in Sch. 2 inserted (14.9.2018) by [The Export Control (Amendment) (No. 2) Order 2018 (S.I. 2018/939)](https://www.legislation.gov.uk/uksi/2018/939), [arts. 1](https://www.legislation.gov.uk/uksi/2018/939/article/1), [2(3)(b)(iii)(bb)](https://www.legislation.gov.uk/uksi/2018/939/article/2/3/b/iii/bb)
 
 [^c-d1cd4a16d266cefdf01b116859f39827]: Textual amendment: Words in Sch. 2 substituted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(8)](https://www.legislation.gov.uk/uksi/2021/586/article/2/8)
+
+[^c-911a177008226b3eea398d6c787a5868]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(3)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/3)
 
 [^c-0cb7bcdfff5f38ff5a9ffad8de2cbe93]: Textual amendment: Words in Sch. 2 substituted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(9)](https://www.legislation.gov.uk/uksi/2021/586/article/2/9)
 
@@ -3323,19 +3348,25 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-0b26ba95535c6f58377a65cfd55cb24c]: Textual amendment: Words in Sch. 2 substituted (14.9.2018) by [The Export Control (Amendment) (No. 2) Order 2018 (S.I. 2018/939)](https://www.legislation.gov.uk/uksi/2018/939), [arts. 1](https://www.legislation.gov.uk/uksi/2018/939/article/1), [2(3)(d)](https://www.legislation.gov.uk/uksi/2018/939/article/2/3/d)
 
+[^c-382dabf827f0baa0039a2a7a618fb68d]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(4)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/4/a)
+
 [^c-ddc28602733d59929b1ef19cf1af41ab]: Textual amendment: Word in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(b)(i)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/b/i)
 
 [^c-06f12f4520b3bebe358939a238c13045]: Textual amendment: Words in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/b/ii)
 
 [^c-3447a5f8547a7f89d819c034ba5ecd46]: Textual amendment: Words in Sch. 2 substituted (5.3.2018) by [The Export Control (Amendment) Order 2018 (S.I. 2018/165)](https://www.legislation.gov.uk/uksi/2018/165), [arts. 1](https://www.legislation.gov.uk/uksi/2018/165/article/1), [3(4)](https://www.legislation.gov.uk/uksi/2018/165/article/3/4)
 
-[^c-a4a30f3fa74dac604efbf894a8ef9aee]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(a)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/a)
+[^c-be9c51567bcaff5e81076f79f57bcbf9]: Textual amendment: Word in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(4)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/4/b)
 
-[^c-e503b68b87b06a560c4063a0205be8e0]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(3)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/3)
+[^c-753352bc6b253d1424114fa8ddaf1f64]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(4)(c)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/4/c)
 
-[^c-2eeb53bb28a1a7eb83621c8ada098f7a]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(c)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/c)
+[^c-a4a30f3fa74dac604efbf894a8ef9aee]: Textual amendment: Word in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(a)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/a)
 
-[^c-0a62a8b5face12b21c5ba29677f8aaa1]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(d)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/d)
+[^c-e503b68b87b06a560c4063a0205be8e0]: Textual amendment: Words in Sch. 2 substituted (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(3)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/3)
+
+[^c-2eeb53bb28a1a7eb83621c8ada098f7a]: Textual amendment: Words in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(c)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/c)
+
+[^c-0a62a8b5face12b21c5ba29677f8aaa1]: Textual amendment: Words in Sch. 2 inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(9)(d)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/9/d)
 
 [^c-446df4e2ca7e66ff8003c78cb5c6d0d4]: Textual amendment: Word in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(c)(i)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/c/i)
 
@@ -3356,6 +3387,8 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 [^c-b549c03e8253df3fecffc7b1642af931]: Textual amendment: Words in Sch. 2 inserted (3.11.2022) by [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(9)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/9)
 
 [^c-f8eee7377411f3eb70e18f97ac724395]: Textual amendment: Words in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(f)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/f)
+
+[^c-256a3124e281e0e71524a4729801be14]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(5)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/5/a)
 
 [^c-4451379ec7be2b57e79b6bd92ab2aaa9]: Textual amendment: Words in Sch. 2 substituted (13.7.2017) by [The Export Control (Amendment) (No. 3) Order 2017 (S.I. 2017/697)](https://www.legislation.gov.uk/uksi/2017/697), [arts. 1](https://www.legislation.gov.uk/uksi/2017/697/article/1), [2(5)](https://www.legislation.gov.uk/uksi/2017/697/article/2/5)
 
@@ -3379,6 +3412,8 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-59c449dab5834a35ed7afee2b4ee92f6]: Textual amendment: Words in Sch. 2 substituted (30.6.2019) by [The Export Control (Amendment) Order 2019 (S.I. 2019/989)](https://www.legislation.gov.uk/uksi/2019/989), [arts. 1](https://www.legislation.gov.uk/uksi/2019/989/article/1), [2(5)(b)(vii)](https://www.legislation.gov.uk/uksi/2019/989/article/2/5/b/vii)
 
+[^c-767e00aae04cd49c506af328708a81dc]: Textual amendment: Word in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(5)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/5/b)
+
 [^c-d85235bc9023b69dadd8988624dd770a]: Textual amendment: Punctuation in Sch. 2 replaced (5.3.2018) by [The Export Control (Amendment) Order 2018 (S.I. 2018/165)](https://www.legislation.gov.uk/uksi/2018/165), [arts. 1](https://www.legislation.gov.uk/uksi/2018/165/article/1), [3(7)](https://www.legislation.gov.uk/uksi/2018/165/article/3/7)
 
 [^c-95e61522b5529ec521c5861edd850611]: Textual amendment: Words in Sch. 2 inserted (5.3.2018) by [The Export Control (Amendment) Order 2018 (S.I. 2018/165)](https://www.legislation.gov.uk/uksi/2018/165), [arts. 1](https://www.legislation.gov.uk/uksi/2018/165/article/1), [3(8)](https://www.legislation.gov.uk/uksi/2018/165/article/3/8)
@@ -3397,7 +3432,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-a91a3a2a4be47af3bb109f396e676faa]: Textual amendment: Words in Sch. 2 inserted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(k)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/k)
 
-[^c-7e57303baaf901bb8c75f6bfead4bcc1]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(a)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/a)
+[^c-7e57303baaf901bb8c75f6bfead4bcc1]: Textual amendment: Words in Sch. 2 inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(a)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/a)
 
 [^c-b6f97aa1ed6266e1303ead8f2bf45eb8]: Textual amendment: Words in Sch. 2 inserted (3.11.2022) by [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(13)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/13)
 
@@ -3417,13 +3452,15 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-46f69248298d3d10533cd55ce6fdae0a]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(d)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/d)
 
-[^c-e6deb052382c79915b70743c173cbdb3]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) comma inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(e)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/e)
+[^c-e6deb052382c79915b70743c173cbdb3]: Textual amendment: Sch. 2 comma inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(e)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/e)
 
-[^c-36053b4d2f1d1e91f0dd1d1d582471c5]: Textual amendment: Words in Sch. 2 substituted (13.7.2017) by [The Export Control (Amendment) (No. 3) Order 2017 (S.I. 2017/697)](https://www.legislation.gov.uk/uksi/2017/697), [arts. 1](https://www.legislation.gov.uk/uksi/2017/697/article/1), [2(10)](https://www.legislation.gov.uk/uksi/2017/697/article/2/10)
+[^c-4ba0cbb32f1887e9098391ad5ad12083]: Textual amendment: Words in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(6)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/6/a)
 
-[^c-fdab5afb900efb180ea4673b33f86230]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2): semicolon substituted for full stop (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(4)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/4)
+[^c-0f5cbb91133c256ed7062c304680ad04]: Textual amendment: Words in Sch. 2 inserted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(6)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/6/b)
 
-[^c-7a0dbfeb91d93a6f07be059f1abca4e5]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(f)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/f)
+[^c-fdab5afb900efb180ea4673b33f86230]: Textual amendment: Sch. 2: semicolon substituted for full stop (16.12.2025) by [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [3(4)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/3/4)
+
+[^c-7a0dbfeb91d93a6f07be059f1abca4e5]: Textual amendment: Words in Sch. 2 inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(10)(f)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/10/f)
 
 [^c-3359df58fb674dddf25592b2428ce041]: Textual amendment: Words in Sch. 2 omitted (3.11.2022) by virtue of [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(16)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/16)
 
@@ -3437,7 +3474,7 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-45169bb4bbd1c2e543c9340c8946f581]: Textual amendment: Words in Sch. 2 substituted (3.11.2022) by [The Export Control (Amendment) (No. 2) Order 2022 (S.I. 2022/1042)](https://www.legislation.gov.uk/uksi/2022/1042), [arts. 1](https://www.legislation.gov.uk/uksi/2022/1042/article/1), [3(19)](https://www.legislation.gov.uk/uksi/2022/1042/article/3/19)
 
-[^c-8e7f94e11d37f87d69a8caffb16435ac]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(11)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/11)
+[^c-8e7f94e11d37f87d69a8caffb16435ac]: Textual amendment: Word in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(11)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/11)
 
 [^c-fabe832e0f5ec4da0f90e04c1e2046d9]: Textual amendment: Words in Sch. 2 substituted (31.3.2023) by [The Export Control (Military and Dual-Use Lists) (Amendment) Regulations 2023 (S.I. 2023/302)](https://www.legislation.gov.uk/uksi/2023/302), [regs. 1](https://www.legislation.gov.uk/uksi/2023/302/regulation/1), [3(8)](https://www.legislation.gov.uk/uksi/2023/302/regulation/3/8)
 
@@ -3475,15 +3512,21 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-e437fddefb7f17482d0ae0936b6a2eac]: Textual amendment: Words in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(o)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/o)
 
-[^c-40444c0c13c71cc174e86d7eb4b5e39b]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(12)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/12)
+[^c-40444c0c13c71cc174e86d7eb4b5e39b]: Textual amendment: Words in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(12)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/12)
 
-[^c-d827688e31020d7f4865bc2b9e8056a1]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(13)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/13)
+[^c-dabfdeefef3741017b77ae3ad76ecb08]: Textual amendment: Words in Sch. 2 inserted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(7)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/7)
+
+[^c-d827688e31020d7f4865bc2b9e8056a1]: Textual amendment: Words in Sch. 2 inserted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(13)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/13)
 
 [^c-c559a35d9c38fb2e87cac15ccca85c75]: Textual amendment: Words in Sch. 2 substituted (30.6.2019) by [The Export Control (Amendment) Order 2019 (S.I. 2019/989)](https://www.legislation.gov.uk/uksi/2019/989), [arts. 1](https://www.legislation.gov.uk/uksi/2019/989/article/1), [2(5)(b)(xii)](https://www.legislation.gov.uk/uksi/2019/989/article/2/5/b/xii)
 
+[^c-1ec5c446ebea3eca78fdb3a62eaf7e88]: Textual amendment: Word in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(8)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/8/a)
+
+[^c-ab68948c4f2835b8682b3e1c3d86944d]: Textual amendment: Word in Sch. 2 substituted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [3(8)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/3/8/b)
+
 [^c-03e40e2f8088d3bfa441cae67ae4d5e6]: Textual amendment: Words in Sch. 2 inserted (7.6.2021) by [The Export Control (Amendment) Order 2021 (S.I. 2021/586)](https://www.legislation.gov.uk/uksi/2021/586), [arts. 1](https://www.legislation.gov.uk/uksi/2021/586/article/1), [2(20)](https://www.legislation.gov.uk/uksi/2021/586/article/2/20)
 
-[^c-d248cec453262e239745640cea8cc720]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/2) substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(14)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/14)
+[^c-d248cec453262e239745640cea8cc720]: Textual amendment: Words in Sch. 2 substituted (20.5.2025) by [The Export Control (Amendment) Regulations 2025 (S.I. 2025/532)](https://www.legislation.gov.uk/uksi/2025/532), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/532/regulation/1/2), [4(14)](https://www.legislation.gov.uk/uksi/2025/532/regulation/4/14)
 
 [^c-f3d9b8a4ff978581f859d38b1faedc16]: Textual amendment: Words in Sch. 2 substituted (1.4.2024) by [The Export Control (Amendment) Regulations 2024 (S.I. 2024/346)](https://www.legislation.gov.uk/uksi/2024/346), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2024/346/regulation/1/1), [2(2)(p)](https://www.legislation.gov.uk/uksi/2024/346/regulation/2/2/p)
 
@@ -3543,17 +3586,19 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-f276775096d3321dbcc6be75b2834ad4]: Textual amendment: [Sch. 3](https://www.legislation.gov.uk/uksi/2008/3231/schedule/3): PL9013-PL9015 entries omitted (16.12.2025) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [4(3)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/4/3)
 
-[^c-589bd54c1f6974186921623dcf582595]: Textual amendment: Word in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) omitted (16.12.2025) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [5(2)(a)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/5/2/a)
+[^c-589bd54c1f6974186921623dcf582595]: Textual amendment: Word in Sch. 4 Pt. 2 omitted (16.12.2025) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [5(2)(a)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/5/2/a)
 
-[^c-5567bbea8ee1c7101873a61991f90298]: Textual amendment: Word in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) omitted (16.12.2025) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [5(2)(b)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/5/2/b)
+[^c-5567bbea8ee1c7101873a61991f90298]: Textual amendment: Word in Sch. 4 Pt. 2 omitted (16.12.2025) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2025 (S.I. 2025/1197)](https://www.legislation.gov.uk/uksi/2025/1197), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/1/2), [5(2)(b)](https://www.legislation.gov.uk/uksi/2025/1197/regulation/5/2/b)
 
 [^c-f92338f7bffb3a37c789144ec0c7f25b]: Textual amendment: Word in Sch. 4 Pt. 2 inserted (5.9.2011) by [The Export Control (Belarus) and (Syria Amendment) Order 2011 (S.I. 2011/2010)](https://www.legislation.gov.uk/uksi/2011/2010), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2011/2010/article/1/1), [8(a)](https://www.legislation.gov.uk/uksi/2011/2010/article/8/a)
 
-[^c-01c2a7e2d5ab27c1b38a55fb1988b95c]: Textual amendment: Words in Sch. 4 Pt. 2 inserted (6.5.2016) by [The Export Control (Iran Sanctions) Order 2016 (S.I. 2016/503)](https://www.legislation.gov.uk/uksi/2016/503), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2016/503/article/1/1), [18(b)](https://www.legislation.gov.uk/uksi/2016/503/article/18/b)
+[^c-5961942a0c08a10d909de2af95d9e687]: Textual amendment: Words in Sch. 4 Pt. 2 omitted (1.12.2026) by virtue of [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [4(2)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/4/2/a)
 
-[^c-dfcb73359984641c38646dc1bf6f8a9d]: Textual amendment: Words in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(a)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/a)
+[^c-dfcb73359984641c38646dc1bf6f8a9d]: Textual amendment: Words in Sch. 4 Pt. 2 inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(a)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/a)
 
-[^c-871758231c83ce5e88b1a55df44b66d9]: Textual amendment: Words in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(b)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/b)
+[^c-e83ab351fce839a6745999c0804a17d4]: Textual amendment: Word in Sch. 4 Pt. 2 inserted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [4(2)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/4/2/b)
+
+[^c-871758231c83ce5e88b1a55df44b66d9]: Textual amendment: Words in Sch. 4 Pt. 2 inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(b)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/b)
 
 [^c-55afac7b7ac833ae00022a70b51b3eca]: Textual amendment: Word in Sch. 4 Pt. 2 omitted (30.6.2019) by virtue of [The Export Control (Amendment) Order 2019 (S.I. 2019/989)](https://www.legislation.gov.uk/uksi/2019/989), [arts. 1](https://www.legislation.gov.uk/uksi/2019/989/article/1), [2(6)](https://www.legislation.gov.uk/uksi/2019/989/article/2/6)
 
@@ -3563,25 +3608,27 @@ An Impact Assessment has been prepared in respect of this Order and is annexed t
 
 [^c-7196b4c2f1e1a6a0e7af9d2417524f09]: Textual amendment: Word in Sch. 4 Pt. 2 inserted (18.3.2011) by [The Export Control (Libya) Order 2011 (S.I. 2011/825)](https://www.legislation.gov.uk/uksi/2011/825), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2011/825/article/1/1), [8(a)](https://www.legislation.gov.uk/uksi/2011/825/article/8/a)
 
-[^c-3d9737ba85d0b16e482c8e2a2694a846]: Textual amendment: Words in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(c)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/c)
+[^c-3d9737ba85d0b16e482c8e2a2694a846]: Textual amendment: Words in Sch. 4 Pt. 2 inserted (19.5.2022) by [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(10)(c)](https://www.legislation.gov.uk/uksi/2022/491/article/2/10/c)
 
 [^c-b54a0cb1659fd4d742ce518857cd0239]: Textual amendment: Word in Sch. 4 Pt. 2 inserted (26.9.2014) by [The Export Control (Russia, Crimea and Sevastopol Sanctions) Order 2014 (S.I. 2014/2357)](https://www.legislation.gov.uk/uksi/2014/2357), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2014/2357/article/1/1), [13(a)](https://www.legislation.gov.uk/uksi/2014/2357/article/13/a)
 
 [^c-ea438d613b88c094b3bf0364f398985d]: Textual amendment: Words in Sch. 4 Pt. 2 inserted (30.12.2011) by [The Export Control (Sudan and South Sudan Sanctions) and (Miscellaneous Amendments) Regulations 2011 (S.I. 2011/2925)](https://www.legislation.gov.uk/uksi/2011/2925), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2011/2925/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/2011/2925/regulation/8)
 
-[^c-7cfd3bf46d7eff54545b75e86943bef6]: Textual amendment: Word in [Sch. 4 Pt. 2](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/2) omitted (23.10.2023) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1048)](https://www.legislation.gov.uk/uksi/2023/1048), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2023/1048/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2023/1048/regulation/2)
+[^c-7cfd3bf46d7eff54545b75e86943bef6]: Textual amendment: Word in Sch. 4 Pt. 2 omitted (23.10.2023) by virtue of [The Export Control (Amendment) (No. 2) Regulations 2023 (S.I. 2023/1048)](https://www.legislation.gov.uk/uksi/2023/1048), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2023/1048/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2023/1048/regulation/2)
 
 [^c-d19e369d4c690805de2eb8133afe3efe]: Textual amendment: Word in Sch. 4 Pt. 2 revoked (29.3.2010) by [The Export Control (Uzbekistan) Order 2010 (S.I. 2010/615)](https://www.legislation.gov.uk/uksi/2010/615), [arts. 1](https://www.legislation.gov.uk/uksi/2010/615/article/1), [3](https://www.legislation.gov.uk/uksi/2010/615/article/3)
 
 [^c-e6ed4b1bedfb5b691cc685dce1af16e7]: Textual amendment: Word in Sch. 4 Pt. 2 inserted (26.2.2018) by [The Export Control (Venezuela Sanctions) Order 2018 (S.I. 2018/108)](https://www.legislation.gov.uk/uksi/2018/108), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2018/108/article/1/1), [10(a)](https://www.legislation.gov.uk/uksi/2018/108/article/10/a)
 
-[^c-ea3451274d379184b70fa3750355c927]: Textual amendment: Words in [Sch. 4 Pt. 3](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/3) omitted (19.5.2022) by virtue of [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(11)(a)](https://www.legislation.gov.uk/uksi/2022/491/article/2/11/a)
+[^c-e18e8e463adff9e6493a1890229f00e6]: Textual amendment: Words in Sch. 4 Pt. 3 inserted (1.12.2026) by [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [4(3)(b)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/4/3/b)
 
-[^c-102e765720b1a4ca8b8ef09e15510d94]: Textual amendment: Word in [Sch. 4 Pt. 3](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/3) inserted (13.7.2023) by [The Export Control (Amendment) Regulations 2023 (S.I. 2023/695)](https://www.legislation.gov.uk/uksi/2023/695), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2023/695/regulation/1/1), [2(2)](https://www.legislation.gov.uk/uksi/2023/695/regulation/2/2)
+[^c-ea3451274d379184b70fa3750355c927]: Textual amendment: Words in Sch. 4 Pt. 3 omitted (19.5.2022) by virtue of [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(11)(a)](https://www.legislation.gov.uk/uksi/2022/491/article/2/11/a)
+
+[^c-ca25cbdd549dfe57d6544fedcb02ad79]: Textual amendment: Word in Sch. 4 Pt. 3 omitted (1.12.2026) by virtue of [The Export Control (Amendment) Regulations 2026 (S.I. 2026/1150)](https://www.legislation.gov.uk/uksi/2026/1150), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/1/2), [4(3)(a)](https://www.legislation.gov.uk/uksi/2026/1150/regulation/4/3/a)
 
 [^c-d10bd8dcad472c34c9acfe63c31d01e3]: Textual amendment: Word in Sch. 4 Pt. 3 omitted (12.8.2016) by virtue of [The Export Control (Libya Sanctions) Order 2016 (S.I. 2016/787)](https://www.legislation.gov.uk/uksi/2016/787), [arts. 1](https://www.legislation.gov.uk/uksi/2016/787/article/1), [11(a)](https://www.legislation.gov.uk/uksi/2016/787/article/11/a)
 
-[^c-bb7709367ad61b9ca0ba5812817cefc5]: Textual amendment: Words in [Sch. 4 Pt. 3](https://www.legislation.gov.uk/uksi/2008/3231/schedule/4/part/3) omitted (19.5.2022) by virtue of [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(11)(b)](https://www.legislation.gov.uk/uksi/2022/491/article/2/11/b)
+[^c-bb7709367ad61b9ca0ba5812817cefc5]: Textual amendment: Words in Sch. 4 Pt. 3 omitted (19.5.2022) by virtue of [The Export Control (Amendment) Order 2022 (S.I. 2022/491)](https://www.legislation.gov.uk/uksi/2022/491), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/491/article/1/1), [2(11)(b)](https://www.legislation.gov.uk/uksi/2022/491/article/2/11/b)
 
 [^c-46eea425d3b446878f0d928ad7b5748d]: Textual amendment: Words in Sch. 4 Pt. 3 omitted (11.8.2015) by virtue of [The Export Control (Democratic Republic of Congo Sanctions and Miscellaneous Amendments and Revocations) Order 2015 (S.I. 2015/1546)](https://www.legislation.gov.uk/uksi/2015/1546), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2015/1546/article/1/1), [10(b)](https://www.legislation.gov.uk/uksi/2015/1546/article/10/b)
 

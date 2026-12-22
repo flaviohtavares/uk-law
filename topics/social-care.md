@@ -27,11 +27,12 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-631 in force.
+632 in force.
 
 **2026**
 
 - [The Adoption Support Services (Adoption Support Agencies) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/12-the-adoption-support-services-adoption-support-agencies-wales-regulations-2026.md) *(as originally made)*
+- [The Adult Social Care Negotiating Body for England Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1376-the-adult-social-care-negotiating-body-for-england-regulations-2026.md) *(as originally made)*
 - [The Annual Returns (Miscellaneous Amendments) (Wales) Regulations 2026](../wales/regulations/2026/0000-0499/74-the-annual-returns-miscellaneous-amendments-wales-regulations-2026.md) *(as originally made)*
 - [The Care Home Services (Visits to and by Care Home Residents) (Scotland) Regulations 2026](../scotland/regulations/2026/0000-0499/166-the-care-home-services-visits-to-and-by-care-home-residents-scotland-regulations.md) *(as originally made)*
 - [The Care Reform (Scotland) Act 2025 (Commencement No. 2) Regulations 2026](../scotland/regulations/2026/0000-0499/373-the-care-reform-scotland-act-2025-commencement-no-2-regulations-2026.md) *(as originally made)*

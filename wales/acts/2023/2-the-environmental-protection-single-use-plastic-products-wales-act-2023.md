@@ -3,9 +3,9 @@ title: The Environmental Protection (Single-use Plastic Products) (Wales) Act 20
 id: asc/2023/2
 type: WelshParliamentAct
 category: primary
-status: revised-with-pending-changes
+status: revised
 made_date: '2023-06-06'
-text_date: '2023-10-30'
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/asc/2023/2
 pdf_urls:
@@ -16,7 +16,7 @@ pdf_urls:
 - http://www.legislation.gov.uk/asc/2023/2/pdfs/asc_20230002_en.pdf
 - http://www.legislation.gov.uk/asc/2023/2/pdfs/asc_20230002_mi.pdf
 - http://www.legislation.gov.uk/asc/2023/2/data.pdf
-pending_changes: 2
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -24,7 +24,7 @@ summary: ''
 
 # The Environmental Protection (Single-use Plastic Products) (Wales) Act 2023
 
-> **Warning: changes not yet applied to this text (2).** Text as at 2023-10-30. See https://www.legislation.gov.uk/changes/affected/asc/2023/2
+> Text as at 2026-12-18.
 >
 > Extent: England, Wales.
 
@@ -420,10 +420,13 @@ TABLE
 <tr><td>Balloon sticks</td><td></td></tr>
 <tr><td>Carrier bags</td><td><em>Exemption 1</em><br>A carrier bag that—<br>(a) has maximum dimensions of 125mm (height) x 125mm (width),<br>(b) does not have a gusset, and<br>(c) does not have handles.<br><em>Exemption 2</em><br>A carrier bag, of a size commensurate to the size or nature of the items to be carried, supplied for the purpose of carrying items of the following description—<br>(a) raw fish, meat or poultry (including raw fish, meat or poultry products) for human or animal consumption (whether or not the item is packaged);<br>(b) any other food for human or animal consumption that is unpackaged;<br>(c) food for human or animal consumption (to the extent the item does not fall within paragraph (a) or (b)) provided free of charge;<br>(d) unpackaged seeds, bulbs, corms or rhizomes;<br>(e) unpackaged goods contaminated by soil;<br>(f) unpackaged blades or bladed articles;<br>(g) unpackaged items made of paper;<br>(h) personal hygiene products provided free of charge;<br>(i) live aquatic creatures in water.<br><em>Exemption 3</em><br>A carrier bag that is supplied for the purpose of carrying alcohol or tobacco in an area designated as a security restricted area under section 11A of the <a href="https://www.legislation.gov.uk/ukpga/1982/36">Aviation Security Act 1982 (c. 36)</a>.</td></tr>
 <tr><td>Cotton buds</td><td></td></tr>
+<tr><td>Wet wipes</td><td><em>Exemption 1</em><br>In respect of the supply, or offer to supply, of a wet wipe designed or manufactured for use in connection with medical care or treatment.</td></tr>
 <tr><th colspan="2"><strong><em>Products made of oxo-degradable plastic</em></strong></th></tr>
 <tr><td>Any product made of oxo-degradable plastic, whether or not—<br>(a) that product appears elsewhere in this table, and<br>(b) the particular type of the product, or the purpose for which that product (or particular type of product) is supplied, would otherwise be exempted by way of an entry in column 2.</td><td></td></tr>
 </tbody>
 </table>
+
+[^c-c0de2ff40ae08d1c58dbe5356cfe8c29]
 
 **2.**[^c-3f6b63ceb0729821f566479a3ccd8103][^c-66b8057283525d6e0d43d7637b075cc2] For the purposes of the Table—
 
@@ -435,7 +438,8 @@ TABLE
 - “drink-stirrer” *(“tröydd diod”)* means a stick designed to be used for stirring drink and liquid food;
 - “expanded or foamed extruded polystyrene” *(“polystyren ehangedig neu bolystyren allwthiedig ewynnog”)* means polystyrene where the polymeric material is expanded at any point during its manufacture by any means (such as heat from steam and expansion during cooling) using any blowing agent (such as butane, pentane and propane);‍
 - “lid” *(“caead”)* means a cover designed to retain the content in a cup or takeaway food container or to help maintain the temperature of the content of the cup or takeaway food container;‍‍
-- “oxo-degradable plastic” *(“plastig ocso-ddiraddiadwy”)* means plastic containing‍ any substance added for the purpose of accelerating the oxidation and fragmentation of the plastic when exposed to heat or light (whether or not this is, or may be, followed by partial or complete breakdown of the material by microbial action);
+- “medical”[^c-5e6ca160444906401d2361e730d17396] *(“meddygol”)* includes surgical;
+- “oxo-degradable plastic” *(“plastig ocso-ddiraddiadwy”)* means plastic containing‍ any substance added for the purpose of accelerating the oxidation and fragmentationof the plastic when exposed to heat or light (whether or not this is, or may be, followed by partial or complete breakdown of the material by microbial action);
 - “retail pharmacy business” *(“busnes fferyllfa fanwerthu”)* means a business (other than a professional practice carried on by a doctor or dentist) which consists of, or includes, the retail sale of medicinal products that are not subject to general sale;
 - “pharmacist” *(“fferyllydd”)* means—
   - (a) in relation to Great Britain, a person registered in Part 1 of the register of pharmacists and pharmacy technicians maintained under article 19(2) of the Pharmacy Order 2010 ([S.I. 2010/231](https://www.legislation.gov.uk/uksi/2010/231)), and
@@ -445,6 +449,8 @@ TABLE
 - “takeaway food container” *(“cynhwysydd cludfwyd”)* means a receptacle other than a plate (for example a bowl, box, cone, or tray), designed or manufactured to be used to take food away from the place where it is provided, and that food—
   - (a) is ready to be consumed without any further preparation, such as cooking, boiling or heating, and
   - (b) is normally consumed immediately.‍
+- “treatment” *(“triniaeth”)* includes diagnosis;
+- “wet wipe” *(“weip wlyb”)* means a non-woven piece of fabric which has been pre-wetted.
 
 ## Annotations
 
@@ -530,8 +536,12 @@ TABLE
 
 [^c-006e9092fa763299b0f6555693233299]: Commencement: Sch. para. 1 not in force at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/asc/2023/2/section/22/2)
 
-[^c-5a1e32000feb1bffb24c1fac88077fbd]: Commencement: [Sch. para. 1](https://www.legislation.gov.uk/asc/2023/2/schedule/paragraph/1) in force at 30.10.2023 for specified purposes by [S.I. 2023/1149](https://www.legislation.gov.uk/wsi/2023/1149), [art. 2(r)](https://www.legislation.gov.uk/wsi/2023/1149/article/2/r)
+[^c-5a1e32000feb1bffb24c1fac88077fbd]: Commencement: Sch. para. 1 in force at 30.10.2023 for specified purposes by [S.I. 2023/1149](https://www.legislation.gov.uk/wsi/2023/1149), [art. 2(r)](https://www.legislation.gov.uk/wsi/2023/1149/article/2/r)
+
+[^c-c0de2ff40ae08d1c58dbe5356cfe8c29]: Textual amendment: Words in Sch. para. 1 Table inserted (18.12.2026) by [The Environmental Protection (Single-use Plastic Products) (Wet Wipes) (Wales) Regulations 2025 (S.I. 2025/716)](https://www.legislation.gov.uk/wsi/2025/716), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2025/716/regulation/1/2), [2(2)](https://www.legislation.gov.uk/wsi/2025/716/regulation/2/2)
 
 [^c-3f6b63ceb0729821f566479a3ccd8103]: Commencement: Sch. para. 2 not in force at Royal Assent, see [s. 22(2)](https://www.legislation.gov.uk/asc/2023/2/section/22/2)
 
-[^c-66b8057283525d6e0d43d7637b075cc2]: Commencement: [Sch. para. 2](https://www.legislation.gov.uk/asc/2023/2/schedule/paragraph/2) in force at 30.10.2023 by [S.I. 2023/1149](https://www.legislation.gov.uk/wsi/2023/1149), [art. 2(s)](https://www.legislation.gov.uk/wsi/2023/1149/article/2/s)
+[^c-66b8057283525d6e0d43d7637b075cc2]: Commencement: Sch. para. 2 in force at 30.10.2023 by [S.I. 2023/1149](https://www.legislation.gov.uk/wsi/2023/1149), [art. 2(s)](https://www.legislation.gov.uk/wsi/2023/1149/article/2/s)
+
+[^c-5e6ca160444906401d2361e730d17396]: Textual amendment: Words in Sch. para. 2 inserted (18.12.2026) by [The Environmental Protection (Single-use Plastic Products) (Wet Wipes) (Wales) Regulations 2025 (S.I. 2025/716)](https://www.legislation.gov.uk/wsi/2025/716), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2025/716/regulation/1/2), [3](https://www.legislation.gov.uk/wsi/2025/716/regulation/3)

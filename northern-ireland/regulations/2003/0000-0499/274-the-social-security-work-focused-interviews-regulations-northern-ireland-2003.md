@@ -3,15 +3,15 @@ title: The Social Security (Work-focused Interviews) Regulations (Northern Irela
 id: nisr/2003/274
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2003-05-20'
-text_date: '2003-05-20'
+text_date: '2026-03-15'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2003/274
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2003/274/pdfs/nisr_20030274_en.pdf
 - http://www.legislation.gov.uk/nisr/2003/274/data.pdf
-pending_changes: 102
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # The Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2003
 
-> **Warning: changes not yet applied to this text (102).** Text as at 2003-05-20. See https://www.legislation.gov.uk/changes/affected/nisr/2003/274
+> Text as at 2026-03-15.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2003 No. 274
 
@@ -53,7 +51,7 @@ The Department for Social Development, in exercise of the powers conferred by se
 
 - “the 1998 Order” means the Social Security (Northern Ireland) Order 1998[^f00007];
 - “benefit week” means any period of 7 days corresponding to the week in respect of which the relevant specified benefit is due to be paid;
-- “bereavement benefit” means any benefit, other than a bereavement payment, falling within section 20(1)(ea) of the Social Security Contributions and Benefits (Northern Ireland) Act 1992[^f00008];
+- [^c-dc2a2d46f8e7bb9ef3a60d5c36804311]...
 - “the Careers Service” means the Careers Service of the Department for Employment and Learning;
 - “interview” means a work-focused interview with a person who has claimed a specified benefit and which is conducted for any or all of the following purposes –
   - (a) assessing that person’s prospects for existing or future employment (whether paid or voluntary);
@@ -61,8 +59,22 @@ The Department for Social Development, in exercise of the powers conferred by se
   - (c) identifying activities which that person may undertake to strengthen his existing or future prospects of employment;
   - (d) identifying current or future employment or training opportunities suitable to that person’s needs, and
   - (e) identifying educational opportunities connected with the existing or future employment prospects or needs of that person;
+- “lone parent” has the meaning assigned to it in regulation 2(1) of the Income Support (General) Regulations (Northern Ireland) 1987;[^c-d1635fc0edb95938ded06e94fc803573]
 - “officer” means an officer of the Department or of the Department for Employment and Learning;
-- “specified benefit” means income support, incapacity benefit, carer’s allowance, severe disablement allowance and any bereavement benefit.
+- “pensionable age”, in the case of a man born before 6th April 1955, means the age when a woman born on the same day as the man would attain pensionable age;[^c-df77c57f67ca894d8a1c3e354e49dbfc]
+- “relevant benefit” means income support other than income support where one of the following paragraphs of Schedule 1B to the Income support (General) Regulations (Northern Ireland) 1987 applies—[^c-8739469c47781637491d3ad9b2639505]
+  - (a) paragraph 7 (persons treated as capable of work and persons entitled to statutory sick pay[^c-1d3bd4bba73479b33388b0d1de0929f5]), or
+  - (b) paragraph 24 or 25 (persons appealing against a decision which embodies a determination that they are not incapable of work);
+- “relevant interview” means an interview under these Regulations in relation to the claimant’s current award of a specified benefit;[^M_F_1f95931b-6a0a-4b0d-c936-ba1cc3fda8a7]
+- “specified benefit” means income support, incapacity benefit and severe disablement allowance;[^c-4bc8c6010ae1598544932e3dc1b91520]
+- “specified person” means—[^c-105333cb450e2da3b0c2a0e76f1d0f94]
+  - (a) a lone parent, or
+  - (b) a person who claims—
+    - (i) incapacity benefit,
+    - (ii) income support where paragraph 7 (persons treated as capable of work and persons entitled to statutory sick pay) of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987 (prescribed categories of person) applies,
+    - (iii) income support where paragraph 24 or 25 (persons appealing against a decision which embodies a determination that they are not incapable of work) of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987 applies, or
+    - (iv) severe disablement allowance.
+- “working day” means any day other than a Saturday, a Sunday, Christmas Day, Good Friday or a day which is a bank holiday in Northern Ireland under the Banking and Financial Dealings Act 1971.[^c-541d571f8b42fbd33b9f3fdf1f4242e8]
 
 (4) For the purposes of these Regulations –
 
@@ -71,6 +83,8 @@ The Department for Social Development, in exercise of the powers conferred by se
   - (i) he is not in remunerative work in accordance with sub-paragraph (a), or
   - (ii) he is in remunerative work in accordance with sub-paragraph (a) and is not entitled to income support but would not be prevented from being entitled to income support solely by being in such work, and
 - (c) a person shall be deemed to be in part-time work where he is engaged in work for which payment is made but he is not engaged or deemed to be engaged in remunerative work.
+
+(4A)[^M_F_dcdc10fe-9bca-4f1f-b12a-c6008c059b69] For the purposes of section 2A(2A)(b) of the Social Security Administration (Northern Ireland) Act 1992 and these Regulations, a lone parent is to be treated as responsible for, and a member of the same household as, a child under the age of one only where the lone parent would be treated as being responsible for, and a member of the same household as, such a child under regulations 15 and 16 of the Income Support (General) Regulations (Northern Ireland) 1987, if references in those Regulations to income support were to a specified benefit.
 
 (5) Except in a case where regulation 15(2) applies, regulations 2 to 14 apply in respect of a person who makes a claim for a specified benefit on or after 30th June 2003 at an office of the Department which is designated by the Department as a Jobs and Benefits Office for the purposes of these Regulations.
 
@@ -82,9 +96,14 @@ The Department for Social Development, in exercise of the powers conferred by se
 
 (1) Subject to regulations 5 to 8, a person who –
 
-- (a) makes a claim for a specified benefit;
-- (b) on the day on which he makes that claim, has attained the age of 16 but has not attained the age of 60, and
-- (c) is not in remunerative work,
+- (a)[^c-9e73367755cbdb6927fdb1b538d43268] either —
+  - (i) makes a claim for a relevant benefit, or
+  - (ii) is entitled to a specified benefit other than a relevant benefit;
+- (b) on the day on which he claims a specified benefit[^c-596f5f34153232e19e96b8d7a07b5ca7], has attained the age of 16 but has not attained pensionable age[^c-dc3d85db407dd6b29e472dd1020fa7b9], [^M_F_2cc1c15f-e147-4237-a378-97c16ed5cc76]...
+- (c) is not in remunerative work, and[^M_F_facfa0e4-7ce4-48d0-88f5-155eaccf16c9]
+- (d) is not a lone parent who—
+  - (i) makes a claim for or is entitled to income support, and
+  - (ii) falls within paragraph 1 (lone parents) of Schedule 1B (prescribed categories of person) to the Income Support (General) Regulations (Northern Ireland) 1987;
 
 is required to take part in an interview.
 
@@ -92,62 +111,108 @@ is required to take part in an interview.
 
 (3) An officer may, if he considers it appropriate in all the circumstances, arrange for a person who has not attained the age of 18 to attend an interview with the Careers Service.
 
-## 3. Continuing entitlement to a specified benefit dependent on an interview[^c-b203fff88eb0de52e4a70218419bc788]
+## 3. Continuing entitlement to full amount of a specified benefit dependent on an interview[^M_F_0173cb47-8af8-441c-84c1-5dd56697f46b]
 
-(1) Subject to regulations 5 to 8, a person who has not attained the age of 60 and who is entitled to a specified benefit, shall be required to take part in an interview as a condition of his continuing to be entitled to the full amount of benefit which is payable apart from these Regulations where paragraph (2) applies and –
+(1) This paragraph applies to a person who—
 
-- (a) in the case of a lone parent who has attained the age of 18 and who is neither claiming incapacity benefit nor severe disablement allowance, paragraph (3) applies, or
-- (b) in any other case, any of the circumstances specified in paragraph (4) apply or where paragraph (5) applies.
+- (a) is not a lone parent who is entitled to income support who falls within paragraph 1 (lone parents) of Schedule 1B (prescribed categories of person) to the Income Support (General) Regulations (Northern Ireland) 1987;
+- (b) has not attained pensionable age; and
+- (c) is entitled to a specified benefit.
 
-(2) This paragraph applies in the case of a person who has taken part in an interview under regulation 2 or who would have taken part in such an interview but for the requirement being waived in accordance with regulation 5 or deferred in accordance with regulation 6.
+(2) Subject to regulations 5 to 8, a person to whom paragraph (1) applies is required to take part in an interview as a condition of continuing to be entitled to the full amount of benefit which is payable apart from these Regulations where paragraph (3) and either paragraph (4) or (5) apply.
 
-(3) A lone parent to whom paragraph (1)(a) applies shall be required to take part in an interview –
+(3) This paragraph applies to a person who has taken part in a relevant interview or who would have taken part in such an interview but for—
 
-- (a) after the expiry of 6 months from the date on which –
-  - (i) he took part in an interview under regulation 2, or
-  - (ii) a determination was made under regulation 5(1);
-- (b) where the lone parent took part, failed to take part or was treated, by virtue of regulation 5(2), as having taken part, in an interview pursuant to the requirement arising in sub-paragraph (a), after the expiry of 6 months from the date on which –
-  - (i) he took part in that interview;
-  - (ii) he failed to take part in that interview, or
-  - (iii) the determination was made under regulation 5(1), and
-- (c) where the lone parent took part, failed to take part or was treated, by virtue of regulation 5(2), as having taken part, in an interview pursuant to the requirement arising in sub-paragraph (b), after the expiry of 12 months from the date on which –
-  - (i) he last took part in an interview;
-  - (ii) he last failed to take part in an interview, or
-  - (iii) a determination was last made under regulation 5(1).
+- (a) the requirement being waived in accordance with regulation 5; or
+- (b) the requirement being deferred in accordance with regulation 6.
 
-(4) The circumstances specified in this paragraph are those where –
+(4) This paragraph applies to a person when any of the following circumstances arise—
 
-- (a) it is determined in accordance with a personal capability assessment that a person is incapable of work and therefore, continues to be entitled to a specified benefit;
-- (b) a person’s entitlement to a carer’s allowance ceases whilst entitlement to another specified benefit continues;
-- (c) a person becomes engaged or ceases to be engaged in part-time work;
-- (d) a person has been undergoing education or training arranged by an officer and that education or training comes to an end, and
-- (e) a person who has not attained the age of 18 and who has previously taken part in an interview, attains the age of 18.
+- (a) the person’s entitlement to carer’s allowance or[^c-512f58ff7caf42a6fd36c363581b287e] the carer support payment component of carer support given in accordance with[^c-fb5d2797cbb56f9e1408334812931770] the Carer’s Assistance (Carer Support Payment) (Scotland) Regulations 2023 ceases whilst entitlement to a specified benefit continues;
+- (b) the person becomes engaged or ceases to be engaged in part-time work;
+- (c) the person has been undergoing education or training arranged by the officer and that education or training comes to an end; or
+- (d) the person attains the age of 18 and has not previously taken part in a relevant interview.
 
-(5) A requirement to take part in an interview arises under this paragraph where a person has not been required to take part in an interview by virtue of paragraph (4) for at least 36 months.
+(5) This paragraph applies where a person has not been required to take part in a relevant interview for at least 36 months.
 
-(6) In this regulation –
+## 3ZA. Continuing entitlement to full amount of income support dependent on an interview: lone parents who fall within paragraph 1 of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987[^M_F_fbe6b9fb-028c-48e2-d0e2-763e41e753de]
 
-- “lone parent” has the meaning prescribed in regulation 2(1) of the Income Support (General) Regulations (Northern Ireland) 1987[^f00011] (interpretation);
-- “personal capability assessment” has the meaning prescribed in regulation 2(1) of the Social Security (Incapacity for Work) (General) Regulations (Northern Ireland) 1995[^f00012] (interpretation).
+(1) Subject to regulations 3A and 5 to 8, this regulation applies to a lone parent who—
 
-## 4. Time when interview is to take place[^c-68b1cdd038e503e773e9f4fcc96abe2d]
+- (a) is entitled to income support;
+- (b) falls within paragraph 1 (lone parents) of Schedule 1B (prescribed categories of person) to the Income Support (General) Regulations (Northern Ireland) 1987; and
+- (c) has not attained pensionable age.
 
-An officer shall arrange for an interview to take place as soon as reasonably practicable after –
+(2) A lone parent to whom this regulation applies is required to take part in an interview if the lone parent has not taken part in or been required to take part in a relevant interview.
 
-- (a) the claim is made;
-- (b) the requirement under regulation 3(1) arises, or
-- (c) in a case where regulation 6(1) applies, the time when that requirement is to apply by virtue of regulation 6(2).
+(3) This paragraph applies to a lone parent to whom this regulation applies who is aged 18 or over and has—
+
+- (a) taken part;
+- (b) failed to take part, or
+- (c) been treated as taking part,
+
+in a relevant interview.
+
+(4) A lone parent to whom paragraph (3) applies is required to take part in an interview every 6 months after the date on which the lone parent—
+
+- (a) last took part;
+- (b) last failed to take part, or
+- (c) was last treated as having taken part,
+
+in a relevant interview.
+
+(5) An officer shall, except where paragraph (6) applies, conduct the interview.
+
+(6) An officer may, if he considers it appropriate in all the circumstances, arrange for a person who has not attained the age of 18 to attend an interview with such person as the Department or the Department for Employment and Learning may specify.
+
+## 3A. Requirement for certain lone parents to take part in an interview[^c-e1a3f884b8090b4c2b0ac2d1a7e325f9]
+
+(1) This regulation applies to a lone parent who—
+
+- (a) is entitled to income support and is a person to whom paragraph 1 (lone parents) of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987 applies;
+- (b) does not fall within any other paragraph of that Schedule, [^c-62814dccb5e449066ac5b54c7873d98a]... and[^c-2eee76227413c51c3b402a460f7819a0]
+- (c)[^c-fff79516a16544854bf263307cd21cd6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (d)[^c-eebd0e6fb3223b20916167e00ec567c9] [^c-1a6f8ee7b7400e753065e05940a0afcc]... has attained the age of 18.
+
+(2)[^c-8acae540173853d4f6950340b162446d] Subject to regulations 6 to 8, a lone parent to whom this regulation applies is required to take part in one or more interviews as a condition of continuing to be entitled to the full amount of benefit which is payable to him apart from these Regulations.
+
+(3) A lone parent who—
+
+- (a) is required to take part in an interview under this regulation, or
+- (b) has had a requirement to take part in an interview under this regulation [^c-84f085712ce296efb6e545825a1b6a72]... deferred,
+
+is not required to take part in an interview under regulation 3ZA[^M_F_0030d49b-e2f3-432d-8eaa-599c4a408ffb] unless this regulation ceases to apply to him.
+
+## 4. Time when interview is to take place[^M_F_ce9e7b5c-ef3a-4c4c-bcd5-a749604ddd4d]
+
+(1) Where the claimant is not a lone parent entitled to income support who falls within paragraph 1 (lone parents) of Schedule 1B (prescribed categories of person) to the Income Support (General) Regulations (Northern Ireland) 1987, an officer shall arrange for an interview to take place as soon as reasonably practicable after—
+
+- (a) the expiry of 8 weeks after the date the claim for a specified benefit, other than a relevant benefit, is made;
+- (b) the claim for a relevant benefit is made;
+- (c) the requirement under regulation 3(2) arises;
+- (d) in a case where regulation 6(1) applies, the time when that requirement is to apply by virtue of regulation 6(2); or
+- (e) the requirement to take part in a relevant interview arises, in a case where the requirement to take part in an interview arises because the youngest child a lone parent is responsible for, and a member of the same household as, has attained the age of one.
+
+(2) Where the claimant is a lone parent entitled to income support who falls within paragraph 1 of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987, an officer shall arrange for an interview to take place [^c-b7477905d57568997358d5603f621c30]...—
+
+- (a) as soon as reasonably practicable after[^c-11f709ff33baf010a3ffd6a59e93a3f4] the requirement to take part in a relevant interview arises, in a case where as soon as reasonably practicable after the requirement to take part in an interview arises because the youngest child a lone parent is responsible for, and a member of the same household as, has attained the age of one;
+- (aa)[^c-8943f986c0e393d75db8dffeac3669e6] in a case where regulation 3A(2) applies, on such a date as may be determined by the officer; or
+- (b) in any other case , as soon as reasonably practicable after[^c-b42e4e76ec8353dd0a940348f31f4ebf] —
+  - (i)[^c-0be28de9f6db59cd848f588cb0cb9dbc] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  - (ii) where regulation 3ZA(2) (first interview) applies [^c-e25ccfdad5c050fdca9dfce21ee3f67b]... the expiry of 6 months beginning on and including the date on which the requirement to attend an interview arises;
+  - (iii) where [^c-24f11e26a107cb050198b766cab6ac76]... regulation 3ZA(3) [^c-24f11e26a107cb050198b766cab6ac76]... (subsequent interviews) applies, the requirement to attend an interview arises, or
+  - (iv) in a case where regulation 6(1) applies, the time when that requirement is to apply by virtue of regulation 6(2).
 
 ## 5. Waiver of requirement to take part in an interview[^c-468f4323d6e22897d74a8189b3fa26d7]
 
-(1) A requirement imposed by these Regulations to take part in an interview shall not apply where an officer determines that an interview would not –
+(1) Except in a case where a requirement is imposed by virtue of regulation 3A(2),[^c-0b9b3df3661dd98d91052ff59f6f11c1] a requirement imposed by these Regulations to take part in an interview shall not apply where an officer determines that an interview would not –
 
 - (a) be of assistance to the person concerned, or
 - (b) be appropriate in the circumstances.
 
 (2) A person in relation to whom a requirement to take part in an interview has been waived under paragraph (1) shall be treated for the purposes of –
 
-- (a) regulation 2 or 3, and
+- (a) regulation 2, 3 or[^c-785131685cef0d791ee8801f882bcd74] 3ZA[^c-f110cf55d39ecbb188aa2ca19668c522], and
 - (b) any claim for, or entitlement to, a specified benefit,
 
 as having complied with that requirement.
@@ -159,7 +224,7 @@ as having complied with that requirement.
 - (a) be of assistance to that person, or
 - (b) be appropriate in the circumstances.
 
-(2) Where the officer determines in accordance with paragraph (1) that the requirement to take part in an interview shall be deferred, he shall also determine when that determination is made, the time when the requirement to take part in an interview is to apply in the person’s case.
+(2) Subject to regulation 7(4),[^M_F_caab5c10-fa0b-43ad-8f1a-48152e8c10b7] where the officer determines in accordance with paragraph (1) that the requirement to take part in an interview shall be deferred, he shall also determine when that determination is made, the time when the requirement to take part in an interview is to apply in the person’s case.
 
 (3) Where a requirement to take part in an interview has been deferred in accordance with paragraph (1), then until –
 
@@ -171,7 +236,7 @@ that person shall be treated for the purposes of any claim for, or entitlement t
 
 ## 7. Exemptions[^c-161382ceae687a6f64d0bc5a778fabc3]
 
-(1) Subject to paragraph (2), persons who, on the day on which the claim for a specified benefit is made or the requirement to take part in an interview under regulation 3 or 6(2) arises or applies –
+(1) Subject to paragraph (2), persons who, on the day on which the claim for a specified benefit is made or the requirement to take part in an interview under regulation 3 or 3A or 6(2)[^c-1d96b7b142ee4549458f2155b47f993b] arises or applies –
 
 - (a) are engaged in remunerative work, or
 - (b) are claiming, or are entitled to, a jobseeker’s allowance,
@@ -182,6 +247,17 @@ shall be exempt from the requirement to take part in an interview.
 
 - (a) a joint-claim couple (as defined for the purposes of Article 3(4) of the Jobseekers (Northern Ireland) Order 1995[^f00013]) have claimed a jobseeker’s allowance, and
 - (b) a member of that couple is a person to whom regulation 3D(1)(c) of the Jobseeker’s Allowance Regulations (Northern Ireland) 1996[^f00014] (further circumstances in which a joint-claim couple may be entitled to a joint-claim jobseeker’s allowance) applies.
+
+(3)[^c-b137ef542fd2386def49a63f7f4ac0e7] A person who, on the day on which the claim for a specified benefit is made or the requirement to take part in an interview under regulation 3 or 6(2) arises or applies is—
+
+- (a) required to take part in an interview; or
+- (b) not required to take part in an interview by virtue of—
+  - (i) a waiver of a requirement; or
+  - (ii) a deferment of an interview,
+
+under the Social Security (Incapacity Benefit Work-focused Interviews) Regulations (Northern Ireland) 2008[^c-da4c5db5978dd58ce07598f46e7b2f81] [^M_F_2a31c1e8-7e62-48d2-82a8-2717205693fa]... shall be exempt from the requirement to take part in an interview.
+
+(4)[^M_F_d2b22ce9-90d0-4fcb-dd27-dc04b6d9506a] The requirement to take part in an interview under regulations 2, 3, 3ZA , 3A[^c-a8ad4ce1e30bf80f11abaf22424a5cdd] or 6(2) does not apply to a lone parent who is responsible for, and a member of the same household as, a child under the age of one.
 
 ## 8. Claims for two or more specified benefits[^c-528a20920bf40cc071407d9ecc097fb9]
 
@@ -200,21 +276,54 @@ A person who would otherwise be required under these Regulations to take part in
 
 (1) The officer shall determine whether a person has taken part in an interview.
 
-(2) A person shall be regarded as having taken part in an interview if, and only if –
+(2)[^c-bcd4e38dcee6bc92c95e5f4584c580a1] A person who has not taken part in an interview under these Regulations before 31st October 2005 shall be regarded as having taken part in his first interview under these Regulations if—
 
-- (a) he attends for the interview at the place and time notified to him by the officer, and
-- (b) he provides answers (where asked) to questions and appropriate information about –
+- (a) he attends for the interview at the place and time notified to him by the officer;
+- (b) where he is a specified person, he participates in discussions with the officer in relation to the specified person’s employability, including any action the specified person and the officer agree is reasonable and they are willing to take in order to help the specified person enhance his employment prospects;
+- (c) he provides answers (where asked) to questions and appropriate information about—
   - (i) the level to which he has pursued any educational qualifications;
   - (ii) his employment history;
   - (iii) any vocational training he has undertaken;
   - (iv) any skills he has acquired which fit him for employment;
   - (v) any paid or unpaid employment he is engaged in;
-  - (vi) any medical condition which, in his opinion, puts him at a disadvantage in obtaining employment, and
-  - (vii) any caring or childcare responsibilities he has.
+  - (vi) any medical condition which, in his opinion, puts him at a disadvantage in obtaining employment;
+  - (vii) any caring or childcare responsibilities he has;
+  - (viii) his aspirations for future employment;
+  - (ix) any vocational training or skills which he wishes to undertake or acquire; and
+  - (x) his work related abilities; and
+- (d) where he is a specified person, he assists the officer in the completion of an action plan which records the matters discussed in relation to sub-paragraph (b).
+
+(2A) A person who has taken part in an interview under these Regulations before 31st October 2005 shall be regarded as having taken part in his first interview under these Regulations after 30 October 2005 if—
+
+- (a) he attends for the interview at the place and time notified to him by the officer;
+- (b) where he is a specified person, he participates in discussions with the officer in relation to the specified person’s employability, including any action the specified person and the officer agree is reasonable and they are willing to take in order to help the specified person enhance his employment prospects;
+- (c) he participates in discussions with the officer—
+  - (i) in relation to the person’s employability or any progress he might have made towards obtaining employment; and
+  - (ii) in order to consider any of the programmes and support available to help the person obtain employment;
+- (d) he provides answers (where asked) to questions and appropriate information about—
+  - (i) the content of any report made following his personal capability assessment, insofar as that report relates to the person’s capabilities and employability; and
+  - (ii) his opinion as to the extent to which his medical condition restricts his ability to obtain employment; and
+- (e) where he is a specified person, he assists the officer in the completion of an action plan which records the matters discussed in relation to sub-paragraph (b).
+
+(2B) A person shall be regarded as having taken part in any subsequent interview under these Regulations if—
+
+- (a) he attends for the interview at the place and time notified to him by the officer;
+- (b) he participates in discussions with the officer—
+  - (i) in relation to the person’s employability or any progress he might have made towards obtaining employment; and
+  - (ii) in order to consider any of the programmes and support available to help the person obtain employment;
+- (c) where he is a specified person, he participates in discussions with the officer—
+  - (i) about any action the specified person or the officer might have taken as a result of the matters discussed in relation to paragraphs (2)(b) or (2A)(b); and
+  - (ii) about how, if at all, the action plan referred to in paragraphs (2)(d) or (2A)(e) should be amended;
+- (d) he provides answers (where asked) to questions and appropriate information about—
+  - (i) the content of any report made following his personal capability assessment, insofar as that report relates to the person’s capabilities and employability; and
+  - (ii) his opinion as to the extent to which his medical condition restricts his ability to obtain employment; and
+- (e) where he is a specified person, he assists the officer in the completion of any amendment of the action plan referred to in paragraphs (2)(d) or (2A)(e) in light of the matters discussed in relation to sub-paragraphs (b) and (c) and the information provided in relation to sub-paragraph (d).
 
 (3) A person who has not attained the age of 18 shall be regarded as having taken part in an interview if he attends an interview with the Careers Service at the place and time notified to him by an officer.
 
-(4) Where an officer determines that a person has failed to take part in an interview and good cause has not been shown for that failure within 5 working days of the day on which the interview was to take place, a relevant decision shall be made for the purposes of section 2B[^f00015] of the Social Security Administration (Northern Ireland) Act 1992 (work-focused interviews).
+(4) Where an officer determines that a person has failed to take part in an interview and good cause has not been shown for that failure within 5 working days of the date on which the person was notified of his failure to take part in the interview[^c-64e6e6dedfe35a752fe5a60c24c32f09], a relevant decision shall be made for the purposes of section 2B[^f00015] of the Social Security Administration (Northern Ireland) Act 1992 (work-focused interviews).
+
+(5)[^c-fc37032c49d2314ef579cdb442ad79e5] Where a notice under paragraph (4) is sent by post it is taken to have been received on the second working day after it is sent.
 
 ## 11. Failure to take part in an interview[^c-63981a15f70732a5f9edb76d81edd6fe]
 
@@ -222,9 +331,9 @@ A person who would otherwise be required under these Regulations to take part in
 
 (2) Those consequences are –
 
-- (a) where the interview arose in connection with a claim for a specified benefit, that the person to whom the claim relates is to be regarded as not having made a claim for a specified benefit;
-- (b) where an interview which arose in connection with a claim for a specified benefit was deferred and benefit became payable by virtue of regulation 6(3), that the person’s entitlement to that benefit shall terminate as from the first day of the next benefit week following the date on which the relevant decision was made;
-- (c) where the claimant has an award of benefit and the requirement for the interview arose under regulation 3, the claimant’s benefit shall be reduced as from the first day of the next benefit week following the day the relevant decision was made, by a sum equal (but subject to paragraphs (3) and (4)) to 20 per cent. of the amount applicable on the date the reduction commences in respect of a single claimant for income support aged not less than 25.
+- (a) where the interview arose in connection with a claim for a relevant benefit[^c-f8ff08b096967cf1c9d53ec1fc2cb8f7], that the person to whom the claim relates is to be regarded as not having made a claim for a relevant benefit;
+- (b) where an interview which arose in connection with a claim for a relevant benefit was deferred and benefit became payable by virtue of regulation 6(3), that the person’s entitlement to that benefit shall terminate as from the first day of the next benefit week following the date on which the relevant decision was made;
+- (c) where the claimant has an award of benefit and the requirement for the interview arose under regulation 3, 3ZA or 3A[^M_F_c5031279-eb2a-4321-d8fc-b00ac7ed6802] or by virtue of the claimant falling within regulation 2(1)(a)(ii)[^c-e1a46094aad27cc57446d4af0ed5c989], the claimant’s benefit shall be reduced as from the first day of the next benefit week following the day the relevant decision was made, by a sum equal (but subject to paragraphs (3) and (4)) to 20 per cent. of the amount applicable [^c-0c742bb97409801aa9ca8baa2d02c3e1]... in respect of a single claimant for income support aged not less than 25.
 
 (3) Benefit reduced in accordance with paragraph (2)(c) shall not be reduced below ten pence per week.
 
@@ -232,8 +341,8 @@ A person who would otherwise be required under these Regulations to take part in
 
 - (a) income support;
 - (b) incapacity benefit;
-- (c) any bereavement benefit;
-- (d) carer’s allowance;
+- (c)[^c-fecc08673ba016ec0b9d36a06f4d4b37] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (d)[^c-fecc08673ba016ec0b9d36a06f4d4b37] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (e) severe disablement allowance.
 
 (5) Where the amount of the reduction is greater than some (but not all) of the specified benefits listed in paragraph (4), the reduction shall be made against the first benefit in that list which is the same as, or greater than, the amount of the reduction.
@@ -242,9 +351,14 @@ A person who would otherwise be required under these Regulations to take part in
 
 (7) In a case where the whole of the reduction cannot be applied against any one specified benefit because no one benefit is the same as, or greater than, the amount of the reduction, the reduction shall be applied against the first benefit in payment in the list of priorities at paragraph (4) and so on against each benefit in turn until the whole of the reduction is exhausted or, if this is not possible, the whole of the specified benefits are exhausted, subject in each case to 10 pence remaining in payment.
 
-(8) Where the rate of any specified benefit payable to a claimant changes, the rules set out above for a reduction in the benefit payable shall be applied to the new rates and any adjustments to the benefits against which the reductions are made shall take effect from the beginning of the first benefit week to commence for that claimant following the change.
+(8)[^c-2a066210f695a430ee2077141f6cb71c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(9) Where a claimant whose benefit has been reduced in accordance with this regulation subsequently takes part in an interview, the reduction shall cease to have effect on the first day of the benefit week in which the requirement to take part in an interview was met.
+(9) Where a claimant whose benefit has been reduced in accordance with this regulation subsequently satisfies a compliance condition[^c-395855dd0acc3cbcda1132c268370dba], the reduction shall cease to have effect on the first day of the benefit week in which the compliance condition was satisfied.
+
+(9A)[^c-0095f4d42296d7471750001b9866e60b] In paragraph (9) “compliance condition” means a requirement to—
+
+- (a) take part in an interview; or
+- (b) undertake work-related activity.
 
 (10) For the avoidance of doubt, a person who is regarded as not having made a claim for any benefit because he failed to take part in an interview shall be required to make a new claim in order to establish entitlement to any specified benefit.
 
@@ -252,17 +366,26 @@ A person who would otherwise be required under these Regulations to take part in
 
 (12) The consequences set out in this regulation shall not apply in the case of a person who brings new facts to the notice of an officer within 1 month of the date on which the decision was notified and –
 
-- (a) those facts could not reasonably have been brought to an officer’s notice within 5 working days of the day on which the interview was to take place, and
+- (a) those facts could not reasonably have been brought to an officer’s notice within 5 working days of the date on which the person was notified of his failure to take part in the interview[^c-84d3c54451caf605638757db70f04429], and
 - (b) those facts show that he had good cause for his failure to take part in the interview.
 
 (13) In paragraphs (2) and (12), the “decision” means the decision that the person failed without good cause to take part in an interview.
+
+## 11A. Circumstances where the amount of benefit payable to a claimant is not to be reduced in accordance with regulation 11(2)(c)[^c-c4926d4b18309a48a25146de2791733a]
+
+(1) The amount of benefit payable to a claimant is not to be reduced in accordance with regulation 11(2)(c) if that amount—
+
+- (a) is, at the time the relevant decision falls to be made in respect of the current failure, being paid at a reduced rate in accordance with regulation 11(2)(c), regulations 7(3) and 8 of the Social Security (Work-focused Interviews for Lone Parents) Regulations (Northern Ireland) 2001 or regulation 8(1) and (2) of the Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2016; and
+- (b) was last reduced not more than 2 weeks before the date of the current failure.
+
+(2) In paragraph (1) “current failure” means a failure which may, in the case of a claimant who has an award of benefit, lead to a reduction in benefit under regulation 11(2)(c) in relation to which the Department has not yet determined whether the amount of benefit payable to the claimant is to be reduced in accordance with that regulation.
 
 ## 12. Circumstances where regulation 11 does not apply[^c-b108b5be24ca02cdbdc6ce6dee7e02dd]
 
 The consequences of a failure to take part in an interview set out in regulation 11 shall not apply where –
 
 - (a) he is no longer required to take part in an interview as a condition for continuing to be entitled to the full amount of benefit which is payable apart from these Regulations, or
-- (b) the person attains the age of 60.
+- (b) the person attains pensionable age[^c-9d2c48115033ced493907d3ee16fcab8].
 
 ## 13. Good cause[^c-9c4951070323b7ae8ff1ee721186d4a6]
 
@@ -274,7 +397,7 @@ Matters to be taken into account in determining whether a person has shown good 
 - (d) that the established customs and practices of the religion to which the person belongs prevented him attending on that day or at that time;
 - (e) that the person was attending an interview with an employer with a view to obtaining employment;
 - (f) that the person was actually pursuing employment opportunities as a self-employed earner;
-- (g) that the person or a dependant of his or a person for whom he provides care suffered an accident, sudden illness or relapse of a chronic condition;
+- (g) that the person or a dependant of his or a person for whom he provides care suffered an accident, sudden illness or relapse of a physical or mental condition[^c-246d8a72bd46e457ba8ebcb1e413f179];
 - (h) that he was attending the funeral of a close friend or relative on the day fixed for the interview;
 - (i) that a disability from which the person suffers made it impracticable for him to attend at the time fixed for the interview.
 
@@ -288,15 +411,19 @@ Matters to be taken into account in determining whether a person has shown good 
 
 ## 15. Revocations and transitional provision[^c-63a3f899a6cd13570fff8ad50ec51215][^c-cabb41d5a42550d18a865f7ed904863d]
 
-(1) Subject to paragraph (2), the Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2001[^f00016] (“the 2001 Regulations”) are hereby revoked to the extent specified in Schedule 1.
+(1)[^c-63a3f899a6cd13570fff8ad50ec51215] Subject to paragraph (2), the Social Security (Work-focused Interviews) Regulations (Northern Ireland) 2001[^f00016] (“the 2001 Regulations”) are hereby revoked to the extent specified in Schedule 1.
 
-(2) Notwithstanding paragraph (1), the 2001 Regulations (except for regulations 3, 4 and 11(2)(a) and (b)) shall continue to apply as if these Regulations had not come into operation for the period specified in paragraph (3) in the case of a person who, on the day before the day on which these Regulations come into operation, is both a relevant person and entitled to a specified benefit for the purposes of those Regulations.
+(2)[^c-cabb41d5a42550d18a865f7ed904863d] Notwithstanding paragraph (1), the 2001 Regulations (except for regulations 3, 4 and 11(2)(a) and (b)) shall continue to apply as if these Regulations had not come into operation for the period specified in paragraph (3) in the case of a person who, on the day before the day on which these Regulations come into operation —[^c-f4d90a36c1cac7a502a35fa089b55f9f]
 
-(3) The period specified for the purposes of paragraph (2) shall be the period beginning on the day on which these Regulations come into operation and ending on the day on which the person –
+- (a) is a relevant person for the purposes of those Regulations;
+- (b) is entitled to income support; and
+- (c) does not fall within paragraph 7, 24 or 25 of Schedule 1B to the Income Support (General) Regulations (Northern Ireland) 1987 (prescribed categories of person).
+
+(3)[^c-cabb41d5a42550d18a865f7ed904863d] The period specified for the purposes of paragraph (2) shall be the period beginning on the day on which these Regulations come into operation and ending on the day on which the person –
 
 - (a) ceases to be a relevant person for the purposes of the 2001 Regulations;
 - (b) is not entitled to any specified benefit for the purposes of those Regulations, or
-- (c) attains the age of 60,
+- (c) attains pensionable age[^c-67bc5ce8678c52d78d288b1f4e83242d],
 
 whichever shall first occur.
 
@@ -351,19 +478,11 @@ Regulation 16
 
 (3) In regulation 19(5)(d)[^f00019] (time for claiming benefit), after “Department”, there shall be inserted “, the Department for Employment and Learning”.
 
-**2.**[^c-d537f0504e25f7adfa60ac6c1753fa95] In regulation 72(4) of the Housing Benefit (General) Regulations (Northern Ireland) 1987[^f00020] (time and manner in which claims are to be made), sub-paragraph (d) shall be omitted.
+**2.**[^c-fc5508381b5f39ed6db579c3dbe1ce92] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**3.**[^c-d7224a054443cc9c9ff57e271b4ebdd2] In regulation 1(2) of the Child Support (Maintenance Assessment Procedure) Regulations (Northern Ireland) 1992[^f00021] (interpretation), for the definition of “designated authority” there shall be substituted the following definition –
+**3.**[^c-cfab86e3a6682ea4ea5ff618c429d1b6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> - “designated authority” means the Department or the Department for Employment and Learning;
-
-.
-
-**4.**[^c-25bb263e7bfaaabbff44c4c26b3be90d] In regulation 1(2) of the Child Support Departure Direction and Consequential Amendments Regulations (Northern Ireland) 1996[^f00022] (interpretation), for the definition of “designated authority” there shall be substituted the following definition –
-
-> - “designated authority” means the Department or the Department for Employment and Learning;
-
-.
+**4.**[^c-cfab86e3a6682ea4ea5ff618c429d1b6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 **5.**[^c-17fef40bf4c1ec6cc3cd8e2aebc40b16] In the Social Security and Child Support (Decisions and Appeals) Regulations (Northern Ireland) 1999[^f00023] –
 
@@ -435,63 +554,179 @@ These Regulations do not impose a charge on business.
 
 [^f00006]: Footnote: *See* section 150(1)(b) of the Social Security Administration (Northern Ireland) Act 1992
 
-[^c-fb8ad34cdc658b2dbb62793954ab1064]: Commencement: Reg. 1 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-fb8ad34cdc658b2dbb62793954ab1064]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2003/274/regulation/1) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00007]: Footnote: [S.I. 1998/1506 (N.I. 10)](https://www.legislation.gov.uk/nisi/1998/1506)
 
-[^f00008]: Footnote: [1992 c. 7](https://www.legislation.gov.uk/ukpga/1992/7); section 20(1)(ea) was inserted by Article 67 and paragraph 2(2)(b) of Schedule 8 to the Welfare Reform and Pensions (Northern Ireland) Order 1999 ([S.I. 1999/3147 (N.I. 11)](https://www.legislation.gov.uk/nisi/1999/3147))
+[^c-dc2a2d46f8e7bb9ef3a60d5c36804311]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) omitted (31.10.2005) by virtue of [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(2)(a)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/2/a)
+
+[^c-d1635fc0edb95938ded06e94fc803573]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) inserted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(2)(b)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/2/b)
+
+[^c-df77c57f67ca894d8a1c3e354e49dbfc]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) inserted (7.3.2011) by [The Social Security (Work-focused Interviews etc.) (Equalisation of State Pension Age) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/26)](https://www.legislation.gov.uk/nisr/2011/26), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/26/regulation/1/1), [5(2)](https://www.legislation.gov.uk/nisr/2011/26/regulation/5/2)
+
+[^c-8739469c47781637491d3ad9b2639505]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) inserted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(2)(c)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/2/c)
+
+[^c-1d3bd4bba73479b33388b0d1de0929f5]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) substituted (30.12.2009) by [The Income Support (Prescribed Categories of Person) Regulations (Northern Ireland) 2009 (S.R. 2009/418)](https://www.legislation.gov.uk/nisr/2009/418), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2009/418/regulation/1/1), [3(3)](https://www.legislation.gov.uk/nisr/2009/418/regulation/3/3)
+
+[^M_F_1f95931b-6a0a-4b0d-c936-ba1cc3fda8a7]: Textual amendment: Words in reg. 1(3) inserted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(2)(a)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/2/a)
+
+[^c-4bc8c6010ae1598544932e3dc1b91520]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) substituted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(2)(d)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/2/d)
+
+[^c-105333cb450e2da3b0c2a0e76f1d0f94]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) inserted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(2)(e)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/2/e)
+
+[^c-541d571f8b42fbd33b9f3fdf1f4242e8]: Textual amendment: Words in [reg. 1(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/3) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(2)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/2)
 
 [^f00009]: Footnote: Regulation 4 was amended by regulation 3 of [S.R. 1991 No. 337](https://www.legislation.gov.uk/nisr/1991/337), regulation 3(a) and (b) of [S.R. 1993 No. 381](https://www.legislation.gov.uk/nisr/1993/381), regulation 4(a) and (b) of [S.R. 1995 No. 89](https://www.legislation.gov.uk/nisr/1995/89), regulation 3 of [S.R. 1996 No. 334](https://www.legislation.gov.uk/nisr/1996/334) and regulation 4(2) of [S.R. 1999 No. 342](https://www.legislation.gov.uk/nisr/1999/342)
 
+[^M_F_dcdc10fe-9bca-4f1f-b12a-c6008c059b69]: Textual amendment: Reg. 1(4A) inserted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(2)(b)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/2/b)
+
 [^f00010]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
-[^c-70dddc287bea9d31723eeb97e456dd9f]: Commencement: Reg. 2 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-70dddc287bea9d31723eeb97e456dd9f]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2003/274/regulation/2) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
-[^c-b203fff88eb0de52e4a70218419bc788]: Commencement: Reg. 3 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-9e73367755cbdb6927fdb1b538d43268]: Textual amendment: [Reg. 2(1)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/2/1/a) substituted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(3)(a)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/3/a)
 
-[^f00011]: Footnote: [S.R. 1987 No. 459](https://www.legislation.gov.uk/nisr/1987/459)
+[^c-596f5f34153232e19e96b8d7a07b5ca7]: Textual amendment: Words in [reg. 2(1)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/2/1/b) substituted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(3)(b)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/3/b)
 
-[^f00012]: Footnote: [S.R. 1995 No. 41](https://www.legislation.gov.uk/nisr/1995/41); the definition of “personal capability assessment” was inserted by regulation 2(2)(b) of [S.R. 2000 No. 4](https://www.legislation.gov.uk/nisr/2000/4)
+[^c-dc3d85db407dd6b29e472dd1020fa7b9]: Textual amendment: Words in [reg. 2(1)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/2/1/b) substituted (7.3.2011) by [The Social Security (Work-focused Interviews etc.) (Equalisation of State Pension Age) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/26)](https://www.legislation.gov.uk/nisr/2011/26), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/26/regulation/1/1), [5(3)](https://www.legislation.gov.uk/nisr/2011/26/regulation/5/3)
 
-[^c-68b1cdd038e503e773e9f4fcc96abe2d]: Commencement: Reg. 4 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^M_F_2cc1c15f-e147-4237-a378-97c16ed5cc76]: Textual amendment: Word in reg. 2(1)(b) omitted (31.10.2011) by virtue of [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(3)(a)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/3/a)
 
-[^c-468f4323d6e22897d74a8189b3fa26d7]: Commencement: Reg. 5 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^M_F_facfa0e4-7ce4-48d0-88f5-155eaccf16c9]: Textual amendment: Reg. 2(1)(d) and word inserted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(3)(b)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/3/b)
 
-[^c-4bab007084540b5d0f0a08f10464208b]: Commencement: Reg. 6 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^M_F_0173cb47-8af8-441c-84c1-5dd56697f46b]: Textual amendment: Reg. 3 substituted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(4)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/4)
 
-[^c-161382ceae687a6f64d0bc5a778fabc3]: Commencement: Reg. 7 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-512f58ff7caf42a6fd36c363581b287e]: Textual amendment: Words in [reg. 3(4)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3/4/a) inserted (19.11.2023) by [The Carer’s Assistance (Carer Support Payment) (Scotland) Regulations 2023 (Consequential Amendments) Order 2023 (S.I. 2023/1218)](https://www.legislation.gov.uk/uksi/2023/1218), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2023/1218/article/1/2), [39](https://www.legislation.gov.uk/uksi/2023/1218/article/39)
+
+[^c-fb5d2797cbb56f9e1408334812931770]: Textual amendment: Words in [reg. 3(4)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3/4/a) substituted (15.3.2026) by [The Social Security (Scotland) Act 2018 (Carer’s Assistance) (Consequential Modifications) Order 2026 (S.I. 2026/246)](https://www.legislation.gov.uk/uksi/2026/246), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2026/246/article/1/2), [43](https://www.legislation.gov.uk/uksi/2026/246/article/43)
+
+[^M_F_fbe6b9fb-028c-48e2-d0e2-763e41e753de]: Textual amendment: Reg. 3ZA inserted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(5)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/5)
+
+[^c-e1a3f884b8090b4c2b0ac2d1a7e325f9]: Textual amendment: [Reg. 3A](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A) inserted (2.12.2008) by [The Social Security (Lone Parents and Miscellaneous Amendments) Regulations (Northern Ireland) 2008 (S.R. 2008/478)](https://www.legislation.gov.uk/nisr/2008/478), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2008/478/regulation/1/1), [8(3)](https://www.legislation.gov.uk/nisr/2008/478/regulation/8/3)
+
+[^c-62814dccb5e449066ac5b54c7873d98a]: Textual amendment: Word in [reg. 3A(1)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/1/b) omitted (31.10.2011) by virtue of [The Social Security (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 2011 (S.R. 2011/357)](https://www.legislation.gov.uk/nisr/2011/357), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/357/regulation/1/1), [15(2)(a)](https://www.legislation.gov.uk/nisr/2011/357/regulation/15/2/a)
+
+[^c-2eee76227413c51c3b402a460f7819a0]: Textual amendment: Word in [reg. 3A(1)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/1/b) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(3)(a)(i)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/3/a/i)
+
+[^c-fff79516a16544854bf263307cd21cd6]: Textual amendment: [Reg. 3A(1)(c)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/1/c) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(3)(a)(ii)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/3/a/ii)
+
+[^c-eebd0e6fb3223b20916167e00ec567c9]: Textual amendment: [Reg. 3A(1)(d)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/1/d) and word inserted (31.10.2011) by [The Social Security (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 2011 (S.R. 2011/357)](https://www.legislation.gov.uk/nisr/2011/357), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/357/regulation/1/1), [15(2)(c)](https://www.legislation.gov.uk/nisr/2011/357/regulation/15/2/c)
+
+[^c-1a6f8ee7b7400e753065e05940a0afcc]: Textual amendment: Word in [reg. 3A(1)(d)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/1/d) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(3)(a)(iii)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/3/a/iii)
+
+[^c-8acae540173853d4f6950340b162446d]: Textual amendment: [Reg. 3A(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/2) substituted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(3)(b)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/3/b)
+
+[^c-84f085712ce296efb6e545825a1b6a72]: Textual amendment: Words in [reg. 3A(3)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/3A/3/b) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(3)(c)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/3/c)
+
+[^M_F_0030d49b-e2f3-432d-8eaa-599c4a408ffb]: Textual amendment: Words in reg. 3A(3) substituted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(6)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/6)
+
+[^M_F_ce9e7b5c-ef3a-4c4c-bcd5-a749604ddd4d]: Textual amendment: Reg. 4 substituted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(7)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/7)
+
+[^c-b7477905d57568997358d5603f621c30]: Textual amendment: Words in [reg. 4(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(a)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/a)
+
+[^c-11f709ff33baf010a3ffd6a59e93a3f4]: Textual amendment: Words in [reg. 4(2)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/a) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(b)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/b)
+
+[^c-8943f986c0e393d75db8dffeac3669e6]: Textual amendment: [Reg. 4(2)(aa)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/aa) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(c)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/c)
+
+[^c-b42e4e76ec8353dd0a940348f31f4ebf]: Textual amendment: Words in [reg. 4(2)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/b) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(d)(i)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/d/i)
+
+[^c-0be28de9f6db59cd848f588cb0cb9dbc]: Textual amendment: [Reg. 4(2)(b)(i)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/b/i) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(d)(ii)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/d/ii)
+
+[^c-e25ccfdad5c050fdca9dfce21ee3f67b]: Textual amendment: Words in [reg. 4(2)(b)(ii)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/b/ii) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(d)(iii)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/d/iii)
+
+[^c-24f11e26a107cb050198b766cab6ac76]: Textual amendment: Words in [reg. 4(2)(b)(iii)](https://www.legislation.gov.uk/nisr/2003/274/regulation/4/2/b/iii) omitted (coming into operation in accordance with reg. 1(1) of the amending Rule) by virtue of [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(4)(d)(iv)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/4/d/iv)
+
+[^c-468f4323d6e22897d74a8189b3fa26d7]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/2003/274/regulation/5) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-0b9b3df3661dd98d91052ff59f6f11c1]: Textual amendment: Words in [reg. 5(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/5/1) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(5)(a)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/5/a)
+
+[^c-785131685cef0d791ee8801f882bcd74]: Textual amendment: Words in [reg. 5(2)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/5/2/a) substituted (2.12.2008) by [The Social Security (Lone Parents and Miscellaneous Amendments) Regulations (Northern Ireland) 2008 (S.R. 2008/478)](https://www.legislation.gov.uk/nisr/2008/478), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2008/478/regulation/1/1), [8(5)](https://www.legislation.gov.uk/nisr/2008/478/regulation/8/5)
+
+[^c-f110cf55d39ecbb188aa2ca19668c522]: Textual amendment: Word in [reg. 5(2)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/5/2/a) substituted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(5)(b)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/5/b)
+
+[^c-4bab007084540b5d0f0a08f10464208b]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/2003/274/regulation/6) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^M_F_caab5c10-fa0b-43ad-8f1a-48152e8c10b7]: Textual amendment: Words in reg. 6(2) inserted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(8)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/8)
+
+[^c-161382ceae687a6f64d0bc5a778fabc3]: Commencement: [Reg. 7](https://www.legislation.gov.uk/nisr/2003/274/regulation/7) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-1d96b7b142ee4549458f2155b47f993b]: Textual amendment: Words in [reg. 7(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/7/1) substituted (2.12.2008) by [The Social Security (Lone Parents and Miscellaneous Amendments) Regulations (Northern Ireland) 2008 (S.R. 2008/478)](https://www.legislation.gov.uk/nisr/2008/478), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2008/478/regulation/1/1), [8(6)](https://www.legislation.gov.uk/nisr/2008/478/regulation/8/6)
 
 [^f00013]: Footnote: [S.I. 1995/2705 (N.I. 15)](https://www.legislation.gov.uk/nisi/1995/2705); the definition of “joint-claim couple” was inserted by Article 56 of and paragraph 3(4)(b) of Schedule 7 to the Welfare Reform and Pensions (Northern Ireland) Order 1999
 
 [^f00014]: Footnote: [S.R. 1996 No. 198](https://www.legislation.gov.uk/nisr/1996/198); regulation 3D was inserted by regulation 2(2) of [S.R. 2000 No. 350](https://www.legislation.gov.uk/nisr/2000/350) and amended by regulation 2(3) of [S.R. 2001 No. 120](https://www.legislation.gov.uk/nisr/2001/120)
 
-[^c-528a20920bf40cc071407d9ecc097fb9]: Commencement: Reg. 8 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-b137ef542fd2386def49a63f7f4ac0e7]: Textual amendment: [Reg. 7(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/7/3) added (3.10.2005) by [The Social Security (Incapacity Benefit Work-focused Interviews) Regulations (Northern Ireland) 2005 (S.R. 2005/414)](https://www.legislation.gov.uk/nisr/2005/414), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/414/regulation/1), [12](https://www.legislation.gov.uk/nisr/2005/414/regulation/12)
 
-[^c-45bbbe787c46f48e1ac4f660d7ed3e26]: Commencement: Reg. 9 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-da4c5db5978dd58ce07598f46e7b2f81]: Textual amendment: Words in [reg. 7(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/7/3) substituted (15.12.2008) by [The Social Security (Incapacity Benefit Work-focused Interviews) Regulations (Northern Ireland) 2008 (S.R. 2008/465)](https://www.legislation.gov.uk/nisr/2008/465), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2008/465/regulation/1/1), [10(2)](https://www.legislation.gov.uk/nisr/2008/465/regulation/10/2)
 
-[^c-0c5c252809193112a82456074052a46f]: Commencement: Reg. 10 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^M_F_2a31c1e8-7e62-48d2-82a8-2717205693fa]: Textual amendment: Words in reg. 7(3) omitted (31.10.2011) by virtue of [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(9)(a)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/9/a)
+
+[^M_F_d2b22ce9-90d0-4fcb-dd27-dc04b6d9506a]: Textual amendment: Reg. 7(4) added (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(9)(b)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/9/b)
+
+[^c-a8ad4ce1e30bf80f11abaf22424a5cdd]: Textual amendment: Words in [reg. 7(4)](https://www.legislation.gov.uk/nisr/2003/274/regulation/7/4) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(6)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/6)
+
+[^c-528a20920bf40cc071407d9ecc097fb9]: Commencement: [Reg. 8](https://www.legislation.gov.uk/nisr/2003/274/regulation/8) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-45bbbe787c46f48e1ac4f660d7ed3e26]: Commencement: [Reg. 9](https://www.legislation.gov.uk/nisr/2003/274/regulation/9) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-0c5c252809193112a82456074052a46f]: Commencement: [Reg. 10](https://www.legislation.gov.uk/nisr/2003/274/regulation/10) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-bcd4e38dcee6bc92c95e5f4584c580a1]: Textual amendment: [Reg. 10(2)-(2B)](https://www.legislation.gov.uk/nisr/2003/274/regulation/10/2) substituted for [reg. 10(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/10/2) (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(7)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/7)
+
+[^c-64e6e6dedfe35a752fe5a60c24c32f09]: Textual amendment: Words in [reg. 10(4)](https://www.legislation.gov.uk/nisr/2003/274/regulation/10/4) substituted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(7)(a)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/7/a)
 
 [^f00015]: Footnote: Section 2B was inserted by Article 54 of the Welfare Reform and Pensions (Northern Ireland) Order 1999
 
-[^c-63981a15f70732a5f9edb76d81edd6fe]: Commencement: Reg. 11 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-fc37032c49d2314ef579cdb442ad79e5]: Textual amendment: [Reg. 10(5)](https://www.legislation.gov.uk/nisr/2003/274/regulation/10/5) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(7)(b)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/7/b)
 
-[^c-b108b5be24ca02cdbdc6ce6dee7e02dd]: Commencement: Reg. 12 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-63981a15f70732a5f9edb76d81edd6fe]: Commencement: [Reg. 11](https://www.legislation.gov.uk/nisr/2003/274/regulation/11) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
-[^c-9c4951070323b7ae8ff1ee721186d4a6]: Commencement: Reg. 13 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-f8ff08b096967cf1c9d53ec1fc2cb8f7]: Textual amendment: Words in [reg. 11(2)(a)(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/2/a) substituted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(8)(a)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/8/a)
 
-[^c-85f18484ef6842e43794c44290297f3f]: Commencement: Reg. 14 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^M_F_c5031279-eb2a-4321-d8fc-b00ac7ed6802]: Textual amendment: Words in reg. 11(2) substituted (31.10.2011) by [The Social Security (Work-focused Interviews for Lone Parents and Partners) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/368)](https://www.legislation.gov.uk/nisr/2011/368), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/368/regulation/1/1), [3(10)](https://www.legislation.gov.uk/nisr/2011/368/regulation/3/10)
 
-[^c-63a3f899a6cd13570fff8ad50ec51215]: Commencement: Reg. 15(1) in operation at 15.9.2003, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/2)
+[^c-e1a46094aad27cc57446d4af0ed5c989]: Textual amendment: Words in [reg. 11(2)(c)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/2/c) inserted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(8)(b)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/8/b)
 
-[^c-cabb41d5a42550d18a865f7ed904863d]: Commencement: Reg. 15(2)-(3) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-0c742bb97409801aa9ca8baa2d02c3e1]: Textual amendment: Words in [reg. 11(2)(c)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/2/c) omitted (31.10.2011) by virtue of [The Social Security (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 2011 (S.R. 2011/357)](https://www.legislation.gov.uk/nisr/2011/357), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/357/regulation/1/1), [15(3)(a)](https://www.legislation.gov.uk/nisr/2011/357/regulation/15/3/a)
+
+[^c-fecc08673ba016ec0b9d36a06f4d4b37]: Textual amendment: [Reg. 11(4)(c)(d)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/4/c) omitted (31.10.2005) by virtue of [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(8)(c)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/8/c)
+
+[^c-2a066210f695a430ee2077141f6cb71c]: Textual amendment: [Reg. 11(8)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/8) omitted (31.10.2011) by virtue of [The Social Security (Miscellaneous Amendments No. 2) Regulations (Northern Ireland) 2011 (S.R. 2011/357)](https://www.legislation.gov.uk/nisr/2011/357), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/357/regulation/1/1), [15(3)(b)](https://www.legislation.gov.uk/nisr/2011/357/regulation/15/3/b)
+
+[^c-395855dd0acc3cbcda1132c268370dba]: Textual amendment: Words in [reg. 11(9)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/9) substituted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(8)(a)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/8/a)
+
+[^c-0095f4d42296d7471750001b9866e60b]: Textual amendment: [Reg. 11(9A)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/9A) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(8)(b)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/8/b)
+
+[^c-84d3c54451caf605638757db70f04429]: Textual amendment: Words in [reg. 11(12)(a)](https://www.legislation.gov.uk/nisr/2003/274/regulation/11/12/a) substituted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(8)(c)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/8/c)
+
+[^c-c4926d4b18309a48a25146de2791733a]: Textual amendment: [Reg. 11A](https://www.legislation.gov.uk/nisr/2003/274/regulation/11A) inserted (coming into operation in accordance with reg. 1(1) of the amending Rule) by [The Income Support (Work-Related Activity) and Miscellaneous Amendments Regulations (Northern Ireland) 2017 (S.R. 2017/18)](https://www.legislation.gov.uk/nisr/2017/18), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2017/18/regulation/1/1), [14(9)](https://www.legislation.gov.uk/nisr/2017/18/regulation/14/9)
+
+[^c-b108b5be24ca02cdbdc6ce6dee7e02dd]: Commencement: [Reg. 12](https://www.legislation.gov.uk/nisr/2003/274/regulation/12) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-9d2c48115033ced493907d3ee16fcab8]: Textual amendment: Words in [reg. 12(b)](https://www.legislation.gov.uk/nisr/2003/274/regulation/12/b) substituted (7.3.2011) by [The Social Security (Work-focused Interviews etc.) (Equalisation of State Pension Age) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/26)](https://www.legislation.gov.uk/nisr/2011/26), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/26/regulation/1/1), [5(5)](https://www.legislation.gov.uk/nisr/2011/26/regulation/5/5)
+
+[^c-9c4951070323b7ae8ff1ee721186d4a6]: Commencement: [Reg. 13](https://www.legislation.gov.uk/nisr/2003/274/regulation/13) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-246d8a72bd46e457ba8ebcb1e413f179]: Textual amendment: Words in [reg. 13(g)](https://www.legislation.gov.uk/nisr/2003/274/regulation/13/g) substituted (31.10.2005) by [The Social Security (Work-focused Interviews Amendment) Regulations (Northern Ireland) 2005 (S.R. 2005/443)](https://www.legislation.gov.uk/nisr/2005/443), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2005/443/regulation/1/1), [2(9)](https://www.legislation.gov.uk/nisr/2005/443/regulation/2/9)
+
+[^c-85f18484ef6842e43794c44290297f3f]: Commencement: [Reg. 14](https://www.legislation.gov.uk/nisr/2003/274/regulation/14) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-63a3f899a6cd13570fff8ad50ec51215]: Commencement: [Reg. 15(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/15/1) in operation at 15.9.2003, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/2)
+
+[^c-cabb41d5a42550d18a865f7ed904863d]: Commencement: [Reg. 15(2)-(3)](https://www.legislation.gov.uk/nisr/2003/274/regulation/15/2) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00016]: Footnote: [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
 
-[^c-2fc031749d0c60f28ea6018dc00ba477]: Commencement: Reg. 16 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-f4d90a36c1cac7a502a35fa089b55f9f]: Textual amendment: Words in [reg. 15(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/15/2) substituted (26.10.2009) by [The Social Security (Incapacity Benefit Work-focused Interviews) (Amendment) Regulations (Northern Ireland) 2009 (S.R. 2009/327)](https://www.legislation.gov.uk/nisr/2009/327), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2009/327/regulation/1/1), [3](https://www.legislation.gov.uk/nisr/2009/327/regulation/3)
 
-[^c-387df497ed3036478a014737546c7fc6]: Commencement: Sch. 1 in operation at 15.9.2003, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/2)
+[^c-67bc5ce8678c52d78d288b1f4e83242d]: Textual amendment: Words in [reg. 15(3)(c)](https://www.legislation.gov.uk/nisr/2003/274/regulation/15/3/c) substituted (7.3.2011) by [The Social Security (Work-focused Interviews etc.) (Equalisation of State Pension Age) (Amendment) Regulations (Northern Ireland) 2011 (S.R. 2011/26)](https://www.legislation.gov.uk/nisr/2011/26), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2011/26/regulation/1/1), [5(6)](https://www.legislation.gov.uk/nisr/2011/26/regulation/5/6)
 
-[^c-ec3c098a39e9f64dc9a492af6cfbf132]: Commencement: Sch. 2 para. 1 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-2fc031749d0c60f28ea6018dc00ba477]: Commencement: [Reg. 16](https://www.legislation.gov.uk/nisr/2003/274/regulation/16) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+
+[^c-387df497ed3036478a014737546c7fc6]: Commencement: [Sch. 1](https://www.legislation.gov.uk/nisr/2003/274/schedule/1) in operation at 15.9.2003, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/2)
+
+[^c-ec3c098a39e9f64dc9a492af6cfbf132]: Commencement: [Sch. 2 para. 1](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/1) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00017]: Footnote: [S.R. 1987 No. 465](https://www.legislation.gov.uk/nisr/1987/465); relevant amending Regulations are [S.R. 1997 No. 156](https://www.legislation.gov.uk/nisr/1997/156) and [S.R. 2001 Nos. 175](https://www.legislation.gov.uk/nisr/2001/175) and [176](https://www.legislation.gov.uk/nisr/2001/176)
 
@@ -499,19 +734,11 @@ These Regulations do not impose a charge on business.
 
 [^f00019]: Footnote: Regulation 19 was substituted by regulation 3(7) of [S.R. 1997 No. 156](https://www.legislation.gov.uk/nisr/1997/156) and sub-paragraph (d) was amended by paragraph 2(7) of Schedule 2 to [S.R. 2001 No. 175](https://www.legislation.gov.uk/nisr/2001/175)
 
-[^c-d537f0504e25f7adfa60ac6c1753fa95]: Commencement: Sch. 2 para. 2 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-fc5508381b5f39ed6db579c3dbe1ce92]: Textual amendment: [Sch. 2 para. 2](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/2) revoked (20.11.2006) by [The Housing Benefit (Consequential Provisions) Regulations (Northern Ireland) 2006 (S.R. 2006/407)](https://www.legislation.gov.uk/nisr/2006/407), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2006/407/regulation/1/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2006/407/schedule/1) (with [regs. 2](https://www.legislation.gov.uk/nisr/2006/407/regulation/2), [6(2)](https://www.legislation.gov.uk/nisr/2006/407/regulation/6/2), [Sch. 3](https://www.legislation.gov.uk/nisr/2006/407/schedule/3), [Sch. 4](https://www.legislation.gov.uk/nisr/2006/407/schedule/4))
 
-[^f00020]: Footnote: [S.R. 1987 No. 461](https://www.legislation.gov.uk/nisr/1987/461); sub-paragraph (d) was added by regulation 8(2) of [S.R. 2001 No. 175](https://www.legislation.gov.uk/nisr/2001/175)
+[^c-cfab86e3a6682ea4ea5ff618c429d1b6]: Textual amendment: [Sch. 2 paras. 3, 4](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/4) revoked (comes into operation in accordance with reg. 1(1)(c) of the amending Rule) by [The Child Support (Meaning of Child and New Calculation Rules) (Consequential and Miscellaneous Amendments) Regulations (Northern Ireland) 2012 (S.R. 2012/438)](https://www.legislation.gov.uk/nisr/2012/438), [regs. 1(1)(c)](https://www.legislation.gov.uk/nisr/2012/438/regulation/1/1/c), [9(2)](https://www.legislation.gov.uk/nisr/2012/438/regulation/9/2), [Sch.](https://www.legislation.gov.uk/nisr/2012/438/schedule)
 
-[^c-d7224a054443cc9c9ff57e271b4ebdd2]: Commencement: Sch. 2 para. 3 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
-
-[^f00021]: Footnote: [S.R. 1992 No. 340](https://www.legislation.gov.uk/nisr/1992/340); the definition of “designated authority” was inserted by paragraph 8(a) of Schedule 4 to [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
-
-[^c-25bb263e7bfaaabbff44c4c26b3be90d]: Commencement: Sch. 2 para. 4 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
-
-[^f00022]: Footnote: [S.R. 1996 No. 541](https://www.legislation.gov.uk/nisr/1996/541); the definition of “designated authority” was inserted by paragraph 9(a) of Schedule 4 to [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
-
-[^c-17fef40bf4c1ec6cc3cd8e2aebc40b16]: Commencement: Sch. 2 para. 5 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-17fef40bf4c1ec6cc3cd8e2aebc40b16]: Commencement: [Sch. 2 para. 5](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/5) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00023]: Footnote: [S.R. 1999 No. 162](https://www.legislation.gov.uk/nisr/1999/162); relevant amending Regulations are [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
 
@@ -523,10 +750,10 @@ These Regulations do not impose a charge on business.
 
 [^f00027]: Footnote: Sub-paragraph (e) was added by paragraph 3(b) of Schedule 4 to [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
 
-[^c-b9ef6f7a8c1b0c9e0a8f4254d9d50d0f]: Commencement: Sch. 2 para. 6 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-b9ef6f7a8c1b0c9e0a8f4254d9d50d0f]: Commencement: [Sch. 2 para. 6](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/6) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00028]: Footnote: [S.R. 2001 No. 152](https://www.legislation.gov.uk/nisr/2001/152); paragraph (d) was added by regulation 15(4) of [S.R. 2001 No. 176](https://www.legislation.gov.uk/nisr/2001/176)
 
-[^c-1eb8bf3b96ba84019f52e552dcc1c205]: Commencement: Sch. 2 para. 7 in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
+[^c-1eb8bf3b96ba84019f52e552dcc1c205]: Commencement: [Sch. 2 para. 7](https://www.legislation.gov.uk/nisr/2003/274/schedule/2/paragraph/7) in operation at 30.6.2003, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2003/274/regulation/1/1)
 
 [^f00029]: Footnote: [S.R. 2001 No. 213](https://www.legislation.gov.uk/nisr/2001/213)

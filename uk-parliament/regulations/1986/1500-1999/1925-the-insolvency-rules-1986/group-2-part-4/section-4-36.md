@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.36
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -38,10 +38,12 @@ If such a report is filed, a copy of it shall be sent by the official receiver t
 
 (6) Sealed copies of any order made on the application shall be sent by the court to the deponent and the official receiver.
 
-(7) On any application under this Rule the applicant's costs shall be paid in any event by him and, unless the court otherwise orders, no allowance towards them shall be made out of the assets.
+(7) On any application under this Rule the applicant's costs shall be paid in any event by him and, unless and to the extent that the court otherwise orders, shall not be an expense of the liquidation[^M_F_7860de83-0c78-41f0-881a-95d9a39973c4].
 
 ## Annotations
 
-[^c-9a6a22131d8ff3d4302fa2d252d5b975]: Commencement: [Rule 4.36](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.36) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-9a6a22131d8ff3d4302fa2d252d5b975]: Commencement: Rule 4.36 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-6d551d6f3a5aa4206432fd356b3b768d]: Modification: [Rule 4.36](https://www.legislation.gov.uk/uksi/1986/1925/article/4.36) applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [30](https://www.legislation.gov.uk/uksi/2009/356/rule/30) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+[^c-6d551d6f3a5aa4206432fd356b3b768d]: Modification: Rule 4.36 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [30](https://www.legislation.gov.uk/uksi/2009/356/rule/30) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+
+[^M_F_7860de83-0c78-41f0-881a-95d9a39973c4]: Textual amendment: Words in rule 4.36(7) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(3)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/3)

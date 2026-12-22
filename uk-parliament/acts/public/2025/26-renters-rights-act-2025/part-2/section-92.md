@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 92
 act: Renters’ Rights Act 2025
 section: '92'
-status: not-yet-in-force
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/92
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,13 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 92
 
-> This provision is not yet in force.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 92. Offences[^c-21cba3ca5f941241240a953c09f72484]
+## 92. Offences[^c-21cba3ca5f941241240a953c09f72484][^c-7af9d832292d6c34e86c1a9038f05082]
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 (1) A person commits an offence if the person knowingly or recklessly provides information to the database operator which is false or misleading in a material respect in purported compliance with a requirement imposed by regulations under this Chapter.
 
@@ -60,3 +58,5 @@ summary: ''
 ## Annotations
 
 [^c-21cba3ca5f941241240a953c09f72484]: Commencement: S. 92 not in force at Royal Assent, see [s. 145(1)(7)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/1/7)
+
+[^c-7af9d832292d6c34e86c1a9038f05082]: Commencement: [S. 92](https://www.legislation.gov.uk/ukpga/2025/26/section/92) in force at 15.12.2026 by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(n)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/n)

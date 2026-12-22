@@ -18,15 +18,15 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Armed Forces Act 2021](../uk-parliament/acts/public/2021/35-armed-forces-act-2021/README.md) — 8 regulations on this topic made under it
 - [Armed Forces Act 2011](../uk-parliament/acts/public/2011/18-armed-forces-act-2011/README.md) — 6 regulations on this topic made under it
 - [International Headquarters and Defence Organisations Act 1964](../uk-parliament/acts/public/1964/5-international-headquarters-and-defence-organisations-act-1964.md) *(changes pending)* — 6 regulations on this topic made under it
+- [Protection of Military Remains Act 1986](../uk-parliament/acts/public/1986/35-protection-of-military-remains-act-1986.md) — 6 regulations on this topic made under it
 - [Armed Forces Act 2016](../uk-parliament/acts/public/2016/21-armed-forces-act-2016.md) — 5 regulations on this topic made under it
 - [Defence Reform Act 2014](../uk-parliament/acts/public/2014/20-defence-reform-act-2014/README.md) *(changes pending)* — 5 regulations on this topic made under it
 - [Finance Act 1960](../uk-parliament/acts/public/eliz2-8-9/44-finance-act-1960.md) — 5 regulations on this topic made under it
-- [Protection of Military Remains Act 1986](../uk-parliament/acts/public/1986/35-protection-of-military-remains-act-1986.md) — 5 regulations on this topic made under it
 - [Reserve Forces Act 1980](../uk-parliament/acts/public/1980/9-reserve-forces-act-1980/README.md) *(changes pending)* — 4 regulations on this topic made under it
 
 ## Regulations
 
-439 in force.
+440 in force.
 
 **2026**
 
@@ -39,6 +39,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Armed Forces Commissioner (Service Complaints Investigations) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/24-the-armed-forces-commissioner-service-complaints-investigations-regulations-2026.md)
 - [The Armed Forces Commissioner Act 2025 (Commencement No. 1 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/14-the-armed-forces-commissioner-act-2025-commencement-no-1-and-transitional-and-sa.md) *(as originally made)*
 - [The Armed Forces Commissioner Act 2025 (Commencement No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1067-the-armed-forces-commissioner-act-2025-commencement-no-2-regulations-2026.md) *(as originally made)*
+- [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1366-the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlle.md) *(as originally made)*
 - [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026](../uk-parliament/regulations/2026/0000-0499/286-the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlle.md) *(as originally made)*
 - [The Royal Air Force Terms of Service (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/166-the-royal-air-force-terms-of-service-amendment-regulations-2026.md) *(as originally made)*
 

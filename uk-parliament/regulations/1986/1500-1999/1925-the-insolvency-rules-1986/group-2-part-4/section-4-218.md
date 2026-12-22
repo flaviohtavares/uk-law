@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.218
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -20,12 +20,24 @@ summary: ''
 
 *Extent: E+W*
 
-(1) The expenses of the liquidation are payable out of the assets in the following order of priority—
+(1)[^M_F_6292b374-8b81-4544-8909-b6bf00a9f435] All fees, costs, charges and other expenses incurred in the course of the liquidation are to be regarded as expenses of the liquidation.
 
-- (a)[^c-096fb365556f4d970d28c1fe1a80409f] expenses or costs which—
-  - (i) are properly chargeable or incurred by the official receiver or the liquidator in preserving, realising or getting in any of the assets of the company or otherwise relating to the conduct of any legal proceedings which he has power to bring or defend whether in his own name or the name of the company;
-  - (ii) relate to the employment of a shorthand writer, if appointed by an order of the court made at the instance of the official receiver in connection with an examination; or
-  - (iii) are incurred in holding an examination under Rule 4.214 (examinee unfit) where the application for it was made by the official receiver:
+(2) The expenses of the liquidation are payable out of—
+
+- (a) assets of the company available for the payment of general creditors, which shall be taken to include proceeds—
+  - (i) of any legal action which the liquidator has power to bring in his own name or in the name of the company, or
+  - (ii) arising from any award made under any arbitration or other dispute resolution procedure which the liquidator has power to bring in his own name or in the name of the company,
+- (iii) any payments made under any compromise or other agreement intended to avoid legal action or recourse to arbitration or to any other dispute resolution procedure, and
+- (iv) payments made as a result of a settlement of any such action, arrangement or procedure in lieu of or prior to any judgment being given or award being made;
+- (b) subject as provided in Rules 4.218A to 4.218E, property comprised in or subject to a floating charge created by the company.
+
+(3) Subject as provided in Rules 4.218A to 4.218E, the expenses are payable in the following order of priority—
+
+- (a) expenses which—
+  - (i) are properly chargeable or incurred by the provisional liquidator in carrying out the functions conferred on him by the court;
+  - (ii) are properly chargeable or incurred by the official receiver or the liquidator in preserving, realising or getting in any of the assets of the company or otherwise in the preparation or conduct of any legal proceedings, arbitration or other dispute resolution procedures, which he has power to bring in his own name or bring or defend in the name of the company or in the preparation or conduct of any negotiations intended to lead or leading to a settlement or compromise of any legal action or dispute to which the proceedings or procedures relate;
+  - (iii) relate to the employment of a shorthand writer, if appointed by an order of the court made at the instance of the official receiver in connection with an examination; or
+  - (iv) are incurred in holding an examination under Rule 4.214 (examinee unfit) where the application for it was made by the official receiver;
 - (b) any other expenses incurred or disbursements made by the official receiver or under his authority, including those incurred or made in carrying on the business of the company;
 - (c)[^c-f8a8cb09b972562362a4e42fd23c45d7] the fees payable under any order made under section 414 or section 415A[^c-41b2bfc064faffb739190baa17dda15e], including those payable to the official receiver (other than the fee referred to in sub-paragraph (d)(i) below), and any remuneration payable to him under general regulations;
 - (d)
@@ -46,10 +58,6 @@ summary: ''
 - (q) the balance, after payment of any sums due under sub-paragraph (o) above, of any remuneration due to the liquidator;[^c-cc12a7ca3b221fd6e56268615ae97e20]
 - (r) any other expenses properly chargeable by the liquidator in carrying out his functions in the liquidation.
 
-(2)[^c-970530f120e58ee01dca65b6e80a2ba6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-(3)[^c-970530f120e58ee01dca65b6e80a2ba6] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
 ## Annotations
 
 [^c-9763a97c738baab244f55de8333e1889]: Commencement: Rule 4.218 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
@@ -62,7 +70,7 @@ summary: ''
 
 [^c-0a38414570ef3beafc96811ca6719ae8]: Modification: Rule 4.218 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/rule/1), [170](https://www.legislation.gov.uk/uksi/2009/356/rule/170) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
-[^c-096fb365556f4d970d28c1fe1a80409f]: Textual amendment: Rule 4.218(1)(a) substituted (1.1.2003) by [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/article/1/1), [Sch. para. 23(a)](https://www.legislation.gov.uk/uksi/2002/2712/schedule/part/2/paragraph/23/a) (with [rule 4(2)](https://www.legislation.gov.uk/uksi/2002/2712/article/4/2))
+[^M_F_6292b374-8b81-4544-8909-b6bf00a9f435]: Textual amendment: Words in rule 4.218 substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [4](https://www.legislation.gov.uk/uksi/2008/737/rule/4)
 
 [^c-f8a8cb09b972562362a4e42fd23c45d7]: Textual amendment: Rule 4.218(1)(c)(d) substituted (1.4.1995) by [The Insolvency (Amendment) Rules 1995 (S.I. 1995/586)](https://www.legislation.gov.uk/uksi/1995/586), [rule 1](https://www.legislation.gov.uk/uksi/1995/586/rule/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/1995/586/schedule/paragraph/1) (with [rule 3(2)](https://www.legislation.gov.uk/uksi/1995/586/rule/3/2))
 
@@ -77,5 +85,3 @@ summary: ''
 [^c-d3e111a79275d38b33a05aa2c182d418]: Textual amendment: Word in rule 4.218(1)(p) substituted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/article/1), [Sch. para. 79](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/79)
 
 [^c-cc12a7ca3b221fd6e56268615ae97e20]: Textual amendment: Rule 4.218(1)(r) inserted (1.1.2003) by [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/article/1/1), [Sch. para. 23(c)](https://www.legislation.gov.uk/uksi/2002/2712/schedule/part/2/paragraph/23/c) (with [rule 4(2)](https://www.legislation.gov.uk/uksi/2002/2712/article/4/2))
-
-[^c-970530f120e58ee01dca65b6e80a2ba6]: Textual amendment: Rule 4.218(2)(3) omitted (1.1.2003) by virtue of [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/article/1/1), [Sch. para. 23(d)](https://www.legislation.gov.uk/uksi/2002/2712/schedule/part/2/paragraph/23/d) (with [rule 4(2)](https://www.legislation.gov.uk/uksi/2002/2712/article/4/2))

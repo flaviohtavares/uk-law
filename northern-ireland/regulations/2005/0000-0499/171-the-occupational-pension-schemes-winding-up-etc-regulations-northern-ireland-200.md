@@ -606,9 +606,9 @@ In regulation 2 (commencement of winding up) for paragraph (1) there shall be su
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-#### 11. Amendment of the Occupational Pension Schemes (Payments to Employers) Regulations[^c-a0c5f958a4194bbd68943019fb8801c3]
+#### 11. Amendment of the Occupational Pension Schemes (Payments to Employers) Regulations[^M_F_801a911f-b3fe-4201-cc56-0ffd9de075f8]
 
-In regulation 15(3) of the Occupational Pension Schemes (Payments to Employers) Regulations (Northern Ireland) 1997[^f00065] (revocations and savings) for “any regulations made under Article 73” there shall be substituted “the Occupational Pension Schemes (Winding Up) Regulations (Northern Ireland) 1996 (see regulation 2 of those Regulations, as amended by paragraph 1 of Schedule 1 to, the Occupational Pension Schemes (Winding Up, etc.) Regulations (Northern Ireland) 2005, and also regulation 12 of those Regulations of 2005).”.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 #### 12. Amendment of the Occupational Pension Schemes (Assignment, Forfeiture, Bankruptcy etc.) Regulations[^c-6ff7d60743f7bafb55327015b611b959]
 
@@ -830,9 +830,7 @@ As these Regulations make in relation to Northern Ireland only provision corresp
 
 [^c-8f83d5254dcbf229c591c3e5b8d3cf62]: Textual amendment: [Sch. para. 10](https://www.legislation.gov.uk/nisr/2005/171/schedule/paragraph/10) revoked (6.4.2014) by [The Occupational and Personal Pension Schemes (DisclosureofInformation) Regulations (Northern Ireland) 2014 (S.R. 2014/79)](https://www.legislation.gov.uk/nisr/2014/79), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2014/79/regulation/1/1), [32](https://www.legislation.gov.uk/nisr/2014/79/regulation/32), [Sch. 10](https://www.legislation.gov.uk/nisr/2014/79/schedule/10)
 
-[^c-a0c5f958a4194bbd68943019fb8801c3]: Commencement: Sch. para. 11 in operation at 6.4.2005, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2005/171/regulation/1/2)
-
-[^f00065]: Footnote: [S.R. 1997 No. 96](https://www.legislation.gov.uk/nisr/1997/96), to which there are amendments not relevant to these regulations
+[^M_F_801a911f-b3fe-4201-cc56-0ffd9de075f8]: Textual amendment: Sch. para. 11 revoked (6.4.2006) by [The Occupational Pension Schemes (Payments to Employer) Regulations (Northern Ireland) 2006 (S.R. 2006/161)](https://www.legislation.gov.uk/nisr/2006/161), [reg. 1](https://www.legislation.gov.uk/nisr/2006/161/regulation/1), [Sch. 2](https://www.legislation.gov.uk/nisr/2006/161/schedule/2)
 
 [^c-6ff7d60743f7bafb55327015b611b959]: Commencement: Sch. para. 12 in operation at 6.4.2005, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2005/171/regulation/1/2)
 

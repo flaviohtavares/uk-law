@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.214
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -34,7 +34,7 @@ summary: ''
 - (b) at least 7 days' notice of the application shall be given to the official receiver and the liquidator (if other than the official receiver); and
 - (c) before any order is made on the application, the applicant shall deposit with the official receiver such sum as the latter certifies to be necessary for the additional expenses of any examination that may be ordered on the application.
 
-An order made on the application may provide that the expenses of the examination are to be payable, as to a specified proportion, out of the deposit under sub-paragraph (c), instead of out of the assets.
+An order made on the application may provide that the expenses of the examination are to be payable, as to a specified proportion, out of the deposit under sub-paragraph (c), instead of as an expense of the liquidation[^M_F_335a2244-ca87-49ca-975e-a2e5484ba199].
 
 (4) Where the application is made by the official receiver it may be made ex parte, and may be supported by evidence in the form of a report by the official receiver to the court.
 
@@ -49,3 +49,5 @@ An order made on the application may provide that the expenses of the examinatio
 [^c-f9c604df211c56786ab9302c59c9b316]: Textual amendment: Words in rule 4.214(1) omitted (1.10.2007) by virtue of [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 1 para. 12(2)(a)(i)](https://www.legislation.gov.uk/uksi/2007/1898/schedule/1/paragraph/12/2/a/i)
 
 [^c-06a09fad7892c7f52bb05ff411ffa038]: Textual amendment: Words in rule 4.214(3)(a) substituted (1.10.2007) by [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 1 para. 12(2)(b)](https://www.legislation.gov.uk/uksi/2007/1898/schedule/1/paragraph/12/2/b)
+
+[^M_F_335a2244-ca87-49ca-975e-a2e5484ba199]: Textual amendment: Words in rule 4.214(3) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)

@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.131
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -30,10 +30,12 @@ If the application is not dismissed under this paragraph, the court shall fix a 
 
 (4) If the court considers the application to be well-founded, it shall make an order fixing the remuneration at a reduced amount or rate.
 
-(5) Unless the court orders otherwise, the costs of the application shall be paid by the applicant, and are not payable out of the assets.
+(5) Unless the court orders otherwise, the costs of the application shall be paid by the applicant, and are not payable as an expense of the liquidation[^M_F_3ed91e2f-f01e-4774-c6c1-071830b15724].
 
 ## Annotations
 
-[^c-ba26c2f2ea45e64b53d90e6fef1811ad]: Commencement: [Rule 4.131](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.131) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-ba26c2f2ea45e64b53d90e6fef1811ad]: Commencement: Rule 4.131 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-6953a6784c8c68917539a0d5ba9d1618]: Modification: [Rule 4.131](https://www.legislation.gov.uk/uksi/1986/1925/article/4.131) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [104](https://www.legislation.gov.uk/uksi/2009/356/rule/104) (with [rules 3](https://www.legislation.gov.uk/uksi/2009/356/article/3), [105](https://www.legislation.gov.uk/uksi/2009/356/article/105))
+[^c-6953a6784c8c68917539a0d5ba9d1618]: Modification: Rule 4.131 applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [104](https://www.legislation.gov.uk/uksi/2009/356/rule/104) (with [rules 3](https://www.legislation.gov.uk/uksi/2009/356/article/3), [105](https://www.legislation.gov.uk/uksi/2009/356/article/105))
+
+[^M_F_3ed91e2f-f01e-4774-c6c1-071830b15724]: Textual amendment: Words in [rule 4](https://www.legislation.gov.uk/uksi/1986/1925/rule/4).131(5) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)

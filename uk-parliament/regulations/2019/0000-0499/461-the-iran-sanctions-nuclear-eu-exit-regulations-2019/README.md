@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2019-03-05'
-text_date: '2026-09-29'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2019/461
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019
 
-> Text as at 2026-09-29.
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -392,7 +392,7 @@ An Impact Assessment has not been produced for these Regulations, as they are in
 
 [^c23621811]: Marginal citation: [2018 c.13](https://www.legislation.gov.uk/ukpga/2018/13).
 
-[^c-2af9b41396e226d06d5ef3f2813ca991]: Modification: Regulations extended (British overseas territories) (with modifications) (31.12.2020 immediately after both [S.I. 2020/591](https://www.legislation.gov.uk/uksi/2020/591) and [S.I. 2020/950](https://www.legislation.gov.uk/uksi/2020/950) have come into force) by [The Iran (Sanctions) (Nuclear) (Overseas Territories) Order 2020 (S.I. 2020/1563)](https://www.legislation.gov.uk/uksi/2020/1563), [art. 2](https://www.legislation.gov.uk/uksi/2020/1563/article/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2020/1563/schedule/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2020/1563/schedule/2) (as amended (11.12.2025) by [S.I. 2025/1307](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 6](https://www.legislation.gov.uk/uksi/2025/1307/schedule/6)); [S.I. 2020/1514](https://www.legislation.gov.uk/uksi/2020/1514), [regs. 5](https://www.legislation.gov.uk/uksi/2020/1514/regulation/5), [17](https://www.legislation.gov.uk/uksi/2020/1514/regulation/17)
+[^c-2af9b41396e226d06d5ef3f2813ca991]: Modification: Regulations extended (British overseas territories) (with modifications) (31.12.2020) by [The Iran (Sanctions) (Nuclear) (Overseas Territories) Order 2020 (S.I. 2020/1563)](https://www.legislation.gov.uk/uksi/2020/1563), [art. 2](https://www.legislation.gov.uk/uksi/2020/1563/article/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2020/1563/schedule/1), [Sch. 2](https://www.legislation.gov.uk/uksi/2020/1563/schedule/2) (as amended (11.12.2025) by [S.I. 2025/1307](https://www.legislation.gov.uk/uksi/2025/1307), [art. 1(1)](https://www.legislation.gov.uk/uksi/2025/1307/article/1/1), [Sch. 6](https://www.legislation.gov.uk/uksi/2025/1307/schedule/6) and (10.12.2026) by [S.I. 2026/1321](https://www.legislation.gov.uk/uksi/2026/1321), [art. 1(1)(b)](https://www.legislation.gov.uk/uksi/2026/1321/article/1/1/b), [Sch. 5](https://www.legislation.gov.uk/uksi/2026/1321/schedule/5)); [S.I. 2020/1514](https://www.legislation.gov.uk/uksi/2020/1514), [regs. 5](https://www.legislation.gov.uk/uksi/2020/1514/regulation/5), [17](https://www.legislation.gov.uk/uksi/2020/1514/regulation/17)
 
 [^c-0e310595f05937b9828a2d39e271ac3b]: Textual amendment: [Pt. 3 Ch. 1](https://www.legislation.gov.uk/uksi/2019/461/part/3/chapter/1) heading inserted (29.9.2026) by [The Iran (Sanctions) (Amendment) Regulations 2026 (S.I. 2026/983)](https://www.legislation.gov.uk/uksi/2026/983), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/983/regulation/1/2), [6(a)](https://www.legislation.gov.uk/uksi/2026/983/regulation/6/a)
 

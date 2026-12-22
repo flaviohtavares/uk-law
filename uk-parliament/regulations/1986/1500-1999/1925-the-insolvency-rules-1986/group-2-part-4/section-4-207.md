@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.207
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -31,14 +31,18 @@ summary: ''
 (5) The cost of providing the security shall be paid in the first instance by the special manager; but—
 
 - (a) where a winding-up order is not made, he is entitled to be reimbursed out of the property of the company, and the court may make an order on the company accordingly, and
-- (b) where a winding-up order is made, he is entitled to be reimbursed out of the assets in the prescribed order of priority.
+- (b) where a winding-up order is made, he is entitled to be reimbursed as an expense of the liquidation[^M_F_8fc78416-0400-4193-dcfc-c81fa8399c21] in the prescribed order of priority.
 
 (NO CVL APPLICATION)
 
-(6-CVL) The cost of providing the security shall be paid in the first instance by the special manager; but he is entitled to be reimbursed out of the assets, in the prescribed order of priority.
+(6-CVL) The cost of providing the security shall be paid in the first instance by the special manager; but he is entitled to be reimbursed as an expense of the liquidation[^M_F_cfae1d12-878c-4b78-99af-fe4077cfe8b9], in the prescribed order of priority.
 
 ## Annotations
 
-[^c-7af680683d9f3d60e30cb2d75b5e940a]: Commencement: [Rule 4.207](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.207) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-7af680683d9f3d60e30cb2d75b5e940a]: Commencement: Rule 4.207 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-376101ad080a7388c4f59bd9834629ca]: Modification: [Rule 4.207](https://www.legislation.gov.uk/uksi/1986/1925/article/4.207) applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [166](https://www.legislation.gov.uk/uksi/2009/356/rule/166) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+[^c-376101ad080a7388c4f59bd9834629ca]: Modification: Rule 4.207 applied (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [166](https://www.legislation.gov.uk/uksi/2009/356/rule/166) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+
+[^M_F_8fc78416-0400-4193-dcfc-c81fa8399c21]: Textual amendment: Words in [rule 4](https://www.legislation.gov.uk/uksi/1986/1925/rule/4).207(5)(b) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)
+
+[^M_F_cfae1d12-878c-4b78-99af-fe4077cfe8b9]: Textual amendment: Words in [rule 4](https://www.legislation.gov.uk/uksi/1986/1925/rule/4).207(6) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)

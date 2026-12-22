@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **RATING AND VALUATIO
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Local Government Finance Act 1988](../uk-parliament/acts/public/1988/41-local-government-finance-act-1988/README.md) *(changes pending)* — 538 regulations on this topic made under it
+- [Local Government Finance Act 1988](../uk-parliament/acts/public/1988/41-local-government-finance-act-1988/README.md) *(changes pending)* — 536 regulations on this topic made under it
 - [Local Government (Scotland) Act 1975](../uk-parliament/acts/public/1975/30-local-government-scotland-act-1975/README.md) *(changes pending)* — 164 regulations on this topic made under it
 - [Local Government etc. (Scotland) Act 1994](../uk-parliament/acts/public/1994/39-local-government-etc-scotland-act-1994/README.md) *(changes pending)* — 70 regulations on this topic made under it
 - [Valuation and Rating (Scotland) Act 1956](../uk-parliament/acts/public/eliz2-4-5/60-valuation-and-rating-scotland-act-1956.md) — 49 regulations on this topic made under it
@@ -24,7 +24,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-956 in force.
+954 in force.
 
 **2026**
 
@@ -480,13 +480,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Licensing Act 2003 (Consequential Amendment)(Non-Domestic Rating)(Public Houses in England) Order 2007](../uk-parliament/regulations/2007/0500-0999/724-the-licensing-act-2003-consequential-amendment-non-domestic-rating-public-houses.md) *(as originally made)*
 - [The Non Domestic Rating (Rural Areas and Rateable Value Limits) (Scotland) Amendment Order 2007](../scotland/regulations/2007/0000-0499/36-the-non-domestic-rating-rural-areas-and-rateable-value-limits-scotland-amendment.md) *(as originally made)*
 - [The Non-Domestic Rate (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/2-the-non-domestic-rate-scotland-order-2007.md) *(as originally made)*
-- [The Non-Domestic Rates (Levying) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/216-the-non-domestic-rates-levying-scotland-regulations-2007.md) *(as originally made)*
-- [The Non-Domestic Rating (Demand Notices) (Wales) (Amendment) Regulations 2007](../wales/regulations/2007/3000-3499/3399-the-non-domestic-rating-demand-notices-wales-amendment-regulations-2007.md) *(changes pending)*
+- [The Non-Domestic Rates (Levying) (Scotland) Regulations 2007](../scotland/regulations/2007/0000-0499/216-the-non-domestic-rates-levying-scotland-regulations-2007.md) *(changes pending)*
 - [The Non-Domestic Rating (Small Business Relief) (Wales) (Amendment) Order 2007](../wales/regulations/2007/2000-2499/2438-the-non-domestic-rating-small-business-relief-wales-amendment-order-2007.md) *(as originally made)*
 - [The Non-Domestic Rating (Unoccupied Property) (Amendment) (Wales) Regulations 2007](../wales/regulations/2007/3000-3499/3354-the-non-domestic-rating-unoccupied-property-amendment-wales-regulations-2007.md) *(as originally made)*
 - [The Non-Domestic Rating Contributions (England) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3393-the-non-domestic-rating-contributions-england-amendment-regulations-2007.md) *(as originally made)*
 - [The Non-Domestic Rating Contributions (Wales) (Amendment) Regulations 2007](../wales/regulations/2007/3000-3499/3343-the-non-domestic-rating-contributions-wales-amendment-regulations-2007.md) *(as originally made)*
-- [The Rating Lists (Valuation Date) (Wales) Order 2007](../wales/regulations/2007/3000-3499/3153-the-rating-lists-valuation-date-wales-order-2007.md) *(changes pending)*
 - [The Valuation Appeal Committee (Electronic Communications) (Scotland) Order 2007](../scotland/regulations/2007/0000-0499/124-the-valuation-appeal-committee-electronic-communications-scotland-order-2007.md) *(as originally made)*
 - [The Valuation Appeal Panels and Committees (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/212-the-valuation-appeal-panels-and-committees-scotland-amendment-regulations-2007.md) *(as originally made)*
 

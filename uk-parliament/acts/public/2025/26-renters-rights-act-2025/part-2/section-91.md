@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 91
 act: Renters’ Rights Act 2025
 section: '91'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/91
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 91
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 91. Financial penalties[^c-204eb0b745f45ebc32f80e9434c7d371]
+## 91. Financial penalties[^c-204eb0b745f45ebc32f80e9434c7d371][^c-413301a16719b9e291912fa3f2b3f659]
 
 *Extent: E+W*
 
@@ -57,3 +57,5 @@ summary: ''
 ## Annotations
 
 [^c-204eb0b745f45ebc32f80e9434c7d371]: Commencement: S. 91 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
+
+[^c-413301a16719b9e291912fa3f2b3f659]: Commencement: [S. 91](https://www.legislation.gov.uk/ukpga/2025/26/section/91) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(m)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/m)

@@ -47,16 +47,16 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Pensions (Mercantile Marine) Act 1942](../../uk-parliament/acts/public/geo6-5-6/26-pensions-mercantile-marine-act-1942.md) — 6 regulations on this topic made under it
 - [European Parliament (Pay and Pensions) Act 1979](../../uk-parliament/acts/public/1979/50-european-parliament-pay-and-pensions-act-1979.md) — 5 regulations on this topic made under it
 - [Parliamentary and other Pensions Act 1987](../../uk-parliament/acts/public/1987/45-parliamentary-and-other-pensions-act-1987.md) — 5 regulations on this topic made under it
-- [Matrimonial Causes (Northern Ireland) Order 1978](../../northern-ireland/orders-in-council/1978/1045-matrimonial-causes-northern-ireland-order-1978/README.md) — 4 regulations on this topic made under it
 - [Pension Schemes Act 2017](../../uk-parliament/acts/public/2017/17-pension-schemes-act-2017.md) — 4 regulations on this topic made under it
 - [Family Law (Scotland) Act 1985](../../uk-parliament/acts/public/1985/37-family-law-scotland-act-1985.md) — 3 regulations on this topic made under it
+- [Matrimonial Causes (Northern Ireland) Order 1978](../../northern-ireland/orders-in-council/1978/1045-matrimonial-causes-northern-ireland-order-1978/README.md) — 3 regulations on this topic made under it
 - [Pension Schemes Act 2026](../../uk-parliament/acts/public/2026/22-pension-schemes-act-2026/README.md) *(changes pending)* — 3 regulations on this topic made under it
 - [Pensions Commutation Act 1871](../../uk-parliament/acts/public/vict-34-35/36-pensions-commutation-act-1871.md) — 3 regulations on this topic made under it
 - [Social Security Act 1980](../../uk-parliament/acts/public/1980/30-social-security-act-1980.md) — 3 regulations on this topic made under it
 
 ## Regulations
 
-2050 in force, by year:
+2049 in force, by year:
 
 | year | in force |
 |---|---|
@@ -90,7 +90,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [1999](1999.md) | 33 |
 | [1998](1998.md) | 36 |
 | [1997](1997.md) | 76 |
-| [1996](1996.md) | 80 |
+| [1996](1996.md) | 79 |
 | [1995](1995.md) | 49 |
 | [1994](1994.md) | 22 |
 | [1993](1993.md) | 26 |

@@ -44,7 +44,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 - [Agriculture (Wales) Act 2023](../wales/acts/2023/4-agriculture-wales-act-2023/README.md) *(changes pending)*
 - [Historic Environment (Wales) Act 2023](../wales/acts/2023/3-historic-environment-wales-act-2023/README.md) *(changes pending)*
 - [Social Partnership and Public Procurement (Wales) Act 2023](../wales/acts/2023/1-social-partnership-and-public-procurement-wales-act-2023.md)
-- [The Environmental Protection (Single-use Plastic Products) (Wales) Act 2023](../wales/acts/2023/2-the-environmental-protection-single-use-plastic-products-wales-act-2023.md) *(changes pending)*
+- [The Environmental Protection (Single-use Plastic Products) (Wales) Act 2023](../wales/acts/2023/2-the-environmental-protection-single-use-plastic-products-wales-act-2023.md)
 
 **2022**
 
@@ -172,7 +172,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 
 ## Wales Statutory Instruments
 
-3856 in force, by year:
+3852 in force, by year:
 
 | year | in force |
 |---|---|
@@ -195,7 +195,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 | [2010](../wales/regulations/2010/) | 113 |
 | [2009](../wales/regulations/2009/) | 142 |
 | [2008](../wales/regulations/2008/) | 155 |
-| [2007](../wales/regulations/2007/) | 170 |
+| [2007](../wales/regulations/2007/) | 166 |
 | [2006](../wales/regulations/2006/) | 186 |
 | [2005](../wales/regulations/2005/) | 157 |
 | [2004](../wales/regulations/2004/) | 164 |

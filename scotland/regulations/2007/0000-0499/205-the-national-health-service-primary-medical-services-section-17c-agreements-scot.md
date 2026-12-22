@@ -3,15 +3,15 @@ title: The National Health Service (Primary Medical Services Section 17C Agreeme
 id: ssi/2007/205
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-03-06'
-text_date: null
-extent: null
+text_date: '2007-04-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/205
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/205/pdfs/ssien_20070205_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/205/pdfs/ssi_20070205_en.pdf
-- http://www.legislation.gov.uk/ssi/2007/205/made/data.pdf
+- http://www.legislation.gov.uk/ssi/2007/205/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Amendment Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-04-01. See https://www.legislation.gov.uk/changes/affected/ssi/2007/205
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2007 No. 205
 
@@ -42,11 +46,11 @@ Coming into force
 
 The Scottish Ministers in exercise of the powers conferred conferred by sections 17E, 28(1), 105(7), 106 and 108(1) of the National Health Service (Scotland) Act 1978[^f00001] and of all other powers enabling them in that behalf, hereby make the following Regulations:
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-5e3f3f2bb3f3863e7d7edf9bd7b20a32]
 
 These Regulations may be cited as the National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Amendment Regulations 2007 and shall come into force on 1st April 2007.
 
-## 2. Amendment of the National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Regulations 2004
+## 2. Amendment of the National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Regulations 2004[^c-65f5a65f0e3a76d45d0bc1668bb5d90f]
 
 (1) The National Health Service (Primary Medical Services Section 17C Agreements) (Scotland) Regulations 2004[^f00002] are amended as follows.
 
@@ -161,6 +165,10 @@ Regulation 2(7)(b)(i) amends paragraph 15(9) of Schedule 1 to the principal Regu
 ## Annotations
 
 [^f00001]: Footnote: [1978 c. 29](https://www.legislation.gov.uk/ukpga/1978/29); section 17E was inserted by the National Health Service (Primary Care) Act [1997 (c. 46)](https://www.legislation.gov.uk/ukpga/1997/46), section 22(2) and amended by the Health Act [1999 (c. 8)](https://www.legislation.gov.uk/ukpga/1999/8), Schedule 4, paragraph 47, and the [Primary Medical Services (Scotland) Act 2004 (asp 1)](https://www.legislation.gov.uk/asp/2004/1), section 2(4); section 28 was amended by the National Health Service (Amendment) Act [1986 (c. 66)](https://www.legislation.gov.uk/ukpga/1986/66), section 3(4) and the National Health Service and Community Care Act [1990 (c. 18)](https://www.legislation.gov.uk/ukpga/1990/18), Schedule 9, paragraph 19(8); section 105(7) was amended by the Health Services Act [1980 (c. 53)](https://www.legislation.gov.uk/ukpga/1980/53), Schedule 6, paragraph 5(1) and Schedule 7, the Health and Social Services and Social Security Adjudications Act [1983 (c. 41)](https://www.legislation.gov.uk/ukpga/1983/41), Schedule 9, Part I, paragraph 24 and the Health Act [1999 (c. 8)](https://www.legislation.gov.uk/ukpga/1999/8), Schedule 4, paragraph 60; section 108(1) contains definitions of “prescribed” and “regulations” relevant to the exercise of the statutory powers under which these Regulations are made. The functions of the Secretary of State were transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act [1998 (c. 46)](https://www.legislation.gov.uk/ukpga/1998/46).
+
+[^c-5e3f3f2bb3f3863e7d7edf9bd7b20a32]: Commencement: Reg. 1 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/205/regulation/1)
+
+[^c-65f5a65f0e3a76d45d0bc1668bb5d90f]: Commencement: Reg. 2 in force at 1.4.2007, see [reg. 1](https://www.legislation.gov.uk/ssi/2007/205/regulation/1)
 
 [^f00002]: Footnote: [S.S.I. 2004/116](https://www.legislation.gov.uk/ssi/2004/116). There are no relevant amending instruments.
 

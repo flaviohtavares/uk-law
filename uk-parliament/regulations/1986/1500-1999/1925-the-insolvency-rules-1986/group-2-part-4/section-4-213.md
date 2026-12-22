@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.213
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -39,6 +39,6 @@ This paragraph does not apply if the requisitioning creditor's debt or, as the c
 
 ## Annotations
 
-[^c-736e021557ecdb0db8a4008a171f04cc]: Commencement: [Rule 4.213](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.213) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-736e021557ecdb0db8a4008a171f04cc]: Commencement: Rule 4.213 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
 [^m00113]: Marginal citation: \[FORM 4.62\] \[FORM 4.63\]

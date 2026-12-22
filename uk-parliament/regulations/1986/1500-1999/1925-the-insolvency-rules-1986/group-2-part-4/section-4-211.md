@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.211
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -33,6 +33,6 @@ summary: ''
 
 ## Annotations
 
-[^c-17cc392f924f3938f2a79b6c11c915b7]: Commencement: [Rule 4.211](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.211) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-17cc392f924f3938f2a79b6c11c915b7]: Commencement: Rule 4.211 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
 [^m00112]: Marginal citation: \[FORM 4.61\]

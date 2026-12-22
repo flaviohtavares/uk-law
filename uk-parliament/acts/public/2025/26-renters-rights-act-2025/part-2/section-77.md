@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 77
 act: Renters’ Rights Act 2025
 section: '77'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/77
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 77
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 77. Making entries in the database[^c-6a4ca9581191c20f9d96f4bfdd6b6363]
+## 77. Making entries in the database[^c-6a4ca9581191c20f9d96f4bfdd6b6363][^c-4c28343bd0025c4a48f888231d99d5c8]
 
 *Extent: E+W*
 
@@ -38,3 +38,5 @@ summary: ''
 ## Annotations
 
 [^c-6a4ca9581191c20f9d96f4bfdd6b6363]: Commencement: S. 77 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
+
+[^c-4c28343bd0025c4a48f888231d99d5c8]: Commencement: [S. 77](https://www.legislation.gov.uk/ukpga/2025/26/section/77) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(d)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/d)

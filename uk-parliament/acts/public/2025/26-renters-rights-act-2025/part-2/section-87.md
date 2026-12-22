@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 87
 act: Renters’ Rights Act 2025
 section: '87'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/87
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 87
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 87. Disclosure by database operator etc[^c-3ad1a13beeeec975eeaef8cf74a41ac4]
+## 87. Disclosure by database operator etc[^c-3ad1a13beeeec975eeaef8cf74a41ac4][^c-79a45b839914bbd9d8199a5af261f270]
 
 *Extent: E+W*
 
@@ -66,3 +66,5 @@ summary: ''
 ## Annotations
 
 [^c-3ad1a13beeeec975eeaef8cf74a41ac4]: Commencement: S. 87 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
+
+[^c-79a45b839914bbd9d8199a5af261f270]: Commencement: [S. 87](https://www.legislation.gov.uk/ukpga/2025/26/section/87) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(j)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/j)

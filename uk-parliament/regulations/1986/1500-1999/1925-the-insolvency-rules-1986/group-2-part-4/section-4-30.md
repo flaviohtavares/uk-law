@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.30
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -33,7 +33,7 @@ summary: ''
 (3) Without prejudice to any order the court may make as to costs, the provisional liquidator’s remuneration (whether the official receiver or another) shall be paid to him, and the amount of any expenses incurred by him (including the remuneration and expenses of any special manager appointed under section 177) reimbursed—[^c-edb5b049f2c92a17e7be2e2ef567d1bf]
 
 - (a) if a winding-up order is not made, out of the property of the company, and
-- (b) if a winding-up order is made, out of the assets, in the prescribed order of priority,
+- (b) if a winding-up order is made, as an expense of the liquidation[^M_F_f0aaf699-2e4d-4b8c-81c3-0f161a4ee9e8], in the prescribed order of priority,
 
 or, in either case (the relevant funds being insufficient), out of the deposit under Rule 4.27.
 
@@ -50,5 +50,7 @@ or, in either case (the relevant funds being insufficient), out of the deposit u
 [^c-644ae5156c873f00b41d61ed1174d86a]: Modification: Rule 4.30 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [25](https://www.legislation.gov.uk/uksi/2009/356/rule/25) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-edb5b049f2c92a17e7be2e2ef567d1bf]: Textual amendment: Rule 4.30(3)(a) and words substituted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/rule/1), [Sch. para. 43(1)](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/43/1)
+
+[^M_F_f0aaf699-2e4d-4b8c-81c3-0f161a4ee9e8]: Textual amendment: Words in rule 4.29(3)(b) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)
 
 [^c-713c3858f5b10de74aa0f85124ec33fa]: Textual amendment: Rule 4.30(3A) inserted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/article/1), [Sch. para. 43(2)](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/43/2)

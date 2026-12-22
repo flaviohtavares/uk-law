@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1981-07-27'
-text_date: '2026-01-01'
+text_date: '2026-12-15'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/1981/49
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Contempt of Court Act 1981
 
-> **Warning: changes not yet applied to this text (1).** Text as at 2026-01-01. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/49
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1981/49
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -132,7 +132,7 @@ by members of a jury in the course of their deliberations in such proceedings.
 - (a) granted subject to conditions,
 - (b) withdrawn or amended either generally or in relation to any particular matter.
 
-### 9. Use of tape recorders.[^c-2e6b98123850bc5eb4935ed531ed979e][^c-65ab5019dd719f3618d1abeaf10b7667][^c-270338965be062747f35a0fa2c284902][^c-ab5640b9614d59b00636f62de5b39f24][^c-c3802a19987819bd9363b265c2438d28][^c-1cb08082ad5d26682cf5911a2fe1a3d5][^c-f11da1aa018bb56359a5bfe6d750b32f]
+### 9. Use of tape recorders.[^c-2e6b98123850bc5eb4935ed531ed979e][^c-65ab5019dd719f3618d1abeaf10b7667][^c-270338965be062747f35a0fa2c284902][^c-ab5640b9614d59b00636f62de5b39f24][^c-c3802a19987819bd9363b265c2438d28][^c-1cb08082ad5d26682cf5911a2fe1a3d5][^c-f11da1aa018bb56359a5bfe6d750b32f][^c-29f2b1292c4b3d3530ba36bbf7f3d982][^c-917350fdd04dd80a3e839a875a8e214a]
 
 (1) Subject to subsection (4) below, it is a contempt of court—
 
@@ -586,6 +586,10 @@ Section 35 of the [^c8110111]Criminal Justice Act (Northern Ireland) 1945 shall 
 [^c-1cb08082ad5d26682cf5911a2fe1a3d5]: Modification: [S. 9](https://www.legislation.gov.uk/ukpga/1981/49/section/9) excluded (E.W.) (11.2.2022) by [The Competition Appeal Tribunal (Recording and Broadcasting) Order 2022 (S.I. 2022/156)](https://www.legislation.gov.uk/uksi/2022/156), [arts. 1](https://www.legislation.gov.uk/uksi/2022/156/article/1), [4-9](https://www.legislation.gov.uk/uksi/2022/156/article/4)
 
 [^c-f11da1aa018bb56359a5bfe6d750b32f]: Modification: [S. 9](https://www.legislation.gov.uk/ukpga/1981/49/section/9) excluded (E.W.) (24.10.2023) by [The Courts (Prescribed Recordings) Order 2023 (S.I. 2023/1124)](https://www.legislation.gov.uk/uksi/2023/1124), [arts. 1](https://www.legislation.gov.uk/uksi/2023/1124/article/1), [4](https://www.legislation.gov.uk/uksi/2023/1124/article/4) (with [art. 3](https://www.legislation.gov.uk/uksi/2023/1124/article/3))
+
+[^c-29f2b1292c4b3d3530ba36bbf7f3d982]: Modification: [S. 9](https://www.legislation.gov.uk/ukpga/1981/49/section/9) excluded (15.12.2026) by [The Administrative Court (Recording and Broadcasting) and Court of Appeal (Recording and Broadcasting) (Amendment) Order 2026 (S.I. 2026/1335)](https://www.legislation.gov.uk/uksi/2026/1335), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1335/article/1/1), [4](https://www.legislation.gov.uk/uksi/2026/1335/article/4) (with [art. 3](https://www.legislation.gov.uk/uksi/2026/1335/article/3))
+
+[^c-917350fdd04dd80a3e839a875a8e214a]: Modification: [S. 9](https://www.legislation.gov.uk/ukpga/1981/49/section/9) excluded (15.12.2026) by [The Magistrates’ Courts (Recording and Broadcasting) Order 2026 (S.I. 2026/1336)](https://www.legislation.gov.uk/uksi/2026/1336), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/1336/article/1/1), [4](https://www.legislation.gov.uk/uksi/2026/1336/article/4) (with [art. 3](https://www.legislation.gov.uk/uksi/2026/1336/article/3))
 
 [^c-6d40c671ddb670f721e6ef658f91adb4]: Textual amendment: S. 9(1)(d) inserted (25.6.2013) by [Crime and Courts Act 2013 (c. 22)](https://www.legislation.gov.uk/ukpga/2013/22), [ss. 31(4)](https://www.legislation.gov.uk/ukpga/2013/22/section/31/4), [61(6)](https://www.legislation.gov.uk/ukpga/2013/22/section/61/6)
 

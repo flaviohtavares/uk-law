@@ -120,7 +120,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 - [The Co-ordination of Regulatory Enforcement (Enforcement Action) Order 2009](../uk-parliament/regulations/2009/0500-0999/665-the-co-ordination-of-regulatory-enforcement-enforcement-action-order-2009.md) *(as originally made)*
 - [The Co-ordination of Regulatory Enforcement (Procedure for References to LBRO) Order 2009](../uk-parliament/regulations/2009/0500-0999/670-the-co-ordination-of-regulatory-enforcement-procedure-for-references-to-lbro-ord.md) *(as originally made)*
-- [The Co-ordination of Regulatory Enforcement (Regulatory Functions in Scotland and Northern Ireland) Order 2009](../uk-parliament/regulations/2009/0500-0999/669-the-co-ordination-of-regulatory-enforcement-regulatory-functions-in-scotland-and.md) *(as originally made)*
+- [The Co-ordination of Regulatory Enforcement (Regulatory Functions in Scotland and Northern Ireland) Order 2009](../uk-parliament/regulations/2009/0500-0999/669-the-co-ordination-of-regulatory-enforcement-regulatory-functions-in-scotland-and.md) *(changes pending)*
 - [The Legislative Reform (Insolvency) (Advertising Requirements) Order 2009](../uk-parliament/regulations/2009/0500-0999/864-the-legislative-reform-insolvency-advertising-requirements-order-2009.md) *(as originally made)*
 - [The Legislative Reform (Limited Partnerships) Order 2009](../uk-parliament/regulations/2009/1500-1999/1940-the-legislative-reform-limited-partnerships-order-2009.md) *(as originally made)*
 - [The Legislative Reform (Local Government) (Animal Health Functions) Order 2009](../uk-parliament/regulations/2009/1000-1499/1375-the-legislative-reform-local-government-animal-health-functions-order-2009.md)

@@ -3,14 +3,14 @@ title: Teachers' Superannuation (Additional Voluntary Contributions) Regulations
 id: nisr/1996/260
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1996-06-27'
-text_date: null
-extent: null
+text_date: '1996-06-27'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/260
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1996/260/made/data.pdf
-pending_changes: 87
+- http://www.legislation.gov.uk/nisr/1996/260/data.pdf
+pending_changes: 118
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,13 @@ summary: ''
 
 # Teachers' Superannuation (Additional Voluntary Contributions) Regulations (Northern Ireland) 1996
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (118).** Text as at 1996-06-27. See https://www.legislation.gov.uk/changes/affected/nisr/1996/260
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
+
+**Not yet in force.**
 
 1996 No. 260
 
@@ -36,13 +42,13 @@ Coming into operation
 
 The Department of Education, in exercise of the powers conferred on it by Articles 11(1), (2), 2A[^f00001] and (3) and 14(1), (2) and (3)[^f00002] of, and paragraphs 1, 3, 5, 6, 8, 10, 11 and 13 of Schedule 3 to the Superannuation (Northern Ireland) Order 1972[^f00003], and of every other power enabling it in that behalf, and after consultation with representatives of the education and library boards, and of teachers and with such representatives of other persons likely to be affected as appeared to it to be appropriate as required by Article 11(5) of that Order, and with the consent of the Department of Finance and Personnel[^f00004], hereby makes the following Regulations:—
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-56d1e10294d9c171f0e9db5a811fe91b]
 
 (1) These Regulations may be cited as the Teachers' Superannuation (Additional Voluntary Contributions) Regulations (Northern Ireland) 1996, and shall come into operation in accordance with paragraph (2).
 
 (2) These Regulations shall come into operation on 31st July 1996 and shall have effect from 1st April 1989.
 
-## 2. Interpretation
+## 2. Interpretation[^c-f8569cd037a087a9c90a106b36623a8d]
 
 (1) In these Regulations—
 
@@ -81,7 +87,7 @@ The Department of Education, in exercise of the powers conferred on it by Articl
 
 (2) For the purposes of these Regulations the pension equivalent of a lump sum shall be calculated by dividing the cash value of the lump sum by 12.
 
-## 3. Making and acceptance of elections
+## 3. Making and acceptance of elections[^c-261eddecf907488311fac6f5426533cf]
 
 (1) Any election under these Regulations shall—
 
@@ -96,7 +102,7 @@ The Department of Education, in exercise of the powers conferred on it by Articl
 
 (3) An election falling within regulation 17(2) shall not be accepted by the Department if any information required by that regulation is not given.
 
-## 4. Election to pay regular and lump sum contributions
+## 4. Election to pay regular and lump sum contributions[^c-1e42491b968caad39c631870e8bdcfef]
 
 (1) A person employed in reckonable service may at any time elect to pay—
 
@@ -111,7 +117,7 @@ The Department of Education, in exercise of the powers conferred on it by Articl
 - (c) in the case of an election under sub-paragraph (*a*) or (*b*) the fund or funds in which contributions are to be invested; and
 - (d) in the case of an election under paragraph (1)(*c*) the amount to be secured which must not be less than £5,000.
 
-## 5. Provision for lump sum death benefit
+## 5. Provision for lump sum death benefit[^c-607b56673e2e6f7dcd208e020d6c86d1]
 
 (1) This regulation shall apply where a person elects under regulation 4(1)(*c*) to pay regular contributions to secure the payment of a lump sum death benefit.
 
@@ -132,7 +138,7 @@ The Department of Education, in exercise of the powers conferred on it by Articl
 
 (6) An election under regulation 4(1)(*c*) or an election under paragraph (4) shall have effect for the purpose of the entitlement to benefit from the date when that election is accepted by the Department.
 
-## 6. Variation and cancellation of elections
+## 6. Variation and cancellation of elections[^c-dafd3057823adc1be4142d25ab303033]
 
 (1) A contributor who has elected under regulation 4(1)(*a*) to pay regular contributions may at any time by giving written notice to the Department—
 
@@ -153,7 +159,7 @@ The Department of Education, in exercise of the powers conferred on it by Articl
 
 (5) The Department shall give effect as soon as is reasonably practicable to the terms of any notice given under this regulation.
 
-## 7. Contributor
+## 7. Contributor[^c-314f84a7e18d89698cb29f56a978374f]
 
 (1) Subject to paragraph (2), a person is a contributor while an election under regulation 4(1)(*a*) or (*c*) has effect or if he has paid a lump sum pursuant to an election under regulation 4(1)(*b*).
 
@@ -172,7 +178,7 @@ ceases to be a contributor.
 
 shall be treated as having continued to be employed in reckonable service.
 
-## 8. Payment of contributions and amount of regular contributions
+## 8. Payment of contributions and amount of regular contributions[^c-5f41b81d16d23bea6eb4f41842e14031]
 
 (1) Regular contributions shall be paid to the Department at intervals of one month.
 
@@ -192,13 +198,13 @@ where—
 - C is the total of the contributions paid by him in the year under the Principal Regulations; and
 - D is the amount which would be likely to provide benefits of the largest amounts permitted by regulation 14 and the Schedule.
 
-## 9. Investment of contributions
+## 9. Investment of contributions[^c-29b0e56603e0c420c0f2b3dc3f660489]
 
 (1) Any contributions paid by a contributor for investment under this regulation in accordance with any notice under regulation 4(2) or 6(1) or (2) shall be invested by the Department in one or more of the funds authorised by it for the purposes of these Regulations managed by an authorised insurance company selected by it.
 
 (2) Regular contributions to secure the payment of a lump sum death benefit shall be invested by the Department with an authorised insurance company selected by it so as to secure the payment of a lump sum death benefit of the amount required by any notice under regulation 4(2) or 6(3).
 
-## 10. Inward transfers
+## 10. Inward transfers[^c-d9a219f477bf9c8c772ec1e48631ccb6]
 
 (1) Where a person who enters employment in reckonable service has during previous employment paid contributions to—
 
@@ -207,7 +213,7 @@ where—
 
 (2) Where a transfer value is accepted by the Department it shall be invested by it, in accordance with the wishes of the person entering employment in reckonable service, in one or more of the funds authorised by the Department for the purposes of these Regulations managed by an authorised insurance company selected by it.
 
-## 11. Outward transfers
+## 11. Outward transfers[^c-36252be580129cd65b993fc46eecea4a]
 
 (1) Subject to paragraph (2), the Department shall, on application by a person who has ceased to be a contributor by virtue of regulation 7(2)(*c*), pay a transfer value representing the value of investments made under regulation 9(1) or 10(2) to one of the following schemes in which the person may be participating:—
 
@@ -217,7 +223,7 @@ where—
 
 (2) A transfer value shall not be payable under paragraph (1) unless one is payable in respect of that person under regulation 75 of the Principal Regulations[^f00014].
 
-## 12. Retirement and dependants' pensions
+## 12. Retirement and dependants' pensions[^c-17a5c488939a61f103a65596b27de0b7]
 
 (1) The benefits that may be provided on retirement in accordance with this regulation under a pension policy purchased as described in paragraph (7) are a retirement pension and one or more dependants' pensions.
 
@@ -252,7 +258,7 @@ where—
 
 (11) If the annual rate of the retirement pension purchased in accordance with paragraph (7) or (8), when aggregated with the annual rate of any pensions payable and the annual equivalent of any lump sums payable to the participator under the Principal Regulations arising from the participator’s employment in reckonable service, does not exceed any amount prescribed by regulations for the time being in force under section 17(1) of the Pension Schemes (Northern Ireland) Act 1993[^f00015], the authorised provider may discharge the liability for payment of the benefits under the pension policy by payment of a lump sum representing their capital value.
 
-## 13. Lump sum death benefit
+## 13. Lump sum death benefit[^c-af2eb66560da758373786e5e1364d5fe]
 
 (1) Where a contributor who is paying regular contributions to secure payment of a lump sum death benefit dies when no election under regulation 5(2) has effect, the Department shall pay the lump sum secured by those contributions to his personal representatives.
 
@@ -267,13 +273,13 @@ where—
 
 (5) If at the time of the death of the contributor any person specified in a notice of election given under regulation 5(3) had died or ceased to be a dependant, the proportion of the lump sum death benefit that was to have been applied to the purchase of a pension for that person shall be paid to the personal representatives of the contributor.
 
-## 14. Benefit limits
+## 14. Benefit limits[^c-55804cdb52e96e54faa38f5b019ea4ad]
 
 (1) The Schedule has effect for limiting the benefits that may be paid under these Regulations.
 
 (2) The maximum annual rate of a retirement pension or dependant’s pension ascertained from the Schedule may be increased by up to 3 per cent for each complete year that has elapsed, or in proportion to the increase in the Index that has occurred since payment of the pension became payable, if greater.
 
-## 15. Repayment of investments in certain cases
+## 15. Repayment of investments in certain cases[^c-b3324d0f1fe080e95706de60c244c58f]
 
 (1) In the case of a person who—
 
@@ -285,7 +291,7 @@ the Department shall make arrangements for that person to receive a lump sum rep
 
 (2) There shall be deducted from any lump sum payable under paragraph (1) the amount of tax chargeable under section 598 of the Taxes Act.
 
-## 16. Payment by the Department
+## 16. Payment by the Department[^c-37bfd8cec141f1f94b53de8fce2bccac]
 
 (1) Where pursuant to an election made under regulation 12(5) or 13(3) the Department purchases a pension policy from an authorised provider other than an authorised insurance company selected by it, the Department shall not, except in the circumstances described in paragraph (2), be liable for payment of any pension under that policy.
 
@@ -299,7 +305,7 @@ the Department shall make arrangements for that person to receive a lump sum rep
 
 (6) The amount of any tax chargeable under the Taxes Act on payments made under these Regulations shall be deducted by the Department before payment to the participator or his personal representatives as the case may be.
 
-## 17. Information
+## 17. Information[^c-39fbc9a955e5198043cabf0bd5e3237e]
 
 (1) Any person making an election under these Regulations and the employer of such person shall give the Department such information as it may reasonably require for the purposes of its functions under these Regulations.
 
@@ -311,7 +317,7 @@ the Department shall make arrangements for that person to receive a lump sum rep
 
 shall, in particular, give to the Department such information about his health as it may reasonably require.
 
-## 18. Payments in respect of deceased persons
+## 18. Payments in respect of deceased persons[^c-41f9c68ed2e1927fb2b923498b6d424b]
 
 (1) This regulation applies where a person dies and the total of—
 
@@ -323,11 +329,11 @@ shall, in particular, give to the Department such information about his health a
 - (a) to the deceased’s personal representatives; or
 - (b) to the person, or to or among any one or more of any persons, appearing to it to be beneficially entitled to the estate and any person to whom such a payment is made, and not the Department, shall thereafter be liable to account for any amount so paid.
 
-## 19. Determination of questions
+## 19. Determination of questions[^c-19a78e56c71b8929e8088664368a209d]
 
 All questions arising under these Regulations shall be determined by the Department and a determination by it is final.
 
-## 20. Retrospective effect
+## 20. Retrospective effect[^c-f1ad60430d7e2d12839e4f32c50f25ab]
 
 (1) Subject to paragraph (3), any sum paid to the Department by a teacher while employed in reckonable service in anticipation of these Regulations shall be treated as if it had been paid under these Regulations.
 
@@ -365,9 +371,9 @@ Regulation 14
 
 ### Part I — Interpretation
 
-**1.** Paragraphs 2 to 6 have effect for defining expressions used in this Schedule.
+**1.**[^c-1291b6c62d6f258e435ed5dc9e467439] Paragraphs 2 to 6 have effect for defining expressions used in this Schedule.
 
-**2.** “Total retirement benefits” means the total of—
+**2.**[^c-a03bc44f98da43c4aeadb408ec715721] “Total retirement benefits” means the total of—
 
 - (a) the annual rate of the participator’s retirement pension under these Regulations;
 - (b) the annual rate of any retirement pension under the Principal Regulations; and
@@ -380,13 +386,13 @@ together with the total of so much of—
 
 as is attributable to contributions paid while employed in reckonable service.
 
-**3.** “The material date” means the earliest of—
+**3.**[^c-df4851c8093568a94ed544ef06029436] “The material date” means the earliest of—
 
 - (a) the retirement date;
 - (b) the date on which the retirement pension under these Regulations commenced; and
 - (c) the date on which the participator ceased to be employed in reckonable service or, as the case may be, to contribute under regulations 27 and 28 of the Principal Regulations[^f00016].
 
-**4.** (1) Subject to sub-paragraph (3) and paragraph 5 “final remuneration” means the greater of A and B, where
+**4.**[^c-3f15104a42f19b9226086da75d929886] (1) Subject to sub-paragraph (3) and paragraph 5 “final remuneration” means the greater of A and B, where
 
 - A is the participator’s highest year’s adjusted salary in respect of employment in reckonable service, or salary in respect of a period of contributions under regulations 27 and 28 of the Principal Regulations, during the period 5 years ending on the material date; and
 - B is the average of the participator’s salary for any period of 3 or more consecutive years ending no earlier than 10 years before the material date,
@@ -404,7 +410,7 @@ where—
 
 (3) In respect of the tax year 1987/88 and subsequent tax years, “final remuneration” shall not include any sums chargeable to tax under section 148 of the Taxes Act or chargeable under Schedule E to Part I of the Taxes Act and arising from the acquisition or disposal of shares, or an interest in shares, or from a right to acquire shares except where the shares or interest in shares or right to acquire shares which gave rise on or after 17th March 1987 to a Schedule E tax liability had been acquired before that date.
 
-**5.** (1) Where the participator entered employment in reckonable service on or after 1st June 1989 and the final remuneration, calculated under paragraph 4, exceeds the permitted maximum under section 590C of the Taxes Act[^f00017], no account shall be taken of the excess over that permitted maximum.
+**5.**[^c-70ffbc93ecc31090b3840b08ae35ad45] (1) Where the participator entered employment in reckonable service on or after 1st June 1989 and the final remuneration, calculated under paragraph 4, exceeds the permitted maximum under section 590C of the Taxes Act[^f00017], no account shall be taken of the excess over that permitted maximum.
 
 (2) Paragraph (1) shall not apply to a person who was employed in reckonable service before 1st June 1989 and who resumes such employment following—
 
@@ -414,7 +420,7 @@ where—
 
 (3) Paragraph (1) shall not apply to a person who was in comparable Northern Ireland service before 1st June 1989 and who enters employment in reckonable service provided there has not been a period of more than one year between cessation of employment in comparable Northern Ireland service and the date of entering employment in reckonable service.
 
-**6.** (1) “Retained benefits” means the total of any pensions, including the annual equivalent of any lump sum payable to the participator—
+**6.**[^c-6bb99c0523815af28182f29ebc527d1a] (1) “Retained benefits” means the total of any pensions, including the annual equivalent of any lump sum payable to the participator—
 
 - (a) in respect of employment before the participator entered employment in reckonable service, under a retirement benefits scheme or under an annuity contract falling within section 431(4)(*d*) of the Taxes Act; or
 - (b) under a retirement annuity contract or trust scheme approved under Chapter III of Part XIV of the Taxes Act; or
@@ -422,9 +428,9 @@ where—
 
 ### Part II — Retirement Pensions
 
-**7.** The annual rate of a participator’s retirement pension under these Regulations shall not be such as to cause the participator’s total retirement benefits to exceed the permitted amount.
+**7.**[^c-64446a0238b33a6658f377e45542ee3b] The annual rate of a participator’s retirement pension under these Regulations shall not be such as to cause the participator’s total retirement benefits to exceed the permitted amount.
 
-**8.** (1) If the participator retires on his 60th birthday, except where paragraph 10 applies, the permitted amount is the greater of E and F, where—
+**8.**[^c-46a062515471998a294f8fa5db7f1abc] (1) If the participator retires on his 60th birthday, except where paragraph 10 applies, the permitted amount is the greater of E and F, where—
 
 - E is 1/60th of the participator’s final remuneration for each year of reckonable service up to a maximum of 40 years; and
 - F is the lesser of G and H.
@@ -450,7 +456,7 @@ where—
   - (ii) in any other case, 1/30th of the participator’s final remuneration for each year of reckonable service up to a maximum of 20 years; and
 - (a) H is 2/3rds of the participator’s final remuneration less any retained benefits.
 
-**9.** If the participator retires on a date later than his 60th birthday, the permitted amount is—
+**9.**[^c-477eab9d1d14d75667ee05af5953c87f] If the participator retires on a date later than his 60th birthday, the permitted amount is—
 
 - (a) where the participator first entered employment in reckonable service before 1st June 1989, the greater of J, K and, where applicable, L, where—
   - J is an amount calculated in accordance with paragraph 8 as at that date;
@@ -458,7 +464,7 @@ where—
   - L is, in the case of a participator with more than 40 years of reckonable service, 1/60th of the participator’s final remuneration for each year of reckonable service up to a maximum of 45 years excluding any years before the participator’s 60th birthday in excess of 40 years; and
 - (b) in any other case, the lesser of the amounts calculated in accordance with paragraph 8(2)(*a*)(ii) and (2)(*b*).
 
-**10.** (1) If the participator retires on his 60th birthday, having at a date before that birthday ceased to be employed in reckonable service—
+**10.**[^c-83b4e1d14e85fbac0be1baec1b83d0fb] (1) If the participator retires on his 60th birthday, having at a date before that birthday ceased to be employed in reckonable service—
 
 - (a) where the participator first entered employment in reckonable service before 1st June 1989, the permitted amount is the greater of
 
@@ -477,7 +483,7 @@ where—
 
 (2) For the purposes of sub-paragraph (1) the appropriate increase is an increase in the amount in question in proportion to any increase in the Index from the cessation of employment in reckonable service to the date of payment of retirement benefits.
 
-**11.** (1) If the participator retires and is entitled to receive retirement benefits by virtue of regulation 48A of the Principal Regulations[^f00019], the permitted amount is—
+**11.**[^c-c029245270602030ba6a52f4a77305a5] (1) If the participator retires and is entitled to receive retirement benefits by virtue of regulation 48A of the Principal Regulations[^f00019], the permitted amount is—
 
 - (a) where the participator first entered employment in reckonable service before 1st June 1989, the greater of S and
 
@@ -490,11 +496,11 @@ where—
 - S is 1/60th of the participator’s final remuneration for each year of reckonable service up to a maximum of 40 years; and
 - T is the lesser of the amounts calculated in accordance with paragraph 8(2)(*a*)(ii) and (2)(*b*).
 
-**12.** (1) If the participator retires and is entitled to receive retirement benefits by virtue of regulation 48(1)(*c*) of the Principal Regulations, whether or not those benefits were enhanced under regulation 49(3) of those Regulations[^f00020], the permitted amount is that fraction of his final remuneration which he could have received calculated in accordance with paragraph 8 had he remained in employment in reckonable service until his 60th birthday.
+**12.**[^c-5c169bf2cdccebece06d98b0d0624728] (1) If the participator retires and is entitled to receive retirement benefits by virtue of regulation 48(1)(*c*) of the Principal Regulations, whether or not those benefits were enhanced under regulation 49(3) of those Regulations[^f00020], the permitted amount is that fraction of his final remuneration which he could have received calculated in accordance with paragraph 8 had he remained in employment in reckonable service until his 60th birthday.
 
 ### Part III — Dependants' Pensions
 
-**13.** (1) Where only one dependant’s pension is payable the annual rate of that pension under these Regulations shall not be such as to cause the total of the annual rates of the relevant benefits to exceed the permitted amount.
+**13.**[^c-04e3d7024723ff7fb92a71ab405dcfa1] (1) Where only one dependant’s pension is payable the annual rate of that pension under these Regulations shall not be such as to cause the total of the annual rates of the relevant benefits to exceed the permitted amount.
 
 (2) For the purposes of sub-paragraph (1) the relevant benefits are—
 
@@ -524,7 +530,7 @@ and for the purposes of paragraph (3)(*b*) the permitted amount is the annual ra
 
 ### Part IV — Lump Sum Death Benefit
 
-**14.** (1) The lump sum death benefit under regulation 13 shall not be such as to cause the total of that lump sum and any death benefits totalling £2,500 or more that are payable under relevant schemes to exceed the permitted amount.
+**14.**[^c-3239bf07812499698548ea54763d0b14] (1) The lump sum death benefit under regulation 13 shall not be such as to cause the total of that lump sum and any death benefits totalling £2,500 or more that are payable under relevant schemes to exceed the permitted amount.
 
 (2) Relevant schemes are—
 
@@ -581,6 +587,10 @@ Regulation 20 provides for payments made by employees in anticipation of these R
 
 [^f00004]: Footnote: Formerly Department of Finance: *see* S.I. [1982/378 (N.I. 6)](https://www.legislation.gov.uk/nisi/1982/378) Article 3; consent function was transferred from the Department of the Civil Service by S.I. [1982/338 (N.I. 6)](https://www.legislation.gov.uk/nisi/1982/338) Article 4
 
+[^c-56d1e10294d9c171f0e9db5a811fe91b]: Commencement: Reg. 1 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-f8569cd037a087a9c90a106b36623a8d]: Commencement: Reg. 2 in operation at 31.7.1996 with effect from 1.4.1989, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
 [^f00005]: Footnote: [1982 c. 50](https://www.legislation.gov.uk/ukpga/1982/50)
 
 [^f00006]: Footnote: As inserted by S.I. [1994/1696](https://www.legislation.gov.uk/uksi/1994/1696) regulation 4(2)
@@ -599,16 +609,80 @@ Regulation 20 provides for payments made by employees in anticipation of these R
 
 [^f00013]: Footnote: [1988 c. 1](https://www.legislation.gov.uk/ukpga/1988/1)
 
+[^c-261eddecf907488311fac6f5426533cf]: Commencement: Reg. 3 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-1e42491b968caad39c631870e8bdcfef]: Commencement: Reg. 4 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-607b56673e2e6f7dcd208e020d6c86d1]: Commencement: Reg. 5 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-dafd3057823adc1be4142d25ab303033]: Commencement: Reg. 6 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-314f84a7e18d89698cb29f56a978374f]: Commencement: Reg. 7 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-5f41b81d16d23bea6eb4f41842e14031]: Commencement: Reg. 8 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-29b0e56603e0c420c0f2b3dc3f660489]: Commencement: Reg. 9 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-d9a219f477bf9c8c772ec1e48631ccb6]: Commencement: Reg. 10 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-36252be580129cd65b993fc46eecea4a]: Commencement: Reg. 11 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
 [^f00014]: Footnote: Regulation 75 was substituted by [S.R. 1989 No. 25](https://www.legislation.gov.uk/nisr/1989/25) regulation 12(2)
+
+[^c-17a5c488939a61f103a65596b27de0b7]: Commencement: Reg. 12 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
 
 [^f00015]: Footnote: [1993 c. 49](https://www.legislation.gov.uk/ukpga/1993/49)
 
+[^c-af2eb66560da758373786e5e1364d5fe]: Commencement: Reg. 13 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-55804cdb52e96e54faa38f5b019ea4ad]: Commencement: Reg. 14 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-b3324d0f1fe080e95706de60c244c58f]: Commencement: Reg. 15 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-37bfd8cec141f1f94b53de8fce2bccac]: Commencement: Reg. 16 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-39fbc9a955e5198043cabf0bd5e3237e]: Commencement: Reg. 17 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-41f9c68ed2e1927fb2b923498b6d424b]: Commencement: Reg. 18 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-19a78e56c71b8929e8088664368a209d]: Commencement: Reg. 19 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-f1ad60430d7e2d12839e4f32c50f25ab]: Commencement: Reg. 20 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-1291b6c62d6f258e435ed5dc9e467439]: Commencement: Sch. para. 1 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-a03bc44f98da43c4aeadb408ec715721]: Commencement: Sch. para. 2 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-df4851c8093568a94ed544ef06029436]: Commencement: Sch. para. 3 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
 [^f00016]: Footnote: Regulation 27 was amended by [S.R. 1978 No. 147](https://www.legislation.gov.uk/nisr/1978/147) regulation 3(*f*) and [S.R. 1988 No. 167](https://www.legislation.gov.uk/nisr/1988/167) regulation 5
+
+[^c-3f15104a42f19b9226086da75d929886]: Commencement: Sch. para. 4 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-70ffbc93ecc31090b3840b08ae35ad45]: Commencement: Sch. para. 5 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
 
 [^f00017]: Footnote: Section 590C was inserted by the Finance Act [1989 (c. 26)](https://www.legislation.gov.uk/ukpga/1989/26) Schedule 6 paragraph 4
 
 [^f00018]: Footnote: S.I. [1976/147 (N.I. 28)](https://www.legislation.gov.uk/nisi/1976/147). Articles 14 to 32 were substituted by Article 3 and Schedule 1 to the Industrial Relations (Northern Ireland) Order 1993 S.I. [1993/2668 (N.I. 11)](https://www.legislation.gov.uk/nisi/1993/2668)
 
+[^c-6bb99c0523815af28182f29ebc527d1a]: Commencement: Sch. para. 6 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-64446a0238b33a6658f377e45542ee3b]: Commencement: Sch. para. 7 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-46a062515471998a294f8fa5db7f1abc]: Commencement: Sch. para. 8 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-477eab9d1d14d75667ee05af5953c87f]: Commencement: Sch. para. 9 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-83b4e1d14e85fbac0be1baec1b83d0fb]: Commencement: Sch. para. 10 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-c029245270602030ba6a52f4a77305a5]: Commencement: Sch. para. 11 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
 [^f00019]: Footnote: Regulation 48A was inserted by [S.R. 1978 No. 147](https://www.legislation.gov.uk/nisr/1978/147) and amended by [S.R. 1978 No. 351](https://www.legislation.gov.uk/nisr/1978/351) and [S.R. 1981 No. 151](https://www.legislation.gov.uk/nisr/1981/151)
 
+[^c-5c169bf2cdccebece06d98b0d0624728]: Commencement: Sch. para. 12 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
 [^f00020]: Footnote: Regulation 49(3) was amended by [S.R. 1988 No. 363](https://www.legislation.gov.uk/nisr/1988/363) Regulation 7
+
+[^c-04e3d7024723ff7fb92a71ab405dcfa1]: Commencement: Sch. para. 13 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)
+
+[^c-3239bf07812499698548ea54763d0b14]: Commencement: Sch. para. 14 in operation at 31.7.1996 with effect from 1.4.1989 , see [reg. 1(2)](https://www.legislation.gov.uk/nisr/1996/260/regulation/1/2)

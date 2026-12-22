@@ -12,17 +12,17 @@ summary: ''
 
 # The Insolvency Rules 1986, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
-## SCHEDULE 4 — FORMS[^c-83f239ab7ba1d9e45cc0f9b7e86d3080][^M_X_7e44b47c-ede5-4005-a384-09c755d9f187][^M_F_a1910048-bad4-4eae-f1b4-1d6e4b9950d2][^M_F_f7844006-4172-4dfb-b322-a92ace2398b0][^M_F_ffb53abe-2af7-4e42-8d6c-d636634b6520][^M_F_8aae19d9-8cdd-493a-ae6a-d344d04a9f51][^c-75727f700e34408afb0bfbcec0330194][^c-e1ba416065f2adb87831c4a4771a538c][^c-3926b534e9e3fa6420f3ee892526ec21][^c-da8f8925b07122bb3094e99bfbe43212][^c-2225bdb2465dddb1c1d5dd7f9547eddf][^c-c272b955597ef89ede457a2ca111fca5][^c-f7db3a8ea82622a0a7532391f58a23a6][^M_F_2478f57c-42cd-4692-bd7c-9ed6412ee361][^c-591de24f892abe8dbeeccd1deb8f92ac][^c-e7ba4c6b5ebf75529689ac8e3ee1475a][^c-80c0fd58c4e8e5603e2dfd39eda74493][^c-4d58bf1cfe6527ffe8be8af8c02b421b][^c-8eb174c48d308dddcce8db9475645857][^c-4593714c4de55ecea6cb6cbef4af63aa][^c-7d49ad17cf39e44e29ad490f5c559201][^c-9ad271a50f359f8a9eb08ba1bddcf6fa][^c-7c5ed39c93697d8e08541598e3de42d5][^c-b590f1bae5ca1ad6ae150bb38f7ea5d0][^c-27f70decba13a9712880da08b04c5103][^c-e2bb4f7888dae8c05ed0f1032e4b1540][^c-147709f6c062be8ebe9f76f41588e843][^c-157eb8bde4dbfbe8c5d9d2c742cb35d2][^c-baa99fa438a983c84323f765638b17de]
+## SCHEDULE 4 — FORMS[^c-83f239ab7ba1d9e45cc0f9b7e86d3080][^M_X_7e44b47c-ede5-4005-a384-09c755d9f187][^M_F_a1910048-bad4-4eae-f1b4-1d6e4b9950d2][^M_F_f7844006-4172-4dfb-b322-a92ace2398b0][^M_F_ffb53abe-2af7-4e42-8d6c-d636634b6520][^M_F_8aae19d9-8cdd-493a-ae6a-d344d04a9f51][^c-75727f700e34408afb0bfbcec0330194][^c-e1ba416065f2adb87831c4a4771a538c][^c-3926b534e9e3fa6420f3ee892526ec21][^c-da8f8925b07122bb3094e99bfbe43212][^c-2225bdb2465dddb1c1d5dd7f9547eddf][^c-c272b955597ef89ede457a2ca111fca5][^c-f7db3a8ea82622a0a7532391f58a23a6][^M_F_2478f57c-42cd-4692-bd7c-9ed6412ee361][^c-591de24f892abe8dbeeccd1deb8f92ac][^c-e7ba4c6b5ebf75529689ac8e3ee1475a][^c-80c0fd58c4e8e5603e2dfd39eda74493][^c-4d58bf1cfe6527ffe8be8af8c02b421b][^c-8eb174c48d308dddcce8db9475645857][^c-4593714c4de55ecea6cb6cbef4af63aa][^c-7d49ad17cf39e44e29ad490f5c559201][^c-9ad271a50f359f8a9eb08ba1bddcf6fa][^c-7c5ed39c93697d8e08541598e3de42d5][^c-b590f1bae5ca1ad6ae150bb38f7ea5d0][^c-27f70decba13a9712880da08b04c5103][^c-e2bb4f7888dae8c05ed0f1032e4b1540][^c-147709f6c062be8ebe9f76f41588e843][^c-157eb8bde4dbfbe8c5d9d2c742cb35d2][^c-baa99fa438a983c84323f765638b17de][^M_F_0fd189c7-ad53-4561-d672-87f5e4fb00e1]
 
 *Extent: E+W*
 
 Rule 12.7
 
-[^c-94fde4694c1d6b195fa93cfdf54d1851][^c-f51a45547a16633aec7ad14a61444623][^c-68c50e0a26e7161431a972829cfca53b][^c-b18ea2870f85fe0cd029d24db6e362b1]Index
+[^c-94fde4694c1d6b195fa93cfdf54d1851][^c-f51a45547a16633aec7ad14a61444623][^c-68c50e0a26e7161431a972829cfca53b][^c-b18ea2870f85fe0cd029d24db6e362b1][^M_C_5102c2de-27c7-4bb1-d737-69a411be11a4]Index
 
 <table>
 <thead>
@@ -2122,6 +2122,8 @@ Rule 9.1
 
 [^c-baa99fa438a983c84323f765638b17de]: Textual amendment: Sch. 4 Form 6.57 substituted (1.10.2007) by [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 2 Pt. 2](https://www.legislation.gov.uk/uksi/2007/1898/schedule/2/part/2)
 
+[^M_F_0fd189c7-ad53-4561-d672-87f5e4fb00e1]: Textual amendment: Sch. 4 Form 4.74 inserted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rule 1(1)](https://www.legislation.gov.uk/uksi/1987/1919/rule/1/1), [Sch.](https://www.legislation.gov.uk/uksi/1987/1919/schedule)
+
 [^c-94fde4694c1d6b195fa93cfdf54d1851]: Textual amendment: Sch. 4 Index: amended (1.10.2007) by [The Mental Capacity Act 2005 (Transitional and Consequential Provisions) Order 2007 (S.I. 2007/1898)](https://www.legislation.gov.uk/uksi/2007/1898), [art. 1](https://www.legislation.gov.uk/uksi/2007/1898/article/1), [Sch. 1 para. 12(6)(7)](https://www.legislation.gov.uk/uksi/2007/1898/schedule/1/paragraph/12/7/a)
 
 [^c-f51a45547a16633aec7ad14a61444623]: Textual amendment: Sch. 4 Form Index amended (1.4.2004) by [The Insolvency (Amendment) Rules 2003 (S.I. 2003/1730)](https://www.legislation.gov.uk/uksi/2003/1730), [rules 1(3)](https://www.legislation.gov.uk/uksi/2003/1730/article/1/3), [14(1)](https://www.legislation.gov.uk/uksi/2003/1730/rule/14/1)
@@ -2129,6 +2131,8 @@ Rule 9.1
 [^c-68c50e0a26e7161431a972829cfca53b]: Textual amendment: Sch. 4 Index: amended (1.4.2005) by virtue of [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [49(1)](https://www.legislation.gov.uk/uksi/2005/527/rule/49/1/a)
 
 [^c-b18ea2870f85fe0cd029d24db6e362b1]: Textual amendment: Sch. 4 Index: words inserted (6.8.2007) by [The Insolvency (Amendment) Rules 2007 (S.I. 2007/1974)](https://www.legislation.gov.uk/uksi/2007/1974), [rules 1](https://www.legislation.gov.uk/uksi/2007/1974/rule/1), [3(3)](https://www.legislation.gov.uk/uksi/2007/1974/rule/3/3) (with [rule 2](https://www.legislation.gov.uk/uksi/2007/1974/rule/2))
+
+[^M_C_5102c2de-27c7-4bb1-d737-69a411be11a4]: Modification: Sch. 4 index: words inserted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [6(b)](https://www.legislation.gov.uk/uksi/2008/737/rule/6/b)
 
 [^c-43f2db5f76347bf6ff4d97a66871a329]: Textual amendment: Sch. 4 Index: words substituted (1.1.2003) by [The Insolvency (Amendment) (No. 2) Rules 2002 (S.I. 2002/2712)](https://www.legislation.gov.uk/uksi/2002/2712), [rule 1(1)](https://www.legislation.gov.uk/uksi/2002/2712/rule/1/1), [Sch. Pt. 5](https://www.legislation.gov.uk/uksi/2002/2712/schedule/part/5)
 

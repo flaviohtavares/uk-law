@@ -3,7 +3,7 @@ title: Renters’ Rights Act 2025, section 71
 act: Renters’ Rights Act 2025
 section: '71'
 status: not-yet-in-force
-text_date: '2026-06-22'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/71
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

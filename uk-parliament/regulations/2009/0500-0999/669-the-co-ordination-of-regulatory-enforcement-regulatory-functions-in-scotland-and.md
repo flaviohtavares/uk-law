@@ -3,16 +3,16 @@ title: The Co-ordination of Regulatory Enforcement (Regulatory Functions in Scot
 id: uksi/2009/669
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2009-03-05'
-text_date: null
-extent: null
+text_date: '2009-03-05'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2009/669
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2009/669/pdfs/uksiem_20090669_en.pdf
 - http://www.legislation.gov.uk/uksi/2009/669/pdfs/uksi_20090669_en.pdf
-- http://www.legislation.gov.uk/uksi/2009/669/made/data.pdf
-pending_changes: 47
+- http://www.legislation.gov.uk/uksi/2009/669/data.pdf
+pending_changes: 62
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Co-ordination of Regulatory Enforcement (Regulatory Functions in Scotland and Northern Ireland) Order 2009
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (62).** Text as at 2009-03-05. See https://www.legislation.gov.uk/changes/affected/uksi/2009/669
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2009 No. 669
 
@@ -42,13 +48,13 @@ Coming into force
 
 The Secretary of State makes the following Order in exercise of the powers conferred by section 24(1) of the Regulatory Enforcement and Sanctions Act 2008[^f00001].
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-ae3db411a75882af9a694c37461b2565]
 
 This Order may be cited as the Co-ordination of Regulatory Enforcement (Regulatory Functions in Scotland and Northern Ireland) Order 2009 and comes into force on 6th April 2009.
 
-**2.** In this Order “the Act” means the Regulatory Enforcement and Sanctions Act 2008.
+**2.**[^c-43867f7fdf95619399b0739f288d04e5] In this Order “the Act” means the Regulatory Enforcement and Sanctions Act 2008.
 
-## 3. Regulatory functions
+## 3. Regulatory functions[^c-3fe8db557833bc36ef05e517c8163ce1]
 
 (1) The following are specified in relation to a local authority in Scotland—
 
@@ -69,7 +75,7 @@ This Order may be cited as the Co-ordination of Regulatory Enforcement (Regulato
 
 (4) Paragraph (1) shall not apply if or to the extent that a specified function relates to matters which are not reserved matters.
 
-**4.** (1) The following are specified in relation to a local authority in Northern Ireland—
+**4.**[^c-efa303c59e035442276bb3fdf8ac21e2] (1) The following are specified in relation to a local authority in Northern Ireland—
 
 - (a) any regulatory function exercised by that authority under a relevant enactment of imposing requirements, restrictions or conditions, or setting standards or giving guidance, in relation to any activity, and
 - (b) any regulatory function exercised by that authority which relates to the securing of compliance with, or the enforcement of, requirements, restrictions, conditions, standards or guidance which under or by virtue of a relevant enactment relate to any activity.
@@ -97,7 +103,7 @@ Department for Business, Enterprise and Regulatory Reform
 
 Article 3
 
-### PART 1
+### PART 1[^c-c9283c24190cc2d3b67ae43a928e4083]
 
 - Offices, Shops and Railway Premises Act 1963[^f00003]
 - Firearms Act 1968[^f00004]
@@ -113,7 +119,7 @@ Article 3
 - Trade Marks Act 1994[^f00014]
 - Olympic Symbol etc (Protection) Act 1995[^f00015]
 
-### PART 2
+### PART 2[^c-67a74f191bb621c2bde55c5f68f85404]
 
 - Explosives Act 1875[^f00016]
 - Trade Descriptions Act 1968[^f00017]
@@ -145,13 +151,13 @@ Article 3
 - Consumer Protection from Unfair Trading Regulations 2008[^f00043]
 - any enactment to which section 4(3) of the Act applies with respect to a matter specified in paragraph (d) of that subsection
 
-### PART 3
+### PART 3[^c-b934e78d6f46170974d8ae268026403f]
 
 - Cinemas Act 1985 (sections 1 to 3 and 5 to 16)[^f00044]
 - Road Traffic Act 1988 (the whole Act except sections 39 to 40 and 157 to 159)[^f00045]
 - Gambling Act 2005[^f00046]
 
-### PART 4
+### PART 4[^c-53a6c3cd21c2386d1774d6fa99bbb1e1]
 
 - Weights and Measures Act 1985[^f00047]
 - Calibration of Tanks and Vessels (EEC Requirements) Regulations 1975[^f00048]
@@ -203,16 +209,16 @@ Article 3
 - Cosmetic Products (Safety) Regulations 2008[^f00094]
 - any enactment to which section 4(3) of the Act applies with respect to a matter specified in paragraph (h) of that subsection.
 
-### PART 5
+### PART 5[^c-69606ca5dd544da5e2c80f77a4dfb32b]
 
 - Companies Act 1985[^f00095], Part XI
 - Business Names Act 1985[^f00096]
 
-### PART 6
+### PART 6[^c-982d26868957159cf00aec47d8a090bf]
 
 - Energy Act 1976 [^f00097]
 
-### PART 7
+### PART 7[^c-b5eacadba5715b56ba528a3322fd36e9]
 
 - Disability Discrimination Act 1995 [^f00098]
 
@@ -220,11 +226,11 @@ Article 3
 
 Article 4
 
-### PART 1
+### PART 1[^c-bde65ccf3551b3c9b666d024b5ba4ee0]
 
 - Consumer Protection Act 1987(Parts II and III) [^f00099]
 
-### PART 2
+### PART 2[^c-a2ff8d87f4a0da305959f54a515d9c88]
 
 - Construction Products Regulations 1991[^f00100]
 - Simple Pressure Vessels (Safety) Regulations 1991[^f00101]
@@ -256,7 +262,17 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00001]: Footnote: [2008 c.13](https://www.legislation.gov.uk/ukpga/2008/13).
 
+[^c-ae3db411a75882af9a694c37461b2565]: Commencement: Art. 1 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
+[^c-43867f7fdf95619399b0739f288d04e5]: Commencement: Art. 2 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
+[^c-3fe8db557833bc36ef05e517c8163ce1]: Commencement: Art. 3 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
+[^c-efa303c59e035442276bb3fdf8ac21e2]: Commencement: Art. 4 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
 [^f00002]: Footnote: [1972 c.68](https://www.legislation.gov.uk/ukpga/1972/68).
+
+[^c-c9283c24190cc2d3b67ae43a928e4083]: Commencement: Sch. 1 Pt. 1 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
 
 [^f00003]: Footnote: [1963 c.41](https://www.legislation.gov.uk/ukpga/1963/41).
 
@@ -283,6 +299,8 @@ A full regulatory impact assessment of the effect that this instrument will have
 [^f00014]: Footnote: [1994 c.26](https://www.legislation.gov.uk/ukpga/1994/26).
 
 [^f00015]: Footnote: [1995 c.32](https://www.legislation.gov.uk/ukpga/1995/32).
+
+[^c-67a74f191bb621c2bde55c5f68f85404]: Commencement: Sch. 1 Pt. 2 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
 
 [^f00016]: Footnote: [1875 c.17](https://www.legislation.gov.uk/ukpga/1875/17).
 
@@ -340,11 +358,15 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00043]: Footnote: [S.I. 2008/1277](https://www.legislation.gov.uk/uksi/2008/1277).
 
+[^c-b934e78d6f46170974d8ae268026403f]: Commencement: Sch. 1 Pt. 3 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
 [^f00044]: Footnote: [1985 c.13](https://www.legislation.gov.uk/ukpga/1985/13); whole Act ceased to have effect in respect of England and Wales by the Licensing Act 2003, Schedule 6 paragraph 95.
 
 [^f00045]: Footnote: [1988 c.52](https://www.legislation.gov.uk/ukpga/1988/52).
 
 [^f00046]: Footnote: [2005 c.19](https://www.legislation.gov.uk/ukpga/2005/19).
+
+[^c-53a6c3cd21c2386d1774d6fa99bbb1e1]: Commencement: Sch. 1 Pt. 4 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
 
 [^f00047]: Footnote: [1985 c.72](https://www.legislation.gov.uk/ukpga/1985/72); section 85 which relates to enforcement, amended by [S.I. 2006/659](https://www.legislation.gov.uk/uksi/2006/659).
 
@@ -442,15 +464,25 @@ A full regulatory impact assessment of the effect that this instrument will have
 
 [^f00094]: Footnote: [S.I. 2008/1284](https://www.legislation.gov.uk/uksi/2008/1284), amended by [S.I. 2008/2173](https://www.legislation.gov.uk/uksi/2008/2173), [S.I. 2008/2566](https://www.legislation.gov.uk/uksi/2008/2566).
 
+[^c-69606ca5dd544da5e2c80f77a4dfb32b]: Commencement: Sch. 1 Pt. 5 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
 [^f00095]: Footnote: [1985 c.6](https://www.legislation.gov.uk/ukpga/1985/6); Part XI has been amended by the Companies Act 1989 and the Companies Act 2006.
 
 [^f00096]: Footnote: [1985 c.7](https://www.legislation.gov.uk/ukpga/1985/7).
 
+[^c-982d26868957159cf00aec47d8a090bf]: Commencement: Sch. 1 Pt. 6 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
 [^f00097]: Footnote: [1976 c.76](https://www.legislation.gov.uk/ukpga/1976/76).
+
+[^c-b5eacadba5715b56ba528a3322fd36e9]: Commencement: Sch. 1 Pt. 7 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
 
 [^f00098]: Footnote: [1995 c.50](https://www.legislation.gov.uk/ukpga/1995/50).
 
+[^c-bde65ccf3551b3c9b666d024b5ba4ee0]: Commencement: Sch. 2 Pt. 1 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
+
 [^f00099]: Footnote: [1987 c.43](https://www.legislation.gov.uk/ukpga/1987/43).
+
+[^c-a2ff8d87f4a0da305959f54a515d9c88]: Commencement: Sch. 2 Pt. 2 in force at 6.4.2009, see [art. 1](https://www.legislation.gov.uk/uksi/2009/669/article/1)
 
 [^f00100]: Footnote: [S.I. 1991/1630](https://www.legislation.gov.uk/uksi/1991/1630), amended by [S.I. 1994/3051](https://www.legislation.gov.uk/uksi/1994/3051).
 

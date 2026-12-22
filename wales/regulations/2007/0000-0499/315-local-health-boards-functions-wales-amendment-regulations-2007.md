@@ -3,15 +3,15 @@ title: Local Health Boards (Functions) (Wales) (Amendment) Regulations 2007
 id: wsi/2007/315
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-06'
-text_date: null
-extent: null
+text_date: '2007-02-06'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/315
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/315/pdfs/wsi_20070315_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/315/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/wsi/2007/315/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # Local Health Boards (Functions) (Wales) (Amendment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-02-06. See https://www.legislation.gov.uk/changes/affected/wsi/2007/315
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 2007 No. 315 (W.29)
 
@@ -37,7 +43,7 @@ Coming into force
 
 The National Assembly for Wales, in exercise of the powers conferred by sections 16BB and 126 (4) of the National Health Service Act 1977 [^f00001] hereby makes the following Regulations.
 
-## 1. Citation, commencement extent and interpretation
+## 1. Citation, commencement extent and interpretation[^c-16b9da15024c8a7fd1b9ec350d1f7cd7]
 
 (1) The name of these Regulations is the “Local Health Boards (Functions) (Wales) (Amendment) Regulations 2007”.
 
@@ -47,7 +53,7 @@ The National Assembly for Wales, in exercise of the powers conferred by sections
 
 (4) In these Regulations “the Principal Regulations” means the Local Health Boards (Functions) (Wales) Regulations 2003[^f00002].
 
-## 2. Amendment of the Principal Regulations
+## 2. Amendment of the Principal Regulations[^c-03b26957405350e6fd4c70e52202e59b]
 
 (1) In regulation 2(1) of the Principal Regulations insert the following definitions in the appropriate alphabetical order—
 
@@ -126,7 +132,11 @@ The children concerned are children looked after by local authorities, local aut
 
 [^f00001]: Footnote: [1977 c. 49](https://www.legislation.gov.uk/ukpga/1977/49) Section 16BB is inserted by section 6(1) of the National Health Service Reform and Health Care Professions Act 2002.
 
+[^c-16b9da15024c8a7fd1b9ec350d1f7cd7]: Commencement: Reg. 1 in force at 1.7.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/315/regulation/1/2)
+
 [^f00002]: Footnote: S.I. [2003/150 (W. 20)](https://www.legislation.gov.uk/wsi/2003/150) as amended by S.I. [2003/816 (W. 101](https://www.legislation.gov.uk/wsi/2003/816)
+
+[^c-03b26957405350e6fd4c70e52202e59b]: Commencement: Reg. 2 in force at 1.7.2007, see [reg. 1(2)](https://www.legislation.gov.uk/wsi/2007/315/regulation/1/2)
 
 [^f00003]: Footnote: section 38(7) of the Act is re-enacted as section 71(10) of the National Health Service (Wales) Act 2006.
 

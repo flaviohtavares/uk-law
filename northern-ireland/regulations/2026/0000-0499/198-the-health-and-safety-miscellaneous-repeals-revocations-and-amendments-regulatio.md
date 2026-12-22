@@ -3,16 +3,16 @@ title: The Health and Safety (Miscellaneous Repeals, Revocations and Amendments)
 id: nisr/2026/198
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2026-11-18'
-text_date: '2026-11-18'
+text_date: '2026-12-21'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/198
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/198/pdfs/nisrem_20260198_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/198/pdfs/nisr_20260198_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/198/data.pdf
-pending_changes: 8
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Health and Safety (Miscellaneous Repeals, Revocations and Amendments) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (8).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/nisr/2026/198
+> Text as at 2026-12-21.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 198
 
@@ -169,30 +167,30 @@ An impact assessment has not been prepared for these Regulations, as they have n
 
 [^f00007]: Footnote: Article 46(3) was amended by [S.I. 1998/2795 (N.I. 18)](https://www.legislation.gov.uk/nisi/1998/2795), Article 6(1) and Schedule 1, paragraphs 8 and 18 and the Health Protection Agency Act [2004 (c.17)](https://www.legislation.gov.uk/ukpga/2004/17), section 11 and Schedule 3 paragraph 10
 
-[^c-80622917137ace2fb8ca5233945b7606]: Commencement: Reg. 1 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-80622917137ace2fb8ca5233945b7606]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
-[^c-a8f532fa7c0a0466de2ac0e7f609c2fb]: Commencement: Reg. 2 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-a8f532fa7c0a0466de2ac0e7f609c2fb]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/198/regulation/2) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
-[^c-b9bd888d221e45e0ca9eedc697d0699a]: Commencement: Reg. 3 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-b9bd888d221e45e0ca9eedc697d0699a]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/2026/198/regulation/3) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
 [^f00008]: Footnote: [S.R. 1997 No. 455](https://www.legislation.gov.uk/nisr/1997/455)
 
-[^c-c8f957c896e6f74947149aa52c358de7]: Commencement: Reg. 4 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-c8f957c896e6f74947149aa52c358de7]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/2026/198/regulation/4) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
 [^f00009]: Footnote: [S.R. 2013 No. 206](https://www.legislation.gov.uk/nisr/2013/206)
 
-[^c-4164e16672d970694e7b1ce7b2c4b23b]: Commencement: Reg. 5 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-4164e16672d970694e7b1ce7b2c4b23b]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/2026/198/regulation/5) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
 [^f00010]: Footnote: [S.R. 2015 No. 325](https://www.legislation.gov.uk/nisr/2015/325)
 
 [^f00011]: Footnote: [S.R. 2015 No. 344](https://www.legislation.gov.uk/nisr/2015/344)
 
-[^c-fad0b7d4f7626affee3d485a912b55c4]: Commencement: Reg. 6 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-fad0b7d4f7626affee3d485a912b55c4]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/2026/198/regulation/6) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
 [^f00012]: Footnote: [S.R. 2016 No. 406](https://www.legislation.gov.uk/nisr/2016/406)
 
-[^c-413563f212f4a342bf43fdd290e56f4b]: Commencement: Reg. 7 in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-413563f212f4a342bf43fdd290e56f4b]: Commencement: [Reg. 7](https://www.legislation.gov.uk/nisr/2026/198/regulation/7) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
 
 [^f00013]: Footnote: [S.R. 2019 No. 185](https://www.legislation.gov.uk/nisr/2019/185)
 
-[^c-57f58ea557db42e35d53cc4bfca8f0fe]: Commencement: Sch. in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)
+[^c-57f58ea557db42e35d53cc4bfca8f0fe]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2026/198/schedule) in operation at 21.12.2026, see [reg. 1](https://www.legislation.gov.uk/nisr/2026/198/regulation/1)

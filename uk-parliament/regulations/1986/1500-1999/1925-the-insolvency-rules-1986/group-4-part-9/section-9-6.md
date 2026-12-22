@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 9.6
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -29,7 +29,10 @@ summary: ''
 
 the costs of the application for the order may be ordered by the court to be paid by the respondent.
 
-(3) Subject to paragraphs (1) and (2) above, the applicant's costs shall, unless the court otherwise orders, be paid out of the insolvent estate.
+(3) Subject to paragraphs (1) and (2) above, the applicant's costs shall, unless the court otherwise orders, be paid—[^M_F_36b61b3e-5600-465a-f5e5-333d6df3e905]
+
+- (a) in relation to a company insolvency, as an expense of the liquidation,
+- (b) in relation to an individual insolvency, out of the bankrupt’s estate or (as the case may be) the debtor’s property.
 
 (4) A person summoned to attend for examination under this Chapter shall be tendered a reasonable sum in respect of travelling expenses incurred in connection with his attendance. Other costs falling on him are at the court's discretion.
 
@@ -37,8 +40,10 @@ the costs of the application for the order may be ordered by the court to be pai
 
 ## Annotations
 
-[^c-30fca5a86c7951bb3465f0443de470f5]: Commencement: [Rule 9.6](https://www.legislation.gov.uk/uksi/1986/1925/rule/9.6) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-30fca5a86c7951bb3465f0443de470f5]: Commencement: Rule 9.6 in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
-[^c-5ef30a76d4e862298c1fb04f9245e37e]: Modification: [Rules 9.1-9.6](https://www.legislation.gov.uk/uksi/1986/1925/article/9.1) applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
+[^c-5ef30a76d4e862298c1fb04f9245e37e]: Modification: Rules 9.1-9.6 applied (with modifications) (25.2.2009) by [The Bank Administration (England and Wales) Rules 2009 (S.I. 2009/357)](https://www.legislation.gov.uk/uksi/2009/357), [rules 2](https://www.legislation.gov.uk/uksi/2009/357/article/2), [58](https://www.legislation.gov.uk/uksi/2009/357/rule/58), [59](https://www.legislation.gov.uk/uksi/2009/357/rule/59), [60](https://www.legislation.gov.uk/uksi/2009/357/rule/60), [61](https://www.legislation.gov.uk/uksi/2009/357/rule/61) Table
 
-[^c-5e6efc54e4af3e50dcfb0ee114e02869]: Modification: [Rule 9.6](https://www.legislation.gov.uk/uksi/1986/1925/article/9.6) applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [246](https://www.legislation.gov.uk/uksi/2009/356/rule/246) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+[^c-5e6efc54e4af3e50dcfb0ee114e02869]: Modification: Rule 9.6 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [246](https://www.legislation.gov.uk/uksi/2009/356/rule/246) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
+
+[^M_F_36b61b3e-5600-465a-f5e5-333d6df3e905]: Textual amendment: Words in rule 9.6(3) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(13)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/13)

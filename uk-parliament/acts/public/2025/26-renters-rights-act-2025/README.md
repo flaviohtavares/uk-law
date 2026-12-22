@@ -3,16 +3,16 @@ title: Renters’ Rights Act 2025
 id: ukpga/2025/26
 type: UnitedKingdomPublicGeneralAct
 category: primary
-status: revised
+status: revised-with-pending-changes
 made_date: '2025-10-27'
-text_date: '2026-06-22'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpgaen_20250026_en.pdf
 - http://www.legislation.gov.uk/ukpga/2025/26/pdfs/ukpga_20250026_en.pdf
 - http://www.legislation.gov.uk/ukpga/2025/26/data.pdf
-pending_changes: 0
+pending_changes: 36
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Renters’ Rights Act 2025
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
@@ -316,8 +316,6 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 *Extent: E+W*
 
-**Not yet in force.**
-
 - [Section 84 — Allocation of unique identifiers](part-2/section-84.md)
 - [Section 85 — Other duties](part-2/section-85.md)
 
@@ -332,8 +330,6 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 ##### Removal of entries
 
 *Extent: E+W*
-
-**Not yet in force.**
 
 - [Section 89 — Removal of entries from database](part-2/section-89.md)
 

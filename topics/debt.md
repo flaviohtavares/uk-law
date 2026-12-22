@@ -111,7 +111,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2007**
 
 - [The Bankruptcy and Diligence etc. (Scotland) Act 2007 (Commencement No. 1) Order 2007](../scotland/regulations/2007/0000-0499/82-the-bankruptcy-and-diligence-etc-scotland-act-2007-commencement-no-1-order-2007.md) *(as originally made)*
-- [The Debt Arrangement Scheme (Scotland) Amendment (No. 2) Regulations 2007](../scotland/regulations/2007/0000-0499/187-the-debt-arrangement-scheme-scotland-amendment-no-2-regulations-2007.md) *(as originally made)*
+- [The Debt Arrangement Scheme (Scotland) Amendment (No. 2) Regulations 2007](../scotland/regulations/2007/0000-0499/187-the-debt-arrangement-scheme-scotland-amendment-no-2-regulations-2007.md) *(changes pending)*
 - [The Debt Arrangement Scheme (Scotland) Amendment Regulations 2007](../scotland/regulations/2007/0000-0499/262-the-debt-arrangement-scheme-scotland-amendment-regulations-2007.md) *(as originally made)*
 
 **2004**

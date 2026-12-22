@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.120-CVL
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -30,7 +30,7 @@ If the application is not dismissed under this paragraph, the court shall fix a 
 
 (4) The applicant shall, at least 14 days before the hearing, send to the liquidator a notice stating the venue and accompanied by a copy of the application, and of any evidence which he intends to adduce in support of it.
 
-(5) Subject to any contrary order of the court, the costs of the application are not payable out of the assets.
+(5) Subject to any contrary order of the court, the costs of the application are not payable as an expense of the liquidation[^M_F_4eaf7647-be20-4942-983a-a8e1ba8f332a].
 
 (6) Where the court removes the liquidator—
 
@@ -40,8 +40,10 @@ If the application is not dismissed under this paragraph, the court shall fix a 
 
 ## Annotations
 
-[^c-a887a2cbd0e0f2101dfa8e7876d7ab13]: Commencement: [Rule 4.120CVL](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.120CVL) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-a887a2cbd0e0f2101dfa8e7876d7ab13]: Commencement: Rule 4.120CVL in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
 
 [^m00073]: Marginal citation: \[FORM 4.39\]
+
+[^M_F_4eaf7647-be20-4942-983a-a8e1ba8f332a]: Textual amendment: Words in rule 4.120(5) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)
 
 [^m00074]: Marginal citation: \[FORM 4.40\]

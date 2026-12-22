@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 7.34
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -20,7 +20,12 @@ summary: ''
 
 *Extent: E+W*
 
-(1) Subject as follows, where the costs, charges or expenses of any person are payable out of the insolvent estate, the amount of those costs, charges or expenses shall be decided by detailed assessment unless agreed between the responsible insolvency practitioner and the person entitled to payment, and in the absence of such agreement the responsible insolvency practitioner may serve notice in writing requiring that person to commence detailed assessment proceedings in accordance with CPR Part 47 (procedure for detailed assessment of costs and default provisions) the court to which the insolvency proceedings are allocated or, where in relation to a company there is no such court, that in relation to any court having jurisdiction to wind up the company.
+(1) Subject as follows, where the costs, charges or expenses of any person are payable—[^M_F_2f27a34f-3fbf-4cca-9c2c-7b5e6e96a42e]
+
+- (a) in relation to a company insolvency, as an expense of the liquidation, or
+- (b) in relation to an individual insolvency, out of the bankrupt’s estate or (as the case may be) the debtor’s property,
+
+the amount of those costs, charges or expenses shall be decided by detailed assessment unless agreed between the responsible insolvency practitioner and the person entitled to payment, and in the absence of such agreement the responsible insolvency practitioner may serve notice in writing requiring that person to commence detailed assessment proceedings in accordance with CPR Part 47 (procedure for detailed assessment of costs and default provisions) the court to which the insolvency proceedings are allocated or, where in relation to a company there is no such court, that in relation to any court having jurisdiction to wind up the company.
 
 (2) If a liquidation or creditors' committee established in insolvency proceedings (except administrative receivership) resolves that the amount of any such costs, charges or expenses should be decided by detailed assessment, the insolvency practitioner shall require detailed assessment in accordance with (PR Part 47).
 
@@ -39,3 +44,5 @@ summary: ''
 [^c-604cd8ce59d78ee7f90202c1dcf12d3c]: Modification: Rule 7.34 applied (with modifications) (25.2.2009) by [The Bank Insolvency (England and Wales) Rules 2009 (S.I. 2009/356)](https://www.legislation.gov.uk/uksi/2009/356), [rules 1](https://www.legislation.gov.uk/uksi/2009/356/article/1), [212](https://www.legislation.gov.uk/uksi/2009/356/rule/212) (with [rule 3](https://www.legislation.gov.uk/uksi/2009/356/article/3))
 
 [^c-c5eaab65272188f4ce7782597f0c6150]: Textual amendment: Pt. 7 Ch. 6 substituted (26.4.1999) by [The Insolvency (Amendment) (No. 2) Rules 1999 (S.I. 1999/1022)](https://www.legislation.gov.uk/uksi/1999/1022), [rule 1](https://www.legislation.gov.uk/uksi/1999/1022/rule/1), [Sch. para. 3](https://www.legislation.gov.uk/uksi/1999/1022/schedule/paragraph/3)
+
+[^M_F_2f27a34f-3fbf-4cca-9c2c-7b5e6e96a42e]: Textual amendment: Words in rule 7.34(1) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(12)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/12)

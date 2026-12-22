@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.148A
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -39,12 +39,14 @@ and the company in general meeting shall determine whether the remuneration is t
 
 (7) The liquidator shall give at least 14 days' notice of an application under paragraph (6) to the company’s contributories, or such one or more of them as the court may direct, and the contributories may nominate any one or more of their number to appear or be represented.
 
-(8) The court may, if it appears to be a proper case, order the costs of the liquidator’s application, including the costs of any contributory appearing or being represented on it, to be paid out of the assets.
+(8) The court may, if it appears to be a proper case, order the costs of the liquidator’s application, including the costs of any contributory appearing or being represented on it, to be paid as an expense of the liquidation[^M_F_e2826517-5966-41f6-ff66-9b0a104a7eb3].
 
 ## Annotations
 
-[^c-4f52851839523cf7f0baaf90f193805f]: Textual amendment: [Rule 4.148A](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.148A) inserted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/article/1), [Sch. para. 69](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/69)
+[^c-4f52851839523cf7f0baaf90f193805f]: Textual amendment: Rule 4.148A inserted (11.1.1988 with application in accordance with rule 3(1)(2)) by [The Insolvency (Amendment) Rules 1987 (S.I. 1987/1919)](https://www.legislation.gov.uk/uksi/1987/1919), [rule 1](https://www.legislation.gov.uk/uksi/1987/1919/article/1), [Sch. para. 69](https://www.legislation.gov.uk/uksi/1987/1919/schedule/paragraph/69)
 
 [^c-cb2932bfc8606919cb385511f1994e07]: Textual amendment: Rule 4.148A(4) substituted (1.4.2004) by [The Insolvency (Amendment) Rules 2004 (S.I. 2004/584)](https://www.legislation.gov.uk/uksi/2004/584), [rules 1(2)](https://www.legislation.gov.uk/uksi/2004/584/article/1/2), [18](https://www.legislation.gov.uk/uksi/2004/584/article/18) (with [rule 3](https://www.legislation.gov.uk/uksi/2004/584/article/3))
 
 [^c-a2a7775699a98fb6dc28cfadf0f3eed6]: Textual amendment: Words in rule 4.148A inserted (1.4.2005) by [The Insolvency (Amendment) Rules 2005 (S.I. 2005/527)](https://www.legislation.gov.uk/uksi/2005/527), [rules 1(2)](https://www.legislation.gov.uk/uksi/2005/527/article/1/2), [30](https://www.legislation.gov.uk/uksi/2005/527/rule/30) (with [rule 3(2)](https://www.legislation.gov.uk/uksi/2005/527/article/3/2))
+
+[^M_F_e2826517-5966-41f6-ff66-9b0a104a7eb3]: Textual amendment: Words in rule 4.148A(8) substituted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/1)

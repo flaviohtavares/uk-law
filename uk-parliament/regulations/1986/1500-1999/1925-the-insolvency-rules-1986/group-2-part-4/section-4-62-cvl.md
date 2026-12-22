@@ -12,7 +12,7 @@ summary: ''
 
 # The Insolvency Rules 1986, section 4.62-CVL
 
-> **Warning: changes not yet applied to this text (1191).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
+> **Warning: changes not yet applied to this text (1152).** Text as at 2009-02-25. See https://www.legislation.gov.uk/changes/affected/uksi/1986/1925
 >
 > Extent: England, Wales.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W*
 
-(1) Payment may be made out of the company's assets, either before or after the commencement of the winding up, of any reasonable and necessary expenses incurred in connection with the summoning, advertisement and holding of a creditors' meeting under section 98.
+(1) Payment may be made [^M_F_727a1aca-d0e6-4441-d1d8-f03b15531415]..., either before or after the commencement of the winding up, of any reasonable and necessary expenses incurred in connection with the summoning, advertisement and holding of a creditors' meeting under section 98.
 
 Any such payment is an expense of the liquidation.
 
@@ -34,4 +34,6 @@ Any such payment is an expense of the liquidation.
 
 ## Annotations
 
-[^c-ab9d200f50c226c7270af0a4c452e078]: Commencement: [Rule 4.62CVL](https://www.legislation.gov.uk/uksi/1986/1925/rule/4.62CVL) in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+[^c-ab9d200f50c226c7270af0a4c452e078]: Commencement: Rule 4.62CVL in force at 29.12.1986, see [rule 0.1](https://www.legislation.gov.uk/uksi/1986/1925/rule/0.1)
+
+[^M_F_727a1aca-d0e6-4441-d1d8-f03b15531415]: Textual amendment: Words in rule 4.62(1) omitted (6.4.2008) by [The Insolvency (Amendment) Rules 2008 (S.I. 2008/737)](https://www.legislation.gov.uk/uksi/2008/737), [rules 1(1)](https://www.legislation.gov.uk/uksi/2008/737/rule/1/1), [7(8)](https://www.legislation.gov.uk/uksi/2008/737/rule/7/8)

@@ -2,8 +2,8 @@
 title: Renters’ Rights Act 2025, section 81
 act: Renters’ Rights Act 2025
 section: '81'
-status: revised
-text_date: '2026-06-22'
+status: revised-with-pending-changes
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2025/26/section/81
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Renters’ Rights Act 2025, section 81
 
-> Text as at 2026-06-22.
+> **Warning: changes not yet applied to this text (36).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/2025/26
 >
 > Extent: England, Wales.
 
-## 81. Fees for landlord and dwelling entries[^c-90b7d3630601f8ff0d0cfc4425749d1b]
+## 81. Fees for landlord and dwelling entries[^c-90b7d3630601f8ff0d0cfc4425749d1b][^c-98aa569891c49f30aba01033931f7777]
 
 *Extent: E+W*
 
@@ -62,3 +62,5 @@ summary: ''
 ## Annotations
 
 [^c-90b7d3630601f8ff0d0cfc4425749d1b]: Commencement: S. 81 in force at Royal Assent for specified purposes, see [s. 145(2)](https://www.legislation.gov.uk/ukpga/2025/26/section/145/2)
+
+[^c-98aa569891c49f30aba01033931f7777]: Commencement: [S. 81](https://www.legislation.gov.uk/ukpga/2025/26/section/81) in force at 15.12.2026 in so far as not already in force by [S.I. 2026/1231](https://www.legislation.gov.uk/uksi/2026/1231), [reg. 3(e)](https://www.legislation.gov.uk/uksi/2026/1231/regulation/3/e)

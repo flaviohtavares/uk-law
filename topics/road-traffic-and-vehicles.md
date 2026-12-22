@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **ROAD TRAFFIC AND VE
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Road Traffic (Northern Ireland) Order 1981](../northern-ireland/orders-in-council/1981/154-road-traffic-northern-ireland-order-1981/README.md) *(changes pending)* — 179 regulations on this topic made under it
+- [Road Traffic (Northern Ireland) Order 1981](../northern-ireland/orders-in-council/1981/154-road-traffic-northern-ireland-order-1981/README.md) *(changes pending)* — 177 regulations on this topic made under it
 - [The Road Traffic (Northern Ireland) Order 1995](../northern-ireland/orders-in-council/1995/2994-the-road-traffic-northern-ireland-order-1995/README.md) *(changes pending)* — 114 regulations on this topic made under it
 - [The Road Traffic Offenders (Northern Ireland) Order 1996](../northern-ireland/orders-in-council/1996/1320-the-road-traffic-offenders-northern-ireland-order-1996/README.md) *(changes pending)* — 40 regulations on this topic made under it
 - [The Road Traffic (Northern Ireland) Order 2007](../northern-ireland/orders-in-council/2007/916-the-road-traffic-northern-ireland-order-2007/README.md) *(changes pending)* — 18 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-469 in force.
+467 in force.
 
 **2026**
 
@@ -535,7 +535,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Motor Vehicles (International Circulation) (Amendment) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0500-0999/588-motor-vehicles-international-circulation-amendment-order-northern-ireland-1996.md) *(as originally made)*
 - [Motor Vehicles (Payments in Respect of Applicants for Exemption from Wearing Seat Belts) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/146-motor-vehicles-payments-in-respect-of-applicants-for-exemption-from-wearing-seat.md) *(as originally made)*
 - [Motor Vehicles (Prescribed Restrictions) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/446-motor-vehicles-prescribed-restrictions-regulations-northern-ireland-1996.md) *(as originally made)*
-- [Motor Vehicles (Taxi Drivers' Licences) (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/304-motor-vehicles-taxi-drivers-licences-amendment-regulations-northern-ireland-1996.md) *(changes pending)*
 - [Off-Street Parking Bye-Laws (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/237-off-street-parking-bye-laws-northern-ireland-1996/README.md) *(as originally made)*
 - [On-Street Parking (Amendment) Bye-Laws (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/233-on-street-parking-amendment-bye-laws-northern-ireland-1996.md) *(as originally made)*
 - [One-Way Traffic (Ballymena) (Amendment No. 3) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/372-one-way-traffic-ballymena-amendment-no-3-order-northern-ireland-1996.md) *(changes pending)*
@@ -564,7 +563,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Temporary Speed Limit (Magheramason) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/406-temporary-speed-limit-magheramason-order-northern-ireland-1996.md) *(as originally made)*
 - [Temporary Speed Limit (Sydenham By-Pass, Route A2, Belfast) (Continuation) (Revocation) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/42-temporary-speed-limit-sydenham-by-pass-route-a2-belfast-continuation-revocation.md) *(as originally made)*
 - [Temporary Speed Limit (Sydenham By-Pass, Route A2, Belfast) (No. 2) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/367-temporary-speed-limit-sydenham-by-pass-route-a2-belfast-no-2-order-northern-irel.md) *(as originally made)*
-- [Temporary Speed Limit (Sydenham By-Pass, Route A2, Belfast) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/178-temporary-speed-limit-sydenham-by-pass-route-a2-belfast-order-northern-ireland-1.md) *(changes pending)*
 - [The Driving Licences (Community Driving Licence) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/426-the-driving-licences-community-driving-licence-regulations-northern-ireland-1996.md) *(as originally made)*
 - [Traffic Signs (Amendment No. 2) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/392-traffic-signs-amendment-no-2-regulations-northern-ireland-1996.md) *(as originally made)*
 - [Traffic Signs (Amendment No. 3) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/408-traffic-signs-amendment-no-3-regulations-northern-ireland-1996.md) *(as originally made)*

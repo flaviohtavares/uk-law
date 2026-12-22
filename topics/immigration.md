@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-604 in force.
+603 in force.
 
 **2026**
 
@@ -403,7 +403,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Accession (Immigration and Worker Registration) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/0500-0999/928-the-accession-immigration-and-worker-registration-amendment-regulations-2007.md) *(changes pending)*
 - [The Accession (Worker Authorisation and Worker Registration) (Amendment) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3012-the-accession-worker-authorisation-and-worker-registration-amendment-regulations.md)
 - [The Asylum (Designated States) Order 2007](../uk-parliament/regulations/2007/2000-2499/2221-the-asylum-designated-states-order-2007.md) *(as originally made)*
 - [The Asylum (Procedures) Regulations 2007](../uk-parliament/regulations/2007/3000-3499/3187-the-asylum-procedures-regulations-2007.md)

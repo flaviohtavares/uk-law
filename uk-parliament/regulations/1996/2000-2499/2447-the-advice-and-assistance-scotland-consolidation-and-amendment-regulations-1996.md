@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1996-09-19'
-text_date: '2026-09-01'
+text_date: '2026-11-19'
 extent: S
 source_url: https://www.legislation.gov.uk/uksi/1996/2447
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1996/2447/data.pdf
-pending_changes: 16
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Advice and Assistance (Scotland) (Consolidation and Amendment) Regulations 1996
 
-> **Warning: changes not yet applied to this text (16).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/uksi/1996/2447
+> **Warning: changes not yet applied to this text (3).** Text as at 2026-11-19. See https://www.legislation.gov.uk/changes/affected/uksi/1996/2447
 >
 > Extent: Scotland.
 
@@ -898,10 +898,10 @@ A reference in this Table of Fees to a paragraph is a reference to a paragraph o
 |  |  |  |
 | --- | --- | --- |
 |  | Paragraph 37 (application for warrant of further detention) or 44 (application for extension of warrant of further detention) |  |
-| (a) | Inclusive fee, excluding travel, for all work where matter does not proceed to a court hearing. | £62.59 |
-| (b) | Inclusive fee, excluding travel, for all work where matter proceeds to a court hearing. | £93.87 |
-| (c) | Additional fee, excluding travel, for second or subsequent court hearing (including a hearing in relation to an application for an order under paragraph 42 (information)), per hearing. | £62.59 |
-| (d) | Fee for time necessarily spent travelling to and from court, where the court is not in a town or place where the solicitor has a place of business, per quarter hour. | £7.28 |
+| (a) | Inclusive fee, excluding travel, for all work where matter does not proceed to a court hearing. | £70.73[^c-97c5d61cf3f554391ddecad651c41ce3] |
+| (b) | Inclusive fee, excluding travel, for all work where matter proceeds to a court hearing. | £106.08[^c-d9f511363a83e12065bbc9198b57aabb] |
+| (c) | Additional fee, excluding travel, for second or subsequent court hearing (including a hearing in relation to an application for an order under paragraph 42 (information)), per hearing. | £70.73 |
+| (d) | Fee for time necessarily spent travelling to and from court, where the court is not in a town or place where the solicitor has a place of business, per quarter hour. | £8.23[^c-62e972b6decfc7017bb1873257149ade] |
 
 ### PART VIII — TABLE OF FEES ALLOWABLE TO SOLICITORS FOR ADVICE AND ASSISTANCE IN RELATION TO SECTION 27 AND SCHEDULE 6 OF THE NATIONAL SECURITY ACT 2023
 
@@ -920,14 +920,14 @@ In this Table of Fees “**the 2023 Act**” means the National Security Act 202
 | 2\. | In this part— |  |  |  |  |
 |  | “**unsocial time**” has the meaning given in Part IV of this schedule |  |  |  |  |
 | 3\. | Inclusive fee, excluding travel, for personal attendance by a solicitor where the client consults the solicitor in person— |  |  | *Standard Rate* | *Higher Rate* |
-|  |  | (a) where aggregate time engaged or waiting is 2 hours or less; or |  | £143.93 | £ 191.42 |
+|  |  | (a) where aggregate time engaged or waiting is 2 hours or less; or |  | £162.65[^c-ea6e94edc62ddb3ef54466742e147df8] | £216.31[^c-dd80c38fc076ede5ee1225c1aff985c0] |
 |  |  | (b) where aggregate time engaged or waiting is more than 2 hours— |  |  |  |
-|  |  |  | (i) time engaged or waiting up to and including 4 hours; and | £250.29 | £332.89 |
-|  |  |  | (ii) for each additional hour time engaged or waiting over 4 hours (or part thereof) | £62.59 | £83.24 |
-| 4\. | Inclusive fee for a consultation conducted by a solicitor, otherwise than in person |  |  | £37.56 | £49.95 |
+|  |  |  | (i) time engaged or waiting up to and including 4 hours; and | £282.83[^c-8592715e9404866f58c259c8ef5e2967] | £376.17[^c-c43abe7ce426fcf76ca026787552bd69] |
+|  |  |  | (ii) for each additional hour time engaged or waiting over 4 hours (or part thereof) | £70.73[^c-ef52ed0215c9425642a4c2f7792a9051] | £94.07[^c-b195d0fb7fefd6cd549f726c71dbeab5] |
+| 4\. | Inclusive fee for a consultation conducted by a solicitor, otherwise than in person |  |  | £42.45[^c-4155cfbf24771a5302de0b6eeab891fa] | £56.45[^c-e21be50e317c88635a3c6e934017bc1f] |
 | 5\. | Fee for travelling time in relation to personal attendance by a solicitor— |  |  |  |  |
-|  |  | (a) for travel time engaged of 2 hours or less, per half hour (or part thereof); and |  | £14.53 | £19.33 |
-|  |  | (b) for travel time engaged of more than 2 hours, where authorised by the Board in advance, per half hour (or part thereof). |  | £14.53 | £19.33 |
+|  |  | (a) for travel time engaged of 2 hours or less, per half hour (or part thereof); and |  | £16.42[^c-bea29e6265dad07eb05cab0be4583fa6] | £21.85[^c-c4c9b7c8d10163521a659d7808345d1b] |
+|  |  | (b) for travel time engaged of more than 2 hours, where authorised by the Board in advance, per half hour (or part thereof). |  | £16.42 | £21.85 |
 
 (This note is not part of the Regulations)
 
@@ -1392,3 +1392,29 @@ The main amendments are as follows:–
 [^c-ddca3981961edcb0e7762afc9667bb80]: Textual amendment: Sum in [Sch. 3 Pt. 6 para. 5](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/6/paragraph/5) substituted (1.9.2026) by [The Legal Aid and Advice and Assistance (Fees) (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/144)](https://www.legislation.gov.uk/ssi/2026/144), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/144/regulation/1/3), [7(3)(f)(x)](https://www.legislation.gov.uk/ssi/2026/144/regulation/7/3/f/x) (with [reg. 2](https://www.legislation.gov.uk/ssi/2026/144/regulation/2))
 
 [^c-2c0130b4ce27347672ba8fd4cda59a9f]: Textual amendment: [Sch. 3 Pts. 7](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/7), [8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/8) inserted (15.11.2023) by [The Legal Aid and Advice and Assistance (Miscellaneous Amendment) (Scotland) (No. 4) Regulations 2023 (S.S.I. 2023/313)](https://www.legislation.gov.uk/ssi/2023/313), [regs. 1](https://www.legislation.gov.uk/ssi/2023/313/regulation/1), [5(5)(c)](https://www.legislation.gov.uk/ssi/2023/313/regulation/5/5/c)
+
+[^c-97c5d61cf3f554391ddecad651c41ce3]: Textual amendment: Sum in [Sch. 3 Pt. 7](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VII) substituted (19.11.2026 with application in accordance with reg. 2(1) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(a)(i)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/a/i)
+
+[^c-d9f511363a83e12065bbc9198b57aabb]: Textual amendment: Sum in [Sch. 3 Pt. 7](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VII) substituted (19.11.2026 with application in accordance with reg. 2(1) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(a)(ii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/a/ii)
+
+[^c-62e972b6decfc7017bb1873257149ade]: Textual amendment: Sum in [Sch. 3 Pt. 7](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VII) substituted (19.11.2026 with application in accordance with reg. 2(1) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(a)(iii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/a/iii)
+
+[^c-ea6e94edc62ddb3ef54466742e147df8]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(i)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/i)
+
+[^c-dd80c38fc076ede5ee1225c1aff985c0]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(ii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/ii)
+
+[^c-8592715e9404866f58c259c8ef5e2967]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(iii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/iii)
+
+[^c-c43abe7ce426fcf76ca026787552bd69]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(iv)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/iv)
+
+[^c-ef52ed0215c9425642a4c2f7792a9051]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(v)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/v)
+
+[^c-b195d0fb7fefd6cd549f726c71dbeab5]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(vi)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/vi)
+
+[^c-4155cfbf24771a5302de0b6eeab891fa]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(vii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/vii)
+
+[^c-e21be50e317c88635a3c6e934017bc1f]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(viii)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/viii)
+
+[^c-bea29e6265dad07eb05cab0be4583fa6]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(ix)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/ix)
+
+[^c-c4c9b7c8d10163521a659d7808345d1b]: Textual amendment: Sum in [Sch. 3 Pt. 8](https://www.legislation.gov.uk/uksi/1996/2447/schedule/3/part/VIII) substituted (19.11.2026 with application in accordance with reg. 2(2) of the amending S.S.I.) by [The Criminal Legal Assistance (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/267)](https://www.legislation.gov.uk/ssi/2026/267), [regs. 1(2)](https://www.legislation.gov.uk/ssi/2026/267/regulation/1/2), [3(2)(b)(x)](https://www.legislation.gov.uk/ssi/2026/267/regulation/3/2/b/x)
