@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 17
 act: Armed Forces Act 2026
 section: '17'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 17
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 17. Time limit for charging certain offences
+## 17. Time limit for charging certain offences[^c-0a519f7a32be59d8f8e2283f94aa68c0]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 After section 58 of AFA 2006 insert—
 
@@ -40,3 +46,7 @@ After section 58 of AFA 2006 insert—
 >   - (i) the commanding officer of the person alleged to have committed the offence, or
 >   - (ii) a service policeman, and
 > - (b) the Director considers it in the interests of justice to make the determination.
+
+## Annotations
+
+[^c-0a519f7a32be59d8f8e2283f94aa68c0]: Commencement: S. 17 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

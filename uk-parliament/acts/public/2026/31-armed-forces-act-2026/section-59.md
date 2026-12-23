@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 59
 act: Armed Forces Act 2026
 section: '59'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/59
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # Armed Forces Act 2026, section 59
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 59. Extent in the Channel Islands, Isle of Man and British overseas territories
+## 59. Extent in the Channel Islands, Isle of Man and British overseas territories[^c-18c15cc2ce944f8a6f6495fd96d8aa71]
+
+*Extent: E+W+S+N.I.*
 
 (1) The power under [section 384](https://www.legislation.gov.uk/ukpga/2006/52/section/384)[(1)](https://www.legislation.gov.uk/ukpga/2006/52/section/384) of [AFA 2006](https://www.legislation.gov.uk/ukpga/2006/52/contents) may be exercised so as to extend to any of the Channel Islands any amendment of, or repeal of any provision of, AFA 2006 made by this Act (with or without modifications).
 
@@ -51,3 +55,7 @@ summary: ''
   - (ii) is in force at the coming into force of any Order in Council made under section 15(1) of VFA 1952 by virtue of paragraph (a) or (b) of this subsection.
 
 (9) The power under subsection (1) of section 2 of IHDOA 1964 may be exercised so as to extend to a territory specified in that subsection the amendments of paragraph 8 of the Schedule to IHDOA 1964 made by section 43(4) of this Act.
+
+## Annotations
+
+[^c-18c15cc2ce944f8a6f6495fd96d8aa71]: Commencement: S. 59 in force at Royal Assent, see [s. 60(1)(e)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/e)

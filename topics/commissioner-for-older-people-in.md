@@ -22,7 +22,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **2007**
 
-- [The Commissioner for Older People in Wales (Appointment) Regulations 2007](../wales/regulations/2007/0000-0499/396-the-commissioner-for-older-people-in-wales-appointment-regulations-2007.md) *(as originally made)*
+- [The Commissioner for Older People in Wales (Appointment) Regulations 2007](../wales/regulations/2007/0000-0499/396-the-commissioner-for-older-people-in-wales-appointment-regulations-2007.md) *(changes pending)*
 - [The Commissioner for Older People in Wales Regulations 2007](../wales/regulations/2007/0000-0499/398-the-commissioner-for-older-people-in-wales-regulations-2007.md) *(as originally made)*
 
 Not official and not legal advice: check [legislation.gov.uk](https://www.legislation.gov.uk) before relying on any text.

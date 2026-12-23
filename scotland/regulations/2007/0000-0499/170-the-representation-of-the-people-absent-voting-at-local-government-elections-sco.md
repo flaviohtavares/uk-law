@@ -5,14 +5,14 @@ type: ScottishStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2007-03-02'
-text_date: '2026-02-05'
+text_date: '2026-11-13'
 extent: S
 source_url: https://www.legislation.gov.uk/ssi/2007/170
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2007/170/pdfs/ssien_20070170_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/170/pdfs/ssi_20070170_en.pdf
 - http://www.legislation.gov.uk/ssi/2007/170/data.pdf
-pending_changes: 22
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Regulations 2007
 
-> **Warning: changes not yet applied to this text (22).** Text as at 2026-02-05. See https://www.legislation.gov.uk/changes/affected/ssi/2007/170
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ssi/2007/170
 >
 > Extent: Scotland.
 
@@ -63,10 +63,13 @@ The Scottish Ministers, in exercise of the powers conferred by sections 33 and 6
 - “absent voting records” means any one or more of the records kept pursuant to paragraph 3(4) or 7(6), or the lists kept pursuant to paragraph 5 or 7(8), of Schedule 4;
 - “allotted polling station” means the polling station allotted or likely to be allotted to an elector under the appropriate rules (as defined in paragraph 1 of Schedule 4);
 - “anonymous entry” shall be construed in accordance with section 9B of the 1983 Act;
+- “[^c-d3b3636bce22bfb2a9efbc6a67926745]**maximum period**” means the period specified in paragraph 3(1A)(a) or 7(5A)(a) of Schedule 4;
 - “the personal identifiers record” means the record kept by the registration officer under section 21(6) (absent vote applications: provision of personal identifiers) of the 2006 Act;
 - “registration officer” has the meaning given by section 8(1) of the 1983 Act; and
+- “[^c-3c71320903a772b1a32e8b87e78a7ca1]**relevant absent voting application**” means an application (including a partially completed application) under paragraph 3, 4 or 6 of Schedule 4 in relation to a local government election, or local government elections, in Scotland;
 - “returning officer” is to be construed in accordance with section 41 (returning officers: local elections in Scotland) of the 1983 Act;
-- “Schedule 4” means Schedule 4 to the Representation of the People Act 2000[^f00004].
+- “Schedule 4” means Schedule 4 to the Representation of the People Act 2000[^f00004];
+- “[^c-306afc1a968669e97a4e8d9f0fcbc8d7]**UK digital service**” has the same meaning as in section 12B(6) of the Scotland Act 1998;
 - “universal postal service provider” means a universal service provider within the meaning of Part 3 of the Postal Services Act 2011[^c-c58ecc0d3eb37489345c9cfffc61c089];
 
 (2)[^c-1e10701f70523464705ae31eacd83d94] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -82,6 +85,7 @@ These Regulations apply where a postal or proxy vote is being or has been sought
 (2) The application must state–
 
 - (a) the full name of the applicant;
+- (aa)[^c-a702b20a0599d67ea605e80b4557368a] for a relevant absent voting application, the applicant’s national insurance number or, if the applicant is unable to provide that information, the reason why they are unable to do so;
 - (b) the address in respect of which the applicant is registered or has applied to be (or is treated as having applied to be) registered in the register of local government electors, except in the case of an application under paragraph 7(4) or (7) (voting as proxy) of Schedule 4;
 - (c) in the case of a person applying to vote by proxy, the proxy’s address, together with the name of the elector for whom the applicant will act as proxy and the elector’s address for the purposes of sub-paragraph (b);
 - (d) in the case of a person applying to vote by post, the address to which the ballot paper should be sent; and
@@ -91,6 +95,12 @@ These Regulations apply where a postal or proxy vote is being or has been sought
 
 (3)[^c-389c447863ca5c7c0aade5c740eca925] The application shall be made in writing and shall be dated.
 
+(3ZA)[^c-be5b7d86523fa602833f6e82470e3ffe] Any requirement that any application, notice, representation or relevant identity attestation given under regulation 11B(5) should be in writing is satisfied where (apart from the usual meaning of that expression) the text of it—
+
+- (a) is transmitted by electronic means,
+- (b) is received in legible form, and
+- (c) is capable of being used for subsequent reference.
+
 (3A) Where an application is required to contain a signature and date of birth, the information must be set out in a manner that is sufficiently clear and unambiguous as to be capable of electronic scanning by configuring the information as follows–
 
 - (a) the signature shall appear against a background of white unlined paper at least 5 centimetres long and 2 centimetres high; and
@@ -98,7 +108,7 @@ These Regulations apply where a postal or proxy vote is being or has been sought
 
 (3B) Where the application contains a request that the registration officer dispense with the requirement for a signature, paragraph (3A)(a) shall not apply.
 
-(4) An application under Schedule 4 which is made for an indefinite period, or a particular period specified in the application, must state that it is so made.[^c-91fcbb9ca0cf83d65b03cd578a952b67]
+(4) An application under Schedule 4 which is made for an indefinite period, the maximum period,[^c-3e2fd42333c2880fb429e9b365669f6a] or a particular period specified in the application, must state that it is so made.[^c-91fcbb9ca0cf83d65b03cd578a952b67]
 
 - (a)[^c-36f3deeb954ba81ca06017ef885dff7f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 - (b)[^c-36f3deeb954ba81ca06017ef885dff7f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -111,6 +121,35 @@ These Regulations apply where a postal or proxy vote is being or has been sought
 but, where the poll at one election falls on the same day as the poll at another election, the application shall, unless a contrary intention appears, apply to both elections.
 
 (6) Where an application is made to vote by proxy, it must include an application for the appointment of a proxy which meets the requirements of regulation 7.
+
+(7)[^c-2a0896ab941f88cc66ed49ec0f6222ec] Where by virtue of arrangements made by a Minister of the Crown, a relevant absent voting application is made through the UK digital service—
+
+- (a) the Minister of the Crown may complete the application in part using information provided by the applicant as part of an application, or a partially completed application, under section 10ZC or 10ZD of the 1983 Act for registration in, or alteration of, a register of electors made through or completed using the UK digital service;
+- (b) where the application is required to contain a signature, the application must contain a compliant photograph or electronic scan of the applicant’s signature;
+- (c) the Minister of the Crown must—
+  - (i) request that the applicant provide their most recent previous name (if they have one), and
+  - (ii) provide an explanation of the purpose for which the information will be used.
+
+(8) In paragraph (7)(b), “compliant photograph or electronic scan of the applicant’s signature” means—
+
+- (a) the signature contained in the photograph or electronic scan complies with the requirements of sub-paragraph (a) of paragraph (3A), and
+- (b) the photograph or electronic scan of the signature is sufficiently clear and unambiguous so as to comply with the requirements of paragraph (3A).
+
+(9) Where an applicant is unable to provide a national insurance number in accordance with paragraph (2)(aa), the applicant may provide as part of the application a copy of any of the documents listed in regulation 11B(2) to (4).
+
+(10) The Minister of the Crown must send to the registration officer—
+
+- (a) subject to paragraph (11), any relevant absent voting application the Minister of the Crown receives,
+- (b) the applicant’s previous name (if any provided),
+- (c) any copy documentation provided by the applicant in accordance with paragraph (9), and
+- (d) a reference number unique to that application.
+
+(11) Where a relevant absent voting application made through the UK digital service in accordance with paragraph (7) includes the applicant’s national insurance number the Minister of the Crown—
+
+- (a) may send the registration officer that application without the national insurance number, and
+- (b) where the Minister of the Crown does so, must indicate to the registration officer that a national insurance number was included when the application was made by the applicant.
+
+(12) A document provided in accordance with paragraph (9) or regulation 11B may be transmitted by an applicant by electronic means.
 
 ## 4. Additional provisions concerning the requirement that an application for an absent vote must be signed by the applicant and state the applicant’s date of birth[^c-3175694cf83ada55813d5a216d0508a2]
 
@@ -149,8 +188,9 @@ An application for the appointment of a proxy under paragraph 6 (proxies at elec
 
 - (a) state the full name and address of the person whom the applicant wishes to appoint as the applicant’s proxy, together with that person’s family relationship, if any, with the applicant,
 - (b) if it is signed only by the applicant, contain a statement by the applicant that the person so named has been consulted and that that person is capable of being, and willing to be, appointed to vote as the applicant’s proxy,
-- (c) if it is also signed by the person to be appointed, contain a statement by that person that they are capable of being, and willing to be, appointed to vote as the applicant’s proxy, and
-- (d) in the case of an application to which regulation 11(4B) applies, state the reasons why the circumstances of the proxy on the date of the poll will, or are likely to, be such that they cannot reasonably be expected to vote in person at the polling station allotted or likely to be allotted to the elector.
+- (c) if it is also signed by the person to be appointed, contain a statement by that person that they are capable of being, and willing to be, appointed to vote as the applicant’s proxy, [^c-4c8cc4beb791de485ee93161ec0695e7]...
+- (d) in the case of an application to which regulation 11(4B) applies, state the reasons why the circumstances of the proxy on the date of the poll will, or are likely to, be such that they cannot reasonably be expected to vote in person at the polling station allotted or likely to be allotted to the elector, and[^c-8447ce99605a603ee4de57e52e026d4e],
+- (e)[^c-ff8afae13ab67c4b6bbd3b230d3e597b] in the case of an application to which regulation 11(4C) applies, state that it is being made because the circumstances in regulation 11(4D) apply.
 
 ## 8. Additional requirements for applications for a proxy vote for a particular or indefinite period on grounds of blindness or other disability[^c-cb310b38ca4f7b8ad950f0129d48534a]
 
@@ -305,6 +345,31 @@ the requirements of regulation 8 as to the matters to be specified and the attes
 
 (5E)[^c-29eb10f8208421e690979dda367ae1b3] Where an application under paragraph 4(2) of Schedule 4 is made on grounds relating to the applicant’s detention in a penal institution, the application must state the name of the penal institution at which the applicant is detained.
 
+(5F)[^c-39513ded44087d7e9e830fafa59a8907] Where an application under paragraph 4(2) of Schedule 4 is made after 5 p.m. on the sixth day before the date of the poll at the election for which it is made because the circumstances set out in regulation 11(4D) apply, the application must (in addition to providing any other information required under these Regulations) state that it is being made because of those circumstances.
+
+(5G)[^c-7dc208889546acd6acb35e7dd3d111bb] Paragraph (5H) applies where an application is made under paragraph 4(2) of Schedule 4 after 5 p.m. on the sixth day before the date of the poll at the election for which it is made, on the grounds that the applicant cannot reasonably be expected to vote in person at the applicant’s allotted polling station because—
+
+- (a) the applicant is acting as a companion to another person, whilst that person is receiving medical care or treatment, and
+- (b) the medical care or treatment will take place, or is likely to take place, on the date of the poll for the election for which the application was made.
+
+(5H) An application to which paragraph (5G) applies must—
+
+- (a) state the reason why the applicant was unable to make the application before 5 p.m. on the sixth day before the date of the poll at the election for which it is made, and
+- (b) be attested and signed by a person who—
+  - (i) is aged 16 years or over,
+  - (ii) knows the applicant, and
+  - (iii) is not related to the applicant.
+
+(5I) The person (“**P**”) attesting an application under paragraph (5H) must—
+
+- (a) certify that the statement required by paragraph (5H)(a) and the information required by paragraph (1) are true to the best of P’s knowledge and belief,
+- (b) state—
+  - (i) P’s name and address,
+  - (ii) that P is aged 16 years or over,
+  - (iii) that P knows, but is not related, to the applicant,
+
+(5J) For the purpose of this regulation, one person is related to another if the person is the spouse, civil partner, parent, grandparent, brother, sister, child or grandchild of the other.
+
 (6) This regulation does not apply where an applicant has an anonymous entry.
 
 ## 11. Closing date for applications[^c-317753d0ea6afcc4becebdaebc65e27c]
@@ -313,7 +378,7 @@ the requirements of regulation 8 as to the matters to be specified and the attes
 
 (2) Subject to paragraphs (4A) and (4B), an application[^c-1d5301e17c224f30b34e1345de55c2c1] under paragraph 3(2) (absent vote at elections for definite or indefinite period – proxy vote) or 6(7) (proxies at elections) of Schedule 4 shall be disregarded for the purposes of a particular local government election if it is received by the registration officer after 5 p.m. on the sixth day before the date of the poll at that election.
 
-(3) Subject to paragraphs (4), (4A) and (4B)[^c-05c4ff136dabbb77cd86d868235b5dfb], an application under paragraph 4(2) (absent vote at particular election by proxy) or 6(8) (proxies at elections) of Schedule 4 shall be refused if it is received by the registration officer after 5 p.m. on the sixth day before the date of the poll at the election for which it is made.
+(3) Subject to paragraphs (4), (4A)[^c-05c4ff136dabbb77cd86d868235b5dfb] , (4B), (4C) and (4D)[^c-ac880da12e0279625a851bfbfe9b9b96], an application under paragraph 4(2) (absent vote at particular election by proxy) or 6(8) (proxies at elections) of Schedule 4 shall be refused if it is received by the registration officer after 5 p.m. on the sixth day before the date of the poll at the election for which it is made.
 
 (4) Where an application under paragraph 4(2) of Schedule 4 is made–
 
@@ -327,6 +392,7 @@ the requirements of regulation 8 as to the matters to be specified and the attes
   - (ii) the applicant became aware of this after 5 p.m. on the sixth day before the date of the poll at the election for which it is made;
 - (b) by a person to whom paragraph 2(5B) (manner of voting at parliamentary or local government elections) of that Schedule applies,
 - (c)[^c-d770a4fa98a20fdaac44c595895af35e] by a person to whom section 3(1A) of the 1983 Act (exception to disenfranchisement for offenders sentenced to term not exceeding 12 months) applies,
+- (d)[^c-a62fa6523fcab942da6287c3d6e34c0e] on the grounds set out in regulation 10(5G) and the applicant became aware of those grounds after 5 p.m. on the sixth day before the date of the poll at the election for which it is made,
 
 the application, or an application under paragraph 6(8) of that Schedule made by virtue of that application, shall be refused if it is received after 5 p.m. on the day of the poll at the election for which it is made.
 
@@ -336,6 +402,16 @@ the application, or an application under paragraph 6(8) of that Schedule made by
 - (b) the circumstances of the proxy on the date of the poll will, or are likely to, be such that they cannot reasonably be expected to vote in person at the polling station allotted or likely to be allotted to the elector.
 
 (4B) An application to which this paragraph applies must be refused where the application is received after 5 p.m. on the day of the poll at the election for which it is made.
+
+(4C)[^c-49fb444fdf0480fd5d72f368eb951b97] Where an application is made under paragraph 4(2) or 6(8) of Schedule 4 in the circumstances set out in paragraph (4D) of this regulation, the application must be refused if it is received after 5 p.m. on the day of the poll at the election for which it is made.
+
+(4D) The circumstances are that—
+
+- (a) the applicant submitted the application because an earlier application submitted by that applicant under paragraph 3(2) or 6(7) of Schedule 4 is to be disregarded for the purposes of the election referred in paragraph (4C) of this regulation because that earlier application—
+  - (i) was submitted prior to the deadline of 5 p.m. on the sixth day before the date of the poll at the election referred to in paragraph (4C),
+  - (ii) was submitted via the UK digital service, and
+  - (iii) was not received by the registration officer until after the deadline of 5 p.m. on the sixth day before the date of the poll at the election referred to in paragraph (4C) due to a technical defect in the UK digital service, or
+- (b) the application referred to in paragraph (4C) meets the conditions specified in heads (i), (ii) and (iii) of sub-paragraph (a).
 
 (5) An application under paragraph 4(1) (absent vote at particular election – by post) or 7(7) (voting as proxy – different address) of Schedule 4 shall be refused if it is received by the registration officer after 5 p.m. on the eleventh day before the date of the poll at the election for which it is made.
 
@@ -350,9 +426,177 @@ and a notice under paragraph 6(10) (proxies at elections) of that Schedule by an
 
 (8) In paragraph (7) “bank holiday” means a day which is a bank holiday in Scotland under the Banking and Financial Dealings Act 1971[^f00014].
 
+## 11A. Verification of information provided in a relevant absent voting application[^c-f8ad6c84aa528c1185e3c8c0487f10ef]
+
+(1) On receipt of a relevant absent voting application made otherwise than through the UK digital service, a registration officer must disclose the applicant’s name or names, address, date of birth and national insurance number (“the first stage information”) to the Secretary of State for Housing, Communities and Local Government in such format and through such an infrastructure system as the Secretary of State for Housing, Communities and Local Government may have notified to the registration officer in writing.
+
+(2) Following receipt of the first stage information from the registration officer or, in the case of an application made through or partially completed using the UK digital service, from an applicant, the Secretary of State for Housing, Communities and Local Government may disclose the first stage information to the Secretary of State for Work and Pensions.
+
+(3) Where the first stage information has been disclosed to the Secretary of State for Work and Pensions under paragraph (2), the Secretary of State for Work and Pensions may compare it against—
+
+- (a) the name, address, date of birth and national insurance number of individuals appearing in the following types of data kept by the Secretary of State—
+  - (i) data kept for the purposes of functions relating to social security (including such information kept on behalf of the Department for Social Development), and
+  - (ii) data relating to working tax credit, child tax credit and child benefit (being information kept on behalf of His Majesty’s Revenue and Customs), and
+- (b) any other information contained in such types of data which relates to the information disclosed under paragraph (2).
+
+(4) The Secretary of State for Work and Pensions may disclose the results of the comparison of the first stage information (“the second stage information”) to the Secretary of State for Housing, Communities and Local Government.
+
+(5) On receipt of the second stage information, the Secretary of State for Housing, Communities and Local Government may disclose that information—
+
+- (a) to the Secretary of State for Work and Pensions, or
+- (b) to the registration officer to whom the application has been made or, in the case of an application made through the UK digital service, the registration officer appointed for the register to which the application relates.
+
+(6) Paragraph (3) applies to the second stage information where it has been disclosed to the Secretary of State for Work and Pensions under paragraph (5)(a) as it applies to the first stage information disclosed under paragraph (2).
+
+(7) The Secretary of State for Work and Pensions may disclose the results of the comparison of the second stage information (“the third stage information”) to the Secretary of State for Housing, Communities and Local Government.
+
+(8) On receipt of the third stage information, the Secretary of State for Housing, Communities and Local Government may—
+
+- (a) compare the third stage information against the information provided in the relevant absent voting application, and
+- (b) notify the registration officer to whom the application has been made or, in the case of an application made through the UK digital service, the registration officer appointed for the register to which the application relates, as to whether the comparison in sub-paragraph (a) resulted in a match.
+
+(9) The registration officer must take into account any information disclosed by, or notification received from, the Secretary of State for Housing, Communities and Local Government in accordance with this regulation when determining the application.
+
+(10) This regulation does not apply in relation to an application under paragraph 4(2) of Schedule 4—
+
+- (a) which is received by the registration officer after 5 p.m. on the sixth day before the date of the poll at the election for which it is made, and
+- (b) where regulation 11(4) applies.
+
+(11) In paragraph (1)—
+
+- (a) “infrastructure system” has the meaning given in schedule 3A of the Communications Act 2003,
+- (b) the reference to the applicant’s address is a reference to the address in the application in accordance with regulation 3(2)(b).
+
+## 11B. Power to request additional evidence in relation to relevant absent voting applications
+
+(1) This regulation applies where, upon receipt of a relevant absent voting application, a registration officer considers additional evidence is necessary to verify the identity of the applicant.
+
+(2) The registration officer may require that the applicant provide the registration officer with a copy, or where the registration officer considers it appropriate, the original, of one of the following documents—
+
+- (a) the applicant’s passport,
+- (b) the applicant’s identity card issued in the European Economic Area,
+- (c) the applicant’s biometric immigration document issued in the United Kingdom in accordance with regulations made under section 5 of the UK Borders Act 2007,
+- (d) the applicant’s electoral identity card issued in Northern Ireland,
+- (e) the applicant’s photocard driving licence granted in the United Kingdom or driving licence granted by a Crown Dependency, which bears a photograph of the applicant.
+
+(3) Where an applicant is not able to give one of the documents in paragraph (2), the registration officer may require that the applicant provide the registration officer with a copy, or where the registration officer considers it appropriate, the original, of—
+
+- (a) one of the following documents, which, except in relation to paragraph (vii) must have been issued in the United Kingdom or Crown Dependencies—
+  - (i) the applicant’s birth certificate,
+  - (ii) the applicant’s marriage or civil partnership certificate,
+  - (iii) the applicant’s adoption certificate,
+  - (iv) the applicant’s firearms certificate granted under the Firearms Act 1968,
+  - (v) the record of a decision on bail made in respect of the applicant in accordance with section 5(1) of the Bail Act 1976 or Part 3 of the Criminal Procedure (Scotland) Act 1995,
+  - (vi) the applicant’s driving licence, which is not in the form of a photocard,
+  - (vii) the applicant’s driving licence granted other than in the United Kingdom or Crown Dependencies, which bears a photograph of the applicant and which must be valid for at least 12 months from the date the applicant entered the United Kingdom, and
+- (b) two other documents, each of which may be either from sub-paragraph (a) or from those mentioned in paragraph (4)(a) to (e).
+
+(4) Where the applicant is not able to give documents in accordance with paragraph (3), the registration officer may require that the applicant provides the registration officer with a copy, or where the registration officer considers it appropriate, the original, of four documents, each of which may be any of the following kinds of evidence and which must bear the applicant’s full name—
+
+- (a) a financial statement, including but not limited to—
+  - (i) a mortgage statement,
+  - (ii) a bank or building society statement or a letter from a bank or building society confirming that the applicant has opened an account with that bank or building society,
+  - (iii) a credit card statement,
+  - (iv) a pension statement,
+- (b) a council tax demand letter or statement,
+- (c) a utility bill,
+- (d) a Form P45 or Form P60 issued to the applicant by their employer or former employer,
+- (e) a statement of benefits or entitlement to benefits, such as a statement of child benefit, within the meaning of section 141 of the Social Security Contributions and Benefits Act 1992, or a letter confirming that the applicant is entitled to housing benefit, within the meaning of section 130 of that Act.
+
+(5) If the applicant is unable to give the documentary evidence required under paragraphs (2) to (4), the registration officer may require that the applicant give an attestation which must—
+
+- (a) confirm that the applicant is the person named in the application,
+- (b) be in writing and signed by a qualifying attestor,
+- (c) state the qualifying attestor’s full name, date of birth, occupation, residential address, and (if different) the address in respect of which the qualifying attestor is registered as an elector,
+- (d) state the qualifying attestor’s electoral number,
+- (e) include an explanation as to the qualifying attestor’s ability to confirm that the applicant is the person named in the application, including (but not limited to) the qualifying attestor’s connection to the applicant and the length of time that connection has existed,
+- (f) include—
+  - (i) an indication that the qualifying attestor is aware of section 13CA(1) of the 1983 Act (Scottish local government elections: false information in connection with the applications for absent voting), and
+  - (ii) a declaration by the qualifying attestor that all information provided in the attestation is true, and
+- (g) state the date on which it is made.
+
+(6) In paragraph (5), a “qualifying attestor” is a person—
+
+- (a) who is not the spouse, civil partner, parent, grandparent, brother, sister, child or grandchild of the applicant,
+- (b) who is registered as an elector in a local authority area in Scotland,
+- (c) whom the registration officer is satisfied is of good standing in the community, and
+- (d) who has not already signed a relevant identity attestation for two other applicants since whichever is the later—
+  - (i) the date on which the revised register in which the qualifying attestor’s name appears was last published under section 13(1) of the 1983 Act,
+  - (ii) the date on which a notice specifying the qualifying attestor’s entry in the register was issued under section 13A(2), 13AB(2), 13B or 13BC of that Act (and if there has been more than one such notice, the date on which the last one was issued).
+
+(7) In paragraph (6)(d), a “relevant identity attestation” is an attestation provided in accordance with—
+
+- (a) paragraph (5),
+- (b) regulation 26B(6) or (6ZA) or 56C(5A) or (6) of the Representation of the People (England and Wales) Regulations 2001,
+- (c) regulation 26B(6) or (6ZA) or 56C(5A) or (6) of the Representation of the People (Scotland) Regulations 2001,
+- (d) regulation 25A(3) of the Representation of the People (Northern Ireland) Regulations 2008,
+- (e) paragraph 16C(5) of schedule 2 of the Police and Crime Commissioner Elections Order 2012,
+- (f) paragraph 9B(5) of schedule 3 of the Scottish Parliament (Elections etc.) Order 2015,
+- (g) regulation 72B(5A) or (6) of the Recall of MPs Act 2015 (Recall Petition) Regulations 2016,
+- (h) regulation 7(6) of the Voter Identification Regulations 2022,
+- (i) paragraph 11B(5) of schedule 1 of the Senedd Cymru (Representation of the People) Order 2025.
+
+(8) Paragraphs (2) to (5) do not apply where the applicant is registered, or has applied to be registered, in the register of local government electors in Scotland in pursuance of any of the following declarations—
+
+- (a) a service declaration on the grounds that the applicant is a Crown servant or the spouse or civil partner of a Crown Servant,
+- (b) a service declaration on the grounds that the applicant is a member of the forces,
+- (c) a service declaration on the grounds that the applicant is the spouse or civil partner of a member of the forces.
+
+(9) In the case of an application to which paragraph (8)(a) or (c) applies, the registration officer may require that the applicant give them a copy, or where the registration officer considers it appropriate, the original, of one of the following documents, which has been certified by a Crown servant or British Council employee or an officer of the forces, who is not the applicant’s spouse or civil partner—
+
+- (a) the applicant’s passport;
+- (b) the applicant’s identity card issued in the European Economic Area.
+
+(10) In the case of an application to which paragraph (8)(b) applies, the registration officer may require that the applicant give an attestation which must—
+
+- (a) confirm that the applicant is the person named in the application,
+- (b) be in writing and signed by an officer of the forces who is not the spouse, civil partner, parent, grandparent, brother, sister, child or grandchild of the applicant,
+- (c) state the full name, address and rank of the person signing the attestation and the service (whether naval, military or air forces) in which they serve, and
+- (d) state the date on which it is made.
+
+(11) A document or attestation provided in accordance with this regulation may be transmitted by an applicant by electronic means.
+
+(12) In this regulation—
+
+- “**Crown Dependency**” means the Bailiwick of Jersey, the Bailiwick of Guernsey or the Isle of Man,
+- “**member of the forces**” has the same meaning as in section 59(1) of the 1983 Act,
+- “**officer of the forces**” means a member of the forces who is an officer.
+
+(13) This regulation does not apply in relation to an application under paragraph 4(2) of Schedule 4—
+
+- (a) which is received by the registration officer after 5 p.m. on the sixth day before the date of the poll at the election for which it is made, and
+- (b) where regulation 11(4) or (4C) applies.
+
+## 11C. Processing of information provided in connection with a relevant absent voting application
+
+(1) If a person provides an original document under regulation 11B, the registration officer must make a copy of that document and return the original document to the person who provided it.
+
+(2) In respect of any relevant absent voting application, until the application has been determined the registration officer must retain—
+
+- (a) the application form, or, in the case of an application made through the UK digital service, the information contained in the application transmitted to the registration officer by the Secretary of State,
+- (b) any other information or documents provided to the registration officer in connection with the application or, in the case of original documents returned under paragraph (1), a copy of those documents.
+
+(3) Subject to paragraph (4), the registration officer may retain the application form, information and documents in paragraph (2) after the application has been determined but, if they do so, must delete the applicant’s national insurance number from the application form, information and documents in paragraph (2) by no later than the date which is 13 months from the date on which the registration officers determined the relevant absent voting application.
+
+(4) The requirement to delete the national insurance number in paragraph (3) does not apply where the application, information and documents in paragraph (2) are required for the purpose of any civil or criminal proceedings.
+
+(5) Information disclosed under regulation 11A must not be disclosed to any other person, except for the purposes of—
+
+- (a) determining the relevant absent voting application in connection with which the information was disclosed,
+- (b) any civil or criminal proceedings.
+
+(6) Any information disclosed under regulation 11A must be processed in accordance with any requirements as to the processing of information that may have been imposed by the Secretary of State for Housing, Communities and Local Government in writing in advance of that processing, including requirements as to the transfer, storage, destruction and security of that information.
+
+(7) In this regulation, “copy” includes an electronic copy.
+
 ## 12. Grant or refusal of applications[^c-2280c2c2b1928b019651d957cfc1ce36]
 
 (1) Where the registration officer grants an application to vote by post, the officer must, where practicable, notify the applicant of the decision.
+
+(1A)[^c-54078368d61941584c751d03e74f193d] The notification under paragraph (1) must include—
+
+- (a) where the postal vote entitlement is for a particular election, the date of the poll for which the elector’s entitlement to vote by post has been granted,
+- (b) otherwise, the date on which the elector’s entitlement to vote by post ends.
 
 (2) Where the registration officer grants an application for the appointment of a proxy, the officer must, where practicable, confirm in writing to the elector that the proxy has been appointed, the name and address of the proxy, and the duration of the appointment.
 
@@ -372,6 +616,39 @@ the officer must notify the applicant of this.
 (7) Where the appointment of a proxy is cancelled by the elector or otherwise ceases to be in force for the purposes of any particular local government election, the registration officer shall where practicable notify the elector that the appointment has been cancelled or, as the case may be, notify the elector that the appointment has ceased and the reason for it.
 
 (8) Where, under regulation 11 above, a registration officer disregards an application for the purposes of any particular local government election, the officer shall notify the applicant of this.
+
+(8A)[^c-9eab24fdfac4a0a3c2912ccf6dad941b] Paragraphs (8B) to (8D) apply where—
+
+- (a) an application has been made under Schedule 4, and
+- (b) either—
+  - (i) regulation 5(2) applies to that application, or would have applied if paragraph (3) of that regulation were ignored, or
+  - (ii) regulation 6(1) applies to that application, or would have applied if paragraph (2) of that regulation were ignored.
+
+(8B) A notification under paragraph (1) or (5) to one of the following types of applicants must also include a statement that ballot papers will be sent to the postal ballot delivery address—
+
+- (a) an applicant registered in pursuance of a service declaration,
+- (b) an applicant registered in pursuance of a declaration of local connection (within the meaning of section 7B of the 1983 Act),
+- (c) an applicant who is a merchant seaman (within the meaning of section 6 of the 1983 Act),
+- (d) an applicant who has an anonymous entry.
+
+(8C) Where sub-paragraphs (a) to (d) of paragraph (8B) do not apply to the applicant, the registration officer must, in addition to notifying the applicant in accordance with paragraphs (1), (4), (5) or (8), notify the applicant in writing that—
+
+- (a) the application has been granted, refused or disregarded, and
+- (b) where the application has been granted, ballot papers will be sent to the postal ballot delivery address.
+
+(8D) A notification under paragraph (8C) must be delivered to—
+
+- (a) where paragraph (8A)(b)(ii) applies and the notification is to be delivered to a person shown as voting by post in the record kept under paragraph 7(6) of Schedule 4, the address shown in that record;
+- (b) otherwise—
+  - (i) the address stated in the application in accordance with regulation 3(2)(b), or
+  - (ii) the proxy’s address stated in the application in accordance with regulation 3(2)(c).
+
+(8E) In paragraph (8B) “**service declaration**” has the same meaning as in section 202(1) of the 1983 Act.
+
+(8F) In paragraphs (8B) and (8C), the “postal ballot delivery address” means—
+
+- (a) where paragraph (8A)(b)(i) applies, the address stated in the application in accordance with regulation 3(2)(d),
+- (b) where paragraph (8A)(b)(ii) applies, the different address described in regulation 6(1).
 
 ## 13. Notice of appeal[^c-fb3c853b3cbbc40945255fc4fd1b31d0][^c-adeb39cb0bc7be5288c354a29e25996d]
 
@@ -403,7 +680,9 @@ for the purpose of determining whether there has been a material change of circu
 
 ## 15A. Requirement to provide fresh signatures[^c-9cc646610fa4501742328feca7b38e8f]
 
-(1) A registration officer may send to any person who remains an absent voter and whose signature held on the personal identifiers record is more than 5 years old a notice in writing–
+(A1)[^c-21a92d77147f2bf88544bec8bb8edef5] This regulation does not apply to an elector or proxy so far as that elector or proxy remains entitled to vote by post at a local government election in Scotland.
+
+(1) A registration officer must every year by 31 January[^c-921d1c45447752d543de4cef06402111] send to any person who remains an absent voter and whose signature held on the personal identifiers record is more than 5 years old a notice in writing–
 
 - (a) requiring that person to provide a fresh signature; and
 - (b) informing that person of the date (6 weeks from the date of sending the notice) on which that person would cease to be entitled to vote by post or by proxy in the event of a failure or refusal to provide a fresh signature.
@@ -457,6 +736,15 @@ Where a registration officer may be required to send a person a notice under reg
 - (b) the absent voter does not, for that reason, cease to be entitled to vote by post or by proxy for a failure to provide a fresh signature,
 - (c) the registration officer does not, for that reason, require to remove that person’s entry from the absent voting records due to failure to provide a fresh signature, and
 - (d) the registration officer must send a notice under regulation 15A(1) and (2) to that person by 31 January 2027.
+
+## 15E. Requirement to notify certain electors and proxies that postal vote entitlement is to end[^c-9f200daa7f560633ad9a9a5c497451f8]
+
+(1) This regulation applies in respect of an elector or proxy who remains entitled to vote by post at a local government election by virtue of an entitlement which was granted for the maximum period (“**the relevant person**”).
+
+(2) The registration officer must, before the end of the maximum period, send to the relevant person—
+
+- (a) a notice informing them of the date on which the relevant person’s entitlement to vote by post is to end,
+- (b) information about how to make a fresh application to vote by post (as elector or, as the case may be, as proxy).
 
 ## 16. Records and lists kept under Schedule 4[^c-1e68426ce34440dad66eba3966403140]
 
@@ -689,33 +977,53 @@ Regulation 19 makes provision for the marked register to indicate who is entitle
 
 [^f00003]: Footnote: S.I. [2001/497](https://www.legislation.gov.uk/uksi/2001/497), which was amended by S.I. [2001/1749](https://www.legislation.gov.uk/uksi/2001/1749), S.I. [2002/1872](https://www.legislation.gov.uk/uksi/2002/1872), S.I. [2004/1771](https://www.legislation.gov.uk/uksi/2004/1771) and [1960](https://www.legislation.gov.uk/uksi/2004/1960), S.I. [2005/2114](https://www.legislation.gov.uk/uksi/2005/2114) and S.I. [2006/594](https://www.legislation.gov.uk/uksi/2006/594) and [834](https://www.legislation.gov.uk/uksi/2006/834).
 
-[^c-4e96d38e88f436bee7492c1bec118e2b]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2007/170/regulation/2/1) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [6](https://www.legislation.gov.uk/ssi/2009/35/regulation/6)
+[^c-4e96d38e88f436bee7492c1bec118e2b]: Textual amendment: Words in reg. 2(1) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [6](https://www.legislation.gov.uk/ssi/2009/35/regulation/6)
+
+[^c-d3b3636bce22bfb2a9efbc6a67926745]: Textual amendment: Words in reg. 2(1) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [7(a)](https://www.legislation.gov.uk/ssi/2026/122/regulation/7/a)
+
+[^c-3c71320903a772b1a32e8b87e78a7ca1]: Textual amendment: Words in reg. 2(1) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [7(b)](https://www.legislation.gov.uk/ssi/2026/122/regulation/7/b)
 
 [^f00004]: Footnote: [2000 c. 2](https://www.legislation.gov.uk/ukpga/2000/2), to which there are no relevant amendments.
 
-[^c-c58ecc0d3eb37489345c9cfffc61c089]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/ssi/2007/170/regulation/2/1) substituted (1.10.2011) by [The Postal Services Act 2011 (Consequential Modifications and Amendments) Order 2011 (S.I. 2011/2085)](https://www.legislation.gov.uk/uksi/2011/2085), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/2085/article/1/2), [Sch. 1 para. 68](https://www.legislation.gov.uk/uksi/2011/2085/schedule/1/paragraph/68)
+[^c-306afc1a968669e97a4e8d9f0fcbc8d7]: Textual amendment: Words in reg. 2(1) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [7(c)](https://www.legislation.gov.uk/ssi/2026/122/regulation/7/c)
 
-[^c-1e10701f70523464705ae31eacd83d94]: Textual amendment: [Reg. 2(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/2/2) omitted (31.3.2009) by virtue of [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [5(1)](https://www.legislation.gov.uk/ssi/2009/35/regulation/5/1)
+[^c-c58ecc0d3eb37489345c9cfffc61c089]: Textual amendment: Words in reg. 2(1) substituted (1.10.2011) by [The Postal Services Act 2011 (Consequential Modifications and Amendments) Order 2011 (S.I. 2011/2085)](https://www.legislation.gov.uk/uksi/2011/2085), [art. 1(2)](https://www.legislation.gov.uk/uksi/2011/2085/article/1/2), [Sch. 1 para. 68](https://www.legislation.gov.uk/uksi/2011/2085/schedule/1/paragraph/68)
 
-[^c-a39f197ec9b0c495098a07683f02550c]: Textual amendment: [Reg. 2A](https://www.legislation.gov.uk/ssi/2007/170/regulation/2A) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [5(2)](https://www.legislation.gov.uk/ssi/2009/35/regulation/5/2)
+[^c-1e10701f70523464705ae31eacd83d94]: Textual amendment: Reg. 2(2) omitted (31.3.2009) by virtue of [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [5(1)](https://www.legislation.gov.uk/ssi/2009/35/regulation/5/1)
+
+[^c-a39f197ec9b0c495098a07683f02550c]: Textual amendment: Reg. 2A inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [5(2)](https://www.legislation.gov.uk/ssi/2009/35/regulation/5/2)
 
 [^c-ea2a57ef43390d92b55d7103dff0b761]: Commencement: [Reg. 3](https://www.legislation.gov.uk/ssi/2007/170/regulation/3) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-5cea6df5c6ce5a6d824a75d8e77889bd]: Textual amendment: [Reg. 3(2)(f)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/2/f)[(g)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/2/g) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(2)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/2)
+[^c-a702b20a0599d67ea605e80b4557368a]: Textual amendment: Reg. 3(2)(aa) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [8(a)](https://www.legislation.gov.uk/ssi/2026/122/regulation/8/a)
 
-[^c-389c447863ca5c7c0aade5c740eca925]: Textual amendment: [Reg. 3(3)-(3B)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/3) substituted for [reg. 3(3)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/3) (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(3)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/3)
+[^c-5cea6df5c6ce5a6d824a75d8e77889bd]: Textual amendment: Reg. 3(2)(f)(g) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(2)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/2)
 
-[^c-91fcbb9ca0cf83d65b03cd578a952b67]: Textual amendment: Words in [reg. 3(4)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/4) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(4)(a)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/4/a)
+[^c-389c447863ca5c7c0aade5c740eca925]: Textual amendment: Reg. 3(3)-(3B) substituted for reg. 3(3) (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(3)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/3)
 
-[^c-36f3deeb954ba81ca06017ef885dff7f]: Textual amendment: [Reg. 3(4)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/4/a)[(b)](https://www.legislation.gov.uk/ssi/2007/170/regulation/3/4/b) omitted (31.3.2009) by virtue of [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(4)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/4/b)
+[^c-be5b7d86523fa602833f6e82470e3ffe]: Textual amendment: Reg. 3(3ZA) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [8(b)](https://www.legislation.gov.uk/ssi/2026/122/regulation/8/b)
 
-[^c-3175694cf83ada55813d5a216d0508a2]: Textual amendment: [Reg. 4](https://www.legislation.gov.uk/ssi/2007/170/regulation/4) substituted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [8](https://www.legislation.gov.uk/ssi/2009/35/regulation/8)
+[^c-3e2fd42333c2880fb429e9b365669f6a]: Textual amendment: Words in reg. 3(4) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [8(c)](https://www.legislation.gov.uk/ssi/2026/122/regulation/8/c)
+
+[^c-91fcbb9ca0cf83d65b03cd578a952b67]: Textual amendment: Words in reg. 3(4) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(4)(a)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/4/a)
+
+[^c-36f3deeb954ba81ca06017ef885dff7f]: Textual amendment: Reg. 3(4)(a)(b) omitted (31.3.2009) by virtue of [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [7(4)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/7/4/b)
+
+[^c-2a0896ab941f88cc66ed49ec0f6222ec]: Textual amendment: Reg. 3(7)-(12) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [8(d)](https://www.legislation.gov.uk/ssi/2026/122/regulation/8/d)
+
+[^c-3175694cf83ada55813d5a216d0508a2]: Textual amendment: Reg. 4 substituted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [8](https://www.legislation.gov.uk/ssi/2009/35/regulation/8)
 
 [^c-c3226f36c6b6633fbd01813b56b161af]: Commencement: [Reg. 5](https://www.legislation.gov.uk/ssi/2007/170/regulation/5) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
 [^c-58cb2d7c9a3aa40b0afa22eb55ead457]: Commencement: [Reg. 6](https://www.legislation.gov.uk/ssi/2007/170/regulation/6) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-8c42381e56c5cc77db589bb6a449ed3e]: Textual amendment: [Reg. 7](https://www.legislation.gov.uk/ssi/2007/170/regulation/7) substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [4](https://www.legislation.gov.uk/ssi/2021/317/regulation/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-8c42381e56c5cc77db589bb6a449ed3e]: Textual amendment: Reg. 7 substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [4](https://www.legislation.gov.uk/ssi/2021/317/regulation/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+
+[^c-4c8cc4beb791de485ee93161ec0695e7]: Textual amendment: Word in reg. 7(c) omitted (3.11.2026) by virtue of [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [9(a)](https://www.legislation.gov.uk/ssi/2026/122/regulation/9/a)
+
+[^c-8447ce99605a603ee4de57e52e026d4e]: Textual amendment: Words in reg. 7(d) substituted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [9(b)](https://www.legislation.gov.uk/ssi/2026/122/regulation/9/b)
+
+[^c-ff8afae13ab67c4b6bbd3b230d3e597b]: Textual amendment: Reg. 7(e) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [9(c)](https://www.legislation.gov.uk/ssi/2026/122/regulation/9/c)
 
 [^c-cb310b38ca4f7b8ad950f0129d48534a]: Commencement: [Reg. 8](https://www.legislation.gov.uk/ssi/2007/170/regulation/8) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
@@ -725,79 +1033,95 @@ Regulation 19 makes provision for the marked register to indicate who is entitle
 
 [^f00007]: Footnote: [1989 c. 44](https://www.legislation.gov.uk/ukpga/1989/44).
 
-[^c-6c2978fa9188e39ddb080634868222e9]: Textual amendment: [Reg. 8(2)(e)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/2/e) substituted (14.5.2009) by [The Health Care and Associated Professions (Miscellaneous Amendments and Practitioner Psychologists) Order 2009 (S.I. 2009/1182)](https://www.legislation.gov.uk/uksi/2009/1182), [art. 1(2)(e)](https://www.legislation.gov.uk/uksi/2009/1182/article/1/2/e), [Sch. 4 para. 43](https://www.legislation.gov.uk/uksi/2009/1182/schedule/4/paragraph/43)
+[^c-6c2978fa9188e39ddb080634868222e9]: Textual amendment: Reg. 8(2)(e) substituted (14.5.2009) by [The Health Care and Associated Professions (Miscellaneous Amendments and Practitioner Psychologists) Order 2009 (S.I. 2009/1182)](https://www.legislation.gov.uk/uksi/2009/1182), [art. 1(2)(e)](https://www.legislation.gov.uk/uksi/2009/1182/article/1/2/e), [Sch. 4 para. 43](https://www.legislation.gov.uk/uksi/2009/1182/schedule/4/paragraph/43)
 
 [^f00009]: Footnote: [1993 c. 21](https://www.legislation.gov.uk/ukpga/1993/21).
 
 [^f00010]: Footnote: [1994 c. 17](https://www.legislation.gov.uk/ukpga/1994/17).
 
-[^c-ff73df408c8676cecb77ac0d963c6d06]: Textual amendment: [Reg. 8(2)(i)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/2/i) omitted (1.7.2009) by virtue of [The Health Care and Associated Professions (Miscellaneous Amendments and Practitioner Psychologists) Order 2009 (S.I. 2009/1182)](https://www.legislation.gov.uk/uksi/2009/1182), [art. 1(9)](https://www.legislation.gov.uk/uksi/2009/1182/article/1/9), [Sch. 4 para. 17](https://www.legislation.gov.uk/uksi/2009/1182/schedule/4/paragraph/17); [S.I. 2009/1357](https://www.legislation.gov.uk/uksi/2009/1357), [art. 2(1)(c)](https://www.legislation.gov.uk/uksi/2009/1357/article/2/1/c)
+[^c-ff73df408c8676cecb77ac0d963c6d06]: Textual amendment: Reg. 8(2)(i) omitted (1.7.2009) by virtue of [The Health Care and Associated Professions (Miscellaneous Amendments and Practitioner Psychologists) Order 2009 (S.I. 2009/1182)](https://www.legislation.gov.uk/uksi/2009/1182), [art. 1(9)](https://www.legislation.gov.uk/uksi/2009/1182/article/1/9), [Sch. 4 para. 17](https://www.legislation.gov.uk/uksi/2009/1182/schedule/4/paragraph/17); [S.I. 2009/1357](https://www.legislation.gov.uk/uksi/2009/1357), [art. 2(1)(c)](https://www.legislation.gov.uk/uksi/2009/1357/article/2/1/c)
 
-[^c-7342c6d245cfb08f7e0d784d0b9534ed]: Textual amendment: Words in [reg. 8(2)(j)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/2/j) substituted (2.12.2019) by [The Children and Social Work Act 2017 (Consequential Amendments) (Social Workers) Regulations 2019 (S.I. 2019/1094)](https://www.legislation.gov.uk/uksi/2019/1094), [reg. 1](https://www.legislation.gov.uk/uksi/2019/1094/regulation/1), [Sch. 3 para. 15](https://www.legislation.gov.uk/uksi/2019/1094/schedule/3/paragraph/15); [S.I. 2019/1436](https://www.legislation.gov.uk/uksi/2019/1436), [reg. 2(b)](https://www.legislation.gov.uk/uksi/2019/1436/regulation/2/b)
+[^c-7342c6d245cfb08f7e0d784d0b9534ed]: Textual amendment: Words in reg. 8(2)(j) substituted (2.12.2019) by [The Children and Social Work Act 2017 (Consequential Amendments) (Social Workers) Regulations 2019 (S.I. 2019/1094)](https://www.legislation.gov.uk/uksi/2019/1094), [reg. 1](https://www.legislation.gov.uk/uksi/2019/1094/regulation/1), [Sch. 3 para. 15](https://www.legislation.gov.uk/uksi/2019/1094/schedule/3/paragraph/15); [S.I. 2019/1436](https://www.legislation.gov.uk/uksi/2019/1436), [reg. 2(b)](https://www.legislation.gov.uk/uksi/2019/1436/regulation/2/b)
 
-[^c-abd3a25037aa216a94ee9d23602e50ae]: Textual amendment: Words in [reg. 8(2)(k)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/2/k) substituted (1.4.2011) by [The Public Services Reform (Scotland) Act 2010 (Consequential Modifications) Order 2011 (S.S.I. 2011/211)](https://www.legislation.gov.uk/ssi/2011/211), [art. 1](https://www.legislation.gov.uk/ssi/2011/211/article/1), [sch. 1 para. 40](https://www.legislation.gov.uk/ssi/2011/211/schedule/1/paragraph/40)
+[^c-abd3a25037aa216a94ee9d23602e50ae]: Textual amendment: Words in reg. 8(2)(k) substituted (1.4.2011) by [The Public Services Reform (Scotland) Act 2010 (Consequential Modifications) Order 2011 (S.S.I. 2011/211)](https://www.legislation.gov.uk/ssi/2011/211), [art. 1](https://www.legislation.gov.uk/ssi/2011/211/article/1), [sch. 1 para. 40](https://www.legislation.gov.uk/ssi/2011/211/schedule/1/paragraph/40)
 
 [^f00013]: Footnote: [2003 asp 13](https://www.legislation.gov.uk/asp/2003/13).
 
-[^c-43cec064f68ae753918d4bd470068870]: Textual amendment: Word in [reg. 8(6)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/a) omitted (26.7.2021) by virtue of [The Disability Assistance for Children and Young People (Consequential Amendment and Transitional Provision) (Scotland) Regulations 2021 (S.S.I. 2021/73)](https://www.legislation.gov.uk/ssi/2021/73), [regs. 1](https://www.legislation.gov.uk/ssi/2021/73/regulation/1), [12(a)](https://www.legislation.gov.uk/ssi/2021/73/regulation/12/a) (with [reg. 19](https://www.legislation.gov.uk/ssi/2021/73/regulation/19))
+[^c-43cec064f68ae753918d4bd470068870]: Textual amendment: Word in reg. 8(6)(a) omitted (26.7.2021) by virtue of [The Disability Assistance for Children and Young People (Consequential Amendment and Transitional Provision) (Scotland) Regulations 2021 (S.S.I. 2021/73)](https://www.legislation.gov.uk/ssi/2021/73), [regs. 1](https://www.legislation.gov.uk/ssi/2021/73/regulation/1), [12(a)](https://www.legislation.gov.uk/ssi/2021/73/regulation/12/a) (with [reg. 19](https://www.legislation.gov.uk/ssi/2021/73/regulation/19))
 
-[^c-6c11776dc637662495ee5aa9456865f6]: Textual amendment: [Reg. 8(6)(aa)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/aa) inserted (26.7.2021) by [The Disability Assistance for Children and Young People (Consequential Amendment and Transitional Provision) (Scotland) Regulations 2021 (S.S.I. 2021/73)](https://www.legislation.gov.uk/ssi/2021/73), [regs. 1](https://www.legislation.gov.uk/ssi/2021/73/regulation/1), [12(b)](https://www.legislation.gov.uk/ssi/2021/73/regulation/12/b) (with [reg. 19](https://www.legislation.gov.uk/ssi/2021/73/regulation/19))
+[^c-6c11776dc637662495ee5aa9456865f6]: Textual amendment: Reg. 8(6)(aa) inserted (26.7.2021) by [The Disability Assistance for Children and Young People (Consequential Amendment and Transitional Provision) (Scotland) Regulations 2021 (S.S.I. 2021/73)](https://www.legislation.gov.uk/ssi/2021/73), [regs. 1](https://www.legislation.gov.uk/ssi/2021/73/regulation/1), [12(b)](https://www.legislation.gov.uk/ssi/2021/73/regulation/12/b) (with [reg. 19](https://www.legislation.gov.uk/ssi/2021/73/regulation/19))
 
-[^c-853ae8d2800747c5f32960d8abee6761]: Textual amendment: Word in [reg. 8(6)(aa)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/aa) omitted (21.3.2022) by virtue of [The Disability Assistance for Working Age People (Consequential and Miscellaneous Amendment and Transitional Provision) (Scotland) Regulations 2022 (S.S.I. 2022/31)](https://www.legislation.gov.uk/ssi/2022/31), [regs. 1](https://www.legislation.gov.uk/ssi/2022/31/regulation/1), [12(a)](https://www.legislation.gov.uk/ssi/2022/31/regulation/12/a) (with [reg. 20](https://www.legislation.gov.uk/ssi/2022/31/regulation/20))
+[^c-853ae8d2800747c5f32960d8abee6761]: Textual amendment: Word in reg. 8(6)(aa) omitted (21.3.2022) by virtue of [The Disability Assistance for Working Age People (Consequential and Miscellaneous Amendment and Transitional Provision) (Scotland) Regulations 2022 (S.S.I. 2022/31)](https://www.legislation.gov.uk/ssi/2022/31), [regs. 1](https://www.legislation.gov.uk/ssi/2022/31/regulation/1), [12(a)](https://www.legislation.gov.uk/ssi/2022/31/regulation/12/a) (with [reg. 20](https://www.legislation.gov.uk/ssi/2022/31/regulation/20))
 
-[^c-c1b794a290325a88c6e7c9ee15cbf27e]: Textual amendment: [Reg. 8(6)(ab)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/ab) inserted (21.3.2022) by [The Disability Assistance for Working Age People (Consequential and Miscellaneous Amendment and Transitional Provision) (Scotland) Regulations 2022 (S.S.I. 2022/31)](https://www.legislation.gov.uk/ssi/2022/31), [regs. 1](https://www.legislation.gov.uk/ssi/2022/31/regulation/1), [12(b)](https://www.legislation.gov.uk/ssi/2022/31/regulation/12/b) (with [reg. 20](https://www.legislation.gov.uk/ssi/2022/31/regulation/20))
+[^c-c1b794a290325a88c6e7c9ee15cbf27e]: Textual amendment: Reg. 8(6)(ab) inserted (21.3.2022) by [The Disability Assistance for Working Age People (Consequential and Miscellaneous Amendment and Transitional Provision) (Scotland) Regulations 2022 (S.S.I. 2022/31)](https://www.legislation.gov.uk/ssi/2022/31), [regs. 1](https://www.legislation.gov.uk/ssi/2022/31/regulation/1), [12(b)](https://www.legislation.gov.uk/ssi/2022/31/regulation/12/b) (with [reg. 20](https://www.legislation.gov.uk/ssi/2022/31/regulation/20))
 
-[^c-5f1ab8b430a08cdb6dd7765e42018346]: Textual amendment: Words in [reg. 8(6)(b)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/b) inserted (11.6.2013) by [The Welfare Reform (Consequential Amendments) (Scotland) (No. 3) Regulations 2013 (S.S.I. 2013/142)](https://www.legislation.gov.uk/ssi/2013/142), [regs. 1](https://www.legislation.gov.uk/ssi/2013/142/regulation/1), [10](https://www.legislation.gov.uk/ssi/2013/142/regulation/10)
+[^c-5f1ab8b430a08cdb6dd7765e42018346]: Textual amendment: Words in reg. 8(6)(b) inserted (11.6.2013) by [The Welfare Reform (Consequential Amendments) (Scotland) (No. 3) Regulations 2013 (S.S.I. 2013/142)](https://www.legislation.gov.uk/ssi/2013/142), [regs. 1](https://www.legislation.gov.uk/ssi/2013/142/regulation/1), [10](https://www.legislation.gov.uk/ssi/2013/142/regulation/10)
 
-[^c-8971acbed122ea9f222ed4bf5fecc285]: Textual amendment: Word in [reg. 8(6)(b)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/b) inserted (21.3.2025) by [The Disability Assistance (Scottish Adult Disability Living Allowance) (Consequential Amendment, Revocation and Saving Provision) Regulations 2024 (S.S.I. 2024/311)](https://www.legislation.gov.uk/ssi/2024/311), [regs. 1](https://www.legislation.gov.uk/ssi/2024/311/regulation/1), [13(a)](https://www.legislation.gov.uk/ssi/2024/311/regulation/13/a)
+[^c-8971acbed122ea9f222ed4bf5fecc285]: Textual amendment: Word in reg. 8(6)(b) inserted (21.3.2025) by [The Disability Assistance (Scottish Adult Disability Living Allowance) (Consequential Amendment, Revocation and Saving Provision) Regulations 2024 (S.S.I. 2024/311)](https://www.legislation.gov.uk/ssi/2024/311), [regs. 1](https://www.legislation.gov.uk/ssi/2024/311/regulation/1), [13(a)](https://www.legislation.gov.uk/ssi/2024/311/regulation/13/a)
 
-[^c-0460a75512a6458ef42f2a266b967ba0]: Textual amendment: [Reg. 8(6)(c)](https://www.legislation.gov.uk/ssi/2007/170/regulation/8/6/c) inserted (21.3.2025) by [The Disability Assistance (Scottish Adult Disability Living Allowance) (Consequential Amendment, Revocation and Saving Provision) Regulations 2024 (S.S.I. 2024/311)](https://www.legislation.gov.uk/ssi/2024/311), [regs. 1](https://www.legislation.gov.uk/ssi/2024/311/regulation/1), [13(b)](https://www.legislation.gov.uk/ssi/2024/311/regulation/13/b)
+[^c-0460a75512a6458ef42f2a266b967ba0]: Textual amendment: Reg. 8(6)(c) inserted (21.3.2025) by [The Disability Assistance (Scottish Adult Disability Living Allowance) (Consequential Amendment, Revocation and Saving Provision) Regulations 2024 (S.S.I. 2024/311)](https://www.legislation.gov.uk/ssi/2024/311), [regs. 1](https://www.legislation.gov.uk/ssi/2024/311/regulation/1), [13(b)](https://www.legislation.gov.uk/ssi/2024/311/regulation/13/b)
 
 [^c-f1a372d7897873cdbecee65aefee9848]: Commencement: [Reg. 9](https://www.legislation.gov.uk/ssi/2007/170/regulation/9) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-082d0d4646940e7a4c9bc77417666b10]: Textual amendment: Words in [reg. 9(2)(a)(i)](https://www.legislation.gov.uk/ssi/2007/170/regulation/9/2/a/i) substituted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(a)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/a)
+[^c-082d0d4646940e7a4c9bc77417666b10]: Textual amendment: Words in reg. 9(2)(a)(i) substituted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(a)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/a)
 
-[^c-c92310e3b7a4528d1ef0fc9eb2816f55]: Textual amendment: Words in [reg. 9(4)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/9/4/a) substituted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(a)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/a)
+[^c-c92310e3b7a4528d1ef0fc9eb2816f55]: Textual amendment: Words in reg. 9(4)(a) substituted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(a)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/a)
 
-[^c-4b6ff0d1328ee85de122da52893c7d76]: Textual amendment: [Reg. 9A](https://www.legislation.gov.uk/ssi/2007/170/regulation/9A) inserted (2.4.2020) by [Scottish Elections (Franchise and Representation) Act 2020 (asp 6)](https://www.legislation.gov.uk/asp/2020/6), [s. 12(1)](https://www.legislation.gov.uk/asp/2020/6/section/12/1), [sch. para. 1(2)](https://www.legislation.gov.uk/asp/2020/6/schedule/paragraph/1/2)
+[^c-4b6ff0d1328ee85de122da52893c7d76]: Textual amendment: Reg. 9A inserted (2.4.2020) by [Scottish Elections (Franchise and Representation) Act 2020 (asp 6)](https://www.legislation.gov.uk/asp/2020/6), [s. 12(1)](https://www.legislation.gov.uk/asp/2020/6/section/12/1), [sch. para. 1(2)](https://www.legislation.gov.uk/asp/2020/6/schedule/paragraph/1/2)
 
 [^c-082bce63b71d226e4dff0d53e681054a]: Commencement: [Reg. 10](https://www.legislation.gov.uk/ssi/2007/170/regulation/10) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-5e9fcd224bcd788c5a0c46d47cdc3c82]: Textual amendment: [Reg. 10(3A)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/3A)[(3B)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/3B) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [3(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/3/1) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-5e9fcd224bcd788c5a0c46d47cdc3c82]: Textual amendment: Reg. 10(3A)(3B) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [3(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/3/1) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
 
-[^c-224255da89a310fbee73e6b273e63b9d]: Textual amendment: [Reg. 10(5A)-(5D)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/5A) inserted (1.12.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment (No. 2) Regulations 2016 (S.S.I. 2016/264)](https://www.legislation.gov.uk/ssi/2016/264), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/1), [3](https://www.legislation.gov.uk/ssi/2016/264/regulation/3) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/2))
+[^c-224255da89a310fbee73e6b273e63b9d]: Textual amendment: Reg. 10(5A)-(5D) inserted (1.12.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment (No. 2) Regulations 2016 (S.S.I. 2016/264)](https://www.legislation.gov.uk/ssi/2016/264), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/1), [3](https://www.legislation.gov.uk/ssi/2016/264/regulation/3) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/2))
 
-[^c-29eb10f8208421e690979dda367ae1b3]: Textual amendment: [Reg. 10(5E)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/5E) substituted for [reg. 10(5E)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/5E)[(5F)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/5F) (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [6(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/6/1) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-29eb10f8208421e690979dda367ae1b3]: Textual amendment: Reg. 10(5E) substituted for reg. 10(5E)[(5F)](https://www.legislation.gov.uk/ssi/2007/170/regulation/10/5F) (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [6(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/6/1) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+
+[^c-39513ded44087d7e9e830fafa59a8907]: Textual amendment: Reg. 10(5F) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [10](https://www.legislation.gov.uk/ssi/2026/122/regulation/10)
+
+[^c-7dc208889546acd6acb35e7dd3d111bb]: Textual amendment: Reg. 10(5G)-(5J) inserted (13.11.2026) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2026 (S.S.I. 2026/251)](https://www.legislation.gov.uk/ssi/2026/251), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2026/251/regulation/1/1), [3](https://www.legislation.gov.uk/ssi/2026/251/regulation/3) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2026/251/regulation/1/2))
 
 [^c-317753d0ea6afcc4becebdaebc65e27c]: Commencement: [Reg. 11](https://www.legislation.gov.uk/ssi/2007/170/regulation/11) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-1d5301e17c224f30b34e1345de55c2c1]: Textual amendment: Words in [reg. 11(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/2) substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-1d5301e17c224f30b34e1345de55c2c1]: Textual amendment: Words in reg. 11(2) substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
 
-[^c-05c4ff136dabbb77cd86d868235b5dfb]: Textual amendment: Words in [reg. 11(3)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/3) substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(3)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/3) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-05c4ff136dabbb77cd86d868235b5dfb]: Textual amendment: Words in reg. 11(3) substituted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(3)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/3) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
 
-[^c-59ff48c29bea38704eb49996e5aed2e7]: Textual amendment: Word in [reg. 11(4)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/a) omitted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(a)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/a) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
+[^c-ac880da12e0279625a851bfbfe9b9b96]: Textual amendment: Words in reg. 11(3) substituted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [11(a)](https://www.legislation.gov.uk/ssi/2026/122/regulation/11/a)
 
-[^c-8fdd540be5428dc1e3f9664581bed2a5]: Textual amendment: [Reg. 11(4)(aa)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/aa) inserted (23.4.2017) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2017 (S.S.I. 2017/64)](https://www.legislation.gov.uk/ssi/2017/64), [regs. 1](https://www.legislation.gov.uk/ssi/2017/64/regulation/1), [2](https://www.legislation.gov.uk/ssi/2017/64/regulation/2)
+[^c-59ff48c29bea38704eb49996e5aed2e7]: Textual amendment: Word in reg. 11(4)(a) omitted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(a)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/a) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
 
-[^c-bd76a50d13d0292badffb06049036c85]: Textual amendment: Word in [reg. 11(4)(aa)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/aa) inserted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(b)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/b) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
+[^c-8fdd540be5428dc1e3f9664581bed2a5]: Textual amendment: Reg. 11(4)(aa) inserted (23.4.2017) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2017 (S.S.I. 2017/64)](https://www.legislation.gov.uk/ssi/2017/64), [regs. 1](https://www.legislation.gov.uk/ssi/2017/64/regulation/1), [2](https://www.legislation.gov.uk/ssi/2017/64/regulation/2)
 
-[^c-d632c09c6fb8f23207b8f564e2198864]: Textual amendment: [Reg. 11(4)(aaa)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/aaa) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [3(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/3/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-bd76a50d13d0292badffb06049036c85]: Textual amendment: Word in reg. 11(4)(aa) inserted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(b)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/b) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
 
-[^c-cbaf20afb13d05e7aa329d607c84e9b8]: Textual amendment: [Reg. 11(4)(ab)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/ab) inserted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(c)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/c) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
+[^c-d632c09c6fb8f23207b8f564e2198864]: Textual amendment: Reg. 11(4)(aaa) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [3(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/3/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
 
-[^c-d770a4fa98a20fdaac44c595895af35e]: Textual amendment: [Reg. 11(4)(c)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4/c) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [6(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/6/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-cbaf20afb13d05e7aa329d607c84e9b8]: Textual amendment: Reg. 11(4)(ab) inserted (temp.) (23.9.2020) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Amendment) (Coronavirus) (Scotland) Regulations 2020 (S.S.I. 2020/240)](https://www.legislation.gov.uk/ssi/2020/240), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2020/240/regulation/1/1), [3(c)](https://www.legislation.gov.uk/ssi/2020/240/regulation/3/c) (with [reg. 5](https://www.legislation.gov.uk/ssi/2020/240/regulation/5))
 
-[^c-1523e385e5b94f1ba801d8e5c239984b]: Textual amendment: [Reg. 11(4A)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4A)[(4B)](https://www.legislation.gov.uk/ssi/2007/170/regulation/11/4B) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(4)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+[^c-d770a4fa98a20fdaac44c595895af35e]: Textual amendment: Reg. 11(4)(c) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [6(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/6/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+
+[^c-a62fa6523fcab942da6287c3d6e34c0e]: Textual amendment: Reg. 11(4)(d) inserted (13.11.2026) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment (No. 2) Regulations 2026 (S.S.I. 2026/263)](https://www.legislation.gov.uk/ssi/2026/263), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2026/263/regulation/1/1), [2](https://www.legislation.gov.uk/ssi/2026/263/regulation/2) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2026/263/regulation/1/2))
+
+[^c-1523e385e5b94f1ba801d8e5c239984b]: Textual amendment: Reg. 11(4A)(4B) inserted (30.10.2021) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2021 (S.S.I. 2021/317)](https://www.legislation.gov.uk/ssi/2021/317), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/1), [5(4)](https://www.legislation.gov.uk/ssi/2021/317/regulation/5/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2021/317/regulation/1/2))
+
+[^c-49fb444fdf0480fd5d72f368eb951b97]: Textual amendment: Reg. 11(4C)(4D) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [11(b)](https://www.legislation.gov.uk/ssi/2026/122/regulation/11/b)
 
 [^f00014]: Footnote: [1971 c. 80](https://www.legislation.gov.uk/ukpga/1971/80).
 
+[^c-f8ad6c84aa528c1185e3c8c0487f10ef]: Textual amendment: Regs. 11A-11C inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [12](https://www.legislation.gov.uk/ssi/2026/122/regulation/12)
+
 [^c-2280c2c2b1928b019651d957cfc1ce36]: Commencement: [Reg. 12](https://www.legislation.gov.uk/ssi/2007/170/regulation/12) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-15792b2766f19082c8fd61a41850f51b]: Modification: [Reg. 12(4)](https://www.legislation.gov.uk/ssi/2007/170/regulation/12/4) applied (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [15(2)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/15/2/b)
+[^c-54078368d61941584c751d03e74f193d]: Textual amendment: Reg. 12(1A) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [13(a)](https://www.legislation.gov.uk/ssi/2026/122/regulation/13/a)
+
+[^c-15792b2766f19082c8fd61a41850f51b]: Modification: Reg. 12(4) applied (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [15(2)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/15/2/b)
+
+[^c-9eab24fdfac4a0a3c2912ccf6dad941b]: Textual amendment: Reg. 12(8A)-(8F) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [13(b)](https://www.legislation.gov.uk/ssi/2026/122/regulation/13/b)
 
 [^c-fb3c853b3cbbc40945255fc4fd1b31d0]: Commencement: [Reg. 13](https://www.legislation.gov.uk/ssi/2007/170/regulation/13) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-adeb39cb0bc7be5288c354a29e25996d]: Modification: [Reg. 13](https://www.legislation.gov.uk/ssi/2007/170/regulation/13) applied (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [15(2)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/15/2/b)
+[^c-adeb39cb0bc7be5288c354a29e25996d]: Modification: Reg. 13 applied (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [15(2)(b)](https://www.legislation.gov.uk/ssi/2009/35/regulation/15/2/b)
 
 [^f00015]: Footnote: Section 56(1)(b) was amended by Schedule 2 to the Representation of the People Act [1985 c. 50](https://www.legislation.gov.uk/ukpga/1985/50).
 
@@ -805,42 +1129,48 @@ Regulation 19 makes provision for the marked register to indicate who is entitle
 
 [^c-601952450fb77cca12cf79172d9c171b]: Commencement: [Reg. 15](https://www.legislation.gov.uk/ssi/2007/170/regulation/15) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-9cc646610fa4501742328feca7b38e8f]: Textual amendment: [Regs. 15A-15C](https://www.legislation.gov.uk/ssi/2007/170/regulation/15A) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [9](https://www.legislation.gov.uk/ssi/2009/35/regulation/9)
+[^c-9cc646610fa4501742328feca7b38e8f]: Textual amendment: Regs. 15A-15C inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [9](https://www.legislation.gov.uk/ssi/2009/35/regulation/9)
 
-[^c-e6917c9140a40aad2ca2323bc820bf26]: Textual amendment: Words in [reg. 15C](https://www.legislation.gov.uk/ssi/2007/170/regulation/15C) substituted (10.11.2011 except for the purposes of any election to be held on or before 2.5.2012) by [The Scottish Local Government Elections Order 2011 (S.S.I. 2011/399)](https://www.legislation.gov.uk/ssi/2011/399), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2011/399/regulation/1/1), [5(1)](https://www.legislation.gov.uk/ssi/2011/399/article/5/1)
+[^c-21a92d77147f2bf88544bec8bb8edef5]: Textual amendment: Reg. 15A(A1) inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [14](https://www.legislation.gov.uk/ssi/2026/122/regulation/14)
 
-[^c-d6f9d167638013732f60b8b91463f318]: Textual amendment: [Reg. 15D](https://www.legislation.gov.uk/ssi/2007/170/regulation/15D) inserted (1.12.2025) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2025 (S.S.I. 2025/263)](https://www.legislation.gov.uk/ssi/2025/263), [regs. 1](https://www.legislation.gov.uk/ssi/2025/263/regulation/1), [2](https://www.legislation.gov.uk/ssi/2025/263/regulation/2)
+[^c-921d1c45447752d543de4cef06402111]: Textual amendment: Words in reg. 15A(1) substituted (13.11.2026) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2026 (S.S.I. 2026/251)](https://www.legislation.gov.uk/ssi/2026/251), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2026/251/regulation/1/1), [4](https://www.legislation.gov.uk/ssi/2026/251/regulation/4)
+
+[^c-e6917c9140a40aad2ca2323bc820bf26]: Textual amendment: Words in reg. 15C substituted (10.11.2011 except for the purposes of any election to be held on or before 2.5.2012) by [The Scottish Local Government Elections Order 2011 (S.S.I. 2011/399)](https://www.legislation.gov.uk/ssi/2011/399), [arts. 1(1)](https://www.legislation.gov.uk/ssi/2011/399/regulation/1/1), [5(1)](https://www.legislation.gov.uk/ssi/2011/399/article/5/1)
+
+[^c-d6f9d167638013732f60b8b91463f318]: Textual amendment: Reg. 15D inserted (1.12.2025) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2025 (S.S.I. 2025/263)](https://www.legislation.gov.uk/ssi/2025/263), [regs. 1](https://www.legislation.gov.uk/ssi/2025/263/regulation/1), [2](https://www.legislation.gov.uk/ssi/2025/263/regulation/2)
+
+[^c-9f200daa7f560633ad9a9a5c497451f8]: Textual amendment: Reg. 15E inserted (3.11.2026) by [The Absent Voting (Miscellaneous Amendment) (Scotland) Regulations 2026 (S.S.I. 2026/122)](https://www.legislation.gov.uk/ssi/2026/122), [regs. 1(3)](https://www.legislation.gov.uk/ssi/2026/122/regulation/1/3), [15](https://www.legislation.gov.uk/ssi/2026/122/regulation/15)
 
 [^c-1e68426ce34440dad66eba3966403140]: Commencement: [Reg. 16](https://www.legislation.gov.uk/ssi/2007/170/regulation/16) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
 [^c-75fa33ccee08d5e392857a48be9c00c3]: Commencement: [Reg. 17](https://www.legislation.gov.uk/ssi/2007/170/regulation/17) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-7805a9e5205222e6cad1e0cacd25faf6]: Textual amendment: Words in [reg. 17](https://www.legislation.gov.uk/ssi/2007/170/regulation/17) heading omitted (1.3.2016) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(b)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/b)
+[^c-7805a9e5205222e6cad1e0cacd25faf6]: Textual amendment: Words in reg. 17 heading omitted (1.3.2016) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(b)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/b)
 
-[^c-55e1dafd8e292a7907a623d996952769]: Textual amendment: Words in [reg. 17(1)](https://www.legislation.gov.uk/ssi/2007/170/regulation/17/1) omitted (1.3.2016) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(c)(i)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/c/i)
+[^c-55e1dafd8e292a7907a623d996952769]: Textual amendment: Words in reg. 17(1) omitted (1.3.2016) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(c)(i)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/c/i)
 
-[^c-485deed44d6b8b47b4573901dc6fd91a]: Textual amendment: [Reg. 17(3)](https://www.legislation.gov.uk/ssi/2007/170/regulation/17/3) inserted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(c)(ii)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/c/ii)
+[^c-485deed44d6b8b47b4573901dc6fd91a]: Textual amendment: Reg. 17(3) inserted (1.3.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Regulations 2016 (S.S.I. 2016/8)](https://www.legislation.gov.uk/ssi/2016/8), [regs. 1](https://www.legislation.gov.uk/ssi/2016/8/regulation/1), [2(c)(ii)](https://www.legislation.gov.uk/ssi/2016/8/regulation/2/c/ii)
 
 [^c-ad73351392b6772c30840dbcafd70d04]: Commencement: [Reg. 18](https://www.legislation.gov.uk/ssi/2007/170/regulation/18) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
 [^f00016]: Footnote: S.I. [2001/497](https://www.legislation.gov.uk/uksi/2001/497), which was amended by S.I. [2001/1749](https://www.legislation.gov.uk/uksi/2001/1749), S.I. [2002/1872](https://www.legislation.gov.uk/uksi/2002/1872), S.I. [2004/1771](https://www.legislation.gov.uk/uksi/2004/1771) and [1960](https://www.legislation.gov.uk/uksi/2004/1960), S.I. [2005/2114](https://www.legislation.gov.uk/uksi/2005/2114) and S.I. [2006/594](https://www.legislation.gov.uk/uksi/2006/594) and [834](https://www.legislation.gov.uk/uksi/2006/834).
 
-[^c-f9243566ee75d185126d1cc7e6af550e]: Textual amendment: [Reg. 18(1)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18/1/a) substituted (25.5.2018) by [Data Protection Act 2018 (c. 12)](https://www.legislation.gov.uk/ukpga/2018/12), [s. 212(1)](https://www.legislation.gov.uk/ukpga/2018/12/section/212/1), [Sch. 19 para. 326(2)](https://www.legislation.gov.uk/ukpga/2018/12/schedule/19/paragraph/326/2) (with [ss. 117](https://www.legislation.gov.uk/ukpga/2018/12/section/117), [209](https://www.legislation.gov.uk/ukpga/2018/12/section/209), [210](https://www.legislation.gov.uk/ukpga/2018/12/section/210)); [S.I. 2018/625](https://www.legislation.gov.uk/uksi/2018/625), [reg. 2(1)(g)](https://www.legislation.gov.uk/uksi/2018/625/regulation/2/1/g)
+[^c-f9243566ee75d185126d1cc7e6af550e]: Textual amendment: Reg. 18(1)(a) substituted (25.5.2018) by [Data Protection Act 2018 (c. 12)](https://www.legislation.gov.uk/ukpga/2018/12), [s. 212(1)](https://www.legislation.gov.uk/ukpga/2018/12/section/212/1), [Sch. 19 para. 326(2)](https://www.legislation.gov.uk/ukpga/2018/12/schedule/19/paragraph/326/2) (with [ss. 117](https://www.legislation.gov.uk/ukpga/2018/12/section/117), [209](https://www.legislation.gov.uk/ukpga/2018/12/section/209), [210](https://www.legislation.gov.uk/ukpga/2018/12/section/210)); [S.I. 2018/625](https://www.legislation.gov.uk/uksi/2018/625), [reg. 2(1)(g)](https://www.legislation.gov.uk/uksi/2018/625/regulation/2/1/g)
 
-[^c-dbeb73e1cc89f987e0163478347e73d2]: Textual amendment: Words in [reg. 18(1)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18/1/a) substituted (5.2.2026) by [The Data (Use and Access) Act 2025 (Consequential and Other Amendments) Regulations 2025 (S.I. 2025/1331)](https://www.legislation.gov.uk/uksi/2025/1331), [regs. 2(3)](https://www.legislation.gov.uk/uksi/2025/1331/regulation/2/3), [7](https://www.legislation.gov.uk/uksi/2025/1331/regulation/7); [S.I. 2026/82](https://www.legislation.gov.uk/uksi/2026/82), [reg. 2(n)](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/n)
+[^c-dbeb73e1cc89f987e0163478347e73d2]: Textual amendment: Words in reg. 18(1)(a) substituted (5.2.2026) by [The Data (Use and Access) Act 2025 (Consequential and Other Amendments) Regulations 2025 (S.I. 2025/1331)](https://www.legislation.gov.uk/uksi/2025/1331), [regs. 2(3)](https://www.legislation.gov.uk/uksi/2025/1331/regulation/2/3), [7](https://www.legislation.gov.uk/uksi/2025/1331/regulation/7); [S.I. 2026/82](https://www.legislation.gov.uk/uksi/2026/82), [reg. 2(n)](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/n)
 
-[^c-ef381d960301148354906c2a5853a6c5]: Textual amendment: Words in [reg. 18(1)(a)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18/1/a) substituted (31.12.2020) by [The Data Protection, Privacy and Electronic Communications (Amendments etc) (EU Exit) Regulations 2019 (S.I. 2019/419)](https://www.legislation.gov.uk/uksi/2019/419), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/419/regulation/1/2), [Sch. 3 para. 65(2)](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/65/2) (with [Sch. 3 para. 112](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/112)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
+[^c-ef381d960301148354906c2a5853a6c5]: Textual amendment: Words in reg. 18(1)(a) substituted (31.12.2020) by [The Data Protection, Privacy and Electronic Communications (Amendments etc) (EU Exit) Regulations 2019 (S.I. 2019/419)](https://www.legislation.gov.uk/uksi/2019/419), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/419/regulation/1/2), [Sch. 3 para. 65(2)](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/65/2) (with [Sch. 3 para. 112](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/112)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
-[^c-7244779b05d6f2faa7eae7c49a51b64c]: Textual amendment: [Reg. 18(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18/2) substituted (31.12.2020) by [The Data Protection, Privacy and Electronic Communications (Amendments etc) (EU Exit) Regulations 2019 (S.I. 2019/419)](https://www.legislation.gov.uk/uksi/2019/419), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/419/regulation/1/2), [Sch. 3 para. 65(3)](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/65/3) (with [Sch. 3 para. 112](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/112)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
+[^c-7244779b05d6f2faa7eae7c49a51b64c]: Textual amendment: Reg. 18(2) substituted (31.12.2020) by [The Data Protection, Privacy and Electronic Communications (Amendments etc) (EU Exit) Regulations 2019 (S.I. 2019/419)](https://www.legislation.gov.uk/uksi/2019/419), [reg. 1(2)](https://www.legislation.gov.uk/uksi/2019/419/regulation/1/2), [Sch. 3 para. 65(3)](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/65/3) (with [Sch. 3 para. 112](https://www.legislation.gov.uk/uksi/2019/419/schedule/3/paragraph/112)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
-[^c-336db0158aa9694e08d1d140a0f46d77]: Textual amendment: [Reg. 18A](https://www.legislation.gov.uk/ssi/2007/170/regulation/18A) inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [10](https://www.legislation.gov.uk/ssi/2009/35/regulation/10)
+[^c-336db0158aa9694e08d1d140a0f46d77]: Textual amendment: Reg. 18A inserted (31.3.2009) by [The Absent Voting at Scottish Local Government Elections (Provision of Personal Identifiers) Regulations 2009 (S.S.I. 2009/35)](https://www.legislation.gov.uk/ssi/2009/35), [regs. 1](https://www.legislation.gov.uk/ssi/2009/35/regulation/1), [10](https://www.legislation.gov.uk/ssi/2009/35/regulation/10)
 
-[^c-a4398eab565b7f29fc4c6844fcab322b]: Textual amendment: [Reg. 18A(1A)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18A/1A) inserted (1.4.2009) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Order 2009 (S.S.I. 2009/94)](https://www.legislation.gov.uk/ssi/2009/94), [arts. 1](https://www.legislation.gov.uk/ssi/2009/94/article/1), [2(2)](https://www.legislation.gov.uk/ssi/2009/94/article/2/2)
+[^c-a4398eab565b7f29fc4c6844fcab322b]: Textual amendment: Reg. 18A(1A) inserted (1.4.2009) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Order 2009 (S.S.I. 2009/94)](https://www.legislation.gov.uk/ssi/2009/94), [arts. 1](https://www.legislation.gov.uk/ssi/2009/94/article/1), [2(2)](https://www.legislation.gov.uk/ssi/2009/94/article/2/2)
 
-[^c-3046e0e5e44c01a6d9c82a96b8c200ca]: Textual amendment: [Reg. 18A(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/18A/2) omitted (1.4.2009) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Order 2009 (S.S.I. 2009/94)](https://www.legislation.gov.uk/ssi/2009/94), [arts. 1](https://www.legislation.gov.uk/ssi/2009/94/article/1), [2(3)](https://www.legislation.gov.uk/ssi/2009/94/article/2/3)
+[^c-3046e0e5e44c01a6d9c82a96b8c200ca]: Textual amendment: Reg. 18A(2) omitted (1.4.2009) by virtue of [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment Order 2009 (S.S.I. 2009/94)](https://www.legislation.gov.uk/ssi/2009/94), [arts. 1](https://www.legislation.gov.uk/ssi/2009/94/article/1), [2(3)](https://www.legislation.gov.uk/ssi/2009/94/article/2/3)
 
 [^c-628fc70bedaac7441b88ac453eada880]: Commencement: [Reg. 19](https://www.legislation.gov.uk/ssi/2007/170/regulation/19) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)
 
-[^c-52e6e3ee42eef67752a7c84af95f3202]: Textual amendment: [Regs. 20](https://www.legislation.gov.uk/ssi/2007/170/regulation/20), [21](https://www.legislation.gov.uk/ssi/2007/170/regulation/21) inserted (1.12.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment (No. 2) Regulations 2016 (S.S.I. 2016/264)](https://www.legislation.gov.uk/ssi/2016/264), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/1), [4](https://www.legislation.gov.uk/ssi/2016/264/regulation/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/2))
+[^c-52e6e3ee42eef67752a7c84af95f3202]: Textual amendment: Regs. 20, 21 inserted (1.12.2016) by [The Representation of the People (Absent Voting at Local Government Elections) (Scotland) Amendment (No. 2) Regulations 2016 (S.S.I. 2016/264)](https://www.legislation.gov.uk/ssi/2016/264), [regs. 1(1)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/1), [4](https://www.legislation.gov.uk/ssi/2016/264/regulation/4) (with [reg. 1(2)](https://www.legislation.gov.uk/ssi/2016/264/regulation/1/2))
 
 [^c-b3b9a8899e367d532334a2b422071869]: Commencement: [Sch.](https://www.legislation.gov.uk/ssi/2007/170/schedule) in force at 2.5.2007, see [reg. 1(2)](https://www.legislation.gov.uk/ssi/2007/170/regulation/1/2)

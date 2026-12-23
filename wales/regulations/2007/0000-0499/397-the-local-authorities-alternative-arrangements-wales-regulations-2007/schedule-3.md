@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 3
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## SCHEDULE 3 — FUNCTIONS NOT TO BE THE SOLE RESPONSIBILITY OF AN AUTHORITY'S BOARD
+## SCHEDULE 3 — FUNCTIONS NOT TO BE THE SOLE RESPONSIBILITY OF AN AUTHORITY'S BOARD[^c-ba37e07025bac411b3c33df922743e15]
+
+*Extent: E+W*
 
 Regulation 12(1)
 
@@ -37,3 +41,7 @@ Regulation 12(1)
 <tr><td>Housing Strategy</td><td>Section 87 of the Local Government Act <a href="https://www.legislation.gov.uk/ukpga/2003/26">2003 (c. 26)</a>.</td></tr>
 </tbody>
 </table>
+
+## Annotations
+
+[^c-ba37e07025bac411b3c33df922743e15]: Commencement: Sch. 3 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)

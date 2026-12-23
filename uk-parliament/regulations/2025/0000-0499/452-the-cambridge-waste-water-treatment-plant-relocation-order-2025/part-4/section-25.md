@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 25
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '25'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/25
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 25
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 25. Trees in conservation areas
+## 25. Trees in conservation areas[^c-21a3047755265eb9c6289c1debbaab65]
+
+*Extent: E+W*
 
 (1) The undertaker may fell or lop any tree or shrub which is situated within a conservation area (designated under section 69 (designation of conservation areas) of the Planning (Listed Buildings and Conservation Areas) Act 1990)[^f00046], including those identified on the hedgerow regulations and tree preservation plans, or cut back its roots if it reasonably believes it to be necessary to do so to prevent the tree or shrub from obstructing or interfering with the construction, operation, use or maintenance of the authorised development or any apparatus used in connection with the authorised development.
 
@@ -28,6 +32,8 @@ summary: ''
 (4) Any dispute as to a person’s entitlement to compensation under paragraph (2), or as to the amount of compensation, is to be determined under Part 1 (determination of questions of disputed compensation) of the 1961 Act.
 
 ## Annotations
+
+[^c-21a3047755265eb9c6289c1debbaab65]: Commencement: Art. 25 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00046]: Footnote: [1990 c. 9](https://www.legislation.gov.uk/ukpga/1990/9).
 

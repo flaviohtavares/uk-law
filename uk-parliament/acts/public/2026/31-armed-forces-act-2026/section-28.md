@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 28
 act: Armed Forces Act 2026
 section: '28'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 28
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 28. Driving disqualification orders: reduced disqualification period
+## 28. Driving disqualification orders: reduced disqualification period[^c-f2edd05d19c2fa5eac72049ceccc36e2]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) After section 177I of AFA 2006 insert—
 
@@ -82,3 +88,7 @@ summary: ''
 > - (a) the offender has, during the period of three years ending with the date on which the offence was committed, committed an offence under section 42 of the Armed Forces Act 2006 (criminal conduct),
 > - (b) the corresponding offence under the law of England and Wales (within the meaning of that Act) is a specified offence, and
 > - (c) the offender has successfully completed an approved course pursuant to an order under section 177IA of that Act (and for this purpose “**approved course**” has the meaning given by subsection (10) of that section).
+
+## Annotations
+
+[^c-f2edd05d19c2fa5eac72049ceccc36e2]: Commencement: S. 28 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

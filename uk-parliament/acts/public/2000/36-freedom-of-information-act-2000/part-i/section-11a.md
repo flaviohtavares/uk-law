@@ -3,7 +3,7 @@ title: Freedom of Information Act 2000, section 11A
 act: Freedom of Information Act 2000
 section: 11A
 status: not-yet-in-force
-text_date: '2026-12-11'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/36/section/11A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

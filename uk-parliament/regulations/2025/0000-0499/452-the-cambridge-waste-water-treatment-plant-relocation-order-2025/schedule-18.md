@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 18
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-18
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 18 — CERTIFICATION OF PLANS AND DOCUMENTS
+## SCHEDULE 18 — CERTIFICATION OF PLANS AND DOCUMENTS[^c-1cc88e85aac6a80f181d4705bd6d3041]
+
+*Extent: E+W*
 
 Article 51
 
@@ -128,3 +132,7 @@ Article 51
 <tr><td>The works plans<br>Key Plan<br>Sheet 1<br>Sheet 2<br>Sheet 3<br>Sheet 4<br>Sheet 5<br>Sheet 6<br>Sheet 7<br>Sheet 8<br>Sheet 9<br>Sheet 10<br>Sheet 11</td><td>4.3<br>4.3.0<br>4.3.1<br>4.3.2<br>4.3.3<br>4.3.4<br>4.3.5<br>4.3.6<br>4.3.7<br>4.3.8<br>4.3.9<br>4.3.10<br>4.3.11</td><td> <br>00001-100006-CAMEST-ZZZ-LAY-Z-9000-Rev C02<br>00001-100006-CAMEST-ZZZ-LAY-Z-9001-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9002-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9003-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9004-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9005-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9006-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9007-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9008-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9009-Rev C04<br>00001-100006-CAMEST-ZZZ-LAY-Z-9010-Rev C05<br>00001-100006-CAMEST-ZZZ-LAY-Z-9818-Rev C04</td></tr>
 </tbody>
 </table>
+
+## Annotations
+
+[^c-1cc88e85aac6a80f181d4705bd6d3041]: Commencement: Sch. 18 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

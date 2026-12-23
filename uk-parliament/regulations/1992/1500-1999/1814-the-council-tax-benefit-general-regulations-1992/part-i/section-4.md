@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 4
 act: The Council Tax Benefit (General) Regulations 1992
 section: '4'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 4
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -33,7 +33,7 @@ summary: ''
 
 (4) A person shall be treated as engaged in remunerative work during any period for which he is absent from work referred to in paragraph (1) if the absence is either without good cause or by reason of a recognised, customary or other holiday.
 
-(5) A person on income support for more than 3 days in any benefit week shall be treated as not being in remunerative work in that week.
+(5) A person on income support or an income-based jobseeker’s allowance[^c-cc9187cf1d13b90b3d120401445ab288] for more than 3 days in any benefit week shall be treated as not being in remunerative work in that week.
 
 (6)[^c-24d18fc24ca0dcdce389a3f2ff5f8275] A person shall not be treated as engaged in remunerative work on any day on which the person is on maternity leave or is absent from work because he is ill.
 
@@ -44,5 +44,7 @@ summary: ''
 [^c-e35c4570628aeace076bcd52fe8786bf]: Textual amendment: Words in [reg. 4(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4/2) inserted (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1995 (S.I. 1995/560)](https://www.legislation.gov.uk/uksi/1995/560), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/560/regulation/1/1/a), [16(a)](https://www.legislation.gov.uk/uksi/1995/560/regulation/16/a)
 
 [^c-864061a37c547837d1ad4bafe78f6fae]: Textual amendment: [Reg. 4(2A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4/2A) inserted (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1995 (S.I. 1995/560)](https://www.legislation.gov.uk/uksi/1995/560), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/560/regulation/1/1/a), [16(b)](https://www.legislation.gov.uk/uksi/1995/560/regulation/16/b)
+
+[^c-cc9187cf1d13b90b3d120401445ab288]: Textual amendment: Words in [reg. 4(5)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4/5) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [25](https://www.legislation.gov.uk/uksi/1996/1510/regulation/25)
 
 [^c-24d18fc24ca0dcdce389a3f2ff5f8275]: Textual amendment: [Reg. 4(6)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/4/6) added (4.10.1993) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1993 (S.I. 1993/2118)](https://www.legislation.gov.uk/uksi/1993/2118), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/2118/regulation/1/1), [17](https://www.legislation.gov.uk/uksi/1993/2118/regulation/17)

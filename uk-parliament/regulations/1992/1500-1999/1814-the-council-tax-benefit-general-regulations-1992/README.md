@@ -5,12 +5,12 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '1992-07-20'
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/1992/1814/data.pdf
-pending_changes: 1762
+pending_changes: 1642
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -61,6 +61,7 @@ Now, therefore, the Secretary of State for Social Security in exercise of powers
 - [Section 4A — Persons from Abroad](part-i/section-4a.md)
 - [Section 4B — Circumstances in which a person is or is not to be treated as occupying a dwelling as his home](part-i/section-4b.md)
 - [Section 4C](part-i/section-4c.md)
+- [Section 4D — Entitlement of a refugee to council tax benefit](part-i/section-4d.md)
 
 ### PART II — Membership of a family
 
@@ -248,6 +249,7 @@ Now, therefore, the Secretary of State for Social Security in exercise of powers
 - [Section 94 — Further information to be supplied by an appropriate authority to the Secretary of State](part-xii/section-94.md)
 - [Section 95 — Information to be supplied by an authority to another authority](part-xii/section-95.md)
 
+- [SCHEDULE A1](schedule-a1.md)
 - [SCHEDULE 1](schedule-1.md)
 - [SCHEDULE 2](schedule-2.md)
 - [SCHEDULE 3](schedule-3.md)

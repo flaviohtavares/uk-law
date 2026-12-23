@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 4
 act: Armed Forces Act 2026
 section: schedule-4
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,21 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 4
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 4 — Armed Forces Commissioner: functions relating to Royal Fleet Auxiliary
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 Section 31
 
 ### Part 1 — New Schedule 14ZB to AFA 2006
 
-**1.** After Schedule 14ZA to AFA 2006 (inserted by Schedule 1 to the Armed Forces Commissioner Act 2025) insert—
+**1.**[^c-6a24638b73f2194ff50d4cb94ffcd787] After Schedule 14ZA to AFA 2006 (inserted by Schedule 1 to the Armed Forces Commissioner Act 2025) insert—
 
 > **Schedule 14ZB — Armed Forces Commissioner: functions in relation to Royal Fleet Auxiliary**
 >
@@ -141,9 +147,9 @@ Section 31
 
 ### Part 2 — Consequential and related amendments
 
-**2.** AFA 2006 is amended as follows.
+**2.**[^c-bc34c6bfd253a0daa7ee85a6b78f3574] AFA 2006 is amended as follows.
 
-**3.** (1) Section 340IA (Commissioner investigations of general service welfare matters) is amended as follows.
+**3.**[^c-e3605c522ed77403865c68cc2b2110cd] (1) Section 340IA (Commissioner investigations of general service welfare matters) is amended as follows.
 
 (2) In subsection (5)—
 
@@ -160,13 +166,25 @@ Section 31
 
 .
 
-**4.** (1) Section 340O (annual report on system for dealing with service complaints) is amended as follows.
+**4.**[^c-a028fc7b0493043d89a7cb288f0b5d82] (1) Section 340O (annual report on system for dealing with service complaints) is amended as follows.
 
 (2) In subsection (2)(b), after “Part” insert “or Schedule 14ZB”.
 
 (3) In subsection (6)(b), after “Part” insert “or Schedule 14ZB”.
 
-**5.** In Schedule 14ZA (Armed Forces Commissioner)—
+**5.**[^c-e8cba091758b540d1333c2f456e32ebf] In Schedule 14ZA (Armed Forces Commissioner)—
 
 - (a) in the shoulder reference, for “365AA” substitute “365AA(6)”;
 - (b) in paragraph 6(2)(b), after “forces” insert “or the Royal Fleet Auxiliary”.
+
+## Annotations
+
+[^c-6a24638b73f2194ff50d4cb94ffcd787]: Commencement: Sch. 4 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-bc34c6bfd253a0daa7ee85a6b78f3574]: Commencement: Sch. 4 para. 2 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-e3605c522ed77403865c68cc2b2110cd]: Commencement: Sch. 4 para. 3 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-a028fc7b0493043d89a7cb288f0b5d82]: Commencement: Sch. 4 para. 4 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-e8cba091758b540d1333c2f456e32ebf]: Commencement: Sch. 4 para. 5 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

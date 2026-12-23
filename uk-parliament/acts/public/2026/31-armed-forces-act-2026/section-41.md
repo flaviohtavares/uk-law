@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 41
 act: Armed Forces Act 2026
 section: '41'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/41
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 41
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 41. Parliamentary control of reserve force numbers and commitments
+## 41. Parliamentary control of reserve force numbers and commitments[^c-02e799c2cb120137ea3823b77c402e82]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) RFA 1996 is amended as follows.
 
@@ -35,3 +41,7 @@ summary: ''
 (6) Omit section 50(6) (persons called-out not to be reckoned in regular service numbers).
 
 (7) Omit section 65(5) (persons recalled not to be reckoned in regular service numbers).
+
+## Annotations
+
+[^c-02e799c2cb120137ea3823b77c402e82]: Commencement: S. 41 in force at 14.2.2027, see [s. 60(2)(c)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/2/c)

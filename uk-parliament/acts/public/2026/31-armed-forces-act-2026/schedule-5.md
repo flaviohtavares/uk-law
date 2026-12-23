@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 5
 act: Armed Forces Act 2026
 section: schedule-5
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,21 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 5 — Call out and recall for service: transitional classes
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 Section 36
 
-**1.** RFA 1996 is amended as follows.
+**1.**[^c-95e962ae3d7def3f8e83ff95fda30869] RFA 1996 is amended as follows.
 
-**2.** (1) Section 129 (application of Act to members of transitional classes) is amended as follows.
+**2.**[^c-c11a884c5119107fce791e9723485c6d] (1) Section 129 (application of Act to members of transitional classes) is amended as follows.
 
 (2) In subsection (1)—
 
@@ -39,7 +45,7 @@ Section 36
   > - “**the third transitional class**” is to be construed in accordance with Part 5 of Schedule 9;
   > - “**the fourth transitional class**” is to be construed in accordance with Part 7 of Schedule 9.
 
-**3.** (1) Schedule 9 (application of Act to members of transitional classes) is amended as follows.
+**3.**[^c-28a4a841098ff1088c304ee7e6eb4610] (1) Schedule 9 (application of Act to members of transitional classes) is amended as follows.
 
 (2) In Part 1 (the original transitional class of members of the reserve forces), in the heading, omit “of members of the reserve forces”.
 
@@ -193,3 +199,11 @@ Section 36
 > **55.** Section 69 (maximum duration of service on call out under section 68) applies in relation to the recall of members of the fourth transitional class as if the powers conferred on His Majesty by subsection (6) were limited to those described in paragraph (b) of that subsection (substitution of “5 years” for “3 years” in section 68(2)).
 >
 > **56.** Sections 69A and 69B (recall for warlike operations and maximum duration of such recall) do not apply in relation to the recall of members of the fourth transitional class.
+
+## Annotations
+
+[^c-95e962ae3d7def3f8e83ff95fda30869]: Commencement: Sch. 5 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-c11a884c5119107fce791e9723485c6d]: Commencement: Sch. 5 para. 2 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-28a4a841098ff1088c304ee7e6eb4610]: Commencement: Sch. 5 para. 3 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

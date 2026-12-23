@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 7
 act: Armed Forces Act 2026
 section: schedule-7
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,19 +12,25 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 7 — Detention etc of persons overseas in cases of mental disorder
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 Section 50
 
-**1.** Schedule 12 to AFA 2006 (detention etc of persons in overseas service hospitals) is amended as follows.
+**1.**[^c-4e8226dd2123d77294548e4c69563a50] Schedule 12 to AFA 2006 (detention etc of persons in overseas service hospitals) is amended as follows.
 
-**2.** In the heading, for “in overseas service hospitals” substitute “overseas in cases of mental disorder”.
+**2.**[^c-37306cf4cd324d4d6c2fdf03a7e11d1d] In the heading, for “in overseas service hospitals” substitute “overseas in cases of mental disorder”.
 
-**3.** In the italic heading before paragraph 2, omit “in overseas service hospital”.
+**3.**[^c-cab18ac48090724d5ec6660bb456f241] In the italic heading before paragraph 2, omit “in overseas service hospital”.
 
-**4.** (1) [Paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2) (order for detention in overseas service hospital) is amended as follows.
+**4.**[^c-da5ab427f33918fe0aa5314faf39941f] (1) [Paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2) (order for detention in overseas service hospital) is amended as follows.
 
 (2) In [sub-paragraph (2)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2)—
 
@@ -41,7 +47,7 @@ Section 50
 
 .
 
-**5.** After [paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2) insert—
+**5.**[^c-9eecdbc6527c9c2287608a73cabf3e73] After [paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2) insert—
 
 > **2A. Orders under paragraph 2(3)(aa): further provision**
 >
@@ -61,7 +67,7 @@ Section 50
 > - (a) sub-paragraph (2) applies to the further order, but
 > - (b) sub-paragraph (4) does not apply to the further order.
 
-**6.** (1) [Paragraph 3](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/3) (effect of order under [paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2)) is amended as follows.
+**6.**[^c-c4ef6717854592754d55bfda3d180f83] (1) [Paragraph 3](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/3) (effect of order under [paragraph 2](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/2)) is amended as follows.
 
 (2) In sub-paragraph (2)(b), after “2(2)(b)” insert “or (c)”.
 
@@ -74,7 +80,7 @@ Section 50
   ;
 - (b) in each of [paragraphs (b)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/3) and [(c)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/3), after “hospital” insert “or place”.
 
-**7.** (1) [Paragraph 4](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/4) (requirements as to recommendations under paragraph 2) is amended as follows.
+**7.**[^c-982443160be4e76748e9c013fc8df343] (1) [Paragraph 4](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/4) (requirements as to recommendations under paragraph 2) is amended as follows.
 
 (2) In [sub-paragraph (2)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/4)[(a)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/4), after “hospital” insert “, or detained in another suitable place,”.
 
@@ -85,9 +91,9 @@ Section 50
 > - (a) the person needs to be detained in (or admitted to and detained in) a hospital, or detained in another suitable place, urgently; and
 > - (b) the urgency makes it impracticable for the recommendation of a registered medical practitioner to be sought before making an order under paragraph 2(3) in relation to the person.
 
-**8.** In the italic heading before [paragraph 8](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8), omit “to overseas service hospital”.
+**8.**[^c-d637b40ed1dbf9bf894d57e93e6f3e59] In the italic heading before [paragraph 8](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8), omit “to overseas service hospital”.
 
-**9.** (1) [Paragraph 8](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8) (urgent removal from service living accommodation to overseas service hospital) is amended as follows.
+**9.**[^c-1e8ffb8fd721793c8a0fb10fe3c49a08] (1) [Paragraph 8](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8) (urgent removal from service living accommodation to overseas service hospital) is amended as follows.
 
 (2) In [sub-paragraph (1)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8)[(d)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8), after “hospital” insert “, or other suitable place,”.
 
@@ -126,9 +132,9 @@ Section 50
 
 (7) In [sub-paragraph (6)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8)[(a)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/8), after “hospital” insert “or other place (as the case may be)”.
 
-**10.** In the italic heading before [paragraph 9](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9), omit “to overseas service hospital”.
+**10.**[^c-e4ea9c6db59b51dd63e2eabbffe0cf98] In the italic heading before [paragraph 9](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9), omit “to overseas service hospital”.
 
-**11.** (1) [Paragraph 9](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9) (urgent removal from other places to overseas service hospital) is amended as follows.
+**11.**[^c-dea930044da12d1fdd2da3935d12b1e2] (1) [Paragraph 9](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9) (urgent removal from other places to overseas service hospital) is amended as follows.
 
 (2) In [sub-paragraph (1)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9)[(c)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9), after “hospital” insert “, or other suitable place,”.
 
@@ -166,3 +172,27 @@ Section 50
 > - (c) under the command of the patient’s commanding officer.
 
 (7) In [sub-paragraph (5)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9)[(a)](https://www.legislation.gov.uk/ukpga/2006/52/schedule/12/paragraph/9), after “hospital” insert “or other place (as the case may be)”.
+
+## Annotations
+
+[^c-4e8226dd2123d77294548e4c69563a50]: Commencement: Sch. 7 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-37306cf4cd324d4d6c2fdf03a7e11d1d]: Commencement: Sch. 7 para. 2 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-cab18ac48090724d5ec6660bb456f241]: Commencement: Sch. 7 para. 3 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-da5ab427f33918fe0aa5314faf39941f]: Commencement: Sch. 7 para. 4 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-9eecdbc6527c9c2287608a73cabf3e73]: Commencement: Sch. 7 para. 5 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-c4ef6717854592754d55bfda3d180f83]: Commencement: Sch. 7 para. 6 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-982443160be4e76748e9c013fc8df343]: Commencement: Sch. 7 para. 7 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-d637b40ed1dbf9bf894d57e93e6f3e59]: Commencement: Sch. 7 para. 8 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-1e8ffb8fd721793c8a0fb10fe3c49a08]: Commencement: Sch. 7 para. 9 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-e4ea9c6db59b51dd63e2eabbffe0cf98]: Commencement: Sch. 7 para. 10 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-dea930044da12d1fdd2da3935d12b1e2]: Commencement: Sch. 7 para. 11 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

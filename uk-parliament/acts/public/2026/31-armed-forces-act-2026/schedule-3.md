@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 3
 act: Armed Forces Act 2026
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,21 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 3 — Protection from domestic abuse and stalking
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 Section 7
 
 ### Part 1 — Service domestic abuse protection notices
 
-**1.** (1) In Part 3 of AFA 2006 (powers of arrest, search and entry)—
+**1.**[^c-7f1040717d2c4aa23045c56bd5ad3dca] (1) In Part 3 of AFA 2006 (powers of arrest, search and entry)—
 
 - (a) in the Part heading, after “arrest” insert “etc”;
 - (b) after Chapter 1 insert—
@@ -128,7 +134,7 @@ Section 7
 
 ### Part 2 — Service domestic abuse protection orders
 
-**2.** In Part 8 of AFA 2006 (sentencing powers and mandatory etc sentences), after Chapter 7 insert—
+**2.**[^c-b3d1a320cff2176f54fb61186a9fa61a] In Part 8 of AFA 2006 (sentencing powers and mandatory etc sentences), after Chapter 7 insert—
 
 > **Chapter 8 — Orders for protection from domestic abuse and stalking**
 >
@@ -397,7 +403,7 @@ Section 7
 
 ### Part 3 — Service stalking protection orders
 
-**3.** In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236L insert—
+**3.**[^c-2d6689d0737abaa787ca1994ed12d241] In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236L insert—
 
 > **Service stalking protection orders**
 >
@@ -595,7 +601,7 @@ Section 7
 
 ### Part 4 — Notification requirements
 
-**4.** In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236U (inserted by paragraph 3 of this Schedule) insert—
+**4.**[^c-db69cde98d0b712f1084312ffc39c5ad] In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236U (inserted by paragraph 3 of this Schedule) insert—
 
 > **Notification requirements**
 >
@@ -659,7 +665,7 @@ Section 7
 
 ### Part 5 — Guidance
 
-**5.** In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236W (inserted by paragraph 4 of this Schedule) insert—
+**5.**[^c-6b042f6590f8dabc5bec9cecb8123b63] In Chapter 8 of Part 8 of AFA 2006 (inserted by paragraph 2 of this Schedule), after section 236W (inserted by paragraph 4 of this Schedule) insert—
 
 > **Guidance**
 >
@@ -673,7 +679,9 @@ Section 7
 
 ### Part 6 — Enforcement etc of service domestic abuse protection orders by civilian courts
 
-**6.** After section 49 of the Domestic Abuse Act 2021 insert—
+*Extent: E+W*
+
+**6.**[^c-9f9083ba198778bb22b2ba7dfe7d60e5] After section 49 of the Domestic Abuse Act 2021 insert—
 
 > **49ZA. Service domestic abuse protection orders**
 >
@@ -723,7 +731,11 @@ Section 7
 
 ### Part 7 — Enforcement etc of service stalking protection orders by civilian courts
 
-#### 7. Amendment of Stalking Protection Act 2019
+*Extent: E+W+N.I.*
+
+#### 7. Amendment of Stalking Protection Act 2019[^c-a9321169b0a71fef438f060ee4cb789e]
+
+*Extent: E+W*
 
 After section 11 of the Stalking Protection Act 2019 insert—
 
@@ -797,7 +809,9 @@ After section 11 of the Stalking Protection Act 2019 insert—
 >
 > (11) In this section, “**civilian subject to service discipline**” and “**subject to service law**” have the same meanings as in the Armed Forces Act 2006 (see sections 370 and 374 of that Act).
 
-#### 8. Amendment of Sentencing Code
+#### 8. Amendment of Sentencing Code[^c-3456b553fb5d8e7a472e4a1c4b2b4b7b]
+
+*Extent: E+W*
 
 After section 364H of the Sentencing Code insert—
 
@@ -831,7 +845,9 @@ After section 364H of the Sentencing Code insert—
 >
 > (7) In this section, “**civilian subject to service discipline**” and “**subject to service law**” have the same meanings as in the Armed Forces Act 2006 (see sections 370 and 374 of that Act).
 
-#### 9. Amendment of Protection from Stalking Act (Northern Ireland) 2022
+#### 9. Amendment of Protection from Stalking Act (Northern Ireland) 2022[^c-81b6fc38328d4d3a6903dca23a5729fb]
+
+*Extent: N.I.*
 
 After section 16 of the Protection from Stalking Act (Northern Ireland) 2022 insert—
 
@@ -867,9 +883,9 @@ After section 16 of the Protection from Stalking Act (Northern Ireland) 2022 ins
 
 ### Part 8 — Consequential and related amendments
 
-**10.** AFA 2006 is amended as follows.
+**10.**[^c-8b9c6089f731cfe0db3b40b109a48745] AFA 2006 is amended as follows.
 
-**11.** In section 50(2) (meaning of “**service offence**”), before paragraph (d) insert—
+**11.**[^c-e4815eb60d7efa75da768c0d4df626de] In section 50(2) (meaning of “**service offence**”), before paragraph (d) insert—
 
 > - (cb) an offence under section 232G (breach of service sexual offences prevention order or extended prohibition order);
 > - (cc) an offence under section 236I (breach of service domestic abuse protection order);
@@ -878,15 +894,43 @@ After section 16 of the Protection from Stalking Act (Northern Ireland) 2022 ins
 
 .
 
-**12.** In section 103 (custody without charge: other cases)—
+**12.**[^c-ad20ed658d3fb332c760e5e499625b63] In section 103 (custody without charge: other cases)—
 
 - (a) the existing text becomes subsection (1);
 - (b) after that subsection insert—
 
   > (2) Section 74D makes provision for a person arrested on suspicion of being in breach of a service domestic abuse protection notice to be kept in custody without charge.
 
-**13.** In section 112 (custody proceedings rules), in subsection (1), before paragraph (a) insert—
+**13.**[^c-9a3050c0a88998359e1ba86158618edf] In section 112 (custody proceedings rules), in subsection (1), before paragraph (a) insert—
 
 > - (za) under section 74D;
 
 .
+
+## Annotations
+
+[^c-7f1040717d2c4aa23045c56bd5ad3dca]: Commencement: Sch. 3 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-b3d1a320cff2176f54fb61186a9fa61a]: Commencement: Sch. 3 para. 2 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-2d6689d0737abaa787ca1994ed12d241]: Commencement: Sch. 3 para. 3 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-db69cde98d0b712f1084312ffc39c5ad]: Commencement: Sch. 3 para. 4 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-6b042f6590f8dabc5bec9cecb8123b63]: Commencement: Sch. 3 para. 5 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-9f9083ba198778bb22b2ba7dfe7d60e5]: Commencement: Sch. 3 para. 6 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-a9321169b0a71fef438f060ee4cb789e]: Commencement: Sch. 3 para. 7 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-3456b553fb5d8e7a472e4a1c4b2b4b7b]: Commencement: Sch. 3 para. 8 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-81b6fc38328d4d3a6903dca23a5729fb]: Commencement: Sch. 3 para. 9 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-8b9c6089f731cfe0db3b40b109a48745]: Commencement: Sch. 3 para. 10 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-e4815eb60d7efa75da768c0d4df626de]: Commencement: Sch. 3 para. 11 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-ad20ed658d3fb332c760e5e499625b63]: Commencement: Sch. 3 para. 12 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-9a3050c0a88998359e1ba86158618edf]: Commencement: Sch. 3 para. 13 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

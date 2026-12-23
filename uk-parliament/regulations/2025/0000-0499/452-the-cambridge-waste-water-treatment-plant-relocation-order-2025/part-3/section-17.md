@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 17
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '17'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 17
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 17. Traffic regulation
+## 17. Traffic regulation[^c-345a9ae88907d8571caa79d0bf49a2fa]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article, the undertaker may at any time for the purposes of the construction of the authorised development temporarily regulate traffic further to Part 1 of Schedule 9 (traffic regulation) in the manner specified in column (3) on those roads specified in column (1) and along the lengths and between the points specified, or to the extent otherwise described in column (2) of that Schedule.
 
@@ -51,6 +55,8 @@ either at all times or at times, on days or during such periods as may be specif
 (9) No person, except upon the direction or with the permission of a police officer or traffic officer in uniform, is to cause or permit any vehicle to proceed in the manner specified in column (2) of Part 2 of Schedule 9 (prohibited movements) after the event specified in column (3) of Part 4 of Schedule 9.
 
 ## Annotations
+
+[^c-345a9ae88907d8571caa79d0bf49a2fa]: Commencement: Art. 17 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00036]: Footnote: Section 32 was amended by Schedule 17 to the Local Government Act [1985 (c. 51)](https://www.legislation.gov.uk/ukpga/1985/51). There are other amendments to section 32 which are not relevant to this Order.
 

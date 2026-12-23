@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 4
 act: Armed Forces Act 2026
 section: '4'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 4
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 4. Interference with uncrewed devices
+## 4. Interference with uncrewed devices[^c-7d515822c79e7301f95b16dbe8383a68]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) After Part 16C of AFA 2006 (inserted by section 3 of this Act) insert—
 
@@ -222,3 +228,7 @@ summary: ''
 > - (eh) regulations under section 343Q(2),
 
 .
+
+## Annotations
+
+[^c-7d515822c79e7301f95b16dbe8383a68]: Commencement: S. 4 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

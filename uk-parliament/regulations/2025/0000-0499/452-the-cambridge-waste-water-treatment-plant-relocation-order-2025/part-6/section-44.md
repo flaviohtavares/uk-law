@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 44
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '44'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/44
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 44
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 44. Rights on the river Cam
+## 44. Rights on the river Cam[^c-a9a93e23346640942a62178f5beed883]
+
+*Extent: E+W*
 
 (1) Notwithstanding the licences which may have been granted pursuant to sections 15 (conservators may license piers embankments &c.) or 16 (no erections or works in river or on shores thereof without licence) of the River Cam Conservancy Act 1922[^f00086], the undertaker may for the purposes of the construction, operation, use and maintenance of the authorised development temporarily suspend any rights of navigation or any other rights over the parts of the river Cam identified with blue hatching on the rights of way plans.
 
@@ -35,6 +39,8 @@ summary: ''
 (7) The Conservators of the River Cam Byelaws 1996 are disapplied in so far as their continuance is inconsistent with the construction, operation, use and maintenance of the authorised development.
 
 ## Annotations
+
+[^c-a9a93e23346640942a62178f5beed883]: Commencement: Art. 44 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00086]: Footnote: [1922 c. lxxi](https://www.legislation.gov.uk/ukla/1922/71).
 

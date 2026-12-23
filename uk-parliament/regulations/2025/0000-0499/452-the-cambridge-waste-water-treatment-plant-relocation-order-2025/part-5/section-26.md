@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 26
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '26'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 26
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 26. Compulsory acquisition of land
+## 26. Compulsory acquisition of land[^c-10cff9ffd458a09cf5558e4082a94432]
+
+*Extent: E+W*
 
 (1) The undertaker may acquire compulsorily so much of the Order land as is required for the authorised development or to facilitate, or is incidental to, it.
 
@@ -39,3 +43,7 @@ summary: ''
 (5) The land specified in paragraph 4(a) is subject to the power conferred under article 31(3) (private rights).
 
 (6) The land specified in paragraph 4(b) is subject to the power conferred under article 31(4).
+
+## Annotations
+
+[^c-10cff9ffd458a09cf5558e4082a94432]: Commencement: Art. 26 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

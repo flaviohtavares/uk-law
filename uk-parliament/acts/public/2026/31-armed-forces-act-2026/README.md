@@ -3,15 +3,15 @@ title: Armed Forces Act 2026
 id: ukpga/2026/31
 type: UnitedKingdomPublicGeneralAct
 category: primary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-14'
-text_date: null
-extent: null
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2026/31/pdfs/ukpga_20260031_en.pdf
-- http://www.legislation.gov.uk/ukpga/2026/31/enacted/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ukpga/2026/31/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # Armed Forces Act 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 Armed Forces Act 2026
 
@@ -35,21 +39,37 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Duration of Armed Forces Act 2006
 
+*Extent: E+W+S+N.I.*
+
 - [Section 1 — Duration of Armed Forces Act 2006](section-1.md)
 
 ### Armed forces covenant
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 2 — Armed forces covenant](section-2.md)
 
 ### Defence housing and other property
 
+*Extent: E+W+S+N.I.*
+
 - [Section 3 — Defence housing and other property](section-3.md)
 
 ### Prevention etc of drones and similar devices
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 4 — Interference with uncrewed devices](section-4.md)
 
 ### Protection from sexual and violent behaviour, domestic abuse, stalking and harassment
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 5 — Sexual harm prevention orders and sexual risk orders](section-5.md)
 - [Section 6 — Service image deletion orders](section-6.md)
@@ -60,10 +80,18 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Support for victims of service offences
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 11 — Victims of service offences](section-11.md)
 - [Section 12 — Parliamentary Commissioner for Administration](section-12.md)
 
 ### Investigation, arrest and charging
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 13 — Service policing protocol](section-13.md)
 - [Section 14 — Entry for purposes of obtaining evidence etc](section-14.md)
@@ -73,11 +101,19 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Duties and powers of commanding officers
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 18 — Duty of commanding officers to report serious offences](section-18.md)
 - [Section 19 — Summary hearings: punishments available to commanding officers](section-19.md)
 - [Section 20 — Deprivation orders: punishments available to commanding officers](section-20.md)
 
 ### Service courts
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 21 — Qualification for membership of the Court Martial](section-21.md)
 - [Section 22 — Power to impose post-charge conditions on persons not in service detention](section-22.md)
@@ -89,18 +125,34 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Driving disqualification
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 28 — Driving disqualification orders: reduced disqualification period](section-28.md)
 
 ### Rehabilitation of offenders
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 29 — Rehabilitation periods](section-29.md)
 - [Section 30 — Exceptions for spent cautions when taking administrative action](section-30.md)
 
 ### Armed Forces Commissioner
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 31 — Commissioner’s functions in relation to Royal Fleet Auxiliary](section-31.md)
 
 ### Reserve forces
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 32 — Transfers between regular and reserve forces](section-32.md)
 - [Section 33 — Call out for permanent service](section-33.md)
@@ -113,15 +165,27 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Parliamentary control of armed forces numbers and commitments
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 40 — Parliamentary control of air forces numbers](section-40.md)
 - [Section 41 — Parliamentary control of reserve force numbers and commitments](section-41.md)
 
 ### Visiting forces
 
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
+
 - [Section 42 — Prohibition on sentences of death](section-42.md)
 - [Section 43 — Evidence of act being carried out in course of duty](section-43.md)
 
 ### Service police
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 44 — Assaults](section-44.md)
 - [Section 45 — Impersonation etc: England and Wales and Scotland](section-45.md)
@@ -129,11 +193,17 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Ministry of Defence Police
 
+*Extent: E+W+S+N.I.*
+
 - [Section 47 — Governance and administration of Ministry of Defence Police](section-47.md)
 - [Section 48 — Cross-border enforcement powers of Ministry of Defence Police](section-48.md)
 - [Section 49 — Property in possession of Ministry of Defence Police](section-49.md)
 
 ### Miscellaneous provisions
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 - [Section 50 — Detention etc of persons overseas in cases of mental disorder](section-50.md)
 - [Section 51 — Defence functions of the Oil and Pipelines Agency](section-51.md)
@@ -144,12 +214,16 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### General
 
+*Extent: E+W+S+N.I.*
+
 - [Section 56 — Interpretation](section-56.md)
 - [Section 57 — Financial provision](section-57.md)
 - [Section 58 — Extent in the United Kingdom](section-58.md)
 - [Section 59 — Extent in the Channel Islands, Isle of Man and British overseas territories](section-59.md)
 - [Section 60 — Commencement and transitional provision](section-60.md)
 - [Section 61 — Short title](section-61.md)
+
+*Extent: E+W+S+N.I.*
 
 Schedules
 

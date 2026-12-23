@@ -3,15 +3,15 @@ title: The Medicines for Human Use (Clinical Trials) Regulations 2004
 id: uksi/2004/1031
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2004-03-31'
-text_date: '2026-04-28'
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2004/1031
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2004/1031/pdfs/uksi_20041031_en.pdf
 - http://www.legislation.gov.uk/uksi/2004/1031/data.pdf
-pending_changes: 4
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # The Medicines for Human Use (Clinical Trials) Regulations 2004
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/uksi/2004/1031
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

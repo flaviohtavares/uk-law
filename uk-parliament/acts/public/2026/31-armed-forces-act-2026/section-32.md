@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 32
 act: Armed Forces Act 2026
 section: '32'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 32
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 32. Transfers between regular and reserve forces
+## 32. Transfers between regular and reserve forces[^c-4e6c26017c5547ab7664e2660c487492]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) RFA 1996 is amended in accordance with subsections (2) to (4).
 
@@ -55,3 +61,7 @@ summary: ''
 >
 > - (a) a person’s eligibility for transfer to a volunteer reserve force, and
 > - (b) the making of applications by persons wishing to be so transferred.
+
+## Annotations
+
+[^c-4e6c26017c5547ab7664e2660c487492]: Commencement: S. 32 in force at 14.2.2027, see [s. 60(2)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/2/b)

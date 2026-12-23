@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 1
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## SCHEDULE 1 — FUNCTIONS NOT TO BE THE RESPONSIBILITY OF AN AUTHORITY'S BOARD
+## SCHEDULE 1 — FUNCTIONS NOT TO BE THE RESPONSIBILITY OF AN AUTHORITY'S BOARD[^c-c6befb63c8b0328e5077a7849be90fd8]
+
+*Extent: E+W*
 
 Regulation 3
 
@@ -156,6 +160,8 @@ Regulation 3
 [^f00016][^f00017][^f00018][^f00019][^f00020][^f00021][^f00022][^f00023][^f00024][^f00025][^f00026][^f00027][^f00028][^f00029][^f00030][^f00031][^f00032][^f00033][^f00034][^f00035][^f00036][^f00037][^f00038][^f00039][^f00040][^f00041][^f00042][^f00043][^f00044][^f00045][^f00046][^f00047][^f00048][^f00049]
 
 ## Annotations
+
+[^c-c6befb63c8b0328e5077a7849be90fd8]: Commencement: Sch. 1 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)
 
 [^f00016]: Footnote: Section 73A was inserted by the Planning and Compensation Act [1991 (c. 34)](https://www.legislation.gov.uk/ukpga/1991/34), Schedule 7, paragraph 8.
 

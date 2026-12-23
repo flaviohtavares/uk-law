@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 10
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-10
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 10
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 10 — LAND IN WHICH ONLY NEW RIGHTS ETC MAY BE ACQUIRED
+## SCHEDULE 10 — LAND IN WHICH ONLY NEW RIGHTS ETC MAY BE ACQUIRED[^c-fa28f54a8b81e312e185810be6922091]
+
+*Extent: E+W*
 
 Article 28
 
@@ -34,5 +38,7 @@ Article 28
 | 002a, 002b, 002c, 003d, 003e, 004a, 004b, 004c, 004d, 005d, 005e, 005f, 005g, 005j, 006b, 006c, 009a, 010a, 011a | Decommissioning Works Rights<br>All rights necessary for the purposes of or incidental to the carrying out of that part of the authorised development comprised in Work No. 40 (the Decommissioning Existing Cambridge waste water treatment works) to cease its existing operational function and to facilitate the surrender of its current operational permits including to—<br>decommission existing redundant infrastructure; remove pumps; isolate plant; isolate, fill and cap pipework; clean tanks, pipes, screens and other structures, plant and machinery;<br>isolate electrical connections;<br>decommission the potable water supply;<br>restrict access to walkways, plant and machinery;<br>enter, and be on the land and remain with or without plant, vehicles, machinery, apparatus and equipment for all purposes in connection with the authorised development;<br>pass and re-pass with or without vehicles, plant machinery, apparatus, equipment and materials (and to lay any surface)for all purposes in connection with the authorised development;<br>break up the surface of the land, make all necessary excavations, and to carry out reinstatement works;<br>carry out diversion works to existing utilities, to alter or relocate existing utilities connections and to make new utilities connections; and<br>carry out any Further Works as defined in Schedule 1 of this Order. |
 
 ## Annotations
+
+[^c-fa28f54a8b81e312e185810be6922091]: Commencement: Sch. 10 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00096]: Footnote: Section 219 was amended by paragraph 110 of Schedule 17 to the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21). There are other amendments to section 219 which are not relevant to this Order.

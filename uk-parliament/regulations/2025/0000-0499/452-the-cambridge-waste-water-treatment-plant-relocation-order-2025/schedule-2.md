@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 2
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,19 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 2 — REQUIREMENTS
+
+*Extent: E+W*
 
 Article 3
 
 ### PART 1 — REQUIREMENTS
 
-**1.** In this Part of this Schedule—
+**1.**[^c-a49bb57febf71326ae94be2ea9322854] In this Part of this Schedule—
 
 - “**asset management plan**” means the document of that description certified by the Secretary of State as the asset management plan for the purposes of this Order under article 51 (certification of plans etc.) or any revision to it as may be agreed from time to time with the relevant planning authority;
 - “**biodiversity net gain report**” means the biodiversity net gain report as certified by the Secretary of State as the biodiversity net gain report for the purposes of this Order under article 51 or any revision to it as may be agreed from time to time with the relevant planning authority;
@@ -61,11 +65,11 @@ Article 3
 - “**preliminary odour management plan**” means the document of that description certified by the Secretary of State as the preliminary odour management plan for the purposes of this Order under article 51 or any revision to it as may be agreed from time to time with the relevant planning authority;
 - “**wildlife hazard management plan**” means the document of that description certified by the Secretary of State as the wildlife hazard management plan for the purposes of this Order under article 51 or any revision to it as may be agreed from time to time with the relevant planning authority.
 
-#### 2. Time limit
+#### 2. Time limit[^c-51a7b1f21ba1dc1602bbe28889cefb32]
 
 The authorised development must not commence after the expiry of five years from the date on which this Order comes into force.
 
-#### 3. Phasing
+#### 3. Phasing[^c-a960b0c6c4ec0a3d8b911f9bc91e08be]
 
 (1) Save for the enabling phase, the authorised development must not be commenced until a written scheme setting out the subsequent phase or phases of construction of the authorised development and the works to form part of each phase has been submitted to and approved by the relevant planning authority.
 
@@ -73,17 +77,17 @@ The authorised development must not commence after the expiry of five years from
 
 (3) Save for the enabling phase, the authorised development must be carried out in accordance with the approved phasing scheme or any subsequently approved amendment or variation to it.
 
-#### 4. Parameters of authorised development
+#### 4. Parameters of authorised development[^c-f640b735cae831713c9ac04dd62f71c0]
 
 The elements of the authorised development listed in column (1) of the tables in Schedule 14 (parameters) must not exceed the maximum parameters set out for those elements in columns (2), (3), (4) and (5) of those tables as applicable.
 
-#### 5. Requirement for written approval
+#### 5. Requirement for written approval[^c-80db84a4f6bb1825f47203abc9a7dc85]
 
 (1) Where the approval, agreement or confirmation of the relevant planning authority or another person is required under a requirement that approval or confirmation must be given in writing.
 
 (2) Where any approval, agreement or confirmation of the relevant planning authority or another person is provided that relates to more than one phase or part, such approval, agreement or confirmation is taken to be provided for all such phases or parts without the need to seek multiple approvals, agreements or confirmations for the same details.
 
-#### 6. Approved details and amendments to them
+#### 6. Approved details and amendments to them[^c-7a24ebd258fdb8ebf56721dd32f1c3d4]
 
 (1) With respect to any requirement which requires details to be submitted in accordance with a document listed in requirement 1, the relevant planning authority may approve an amendment or variation to such a document in writing in accordance with sub-paragraph (3).
 
@@ -93,7 +97,7 @@ The elements of the authorised development listed in column (1) of the tables in
 
 (4) The approved details must be taken to include any amendments that may subsequently be approved in writing by the relevant planning authority.
 
-#### 7. Detailed design
+#### 7. Detailed design[^c-c369188e84905be4ca766b1ccfb27727]
 
 (1) No phase of the authorised development is to commence until details of—
 
@@ -119,13 +123,13 @@ relating to the works proposed in that phase have been submitted to and approved
 
 (5) Each phase must be carried out in accordance with the approved details for that phase.
 
-#### 8. Code of construction practice
+#### 8. Code of construction practice[^c-788453ae4a184fe22ebea51a0fe0fe98]
 
 (1) Each phase must be undertaken in accordance with the code of construction practice in so far as it relates to the works proposed in the relevant phase.
 
 (2) Where a document referred to in the code of construction practice is submitted for approval to the relevant planning authority under a requirement specified in this Part of this Schedule the submitted document must accord with details specified in the code of construction practice for that document in so far as those details relate to works proposed in the relevant phase.
 
-#### 9. Construction environmental management plans
+#### 9. Construction environmental management plans[^c-6fc380f12a8501c3e23f75b99c027c68]
 
 (1) No phase of the authorised development is to commence until a construction environmental management plan for that phase has been submitted to and approved by the relevant planning authority.
 
@@ -164,7 +168,7 @@ relating to the works proposed in that phase have been submitted to and approved
 
 (4) The construction environmental management plan and associated management plans for each phase are to be kept under review and amended if necessary as construction proceeds and any amendments to the measures detailed in the approved construction environmental management plan or associated management plans must be undertaken in accordance with requirement 6.
 
-#### 10. Outfall
+#### 10. Outfall[^c-85839480bd468340866ca7310c17fb0e]
 
 (1) No phase of the authorised development comprising works within the area of Work No. 32 as shown on the works plans is to commence until a detailed construction outfall management and monitoring plan relating to the construction of works within that area has been submitted to and approved by the relevant planning authority following consultation by the relevant planning authority with Natural England, the Environment Agency and the relevant navigation authority.
 
@@ -192,7 +196,7 @@ relating to the works proposed in that phase have been submitted to and approved
 
 (8) The detailed operational outfall management and monitoring plan must be implemented as approved upon commencement of operation of the outfall.
 
-#### 11. Landscape, ecological and recreational management plan
+#### 11. Landscape, ecological and recreational management plan[^c-aad9252c639a42c69367bf7e5622a1ca]
 
 (1) No phase of the authorised development is to commence until a detailed LERMP has been submitted to and approved by the relevant planning authority following consultation by the relevant planning authority with Natural England and the Environment Agency.
 
@@ -200,7 +204,7 @@ relating to the works proposed in that phase have been submitted to and approved
 
 (3) The construction and operation of the authorised development must be carried out in accordance with the approved detailed LERMP.
 
-#### 12. Operational workers travel plan
+#### 12. Operational workers travel plan[^c-47aeb723dc55b3c40898e894409bcac7]
 
 (1) Prior to the operation of the authorised development a detailed operational workers travel plan must be submitted to and approved in writing by the relevant planning authority.
 
@@ -210,7 +214,7 @@ relating to the works proposed in that phase have been submitted to and approved
 
 (4) The detailed operational workers travel plan may be revised from time to time in accordance with requirement 6.
 
-#### 13. Archaeological investigation mitigation strategy
+#### 13. Archaeological investigation mitigation strategy[^c-32640720162c01fe3351b1f600d2470d]
 
 (1) No phase of the authorised development is to commence until—
 
@@ -225,7 +229,7 @@ for that phase has been submitted to and approved in writing by the relevant pla
 
 (4) Each phase must be carried out in accordance with the approved detailed archaeological investigation mitigation strategy and written scheme of investigation for that phase.
 
-#### 14. Construction lighting
+#### 14. Construction lighting[^c-1889ce20a592d7c8a1bdc42d04c625da]
 
 (1) No phase is to be commenced until a detailed construction lighting design strategy for that phase has been submitted to and approved in writing by the relevant planning authority.
 
@@ -233,7 +237,7 @@ for that phase has been submitted to and approved in writing by the relevant pla
 
 (3) Each phase must be carried out in accordance with the approved detailed construction lighting design strategy.
 
-#### 15. Drainage
+#### 15. Drainage[^c-19115c0a565c4787b499a9b3efff43f6]
 
 (1) Save for the enabling phase, no phase is to be commenced until a detailed drainage strategy for that phase setting out the permanent drainage measures to be provided as part of that phase has been submitted to and approved in writing by the relevant planning authority.
 
@@ -241,7 +245,7 @@ for that phase has been submitted to and approved in writing by the relevant pla
 
 (3) Each phase must be carried out in accordance with the approved detailed drainage strategy.
 
-#### 16. Contamination risk
+#### 16. Contamination risk[^c-9ee5307e2db587a99ed7b3805b6f894c]
 
 (1) If, during the course of construction, contamination is discovered which was not previously identified in the environmental statement, construction must cease on that localised area of land within the Order limits and the contamination must be reported in writing to the relevant planning authority within 10 working days.
 
@@ -251,11 +255,11 @@ for that phase has been submitted to and approved in writing by the relevant pla
 
 (4) Remediation must be carried out in accordance with the approved scheme.
 
-#### 17. Decommissioning
+#### 17. Decommissioning[^c-98e7ef29a1ab7a8229220b3f2b0059fb]
 
 The undertaker must commence decommissioning no later than 3 months following the completion of commissioning or such longer date as may be agreed with the relevant planning authority.
 
-#### 18. Operational Asset Management Plan
+#### 18. Operational Asset Management Plan[^c-084317f29d48f71236e977f0151c9719]
 
 (1) Prior to the operation of the authorised development, an operational asset management plan must be submitted to and approved by the relevant planning authority.
 
@@ -265,7 +269,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (4) The operational asset management plan may be revised from time to time in accordance with requirement 6.
 
-#### 19. Operational logistics traffic plan
+#### 19. Operational logistics traffic plan[^c-532b933a6c57140151622a19a52fdde9]
 
 (1) Prior to the operation of the authorised development a detailed operational logistics traffic plan must be submitted to and approved in writing by the relevant planning authority.
 
@@ -278,7 +282,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (4) The operation of the authorised development must be in accordance with the approved detailed operational logistics traffic plan.
 
-#### 20. Odour management plan
+#### 20. Odour management plan[^c-bf8b506a1d359d2954f621765aedbe54]
 
 (1) No commissioning is to take place until a detailed odour management plan has been submitted to and approved in writing by the relevant planning authority.
 
@@ -286,7 +290,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (3) The authorised development must be operated in accordance with the approved detailed odour management plan.
 
-#### 21. Carbon management plan
+#### 21. Carbon management plan[^c-0add3be1f160a68ca6e3fff5d51bba9f]
 
 (1) Prior to the operation of the authorised development a detailed carbon management plan must be submitted to and approved in writing by the relevant planning authority.
 
@@ -296,7 +300,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (4) The authorised development must be operated in accordance with the approved detailed carbon management plan.
 
-#### 22. Operational water quality monitoring plan
+#### 22. Operational water quality monitoring plan[^c-b5131889faaeadde9e8ea4e6b7ad61ad]
 
 (1) Prior to the operation of the authorised development a detailed operational water quality monitoring plan must be submitted to and approved by the relevant planning authority.
 
@@ -306,7 +310,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (4) The operation of the authorised development must be carried out in accordance with the approved detailed operational water quality monitoring plan.
 
-#### 23. Discovery centre
+#### 23. Discovery centre[^c-6821036a3a04a8916ed186cf33cf2cee]
 
 (1) Prior to the operation of the discovery centre in the gateway building, a scheme must be submitted to and approved by the relevant planning authority.
 
@@ -319,7 +323,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (3) The discovery centre must be operated in accordance with the approved scheme.
 
-#### 24. Operational Wildlife Hazard Management Plan
+#### 24. Operational Wildlife Hazard Management Plan[^c-f37032c594f0d375e76ea79d38b797fe]
 
 (1) Prior to the operation of the authorised development a detailed operational wildlife hazard management plan must be submitted to and approved by the relevant planning authority.
 
@@ -329,7 +333,7 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (4) The operation of the authorised development must be carried out in accordance with the approved detailed operational wildlife hazard management plan.
 
-#### 25. Biodiversity net gain
+#### 25. Biodiversity net gain[^c-be78dae387db5a95d2ee4d4697e3933d]
 
 (1) No phase of the authorised development is to be commenced until an updated biodiversity net gain report has been submitted to and approved by the relevant planning authority.
 
@@ -346,11 +350,11 @@ The undertaker must commence decommissioning no later than 3 months following th
 
 (5) For the purposes of this requirement, “**biodiversity metric calculation**” means a calculation in accordance with the metric in Appendix D of the biodiversity net gain report.
 
-#### 26. Temporary stopping up of public rights of way
+#### 26. Temporary stopping up of public rights of way[^c-dda0f6e3c8226d43c4512a28e6510af5]
 
 No phase of the authorised development which includes the temporary stopping up of a public right of way is to commence until the undertaker has provided the relevant highway authority with a programme of stopping up for those public rights of way to be temporarily stopped up in that phase.
 
-#### 27. Bridleway
+#### 27. Bridleway[^c-ecf51bbc54b03478e88c48a5e30ea7e5]
 
 (1) Work No. 38 is not to be commenced until a bridleway gates and signage scheme for Work No. 38 has been submitted to and approved in writing by the relevant planning authority.
 
@@ -360,7 +364,7 @@ No phase of the authorised development which includes the temporary stopping up 
 
 ### PART 2 — PROCEDURE FOR DISCHARGE OF CERTAIN APPROVALS
 
-#### 1. Applications made for certain approvals
+#### 1. Applications made for certain approvals[^c-18e6806d4ce94954f6bf231bf8c9881a]
 
 (1) Where an application has been made to a discharging authority for any consent, agreement or approval required or contemplated by any of the provisions of this Order the discharging authority must give written notice to the undertaker of its decision on the application before the end of the decision period.
 
@@ -370,7 +374,7 @@ No phase of the authorised development which includes the temporary stopping up 
 - (b) where further information is requested under paragraph 2, 42 days from the day immediately following that on which the further information has been supplied by the undertaker under paragraph 2; or
 - (c) such longer period as may be agreed by the undertaker and the discharging authority in writing before the end of the period in sub-paragraph (a) or (b).
 
-#### 2. Further information
+#### 2. Further information[^c-d92dfaec641826012c19c6461199319a]
 
 (1) In relation to any application to which this Schedule applies, the discharging authority has the right to request such further information from the undertaker as is necessary to enable it to consider the application.
 
@@ -378,7 +382,7 @@ No phase of the authorised development which includes the temporary stopping up 
 
 (3) If the discharging authority does not give such notification as specified in sub-paragraph (2) it is to be deemed to have sufficient information to consider the application and is not subsequently entitled to request further information without the prior agreement of the undertaker.
 
-#### 3. Appeals
+#### 3. Appeals[^c-e0f8433da8a347f961dca74453d72f84]
 
 (1) The undertaker may appeal in the event that—
 
@@ -422,7 +426,7 @@ and may deal with the application as if it had been made to the appointed person
 
 (13) On application by the discharging authority or the undertaker, the appointed person may give directions as to the costs of the appeal parties and as to the parties by whom the costs of the appeal are to be paid. In considering whether to make any such direction and the terms on which it is to be made, the appointed person must have regard to the Planning Practice Guidance published by the Department for Communities and Local Government on 6<sup>th</sup> March 2014 or any circular or guidance which may from time to time replace it.
 
-#### 4. Interpretation of Part 2 of Schedule 2
+#### 4. Interpretation of Part 2 of Schedule 2[^c-af111df45c6d1a42996996ca0c52292d]
 
 In this Part of this Schedule—
 
@@ -431,6 +435,68 @@ In this Part of this Schedule—
 
 ## Annotations
 
+[^c-a49bb57febf71326ae94be2ea9322854]: Commencement: Sch. 2 Pt. 1 para. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-51a7b1f21ba1dc1602bbe28889cefb32]: Commencement: Sch. 2 Pt. 1 para. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a960b0c6c4ec0a3d8b911f9bc91e08be]: Commencement: Sch. 2 Pt. 1 para. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f640b735cae831713c9ac04dd62f71c0]: Commencement: Sch. 2 Pt. 1 para. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-80db84a4f6bb1825f47203abc9a7dc85]: Commencement: Sch. 2 para. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-7a24ebd258fdb8ebf56721dd32f1c3d4]: Commencement: Sch. 2 para. 6 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c369188e84905be4ca766b1ccfb27727]: Commencement: Sch. 2 para. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-788453ae4a184fe22ebea51a0fe0fe98]: Commencement: Sch. 2 para. 8 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6fc380f12a8501c3e23f75b99c027c68]: Commencement: Sch. 2 para. 9 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-85839480bd468340866ca7310c17fb0e]: Commencement: Sch. 2 para. 10 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-aad9252c639a42c69367bf7e5622a1ca]: Commencement: Sch. 2 para. 11 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-47aeb723dc55b3c40898e894409bcac7]: Commencement: Sch. 2 para. 12 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-32640720162c01fe3351b1f600d2470d]: Commencement: Sch. 2 para. 13 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-1889ce20a592d7c8a1bdc42d04c625da]: Commencement: Sch. 2 para. 14 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-19115c0a565c4787b499a9b3efff43f6]: Commencement: Sch. 2 para. 15 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9ee5307e2db587a99ed7b3805b6f894c]: Commencement: Sch. 2 para. 16 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-98e7ef29a1ab7a8229220b3f2b0059fb]: Commencement: Sch. 2 para. 17 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-084317f29d48f71236e977f0151c9719]: Commencement: Sch. 2 para. 18 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-532b933a6c57140151622a19a52fdde9]: Commencement: Sch. 2 para. 19 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bf8b506a1d359d2954f621765aedbe54]: Commencement: Sch. 2 para. 20 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0add3be1f160a68ca6e3fff5d51bba9f]: Commencement: Sch. 2 para. 21 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b5131889faaeadde9e8ea4e6b7ad61ad]: Commencement: Sch. 2 para. 22 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6821036a3a04a8916ed186cf33cf2cee]: Commencement: Sch. 2 para. 23 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f37032c594f0d375e76ea79d38b797fe]: Commencement: Sch. 2 para. 24 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-be78dae387db5a95d2ee4d4697e3933d]: Commencement: Sch. 2 para. 25 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-dda0f6e3c8226d43c4512a28e6510af5]: Commencement: Sch. 2 para. 26 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ecf51bbc54b03478e88c48a5e30ea7e5]: Commencement: Sch. 2 para. 27 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-18e6806d4ce94954f6bf231bf8c9881a]: Commencement: Sch. 2 Pt. 2 para. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d92dfaec641826012c19c6461199319a]: Commencement: Sch. 2 Pt. 2 para. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e0f8433da8a347f961dca74453d72f84]: Commencement: Sch. 2 Pt. 2 para. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00094]: Footnote: Section 78 was amended by paragraph 30 of Schedule 13 to the Localism Act [2011 (c. 20)](https://www.legislation.gov.uk/ukpga/2011/20).
 
 [^f00095]: Footnote: Section 79 was amended by paragraph 31 of Schedule 13 to the Localism Act [2011 (c. 20)](https://www.legislation.gov.uk/ukpga/2011/20).
+
+[^c-af111df45c6d1a42996996ca0c52292d]: Commencement: Sch. 2 Pt. 2 para. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

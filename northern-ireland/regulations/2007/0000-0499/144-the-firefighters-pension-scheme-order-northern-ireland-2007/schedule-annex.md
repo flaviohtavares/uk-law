@@ -3,7 +3,7 @@ title: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, ANNEX
 act: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007
 section: schedule-annex
 status: revised-with-pending-changes
-text_date: '2008-10-16'
+text_date: '2014-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2007/144/schedule/annex
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, ANNEX
 
-> **Warning: changes not yet applied to this text (328).** Text as at 2008-10-16. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
+> **Warning: changes not yet applied to this text (321).** Text as at 2014-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
 >
 > Extent: Northern Ireland.
 
@@ -1088,12 +1088,9 @@ shall be disregarded.
 
 #### 57. Pension contributions[^c-00b1d84528b99cdb32c0727190fd8835]
 
-(1) A regular firefighter shall, except where an election under article 59 has effect, pay pension contributions to the Board at the rate specified in paragraph (2).
+(1) A regular firefighter shall, except where an election under article 59 has effect, pay pension contributions to the Board at the rate specified in the Table in paragraph 3 of Part AI of Schedule 7;[^c-ad3080e50d1014d4bc37ee718744e1c5].
 
-(2) The rate is—
-
-- (a) for a person who takes up employment with the Board on or after 6th April 2006, unless article 2(6) applies, 8.5 per cent of his pensionable pay; or
-- (b) in any other case, 11 per cent of his pensionable pay.
+(2)[^c-1c2efa3220ab877ff94732a92f5e6907] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (3) The contributions payable under paragraph (1) on each instalment of pay are due at the same time as that instalment and, without prejudice to any other method of payment, may be deducted by the Board from the instalment.
 
@@ -2078,6 +2075,10 @@ In exercising its functions under this Part the Board shall have regard to such 
 [^f00022]: Footnote: [1988 c. 1](https://www.legislation.gov.uk/ukpga/1988/1):section 590C was inserted, and section 594 amended, by the Finance Act [1989 (c.26)](https://www.legislation.gov.uk/ukpga/1989/26), section 75 and Schedule 6 paragraphs 4 and 6.
 
 [^c-00b1d84528b99cdb32c0727190fd8835]: Commencement: ANNEX Scheme Pt. G art. 57 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
+
+[^c-ad3080e50d1014d4bc37ee718744e1c5]: Textual amendment: Words in [Annex Scheme art. 57(1)](https://www.legislation.gov.uk/nisr/2007/144/annex/Scheme/article/57/1) substituted (1.4.2012) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2012 (S.R. 2012/161)](https://www.legislation.gov.uk/nisr/2012/161), [arts. 1](https://www.legislation.gov.uk/nisr/2012/161/article/1), [3(a)](https://www.legislation.gov.uk/nisr/2012/161/article/3/a)
+
+[^c-1c2efa3220ab877ff94732a92f5e6907]: Textual amendment: [Annex Scheme art. 57(2)](https://www.legislation.gov.uk/nisr/2007/144/annex/Scheme/article/57/2) omitted (1.4.2012) by virtue of [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2012 (S.R. 2012/161)](https://www.legislation.gov.uk/nisr/2012/161), [arts. 1](https://www.legislation.gov.uk/nisr/2012/161/article/1), [3(b)](https://www.legislation.gov.uk/nisr/2012/161/article/3/b)
 
 [^c-cfef4d878969b11e3e9de9d1ca9f5263]: Commencement: ANNEX Scheme Pt. G art. 58 in operation at 1.4.2006 with effect in accordance with [art. 1(2)(d)(e)](https://editorial.legislation.gov.uk/nisr/2007/144/article/1/2006-04-01/revision), see[art. 1(2)](https://editorial.legislation.gov.uk/nisr/2007/144/article/1/2006-04-01/revision)
 

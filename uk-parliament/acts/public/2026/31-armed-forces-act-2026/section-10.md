@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 10
 act: Armed Forces Act 2026
 section: '10'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 10
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
-## 10. Assessment etc of risks posed by certain offenders
+## 10. Assessment etc of risks posed by certain offenders[^c-4f719348b5e5ca4c4e9e3faff3aa6953]
+
+*Extent: E+W*
+
+**Not yet in force.**
 
 (1) The Criminal Justice Act 2003 is amended as follows.
 
@@ -42,3 +48,7 @@ summary: ''
   - (ii) after that definition insert—
 
     > - “**service court**” has the meaning given by section 305(1).
+
+## Annotations
+
+[^c-4f719348b5e5ca4c4e9e3faff3aa6953]: Commencement: S. 10 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

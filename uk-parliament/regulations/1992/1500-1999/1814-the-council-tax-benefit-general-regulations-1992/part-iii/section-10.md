@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 10
 act: The Council Tax Benefit (General) Regulations 1992
 section: '10'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 10
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W+S*
 
-(1) Where a person is a patient and has been a patient for a period of more than 6 weeks—
+(1) Subject to Schedule A1 (treatment of claims for council tax benefit by refugees),[^c-1f6e5c588bd3d4fb2ae18d270757e3c1] where a person is a patient and has been a patient for a period of more than 6 weeks—
 
 - (a) in the case of a single claimant, his applicable amount shall be £15.30[^c-3f06699208fbba7d39fdd169d61ea7c5];
 - (b) in the case of a lone parent, his applicable amount shall be £15.30 plus any amount applicable to him under regulation 8(b) or (c) or (d)[^c-0eba9467a0d2da80ad693ed958d30905] (applicable amounts) by virtue of his satisfying the condition specified in paragraph 8 or 15 of Schedule 1;
@@ -38,6 +38,8 @@ summary: ''
 ## Annotations
 
 [^c-fa7f1502b1f453ac89db9d4c6ecf5520]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/1992/1814/regulation/10) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-1f6e5c588bd3d4fb2ae18d270757e3c1]: Textual amendment: Words in [reg. 10(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/10/1) inserted (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [7(c)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/7/c)
 
 [^c-3f06699208fbba7d39fdd169d61ea7c5]: Textual amendment: Sum in [Reg. 10(1)(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/10/1/a)[(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/10/1/b) substituted (1.4.1996) by [The Social Security Benefits Up-rating Order 1996 (S.I. 1996/599)](https://www.legislation.gov.uk/uksi/1996/599), [arts. 1(2)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/1/2/a), [22(3)(a)](https://www.legislation.gov.uk/uksi/1996/599/article/22/3/a)
 

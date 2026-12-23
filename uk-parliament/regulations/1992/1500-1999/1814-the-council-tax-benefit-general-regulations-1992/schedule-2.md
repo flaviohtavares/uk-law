@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 2
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-2
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 2
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -34,14 +34,14 @@ Regulation 54
 <tr><th><em>Second adult</em></th><th><em>Alternative maximum council tax benefit</em></th></tr>
 </thead>
 <tbody>
-<tr><td>(a) Where the second adult or all second adults are in receipt of income support;</td><td>(a) 25 per cent. of the council tax due in respect of that day;</td></tr>
-<tr><td>(b) Where the gross income of the second adult or, where there is more than one second adult, their aggregate gross income disregarding any income of persons on income support,</td><td>(b)</td></tr>
+<tr><td>(a) Where the second adult or all second adults are in receipt of income support or are persons on an income-based jobseeker’s allowance,;</td><td>(a) 25 per cent. of the council tax due in respect of that day;</td></tr>
+<tr><td>(b) Where the gross income of the second adult or, where there is more than one second adult, their aggregate gross income disregarding any income of persons on income support or an income-based jobseeker’s allowance,</td><td>(b)</td></tr>
 <tr><td>(i) is less than £114.00 per week;</td><td>(i) 15 per cent. of the council tax due in respect of that day;</td></tr>
 <tr><td>(ii) is not less than £114.00 per week, but is less than £150.00 per week;</td><td>(ii) 7.5 per cent. of the council tax due in respect of that day.</td></tr>
 </tbody>
 </table>
 
-[^c-71e6ea8167b008672fa828022885d902][^c-08f6262a1172df6f75fc5f7006b23724][^c-29541f272aed95afa92e9b712c07588f]
+[^c-16ef67393869ab43262d210052e937c0][^c-398829f6863beaca5adf4ae713a6e0b9][^c-71e6ea8167b008672fa828022885d902][^c-08f6262a1172df6f75fc5f7006b23724][^c-29541f272aed95afa92e9b712c07588f]
 
 **2.**[^c-0ae727775c59231a97b74c30fc8d8935] In determining a second adult’s gross income for the purposes of this Schedule, there shall be disregarded from that income—
 
@@ -54,6 +54,10 @@ Regulation 54
 ## Annotations
 
 [^c-477c91911745349a5f797f6e12178e7b]: Commencement: [Sch. 2 para. 1](https://www.legislation.gov.uk/uksi/1992/1814/schedule/2/paragraph/1) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-16ef67393869ab43262d210052e937c0]: Textual amendment: Words in [Sch. 2 para. 1(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/2/paragraph/1/a) Table inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [45(a)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/45/a)
+
+[^c-398829f6863beaca5adf4ae713a6e0b9]: Textual amendment: Words in [Sch. 2 para. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/2/paragraph/1/b) Table inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [45(b)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/45/b)
 
 [^c-71e6ea8167b008672fa828022885d902]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1992/1814/schedule/2) Table substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [23(a)(i)](https://www.legislation.gov.uk/uksi/1993/688/regulation/23/a/i)
 

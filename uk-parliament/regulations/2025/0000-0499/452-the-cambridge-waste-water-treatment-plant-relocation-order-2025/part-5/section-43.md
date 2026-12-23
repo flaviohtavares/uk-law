@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 43
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '43'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/43
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 43
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 43. Rights under or over streets
+## 43. Rights under or over streets[^c-dc3206449befb4d988adff3256f86eca]
+
+*Extent: E+W*
 
 (1) The undertaker may enter onto and use so much of the subsoil of, or air-space over, any street within the Order limits as may be required for the purposes of the authorised development and may use the subsoil or air-space for those purposes.
 
@@ -36,3 +40,7 @@ summary: ''
 - (a) the undertaker will serve notice on the owner that the subsoil or airspace is no longer required;
 - (b) upon service of notice to the owner the right of the undertaker to use the subsoil or airspace given by paragraphs (1) and (2) will cease; and
 - (c) the undertaker (or if different the owner for the time being of the part of the authorised development occupying the subsoil or airspace) will within a reasonable time following the written request of the owner to do so, remove its equipment from the subsoil or airspace and restore the subsoil or airspace to the reasonable satisfaction of the owner and deliver up vacant possession of it.
+
+## Annotations
+
+[^c-dc3206449befb4d988adff3256f86eca]: Commencement: Art. 43 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

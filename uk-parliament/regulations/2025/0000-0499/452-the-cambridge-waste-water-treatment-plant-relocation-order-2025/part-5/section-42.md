@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 42
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '42'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/42
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 42
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 42. Recovery of costs of new connections
+## 42. Recovery of costs of new connections[^c-5c6482a7a406174eeecfc1b2dcd4c03f]
+
+*Extent: E+W*
 
 (1) Where any apparatus of a public utility undertaker or of a public communications provider is removed under article 41 (statutory undertakers) any person who is the owner or occupier of premises to which a supply was given from that apparatus is entitled to recover from the undertaker compensation in respect of expenditure reasonably incurred by that person, in consequence of the removal, for the purpose of effecting a connection between the premises and any other apparatus from which a supply is given.
 
@@ -33,5 +37,7 @@ is entitled to recover from the undertaker compensation in respect of expenditur
 - “**public utility undertaker**” means a gas, water, electricity or sewerage undertaker.
 
 ## Annotations
+
+[^c-5c6482a7a406174eeecfc1b2dcd4c03f]: Commencement: Art. 42 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00085]: Footnote: [2003 c. 21](https://www.legislation.gov.uk/ukpga/2003/21). There are amendments to section 151 which are not relevant to this Order.

@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 24
 act: Armed Forces Act 2026
 section: '24'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/24
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 24
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 24. Hospital assessment and treatment in cases of mental disorder
+## 24. Hospital assessment and treatment in cases of mental disorder[^c-c3ddf7241c9e655fea7b618038cac23a]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) AFA 2006 is amended as follows.
 
@@ -202,3 +208,7 @@ summary: ''
 > - (b) in subsection (5), in the closing words, the reference to a place of safety were to any place the court may direct.
 >
 > (3) Section 45B of the 1983 Act (effect of hospital and limitation directions) applies as if, in subsection (1)(a), the reference to a constable included a member of a service police force.
+
+## Annotations
+
+[^c-c3ddf7241c9e655fea7b618038cac23a]: Commencement: S. 24 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

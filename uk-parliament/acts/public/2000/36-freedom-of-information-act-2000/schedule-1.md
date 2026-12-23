@@ -3,7 +3,7 @@ title: Freedom of Information Act 2000, SCHEDULE 1
 act: Freedom of Information Act 2000
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2026-12-11'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2000/36/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Freedom of Information Act 2000, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-12-11. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
+> **Warning: changes not yet applied to this text (5).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2000/36
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -543,6 +543,7 @@ in respect of information relating to the exercise by any person appointed on hi
 - [^c-47f2e145741d2ccb34ab5e5344084d89]...
 - The Dartmoor Steering Group and Working Party.
 - The Darwin Advisory Committee.
+- Defence Housing Service.[^c-e4b6aa636dd6be3b166c6ecc36927ed8]
 - The Defence Nuclear Safety Committee.
 - The Defence Scientific Advisory Council.
 - The Democracy and Boundary Commission Cymru.[^c-aeb921c55a07eed202d3d53f200c5f85]
@@ -1599,6 +1600,8 @@ in respect of information relating to the exercise by any person appointed on hi
 [^c19701281]: Textual amendment: Sch. 1 Pt. 6: entry inserted (7.2.2006) by [The Freedom of Information (Additional Public Authorities) Order 2005 (S.I. 2005/3593)](https://www.legislation.gov.uk/uksi/2005/3593), [art. 2](https://www.legislation.gov.uk/uksi/2005/3593/article/2), [Sch. 1](https://www.legislation.gov.uk/uksi/2005/3593/schedule/1)
 
 [^c-47f2e145741d2ccb34ab5e5344084d89]: Textual amendment: Sch. 1 Pt. 6: entry repealed (18.9.2012) by [The Public Bodies (Abolition of Crown Court Rule Committee and Magistrates' Courts Rule Committee) Order 2012 (S.I. 2012/2398)](https://www.legislation.gov.uk/uksi/2012/2398), [art. 1(2)](https://www.legislation.gov.uk/uksi/2012/2398/article/1/2), [Sch. 1 para. 8](https://www.legislation.gov.uk/uksi/2012/2398/schedule/1/paragraph/8)
+
+[^c-e4b6aa636dd6be3b166c6ecc36927ed8]: Textual amendment: Words in Sch. 1 Pt. 6 inserted (14.12.2026) by [Armed Forces Act 2026 (c. 31)](https://www.legislation.gov.uk/ukpga/2026/31), [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b), [Sch. 1 para. 8](https://www.legislation.gov.uk/ukpga/2026/31/schedule/1/paragraph/8)
 
 [^c-aeb921c55a07eed202d3d53f200c5f85]: Textual amendment: Words in [Sch. 1 Pt. 6](https://www.legislation.gov.uk/ukpga/2000/36/schedule/1/part/VI) inserted (25.6.2024) by [Senedd Cymru (Members and Elections) Act 2024 (asc 4)](https://www.legislation.gov.uk/asc/2024/4), [s. 25(1)(a)](https://www.legislation.gov.uk/asc/2024/4/section/25/1/a), [Sch. 1 para. 38(a)](https://www.legislation.gov.uk/asc/2024/4/schedule/1/paragraph/38/a)
 

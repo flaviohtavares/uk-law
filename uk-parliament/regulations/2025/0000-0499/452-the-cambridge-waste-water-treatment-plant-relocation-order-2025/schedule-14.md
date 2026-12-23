@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 14
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-14
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/14
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 14
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 14 — PARAMETERS
 
+*Extent: E+W*
+
 Article 6
 
-### PART 1 — TERMINAL PUMPING STATION (WORK No. 16)
+### PART 1 — TERMINAL PUMPING STATION (WORK No. 16)[^c-7838234c6f04892bc0744069c56d6f00]
 
 | *(1)*<br>*Item* | *(2)*<br>*Maximum design parameter* |
 | --- | --- |
@@ -30,7 +34,7 @@ Article 6
 | Maximum flow capacity | 7,000 l/s |
 | Overall footprint of terminal pumping station area | 65m x 115m |
 
-### PART 2 — STORM TANKS (WORK No. 14)
+### PART 2 — STORM TANKS (WORK No. 14)[^c-7451049c1bb1b12bce99bf0695470840]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -41,7 +45,7 @@ Article 6
 | Height | 14.5m AOD (5m above FGL) |
 | Stormwater storage capacity | No less than 20,400m3 |
 
-### PART 3 — INLET WORKS (WORK No. 4)
+### PART 3 — INLET WORKS (WORK No. 4)[^c-c76c3c55df6a49492bcbdbf517b6ca4e]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -66,7 +70,7 @@ Article 6
 | Odour control unit exhaust stack height | 25.5m AOD (16m above FGL) |
 | Overall footprint of inlet works area | 90m x 75m |
 
-### PART 4 — PRIMARY SETTLEMENT TANKS (WORK No. 6)
+### PART 4 — PRIMARY SETTLEMENT TANKS (WORK No. 6)[^c-ed6189b45c55df924b5b02561abd3a7c]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -80,7 +84,7 @@ Article 6
 | Ferric dosing plant area including kiosk | 20m x 5m |
 | Ferric dosing plant: height | 14.5m AOD (5m above FGL) |
 
-### PART 5 — ACTIVATED SLUDGE PROCESS TANKS (WORK No. 10)
+### PART 5 — ACTIVATED SLUDGE PROCESS TANKS (WORK No. 10)[^c-a6141158d543cf60f99ce46b13e4378d]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -96,7 +100,7 @@ Article 6
 | Blower Building footprint | 25m x 15m |
 | Overall footprint of activated sludge process area | 115m x 135m |
 
-### PART 6 — FINAL SETTLEMENT TANKS (WORK No. 11)
+### PART 6 — FINAL SETTLEMENT TANKS (WORK No. 11)[^c-e5b1aa7688cc189a0f41046bacb18604]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -108,7 +112,7 @@ Article 6
 | Return activated sludge/surplus activated sludge pumps | 18 No. |
 | Overall footprint of final settlement tanks including combined return activated sludge/surplus activated sludge pumping station | 130m x 225m |
 
-### PART 7 — TERTIARY TREATMENT PLANT (WORK No. 13)
+### PART 7 — TERTIARY TREATMENT PLANT (WORK No. 13)[^c-04973e967220d5c5b67cf68e7f7e910c]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -120,7 +124,7 @@ Article 6
 | Ferric dosing plant: height | 17m AOD (7.5m above FGL) |
 | Overall footprint of tertiary treatment plant | 60m x 40m |
 
-### PART 8 — SLUDGE STORAGE CAPACITY (WORK No. 8)
+### PART 8 — SLUDGE STORAGE CAPACITY (WORK No. 8)[^c-abefff29dd9e0edc14393eac0001005f]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum height |
 | --- | --- | --- | --- |
@@ -131,7 +135,7 @@ Article 6
 | Foundation depth |  | Piles to a depth of -16m AOD (25m below FGL) |  |
 | Imports and screening area |  | 80m x 50m | 17.5m AOD (8.5m above FGL)<br>(excluding vent stack, see Part 10 below) |
 
-### PART 9 — THICKENING EQUIPMENT (WORK No. 8)
+### PART 9 — THICKENING EQUIPMENT (WORK No. 8)[^c-a3e404616e1d3f98282944fa5b3aa6f1]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum height |
 | --- | --- | --- | --- |
@@ -142,7 +146,7 @@ Article 6
 | Overall footprint of thickening area |  | 70m x 25m | 19m AOD (10m above FGL) |
 | Foundations |  | Piles to a depth of -16m AOD (25m below FGL) |  |
 
-### PART 10 — ODOUR CONTROL PLANT (WORK No. 8)
+### PART 10 — ODOUR CONTROL PLANT (WORK No. 8)[^c-c6a7acb2438da3c8d5de38b6a56d5036]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum height |
 | --- | --- | --- | --- |
@@ -150,7 +154,7 @@ Article 6
 | Sludge treatment centre odour control unit 1 | 1 | 20m x 10m | Vent stack 25m AOD (16m above FGL) |
 | Sludge treatment centre odour control unit 2 | 1 | 20m x 10m | Vent stack 25m AOD (16m above FGL) |
 
-### PART 11 — DIGESTERS (WORK No. 8)
+### PART 11 — DIGESTERS (WORK No. 8)[^c-6af1338e6c9dfb5e2422f14dac67db0d]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum diameter | (5) Maximum height |
 | --- | --- | --- | --- | --- |
@@ -163,7 +167,7 @@ Article 6
 | Overall footprint of digestion plant area |  | 100m x 60m |  | 30.4m AOD (21.4m above FGL) |
 | Depth of piled foundations |  | \-16 AOD (25m below FGL) | – |  |
 
-### PART 12 — CAKE DEWATERING AND STORAGE (WORK No. 8)
+### PART 12 — CAKE DEWATERING AND STORAGE (WORK No. 8)[^c-a793b1066bf8920c97836da08b91fe46]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum height |
 | --- | --- | --- | --- |
@@ -173,7 +177,7 @@ Article 6
 | Foundation depth |  | Piles to a depth of -16m AOD (25m below FGL)<br> |  |
 | Overall footprint of dewatering and cake storage area | – | 60m x 50m (9m above FGL) |  |
 
-### PART 13 — LIQUOR TREATMENT PLANT (WORK No. 8)
+### PART 13 — LIQUOR TREATMENT PLANT (WORK No. 8)[^c-4cb48b02f36564b8dfa968e6e922557c]
 
 | (1) Item | (2) Maximum design parameter | (3) Maximum height |
 | --- | --- | --- |
@@ -184,7 +188,7 @@ Article 6
 | Foundation depth | Piles to a depth of -16m AOD (25m below FGL) |  |
 | Total area of liquor treatment plant | 75m x 40m | 18m AOD (9m above FGL) |
 
-### PART 14 — NUTRIENT RECOVERY OPTION (WORK No. 8)
+### PART 14 — NUTRIENT RECOVERY OPTION (WORK No. 8)[^c-6ca3d8cdc3ca272a1f533149c73f1a56]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -197,7 +201,7 @@ Article 6
 | Total Area | 50m x 50m |
 | Total height | 27m AOD (18m above FGL) |
 
-### PART 15 — GAS HANDLING EQUIPMENT OPTIONS (WORK Nos. 8 and 9)
+### PART 15 — GAS HANDLING EQUIPMENT OPTIONS (WORK Nos. 8 and 9)[^c-80f674719d0e5224fa9f5b2a36674ac0]
 
 | (1) Item | (2) Number | (3) Maximum design parameters | (4) Maximum height | (5) Maximum Capacity |
 | --- | --- | --- | --- | --- |
@@ -211,7 +215,7 @@ Article 6
 | OR |  |  |  |  |
 | Combined heat and power (CHP) plant (Work No. 9) | 2 CHP engines | 50m x 50m | 33m AOD (24m above FGL) stack combined with boiler flue (see Part 16 below) | 1.5 MW thermal input per CHP engine (total maximum 3MWth) |
 
-### PART 16 — STEAM RAISING BOILER (WORK No. 8)
+### PART 16 — STEAM RAISING BOILER (WORK No. 8)[^c-c5914e361fed4fb3d9d9e80cb753939a]
 
 | (1) Item | (2) Number | (3) Maximum design parameter | (4) Maximum height |
 | --- | --- | --- | --- |
@@ -222,7 +226,7 @@ Article 6
 | Boiler capacity | 2 | 3.5MWth each, one operational, one standby, total maximum 7MWth |  |
 | Foundation depth |  | Piles to a depth of -16m AOD (25m below FGL) |  |
 
-### PART 17 — INTERNAL ROADS (FURTHER WORKS WITHIN THE INNER BOUNDARY OF WORK No. 15)
+### PART 17 — INTERNAL ROADS (FURTHER WORKS WITHIN THE INNER BOUNDARY OF WORK No. 15)[^c-7855d8e4e89fd53883a8e1a3b264ee4c]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -230,7 +234,7 @@ Article 6
 | Width of one way roads | 4m wide |
 | Total area of internal roads | 35,500m2 |
 
-### PART 18 — BUILDINGS AND OTHER FACILITIES (WORK Nos. 3, 7, 19 and FURTHER WORKS)
+### PART 18 — BUILDINGS AND OTHER FACILITIES (WORK Nos. 3, 7, 19 and FURTHER WORKS)[^c-41c6c636351f47fb2aeaecaf33771959]
 
 | (1) Item | (2) Main parameters | (3) Maximum height |
 | --- | --- | --- |
@@ -240,7 +244,7 @@ Article 6
 | Vehicle parking (Work Nos. 3, 7 and Further Works) | 4,000m2 | N/A |
 |  | 56 staff (including LGVs);<br>7 HGVs;<br>3 trailers;<br>12 visitor vehicle parking spaces (including two disabled spaces);<br>1 visitor coach parking space<br>Provision for 50 bicycles |  |
 
-### PART 19 — CONSTRUCTION COMPOUNDS (WORK Nos. 18, 25, 28, 32 and 34)
+### PART 19 — CONSTRUCTION COMPOUNDS (WORK Nos. 18, 25, 28, 32 and 34)[^c-bf1a7fd25bcd17f8f70e2322ae69941f]
 
 | (1) Item | (2) Maximum design parameter |
 | --- | --- |
@@ -252,7 +256,7 @@ Article 6
 | Waterbeach Primary Compound located at the North end of the pipeline (Work No. 34) | 100m x 100m |
 | Additional transient compounds along the Waterbeach pipeline at 1km spacing between the Main Construction Compound and the Primary Compound (Work No. 34) | 80m x 20m |
 
-### PART 20 — TRANSFER TUNNEL (WORK Nos. 18 and 27)
+### PART 20 — TRANSFER TUNNEL (WORK Nos. 18 and 27)[^c-5fc1bfc2728fc033019c3cebf0034d6a]
 
 | (1) Item | (2) Diameter | (3) Height | (4) Depth to Invert (+ or – 0.5m) | (5) Existing and finished ground level (+ or – 0.5m) |
 | --- | --- | --- | --- | --- |
@@ -264,7 +268,7 @@ Article 6
 | Shaft 4 (Work No. 27) | 9.0m | \- | \-12.0m AOD (21m below FGL)<br> | 9.0m AOD (0m above FGL) |
 | Shaft 5 (Work No. 27) | 12.5m | \- | \-12.5m AOD (23.5m below FGL)<br> | 11.0m AOD (0m above FGL) |
 
-### PART 21 — OUTFALL STRUCTURE (WORK No. 32)
+### PART 21 — OUTFALL STRUCTURE (WORK No. 32)[^c-e3baea7c99135596e993ac76b4453e2c]
 
 | (1) Item | (2) Length/dimensions (+ or – 0.5m) | (3) Depth to invert (+ or – 0.5m) | (4) Existing and finished ground level (+ or – 0.5m) |
 | --- | --- | --- | --- |
@@ -273,21 +277,71 @@ Article 6
 | North Sheet piled protection | 20m | \-5.0m AOD (9.5m below FGL) | 4.5m AOD (0m above FGL) |
 | South Sheet piled protection | 35m | \-5.0m AOD (10.5m below FGL) | 5.5m AOD (0m above FGL) |
 
-### PART 22 — SOLAR INSTALLATION (WORK Nos. 7, 15 and 19)
+### PART 22 — SOLAR INSTALLATION (WORK Nos. 7, 15 and 19)[^c-ee83b93a6f0783f1f42f68992db47ec3]
 
 | (1) Item | (2) Maximum area | (3) Minimum area |
 | --- | --- | --- |
 | Total solar installation | 7.0 Hectares | 0.0 Hectares |
 
-### PART 23 — HEIGHTS OF SLIM STRUCTURES NOT INCLUDED IN OTHER PARTS
+### PART 23 — HEIGHTS OF SLIM STRUCTURES NOT INCLUDED IN OTHER PARTS[^c-9e2ce8d465756d8b3ff0cadbfe3c4e59]
 
 | (1) Item | (2) Height | (3) Existing and finished Ground level (+ or – 0.5m) |
 | --- | --- | --- |
 | Heights of crane jibs during construction (all Work Nos.) | 50m above existing ground level equating to 60.0m AOD | No greater than 10.0m AOD |
 | Lighting columns (Work Nos. 2, 3 and further works) | 15m AOD (5m above FGL) | No greater than 10.0m AOD |
 
-### PART 24 — PARAPET OVER THE A14 (WORK No. 1)
+### PART 24 — PARAPET OVER THE A14 (WORK No. 1)[^c-cecfc1d5bd14802957eb952a480d234e]
 
 | (1) Item | (2) Height |
 | --- | --- |
 | Equestrian parapet over the A14 forming part of the highway works within Work No. 1 | 1.8m |
+
+## Annotations
+
+[^c-7838234c6f04892bc0744069c56d6f00]: Commencement: Sch. 14 Pt. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-7451049c1bb1b12bce99bf0695470840]: Commencement: Sch. 14 Pt. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c76c3c55df6a49492bcbdbf517b6ca4e]: Commencement: Sch. 14 Pt. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ed6189b45c55df924b5b02561abd3a7c]: Commencement: Sch. 14 Pt. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a6141158d543cf60f99ce46b13e4378d]: Commencement: Sch. 14 Pt. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e5b1aa7688cc189a0f41046bacb18604]: Commencement: Sch. 14 Pt. 6 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-04973e967220d5c5b67cf68e7f7e910c]: Commencement: Sch. 14 Pt. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-abefff29dd9e0edc14393eac0001005f]: Commencement: Sch. 14 Pt. 8 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a3e404616e1d3f98282944fa5b3aa6f1]: Commencement: Sch. 14 Pt. 9 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c6a7acb2438da3c8d5de38b6a56d5036]: Commencement: Sch. 14 Pt. 10 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6af1338e6c9dfb5e2422f14dac67db0d]: Commencement: Sch. 14 Pt. 11 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a793b1066bf8920c97836da08b91fe46]: Commencement: Sch. 14 Pt. 12 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-4cb48b02f36564b8dfa968e6e922557c]: Commencement: Sch. 14 Pt. 13 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6ca3d8cdc3ca272a1f533149c73f1a56]: Commencement: Sch. 14 Pt. 14 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-80f674719d0e5224fa9f5b2a36674ac0]: Commencement: Sch. 14 Pt. 15 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c5914e361fed4fb3d9d9e80cb753939a]: Commencement: Sch. 14 Pt. 16 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-7855d8e4e89fd53883a8e1a3b264ee4c]: Commencement: Sch. 14 Pt. 17 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-41c6c636351f47fb2aeaecaf33771959]: Commencement: Sch. 14 Pt. 18 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bf1a7fd25bcd17f8f70e2322ae69941f]: Commencement: Sch. 14 Pt. 19 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-5fc1bfc2728fc033019c3cebf0034d6a]: Commencement: Sch. 14 Pt. 20 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e3baea7c99135596e993ac76b4453e2c]: Commencement: Sch. 14 Pt. 21 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ee83b93a6f0783f1f42f68992db47ec3]: Commencement: Sch. 14 Pt. 22 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9e2ce8d465756d8b3ff0cadbfe3c4e59]: Commencement: Sch. 14 Pt. 23 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-cecfc1d5bd14802957eb952a480d234e]: Commencement: Sch. 14 Pt. 24 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

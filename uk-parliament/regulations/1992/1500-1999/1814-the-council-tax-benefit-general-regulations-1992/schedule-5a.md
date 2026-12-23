@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5A
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-5a
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/5a
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5A
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -30,17 +30,19 @@ The conditions referred to in regulation 53A(1)(c) are those prescribed in parag
 
 **2.** The conditions prescribed in this paragraph are that the Secretary of State has certified to the appropriate authority—
 
-- (a) that the claimant was entitled to and in receipt of income support and that entitlement has ceased;
+- (a) that the claimant was entitled to and in receipt of income support or an income-based jobseeker’s allowance[^c-c2edc6b768e82ed01c4acbba0ea9a091] and that entitlement has ceased;
 - (b) the relevant day in his case;
-- (c) that before his entitlement to income support ceased—
+- (c) that before his entitlement to income support or an income-based jobseeker’s allowance[^c-69dc141052756618052586f79e249d49] ceased—
   - (i) the claimant was available for and actively seeking employment; or
   - (ii) the amount applicable to the claimant in income support included an amount by way of a premium pursuant to paragraph 8 (lone parent premium) or, in a case where the claimant was one of the carers, 14ZA (carer premium) of Schedule 2 (applicable amounts) to the Income Support (General) Regulations 1987; or
   - (iii) the claimant was a relevant trainee;
-- (d) that entitlement to income support had ceased by reason of the claimant or his partner—
+- (d) that entitlement to income support or an income-based jobseeker’s allowance[^c-9f210fb0883b25e56d35dfc20c9848a2] had ceased by reason of the claimant or his partner—
   - (i) commencing employment as an employed or self-employed earner; or
   - (ii) increasing his earnings from such employment; or
   - (iii) increasing the number of hours worked in such employment; and
-- (e) that the claimant had been entitled to and in receipt of income support for a continuous period of at least 26 weeks until the relevant day in any of, or any combination of, the circumstances set out at sub-paragraph (c) and for the purpose of this sub-paragraph entitlement to and receipt of unemployment benefit shall be taken to be entitlement to and receipt of income support.
+- (e)[^c-1a8300573aee9458db0aec0b526626d3] that the claimant had been entitled to and in receipt of income support or a jobseeker’s allowance for a continuous period of at least 26 weeks until the relevant day in any of, or any combination of, the circumstances set out at sub-paragraph (c), and for the purpose of this sub-paragraph—
+  - (i) any period of entitlement to and receipt of unemployment benefit shall be taken to be entitlement to and receipt of income support; and
+  - (ii) for the avoidance of doubt a claimant satisfies the conditions of this sub-paragraph if he has been entitled to and in receipt of income support for at least 26 weeks, or a jobseeker’s allowance for at least 26 weeks, or a combination of income support and a jobseeker’s allowance for at least 26 weeks.
 
 **3.** (1) The conditions prescribed in this paragraph are that the claimant certifies the matters specified in sub-paragraph (2) and meets the requirements specified in sub-paragraph (3).
 
@@ -54,11 +56,11 @@ The conditions referred to in regulation 53A(1)(c) are those prescribed in parag
   - (i) commence remunerative work; or
   - (ii) commence or increase the amount of work or the rate of remuneration for work,
 
-  so that he ceases to be entitled to income support, and that work or, as the case may be, increase is expected to last for 5 weeks or more.
+  so that he ceases to be entitled to income support or an income-based jobseeker’s allowance[^c-64de4e6da64c1b339d92195d37ef2ac9], and that work or, as the case may be, increase is expected to last for 5 weeks or more.
 
 (3) The specified requirements are that—
 
-- (a) the claimant is less than 60 years of age on the day following the relevant day;
+- (a) where the Secretary of State certifies under paragraph 2(a) that the claimant was entitled to and was in receipt of income support,[^c-0a816f9c36d41d85f3b587aeec953d97] the claimant is less than 60 years of age on the day following the relevant day;
 - (b) the claimant makes the claim referred to in regulation 53A(1)(b) at either the appropriate social security office or the designated office of an appropriate authority within 8 days of the relevant day; and
 - (c) it was the cessation of the entitlement certified under paragraph 2(a) or the occurrence of the condition specified in regulation 53A(3) that led to the termination of the relevant benefit period.
 
@@ -94,9 +96,23 @@ In this Schedule, except where the context otherwise requires—
 - “the last day” means the last day of the relevant benefit period;
 - “mover” means a claimant who changes the dwelling in which he is resident and in respect of which he is liable to pay council tax;
 - “the relevant benefit period” means the benefit period referred to in regulation 53A(1)(a);
-- “the relevant day” means the day on which the claimant’s entitlement to income support ceased; and
+- “the relevant day” means the day on which the claimant’s entitlement to income support or an income-based jobseeker’s allowance[^c-15aa4df7765195c775e51dd5dc4ba332] ceased; and
 - “second dwelling” means the dwelling in which a mover has certified he will be or is a resident pursuant to paragraph 3(2)(a)(ii).
 
 ## Annotations
 
 [^c-7c51939e383f0ddc80cb6ed40e015c0d]: Textual amendment: [Sch. 5A](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A) inserted (1.4.1996) by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [14](https://www.legislation.gov.uk/uksi/1996/194/regulation/14)
+
+[^c-c2edc6b768e82ed01c4acbba0ea9a091]: Textual amendment: Words in [Sch. 5A para. 2(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/2/a) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(2)(a)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/2/a)
+
+[^c-69dc141052756618052586f79e249d49]: Textual amendment: Words in [Sch. 5A para. 2(c)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/2/c) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(2)(b)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/2/b)
+
+[^c-9f210fb0883b25e56d35dfc20c9848a2]: Textual amendment: Words in [Sch. 5A para. 2(d)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/2/d) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(2)(c)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/2/c)
+
+[^c-1a8300573aee9458db0aec0b526626d3]: Textual amendment: [Sch. 5A para. 2(e)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/2/e) substituted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(2)(d)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/2/d)
+
+[^c-64de4e6da64c1b339d92195d37ef2ac9]: Textual amendment: Words in [Sch. 5A para. 3(2)(c)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/3/2/c) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(3)(a)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/3/a)
+
+[^c-0a816f9c36d41d85f3b587aeec953d97]: Textual amendment: Words in [Sch. 5A para. 3(3)(a)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/3/3/a) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(3)(b)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/3/b)
+
+[^c-15aa4df7765195c775e51dd5dc4ba332]: Textual amendment: Words in [Sch. 5A para. 8](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5A/paragraph/8) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [49(4)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/49/4)

@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 16
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '16'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 16
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 16. Speed limits
+## 16. Speed limits[^c-050938ee9964fbc7b3515f2099eb7b1e]
+
+*Extent: E+W*
 
 (1) During the period specified in column (4) of Part 1 of Schedule 8 (temporary speed limits) no person is to drive any motor vehicle at a speed exceeding the limit specified in column (2) of Part 1 of Schedule 8 along the lengths of highway specified in column (3) of Part 1 of that Schedule 8.
 
@@ -34,5 +38,7 @@ as any other speed limit imposed by an order under that Act.
 (6) No speed limit imposed by this Order applies to vehicles falling within regulation 3(4) (regulations in relation to orders and notices under the 1984 Act) of the Road Traffic Exemptions (Special Forces) (Variation and Amendment) Regulations 2011[^f00035] when used in accordance with regulation 3(5) of those Regulations.
 
 ## Annotations
+
+[^c-050938ee9964fbc7b3515f2099eb7b1e]: Commencement: Art. 16 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00035]: Footnote: [S.I. 2011/935](https://www.legislation.gov.uk/uksi/2011/935).

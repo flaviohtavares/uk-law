@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 13
 act: Armed Forces Act 2026
 section: '13'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 13
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 13. Service policing protocol
+## 13. Service policing protocol[^c-0f21885efd49edb3ff12e2ed03ca6c00]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) Chapter 1 of Part 5 of AFA 2006 (investigation) is amended as follows.
 
@@ -56,3 +62,7 @@ summary: ''
 > - (a) each service police force,
 > - (b) the tri-service serious crime unit, and
 > - (c) such other persons as the Secretary of State considers appropriate.
+
+## Annotations
+
+[^c-0f21885efd49edb3ff12e2ed03ca6c00]: Commencement: S. 13 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

@@ -3,16 +3,16 @@ title: The Electronic Monitoring (Use of Devices and Information) (Scotland) Reg
 id: ssi/2025/11
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2025-01-21'
-text_date: null
-extent: null
+text_date: '2025-01-31'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2025/11
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2025/11/pdfs/ssipn_20250011_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2025/11/pdfs/ssi_20250011_en.pdf
-- http://www.legislation.gov.uk/ssi/2025/11/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ssi/2025/11/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Electronic Monitoring (Use of Devices and Information) (Scotland) Regulations 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2025-01-31. See https://www.legislation.gov.uk/changes/affected/ssi/2025/11
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2025 No. 11
 
@@ -40,7 +44,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 In accordance with section 15(2) of that Act, a draft of this instrument has been laid before and approved by resolution of the Scottish Parliament.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-b5be47184eb609a0804c83cade1293ae]
 
 (1) These Regulations may be cited as the Electronic Monitoring (Use of Devices and Information) (Scotland) Regulations 2025 and come into force on 31 January 2025.
 
@@ -53,7 +57,7 @@ In accordance with section 15(2) of that Act, a draft of this instrument has bee
 - “**RF approved device**” means the types of electronic devices listed in regulation 2(2) and (4)(a), (c) and (d) of the 2020 Regulations,
 - “**GPS approved device**” means the types of electronic devices listed in regulation 2(4)(b) to (f) of the 2020 Regulations.
 
-## 2. Use of a GPS approved device
+## 2. Use of a GPS approved device[^c-198113346e9487f5b20aedcafbd07eeb]
 
 (1) A GPS approved device may be used when the circumstances in paragraph (2) or (3) apply.
 
@@ -69,14 +73,14 @@ In accordance with section 15(2) of that Act, a draft of this instrument has bee
 - (b) the monitoring is in relation to that person’s compliance with conditions of a sort mentioned in section 7(1)(a) and (b) of the 2019 Act, and
 - (c) the conditions are included in a licence granted under section 3AA(1) of the 1993 Act[^f00006].
 
-## 3. Use of an RF approved device
+## 3. Use of an RF approved device[^c-aa66305874b0f13f82b2accca37b27a7]
 
 An RF approved device may be used when a person is required to submit to monitoring of their compliance with a specified aspect of—
 
 - (a) a disposal listed in section 3(2) of the 2019 Act by a court under section 1(1) of the 2019 Act, or
 - (b) a relevant condition of a sort mentioned in section 7(1) of the 2019 Act by the Scottish Ministers under section 5(1) of the 2019 Act.
 
-## 4. Use of information obtained through monitoring a person by means of a GPS approved device or an RF approved device
+## 4. Use of information obtained through monitoring a person by means of a GPS approved device or an RF approved device[^c-4a067139b36444c192d68387f122cab9]
 
 Information obtained through monitoring a person by means of a GPS approved device or an RF approved device may be—
 
@@ -116,15 +120,23 @@ Regulation 4 sets out that twelve years is the maximum period for which informat
 
 [^f00001]: Footnote: [2019 asp 14](https://www.legislation.gov.uk/asp/2019/14).
 
+[^c-b5be47184eb609a0804c83cade1293ae]: Commencement: Reg. 1 in force at 31.1.2025, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2025/11/regulation/1/1)
+
 [^f00002]: Footnote: [1993 c. 9](https://www.legislation.gov.uk/ukpga/1993/9).
 
 [^f00003]: Footnote: [1995 c. 46](https://www.legislation.gov.uk/ukpga/1995/46).
 
 [^f00004]: Footnote: [S.S.I. 2020/308](https://www.legislation.gov.uk/ssi/2020/308), as amended by [S.S.I. 2024/354](https://www.legislation.gov.uk/ssi/2024/354).
 
+[^c-198113346e9487f5b20aedcafbd07eeb]: Commencement: Reg. 2 in force at 31.1.2025, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2025/11/regulation/1/1)
+
 [^f00005]: Footnote: Section 3AA was inserted by section 15(5) of the Management of Offenders etc. (Scotland) Act [2005 (asp 14)](https://www.legislation.gov.uk/asp/2005/14).
 
 [^f00006]: Footnote: Section 3AA was inserted by section 15(5) of the Management of Offenders etc. (Scotland) Act [2005 (asp 14)](https://www.legislation.gov.uk/asp/2005/14).
+
+[^c-aa66305874b0f13f82b2accca37b27a7]: Commencement: Reg. 3 in force at 31.1.2025, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2025/11/regulation/1/1)
+
+[^c-4a067139b36444c192d68387f122cab9]: Commencement: Reg. 4 in force at 31.1.2025, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2025/11/regulation/1/1)
 
 [^f00007]: Footnote: Section 209 was amended by paragraph 21(26) of schedule 1 of the Crime and Punishment (Scotland) Act [1997 (c. 48)](https://www.legislation.gov.uk/ukpga/1997/48), section 86(2) and schedule 10 of the Crime and Disorder Act [1998 (c. 37)](https://www.legislation.gov.uk/ukpga/1998/37), sections 4(1)(a) and (2) and 121 of the Criminal Justice and Court Services Act [2000 (c. 43)](https://www.legislation.gov.uk/ukpga/2000/43), article 11(2) of the Offender Management Act 2007 (Consequential Amendments) Order 2008 ([S.I. 2008/912](https://www.legislation.gov.uk/uksi/2008/912)) and by paragraph 1(2) of schedule 1 of the 2019 Act. Section 227A was inserted by section 14 of the Criminal Justice and Licensing (Scotland) Act [2010 (asp. 13)](https://www.legislation.gov.uk/asp/2010/13). Section 227A(2)(j) was inserted by paragraph 2(2) of schedule 1 of the 2019 Act. Section 234CA was inserted by section 47(2) of the Criminal Justice (Scotland) Act [2003 (asp 7)](https://www.legislation.gov.uk/asp/2003/7). It was amended by paragraph 7(3)(b) and (c) of schedule 1 of the 2019 Act. Section 245A was inserted by section 5 of the Crime and Punishment (Scotland) Act [1997 (c. 48)](https://www.legislation.gov.uk/ukpga/1997/48). It has been relevantly amended by sections 43(2) and 50(3) of the Criminal Justice (Scotland) Act [2003 (asp 7)](https://www.legislation.gov.uk/asp/2003/7) and section 121(2) and schedule 5 of the Antisocial Behaviour etc. (Scotland) Act [2004 (asp 8)](https://www.legislation.gov.uk/asp/2004/8).
 

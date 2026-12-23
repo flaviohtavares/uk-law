@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 12
 act: Armed Forces Act 2026
 section: '12'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 12. Parliamentary Commissioner for Administration
+## 12. Parliamentary Commissioner for Administration[^c-f48540be7d889fed4d2acc7e80b8a660]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) [Section 5](https://www.legislation.gov.uk/ukpga/1967/13/section/5) of the [Parliamentary Commissioner Act 1967](https://www.legislation.gov.uk/ukpga/1967/13/contents) (matters subject to investigation) is amended as follows.
 
@@ -33,3 +39,7 @@ summary: ''
 > - (b) in any other case,
 
 .
+
+## Annotations
+
+[^c-f48540be7d889fed4d2acc7e80b8a660]: Commencement: S. 12 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

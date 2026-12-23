@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 40
 act: The Council Tax Benefit (General) Regulations 1992
 section: '40'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/40
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 40
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -22,11 +22,11 @@ summary: ''
 
 (1) Except to the extent that a student may be entitled to an alternative maximum council tax benefit by virtue of section 131(3) and (6) of the Contributions and Benefits Act 1992, a student to whom paragraph (2) applies is a person of a prescribed class for the purposes of section 131(3)(b) of that Act (persons excluded from entitlement to council tax benefit).
 
-(2) Subject to paragraph (3), this paragraph applies to a full-time student and students to whom regulation 41(1) refers (students from abroad).
+(2) Subject to paragraph (3), this paragraph applies to a full-time student and students who are persons from abroad within the meaning of regulation 4A (persons from abroad)[^c-86a11a4d3b8cc8b7c884147f685e9e1f].
 
-(3) Except with respect to students to whom regulation 41(2) refers, paragraph (2) shall not apply to a student—
+(3) Except with respect to students to whom regulation 4A(2)[^c-c04f3aacc0e5e7cc629c3f1c9b19274e] refers, paragraph (2) shall not apply to a student—
 
-- (a) who is a person on income support;
+- (a) who is a person on income support or an income-based jobseeker’s allowance[^c-4420e75e527ed21767676d889bb0a157];
 - (b) whose applicable amount would, but for this regulation, include the lone parent premium, pensioner premium for persons under 75 or, as the case may be, persons 75 or over, higher pensioner premium, disability premium or severe disability premium;
 - (ba)[^c-f11b6d4ca1ddc452ea6b2cddfe3c9b1a] whose applicable amount would include the disability but for his being treated as capable of work by virtue of a determination made in accordance with regulations made under section 171E of the Contributions and Benefits Act 1992;
 - (bb) who is, or is treated as, incapable of work and has been so incapable, or has been so treated as incapable, of work in accordance with the provisions of, and regulations made under, Part XIIA of the Contributions and Benefits Act (incapacity for work) for a continuous period of not less than 196 days; and for this purpose any two or more separate periods separated by a break of not more than 56 days shall be treated as one continuous period;
@@ -50,6 +50,12 @@ summary: ''
 ## Annotations
 
 [^c-1990ed57357dcab4c53baff5ba392b18]: Commencement: [Reg. 40](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-86a11a4d3b8cc8b7c884147f685e9e1f]: Textual amendment: Words in [reg. 40(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40/2) substituted (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [2(6)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/2/6/a/made) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
+
+[^c-c04f3aacc0e5e7cc629c3f1c9b19274e]: Textual amendment: Words in [reg. 40(3)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40/3) substituted (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [2(6)(b)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/2/6/b/made) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
+
+[^c-4420e75e527ed21767676d889bb0a157]: Textual amendment: Words in [reg. 40(3)(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40/3/a) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [33](https://www.legislation.gov.uk/uksi/1996/1510/regulation/33)
 
 [^c-f11b6d4ca1ddc452ea6b2cddfe3c9b1a]: Textual amendment: [Reg. 40(3)(ba)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40/3/ba)[(bb)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/40/3/bb) inserted (17.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulation 1995 (S.I. 1995/626)](https://www.legislation.gov.uk/uksi/1995/626), [regs. 1(1)(d)](https://www.legislation.gov.uk/uksi/1995/626/regulation/1/1/d), [14(2)](https://www.legislation.gov.uk/uksi/1995/626/regulation/14/2) (with [regs. 19](https://www.legislation.gov.uk/uksi/1995/626/regulation/19), [20](https://www.legislation.gov.uk/uksi/1995/626/regulation/20))
 

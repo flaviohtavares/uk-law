@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 63
 act: The Council Tax Benefit (General) Regulations 1992
 section: '63'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/63
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 63
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W+S*
 
-(1) A person who makes a claim shall furnish such certificates, documents, information and evidence in connection with the claim, or any question arising out of it, as may be reasonably required by the appropriate authority in order to determine that person’s entitlement to council tax benefit, and shall do so within 4 weeks of being required to do so or such longer period as the appropriate authority may consider reasonable, but nothing in this regulation shall require a person to furnish any certificates, documents, information or evidence relating to a payment to which paragraph (3) applies.
+(1) Subject to paragraph 4 of Schedule A1 (treatment of claims for council tax benefit by refugees),[^c-7f291ad04346a43687bf2e09b0545aa2] a person who makes a claim shall furnish such certificates, documents, information and evidence in connection with the claim, or any question arising out of it, as may be reasonably required by the appropriate authority in order to determine that person’s entitlement to council tax benefit, and shall do so within 4 weeks of being required to do so or such longer period as the appropriate authority may consider reasonable, but nothing in this regulation shall require a person to furnish any certificates, documents, information or evidence relating to a payment to which paragraph (3) applies.
 
 (2) Where a request is made under paragraph (1), the appropriate authority shall—
 
@@ -56,6 +56,8 @@ summary: ''
 [^c-574dc918b34c906de2e84d3b0972d4cd]: Commencement: Reg. 63 in force at 17.8.1992, see [reg. 1(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/a)
 
 [^c-d5c73580bbcb5cf9a82764c0a4164f8a]: Modification: [Regs. 61-63](https://www.legislation.gov.uk/uksi/1992/1814/regulation/61) excluded (1.4.1996) by 1992/1814 reg. 53A(4) (as inserted by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [10](https://www.legislation.gov.uk/uksi/1996/194/regulation/10))
+
+[^c-7f291ad04346a43687bf2e09b0545aa2]: Textual amendment: Words in [reg. 63(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/63/1) inserted (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [7(e)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/7/e)
 
 [^c-a47d9de451f3080ab11e8e5879dd63e2]: Textual amendment: Words in [reg. 63(3)(a)(ii)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/63/3/a/ii) substituted (14.5.1993) by [The Income-related Benefits Schemes and Social Security (Recoupment) Amendment Regulations 1993 (S.I. 1993/1249)](https://www.legislation.gov.uk/uksi/1993/1249), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1993/1249/regulation/1/1/a), [6(4)](https://www.legislation.gov.uk/uksi/1993/1249/regulation/6/4/made)
 

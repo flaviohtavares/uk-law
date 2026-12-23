@@ -3,16 +3,16 @@ title: The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Dete
 id: uksi/2026/809
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-07-13'
-text_date: null
-extent: null
+text_date: '2026-07-13'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/809
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/809/pdfs/uksiem_20260809_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/809/pdfs/uksi_20260809_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/809/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/809/data.pdf
+pending_changes: 42
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (42).** Text as at 2026-07-13. See https://www.legislation.gov.uk/changes/affected/uksi/2026/809
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 2026 No. 809
 
@@ -48,11 +54,11 @@ The Commissioners for His Majesty’s Revenue and Customs make these Regulations
 
 ## Part 1 — Preliminary matters
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-49a4d690e92c0a5192d5073a141f4ad9]
 
 These Regulations may be cited as the Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026 and come into force on 1st January 2027.
 
-### 2. Interpretation
+### 2. Interpretation[^c-375cacd9fb4b0c20138991e0a64a9ce5]
 
 In these Regulations—
 
@@ -81,14 +87,14 @@ In these Regulations—
 
 ## Part 2 — Calculation of the CBAM rate
 
-### 3. Calculation of the average ETS price
+### 3. Calculation of the average ETS price[^c-492d2e9a531c183e82f4b7b39b7f1777]
 
 Where Step 1 of the calculation set out in section 149(3) of FA 2026 requires the Treasury to calculate the average price per tonne of specified emissions under the UK Emissions Trading Scheme in the quarter preceding quarter Q (“the average ETS price”), that price is to be determined by—
 
 - (a) calculating the mean average of all auction clearing prices for UK ETS allowances during the quarter preceding quarter Q, or
 - (b) if no allowances were sold at auction during the quarter preceding quarter Q, calculating the mean average of all auction clearing prices for UK ETS allowances for the most recent quarter in which allowances were sold at auction.
 
-### 4. Adjustment to be applied to the reduction of the average ETS price in relation to free allowances
+### 4. Adjustment to be applied to the reduction of the average ETS price in relation to free allowances[^c-2e352d7f9b5e29fa14792db4a1a56f97]
 
 (1) The factor specified for the purposes of Step 2 of the calculation set out in section 149(3) of FA 2026 is the same factor that is set out in Article 16(14) of Commission Delegated [Regulation (EU) 2019/331](https://www.legislation.gov.uk/european/regulation/2019/0331) determining transitional Union-wide rules for harmonised free allocation of emission allowances pursuant to Article 10a of [Directive 2003/87/EC](https://www.legislation.gov.uk/european/directive/2003/0087) of the European Parliament and of the Council, in relation to the corresponding scheme year[^f00006].
 
@@ -96,14 +102,14 @@ Where Step 1 of the calculation set out in section 149(3) of FA 2026 requires th
 
 ## Part 3 — Availability of carbon price relief
 
-### 5. Conditions for claiming carbon price relief
+### 5. Conditions for claiming carbon price relief[^c-e64d240a4e9678533880539bea3b9b9f]
 
 An importer may claim carbon price relief to reduce the amount of CBAM charged on emissions where—
 
 - (a) a good has been manufactured or processed by an installation participating in a qualifying carbon pricing scheme, including where such participation is on a voluntary basis, and
 - (b) the requirements relating to verification in Part 4 of these Regulations have been met.
 
-### 6. Qualifying carbon pricing schemes
+### 6. Qualifying carbon pricing schemes[^c-13c43ad2814607bb1deca34b5e908b66]
 
 (1) A qualifying carbon pricing scheme is a carbon pricing scheme—
 
@@ -131,7 +137,7 @@ An importer may claim carbon price relief to reduce the amount of CBAM charged o
 
 ## Part 4 — Verification
 
-### 7. Verification of certain data used in the calculation of the effective carbon price
+### 7. Verification of certain data used in the calculation of the effective carbon price[^c-b00e1a9a092eb167b7be2932e5176cba]
 
 (1) The following data used to calculate the effective carbon price of a good must be verified by a person who meets the requirements set out in regulation 8—
 
@@ -154,7 +160,7 @@ An importer may claim carbon price relief to reduce the amount of CBAM charged o
 
 (3) The Commissioners[^f00008] may publish a notice specifying the calendar year in relation to which data must be verified in accordance with paragraph (1)
 
-### 8. Accreditation
+### 8. Accreditation[^c-140711b38ad752d21a1f2f0fd5af6b7b]
 
 The data set out in regulation 7 must be verified by a person (“a verifier”) who meets all of the following requirements at the time of verification—
 
@@ -168,7 +174,7 @@ The data set out in regulation 7 must be verified by a person (“a verifier”)
   - (v) the state institutions of the country in which a qualifying carbon pricing scheme administered by or on behalf of a city, province state, region or national government is based, or in the case of a pair or group of provinces states or regions located in different countries, the state institutions of each country,
   - (vii) the institutions of the supra-national organisation administering a qualifying carbon pricing scheme, where a scheme is administered by or on behalf of such an organisation.
 
-### 9. Carbon pricing verification form
+### 9. Carbon pricing verification form[^c-78913b2a480fe92e36edc7da9a4541e5]
 
 (1) An importer who intends to claim carbon price relief in relation to a CBAM good must obtain a carbon pricing verification form that has been completed by a verifier and provided by the verifier to the installation that manufactured the good.
 
@@ -176,11 +182,11 @@ The data set out in regulation 7 must be verified by a person (“a verifier”)
 
 ## Part 5 — Calculation of carbon price relief
 
-### 10. Responsibility of the importer to calculate relief due
+### 10. Responsibility of the importer to calculate relief due[^c-3d176e3638ae9f67729f98ef1366b7fd]
 
 An importer who intends to claim carbon price relief in relation to a CBAM good must use the data in the carbon pricing verification form to undertake the calculation of the carbon price relief in accordance with this Part.
 
-### 11. Relevant elements of a qualifying carbon pricing scheme
+### 11. Relevant elements of a qualifying carbon pricing scheme[^c-90c70e1bff3a18d19ecac3ed0c7c9134]
 
 The elements of a qualifying carbon pricing scheme that must be taken into account in calculating the effective carbon price for a CBAM good in accordance with regulation 12 (“**the relevant elements of a qualifying carbon pricing scheme**”) are—
 
@@ -194,7 +200,7 @@ The elements of a qualifying carbon pricing scheme that must be taken into accou
   - (ii) the rules of the qualifying carbon pricing scheme permit participants to make such a payment to meet their obligations, and
   - (iii) the price charged for the removal of greenhouse gases from the atmosphere is publicly available.
 
-### 12. Calculation of the effective carbon price
+### 12. Calculation of the effective carbon price[^c-c7c46dca75fe2a386824d73120b97d55]
 
 (1) The effective carbon price for a CBAM good must be calculated as follows—
 
@@ -221,7 +227,7 @@ The elements of a qualifying carbon pricing scheme that must be taken into accou
 
 (3) Where a CBAM good has been produced using precursor goods manufactured or processed by an installation participating in a qualifying carbon pricing scheme, the effective carbon price for each precursor good must be calculated in accordance with paragraph (1).
 
-### 13. Calculation of the carbon price relief due
+### 13. Calculation of the carbon price relief due[^c-8ee1bd0e22964424d0d139df54f70aa5]
 
 (1) The carbon price relief due in relation to a CBAM good must be determined according to the following formula—
 
@@ -247,13 +253,13 @@ where—
 
 ## Part 6 — Conversion of carbon price relief into sterling
 
-### 14. Exchange rate and procedure for currency conversion
+### 14. Exchange rate and procedure for currency conversion[^c-93fc9d066246857d1c6d063e96aaa9c7]
 
 Where an importer converts the amount of carbon price relief due for the good into its sterling equivalent in accordance with regulation 13(5), the exchange rate that must be used and the procedure to be followed in connection with conversion is that set out in a notice published by the Commissioners.
 
 ## Part 7 — Record keeping
 
-### 15. Requirement to keep records relating to the calculation of carbon price relief
+### 15. Requirement to keep records relating to the calculation of carbon price relief[^c-3b9ed5e0697b08ffbdf5a811741a9b1f]
 
 An importer who claims carbon price relief in respect of a CBAM good must keep—
 
@@ -310,6 +316,10 @@ A Tax Information and Impact Note covering this instrument was published on 26th
 
 [^f00001]: Footnote: [2026 c. 11](https://www.legislation.gov.uk/ukpga/2026/11) (“FA 2026”).
 
+[^c-49a4d690e92c0a5192d5073a141f4ad9]: Commencement: Reg. 1 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-375cacd9fb4b0c20138991e0a64a9ce5]: Commencement: Reg. 2 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
 [^f00002]: Footnote: “**CBAM good**” has the meaning given by section 143(2) of FA 2026.
 
 [^f00003]: Footnote: “**Emissions**” has the meaning given by section 154(1) of FA 2026.
@@ -318,10 +328,36 @@ A Tax Information and Impact Note covering this instrument was published on 26th
 
 [^f00005]: Footnote: “**Emissions embodied in a CBAM good**” has the meaning given by section 148(1) of FA 2026.
 
+[^c-492d2e9a531c183e82f4b7b39b7f1777]: Commencement: Reg. 3 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-2e352d7f9b5e29fa14792db4a1a56f97]: Commencement: Reg. 4 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
 [^f00006]: Footnote: [EUR 2019/331](https://www.legislation.gov.uk/european/regulation/2019/0331). Article 16 was amended by [S.I. 2026/278](https://www.legislation.gov.uk/uksi/2026/278). Article 16(14) sets out the UK CBAM reduction factor to be applied to the calculation of the free allowances to which an operator of certain sub-installations operating in a UK CBAM sector is entitled in each of the 2027-2030 scheme years.
 
 [^f00007]: Footnote: “UK ETS Order” is defined in section 146(4) of FA 2026.
 
+[^c-e64d240a4e9678533880539bea3b9b9f]: Commencement: Reg. 5 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-13c43ad2814607bb1deca34b5e908b66]: Commencement: Reg. 6 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-b00e1a9a092eb167b7be2932e5176cba]: Commencement: Reg. 7 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
 [^f00008]: Footnote: “The Commissioners” is defined in section 155(1) of FA 2026 as the Commissioners for His Majesty’s Revenue and Customs.
 
+[^c-140711b38ad752d21a1f2f0fd5af6b7b]: Commencement: Reg. 8 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-78913b2a480fe92e36edc7da9a4541e5]: Commencement: Reg. 9 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
 [^f00009]: Footnote: “**HMRC**” has the meaning given by section 155 of FA 2026.
+
+[^c-3d176e3638ae9f67729f98ef1366b7fd]: Commencement: Reg. 10 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-90c70e1bff3a18d19ecac3ed0c7c9134]: Commencement: Reg. 11 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-c7c46dca75fe2a386824d73120b97d55]: Commencement: Reg. 12 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-8ee1bd0e22964424d0d139df54f70aa5]: Commencement: Reg. 13 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-93fc9d066246857d1c6d063e96aaa9c7]: Commencement: Reg. 14 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)
+
+[^c-3b9ed5e0697b08ffbdf5a811741a9b1f]: Commencement: Reg. 15 in force at 1.1.2027, see [reg. 1](https://www.legislation.gov.uk/uksi/2026/809/regulation/1)

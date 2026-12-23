@@ -3,15 +3,15 @@ title: The Employment Rights Act 2025 (Commencement No. 5 and Transitional Provi
 id: uksi/2026/954
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-09-01'
-text_date: null
-extent: null
+text_date: '2026-09-01'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/954
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/954/pdfs/uksi_20260954_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/954/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/954/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Employment Rights Act 2025 (Commencement No. 5 and Transitional Provisions) (Amendment) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-09-01. See https://www.legislation.gov.uk/changes/affected/uksi/2026/954
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 954 (C. 79)
 
@@ -33,13 +37,13 @@ Made
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by [sections 155](https://www.legislation.gov.uk/ukpga/2025/36/section/155) and [159](https://www.legislation.gov.uk/ukpga/2025/36/section/159) [(3)](https://www.legislation.gov.uk/ukpga/2025/36/section/159) of the [Employment Rights Act 2025](https://www.legislation.gov.uk/ukpga/2025/36/contents)[^f00001].
 
-## 1. Citation and effect
+## 1. Citation and effect[^c-fb69022c357f325f7736a32e587ade64]
 
 (1) These Regulations may be cited as the Employment Rights Act 2025 (Commencement No. 5 and Transitional Provisions) (Amendment) Regulations 2026.
 
 (2) Regulation 5 has effect on the day after the day on which these Regulations are made.
 
-## 2. Interpretation
+## 2. Interpretation[^c-d058cf1749ba17e0a48768bd5d540106]
 
 In these Regulations—
 
@@ -48,11 +52,11 @@ In these Regulations—
 - “**the 2006 Regulations**” means the [Transfer of Undertakings (Protection of Employment) Regulations 2006](https://www.legislation.gov.uk/uksi/2006/246/contents)[^f00004];
 - “**the 2025 Act**” means the [Employment Rights Act 2025](https://www.legislation.gov.uk/ukpga/2025/36/contents).
 
-## 3. Provisions of the 2025 Act coming into force on 1st October 2026
+## 3. Provisions of the 2025 Act coming into force on 1st October 2026[^c-4064f6b47a2655eb9b9b56a8edb004a8]
 
 Section 152 and Schedule 12 to the 2025 Act (increase in time limits for making claims) come into force on 1st October 2026, subject to the transitional provisions in regulation 4.
 
-## 4. Transitional provisions in relation to [Schedule 12](https://www.legislation.gov.uk/ukpga/2025/36/schedule/12) to [the 2025 Act](https://www.legislation.gov.uk/ukpga/2025/36/contents)
+## 4. Transitional provisions in relation to [Schedule 12](https://www.legislation.gov.uk/ukpga/2025/36/schedule/12) to [the 2025 Act](https://www.legislation.gov.uk/ukpga/2025/36/contents)[^c-d7ea06058411058513da5564f108e499]
 
 (1) The amendments made by [Schedule 12](https://www.legislation.gov.uk/ukpga/2025/36/schedule/12) to [the 2025 Act](https://www.legislation.gov.uk/ukpga/2025/36/contents) do not apply in any case where the relevant date occurs before 1st October 2026.
 
@@ -66,7 +70,7 @@ Section 152 and Schedule 12 to the 2025 Act (increase in time limits for making 
 
   as the case may be.
 
-## 5. Amendment to the [Employment Rights Act 2025 (Commencement No. 2 and Transitional and Saving Provisions) (Amendment) Regulations 2026](https://www.legislation.gov.uk/uksi/2026/323/contents)
+## 5. Amendment to the [Employment Rights Act 2025 (Commencement No. 2 and Transitional and Saving Provisions) (Amendment) Regulations 2026](https://www.legislation.gov.uk/uksi/2026/323/contents)[^c-3b371c2af930fa2a91b20ffbf16e2270]
 
 In regulation 7(2) of the Employment Rights Act 2025 (Commencement No. 2 and Transitional and Savings Provisions) (Amendment) Regulations 2026[^f00006], in the opening words, for “paragraph” substitute “regulation”.
 
@@ -78,7 +82,7 @@ Department for Business, Innovation, Science and Trade
 
 1st September 2026
 
-## Schedule — Employment Tribunal Time Limit Transitional Provisions
+## Schedule — Employment Tribunal Time Limit Transitional Provisions[^c-a2e59237954eeee6102065cbd030cf7f]
 
 Regulation 4(2)(a)
 
@@ -292,15 +296,27 @@ The following provisions of the [Employment Rights Act 2025](https://www.legisla
 
 [^f00001]: Footnote: [2025 c. 36](https://www.legislation.gov.uk/ukpga/2025/36/contents).
 
+[^c-fb69022c357f325f7736a32e587ade64]: Commencement: Reg. 1 in force at made date
+
+[^c-d058cf1749ba17e0a48768bd5d540106]: Commencement: Reg. 2 in force at made date
+
 [^f00002]: Footnote: [1992 c. 52](https://www.legislation.gov.uk/ukpga/1992/52/contents).
 
 [^f00003]: Footnote: [1996 c. 18](https://www.legislation.gov.uk/ukpga/1996/18/contents).
 
 [^f00004]: Footnote: [S.I. 2006/246](https://www.legislation.gov.uk/uksi/2006/246/contents); relevant amending instruments are [S.I. 2014/16](https://www.legislation.gov.uk/uksi/2014/16/contents), [2014/386](https://www.legislation.gov.uk/uksi/2014/386/contents) and [2014/853](https://www.legislation.gov.uk/uksi/2014/853/contents).
 
+[^c-4064f6b47a2655eb9b9b56a8edb004a8]: Commencement: Reg. 3 in force at made date
+
+[^c-d7ea06058411058513da5564f108e499]: Commencement: Reg. 4 in force at made date
+
 [^f00005]: Footnote: Section 11 was amended by [section 1](https://www.legislation.gov.uk/ukpga/1998/8/section/1) [(2)](https://www.legislation.gov.uk/ukpga/1998/8/section/1) [(a)](https://www.legislation.gov.uk/ukpga/1998/8/section/1) of the [Employment Rights (Dispute Resolution) Act 1998](https://www.legislation.gov.uk/ukpga/1998/8/contents) (c. 8), [paragraph 16](https://www.legislation.gov.uk/ukpga/2013/24/schedule/2/paragraph/16) of [Schedule 2](https://www.legislation.gov.uk/ukpga/2013/24/schedule/2) to the [Enterprise and Regulatory Reform Act 2013](https://www.legislation.gov.uk/ukpga/2013/24/contents) (c. 24), [S.I. 2014/431](https://www.legislation.gov.uk/uksi/2014/431/contents) and [2019/731](https://www.legislation.gov.uk/uksi/2019/731/contents). There are other amendments but none are relevant.
 
+[^c-3b371c2af930fa2a91b20ffbf16e2270]: Commencement: Reg. 5 in force at made date
+
 [^f00006]: Footnote: [S.I. 2026/323](https://www.legislation.gov.uk/uksi/2026/323/contents) (C. 27).
+
+[^c-a2e59237954eeee6102065cbd030cf7f]: Commencement: Sch. in force at made date
 
 [^f00007]: Footnote: Section 66 was amended by [section 1](https://www.legislation.gov.uk/ukpga/1998/8/section/1) [(2)](https://www.legislation.gov.uk/ukpga/1998/8/section/1) [(a)](https://www.legislation.gov.uk/ukpga/1998/8/section/1) of the [Employment Rights (Dispute Resolution) Act 1998](https://www.legislation.gov.uk/ukpga/1998/8/contents) and [paragraph 2](https://www.legislation.gov.uk/ukpga/2013/24/schedule/2/paragraph/2) of [Schedule 2](https://www.legislation.gov.uk/ukpga/2013/24/schedule/2) to the [Enterprise and Regulatory Reform Act 2013](https://www.legislation.gov.uk/ukpga/2013/24/contents).
 

@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 3
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 3 — STREETS SUBJECT TO STREET WORKS
+## SCHEDULE 3 — STREETS SUBJECT TO STREET WORKS[^c-06912201ecf1c3e2ca21a0bfd11bc80f]
+
+*Extent: E+W*
 
 Article 10
 
@@ -57,3 +61,7 @@ Article 10
 | South Cambridgeshire District Council | Bannold Road |
 | South Cambridgeshire District Council | Track north of Bannold Drove junction with Kirby Road |
 | South Cambridgeshire District Council | Private track to Waterbeach Water Recycling Centre |
+
+## Annotations
+
+[^c-06912201ecf1c3e2ca21a0bfd11bc80f]: Commencement: Sch. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 53
 act: Armed Forces Act 2026
 section: '53'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/53
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 53
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 53. Removal of immigration fees
+## 53. Removal of immigration fees[^c-527f1b49fd2b492b4f01f51b5f06e8b2]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) The Secretary of State must make regulations under section 68 of the Immigration Act 2014 (power to impose fees in connection with immigration or nationality functions) to secure that qualifying service persons, and qualifying family members, are exempted from any requirement that would otherwise apply to pay immigration fees.
 
@@ -46,3 +52,7 @@ summary: ''
 
   and “**immigration rules**” means rules made under section 3(2) of the Immigration Act 1971 (as amended from time to time);
 - (b) the terms “**partner**”, “**child**”, “**service leaver**” and “**HM Armed Forces**” have the same meanings as in the rules mentioned in paragraph (a).
+
+## Annotations
+
+[^c-527f1b49fd2b492b4f01f51b5f06e8b2]: Commencement: S. 53 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

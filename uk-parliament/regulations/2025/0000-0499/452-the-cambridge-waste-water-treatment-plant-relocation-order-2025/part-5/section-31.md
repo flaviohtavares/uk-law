@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 31
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '31'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/31
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 31
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 31. Private Rights
+## 31. Private Rights[^c-fc000e5f491e344ce2be8160c833a0f2]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article, all private rights or restrictive covenants over land subject to compulsory acquisition under this Order are extinguished—
 
@@ -62,6 +66,8 @@ the agreement is effective in respect of the persons so deriving title, whether 
 (10) Reference in this article to private rights over land includes reference to any right of way, right of navigation, trust, incident, easement, liberty, privilege, right or advantage annexed to land and adversely affecting other land, including any natural right to support and include restrictions as to the user of land arising by virtue of a contract, agreement or undertaking having that effect.
 
 ## Annotations
+
+[^c-fc000e5f491e344ce2be8160c833a0f2]: Commencement: Art. 31 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00060]: Footnote: Section 11(1) was amended by paragraph 14(3) of Schedule 4 to the Acquisition of Land Act [1981 (c. 67)](https://www.legislation.gov.uk/ukpga/1981/67), paragraph 12(1) of Schedule 5 to the Church of England (Miscellaneous Provisions) Measure [2006 (No. 1)](https://www.legislation.gov.uk/ukcm/2006/1) and section 186(2) of the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22).
 

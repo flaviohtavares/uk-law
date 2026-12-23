@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 35
 act: Armed Forces Act 2026
 section: '35'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/35
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 35
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 35. Sections 33 and 34: consequential amendments
+## 35. Sections 33 and 34: consequential amendments[^c-9dd572922f72329651aaf75cc10607f1]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) RFA 1996 is amended in accordance with subsections (2) to (10).
 
@@ -56,3 +62,7 @@ summary: ''
 - (b) after subsection (2) insert—
 
   > (2A) Subsection (2) is subject to section 65(2A) of the Reserve Forces Act 1996 (recalled members of volunteer reserve force deemed enlisted in that force).
+
+## Annotations
+
+[^c-9dd572922f72329651aaf75cc10607f1]: Commencement: S. 35 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

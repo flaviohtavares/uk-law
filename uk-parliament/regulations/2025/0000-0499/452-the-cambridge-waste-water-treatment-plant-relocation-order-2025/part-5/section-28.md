@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 28
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '28'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 28
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 28. Compulsory acquisition of rights and imposition of restrictive covenants
+## 28. Compulsory acquisition of rights and imposition of restrictive covenants[^c-cb576d07a2064ca5fc81ad5728c1cab9]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article, the undertaker may acquire compulsorily such rights or impose such restrictive covenants over the Order land, including rights and restrictive covenants for the benefit of a statutory undertaker or any other person, as may be required for any purpose for which that land may be acquired under article 26 (compulsory acquisition of land), by creating them as well as by acquiring rights and the benefit of restrictions already in existence.
 
@@ -29,6 +33,8 @@ summary: ''
 (6) The exercise by a statutory undertaker of any power in accordance with a transfer under paragraph (5) is subject to the same restrictions, liabilities and obligations as would apply under this Order if that power were exercised by the undertaker.
 
 ## Annotations
+
+[^c-cb576d07a2064ca5fc81ad5728c1cab9]: Commencement: Art. 28 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00052]: Footnote: Section 8 was amended by paragraph 2 of Schedule 17 to the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22) and [S.I. 2009/1307](https://www.legislation.gov.uk/uksi/2009/1307).
 

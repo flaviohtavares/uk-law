@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 14
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '14'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/14
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 14
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 14. Access to works
+## 14. Access to works[^c-de33e8e7e322201850ff44a87893edc9]
+
+*Extent: E+W*
 
 (1) The undertaker may, for the purposes of carrying out and maintaining the authorised development—
 
@@ -32,3 +36,7 @@ summary: ''
 - (b) which are specified in column (3) of Schedule 7 as being required for the purposes of operation and maintenance of the authorised development
 
 must be completed in accordance with the provisions of Part 6 of Schedule 15 (protective provisions).
+
+## Annotations
+
+[^c-de33e8e7e322201850ff44a87893edc9]: Commencement: Art. 14 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

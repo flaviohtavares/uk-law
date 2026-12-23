@@ -6,12 +6,12 @@ Laws in force under the legislation.gov.uk subject heading **COMMONS**. Repealed
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Commons Act 2006](../uk-parliament/acts/public/2006/26-commons-act-2006/README.md) *(changes pending)* — 36 regulations on this topic made under it
+- [Commons Act 2006](../uk-parliament/acts/public/2006/26-commons-act-2006/README.md) *(changes pending)* — 35 regulations on this topic made under it
 - [Commons Registration Act 1965](../uk-parliament/acts/public/1965/64-commons-registration-act-1965.md) — 4 regulations on this topic made under it
 
 ## Regulations
 
-42 in force.
+41 in force.
 
 **2021**
 
@@ -78,7 +78,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Commons (Deregistration and Exchange Orders) (Interim Arrangements) (England) Regulations 2007](../uk-parliament/regulations/2007/2500-2999/2585-the-commons-deregistration-and-exchange-orders-interim-arrangements-england-regu.md) *(changes pending)*
 - [The Commons (Registration of Town or Village Greens) (Interim Arrangements) (England) Regulations 2007](../uk-parliament/regulations/2007/0000-0499/457-the-commons-registration-of-town-or-village-greens-interim-arrangements-england.md) *(changes pending)*
 - [The Commons (Registration of Town or Village Greens) (Interim Arrangements) (Wales) Regulations 2007](../wales/regulations/2007/2000-2499/2396-the-commons-registration-of-town-or-village-greens-interim-arrangements-wales-re.md) *(as originally made)*
-- [The Commons (Severance of Rights) (Wales) Order 2007](../wales/regulations/2007/0500-0999/583-the-commons-severance-of-rights-wales-order-2007.md) *(as originally made)*
 - [The Commons Act 2006 (Commencement No. 2, Transitional Provisions and Savings) (England) Order 2007](../uk-parliament/regulations/2007/0000-0499/456-the-commons-act-2006-commencement-no-2-transitional-provisions-and-savings-engla.md)
 - [The Commons Act 2006 (Commencement No. 3, Transitional Provisions and Savings) (England) Order 2007](../uk-parliament/regulations/2007/2500-2999/2584-the-commons-act-2006-commencement-no-3-transitional-provisions-and-savings-engla.md)
 - [The Commons Act 2006 (Commencement No.1, Transitional Provisions and Savings) (Wales) Order 2007](../wales/regulations/2007/2000-2499/2386-the-commons-act-2006-commencement-no-1-transitional-provisions-and-savings-wales.md) *(as originally made)*

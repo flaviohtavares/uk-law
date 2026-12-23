@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 53
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '53'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/53
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 53
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 53. Service of notices
+## 53. Service of notices[^c-917eca18dbba79f7b58d1c8fae25e26a]
+
+*Extent: E+W*
 
 (1) A notice or other document required or authorised to be served for the purposes of this Order may be served—
 
@@ -60,5 +64,7 @@ summary: ''
 - “**legible in all material respects**” means that the information contained in the notice or document is available to that person to no lesser extent than it would be if served, given or supplied by means of a notice or document in printed form.
 
 ## Annotations
+
+[^c-917eca18dbba79f7b58d1c8fae25e26a]: Commencement: Art. 53 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00092]: Footnote: [1978 c. 30](https://www.legislation.gov.uk/ukpga/1978/30).

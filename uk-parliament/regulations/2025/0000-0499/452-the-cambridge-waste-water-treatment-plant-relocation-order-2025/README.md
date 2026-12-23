@@ -3,15 +3,15 @@ title: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 id: uksi/2025/452
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2025-04-02'
-text_date: null
-extent: null
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/452/pdfs/uksi_20250452_en.pdf
-- http://www.legislation.gov.uk/uksi/2025/452/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2025/452/data.pdf
+pending_changes: 22
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2025 No. 452
 
@@ -49,10 +53,14 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 
 ### PART 1 — PRELIMINARY
 
+*Extent: E+W*
+
 - [Section 1 — Citation and Commencement](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 
 ### PART 2 — PRINCIPAL POWERS
+
+*Extent: E+W*
 
 - [Section 3 — Development consent etc granted by the Order](part-2/section-3.md)
 - [Section 4 — Authorisation of use](part-2/section-4.md)
@@ -63,6 +71,8 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 - [Section 9 — Defence to proceedings in respect of statutory nuisance](part-2/section-9.md)
 
 ### PART 3 — STREETS
+
+*Extent: E+W*
 
 - [Section 10 — Street works](part-3/section-10.md)
 - [Section 11 — Power to alter layout, etc, of streets](part-3/section-11.md)
@@ -76,6 +86,8 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 
 ### PART 4 — SUPPLEMENTAL POWERS
 
+*Extent: E+W*
+
 - [Section 19 — Discharge of water](part-4/section-19.md)
 - [Section 20 — Protective works to buildings and structures](part-4/section-20.md)
 - [Section 21 — Authority to survey and investigate the land](part-4/section-21.md)
@@ -85,6 +97,8 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 - [Section 25 — Trees in conservation areas](part-4/section-25.md)
 
 ### PART 5 — ACQUISITION AND POSSESSION OF LAND
+
+*Extent: E+W*
 
 - [Section 26 — Compulsory acquisition of land](part-5/section-26.md)
 - [Section 27 — Time limit for exercise of authority to acquire land compulsorily](part-5/section-27.md)
@@ -107,6 +121,8 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 
 ### PART 6 — MISCELLANEOUS AND GENERAL
 
+*Extent: E+W*
+
 - [Section 44 — Rights on the river Cam](part-6/section-44.md)
 - [Section 45 — Application of landlord and tenant law](part-6/section-45.md)
 - [Section 46 — Operational land for the purposes of the 1990 Act](part-6/section-46.md)
@@ -117,6 +133,8 @@ The Secretary of State in exercise of the powers conferred by sections 114[^f000
 - [Section 51 — Certification of plans etc.](part-6/section-51.md)
 - [Section 52 — Arbitration](part-6/section-52.md)
 - [Section 53 — Service of notices](part-6/section-53.md)
+
+*Extent: E+W*
 
 SCHEDULES
 
@@ -140,6 +158,8 @@ SCHEDULES
 - [SCHEDULE 18](schedule-18.md)
 - [SCHEDULE 19](schedule-19.md)
 
+*Extent: E+W*
+
 Steve Reed
 
 Secretary of State
@@ -147,6 +167,8 @@ Secretary of State
 Department for Environment, Food and Rural Affairs
 
 2nd April 2025
+
+*Extent: E+W*
 
 EXPLANATORY NOTE
 

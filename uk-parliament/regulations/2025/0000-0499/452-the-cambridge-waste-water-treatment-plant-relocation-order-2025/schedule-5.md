@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 5
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-5
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 5 — STREETS TO BE TEMPORARILY STOPPED UP
+## SCHEDULE 5 — STREETS TO BE TEMPORARILY STOPPED UP[^c-7be02425cf24144267e2db1110c7bf96]
+
+*Extent: E+W*
 
 Article 12
 
@@ -39,3 +43,7 @@ Article 12
 | South Cambridgeshire District Council | Burgess’s Drove | The extent shown with a light blue line on the access and traffic regulation order plans between point TC33 on sheet 9 (Document number 4.7.9 as described in column (2) of Schedule 18) and point TC34 on sheet 10 (Document number 4.7.10 as described in column (2) of Schedule 18) |
 | South Cambridgeshire District Council | Track north of Bannold Drove and the junction with Kirby Road | The extent shown with a light blue line on sheet 10 (Document number 4.7.10 as described in column (2) of Schedule 18) of the access and traffic regulation order plans between point TC35 and point TC36 |
 | South Cambridgeshire District Council | Private track to Waterbeach Water Recycling Centre west from the track north of Bannold Drove and the junction with Kirby Road | The extent shown with a light blue line on sheet 10 (Document number 4.7.10 as described in column (2) of Schedule 18) of the access and traffic regulation order plans between point TC37 and point TC38 |
+
+## Annotations
+
+[^c-7be02425cf24144267e2db1110c7bf96]: Commencement: Sch. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

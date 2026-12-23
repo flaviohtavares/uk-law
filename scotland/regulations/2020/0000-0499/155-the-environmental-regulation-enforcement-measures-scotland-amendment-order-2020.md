@@ -3,16 +3,16 @@ title: The Environmental Regulation (Enforcement Measures) (Scotland) Amendment 
 id: ssi/2020/155
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2020-05-19'
-text_date: null
-extent: null
+text_date: '2020-05-20'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2020/155
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2020/155/pdfs/ssipn_20200155_en.pdf
 - http://www.legislation.gov.uk/ssi/2020/155/pdfs/ssi_20200155_en.pdf
-- http://www.legislation.gov.uk/ssi/2020/155/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ssi/2020/155/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Environmental Regulation (Enforcement Measures) (Scotland) Amendment Order 2020
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2020-05-20. See https://www.legislation.gov.uk/changes/affected/ssi/2020/155
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2020 No. 155
 
@@ -40,11 +44,11 @@ The Scottish Ministers make the following Order in exercise of the powers confer
 
 In accordance with section 58(3) of that Act, a draft of this instrument has been laid before and approved by resolution of the Scottish Parliament.
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-bb5e9c63b5b64a428ad5a69b7d03d6df]
 
 This Order may be cited as the Environmental Regulation (Enforcement Measures) (Scotland) Amendment Order 2020 and comes into force on the day after the day on which it is made.
 
-## 2. Amendment of the Environmental Regulation (Enforcement Measures) (Scotland) Order 2015
+## 2. Amendment of the Environmental Regulation (Enforcement Measures) (Scotland) Order 2015[^c-bc39bec16bd54bc77aab3a27b381507d]
 
 (1) The Environmental Regulation (Enforcement Measures) (Scotland) Order 2015[^f00002] is amended in accordance with paragraph (2).
 
@@ -107,6 +111,10 @@ It amends the Environmental Regulation (Enforcement Measures) (Scotland) Order 2
 ## Annotations
 
 [^f00001]: Footnote: [2014 asp 3](https://www.legislation.gov.uk/asp/2014/3).
+
+[^c-bb5e9c63b5b64a428ad5a69b7d03d6df]: Commencement: Art. 1 in force at 20.5.2020, see [art. 1](https://www.legislation.gov.uk/ssi/2020/155/article/1)
+
+[^c-bc39bec16bd54bc77aab3a27b381507d]: Commencement: Art. 2 in force at 20.5.2020, see [art. 1](https://www.legislation.gov.uk/ssi/2020/155/article/1)
 
 [^f00002]: Footnote: [S.S.I. 2015/383](https://www.legislation.gov.uk/ssi/2015/383), relevantly amended by [S.S.I. 2016/161](https://www.legislation.gov.uk/ssi/2016/161), [S.I. 2017/1200](https://www.legislation.gov.uk/uksi/2017/1200) and [S.S.I. 2018/219](https://www.legislation.gov.uk/ssi/2018/219).
 

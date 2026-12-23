@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 18
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '18'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 18. Agreements with highway authorities
+## 18. Agreements with highway authorities[^c-98ff3c3523eba01890f013b2c0f50a93]
+
+*Extent: E+W*
 
 (1) A relevant highway authority and the undertaker may enter into agreements in relation to the authorised development with respect to—
 
@@ -35,5 +39,7 @@ summary: ''
 - (e) contain such other terms as the parties may agree between them.
 
 ## Annotations
+
+[^c-98ff3c3523eba01890f013b2c0f50a93]: Commencement: Art. 18 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00038]: Footnote: Section 38 was amended by Schedule 17 to the Local Government Act [1985 (c. 51)](https://www.legislation.gov.uk/ukpga/1985/51), section 22 of the New Roads and Street Works Act [1991 (c. 22)](https://www.legislation.gov.uk/ukpga/1991/22) and paragraph 19 of Schedule 1 to the Infrastructure Act [2015 (c. 7)](https://www.legislation.gov.uk/ukpga/2015/7).

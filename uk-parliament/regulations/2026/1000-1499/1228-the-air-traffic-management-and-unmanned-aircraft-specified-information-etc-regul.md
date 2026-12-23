@@ -3,16 +3,16 @@ title: The Air Traffic Management and Unmanned Aircraft (Specified Information e
 id: uksi/2026/1228
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-11-19'
-text_date: null
-extent: null
+text_date: '2026-12-15'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/1228
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/1228/pdfs/uksiem_20261228_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/1228/pdfs/uksi_20261228_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/1228/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/1228/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/uksi/2026/1228
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 1228
 
@@ -42,13 +46,13 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by paragraphs 5(2) and 5(3) of the Air Traffic Management and Unmanned Aircraft Act 2021[^f00001].
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-120132745a078b52747a96ef055bb7be]
 
 (1) These Regulations may be cited as the Air Traffic Management and Unmanned Aircraft (Specified Information etc.) Regulations 2026 and come into force on 15th December 2026.
 
 (2) These Regulations extend to England and Wales, Scotland and Northern Ireland.
 
-## 2. Specified information, documentation and evidence
+## 2. Specified information, documentation and evidence[^c-67e31961bc9f6bebf502ab063a3aa6df]
 
 The following information, documentation and evidence is specified for the purposes of paragraph 5 of Schedule 9 to the Air Traffic Management and Unmanned Aircraft Act 2021—
 
@@ -75,6 +79,10 @@ A full impact assessment has not been produced for this instrument as no, or no 
 ## Annotations
 
 [^f00001]: Footnote: [2021 c. 12](https://www.legislation.gov.uk/ukpga/2021/12).
+
+[^c-120132745a078b52747a96ef055bb7be]: Commencement: Reg. 1 in force at 15.12.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1228/regulation/1/1)
+
+[^c-67e31961bc9f6bebf502ab063a3aa6df]: Commencement: Reg. 2 in force at 15.12.2026, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1228/regulation/1/1)
 
 [^f00002]: Footnote: [EUR 2004/785](https://www.legislation.gov.uk/european/regulation/2004/0785), as amended by [S.I. 2018/1363](https://www.legislation.gov.uk/uksi/2018/1363).
 

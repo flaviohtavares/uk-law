@@ -41,7 +41,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2020**
 
 - [The Consumer Protection (Enforcement) (Amendment etc.) Regulations 2020](../uk-parliament/regulations/2020/0000-0499/484-the-consumer-protection-enforcement-amendment-etc-regulations-2020.md)
-- [The Environmental Regulation (Enforcement Measures) (Scotland) Amendment Order 2020](../scotland/regulations/2020/0000-0499/155-the-environmental-regulation-enforcement-measures-scotland-amendment-order-2020.md) *(as originally made)*
+- [The Environmental Regulation (Enforcement Measures) (Scotland) Amendment Order 2020](../scotland/regulations/2020/0000-0499/155-the-environmental-regulation-enforcement-measures-scotland-amendment-order-2020.md) *(changes pending)*
 - [The Online Intermediation Services for Business Users (Enforcement) Regulations 2020](../uk-parliament/regulations/2020/0500-0999/609-the-online-intermediation-services-for-business-users-enforcement-regulations-20.md) *(as originally made)*
 - [The Taking Control of Goods (Amendment) (Coronavirus) Regulations 2020](../uk-parliament/regulations/2020/1000-1499/1002-the-taking-control-of-goods-amendment-coronavirus-regulations-2020.md) *(as originally made)*
 - [The Taking Control of Goods and Certification of Enforcement Agents (Amendment) (Coronavirus) Regulations 2020](../uk-parliament/regulations/2020/0000-0499/451-the-taking-control-of-goods-and-certification-of-enforcement-agents-amendment-co.md) *(as originally made)*

@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 34
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '34'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/34
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 34
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 34. Modification of Part 1 of the 1965 Act
+## 34. Modification of Part 1 of the 1965 Act[^c-0c3ed2e294b9c7cda660431a5fc9fafa]
+
+*Extent: E+W*
 
 (1) Part 1 (compulsory purchase under Acquisition of Land Act of 1946) of the 1965 Act, as applied to this Order by section 125[^f00072] (application of compulsory acquisition provisions) of the 2008 Act, is modified as follows—
 
@@ -41,6 +45,8 @@ summary: ''
   .
 
 ## Annotations
+
+[^c-0c3ed2e294b9c7cda660431a5fc9fafa]: Commencement: Art. 34 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00072]: Footnote: Section 125 was amended by paragraph 17 of Schedule 16 to the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22).
 

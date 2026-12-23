@@ -3,7 +3,7 @@ title: Taxation (Cross-border Trade) Act 2018, section 32A
 act: Taxation (Cross-border Trade) Act 2018
 section: 32A
 status: revised-with-pending-changes
-text_date: '2026-03-18'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2018/22/section/32A
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Taxation (Cross-border Trade) Act 2018, section 32A
 
-> **Warning: changes not yet applied to this text (26).** Text as at 2026-03-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2018/22
+> **Warning: changes not yet applied to this text (24).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2018/22
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

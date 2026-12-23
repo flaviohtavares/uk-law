@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 12
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-12
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 12 — LAND OF WHICH TEMPORARY POSSESSION ONLY MAY BE TAKEN
+## SCHEDULE 12 — LAND OF WHICH TEMPORARY POSSESSION ONLY MAY BE TAKEN[^c-5dd02a46af00f77bebffe3f7cb11920e]
+
+*Extent: E+W*
 
 Article 35
 
@@ -36,3 +40,7 @@ Article 35
 | South Cambridgeshire District Council | 060c | Construction worksite, compounds, horizontal directional drilling work area, area for the stringing out of pipelines, storage, welfare and laydown area.<br>Access, including parking, with or without vehicles, plant, machinery and materials.<br>Creation of temporary haul roads, laying of hardstanding and improvements to means of access.<br>Erection of associated temporary structures, siting of a crane, storage of equipment and connection of utilities services, including fencing, security, lighting, welfare requirements and signage.<br>Mud and soil handling, earthworks, ground re-profiling, vegetation clearance, dewatering, construction and commission drainage and discharge.<br>The siting of and operation of apparatus for monitoring vibration, ground movement and other construction impacts in the vicinity of the operational railway, and access for the same. | Work Nos. 30 and 34 |
 | South Cambridgeshire District Council | 060d, 074a, 074b | The siting of and operation of apparatus for monitoring vibration, ground movement and other construction impacts in the vicinity of the operational railway, and access for the same. | Work No. 30 |
 | South Cambridgeshire District Council | 070a, 071a | Construction worksite, compound, storage, welfare and laydown area.<br>Access, including parking, with or without vehicles, plant, machinery and materials.<br>Creation of temporary haul roads, laying of hardstanding and improvements to means of access.<br>Erection of associated temporary structures, siting of a crane, storage of equipment and connection of utilities services, including fencing, security, lighting, welfare requirements and signage.<br>Mud and soil handling, earthworks, ground re-profiling, vegetation clearance, dewatering, construction and commission drainage and discharge. | Work No. 34 |
+
+## Annotations
+
+[^c-5dd02a46af00f77bebffe3f7cb11920e]: Commencement: Sch. 12 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

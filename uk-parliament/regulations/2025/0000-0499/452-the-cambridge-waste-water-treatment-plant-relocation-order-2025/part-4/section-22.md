@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 22
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '22'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/22
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 22
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 22. Removal of human remains
+## 22. Removal of human remains[^c-d33a6360c8187ad6a544018f2df8cc8e]
+
+*Extent: E+W*
 
 (1) Before the undertaker carries out any development or works which will or may disturb any human remains within the Order limits it must remove those human remains or cause them to be removed, in accordance with the provisions of this article.
 
@@ -69,3 +73,7 @@ subject to paragraph (9) the undertaker must remove the remains and cause them t
 - (d) is the lawful administrator of the estate of the deceased.
 
 (14) Any jurisdiction or function conferred on a county court by this article may be exercised by the district judge of the court.
+
+## Annotations
+
+[^c-d33a6360c8187ad6a544018f2df8cc8e]: Commencement: Art. 22 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

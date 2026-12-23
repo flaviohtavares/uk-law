@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 8
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## 8. Area Committees
+## 8. Area Committees[^c-afa86030db16a92f624240bdbdcb3c17]
+
+*Extent: E+W*
 
 (1) An area committee or sub-committee is a committee or sub-committee which satisfies the following conditions:
 
@@ -38,3 +42,7 @@ summary: ''
 (7) As soon as reasonably practicable after making arrangements under this regulation the Board must secure that copies of a document setting out the provisions of the arrangements are available at the authority’s principal office for inspection by members of the public at all reasonable hours.
 
 (8) The Board must, in preparing the document referred to in paragraph (7) above, have regard to any guidance issued by the National Assembly for Wales under section 38 of the 2000 Act.
+
+## Annotations
+
+[^c-afa86030db16a92f624240bdbdcb3c17]: Commencement: Reg. 8 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)

@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 11
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-11
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 11
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 11 — LAND OF WHICH ONLY SUBSOIL MORE THAN 7 METRES BENEATH THE SURFACE MAY BE ACQUIRED TOGETHER WITH NEW RIGHTS AND/OR RESTRICTIVE COVENANTS
+## SCHEDULE 11 — LAND OF WHICH ONLY SUBSOIL MORE THAN 7 METRES BENEATH THE SURFACE MAY BE ACQUIRED TOGETHER WITH NEW RIGHTS AND/OR RESTRICTIVE COVENANTS[^c-89ae266e59da889d9fbcd93ed3c78e8e]
+
+*Extent: E+W*
 
 Article 30
 
@@ -41,3 +45,7 @@ Article 30
 | South Cambridgeshire District Council | 027a | Transfer Tunnel Restrictive Covenant<br>Waterbeach Pipeline Rights<br>Waterbeach Pipeline Restrictive Covenant |
 | South Cambridgeshire District Council | 032a | Transfer Tunnel Restrictive Covenant<br>Waterbeach Pipeline Rights<br>Waterbeach Pipeline Restrictive Covenant |
 | South Cambridgeshire District Council | 034a | Transfer Tunnel Restrictive Covenant |
+
+## Annotations
+
+[^c-89ae266e59da889d9fbcd93ed3c78e8e]: Commencement: Sch. 11 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

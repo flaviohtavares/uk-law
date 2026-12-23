@@ -15,7 +15,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **2026**
 
 - [The Carbon Border Adjustment Mechanism (Administrative Provisions) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/802-the-carbon-border-adjustment-mechanism-administrative-provisions-regulations-202.md) *(changes pending)*
-- [The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/809-the-carbon-border-adjustment-mechanism-calculation-of-cbam-rate-and-determinatio.md) *(as originally made)*
+- [The Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/809-the-carbon-border-adjustment-mechanism-calculation-of-cbam-rate-and-determinatio.md) *(changes pending)*
 - [The Carbon Border Adjustment Mechanism (Carbon Price Relief and Miscellaneous Amendments) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1330-the-carbon-border-adjustment-mechanism-carbon-price-relief-and-miscellaneous-ame.md) *(as originally made)*
 - [The Carbon Border Adjustment Mechanism (Emissions and Verification) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/995-the-carbon-border-adjustment-mechanism-emissions-and-verification-regulations-20.md)
 - [The Carbon Border Adjustment Mechanism (Transitory Provision) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/830-the-carbon-border-adjustment-mechanism-transitory-provision-regulations-2026.md) *(as originally made)*

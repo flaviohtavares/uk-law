@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 8
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 8. Transfer of benefit of Order
+## 8. Transfer of benefit of Order[^c-4f55ba7508febd43054665b2e9179d91]
+
+*Extent: E+W*
 
 (1) The undertaker may transfer to CWRP Relocation Limited any or all of the benefit of the provisions of this Order (save for the powers of compulsory acquisition in articles 26 (compulsory acquisition of land), 28 (compulsory acquisition of rights and imposition of restrictive covenants), 29 (acquisition of subsoil only), 30 (acquisition of land limited to subsoil lying more than 7 metres beneath surface)) and such related rights for such period as may be necessary for the construction, operation, use or maintenance of the authorised development as may be agreed between the undertaker and CWRP Relocation Limited.
 
@@ -50,3 +54,7 @@ summary: ''
 (7) The date specified under paragraph (6)(a)(ii) in respect of a notice served in respect of paragraph 5(b) must not be earlier than the expiry of 14 days from the date of the receipt of the notice.
 
 (8) The notice given under paragraph 5(b) must be signed by the undertaker and the person to whom the benefit of the powers will be transferred or granted as specified in that notice.
+
+## Annotations
+
+[^c-4f55ba7508febd43054665b2e9179d91]: Commencement: Art. 8 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

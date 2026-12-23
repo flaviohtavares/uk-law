@@ -3,16 +3,16 @@ title: The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 
 id: ssi/2026/357
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-01'
-text_date: null
-extent: null
+text_date: '2026-12-01'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2026/357
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2026/357/pdfs/ssipn_20260357_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2026/357/pdfs/ssi_20260357_en.pdf
-- http://www.legislation.gov.uk/ssi/2026/357/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ssi/2026/357/data.pdf
+pending_changes: 13
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (13).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/ssi/2026/357
+>
+> Extent: Scotland.
+
+*Extent: S*
+
+**Not yet in force.**
 
 2026 No. 357 (C. 45)
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Scottish Ministers make the following Regulations in exercise of the powers conferred by section 103(3) and (4) of the Regulation of Legal Services (Scotland) Act 2025[^f00001].
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-452014e2dc17a4bbabee485f1f1d16c0]
 
 (1) These Regulations may be cited as the Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026 and come into force on 1 January 2027.
 
@@ -53,7 +59,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 - (c) “**the Act**” means the Regulation of Legal Services (Scotland) Act 2025,
 - (d) “**the Tribunal**” means the Scottish Solicitors’ Discipline Tribunal[^f00004].
 
-## 2. Appointed days
+## 2. Appointed days[^c-fe8ad683e3dd6237183d69f81bdafc0d]
 
 (1) 1 January 2027 is the day appointed for the coming into force of the provisions of the Act specified in column 1 of the table in Part 1 of the schedule (the subject matter of which is described in the corresponding entry in column 2 of that table).
 
@@ -61,7 +67,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 (3) Where a purpose is specified in column 3 of the table in Parts 1 or 2 of the schedule, the corresponding provision in column 1 of that table comes into force in accordance with paragraph (1) or (2) only for that purpose.
 
-## 3. Transitional provision: register of regulated legal services providers
+## 3. Transitional provision: register of regulated legal services providers[^c-fba2805306c75096551c37fcd2213d4d]
 
 (1) The requirement in section 16(2)(a)(iv) and (2)(b)(iv) of the Act for the register to contain details of any sanction resulting from disciplinary action taken against an individual or, as the case may be, a body applies only in relation to any sanction imposed by a relevant disciplinary body in connection with a complaint received on or after 1 July 2027.
 
@@ -72,7 +78,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 - (c) The Law Society of Scotland,
 - (d) The Tribunal.
 
-## 4. Transitional provisions: distribution of sums in client bank account
+## 4. Transitional provisions: distribution of sums in client bank account[^c-23788b368a3e550ce6e40c76c58498cf]
 
 (1) The modification of the 1980 Act made by paragraph 21(3)(b) of schedule 1 of the Act applies only in relation to a debt arrangement scheme within the meaning of Part 1 of the 2002 Act that is entered into by a solicitor on or after 1 January 2027.
 
@@ -84,7 +90,7 @@ The Scottish Ministers make the following Regulations in exercise of the powers 
 
 on or after 1 January 2027.
 
-## 5. Transitional provision: publication of decisions
+## 5. Transitional provision: publication of decisions[^c-a9b4850d3cf239dfb0e9c360e97f9d39]
 
 The modifications of the 1980 Act made by paragraph 12 of schedule 3 of the Act apply only in relation to a decision of the Tribunal made in respect of a complaint received by the Tribunal on or after 1 January 2027.
 
@@ -102,7 +108,7 @@ Edinburgh
 
 Regulation 2
 
-### Part 1 — Provisions of the Act coming into force on 1 January 2027
+### Part 1 — Provisions of the Act coming into force on 1 January 2027[^c-516f79a658189e6cc0fbe9cda5d3ba63]
 
 <table>
 <thead>
@@ -134,7 +140,7 @@ Regulation 2
 </tbody>
 </table>
 
-### Part 2 — Provisions of the Act coming into force on 1 July 2027
+### Part 2 — Provisions of the Act coming into force on 1 July 2027[^c-50ca9e0878b809e8c3719c06e79c1894]
 
 <table>
 <thead>
@@ -220,8 +226,22 @@ The following provisions of the Act have been brought into force by commencement
 
 [^f00001]: Footnote: [2025 asp 8](https://www.legislation.gov.uk/asp/2025/8).
 
+[^c-452014e2dc17a4bbabee485f1f1d16c0]: Commencement: Reg. 1 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
 [^f00002]: Footnote: [1980 c. 46](https://www.legislation.gov.uk/ukpga/1980/46), as relevantly amended by the Act.
 
 [^f00003]: Footnote: [2002 asp 17](https://www.legislation.gov.uk/asp/2002/17). There are amendments to the 2002 Act that are not relevant to these Regulations.
 
 [^f00004]: Footnote: The Scottish Solicitors’ Discipline Tribunal was established by section 50 of the 1980 Act.
+
+[^c-fe8ad683e3dd6237183d69f81bdafc0d]: Commencement: Reg. 2 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
+[^c-fba2805306c75096551c37fcd2213d4d]: Commencement: Reg. 3 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
+[^c-23788b368a3e550ce6e40c76c58498cf]: Commencement: Reg. 4 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
+[^c-a9b4850d3cf239dfb0e9c360e97f9d39]: Commencement: Reg. 5 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
+[^c-516f79a658189e6cc0fbe9cda5d3ba63]: Commencement: Sch. Pt. 1 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)
+
+[^c-50ca9e0878b809e8c3719c06e79c1894]: Commencement: Sch. Pt. 2 in force at 1.1.2027, see [reg. 1(1)](https://www.legislation.gov.uk/ssi/2026/357/regulation/1/1)

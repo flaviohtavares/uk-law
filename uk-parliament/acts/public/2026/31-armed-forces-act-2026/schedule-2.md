@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 2
 act: Armed Forces Act 2026
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,19 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales.
 
 ## Schedule 2 — Sexual harm prevention orders and sexual risk orders
 
+*Extent: E+W*
+
+**Not yet in force.**
+
 Section 5
 
-**1.** (1) Section 137 of the Sexual Offences Act 2003 (application of that Act to service courts) is amended as follows.
+**1.**[^c-ecd285aee27a111228f68807a4aaa753] (1) Section 137 of the Sexual Offences Act 2003 (application of that Act to service courts) is amended as follows.
 
 (2) In subsection (2), for “and 103A(1)” substitute “, 103A(1) and (6) and 122A(6) and (10)”.
 
@@ -79,3 +85,7 @@ Section 5
 > - “**service police force**” has the same meaning as in the Armed Forces Act 2006 (see section 375 of that Act);
 
 .
+
+## Annotations
+
+[^c-ecd285aee27a111228f68807a4aaa753]: Commencement: Sch. 2 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

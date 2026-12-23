@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 3
 act: Armed Forces Act 2026
 section: '3'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # Armed Forces Act 2026, section 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 3. Defence housing and other property
+## 3. Defence housing and other property[^c-354f4e582fcebb5c8efc2fb686ba553a]
+
+*Extent: E+W+S+N.I.*
 
 (1) After Part 16B of AFA 2006 (inserted by section 1 of the Veterans Advisory and Pensions Committees Act 2023) insert—
 
@@ -202,3 +206,7 @@ summary: ''
 
 - (a) Part 1 inserts the new Schedule 11A to AFA 2006 referred to in the amendments made by subsection (1);
 - (b) Part 2 makes consequential and related amendments of AFA 2006 and other legislation.
+
+## Annotations
+
+[^c-354f4e582fcebb5c8efc2fb686ba553a]: Commencement: S. 3 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)

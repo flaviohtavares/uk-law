@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 8
 act: Armed Forces Act 2026
 section: '8'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,11 +12,19 @@ summary: ''
 
 # Armed Forces Act 2026, section 8
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 8. Service restraining orders: enforcement etc by civilian courts
+## 8. Service restraining orders: enforcement etc by civilian courts[^c-a82cb717adc214d303532461718e722c]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) In section 229(1) of AFA 2006, omit paragraph (b) and the “and” before it.
+
+*Extent: E+W*
 
 (2) After section 5A of the Protection from Harassment Act 1997 insert—
 
@@ -51,6 +59,8 @@ summary: ''
 >   - (b) a chief officer of police who believes that the person is in, or is intending to come to, that chief officer’s police area;
 > - “**subject to service law**” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act).
 
+*Extent: E+W*
+
 (3) After section 363 of the Sentencing Code insert—
 
 > **363A. Service restraining orders**
@@ -79,6 +89,8 @@ summary: ''
 >   - (b) a chief officer of police who believes that the person is in, or is intending to come to, that chief officer’s police area;
 > - “**subject to service law**” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act).
 
+*Extent: S*
+
 (4) After section 234AZA of the Criminal Procedure (Scotland) Act 1995 insert—
 
 > **234AZB. Service restraining orders**
@@ -105,10 +117,14 @@ summary: ''
 > - “**civilian subject to service discipline**” (see section 370 of that Act);
 > - “**subject to service law**” (see section 374 of that Act).
 
+*Extent: S*
+
 (5) In section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 (offences relating to protective orders made outwith Scotland), in subsection (4) (relevant UK orders)—
 
 - (a) in paragraph (b), at the end insert “but not an order treated as having been made under that section by virtue of section 5B of that Act (service restraining orders)”;
 - (b) in paragraph (e), at the end insert “but not an order treated as having been made under that section by virtue of section 363A of that Act (service restraining orders)”.
+
+*Extent: N.I.*
 
 (6) After Article 7A of the Protection from Harassment (Northern Ireland) Order 1997 ([S.I. 1997/1180 (N.I. 9)](https://www.legislation.gov.uk/nisi/1997/1180)) insert—
 
@@ -128,3 +144,7 @@ summary: ''
 >
 > - “**civilian subject to service discipline**” (see section 370 of that Act);
 > - “**subject to service law**” (see section 374 of that Act).
+
+## Annotations
+
+[^c-a82cb717adc214d303532461718e722c]: Commencement: S. 8 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

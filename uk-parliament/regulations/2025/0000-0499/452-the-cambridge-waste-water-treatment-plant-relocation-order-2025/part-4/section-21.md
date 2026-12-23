@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 21
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '21'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/21
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 21
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 21. Authority to survey and investigate the land
+## 21. Authority to survey and investigate the land[^c-43ecda2ab8c2e7baa82adb0fb1ea695f]
+
+*Extent: E+W*
 
 (1) The undertaker may for the purposes of this Order enter on any land within the Order limits or which may be affected by the authorised development or land on which surveys and investigations are required for the monitoring of the authorised development and—
 
@@ -47,6 +51,8 @@ but such consent must not be unreasonably withheld or delayed.
 (7) Section 13[^f00043] (refusal to give possession to acquiring authority) of the 1965 Act applies to the entry onto, or possession of land under this article to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125[^f00044] (application of compulsory acquisition provisions) of the 2008 Act.
 
 ## Annotations
+
+[^c-43ecda2ab8c2e7baa82adb0fb1ea695f]: Commencement: Art. 21 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00043]: Footnote: Section 13 was amended by section 139(4) to (9) of, and paragraph 28 of Schedule 13 and part 3 of Schedule 23 to, the Tribunals, Courts and Enforcement Act [2007 (c. 15)](https://www.legislation.gov.uk/ukpga/2007/15).
 

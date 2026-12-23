@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 26
 act: Armed Forces Act 2026
 section: '26'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 26
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 26. Guidance on exercise of criminal jurisdiction
+## 26. Guidance on exercise of criminal jurisdiction[^c-0fff137baafdd93f1910dfe1d946956a]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 After section 320C of AFA 2006 insert—
 
@@ -83,3 +89,7 @@ After section 320C of AFA 2006 insert—
 >   - (a) the Provost Marshals of each of the service police forces, and
 >   - (b) the Provost Marshal for serious crime;
 > - “**service court**” means the Court Martial and the Service Civilian Court.
+
+## Annotations
+
+[^c-0fff137baafdd93f1910dfe1d946956a]: Commencement: S. 26 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

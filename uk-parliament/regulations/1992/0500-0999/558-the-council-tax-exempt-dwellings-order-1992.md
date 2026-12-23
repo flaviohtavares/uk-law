@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '1992-03-09'
-text_date: '2026-04-01'
+text_date: '2026-12-14'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1992/558
 pdf_urls:
@@ -18,7 +18,7 @@ summary: ''
 
 # The Council Tax (Exempt Dwellings) Order 1992
 
-> Text as at 2026-04-01.
+> Text as at 2026-12-14.
 >
 > Extent: England, Wales.
 
@@ -127,7 +127,7 @@ and—
 | Class M: | a dwelling comprising a hall of residence provided predominantly for the accommodation of students which is either—<br>- (a) owned or managed by an institution within the meaning of paragraph 5 of Schedule 1 to the Act[^f00005] or by a body established for charitable purposes only[^c-2af7e44763f3eb10f1e107783bc81d8d]; or<br>- (b) the subject of an agreement allowing such an institution to nominate the majority of the persons who are to occupy the accommodation so provided;[^c-a8fa4731d3182f9e6b8de9fc853abe3d] |
 | Class N:[^c-01b10da17f5e7a51250f6749c732a03a] | (1) a dwelling which is either—<br>- (a) occupied by one or more residents all of whom are relevant persons; or<br>- (b) occupied only by one or more relevant persons as term time accommodation; |
 |  | (2) for the purposes of paragraph (1)—<br>- (a) “relevant person” means—[^c-b5d33c16145989de10fb73b8e19eccdb]<br>  - (i) a student;<br>  - (ii) a student’s spouse , civil partner,[^c-a82666f33dc456483ede327e773c0233] or dependant being in each[^c-bad94d455ef88ee6405ee061bc1f7ee8] case a person who is not a British citizen and who is prevented, by the terms of his leave to enter or remain in the United Kingdom, from taking paid employment or from claiming benefits; [^c-5023a73091a5728be67104a7bc692949]...<br>  - (iii) a person to whom Class C (school and college leavers) of regulation 3(1) of the Council Tax (Additional Provision for Discount Disregards) Regulations 1992 applies; or[^c-74d4aa26964844d8f24596a038cf047e]<br>  - (iv) where there are other residents of the dwelling who fall within (i), (ii) or (iii) above, a relevant Ukrainian person;<br>- (b) a dwelling is to be regarded as occupied by a relevant person as term time accommodation during any vacation in which he—<br>  - (i) holds a freehold or leasehold interest in or licence to occupy the whole or any part of the dwelling; and<br>  - (ii) has previously used or intends to use the dwelling as term time accommodation; |
-| Class O: | a dwelling of which the Secretary of State for Defence is the owner, held for the purposes of armed forces accommodation other than accommodation for visiting forces within the meaning of Part I of the Visiting Forces Act 1952[^c-c435d24adf1c6ec6d449ed4f20e9ff3f]. |
+| Class O: | a dwelling of which the Secretary of State for Defence , or the Defence Housing Service,[^c-7af8d69605abf59d568319bab4ce7834] is the owner, held for the purposes of armed forces accommodation other than accommodation for visiting forces within the meaning of Part I of the Visiting Forces Act 1952[^c-c435d24adf1c6ec6d449ed4f20e9ff3f]. |
 | Class P:[^c-129e238728f04803e226d479fb9847ca] | (1) a dwelling in respect of which at least one person, who would be liable to pay council tax but for this article, satisfies the condition set out in paragraph (2); |
 |  | (2) the condition referred to in paragraph (1) is that the person has a relevant association, within the meaning of Part I of the Visiting Forces Act 1952, with a body, contingent or detachment of the forces of a country, to which any provision in that Part applies on that day. |
 | Class Q:[^c-5f866fe76bcbdaf54def322078bf7c98] | an unoccupied dwelling in relation to which a person is a qualifying person in his capacity as a trustee in bankruptcy under the Bankruptcy Act 1914 or the Insolvency Act 1986. |
@@ -282,6 +282,8 @@ An occupied dwelling is exempt if it is a hall of residence (Class M), wholly oc
 [^c-5023a73091a5728be67104a7bc692949]: Textual amendment: Word in [art. 3](https://www.legislation.gov.uk/uksi/1992/558/article/3) Class N omitted (E.) (12.4.2022) by virtue of [The Council Tax (Discount Disregards and Exempt Dwellings) (Amendment) (England) Regulations 2022 (S.I. 2022/439)](https://www.legislation.gov.uk/uksi/2022/439), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2022/439/regulation/1/1), [3(3)(a)(i)](https://www.legislation.gov.uk/uksi/2022/439/regulation/3/3/a/i) (which amendment is extended to W. (21.7.2022) by [The Council Tax (Amendments Relating to Discount Disregards and Exempt Dwellings) (Wales) Regulations 2022 (S.I. 2022/722)](https://www.legislation.gov.uk/wsi/2022/722), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2022/722/regulation/1/2), [3(1)](https://www.legislation.gov.uk/wsi/2022/722/regulation/3/1) (with [reg. 3(2)-(5)](https://www.legislation.gov.uk/wsi/2022/722/regulation/3/2)))
 
 [^c-74d4aa26964844d8f24596a038cf047e]: Textual amendment: Words in [art. 3](https://www.legislation.gov.uk/uksi/1992/558/article/3) Class N inserted (E.) (12.4.2022) by [The Council Tax (Discount Disregards and Exempt Dwellings) (Amendment) (England) Regulations 2022 (S.I. 2022/439)](https://www.legislation.gov.uk/uksi/2022/439), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2022/439/regulation/1/1), [3(3)(a)(ii)](https://www.legislation.gov.uk/uksi/2022/439/regulation/3/3/a/ii) (which amendment is extended to W. (21.7.2022) by [The Council Tax (Amendments Relating to Discount Disregards and Exempt Dwellings) (Wales) Regulations 2022 (S.I. 2022/722)](https://www.legislation.gov.uk/wsi/2022/722), [regs. 1(2)](https://www.legislation.gov.uk/wsi/2022/722/regulation/1/2), [3(1)](https://www.legislation.gov.uk/wsi/2022/722/regulation/3/1) (with [reg. 3(2)-(5)](https://www.legislation.gov.uk/wsi/2022/722/regulation/3/2)))
+
+[^c-7af8d69605abf59d568319bab4ce7834]: Textual amendment: Words in [art. 3](https://www.legislation.gov.uk/uksi/1992/558/article/3) Class O inserted (14.12.2026) by [Armed Forces Act 2026 (c. 31)](https://www.legislation.gov.uk/ukpga/2026/31), [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b), [Sch. 1 para. 3](https://www.legislation.gov.uk/ukpga/2026/31/schedule/1/paragraph/3)
 
 [^c-c435d24adf1c6ec6d449ed4f20e9ff3f]: Textual amendment: Words in [art. 3](https://www.legislation.gov.uk/uksi/1992/558/article/3) Class O added (27.11.1992) by [The Council Tax (Exempt Dwellings) (Amendment) Order 1992 (S.I. 1992/2941)](https://www.legislation.gov.uk/uksi/1992/2941), [arts. 1](https://www.legislation.gov.uk/uksi/1992/2941/article/1), [2(a)](https://www.legislation.gov.uk/uksi/1992/2941/article/2/a)
 

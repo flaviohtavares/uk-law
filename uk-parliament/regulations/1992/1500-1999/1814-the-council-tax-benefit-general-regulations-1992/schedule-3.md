@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 3
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-3
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 3
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -110,7 +110,7 @@ but, notwithstanding regulation 11 (calculation of income and capital of members
 
 **9.**[^c-78a16e336abcc5d8323b49c0dea596b5] Any amount or the balance of any amount which would fall to be disregarded under paragraph 17 or 18[^c-b5fe3b65b7d2e06815eb6aa85d9b961d] of Schedule 4 had the claimant’s income which does not consist of earnings been sufficient to entitle him to the full disregard thereunder.
 
-**10.**[^c-5174ad2eeb91f44180ccd1e832c97675] Where a claimant is on income support, his earnings.
+**10.**[^c-5174ad2eeb91f44180ccd1e832c97675] Where a claimant is on income support or an income-based jobseeker’s allowance[^c-da42ff1f2605b0328fcef2ebf13ba839], his earnings.
 
 **11.**[^c-213e3421539eded147cc98cfa83d5396] Any earnings derived from employment which are payable in a country outside the United Kingdom for such period during which there is a prohibition against the transfer to the United Kingdom of those earnings.
 
@@ -166,6 +166,8 @@ but, notwithstanding regulation 11 (calculation of income and capital of members
 [^c-b5fe3b65b7d2e06815eb6aa85d9b961d]: Textual amendment: Words in [Sch. 3 para. 9](https://www.legislation.gov.uk/uksi/1992/1814/schedule/3/paragraph/9) substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [24(e)](https://www.legislation.gov.uk/uksi/1993/688/regulation/24/e)
 
 [^c-5174ad2eeb91f44180ccd1e832c97675]: Commencement: [Sch. 3 para. 10](https://www.legislation.gov.uk/uksi/1992/1814/schedule/3/paragraph/10) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-da42ff1f2605b0328fcef2ebf13ba839]: Textual amendment: Words in [Sch. 3 para. 10](https://www.legislation.gov.uk/uksi/1992/1814/schedule/3/paragraph/10) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [46](https://www.legislation.gov.uk/uksi/1996/1510/regulation/46)
 
 [^c-213e3421539eded147cc98cfa83d5396]: Commencement: [Sch. 3 para. 11](https://www.legislation.gov.uk/uksi/1992/1814/schedule/3/paragraph/11) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 

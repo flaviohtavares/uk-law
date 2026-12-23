@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-5
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 5
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -33,7 +33,7 @@ Regulation 29(2)
 - (a) by a partner or relative of a single claimant or any member of the family as his home where that person is either aged 60 or over or incapacitated;
 - (b) by the former partner of the claimant as his home; but this provision shall not apply where the former partner is a person from whom the claimant is estranged or divorced.
 
-**5.**[^c-92ffbc2d355180fd0907115dd393786c] Where a claimant is on income support, the whole of his capital.
+**5.**[^c-92ffbc2d355180fd0907115dd393786c] Where a claimant is on income support or an income-based jobseeker’s allowance[^c-2db307586eb2d135116b2fd26152c3da], the whole of his capital.
 
 **6.**[^c-75bffd14aa35b58797b4c4436d1662a9][^c-231272a99ce5aa8ac990f535360d6bf6] Any future interest in property of any kind, other than land or premises in respect of which the claimant has granted a subsisting lease or tenancy, including sub-leases or sub-tenancies.
 
@@ -51,6 +51,8 @@ a period of 26 weeks from the date on which the claim for council tax benefit is
 - (a) any payment specified in paragraph 5, 7 or 8 of Schedule 4;
 - (b) an income-related benefit or supplementary benefit, family income supplement under the Family Income Supplements Act 1970[^f00116] or housing benefit under Part II of the Social Security and Housing Benefits Act 1982[^f00117],
 - (c)[^c-3322b91014218c140eba7c3dab5bb888] any mobility allowance under section 37A of the Social Security Act 1975,
+- (d)[^c-95098b4381878b6a9a234a722fdd5ca4] an income-based jobseeker’s allowance,
+- (e)[^c-f62f17294911944082012c22f9c44969] any earnings top-up,
 
 but only for a period of 52 weeks from the date of the receipt of arrears or of the concessionary payment.
 
@@ -148,7 +150,7 @@ which is to be used for the intended purpose for a period of 26 weeks from the d
 
 **33.**[^c-6320040facc9f1ae6d4b8f170f661cee] £200 of any payment or, if the payment is less than £200, the whole of any payment[^c-b4a0c5a7a5598060cf42f51d217853d5] made under section 2 of the Employment and Training Act 1973[^f00121] (functions of the Secretary of State) or section 2 of the Enterprise and New Towns (Scotland) Act 1990[^f00122] as a training bonus to a person participating in arrangements for training made under either of those sections, but only for a period of 52 weeks from the date of the receipt of that payment.
 
-**34.**[^c-d68c344080102972f2eebe994842da3b] Any housing benefit.
+**34.**[^c-d68c344080102972f2eebe994842da3b] Any housing benefit , including any amount of housing benefit to which a person is entitled by virtue of regulation 7B of the Housing Benefit (General) Regulations 1987 (entitlement of a refugee to housing benefit) but only for a period of 52 weeks from the date that such an amount is received pursuant to that regulation.[^c-693c29b90f66ccbab2a26ae60695edfb]
 
 **35.**[^c-b6881dc9f9db24c1c5beb8bf5180b0a2] Any payment in consequence of a reduction of a personal community charge pursuant to regulations under section 13A of the Local Government Finance Act 1988 or section 9A of the Abolition of Domestic Rates Etc (Scotland) Act 1987 (reduction of liability for personal community charge) or reduction of council tax under section 13 or, as the case may be section 80 of the 1992 Act, but only for a period of 52 weeks from the date of the receipt of the payment.
 
@@ -198,6 +200,12 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 
 **48.**[^c-9bb718cc76490420bfdc120386db2cb1] Any payment to the claimant as holder of the Victoria Cross or George Cross.
 
+**49.**[^c-1e534a13eff3cdd959fd82f8d4f338b4] Any back to work bonus payable by way of a jobseeker’s allowance or income support in accordance with section 26 of the Jobseekers Act 1995, or a corresponding payment under article 28 of the Jobseekers (Northern Ireland) Order 1995, but only for a period of 52 weeks from the date the payment is received.
+
+**50.**[^c-b76387095e68445f3164880a3a8b2ca6] Any amount of council tax benefit to which a person is entitled by virtue of regulation 4D above (entitlement of a refugee to council tax benefit) but only for a period of 52 weeks from the date that such an amount is received pursuant to that regulation.
+
+**51.** Any amount of income support to which a person is entitled by virtue of regulation 21ZA of the Income Support (General) Regulations 1987 (treatment of refugees) but only for a period of 52 weeks from the date that such an amount is received pursuant to that regulation.
+
 ## Annotations
 
 [^c-6c9b0ae0daff2feb34070c78b594c0db]: Commencement: [Sch. 5 para. 1](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/1) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -209,6 +217,8 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 [^c-ee1af957ea4e7c8cfe5d22f7197ffb9d]: Commencement: [Sch. 5 para. 4](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/4) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-92ffbc2d355180fd0907115dd393786c]: Commencement: [Sch. 5 para. 5](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/5) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-2db307586eb2d135116b2fd26152c3da]: Textual amendment: Words in [Sch. 5 para. 5](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/5) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [48(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/48/2)
 
 [^c-75bffd14aa35b58797b4c4436d1662a9]: Commencement: [Sch. 5 para. 6](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/6) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -223,6 +233,10 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 [^f00117]: Footnote: [1982 c. 24](https://www.legislation.gov.uk/ukpga/1982/24).
 
 [^c-3322b91014218c140eba7c3dab5bb888]: Textual amendment: [Sch. 5 para. 8(c)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/8/c) inserted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [26(a)](https://www.legislation.gov.uk/uksi/1993/688/regulation/26/a)
+
+[^c-95098b4381878b6a9a234a722fdd5ca4]: Textual amendment: [Sch. 5 para. 8(d)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/8/d) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [48(3)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/48/3)
+
+[^c-f62f17294911944082012c22f9c44969]: Textual amendment: [Sch. 5 para. 8(e)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/8/e) inserted (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [Sch. paras. 7(1)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/7/1/made)[(2)(a)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/7/2/a) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
 
 [^c-b15ec47dad894bbf871a7b112c02bdfe]: Commencement: [Sch. 5 para. 9](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/9) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -304,6 +318,8 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 
 [^c-d68c344080102972f2eebe994842da3b]: Commencement: [Sch. 5 para. 34](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/34) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-693c29b90f66ccbab2a26ae60695edfb]: Textual amendment: Words in [Sch. 5 para. 34](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/34) added (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [5(a)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/5/a)
+
 [^c-b6881dc9f9db24c1c5beb8bf5180b0a2]: Commencement: [Sch. 5 para. 35](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/35) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-2e0831cb36174e25c000505a6335ec34]: Commencement: [Sch. 5 para. 36](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/36) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -339,3 +355,7 @@ but only for a period of 52 weeks from the date of the receipt of the payment or
 [^c-b215719b931b1bd668aaf96991ab8ba5]: Textual amendment: [Sch. 5 paras. 46-47](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/46) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [29(b)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/29/b)
 
 [^c-9bb718cc76490420bfdc120386db2cb1]: Textual amendment: [Sch. 5 para. 48](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/48) added (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [11(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/11/2/made)
+
+[^c-1e534a13eff3cdd959fd82f8d4f338b4]: Textual amendment: [Sch. 5 para. 49](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/49) added (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [48(4)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/48/4)
+
+[^c-b76387095e68445f3164880a3a8b2ca6]: Textual amendment: [Sch. 5 paras. 50](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/50), [51](https://www.legislation.gov.uk/uksi/1992/1814/schedule/5/paragraph/51) added (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [5(b)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/5/b)

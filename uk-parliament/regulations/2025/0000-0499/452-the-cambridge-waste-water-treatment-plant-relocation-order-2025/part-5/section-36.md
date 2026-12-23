@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 36
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '36'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/36
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 36
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 36. Temporary use of land for maintaining the authorised development
+## 36. Temporary use of land for maintaining the authorised development[^c-18b7d818ece8d8d2fd0f09032abdb7a3]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (2) the undertaker may—
 
@@ -50,6 +54,8 @@ summary: ''
 (11) Section 13[^f00082] (refusal to give possession to acquiring authority) of the 1965 Act applies to the temporary use of land pursuant to this article to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125[^f00083] (application of compulsory acquisition provisions) of the 2008 Act.
 
 ## Annotations
+
+[^c-18b7d818ece8d8d2fd0f09032abdb7a3]: Commencement: Art. 36 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00081]: Footnote: Section 152 was amended by [S.I. 2009/1307](https://www.legislation.gov.uk/uksi/2009/1307).
 

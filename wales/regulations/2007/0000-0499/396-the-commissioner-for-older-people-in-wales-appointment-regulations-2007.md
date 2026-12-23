@@ -3,15 +3,15 @@ title: The Commissioner for Older People in Wales (Appointment) Regulations 2007
 id: wsi/2007/396
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-14'
-text_date: null
-extent: null
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/396
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/396/pdfs/wsi_20070396_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/396/made/data.pdf
-pending_changes: 8
+- http://www.legislation.gov.uk/wsi/2007/396/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Commissioner for Older People in Wales (Appointment) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/396
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 396 (W.42)
 
@@ -37,13 +41,13 @@ Coming into force
 
 The National Assembly for Wales makes the following Regulations in exercise of the powers conferred on it by section 28(2) of and paragraph 2 of Schedule 1 to, the Commissioner for Older People (Wales) Act 2006.
 
-## 1. Title, commencement and interpretation
+## 1. Title, commencement and interpretation[^c-fad67c6b577c619aef46e209e085cbf7]
 
 (1) The title of these Regulations is the Commissioner for Older People in Wales (Appointment) Regulations 2007 and they come into force on 16 February 2007.
 
 (2) These Regulations apply in relation to Wales.
 
-**2.** (1) In these Regulations—
+**2.**[^c-e17a3c4a7bf82bbe35f9ce1320e47fee] (1) In these Regulations—
 
 - “the National Assembly” (“*y Cynulliad Cenedlaethol*”) means the National Assembly for Wales as constituted by the Government of Wales Act 1998[^f00001];
 - “the Commissioner” (“*y Comisiynydd*”) means the Commissioner for Older People in Wales;
@@ -60,7 +64,7 @@ The National Assembly for Wales makes the following Regulations in exercise of t
 - (a) to a numbered regulation is to the regulation in these Regulations bearing that number;
 - (b) in a regulation to a numbered paragraph is to the paragraph in that regulation bearing that number.
 
-## 3. Appointment of the Commissioner
+## 3. Appointment of the Commissioner[^c-03c13f439b8e3168388096823313a053]
 
 (1) Until the end of the initial period the Commissioner may be appointed by the First Secretary.
 
@@ -81,7 +85,7 @@ The National Assembly for Wales makes the following Regulations in exercise of t
 
 (6) A person who has been appointed for one term as the Commissioner may be appointed for a second term (whether or not consecutive) but not for any additional term.
 
-**4.** (1) Until the end of the initial period the First Secretary may relieve the Commissioner of office prior to the expiry of the term of office—
+**4.**[^c-8421ba5df18dceab5ac823e8e35e2b66] (1) Until the end of the initial period the First Secretary may relieve the Commissioner of office prior to the expiry of the term of office—
 
 - (a) at the request of the Commissioner,
 - (b) on the ground of misbehaviour, or
@@ -89,7 +93,7 @@ The National Assembly for Wales makes the following Regulations in exercise of t
 
 (2) Following the end of the initial period any functions that were exercisable immediately before the end of the initial period by the First Secretary under paragraph (1) may be exercised by the First Minister.
 
-**5.** (1) Where the First Secretary exercises functions conferred by these Regulations, the exercise of such functions is to be treated as that of the National Assembly.
+**5.**[^c-fda3b734c1a79ab01eb1071935afe6fa] (1) Where the First Secretary exercises functions conferred by these Regulations, the exercise of such functions is to be treated as that of the National Assembly.
 
 (2) Anything which is done by the First Secretary under these Regulations is to be regarded after the end of the initial period as if done by the First Minister.
 
@@ -115,4 +119,14 @@ Following the appointment of a new First Minister for Wales under the Government
 
 ## Annotations
 
+[^c-fad67c6b577c619aef46e209e085cbf7]: Commencement: Reg. 1 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/396/regulation/1/1)
+
+[^c-e17a3c4a7bf82bbe35f9ce1320e47fee]: Commencement: Reg. 2 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/396/regulation/1/1)
+
 [^f00001]: Footnote: [1998 c. 38](https://www.legislation.gov.uk/ukpga/1998/38)
+
+[^c-03c13f439b8e3168388096823313a053]: Commencement: Reg. 3 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/396/regulation/1/1)
+
+[^c-8421ba5df18dceab5ac823e8e35e2b66]: Commencement: Reg. 4 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/396/regulation/1/1)
+
+[^c-fda3b734c1a79ab01eb1071935afe6fa]: Commencement: Reg. 5 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/396/regulation/1/1)

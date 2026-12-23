@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 19
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-19
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,19 +12,23 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 19
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 19 — ARBITRATION RULES
 
+*Extent: E+W*
+
 Article 52
 
-### 1. Primary objective
+### 1. Primary objective[^c-0d11632e34fce7a0fb1f00a28835f46b]
 
 (1) The primary objective of these arbitration rules is to achieve a fair, impartial, final and binding award on the substantive difference between the parties (save as to costs) within 4 months from the date the arbitrator is appointed pursuant to article 52 (arbitration) of the Order.
 
 (2) The arbitration is deemed to have commenced when a party (“the Claimant”) serves a written notice of arbitration on the other party (“the Respondent”).
 
-### 2. Time periods
+### 2. Time periods[^c-228bc27095ae1efa71cd13d053321fb1]
 
 (1) All time periods in these arbitration rules will be measured in days and this is to include weekends, but not bank or public holidays.
 
@@ -33,7 +37,7 @@ Article 52
 - (a) the date the arbitrator notifies the parties in writing of his/her acceptance of an appointment by agreement of the parties; or
 - (b) the date the arbitrator is appointed by the Secretary of State.
 
-### 3. Timetable
+### 3. Timetable[^c-14cf85c1785e3ea40caa3e3053e91d49]
 
 (1) The timetable for the arbitration is to be that set out in sub-paragraphs (2) to (4) unless amended in accordance with sub-paragraph 5(3).
 
@@ -56,7 +60,7 @@ Article 52
 - (d) any objections to the statements of evidence, expert reports or other documents submitted by the Respondent; and
 - (e) written submissions in response to the legal and factual issues involved.
 
-### 4. Procedure
+### 4. Procedure[^c-1cdc9975a6c1026cd73927e366c9ed27]
 
 (1) The parties’ pleadings, witness statements and expert reports (if any) must be concise. No single pleading is to exceed 30 single-sided A4 pages using 10pt Arial font.
 
@@ -84,7 +88,7 @@ Article 52
 
 (11) The arbitrator’s award must include reasons. The parties will accept that the extent to which reasons are given must be proportionate to the issues in dispute and the time available to the arbitrator to deliver the award.
 
-### 5. Arbitrator’s powers
+### 5. Arbitrator’s powers[^c-aae05e5437f89d437337de1f6f281947]
 
 (1) The arbitrator has all the powers of the Arbitration Act 1996[^f00134], including the non-mandatory sections, save where modified by these arbitration rules in this Schedule.
 
@@ -97,7 +101,7 @@ Article 52
 
 (4) On the date the award is made, the arbitrator will notify the parties that the award is completed, signed and dated, and that it will be issued to the parties on receipt of cleared funds for the arbitrator’s fees and expenses.
 
-### 6. Costs
+### 6. Costs[^c-8d170cbb309260721f94c6700a9bfcb1]
 
 (1) The costs of the arbitration must include the fees and expenses of the arbitrator, the reasonable fees and expenses of any experts and the reasonable legal and other costs incurred by the parties for the arbitration.
 
@@ -107,7 +111,7 @@ Article 52
 
 (4) The arbitrator will award recoverable costs on the general principle that each party should bear its own costs, having regard to all material circumstances, including such matters as exaggerated claims and/or defences, the degree of success for different elements of the claims, claims that have incurred substantial costs, the conduct of the parties and the degree of success of a party.
 
-### 7. Confidentiality
+### 7. Confidentiality[^c-3a39d63e572b0ec3aecd70d21782542f]
 
 (1) Subject to sub-paragraphs (2) and (3), any arbitration hearing and documentation will be open to and accessible by the public.
 
@@ -117,4 +121,18 @@ Article 52
 
 ## Annotations
 
+[^c-0d11632e34fce7a0fb1f00a28835f46b]: Commencement: Sch. 19 para. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-228bc27095ae1efa71cd13d053321fb1]: Commencement: Sch. 19 para. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-14cf85c1785e3ea40caa3e3053e91d49]: Commencement: Sch. 19 para. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-1cdc9975a6c1026cd73927e366c9ed27]: Commencement: Sch. 19 para. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-aae05e5437f89d437337de1f6f281947]: Commencement: Sch. 19 para. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00134]: Footnote: [1996 c. 23](https://www.legislation.gov.uk/ukpga/1996/23).
+
+[^c-8d170cbb309260721f94c6700a9bfcb1]: Commencement: Sch. 19 para. 6 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3a39d63e572b0ec3aecd70d21782542f]: Commencement: Sch. 19 para. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

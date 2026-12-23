@@ -5,13 +5,13 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2018-09-13'
-text_date: '2026-03-18'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2018/22
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2018/22/pdfs/ukpga_20180022_en.pdf
 - http://www.legislation.gov.uk/ukpga/2018/22/data.pdf
-pending_changes: 26
+pending_changes: 24
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,7 @@ summary: ''
 
 # Taxation (Cross-border Trade) Act 2018
 
-> **Warning: changes not yet applied to this text (26).** Text as at 2026-03-18. See https://www.legislation.gov.uk/changes/affected/ukpga/2018/22
+> **Warning: changes not yet applied to this text (24).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2018/22
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

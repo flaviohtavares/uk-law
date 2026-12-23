@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 33
 act: Armed Forces Act 2026
 section: '33'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/33
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 33
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 33. Call out for permanent service
+## 33. Call out for permanent service[^c-8707743b3c42da167961fce61e1f0ec7]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) Part 6 of RFA 1996 (call out for permanent service) is amended as follows.
 
@@ -35,3 +41,7 @@ summary: ''
 > - (b) the substitution of “2 years” for “12 months”.
 
 (5) In section 55A (agreement to alter limits in section 55), in subsection (4), for “55(11)” substitute “55(11)(b)”.
+
+## Annotations
+
+[^c-8707743b3c42da167961fce61e1f0ec7]: Commencement: S. 33 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

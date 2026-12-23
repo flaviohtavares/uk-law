@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 2
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: '2'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## 2. Interpretation
+## 2. Interpretation[^c-427645d4303ab5261ac66aec91534081]
+
+*Extent: E+W*
 
 In these Regulations —
 
@@ -35,6 +39,8 @@ In these Regulations —
 - “scrutiny committee” (“*pwyllgor craffu*”) means a committee or sub-committee of the authority established under regulation 5(1)(b).
 
 ## Annotations
+
+[^c-427645d4303ab5261ac66aec91534081]: Commencement: Reg. 2 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)
 
 [^f00002]: Footnote: [1972 c. 70](https://www.legislation.gov.uk/ukpga/1972/70).
 

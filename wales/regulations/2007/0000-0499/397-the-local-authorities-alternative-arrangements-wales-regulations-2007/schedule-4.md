@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 4
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: schedule-4
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, SCHEDULE 4
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## SCHEDULE 4 — CIRCUMSTANCES IN WHICH FUNCTIONS ARE NOT TO BE THE RESPONSIBILITY OF AN AUTHORITY'S BOARD
+## SCHEDULE 4 — CIRCUMSTANCES IN WHICH FUNCTIONS ARE NOT TO BE THE RESPONSIBILITY OF AN AUTHORITY'S BOARD[^c-e79a174e40b8d6b85b585b7e896bd828]
+
+*Extent: E+W*
 
 Regulation 13
 
@@ -29,3 +33,7 @@ Regulation 13
 <tr><td>3. The determination of any matter in the discharge of a function —<br>(a) which is the responsibility of the executive; and<br>(b) in relation to which a plan or strategy (whether statutory or non- statutory) has been adopted or approved by the authority.</td><td>The individual or body by whom, by virtue of any of sections 14 to 17 of the Local Government Act 2000 or provision made under section 18 or 20 of that Act, the determination is to be made, is minded to determine the matter in terms contrary to the plan or, as the case may be, the strategy adopted or approved by the authority.</td></tr>
 </tbody>
 </table>
+
+## Annotations
+
+[^c-e79a174e40b8d6b85b585b7e896bd828]: Commencement: Sch. 4 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)

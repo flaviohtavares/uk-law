@@ -16,8 +16,8 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Social Security and Housing Benefits Act 1982](../uk-parliament/acts/public/1982/24-social-security-and-housing-benefits-act-1982.md) — 20 regulations on this topic made under it
 - [Work and Families Act 2006](../uk-parliament/acts/public/2006/18-work-and-families-act-2006.md) — 12 regulations on this topic made under it
 - [Children and Families Act 2014](../uk-parliament/acts/public/2014/6-children-and-families-act-2014/README.md) *(changes pending)* — 10 regulations on this topic made under it
+- [Employment Rights Act 2025](../uk-parliament/acts/public/2025/36-employment-rights-act-2025/README.md) *(changes pending)* — 10 regulations on this topic made under it
 - [Employment Relations Act 2004](../uk-parliament/acts/public/2004/24-employment-relations-act-2004/README.md) *(changes pending)* — 9 regulations on this topic made under it
-- [Employment Rights Act 2025](../uk-parliament/acts/public/2025/36-employment-rights-act-2025/README.md) *(changes pending)* — 9 regulations on this topic made under it
 - [Neonatal Care (Leave and Pay) Act 2023](../uk-parliament/acts/public/2023/20-neonatal-care-leave-and-pay-act-2023.md) — 5 regulations on this topic made under it
 - [Social Security Contributions (Transfer of Functions, etc. ) Act 1999](../uk-parliament/acts/public/1999/2-social-security-contributions-transfer-of-functions-etc-act-1999/README.md) — 5 regulations on this topic made under it
 - [Parental Bereavement (Leave and Pay) Act 2018](../uk-parliament/acts/public/2018/24-parental-bereavement-leave-and-pay-act-2018.md) *(changes pending)* — 4 regulations on this topic made under it
@@ -27,7 +27,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-550 in force.
+551 in force.
 
 **2026**
 
@@ -41,10 +41,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Employment Rights Act 2025 (Commencement No. 2 and Transitional and Saving Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/323-the-employment-rights-act-2025-commencement-no-2-and-transitional-and-saving-pro.md)
 - [The Employment Rights Act 2025 (Commencement No. 3 and Transitional Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/373-the-employment-rights-act-2025-commencement-no-3-and-transitional-provisions-reg.md) *(as originally made)*
 - [The Employment Rights Act 2025 (Commencement No. 4 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/559-the-employment-rights-act-2025-commencement-no-4-and-transitional-and-saving-pro.md) *(as originally made)*
-- [The Employment Rights Act 2025 (Commencement No. 5 and Transitional Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/954-the-employment-rights-act-2025-commencement-no-5-and-transitional-provisions-ame.md) *(as originally made)*
+- [The Employment Rights Act 2025 (Commencement No. 5 and Transitional Provisions) (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/954-the-employment-rights-act-2025-commencement-no-5-and-transitional-provisions-ame.md) *(changes pending)*
 - [The Employment Rights Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1065-the-employment-rights-act-2025-commencement-no-6-and-transitional-and-saving-pro.md) *(as originally made)*
 - [The Employment Rights Act 2025 (Parental and Paternity Leave) (Removal of Qualifying Periods etc.) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/15-the-employment-rights-act-2025-parental-and-paternity-leave-removal-of-qualifyin.md) *(as originally made)*
 - [The Employment Rights Act 2025 (Statutory Sick Pay) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/210-the-employment-rights-act-2025-statutory-sick-pay-consequential-amendments-regul.md) *(as originally made)*
+- [The Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on Compensation) (Consequential Amendments) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1375-the-employment-rights-act-2025-unfair-dismissal-removal-of-limit-on-compensation.md) *(as originally made)*
 - [The National Minimum Wage (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/357-the-national-minimum-wage-amendment-regulations-2026.md) *(as originally made)*
 - [The Public Interest Disclosure (Prescribed Persons) (Amendment) Order 2026](../uk-parliament/regulations/2026/0000-0499/478-the-public-interest-disclosure-prescribed-persons-amendment-order-2026.md) *(as originally made)*
 - [The Seafarers (Wages and Working Conditions) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1160-the-seafarers-wages-and-working-conditions-regulations-2026.md) *(as originally made)*

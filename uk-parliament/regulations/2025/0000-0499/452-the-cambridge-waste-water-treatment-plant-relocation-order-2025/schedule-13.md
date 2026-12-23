@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 13
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-13
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,22 +12,26 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 13
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 13 — MODIFICATION OF COMPENSATION AND COMPULSORY PURCHASE ENACTMENTS FOR CREATION OF NEW RIGHTS AND THE IMPOSITION OF RESTRICTIVE COVENANTS
 
+*Extent: E+W*
+
 Article 28
 
-**1.** The enactments for the time being in force with respect to compensation for the compulsory purchase of land apply, with the necessary modifications as respects compensation, in the case of a compulsory acquisition under this Order of a right by the creation of a new right or the imposition of a restrictive covenant as they apply as respects compensation on the compulsory purchase of land and interests in land.
+**1.**[^c-a0b221e7a18638e205067bd759726d4e] The enactments for the time being in force with respect to compensation for the compulsory purchase of land apply, with the necessary modifications as respects compensation, in the case of a compulsory acquisition under this Order of a right by the creation of a new right or the imposition of a restrictive covenant as they apply as respects compensation on the compulsory purchase of land and interests in land.
 
-**2.** (1) Without limitation on the scope of paragraph 1, the Land Compensation Act 1973[^f00097] has effect subject to the modifications set out in sub-paragraph (2).
+**2.**[^c-e5571c0c2dfa1f9c1428f812286a152c] (1) Without limitation on the scope of paragraph 1, the Land Compensation Act 1973[^f00097] has effect subject to the modifications set out in sub-paragraph (2).
 
 (2) In section 44(1) (compensation for injurious affection), as it applies to compensation for injurious affection under section 7 (measure of compensation in case of severance) of the 1965 Act as substituted by paragraph 4—
 
 - (a) for the words “land is acquired or taken from” there is substituted the words “a right or restrictive covenant over land is purchased from or imposed on”; and
 - (b) for the words “acquired or taken from him” there is substituted the words “over which the right is exercisable or the restrictive covenant enforceable”.
 
-**3.** (1) Without limitation on the scope of paragraph 1, the 1961 Act has effect subject to the modification set out in sub-paragraph (2).
+**3.**[^c-36973b479f5c7fa55f9f1c57c6fd453e] (1) Without limitation on the scope of paragraph 1, the 1961 Act has effect subject to the modification set out in sub-paragraph (2).
 
 (2) For section 5A(5A)[^f00098] (relevant valuation date) of the 1961 Act substitute—
 
@@ -41,7 +45,7 @@ Article 28
 
 .
 
-### 4. Application of Part 1 of the 1965 Act
+### 4. Application of Part 1 of the 1965 Act[^c-be3c8d327f62c882e45b365b200a5590]
 
 (1) The 1965 Act is to have effect with the modifications necessary to make it apply to the compulsory acquisition under this Order of a right by the creation of a new right, or to the imposition under this Order of a restrictive covenant, as it applies to the compulsory acquisition under this Order of land, so that, in appropriate contexts, references in that Act to land are read (according to the requirements of the particular context) as referring to, or as including references to—
 
@@ -50,13 +54,13 @@ Article 28
 
 (2) Without limitation on the scope of sub-paragraph (1), Part 1 (compulsory purchase under Acquisition of Land Act of 1946) of the 1965 Act applies in relation to the compulsory acquisition under this Order of a right by the creation of a new right or, in relation to the imposition of a restriction, with the modifications specified in the following provisions of this Schedule.
 
-**5.** For section 7 of the 1965 Act there is substituted the following section—
+**5.**[^c-675c48983478e200cbccf6b192ed4e44] For section 7 of the 1965 Act there is substituted the following section—
 
 > **7.** In assessing the compensation to be paid by the acquiring authority under this Act, regard is to be had not only to the extent (if any) to which the value of the land over which the right is to be acquired or the restrictive covenant is to be imposed is depreciated by the acquisition of the right or the imposition of the covenant but also to the damage (if any) to be sustained by the owner of the land by reason of its severance from other land of the owner, or injuriously affecting that other land by the exercise of the powers conferred by this or the special Act
 
 .
 
-**6.** The following provisions of the 1965 Act (which state the effect of a deed poll executed in various circumstances where there is no conveyance by persons with interests in the land), that is to say—
+**6.**[^c-233c39b000b079f08a884b9f45984d71] The following provisions of the 1965 Act (which state the effect of a deed poll executed in various circumstances where there is no conveyance by persons with interests in the land), that is to say—
 
 - (a) section 9(4) (refusal to convey, failure to make title, etc);
 - (b) paragraph 10(3) of Schedule 1 (persons without power to sell their interests, conveyance of the land or interest);
@@ -65,13 +69,13 @@ Article 28
 
 are so modified as to secure that, as against persons with interests in the land which are expressed to be overridden by the deed, the right which is to be compulsorily acquired or the restrictive covenant which is to be imposed is vested absolutely in the acquiring authority.
 
-**7.** Section 11[^f00099] (powers of entry) of the 1965 Act is so modified as to secure that, as from the date on which the acquiring authority has served notice to treat in respect of any right or restrictive covenant, as well as the notice of entry required by subsection (1) of that section (as it applies to compulsory acquisition under article 26), it has power, exercisable in equivalent circumstances and subject to equivalent conditions, to enter for the purpose of exercising that right or enforcing that restrictive covenant (which is deemed for this purpose to have been created on the date of service of the notice); and sections 11A[^f00100] (powers of entry: further notices of entry), 11B[^f00101] (counter- notice requiring possession to be taken on specified date), 12[^f00102] (unauthorised entry) and 13[^f00103] (refusal to give possession to acquiring authority) of the 1965 Act are modified correspondingly.
+**7.**[^c-85c5505142ff31ad68132429df67dc98] Section 11[^f00099] (powers of entry) of the 1965 Act is so modified as to secure that, as from the date on which the acquiring authority has served notice to treat in respect of any right or restrictive covenant, as well as the notice of entry required by subsection (1) of that section (as it applies to compulsory acquisition under article 26), it has power, exercisable in equivalent circumstances and subject to equivalent conditions, to enter for the purpose of exercising that right or enforcing that restrictive covenant (which is deemed for this purpose to have been created on the date of service of the notice); and sections 11A[^f00100] (powers of entry: further notices of entry), 11B[^f00101] (counter- notice requiring possession to be taken on specified date), 12[^f00102] (unauthorised entry) and 13[^f00103] (refusal to give possession to acquiring authority) of the 1965 Act are modified correspondingly.
 
-**8.** Section 20[^f00104] (tenants at will, etc) of the 1965 Act applies with the modifications necessary to secure that persons with such interests in land as are mentioned in that section are compensated in a manner corresponding to that in which they would be compensated on a compulsory acquisition under this Order of that land, but taking into account only the extent (if any) of such interference with such an interest as is actually caused, or likely to be caused, by the exercise of the right or the enforcement of the restrictive covenant in question.
+**8.**[^c-eb4cba4d4fa1fda54b9359117758daef] Section 20[^f00104] (tenants at will, etc) of the 1965 Act applies with the modifications necessary to secure that persons with such interests in land as are mentioned in that section are compensated in a manner corresponding to that in which they would be compensated on a compulsory acquisition under this Order of that land, but taking into account only the extent (if any) of such interference with such an interest as is actually caused, or likely to be caused, by the exercise of the right or the enforcement of the restrictive covenant in question.
 
-**9.** Section 22 (interests omitted from purchase) of the 1965 Act as modified by article 34(4) (modification of Part 1 of the 1965 Act) is so modified as to enable the acquiring authority, in circumstances corresponding to those referred to in that section, to continue to be entitled to exercise the right acquired or enforce the restrictive covenant imposed, subject to compliance with that section as respects compensation.
+**9.**[^c-ece51732903a77778724617e81454545] Section 22 (interests omitted from purchase) of the 1965 Act as modified by article 34(4) (modification of Part 1 of the 1965 Act) is so modified as to enable the acquiring authority, in circumstances corresponding to those referred to in that section, to continue to be entitled to exercise the right acquired or enforce the restrictive covenant imposed, subject to compliance with that section as respects compensation.
 
-**10.** For Schedule 2A[^f00105] (counter-notice requiring purchase of land not in notice to treat)to the 1965 Act substitute—
+**10.**[^c-5108b28deb82f588a52fd6cacdf243d9] For Schedule 2A[^f00105] (counter-notice requiring purchase of land not in notice to treat)to the 1965 Act substitute—
 
 > **SCHEDULE 2A — COUNTER-NOTICE REQUIRING PURCHASE OF LAND**
 >
@@ -132,9 +136,23 @@ are so modified as to secure that, as against persons with interests in the land
 
 ## Annotations
 
+[^c-a0b221e7a18638e205067bd759726d4e]: Commencement: Sch. 13 para. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e5571c0c2dfa1f9c1428f812286a152c]: Commencement: Sch. 13 para. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00097]: Footnote: [1973 c. 26](https://www.legislation.gov.uk/ukpga/1973/26).
 
+[^c-36973b479f5c7fa55f9f1c57c6fd453e]: Commencement: Sch. 13 para. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00098]: Footnote: Section 5A(5A) was inserted by paragraph 4(2) of Schedule 17 to the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22).
+
+[^c-be3c8d327f62c882e45b365b200a5590]: Commencement: Sch. 13 para. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-675c48983478e200cbccf6b192ed4e44]: Commencement: Sch. 13 para. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-233c39b000b079f08a884b9f45984d71]: Commencement: Sch. 13 para. 6 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-85c5505142ff31ad68132429df67dc98]: Commencement: Sch. 13 para. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00099]: Footnote: Section 11 was amended by section 34(1) of, and Schedule 4 to, the Acquisition of Land Act [1981 (c. 67)](https://www.legislation.gov.uk/ukpga/1981/67), section 3 of, and Part 1 of Schedule 1 to, the Housing (Consequential Provisions) Act [1985 (c. 71)](https://www.legislation.gov.uk/ukpga/1985/71), section 14 of, and paragraph 12(1) of Schedule 5 to, the Church of England (Miscellaneous Provisions) Measure [2006 (No. 1)](https://www.legislation.gov.uk/ukcm/2006/1), sections 186(2), 187(2) and 188 of, and paragraph 6 of Schedule 14 and paragraph 3 of Schedule 16 to, the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22) and [S.I. 2009/1307](https://www.legislation.gov.uk/uksi/2009/1307).
 
@@ -146,6 +164,12 @@ are so modified as to secure that, as against persons with interests in the land
 
 [^f00103]: Footnote: Section 13 was amended by sections 139(5) to (9) of, and paragraph 28(2) of Schedule 13 and Part 3 of Schedule 23 to, the Tribunals, Courts and Enforcement Act [2007 (c. 15)](https://www.legislation.gov.uk/ukpga/2007/15).
 
+[^c-eb4cba4d4fa1fda54b9359117758daef]: Commencement: Sch. 13 para. 8 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00104]: Footnote: Section 20 was amended by paragraph 4 of Schedule 15 to the Planning and Compensation Act [1991 (c. 34)](https://www.legislation.gov.uk/ukpga/1991/34) and [S.I. 2009/1307](https://www.legislation.gov.uk/uksi/2009/1307).
+
+[^c-ece51732903a77778724617e81454545]: Commencement: Sch. 13 para. 9 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-5108b28deb82f588a52fd6cacdf243d9]: Commencement: Sch. 13 para. 10 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00105]: Footnote: Schedule 2A was inserted by paragraph 3 of Schedule 17 to the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22).

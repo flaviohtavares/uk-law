@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 1
 act: Armed Forces Act 2026
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,19 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 1 — Defence Housing and other property
+
+*Extent: E+W+S+N.I.*
 
 Section 3
 
 ### Part 1 — Further provision about the Defence Housing Service and compulsory purchase
 
-**1.** After Schedule 11 to AFA 2006 insert—
+**1.**[^c-0fd75c0fafc3b28e1396ceb0fed9e534] After Schedule 11 to AFA 2006 insert—
 
 > **Schedule 11A — Defence housing and other property**
 >
@@ -616,19 +620,19 @@ Section 3
 
 ### Part 2 — Consequential and related amendments
 
-#### 2. Rates (Northern Ireland) Order 1977
+#### 2. Rates (Northern Ireland) Order 1977[^c-232bd7eb70f0ff2296d6c471067eecd4]
 
 In Schedule 5 to the Rates (Northern Ireland) Order 1977 ([S.I. 1977/2157 (N.I. 28)](https://www.legislation.gov.uk/nisi/1977/2157)) (definition of “dwelling-house” etc), in paragraph 4ZA(1)(a), after “State” insert “, or the Defence Housing Service,”.
 
-#### 3. Council Tax (Exempt Dwellings) Order 1992
+#### 3. Council Tax (Exempt Dwellings) Order 1992[^c-ac49c5e239d2342e590fd3720b6c58d1]
 
 In article 3 of the Council Tax (Exempt Dwellings) Order 1992 ([S.I. 1992/558](https://www.legislation.gov.uk/uksi/1992/558)), in Class O, after “Defence” insert “, or the Defence Housing Service,”.
 
-#### 4. Council Tax (Exempt Dwellings) (Scotland) Order 1992
+#### 4. Council Tax (Exempt Dwellings) (Scotland) Order 1992[^c-aa617719098cfb7c1d06c9a0e8347ef3]
 
 In the Schedule to the Council Tax (Exempt Dwellings) (Scotland) Order 1992 ([S.I. 1992/1333 (S.130)](https://www.legislation.gov.uk/uksi/1992/1333)) (exempt dwellings), in paragraph 18(a) after “State” insert “, or the Defence Housing Service,”.
 
-#### 5. Armed Forces Act 2006
+#### 5. Armed Forces Act 2006[^c-4de8bad995cde551094dd9dfc3b80a27]
 
 In section 373 of AFA 2006 (orders, regulations and rules)—
 
@@ -641,26 +645,46 @@ In section 373 of AFA 2006 (orders, regulations and rules)—
 
   > (3A) A statutory instrument containing regulations made by the Treasury under Part 3 of Schedule 11A is subject to annulment in pursuance of a resolution of the House of Commons.
 
-#### 6. Public Records Act 1958
+#### 6. Public Records Act 1958[^c-29c4dde4a686ae68129d81a41c3f8f26]
 
 In paragraph 3 of Schedule 1 to the Public Records Act 1958 (establishments and organisations whose records are public records), in Part 2 of the Table, at the appropriate place insert—
 
 > - Defence Housing Service.
 
-#### 7. Parliamentary Commissioner Act 1967
+#### 7. Parliamentary Commissioner Act 1967[^c-22c566b53966861c9b756ff909148d47]
 
 In [Schedule 2](https://www.legislation.gov.uk/ukpga/1967/13/schedule/2) to the [Parliamentary Commissioner Act 1967](https://www.legislation.gov.uk/ukpga/1967/13/contents) (departments etc subject to investigation), at the appropriate place insert—
 
 > - Defence Housing Service.
 
-#### 8. Freedom of Information Act 2000
+#### 8. Freedom of Information Act 2000[^c-846d5fb47eb90d17d2ffcfca68d85483]
 
 In [Part 6](https://www.legislation.gov.uk/ukpga/2000/36/schedule/1/part/6) of [Schedule 1](https://www.legislation.gov.uk/ukpga/2000/36/schedule/1) to the [Freedom of Information Act 2000](https://www.legislation.gov.uk/ukpga/2000/36/contents) (public authorities to which Act applies), at the appropriate place insert—
 
 > - Defence Housing Service.
 
-#### 9. Equality Act 2010
+#### 9. Equality Act 2010[^c-3e4f3f4ed522435ce1602d6de51b57e4]
 
 In [Part 1](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19/part/1) of [Schedule 19](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19) to the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) (public authorities), under the heading “Armed forces”, at the appropriate place insert—
 
 > - Defence Housing Service.
+
+## Annotations
+
+[^c-0fd75c0fafc3b28e1396ceb0fed9e534]: Commencement: Sch. 1 para. 1 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-232bd7eb70f0ff2296d6c471067eecd4]: Commencement: Sch. 1 para. 2 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-ac49c5e239d2342e590fd3720b6c58d1]: Commencement: Sch. 1 para. 3 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-aa617719098cfb7c1d06c9a0e8347ef3]: Commencement: Sch. 1 para. 4 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-4de8bad995cde551094dd9dfc3b80a27]: Commencement: Sch. 1 para. 5 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-29c4dde4a686ae68129d81a41c3f8f26]: Commencement: Sch. 1 para. 6 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-22c566b53966861c9b756ff909148d47]: Commencement: Sch. 1 para. 7 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-846d5fb47eb90d17d2ffcfca68d85483]: Commencement: Sch. 1 para. 8 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)
+
+[^c-3e4f3f4ed522435ce1602d6de51b57e4]: Commencement: Sch. 1 para. 9 in force at Royal Assent, see [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b)

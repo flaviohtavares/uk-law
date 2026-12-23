@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 19
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '19'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 19
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 19. Discharge of water
+## 19. Discharge of water[^c-694f632380b6045ae449be5362e8c932]
+
+*Extent: E+W*
 
 (1) Subject to paragraphs (3) and (4), the undertaker may use any watercourse or any public sewer or drain for the drainage of water in connection with the carrying out or maintenance of the authorised development and for those purposes may inspect, lay down, take up and alter pipes and may, on any land within the Order limits, make openings into, and connections with, the watercourse, public sewer or drain.
 
@@ -41,6 +45,8 @@ summary: ''
 (9) If a person who has received an application for consent under paragraph (3) or approval under paragraph (4)(a) fails to notify the undertaker of its decision within 28 days of receiving the application, that person is deemed to have granted consent or given approval as the case may be, provided that the application for consent notifies the person that the provisions of paragraph (9) apply to that application.
 
 ## Annotations
+
+[^c-694f632380b6045ae449be5362e8c932]: Commencement: Art. 19 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00039]: Footnote: Section 106 was amended by sections 35(8) and 43(2) of the Competition and Service (Utilities) Act [1992 (c. 43)](https://www.legislation.gov.uk/ukpga/1992/43), sections 36(2) and 99 of the Water Act [2003 (c. 37)](https://www.legislation.gov.uk/ukpga/2003/37) and section 49 of and paragraph 16(1) of Schedule 3 to the Flood and Water Management Act [2010 (c. 29)](https://www.legislation.gov.uk/ukpga/2010/29).
 

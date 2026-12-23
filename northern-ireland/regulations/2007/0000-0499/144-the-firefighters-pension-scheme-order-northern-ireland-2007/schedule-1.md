@@ -3,7 +3,7 @@ title: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, SCHEDUL
 act: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007
 section: schedule-1
 status: revised-with-pending-changes
-text_date: '2008-10-16'
+text_date: '2014-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2007/144/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, SCHEDULE 1
 
-> **Warning: changes not yet applied to this text (328).** Text as at 2008-10-16. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
+> **Warning: changes not yet applied to this text (321).** Text as at 2014-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
 >
 > Extent: Northern Ireland.
 
@@ -43,7 +43,7 @@ Article 1(1) and 2
 | “Disabled”, “disablement”, “permanently disabled” | Construe in accordance with article 7. |
 | “Eligible person” | Construe in accordance with article 61. |
 | “Half-rate service” | Construe in accordance with paragraph l (l) of Part III of Schedule 3. |
-| “Independent qualified medical practitioner” | A medical practitioner holding a diploma in occupational medicine or an equivalent qualification issued by a competent authority in an EEA state (for the purposes of this definition “a competent authority” has the meaning given by the General and Specialist Medical Practice (Education, Training and Qualifications Order 2003)[^f00047] or being an Associate, a Member or a Fellow of the Faculty of Occupational Medicine[^f00048] or an equivalent institution of an EEA state. |
+| “Independent qualified medical practitioner” | A medical practitioner holding a diploma in occupational medicine or an equivalent qualification issued by a competent authority in an EEA state (for the purposes of this definition “a competent authority” has the meaning given by section 55(1) of the Medical Act 1983[^c-444c350017141302986a0a86f47854d7]) or being an Associate, a Member or a Fellow of the Faculty of Occupational Medicine[^f00048] or an equivalent institution of an EEA state. |
 | “Injury” | Includes disease. |
 | “Maternity leave” | Means ordinary maternity leave and additional maternity leave. |
 | “Mixed-rate service” | Construe in accordance with paragraph 1(2) of Part III of Schedule 3. |
@@ -136,7 +136,7 @@ and for the purposes of this paragraph a period of non-participating employment 
 
 [^f00046]: Footnote: [S.R 2007 No. 143](https://www.legislation.gov.uk/nisr/2007/143)
 
-[^f00047]: Footnote: [S.I. 2003/1250](https://www.legislation.gov.uk/uksi/2003/1250), amended by [S.I. 2004/1997](https://www.legislation.gov.uk/uksi/2004/1997).
+[^c-444c350017141302986a0a86f47854d7]: Textual amendment: Words in [Sch. 1 Pt. I](https://www.legislation.gov.uk/nisr/2007/144/schedule/1/part/I) substituted (1.4.2010) by [The General and Specialist Medical Practice (Education, Training and Qualifications) Order 2010 (S.I. 2010/234)](https://www.legislation.gov.uk/uksi/2010/234), [art. 1(3)](https://www.legislation.gov.uk/uksi/2010/234/article/1/3)[(4)](https://www.legislation.gov.uk/uksi/2010/234/article/1/4), [Sch. 3 para. 15(2)(h)](https://www.legislation.gov.uk/uksi/2010/234/schedule/3/paragraph/15/2/h); [S.I. 2010/478](https://www.legislation.gov.uk/uksi/2010/478), [art. 2(c)](https://www.legislation.gov.uk/uksi/2010/478/article/2/c)
 
 [^f00048]: Footnote: The Faculty of Occupational Medicine is a registered charity, no. 1035415.
 

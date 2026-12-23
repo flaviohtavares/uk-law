@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 52
 act: The Council Tax Benefit (General) Regulations 1992
 section: '52'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/52
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 52
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -57,7 +57,7 @@ the deduction in respect of that non-dependant shall be apportioned equally betw
 
 (8) No deduction shall be made in respect of a non-dependant—
 
-- (a) who is on income support; or
+- (a) who is on income support or an income-based jobseeker’s allowance[^c-a773dc6636c0ef83677585104f75953a]; or
 - (b) to whom Schedule 1 of the 1992 Act applies (persons disregarded for purposes of discount) but this sub-paragraph shall not apply to a non-dependant who is a student to whom paragraph 4 of that Schedule refers.
 
 (9) In the application of paragraph (2) there shall be disregarded from his weekly gross income—[^c-e1ef6ac8bbe3f92481d0f45cf344ab24]
@@ -83,6 +83,8 @@ the deduction in respect of that non-dependant shall be apportioned equally betw
 [^f00067]: Footnote: [1973 c. 50](https://www.legislation.gov.uk/ukpga/1973/50); section 2 was substituted by section 25 Employment Act [1988 (c. 19)](https://www.legislation.gov.uk/ukpga/1988/19).
 
 [^f00068]: Footnote: [1990 c. 35](https://www.legislation.gov.uk/ukpga/1990/35).
+
+[^c-a773dc6636c0ef83677585104f75953a]: Textual amendment: Words in [reg. 52(8)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/52/8) added (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [34](https://www.legislation.gov.uk/uksi/1996/1510/regulation/34)
 
 [^c-e1ef6ac8bbe3f92481d0f45cf344ab24]: Textual amendment: Words in [reg. 52(9)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/52/9) substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [14](https://www.legislation.gov.uk/uksi/1993/688/regulation/14)
 

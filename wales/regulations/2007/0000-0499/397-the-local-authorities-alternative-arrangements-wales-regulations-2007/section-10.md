@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 10
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: '10'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/section/10
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 10
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## 10. Functions which are not to be the responsibility of an authority’s Board
+## 10. Functions which are not to be the responsibility of an authority’s Board[^c-995d68e082f3619845cb56448b834869]
+
+*Extent: E+W*
 
 (1) The functions specified in column (1) of Schedule 1 to these Regulations by reference to the enactments specified in relation to those functions in column (2) of that Schedule are not to be the responsibility of a Board of an authority.
 
@@ -67,5 +71,7 @@ are not to be the responsibility of the Board of the authority.
 (10) Unless otherwise provided by these Regulations, a function of a local authority which, by virtue of any enactment (passed or made before the making of these Regulations) may be discharged only by an authority, is not to be the responsibility of the Board of the authority.
 
 ## Annotations
+
+[^c-995d68e082f3619845cb56448b834869]: Commencement: Reg. 10 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)
 
 [^f00007]: Footnote: Section 173(4) was amended by the Local Government and Housing Act [1989 (c. 42)](https://www.legislation.gov.uk/ukpga/1989/42), Schedule 11, paragraph 26. A relevant saving was made by article 3(2) of the Local Government and Housing Act 1989 (Commencement No. 11 and Savings) Order 1991 ([S.I. 1991/344](https://www.legislation.gov.uk/uksi/1991/344)).

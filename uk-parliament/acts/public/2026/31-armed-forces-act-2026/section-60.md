@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 60
 act: Armed Forces Act 2026
 section: '60'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/60
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # Armed Forces Act 2026, section 60
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 60. Commencement and transitional provision
+## 60. Commencement and transitional provision[^c-5d07b9677c9cac202ef46a015b62db51]
+
+*Extent: E+W+S+N.I.*
 
 (1) The following provisions come into force on the day on which this Act is passed—
 
@@ -40,3 +44,7 @@ summary: ''
 
 - (a) are to be made by statutory instrument, and
 - (b) may make different provision for different purposes.
+
+## Annotations
+
+[^c-5d07b9677c9cac202ef46a015b62db51]: Commencement: S. 60 in force at Royal Assent, see [s. 60(1)(e)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/e)

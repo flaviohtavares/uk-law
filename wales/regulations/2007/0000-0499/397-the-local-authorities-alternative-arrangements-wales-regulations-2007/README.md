@@ -3,14 +3,14 @@ title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 id: wsi/2007/397
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-14'
-text_date: null
-extent: null
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/397/pdfs/wsi_20070397_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/397/made/data.pdf
+- http://www.legislation.gov.uk/wsi/2007/397/data.pdf
 pending_changes: 9
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 397 (W.43)
 
@@ -63,6 +67,8 @@ The National Assembly for Wales makes the following Regulations in exercise of t
 - [SCHEDULE 3](schedule-3.md)
 - [SCHEDULE 4](schedule-4.md)
 
+*Extent: E+W*
+
 Signed on behalf of the National Assembly for Wales under section 66(1) of the Government of Wales Act 1998[^f00015].
 
 D. Elis-Thomas
@@ -70,6 +76,8 @@ D. Elis-Thomas
 The Presiding Officer of the National Assembly
 
 14 February 2007
+
+*Extent: E+W*
 
 (This note is not part of the Regulations)
 

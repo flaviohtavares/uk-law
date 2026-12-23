@@ -3,7 +3,7 @@ title: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, SCHEDUL
 act: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007
 section: schedule-7
 status: revised-with-pending-changes
-text_date: '2008-10-16'
+text_date: '2014-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2007/144/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,15 +12,47 @@ summary: ''
 
 # The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, SCHEDULE 7
 
-> **Warning: changes not yet applied to this text (328).** Text as at 2008-10-16. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
+> **Warning: changes not yet applied to this text (321).** Text as at 2014-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
 >
 > Extent: Northern Ireland.
 
-## SCHEDULE 7 — PURCHASE OF INCREASED BENEFITS
+## SCHEDULE 7 — PENSION CONTRIBUTION AND PURCHASE OF INCREASED BENEFITS[^c-df76092af26d6c74cf91686cce2ccd6b]
 
 *Extent: N.I.*
 
 Articles 62(1) and 64(1), (2), (5) and (6)
+
+### PART A1 — PENSION CONTRIBUTIONS
+
+**1.** (1) In the case of a whole-time regular firefighter the pension contribution mentioned in article 57(1) is the percentage of his pensionable pay ascertained from the Table in paragraph 3 by reference to the amount of his pensionable pay in the first column of that Table.
+
+(2) For the purposes of sub-paragraph (1)—
+
+- (a) where there has been a permanent material change to the terms and conditions of a regular firefighter’s employment which affects his pensionable pay, from the date of that change his pensionable pay in the first and second columns shall be calculated by reference to the revised amount.
+- (b) pensionable pay in the first column of the Table in paragraph 3 does not include payments made to a regular firefighter by the Board in respect of his continual professional development, but those payments will be included in his pensionable pay for the purposes of the application of the rate ascertained from that Table.
+
+**2.** (1) In the case of a part-time regular firefighter, the pension contribution mentioned in article 57(1) is the percentage of his pensionable pay ascertained from the Table in paragraph 3 by reference to the amount of pensionable pay which he would have received had he been a whole-time regular firefighter.
+
+(2) For the purposes of sub-paragraph (1)—
+
+- (a) where there has been a permanent material change to the terms and conditions of a part-time regular firefighter’s employment which affects his pensionable pay, from the date of that change his pensionable pay in the first and second columns shall be calculated by reference to the revised amount.
+- (b) pensionable pay in the first column of the Table in paragraph 3 does not include payments made to a part-time regular firefighter by the Board in respect of his continual professional development, but those payments will be included in his pensionable pay for the purposes of the application of the rate ascertained from that Table.
+
+**3.** The following Table is that referred to in paragraphs 1 and 2.
+
+TABLE
+
+| Pensionable pay | Contribution rate from 1<sup>st</sup> April 2014 |
+| --- | --- |
+| Up to and including £15,000[^c-2a283e05a339f82acdb5ba9c3926d59f] | 11.0 % of pensionable pay |
+| More than £15,000 and up to and including £21,000 | 12.2 % of pensionable pay |
+| More than £21,000 and up to and including £30,000 | 14.2 % of pensionable pay |
+| More than £30,000 and up to and including £40,000 | 14.7 % of pensionable pay |
+| More than £40,000 and up to and including £50,000 | 15.2 % of pensionable pay |
+| More than £50,000 and up to and including £60,000 | 15.5 % of pensionable pay |
+| More than £60,000 and up to and including £100,000 | 16.0 % of pensionable pay |
+| More than £100,000 and up to and including £120,000 | 16.5 % of pensionable pay |
+| More than £120,000 | 17.0 % of pensionable pay |
 
 ### PART I — PAYMENTS
 
@@ -174,6 +206,10 @@ Article 64(1)
 (3) In sub-paragraphs (1) and (2) N is the number of sixtieths taken into account in ascertaining the appropriate amount.
 
 ## Annotations
+
+[^c-df76092af26d6c74cf91686cce2ccd6b]: Textual amendment: [Sch. 7](https://www.legislation.gov.uk/nisr/2007/144/schedule/7/part/A1) heading and Sch. 7 Pt. A1 substituted for [Sch. 7 heading](https://www.legislation.gov.uk/nisr/2007/144/schedule/7) (1.4.2012) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2012 (S.R. 2012/161)](https://www.legislation.gov.uk/nisr/2012/161), [arts. 1](https://www.legislation.gov.uk/nisr/2012/161/article/1), [4](https://www.legislation.gov.uk/nisr/2012/161/article/4)
+
+[^c-2a283e05a339f82acdb5ba9c3926d59f]: Textual amendment: [Sch. 7 Pt. A1 para. 3](https://www.legislation.gov.uk/nisr/2007/144/schedule/7/part/A1/paragraph/3) table substituted (1.4.2014) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2014 (S.R. 2014/56)](https://www.legislation.gov.uk/nisr/2014/56), [arts. 1](https://www.legislation.gov.uk/nisr/2014/56/article/1), [3](https://www.legislation.gov.uk/nisr/2014/56/article/3)
 
 [^c-859078173a10c758f2394de21134141a]: Commencement: [Sch. 7 Pt. 1 para. 1](https://www.legislation.gov.uk/nisr/2007/144/schedule/7/part/1/paragraph/1) in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 

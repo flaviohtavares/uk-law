@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 48
 act: Armed Forces Act 2026
 section: '48'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/48
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # Armed Forces Act 2026, section 48
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/31
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 48. Cross-border enforcement powers of Ministry of Defence Police
+## 48. Cross-border enforcement powers of Ministry of Defence Police[^c-9681d7f69ee4f3a32291ebd29083fb28]
+
+*Extent: E+W+S+N.I.*
 
 (1) [Part 10](https://www.legislation.gov.uk/ukpga/1994/33/part/10) of the [Criminal Justice and Public Order Act 1994](https://www.legislation.gov.uk/ukpga/1994/33/contents) (cross-border enforcement) is amended as follows.
 
@@ -45,3 +49,7 @@ summary: ''
 > - (c) subsections (5) and (6) to a constable of a police force in England and Wales or in Scotland,
 >
 > include a constable who is a member of the Ministry of Defence Police.
+
+## Annotations
+
+[^c-9681d7f69ee4f3a32291ebd29083fb28]: Commencement: S. 48 in force at Royal Assent, see [s. 60(1)(d)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/d)

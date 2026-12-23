@@ -3,7 +3,7 @@ title: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, section
 act: The Firefighters’ Pension Scheme Order (Northern Ireland) 2007
 section: '2'
 status: revised-with-pending-changes
-text_date: '2008-10-16'
+text_date: '2014-04-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2007/144/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Firefighters’ Pension Scheme Order (Northern Ireland) 2007, section 2
 
-> **Warning: changes not yet applied to this text (328).** Text as at 2008-10-16. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
+> **Warning: changes not yet applied to this text (321).** Text as at 2014-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/2007/144
 >
 > Extent: Northern Ireland.
 

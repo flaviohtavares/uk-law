@@ -3,16 +3,16 @@ title: Dilapidation Act (Northern Ireland) 2026
 id: nia/2026/11
 type: NorthernIrelandAct
 category: primary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-11-30'
-text_date: null
-extent: null
+text_date: '2026-12-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nia/2026/11
 pdf_urls:
 - http://www.legislation.gov.uk/nia/2026/11/pdfs/niaen_20260011_en.pdf
 - http://www.legislation.gov.uk/nia/2026/11/pdfs/nia_20260011_en.pdf
-- http://www.legislation.gov.uk/nia/2026/11/enacted/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/nia/2026/11/data.pdf
+pending_changes: 43
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # Dilapidation Act (Northern Ireland) 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (43).** Text as at 2026-12-01. See https://www.legislation.gov.uk/changes/affected/nia/2026/11
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 Dilapidation Act (Northern Ireland) 2026
 
@@ -34,13 +38,15 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 ## Detriment to local amenity
 
-### 1. Maintenance notice
+**Not yet in force.**
+
+### 1. Maintenance notice[^c-7843e5cf2482a28f55dd7446d113b12f]
 
 (1) This section applies if it appears to a district council that a building or other land in its district is, because of its condition, detrimental to the amenity of a part of the council’s district or of an adjoining district.
 
 (2) The council may serve a notice under this section (a “maintenance notice”) on any person with an interest in the land to require the person to take the steps specified in the notice for remedying the condition of the land within the period so specified.
 
-### 2. Appeal against maintenance notice
+### 2. Appeal against maintenance notice[^c-4df143a64e0b92c8bba732cb065b083b]
 
 (1) A person on whom a maintenance notice is served, or any other person with an interest in the land to which the notice applies, may appeal to a court of summary jurisdiction against the notice.
 
@@ -56,7 +62,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 (4) For further provision on appeals, see section 22.
 
-### 3. Breach of maintenance notice
+### 3. Breach of maintenance notice[^c-76a0a06f21445b6427e9ec03f6cb31c4]
 
 (1) If the steps required by a maintenance notice have not been taken within the period for complying with the notice, the district council which served the notice may itself take those steps.
 
@@ -66,7 +72,9 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 ## Serious detriment to local amenity
 
-### 4. Dilapidation notice
+**Not yet in force.**
+
+### 4. Dilapidation notice[^c-5a156d36fedf7389599706e7be6b8dc5]
 
 (1) This section applies if it appears to a district council that a building in its district is, because of its dilapidated condition, seriously detrimental to the amenity of a part of the council’s district or of an adjoining district.
 
@@ -84,7 +92,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 (5) Nothing in this section exempts an interested person from the obligation to comply with any other statutory provision relating to the condition of the building or relating to it being a heritage site.
 
-### 5. Appeal against dilapidation notice
+### 5. Appeal against dilapidation notice[^c-5b860247d5ba0eebabd02ee4ecac24cf]
 
 (1) A person on whom a dilapidation notice is served, or any other person who has an interest in the building to which the notice applies, may appeal to a court of summary jurisdiction against the notice.
 
@@ -100,7 +108,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 (4) For further provision on appeals, see section 22.
 
-### 6. Breach of dilapidation notice
+### 6. Breach of dilapidation notice[^c-06a766db3c36c544b71e5f9ec599e31c]
 
 (1) If, on a complaint to a court of summary jurisdiction by a district council, it appears to the court that a person on whom the council served a dilapidation notice has failed to comply with the notice or with a condition specified in a notification under section 4(3), the court may order the person to comply with the notice or condition.
 
@@ -117,7 +125,9 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 ## Dangerous structures
 
-### 7. Dangerous structure notice
+**Not yet in force.**
+
+### 7. Dangerous structure notice[^c-75913b3907d1f3ad8e18e3e0ca076f97]
 
 (1) This section applies if it appears to a district council that a building in its district—
 
@@ -144,7 +154,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 (8) Section 30 of the Public Health Acts Amendment Act 1907 (repair of dangerous structures etc.) ceases to apply in relation to a building within the meaning of this Act.
 
-### 8. Appeal against dangerous structure notice
+### 8. Appeal against dangerous structure notice[^c-af314f76eec778002874e2e922017f21]
 
 (1) A person on whom a dangerous structure notice is served, or any other person who has an interest in the building to which the notice applies, may appeal to a court of summary jurisdiction against the notice.
 
@@ -159,7 +169,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 
 (4) For further provision on appeals, see section 22.
 
-### 9. Breach of dangerous structure notice
+### 9. Breach of dangerous structure notice[^c-f1251a5f3b786348710d559ac979de7c]
 
 (1) If, on a complaint to a court of summary jurisdiction by a district council, it appears to the court that a person on whom the council served a dangerous structure notice has failed to comply with the notice or with a condition specified in a notification under section 7(3), the court may order the person to comply with the notice or condition.
 
@@ -174,7 +184,7 @@ B e it enacted by being passed by the Northern Ireland Assembly and assented to 
 - (a) on summary conviction, to a fine not exceeding the statutory maximum;
 - (b) on conviction on indictment, to a fine or to a term of imprisonment not exceeding two years (or to both).
 
-### 10. Emergency action
+### 10. Emergency action[^c-63f6a473369f396c1b62b59f727e858d]
 
 (1) This section applies if it appears to a district council that—
 
@@ -229,7 +239,9 @@ the person is entitled to compensation.
 
 ## Premises that are prejudicial to health or a nuisance
 
-### 11. Urgent abatement notice
+**Not yet in force.**
+
+### 11. Urgent abatement notice[^c-2738930fdfa47f1ed5acd2c5360e4461]
 
 (1) This section applies if it appears to a district council that—
 
@@ -269,7 +281,9 @@ the person is entitled to compensation.
 
 ## Liability for costs, etc.
 
-### 12. Costs of district council
+**Not yet in force.**
+
+### 12. Costs of district council[^c-0abf49bf16f74496b19631de04bcebe4]
 
 (1) Where a district council acts under section 3(1), 6(2), 9(2) or 10(2) (carrying out work), it may recover the costs which it reasonably incurs in so acting from such of the persons who at that time have an interest in the land in question as the council considers appropriate.
 
@@ -304,7 +318,7 @@ the costs that may be recovered under subsection (1) include the costs that the 
 
 (11) Where a council sells materials under subsection (10), it must pay the proceeds to the person to whom the materials belonged, after deducting the amount of any costs recoverable by the council from that person.
 
-### 13. Charge on land
+### 13. Charge on land[^c-cdc955fba2e87c5f8a0e67af7151d223]
 
 (1) Any costs which a district council is entitled to recover under section 12 are, until they are recovered, a charge on the estate in the land in question of the owner and any person deriving title from the owner.
 
@@ -326,7 +340,7 @@ the costs that may be recovered under subsection (1) include the costs that the 
 
 .
 
-### 14. Costs of interested person
+### 14. Costs of interested person[^c-0a08befb8f39179c867a0ac1e1cdbe2a]
 
 (1) Where a district council demands costs from a person (“P”) under section 12, P’s liability is limited to the total amount of the money which P has or has had in P’s own hands if P proves that P—
 
@@ -339,7 +353,7 @@ the costs that may be recovered under subsection (1) include the costs that the 
 
 (4) Where a notice is served under this Act and a person who has an interest in the land to which the notice applies incurs costs in complying with the notice, the costs are treated as incurred for the use, and at the request, of the person who caused or permitted the land to be in the condition in which it was when the notice was served.
 
-### 15. Obstruction by occupier etc.
+### 15. Obstruction by occupier etc.[^c-22e28dd03c4a24d455cfde316c19a80a]
 
 (1) If, on a complaint by the owner of land to which a notice served under this Act applies, it appears to a court of summary jurisdiction that an occupier of the land, or another person with an interest in it, is preventing the owner from complying with the notice, the court may order the occupier or other person to permit the owner to do so.
 
@@ -351,7 +365,9 @@ the costs that may be recovered under subsection (1) include the costs that the 
 
 ## Miscellaneous functions of district councils
 
-### 16. Information
+**Not yet in force.**
+
+### 16. Information[^c-c96aba3b020dec534b63ced992463c7f]
 
 (1) Subject to subsection (2), a district council may serve on any person a notice requiring the person to give to the council, within a period or at times specified in the notice and in a form so specified, any information so specified which the council reasonably considers that it needs for the purposes of any function conferred on the council by this Act.
 
@@ -370,7 +386,7 @@ the costs that may be recovered under subsection (1) include the costs that the 
 - (a) on summary conviction, to a fine not exceeding the statutory maximum;
 - (b) on conviction on indictment, to a fine or to a term of imprisonment not exceeding two years (or to both).
 
-### 17. Consultation with planning department
+### 17. Consultation with planning department[^c-fdefb5ffff65e377e97890bd9671f239]
 
 (1) Before issuing a notice under this Act in relation to a heritage site, a district council must consult—
 
@@ -392,7 +408,7 @@ the costs that may be recovered under subsection (1) include the costs that the 
 
 (4) The Department may by regulations amend this section so as to change the definition of “heritage site” for the time being contained in subsection (2).
 
-### 18. Power of entry
+### 18. Power of entry[^c-46dc94046afc9cb0df123af1cfcf1851]
 
 (1) An authorised officer of a district council may enter land in the council’s district at any reasonable time, or at any time in an emergency, for the purpose of—
 
@@ -435,7 +451,7 @@ the lay magistrate may issue a warrant authorising an authorised officer of a di
 
 (12) A reference to an occupier or owner includes a reference to a person appointed in writing by the occupier or owner as a representative for purposes of this section.
 
-### 19. Fixed penalty
+### 19. Fixed penalty[^c-cfbff74a345d51afe68d8ee33aa8c884]
 
 (1) This section applies where an authorised officer of a district council has reason to believe that a person has, in relation to land in the council’s district, committed—
 
@@ -455,7 +471,7 @@ the lay magistrate may issue a warrant authorising an authorised officer of a di
 
 (6) Schedule 1 (which makes further provision about fixed penalties) has effect.
 
-### 20. Guidance
+### 20. Guidance[^c-e0259f1ada0caeaa9005ee6ef4ebe742]
 
 (1) In exercising or deciding whether to exercise a function under this Act, a district council or an authorised officer of a district council must have regard to guidance for the time being issued by the Department for the purposes of this Act.
 
@@ -465,7 +481,9 @@ the lay magistrate may issue a warrant authorising an authorised officer of a di
 
 ## General procedural matters etc.
 
-### 21. Notices
+**Not yet in force.**
+
+### 21. Notices[^c-32ddcfbef7c79d2143bf6a89945d0812]
 
 (1) A notice served under this Act takes effect as soon as it is served or at such later time as the notice may specify.
 
@@ -481,7 +499,7 @@ the lay magistrate may issue a warrant authorising an authorised officer of a di
 
 (7) In its application to this Act, section 24 of the Interpretation Act (Northern Ireland) 1954 (service) has effect as if the word “registering” were omitted from subsection (1); and a notice under this Act may, without prejudice to any method of service authorised by that section, be served by electronic means.
 
-### 22. Appeal
+### 22. Appeal[^c-13b6e3d6b904964b824b3e78ebc45ec4]
 
 (1) Where an appeal against a notice is brought under this Act, the notice being appealed against is of no effect pending the final determination or withdrawal of the appeal.
 
@@ -491,7 +509,7 @@ the lay magistrate may issue a warrant authorising an authorised officer of a di
 
 (4) The appellant or the district council may appeal to the County Court against the decision on an appeal brought under this Act.
 
-### 23. Offences: defendant
+### 23. Offences: defendant[^c-fc40d1057b9de607f522fc4c9dddf848]
 
 (1) Where proceedings for an offence under this Act of failure to comply with a notice or condition have been brought against a person as the owner of land, but the person ceased to be the owner before the end of the period for complying with the notice or condition, the person is entitled to have brought before the court in the proceedings the person who then became the owner of the land.
 
@@ -526,7 +544,9 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 ## Interpretation
 
-### 24. Meaning of “interested person” etc.
+**Not yet in force.**
+
+### 24. Meaning of “interested person” etc.[^c-5aa1656e2b4572538d3b254d6e029e21]
 
 (1) This section applies for the purposes of this Act.
 
@@ -546,7 +566,7 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 (5) A reference to the owner or occupier in the case of a structure is a reference to the owner or occupier of the land on which the structure is situated.
 
-### 25. Other definitions
+### 25. Other definitions[^c-e9c20dc3d50b5793dc3f6c55f2fa398b]
 
 (1) This section applies for the purposes of this Act.
 
@@ -565,7 +585,9 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 ## Supplementary
 
-### 26. Repeals and consequential amendments
+**Not yet in force.**
+
+### 26. Repeals and consequential amendments[^c-8dd1155c75ee0b00c55e95883d7bfb60]
 
 (1) Schedule 2 (which contains repeals) has effect.
 
@@ -578,7 +600,7 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 (4) Regulations under this section containing provision which amends or repeals a provision of an Act of Parliament or Northern Ireland legislation may not be made unless a draft of the regulations has been laid before, and approved by resolution of, the Assembly.
 
-### 27. Savings
+### 27. Savings[^c-9c93e469c4fde7f940e8d1e52f74fca5]
 
 (1) Where a notice has been given under a statutory provision before the repeal of that provision by this Act, the repeal does not prevent or restrict anything being done which may be done by virtue of the notice having been given.
 
@@ -586,7 +608,7 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 (3) Nothing in this section affects the generality of section 28 of the Interpretation Act (Northern Ireland) 1954 (general savings on repeal).
 
-### 28. Regulations
+### 28. Regulations[^c-82d984e3838e586a7cf504aa75e07d93]
 
 (1) Regulations under this Act may contain incidental, supplementary, consequential, transitional, transitory or saving provision.
 
@@ -594,7 +616,7 @@ the partner as well as the partnership is guilty of the offence and liable to be
 
 (3) Subject to subsection (2) and to section 26(4), regulations under this Act are subject to negative resolution.
 
-### 29. Review of Act
+### 29. Review of Act[^c-5a9e34841b83fb5ccf3543bea56cc127]
 
 (1) The Department must—
 
@@ -605,7 +627,7 @@ review, and publish a report on, the implementation of this Act.
 
 (2) Regulations made by the Department under this section must set out the terms of the review.
 
-### 30. Accessible register of action taken under this Act
+### 30. Accessible register of action taken under this Act[^c-e62750833e4f28b0b57e048b0edbb2f6]
 
 (1) A district council must establish, maintain and publish in a manner that is accessible to the public, a register of action taken under this Act.
 
@@ -627,14 +649,14 @@ review, and publish a report on, the implementation of this Act.
 
 ## Final
 
-### 31. General Interpretation
+### 31. General Interpretation[^c-ef88dd1fee0c2cb24266c917e9a45aea]
 
 In this Act—
 
 - “**the Department**” means the Department of Agriculture, Environment and Rural Affairs;
 - “**statutory provision**” has the meaning given in section 1(f) of the Interpretation Act (Northern Ireland) 1954.
 
-### 32. Commencement
+### 32. Commencement[^c-c3ef1f6d18f35532c938db557f9d8d0b]
 
 (1) This section and section 31 and 33 come into operation on the day after the day on which this Act receives Royal Assent.
 
@@ -644,9 +666,11 @@ In this Act—
 
 (4) An order containing provision under subsection (3) is subject to negative resolution.
 
-### 33. Short Title
+### 33. Short Title[^c-0a4beea7515e6101453c6b92454ed790]
 
 This Act may be cited as the Dilapidation Act (Northern Ireland) 2026.
+
+**Not yet in force.**
 
 Schedules
 
@@ -656,12 +680,12 @@ Section 19(6)
 
 ### Contents of fixed penalty notice
 
-**1.** A fixed penalty notice must—
+**1.**[^c-8f9752faf0f32fbf9235fd2821961f72] A fixed penalty notice must—
 
 - (a) state the alleged offence, and
 - (b) give such particulars of the circumstances alleged to constitute the offence as are necessary for giving reasonable information about it.
 
-**2.** (1) A fixed penalty notice must also state—
+**2.**[^c-874b94ea8e204596485991094110a48d] (1) A fixed penalty notice must also state—
 
 - (a) the amount of the penalty and the period for its payment,
 - (b) the consequences of not paying the penalty before the end of the period mentioned in paragraph (a),
@@ -671,40 +695,40 @@ Section 19(6)
 
 (2) The person in sub-paragraph (1)(c) and (e) must be the district council for which the authorised officer was acting when giving the notice.
 
-**3.** A fixed penalty notice must also—
+**3.**[^c-fc18abd4bc6e436d38f8f3bc134e1792] A fixed penalty notice must also—
 
 - (a) inform the person to whom it is given of the person’s right to be tried for the alleged offence, and
 - (b) explain how that right may be exercised.
 
 ### Period for payment
 
-**4.** (1) The period for payment of the fixed penalty is 28 days beginning with the day on which the notice is given.
+**4.**[^c-b6bc562ca0e067b449a4ee8a485f07e4] (1) The period for payment of the fixed penalty is 28 days beginning with the day on which the notice is given.
 
 (2) But where the notice so provides, the amount payable is reduced by 25% if payment is made within the first 14 days of that period.
 
 ### Effect of notice
 
-**5.** Proceedings for the offence in respect of which a person was given a fixed penalty notice may not be brought against that person before the end of the period for payment of the fixed penalty, subject as follows.
+**5.**[^c-c7fc622e85c2489c527c9d590920bd8f] Proceedings for the offence in respect of which a person was given a fixed penalty notice may not be brought against that person before the end of the period for payment of the fixed penalty, subject as follows.
 
-**6.** (1) If the person to whom a fixed penalty notice is given makes a request to be tried for the alleged offence, proceedings may be brought against that person.
+**6.**[^c-484179a5ae6038e65edd22d754a5febb] (1) If the person to whom a fixed penalty notice is given makes a request to be tried for the alleged offence, proceedings may be brought against that person.
 
 (2) A request under this paragraph must be made—
 
 - (a) by notice given to the district council in question before the end of the period for payment of the penalty, and
 - (b) in the manner specified in the fixed penalty notice.
 
-**7.** Subject to section 19(3), if the fixed penalty is paid in accordance with the fixed penalty notice before the end of the period for payment of the fixed penalty, no proceedings for the offence may be brought and paragraph 6 does not apply.
+**7.**[^c-11c2e827ee367f5a3e6813944926e918] Subject to section 19(3), if the fixed penalty is paid in accordance with the fixed penalty notice before the end of the period for payment of the fixed penalty, no proceedings for the offence may be brought and paragraph 6 does not apply.
 
-**8.** If proceedings have been brought following a request under paragraph 6, the proceedings may not be continued.
+**8.**[^c-2370c1fed65945ec037ca236f35b8cfd] If proceedings have been brought following a request under paragraph 6, the proceedings may not be continued.
 
-**9.** In proceedings for the offence in respect of which a fixed penalty notice was given, a certificate is evidence of the facts which it states if it—
+**9.**[^c-e031895a487c5efad882223221f03bab] In proceedings for the offence in respect of which a fixed penalty notice was given, a certificate is evidence of the facts which it states if it—
 
 - (a) purports to be signed by or on behalf of the person responsible for the financial affairs of the district council for which the authorised officer who gave the fixed penalty notice was acting, and
 - (b) states that payment of the fixed penalty in response to the notice was, or was not, received by the end of the period within which that fixed penalty was required to be paid.
 
 ### Receipts of penalty payments
 
-**10.** (1) Any sum received by a district council under this Schedule accrues to the council or to such other person (including the Department) as the Department may by regulations specify.
+**10.**[^c-5e618b1638fb583ad31fd4d1fcb581db] (1) Any sum received by a district council under this Schedule accrues to the council or to such other person (including the Department) as the Department may by regulations specify.
 
 (2) The council may use any sums received by it under this Schedule only for the purposes of its functions under this Act or such other of its functions as the Department may by regulations specify.
 
@@ -712,7 +736,7 @@ Section 19(6)
 
 ### Withdrawal of notice
 
-**11.** (1) A district council must, having received representations made by or on behalf of the recipient of a fixed penalty notice, decide whether to withdraw the notice.
+**11.**[^c-d1cd188e8e1a4d741d7522b91b8856d3] (1) A district council must, having received representations made by or on behalf of the recipient of a fixed penalty notice, decide whether to withdraw the notice.
 
 (2) Where the notice is withdrawn under sub-paragraph (1)—
 
@@ -722,7 +746,7 @@ Section 19(6)
 
 ### Regulations
 
-**12.** (1) The Department may by regulations—
+**12.**[^c-6f427f615d667534798e1c434cc61a59] (1) The Department may by regulations—
 
 - (a) provide that a fixed penalty notice may not be given in specified circumstances;
 - (b) provide for the form of a fixed penalty notice;
@@ -731,7 +755,7 @@ Section 19(6)
 
 (2) Before making regulations under section 19 or this Schedule, the Department must consult district councils and such other persons as it considers appropriate.
 
-## Schedule 2 — Repeals
+## Schedule 2 — Repeals[^c-2407643a441606648bd655098fb027d4]
 
 Section 26(1)
 
@@ -752,3 +776,97 @@ Section 26(1)
 <tr><td>Planning Act (Northern Ireland) 2011</td><td>In Schedule 6, paragraphs 19 and 20</td></tr>
 </tbody>
 </table>
+
+## Annotations
+
+[^c-7843e5cf2482a28f55dd7446d113b12f]: Commencement: S. 1 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-4df143a64e0b92c8bba732cb065b083b]: Commencement: S. 2 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-76a0a06f21445b6427e9ec03f6cb31c4]: Commencement: S. 3 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-5a156d36fedf7389599706e7be6b8dc5]: Commencement: S. 4 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-5b860247d5ba0eebabd02ee4ecac24cf]: Commencement: S. 5 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-06a766db3c36c544b71e5f9ec599e31c]: Commencement: S. 6 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-75913b3907d1f3ad8e18e3e0ca076f97]: Commencement: S. 7 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-af314f76eec778002874e2e922017f21]: Commencement: S. 8 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-f1251a5f3b786348710d559ac979de7c]: Commencement: S. 9 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-63f6a473369f396c1b62b59f727e858d]: Commencement: S. 10 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-2738930fdfa47f1ed5acd2c5360e4461]: Commencement: S. 11 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-0abf49bf16f74496b19631de04bcebe4]: Commencement: S. 12 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-cdc955fba2e87c5f8a0e67af7151d223]: Commencement: S. 13 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-0a08befb8f39179c867a0ac1e1cdbe2a]: Commencement: S. 14 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-22e28dd03c4a24d455cfde316c19a80a]: Commencement: S. 15 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-c96aba3b020dec534b63ced992463c7f]: Commencement: S. 16 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-fdefb5ffff65e377e97890bd9671f239]: Commencement: S. 17 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-46dc94046afc9cb0df123af1cfcf1851]: Commencement: S. 18 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-cfbff74a345d51afe68d8ee33aa8c884]: Commencement: S. 19 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-e0259f1ada0caeaa9005ee6ef4ebe742]: Commencement: S. 20 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-32ddcfbef7c79d2143bf6a89945d0812]: Commencement: S. 21 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-13b6e3d6b904964b824b3e78ebc45ec4]: Commencement: S. 22 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-fc40d1057b9de607f522fc4c9dddf848]: Commencement: S. 23 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-5aa1656e2b4572538d3b254d6e029e21]: Commencement: S. 24 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-e9c20dc3d50b5793dc3f6c55f2fa398b]: Commencement: S. 25 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-8dd1155c75ee0b00c55e95883d7bfb60]: Commencement: S. 26 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-9c93e469c4fde7f940e8d1e52f74fca5]: Commencement: S. 27 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-82d984e3838e586a7cf504aa75e07d93]: Commencement: S. 28 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-5a9e34841b83fb5ccf3543bea56cc127]: Commencement: S. 29 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-e62750833e4f28b0b57e048b0edbb2f6]: Commencement: S. 30 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-ef88dd1fee0c2cb24266c917e9a45aea]: Commencement: S. 31 in operation at 1.12.2026, see [s. 32(1)](https://www.legislation.gov.uk/nia/2026/11/section/32/1)
+
+[^c-c3ef1f6d18f35532c938db557f9d8d0b]: Commencement: S. 32 in operation at 1.12.2026, see [s. 32(1)](https://www.legislation.gov.uk/nia/2026/11/section/32/1)
+
+[^c-0a4beea7515e6101453c6b92454ed790]: Commencement: S. 33 in operation at 1.12.2026, see [s. 32(1)](https://www.legislation.gov.uk/nia/2026/11/section/32/1)
+
+[^c-8f9752faf0f32fbf9235fd2821961f72]: Commencement: Sch. 1 para. 1 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-874b94ea8e204596485991094110a48d]: Commencement: Sch. 1 para. 2 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-fc18abd4bc6e436d38f8f3bc134e1792]: Commencement: Sch. 1 para. 3 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-b6bc562ca0e067b449a4ee8a485f07e4]: Commencement: Sch. 1 para. 4 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-c7fc622e85c2489c527c9d590920bd8f]: Commencement: Sch. 1 para. 5 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-484179a5ae6038e65edd22d754a5febb]: Commencement: Sch. 1 para. 6 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-11c2e827ee367f5a3e6813944926e918]: Commencement: Sch. 1 para. 7 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-2370c1fed65945ec037ca236f35b8cfd]: Commencement: Sch. 1 para. 8 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-e031895a487c5efad882223221f03bab]: Commencement: Sch. 1 para. 9 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-5e618b1638fb583ad31fd4d1fcb581db]: Commencement: Sch. 1 para. 10 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-d1cd188e8e1a4d741d7522b91b8856d3]: Commencement: Sch. 1 para. 11 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-6f427f615d667534798e1c434cc61a59]: Commencement: Sch. 1 para. 12 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)
+
+[^c-2407643a441606648bd655098fb027d4]: Commencement: Sch. 2 not in operation at Royal Assent, see [s. 32(2)](https://www.legislation.gov.uk/nia/2026/11/section/32/2)

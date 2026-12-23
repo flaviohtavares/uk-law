@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 59
 act: The Council Tax Benefit (General) Regulations 1992
 section: '59'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/59
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 59
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W+S*
 
-(1) Except in cases where regulation 18 (disregard of changes in tax, contributions, etc) applies and subject to paragraphs (2)[^c-09751025d43da5c9b8c49a7906f55031] to (9)[^c-b6a5b78b9eb3652c9e179fdb59e19ac5], a change of circumstances which affects entitlement to, or the amount of, council tax benefit (“change of circumstances”), shall take effect from the first day of the benefit week following the date on which the change actually occurs, and where that change is cessation of entitlement to any benefit under the Contribution and Benefits Act 1992, the date on which the change actually occurs shall be the day immediately following the last day of entitlement to that benefit.
+(1) Except in cases where regulation 18 (disregard of changes in tax, contributions, etc) applies and subject to paragraphs (2)[^c-09751025d43da5c9b8c49a7906f55031] to (9)[^c-b6a5b78b9eb3652c9e179fdb59e19ac5], a change of circumstances which affects entitlement to, or the amount of, council tax benefit (“change of circumstances”), shall take effect from the first day of the benefit week following the date on which the change actually occurs, and where that change is cessation of entitlement to any benefit under the benefit Acts[^c-30d43e453838a7aa7eafd34e360615c0], the date on which the change actually occurs shall be the day immediately following the last day of entitlement to that benefit.
 
 (2) Subject to paragraph (3), where the change of circumstances is a change in the amount of council tax payable, it shall take effect from the day on which it actually occurs.
 
@@ -45,6 +45,8 @@ summary: ''
 [^c-09751025d43da5c9b8c49a7906f55031]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/59/1) substituted (1.4.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1994 (S.I. 1994/578)](https://www.legislation.gov.uk/uksi/1994/578), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1994/578/regulation/1/1/a), [23(2)](https://www.legislation.gov.uk/uksi/1994/578/regulation/23/2)
 
 [^c-b6a5b78b9eb3652c9e179fdb59e19ac5]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/59/1) substituted (6.3.1995) by [The Housing Benefit and Council Tax Benefit (Amendment) Regulations 1995 (S.I. 1995/511)](https://www.legislation.gov.uk/uksi/1995/511), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1995/511/regulation/1/1), [3(a)](https://www.legislation.gov.uk/uksi/1995/511/regulation/3/a) (with [reg. 4](https://www.legislation.gov.uk/uksi/1995/511/regulation/4))
+
+[^c-30d43e453838a7aa7eafd34e360615c0]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/59/1) substituted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [37](https://www.legislation.gov.uk/uksi/1996/1510/regulation/37)
 
 [^c-8f79d96deb3260b2eaa4793887f77af9]: Textual amendment: Words in [reg. 59(7)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/59/7) substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [16](https://www.legislation.gov.uk/uksi/1993/688/regulation/16)
 

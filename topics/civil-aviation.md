@@ -21,7 +21,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-544 in force.
+545 in force.
 
 **2026**
 
@@ -33,12 +33,13 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1253-the-air-navigation-restriction-of-flying-helicopter-flight-no-12-regulations-202.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Portmoak, Perth and Kinross) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1229-the-air-navigation-restriction-of-flying-portmoak-perth-and-kinross-emergency-re.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1362-the-air-navigation-restriction-of-flying-prohibited-places-regulations-2026.md) *(as originally made)*
+- [The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1374-the-air-navigation-restriction-of-flying-spring-park-egr1u211-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Spring Park, Wiltshire) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1220-the-air-navigation-restriction-of-flying-spring-park-wiltshire-regulations-2026.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1282-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1233-the-air-navigation-restriction-of-flying-springholm-dumfries-and-galloway-emerge.md) *(as originally made)*
 - [The Air Navigation (Restriction of Flying) (Stonehenge) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1234-the-air-navigation-restriction-of-flying-stonehenge-no-2-regulations-2026.md) *(as originally made)*
 - [The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) (Revocation) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1354-the-air-traffic-management-and-unmanned-aircraft-specified-information-etc-revoc.md) *(as originally made)*
-- [The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1228-the-air-traffic-management-and-unmanned-aircraft-specified-information-etc-regul.md) *(as originally made)*
+- [The Air Traffic Management and Unmanned Aircraft (Specified Information etc.) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1228-the-air-traffic-management-and-unmanned-aircraft-specified-information-etc-regul.md) *(changes pending)*
 - [The Airport Noise-related Operating Restrictions (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/332-the-airport-noise-related-operating-restrictions-amendment-regulations-2026.md) *(as originally made)*
 - [The Airports Slot Allocation (Alleviation of Usage Requirements) Regulations 2026](../uk-parliament/regulations/2026/0500-0999/657-the-airports-slot-allocation-alleviation-of-usage-requirements-regulations-2026.md) *(as originally made)*
 - [The Aviation Safety (Amendment) (No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1331-the-aviation-safety-amendment-no-2-regulations-2026.md) *(as originally made)*
@@ -58,7 +59,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Aviation Security (Amendment) (No. 2) Regulations 2025](../uk-parliament/regulations/2025/1000-1499/1008-the-aviation-security-amendment-no-2-regulations-2025.md) *(as originally made)*
 - [The Aviation Security (Amendment) Regulations 2025](../uk-parliament/regulations/2025/0500-0999/529-the-aviation-security-amendment-regulations-2025.md) *(as originally made)*
 - [The Carriage by Air (Revision of Limits of Liability under the Montreal Convention) Order 2025](../uk-parliament/regulations/2025/0000-0499/123-the-carriage-by-air-revision-of-limits-of-liability-under-the-montreal-conventio.md) *(as originally made)*
-- [The Crediting of Third Country and Military Certification for Air Traffic Controllers Regulations 2025](../uk-parliament/regulations/2025/1000-1499/1203-the-crediting-of-third-country-and-military-certification-for-air-traffic-contro.md) *(as originally made)*
+- [The Crediting of Third Country and Military Certification for Air Traffic Controllers Regulations 2025](../uk-parliament/regulations/2025/1000-1499/1203-the-crediting-of-third-country-and-military-certification-for-air-traffic-contro.md) *(changes pending)*
 - [The Transport Act 2000 (Air Traffic Services) (Amendment) Order 2025](../uk-parliament/regulations/2025/0500-0999/629-the-transport-act-2000-air-traffic-services-amendment-order-2025.md) *(as originally made)*
 - [The Transport Act 2000 (Air Traffic Services) (Prescribed Terms) Regulations 2025](../uk-parliament/regulations/2025/0500-0999/918-the-transport-act-2000-air-traffic-services-prescribed-terms-regulations-2025.md) *(as originally made)*
 - [The Unmanned Aircraft (Amendment) Regulations 2025](../uk-parliament/regulations/2025/1000-1499/1106-the-unmanned-aircraft-amendment-regulations-2025.md) *(as originally made)*

@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 4
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-4
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/4
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 4
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -33,7 +33,7 @@ if he otherwise derives no remuneration or profit from the employment and is not
 
 **3.**[^c-34f3e2340235e60842fe9a77b4a72177] In the case of employment as an employed earner, any payment in respect of expenses wholly, exclusively and necessarily incurred in the performance of the duties of the employment.
 
-**4.**[^c-ccefea16d971cbe8702101bcd809f061] Where a claimant is on income support, the whole of his income.
+**4.**[^c-ccefea16d971cbe8702101bcd809f061] Where a claimant is on income support or an income-based jobseeker’s allowance[^c-41ff963620e833aa461679d3bf58c383], the whole of his income.
 
 **5.**[^c-6912f1800131359d047f4324de2a38b3] Any disability living allowance.
 
@@ -42,6 +42,7 @@ if he otherwise derives no remuneration or profit from the employment and is not
 - (a) any payment specified in paragraph 5 or 8;
 - (b) income support;
 - (c) mobility allowance in section 37A of the Social Security Act 1975[^f00087].
+- (d)[^c-2befeffaeeae55c9267c0df2171dafa4] an income-based jobseeker’s allowance.
 
 **7.**[^c-f556190b95d3e038c20e2e185bd51506] Any mobility supplement under article 26A of the Naval, Military and Air Forces etc (Disablement and Death) Service Pensions Order 1983[^f00088] (including such a supplement by virtue of any other scheme or order) or under article 25A of the Personal Injuries (Civilians) Scheme 1983[^f00089] or any payment intended to compensate for the non-payment of such a supplement.
 
@@ -213,7 +214,7 @@ to the extent specified in sub-paragraph (2).
 
 (7) For the purposes of sub-paragraphs (2) to (6), any reference to the Trusts shall be construed as including a reference to the Fund and the Eileen Trust[^c-95dec90b011068ab15bba205cd4d7c41].
 
-**36.**[^c-58f1cf0a2168c546a5e54ffc794a23d9] Any housing benefit.
+**36.**[^c-58f1cf0a2168c546a5e54ffc794a23d9] Any housing benefit , including any amount of housing benefit to which a person is entitled by virtue of regulation 7B of the Housing Benefit (General) Regulations 1987 (entitlement of a refugee to housing benefit).[^c-95eec64eb2bc32e53ae126584633c0b9]
 
 **37.**[^c-8330e2c9e3fa8768ddaf0e73670d8951] Any payment made by the Secretary of State to compensate for the loss (in whole or in part) of entitlement to housing benefit.
 
@@ -221,7 +222,7 @@ to the extent specified in sub-paragraph (2).
 
 **39.**[^c-7312a10dc971f3a360f0f403e2dff01b] Any resettlement benefit which is paid to the claimant by virtue of regulation 3 of the Social Security (Hospital In-Patients) Amendment (No. 2) Regulations 1987[^f00104].
 
-**40.**[^c-f53acf3b31d6f75f7c61a83cd994f883] Any payment to a juror or witness in respect of attendance at a court other than compensation for loss of earnings or for the loss of a benefit payable under the Contributions and Benefits Act 1992.
+**40.**[^c-f53acf3b31d6f75f7c61a83cd994f883] Any payment to a juror or witness in respect of attendance at a court other than compensation for loss of earnings or for the loss of a benefit payable under the benefit Acts[^c-69d728f07c8f69daa500dce0dcf52124].
 
 **41.**[^c-deacd558cf3c668c81b826da28ec34b0] Any payment in consequence of a reduction of a personal community charge pursuant to regulations under section 13A of the Local Government Finance Act 1988[^f00105] or section 9A of the Abolition of Domestic Rates Etc (Scotland) Act 1987[^f00106] (reduction of liability for personal community charges) or reduction of council tax either under section 13 or, as the case may be, section 80 of the 1992 Act.
 
@@ -261,7 +262,9 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 **50.** Any community charge benefit.
 
-**51.**[^c-e30b1bd1e406d444dfe7d86440bddf25] Where the claimant is in receipt of any benefit under Parts II, III or V of the Contributions and Benefits Act 1992 or pension under the Naval, Military and Air Forces Etc. (Disablement and Death) Service Pensions Order 1983[^c-f2ebf7fb2d62a4f093a1a4cc8cc2d0aa], any increase in the rate of that benefit arising under Part IV (increases for dependants) or section 106(a) (unemployability supplement) of that Act or the rate of that pension under that Order[^c-b2b0c08a1cbd1336b8893d5c8a566e70] where the dependant in respect of whom the increase is paid is not a member of the claimant’s family.
+**51.**[^c-e30b1bd1e406d444dfe7d86440bddf25] (1)[^c-fb9fb82fe0ebe1623c2eb9958fc51720] Where the claimant is in receipt of any benefit under Parts II, III or V of the Contributions and Benefits Act 1992 or pension under the Naval, Military and Air Forces Etc. (Disablement and Death) Service Pensions Order 1983[^c-f2ebf7fb2d62a4f093a1a4cc8cc2d0aa], any increase in the rate of that benefit arising under Part IV (increases for dependants) or section 106(a) (unemployability supplement) of that Act or the rate of that pension under that Order[^c-b2b0c08a1cbd1336b8893d5c8a566e70] where the dependant in respect of whom the increase is paid is not a member of the claimant’s family.
+
+(2)[^c-e83d57d439c03a7f2c914e88ccb83045] For the purposes of sub-paragraph (1), an addition to a contribution-based jobseeker’s allowance under regulation 9(4) of the Jobseeker’s Allowance (Transitional Provisions) Regulations 1995 shall be treated as an increase of a benefit under the Contributions and Benefits Act 1992 arising under Part IV of that Act.
 
 **52.**[^c-d626f9e353a2a96354bd40961b9afe9c] Any supplementary pension under article 29(1A) of the Naval, Military and Air Forces etc. (Disablement and Death) Service Pensions Order 1983 (pensions to widows).
 
@@ -282,6 +285,12 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 **57.**[^M_F_e0d82ddc-aef2-4e17-9fef-0d1a34fed4a9] Where the claimant is entitled to the credit under regulation 46(1)(aa) of the Family Credit (General) Regulations 1987 (which applies in respect of a person who works for not less than 30 hours a week), any amount of family credit up to the amount specified in Column (2) against paragraph 1A of Schedule 4 to those Regulations.
 
+**59.**[^c-3ca055d2d7626581a17d966e79ed1f9e] Where the claimant is entitled to the additional allowance under rule 54(4) of the (which applies in respect of a person who works for not less than 30 hours a week), any amount of earnings top-up to the amount specified in Column (2) against paragraph 3 of Schedule 2 to that Scheme.
+
+**60.**[^c-ba5cacccf23f797da3f00bc5d98cbc65] Any amount of council tax benefit to which a person is entitled by virtue of regulation 4D above (entitlement of a refugee to council tax benefit).
+
+**61.** Any amount of income support to which a person is entitled by virtue of regulation 21ZA of the Income Support (General) Regulations 1987 (treatment of refugees).
+
 ## Annotations
 
 [^c-dd9c2bb7065fc17363b619e16b7fcbbc]: Commencement: [Sch. 4 para. 1](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/1) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -294,11 +303,15 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-ccefea16d971cbe8702101bcd809f061]: Commencement: [Sch. 4 para. 4](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/4) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-41ff963620e833aa461679d3bf58c383]: Textual amendment: Words in [Sch. 4 para. 4](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/4) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [47(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/47/2)
+
 [^c-6912f1800131359d047f4324de2a38b3]: Commencement: [Sch. 4 para. 5](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/5) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-ef25c66c11c9354f58e58b89ebf441a4]: Commencement: [Sch. 4 para. 6](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/6) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^f00087]: Footnote: Section 37A was inserted in the 1975 Act by section 22(1) of the Social Security Pensions Act [1975 (c. 60)](https://www.legislation.gov.uk/ukpga/1975/60).
+
+[^c-2befeffaeeae55c9267c0df2171dafa4]: Textual amendment: [Sch. 4 para. 6(d)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/6/d) added (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [47(3)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/47/3)
 
 [^c-f556190b95d3e038c20e2e185bd51506]: Commencement: [Sch. 4 para. 7](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/7) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -418,6 +431,8 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-58f1cf0a2168c546a5e54ffc794a23d9]: Commencement: [Sch. 4 para. 36](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/36) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-95eec64eb2bc32e53ae126584633c0b9]: Textual amendment: Words in [Sch. 4 para. 36](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/36) added (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [4(a)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/4/a)
+
 [^c-8330e2c9e3fa8768ddaf0e73670d8951]: Commencement: [Sch. 4 para. 37](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/37) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-b9ed9a3f2a3bd6456effa908e38eb894]: Commencement: [Sch. 4 para. 38](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/38) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
@@ -429,6 +444,8 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 [^f00104]: Footnote: S.I. [1987/1683](https://www.legislation.gov.uk/uksi/1987/1683).
 
 [^c-f53acf3b31d6f75f7c61a83cd994f883]: Commencement: [Sch. 4 para. 40](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/40) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-69d728f07c8f69daa500dce0dcf52124]: Textual amendment: Words in [Sch. 4 para. 40](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/40) substituted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [47(4)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/47/4)
 
 [^c-deacd558cf3c668c81b826da28ec34b0]: Commencement: [Sch. 4 para. 41](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/41) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
@@ -472,9 +489,13 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 
 [^c-e30b1bd1e406d444dfe7d86440bddf25]: Textual amendment: [Sch. 4 para. 51](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/51) added (1.4.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1994 (S.I. 1994/578)](https://www.legislation.gov.uk/uksi/1994/578), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1994/578/regulation/1/1/a), [25(4)](https://www.legislation.gov.uk/uksi/1994/578/regulation/25/4)
 
+[^c-fb9fb82fe0ebe1623c2eb9958fc51720]: Textual amendment: [Sch. 4 para. 51](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/51) renumbered as Sch. 4 para. 51(1) (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [47(5)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/47/5)
+
 [^c-f2ebf7fb2d62a4f093a1a4cc8cc2d0aa]: Textual amendment: Words in [Sch. 4 para. 51](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/51) inserted (2.10.1995) by [The Income-related Benefits Schemes and Social Security (Claims and Payments) (Miscellaneous Amendments) Regulations 1995 (S.I. 1995/2303)](https://www.legislation.gov.uk/uksi/1995/2303), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/2303/regulation/1/1/a), [2(10)(b)(i)](https://www.legislation.gov.uk/uksi/1995/2303/regulation/2/10/b/i/made)
 
 [^c-b2b0c08a1cbd1336b8893d5c8a566e70]: Textual amendment: Words in [Sch. 4 para. 51](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/51) inserted (2.10.1995) by [The Income-related Benefits Schemes and Social Security (Claims and Payments) (Miscellaneous Amendments) Regulations 1995 (S.I. 1995/2303)](https://www.legislation.gov.uk/uksi/1995/2303), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/2303/regulation/1/1/a), [2(10)(b)(ii)](https://www.legislation.gov.uk/uksi/1995/2303/regulation/2/10/b/ii/made)
+
+[^c-e83d57d439c03a7f2c914e88ccb83045]: Textual amendment: [Sch. 4 para. 51(2)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/51/2) added (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [47(5)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/47/5)
 
 [^c-d626f9e353a2a96354bd40961b9afe9c]: Textual amendment: [Sch. 4 paras. 52-54](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/52) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [28(b)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/28/b)
 
@@ -483,3 +504,7 @@ and any analogous payment made by the Secretary of State for Defence to any pers
 [^c-03808b0ddac5cf4fec5d901f93df5ac3]: Textual amendment: [Sch. 4 paras. 56](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/56), [57](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/57) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [4(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/4/2/made)
 
 [^M_F_e0d82ddc-aef2-4e17-9fef-0d1a34fed4a9]: Textual amendment: [Sch. 4 paras. 56](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/56), [57](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/57) substituted (1.4.1996) by [The Income-related Benefits Schemes (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/462)](https://www.legislation.gov.uk/uksi/1996/462), [regs. 1(4)](https://www.legislation.gov.uk/uksi/1996/462/regulation/1/4/made), [4(2)](https://www.legislation.gov.uk/uksi/1996/462/regulation/4/2made)
+
+[^c-3ca055d2d7626581a17d966e79ed1f9e]: Textual amendment: [Sch. 4 para. 59](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/59) added (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [Sch. paras. 6(1)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/6/1/made)[(2)(a)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/6/2/a/made) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
+
+[^c-ba5cacccf23f797da3f00bc5d98cbc65]: Textual amendment: [Sch. 4 paras. 60](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/60), [61](https://www.legislation.gov.uk/uksi/1992/1814/schedule/4/paragraph/61) added (15.10.1996) by [The Council Tax Benefit and Housing Benefit (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/2432)](https://www.legislation.gov.uk/uksi/1996/2432), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/1/1), [4(b)](https://www.legislation.gov.uk/uksi/1996/2432/regulation/4/b)

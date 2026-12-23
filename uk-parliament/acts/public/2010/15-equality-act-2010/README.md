@@ -5,14 +5,14 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '2010-04-08'
-text_date: '2026-10-30'
+text_date: '2026-12-14'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2010/15
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2010/15/pdfs/ukpgaen_20100015_en.pdf
 - http://www.legislation.gov.uk/ukpga/2010/15/pdfs/ukpga_20100015_en.pdf
 - http://www.legislation.gov.uk/ukpga/2010/15/data.pdf
-pending_changes: 10
+pending_changes: 12
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # Equality Act 2010
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2010/15
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2010/15
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

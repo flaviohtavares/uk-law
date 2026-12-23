@@ -2,8 +2,8 @@
 title: The Medicines for Human Use (Clinical Trials) Regulations 2004, section 2
 act: The Medicines for Human Use (Clinical Trials) Regulations 2004
 section: '2'
-status: revised-with-pending-changes
-text_date: '2026-04-28'
+status: revised
+text_date: '2026-12-10'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2004/1031/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Medicines for Human Use (Clinical Trials) Regulations 2004, section 2
 
-> **Warning: changes not yet applied to this text (4).** Text as at 2026-04-28. See https://www.legislation.gov.uk/changes/affected/uksi/2004/1031
+> Text as at 2026-12-10.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
@@ -197,6 +197,7 @@ summary: ''
       - (aa) a member of the Institute of Biology, the Pharmaceutical Society, the Royal Society of Chemistry, or such other body as may appear to the licensing authority to be an appropriate body for the purpose of this paragraph, or
       - (bb) the holder of a diploma, certificate or other evidence of formal qualifications awarded on completion of a university or other higher education course of study in pharmacy, chemistry, medicine, biology or a related life science, which the licensing authority have stated in a notice in writing to that person to be qualifications sufficient for the purpose of performing the functions of a qualified person;
 - “[^c-a40b9ef8d2d4ee03909d5945bd20e463]**radiopharmaceutical**” has the same meaning as in regulation 8(1) of the 2012 Regulations;
+- “[^c-58462a24f2066130530c90f3ec493d0b]**registered pharmacy technician**” means a person registered in Part 2 of the register of pharmacists and pharmacy technicians maintained under article 19(1) and (2) of the Pharmacy Order 2010;
 - “**relevant ethics committee**”, in relation to a clinical trial, means—
   - (a) in a case where an ethics committee has given a favourable opinion in relation to that trial and regulation 6(3)[^c-05a5e9f08c2a1a6c902167011c553d6d] applies, the ethics committee which is the relevant ethics committee for that trial by virtue of regulation 6(3)(b)[^c-3831054ef0a5bd5b11638a3343dac2fc];
   - (b) in a case where an ethics committee has given an unfavourable opinion in relation to that trial but a favourable opinion has been given by another ethics committee[^c-1244e4d65a61740a964b48b7711f8a5e] in accordance with [^c-f2d76a6a0804ff3c4abb05245b3f1163]... Schedule 4, the ethics committee which has given the favourable opinion[^c-84cc1bd5f28364a93c3838ab2662f7be], or
@@ -338,7 +339,7 @@ summary: ''
 
 [^c-5891d20228061f6b20ce1b5ab3a0a95b]: Textual amendment: Words in Regulations substituted (6.11.2023) by [The Health and Care Act 2022 (Further Consequential Amendments) (No. 2) Regulations 2023 (S.I. 2023/1071)](https://www.legislation.gov.uk/uksi/2023/1071), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2023/1071/regulation/1/1), [Sch. para. 1](https://www.legislation.gov.uk/uksi/2023/1071/schedule/paragraph/1)
 
-[^c-ac2c0465971069e9a34db1d7ee57422a]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2004/1031/regulation/2/1/ba) inserted (1.10.2012) by [The NHS Commissioning Board Authority (Abolition and Transfer of Staff, Property and Liabilities) and the Health and Social Care Act 2012 (Consequential Amendments) Order 2012 (S.I. 2012/1641)](https://www.legislation.gov.uk/uksi/2012/1641), [art. 1(2)(b)](https://www.legislation.gov.uk/uksi/2012/1641/article/1/2/b), [Sch. 3 para. 8(2)(b)](https://www.legislation.gov.uk/uksi/2012/1641/schedule/3/paragraph/8/2/b)
+[^c-ac2c0465971069e9a34db1d7ee57422a]: Textual amendment: Words in reg. 2(1) inserted (1.10.2012) by [The NHS Commissioning Board Authority (Abolition and Transfer of Staff, Property and Liabilities) and the Health and Social Care Act 2012 (Consequential Amendments) Order 2012 (S.I. 2012/1641)](https://www.legislation.gov.uk/uksi/2012/1641), [art. 1(2)(b)](https://www.legislation.gov.uk/uksi/2012/1641/article/1/2/b), [Sch. 3 para. 8(2)(b)](https://www.legislation.gov.uk/uksi/2012/1641/schedule/3/paragraph/8/2/b)
 
 [^c-405ae5cc7eeb2cf038376604652fb4bc]: Textual amendment: Words in reg. 2(1) inserted (28.10.2011) by [The Public Services Reform (Scotland) Act 2010 (Consequential Modifications of Enactments) Order 2011 (S.I. 2011/2581)](https://www.legislation.gov.uk/uksi/2011/2581), [art. 1(2)(b)](https://www.legislation.gov.uk/uksi/2011/2581/article/1/2/b), [Sch. 2 para. 40](https://www.legislation.gov.uk/uksi/2011/2581/schedule/2/paragraph/40)
 
@@ -398,6 +399,8 @@ summary: ''
 
 [^c-a40b9ef8d2d4ee03909d5945bd20e463]: Textual amendment: Words in reg. 2(1) inserted (28.4.2026) by [The Medicines for Human Use (Clinical Trials) (Amendment) Regulations 2025 (S.I. 2025/538)](https://www.legislation.gov.uk/uksi/2025/538), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/538/regulation/1/2), [3(2)(z3)](https://www.legislation.gov.uk/uksi/2025/538/regulation/3/2/z3)
 
+[^c-58462a24f2066130530c90f3ec493d0b]: Textual amendment: Words in reg. 2(1) inserted (10.12.2026) by [The Human Medicines (Authorisation by Pharmacists and Supervision by Pharmacy Technicians) Order 2025 (S.I. 2025/1249)](https://www.legislation.gov.uk/uksi/2025/1249), [arts. 1(3)](https://www.legislation.gov.uk/uksi/2025/1249/article/1/3), [11](https://www.legislation.gov.uk/uksi/2025/1249/article/11); [S.I. 2026/110](https://www.legislation.gov.uk/uksi/2026/110), [art. 2](https://www.legislation.gov.uk/uksi/2026/110/article/2)
+
 [^c-05a5e9f08c2a1a6c902167011c553d6d]: Textual amendment: Words in reg. 2(1) substituted (28.4.2026) by [The Medicines for Human Use (Clinical Trials) (Amendment) Regulations 2025 (S.I. 2025/538)](https://www.legislation.gov.uk/uksi/2025/538), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/538/regulation/1/2), [3(2)(z4)(i)(aa)](https://www.legislation.gov.uk/uksi/2025/538/regulation/3/2/z4/i/aa)
 
 [^c-3831054ef0a5bd5b11638a3343dac2fc]: Textual amendment: Words in reg. 2(1) substituted (28.4.2026) by [The Medicines for Human Use (Clinical Trials) (Amendment) Regulations 2025 (S.I. 2025/538)](https://www.legislation.gov.uk/uksi/2025/538), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2025/538/regulation/1/2), [3(2)(z4)(i)(bb)](https://www.legislation.gov.uk/uksi/2025/538/regulation/3/2/z4/i/bb)
@@ -420,4 +423,4 @@ summary: ''
 
 [^c-a0bbd69fb2f24b3ce0bcd791a7691550]: Textual amendment: Words in reg. 2(1) inserted (31.12.2020) by [The Medicines for Human Use (Clinical Trials) (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/744)](https://www.legislation.gov.uk/uksi/2019/744), [regs. 1](https://www.legislation.gov.uk/uksi/2019/744/regulation/1), [3(11)](https://www.legislation.gov.uk/uksi/2019/744/regulation/3/11) (as substituted by [The Human Medicines (Amendment etc.) (EU Exit) Regulations 2020 (S.I. 2020/1488)](https://www.legislation.gov.uk/uksi/2020/1488), [reg. 1](https://www.legislation.gov.uk/uksi/2020/1488/regulation/1), [Sch. 1 para. 1(f)](https://www.legislation.gov.uk/uksi/2020/1488/schedule/1/paragraph/1/f)); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
 
-[^c-e7292db5ce1f9afa381ef8898d228b7a]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2004/1031/regulation/2/1) inserted (31.12.2020) by [The Medicines for Human Use (Clinical Trials) (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/744)](https://www.legislation.gov.uk/uksi/2019/744), [regs. 1](https://www.legislation.gov.uk/uksi/2019/744/regulation/1), [3(12)](https://www.legislation.gov.uk/uksi/2019/744/regulation/3/12); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)
+[^c-e7292db5ce1f9afa381ef8898d228b7a]: Textual amendment: Words in reg. 2(1) inserted (31.12.2020) by [The Medicines for Human Use (Clinical Trials) (Amendment) (EU Exit) Regulations 2019 (S.I. 2019/744)](https://www.legislation.gov.uk/uksi/2019/744), [regs. 1](https://www.legislation.gov.uk/uksi/2019/744/regulation/1), [3(12)](https://www.legislation.gov.uk/uksi/2019/744/regulation/3/12); [2020 c. 1](https://www.legislation.gov.uk/ukpga/2020/1), [Sch. 5 para. 1(1)](https://www.legislation.gov.uk/ukpga/2020/1/schedule/5/paragraph/1/1)

@@ -3,16 +3,16 @@ title: The Independent Educational Provision in England (Inspection Fees and Sav
 id: uksi/2019/995
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2019-06-05'
-text_date: null
-extent: null
+text_date: '2019-07-01'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2019/995
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2019/995/pdfs/uksiem_20190995_en.pdf
 - http://www.legislation.gov.uk/uksi/2019/995/pdfs/uksi_20190995_en.pdf
-- http://www.legislation.gov.uk/uksi/2019/995/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2019/995/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Independent Educational Provision in England (Inspection Fees and Savings Provisions) Regulations 2019
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2019-07-01. See https://www.legislation.gov.uk/changes/affected/uksi/2019/995
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2019 No. 995
 
@@ -42,7 +46,7 @@ Coming into force
 
 The Secretary of State, in exercise of the powers conferred by sections 111(1), (2), (3)(a) and (c) and (4)(b), and 166(6) of the Education and Skills Act 2008[^f00001], makes the following Regulations.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-afa6014e420963decaf05f1835e5b99f]
 
 (1) These Regulations may be cited as the Independent Educational Provision in England (Inspection Fees and Savings Provisions) Regulations 2019 and come into force on 1st July 2019.
 
@@ -57,7 +61,7 @@ The Secretary of State, in exercise of the powers conferred by sections 111(1), 
 - “relevant date” means 1st July 2019;
 - “relevant institution” means an institution to which section 111 of the 2008 Act (fees for inspections by the Chief Inspector under Chapter 1 of Part 4)[^f00006] applies.
 
-## 2. Fees for inspections by the Chief Inspector
+## 2. Fees for inspections by the Chief Inspector[^c-5241eb30ba2021e207511a3b2c3368e2]
 
 (1) The proprietor[^f00007] of a relevant institution must pay to the Chief Inspector the overall inspection fee in respect of an inspection to which paragraph (2) applies.
 
@@ -67,7 +71,7 @@ The Secretary of State, in exercise of the powers conferred by sections 111(1), 
 - (b) an inspection prompted by a request by the Tribunal[^f00008] in relation to an appeal to the Tribunal in relation to that relevant institution; or
 - (c) a progress monitoring inspection.
 
-## 3. Composition of the overall inspection fee and time for payment
+## 3. Composition of the overall inspection fee and time for payment[^c-9351b4b552e9b923170f46e526239769]
 
 (1) The overall inspection fee in respect of an inspection to which regulation 2 applies comprises three individual fees and is to be paid, in accordance with this regulation, within the three-year period beginning with the day on which the inspection is completed.
 
@@ -90,19 +94,19 @@ Table 1
 | 150 or more but no more than 399 | £2,500 |
 | 400 or more | £2,750 |
 
-## 4. Fee not to be refunded if inspection does not take place
+## 4. Fee not to be refunded if inspection does not take place[^c-44b9dbed1bd6cef14e91d9c0302b4d3d]
 
 (1) If an inspection in respect of which regulation 2 applies does not take place because the relevant institution is no longer registered[^f00009], any fee paid in respect of that inspection in accordance with regulation 3 is not to be refunded.
 
 (2) If a notice under regulation 3(3)(a) has been given, the fee must be paid, regardless of whether the inspection takes place.
 
-## 5. Fee for a pre-registration inspection
+## 5. Fee for a pre-registration inspection[^c-88806014157b1b4798a318b402f426d3]
 
 (1) The proprietor of a relevant institution who applies, under section 98(1) of the 2008 Act (applications for registration), to the Secretary of State for the institution to be entered on the register must pay to the Chief Inspector a fee of £2,500 for each inspection undertaken under section 99(1) of the 2008 Act (determination of applications for registration).
 
 (2) A fee in respect of an inspection to which paragraph (1) applies must be paid no later than 28 days after the Chief Inspector gives the proprietor a notice requesting payment of the fee.
 
-## 6. Fees for progress monitoring inspections and time at which they must be paid
+## 6. Fees for progress monitoring inspections and time at which they must be paid[^c-1d99bf8ac0a5e17a2c7b84ef36d8849c]
 
 (1) The proprietor of a relevant institution must pay to the Chief Inspector a fee in respect of an inspection to which paragraph (2) or (3) applies.
 
@@ -112,7 +116,7 @@ Table 1
 
 (4) A fee in respect of an inspection to which paragraph (2) or (3) applies must be paid by the proprietor no later than 28 days after the Chief Inspector gives the proprietor a notice requesting payment of the fee.
 
-## 7. Amount of fees in respect of an inspection under regulation 6
+## 7. Amount of fees in respect of an inspection under regulation 6[^c-417b578e52d23b5f75d7948cc4940ddf]
 
 (1) The fee payable in respect of an inspection under regulation 6 is determined in accordance with Table 2.
 
@@ -125,7 +129,7 @@ Table 2
 | 150 or fewer | £300 plus an additional £9 per pupil | £400 plus an additional £15 per pupil |
 | 151 or more | £2,000 | £3,000 |
 
-## 8. Notifications
+## 8. Notifications[^c-c199d27e32beeb55ac347f4c8fb043fe]
 
 (1) A notice given under regulation 3(3)(a), regulation 5(2) or regulation 6(4) must be sent to the proprietor either—
 
@@ -137,7 +141,7 @@ Table 2
 - (a) the proprietor had indicated to the Chief Inspector willingness to receive notification by electronic means and provided an address suitable for that purpose; and
 - (b) the notification was sent to that address.
 
-## 9. Revocation and savings
+## 9. Revocation and savings[^c-54731aedb3f6d5aa3f6f3ad1c2dba2fe]
 
 (1) Subject to paragraphs (2) and (3), the Independent Educational Provision in England (Inspection Fees) and Independent School Standards (Amendment) Regulations 2018[^f00010] (“the 2018 Regulations”) are revoked, except for regulation 9 of those Regulations (amendment of the Education (Independent School Standards) Regulations 2014).
 
@@ -180,6 +184,8 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00001]: Footnote: [2008 c. 25](https://www.legislation.gov.uk/ukpga/2008/25) (“the 2008 Act”); section 111 was amended by section 23 of the Children, Schools and Families Act [2010 (c. 26)](https://www.legislation.gov.uk/ukpga/2010/26). See section 168(1) for the definition of “prescribed” and “regulations”.
 
+[^c-afa6014e420963decaf05f1835e5b99f]: Commencement: Reg. 1 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
 [^f00002]: Footnote: [S.I. 2014/3283](https://www.legislation.gov.uk/uksi/2014/3283); amended by [S.I 2018/205](https://www.legislation.gov.uk/uksi/2018/205) and [2018/901](https://www.legislation.gov.uk/uksi/2018/901).
 
 [^f00003]: Footnote: [2006 c. 21](https://www.legislation.gov.uk/ukpga/2006/21). See section 138 of the 2008 Act for the definition of “early years provision”. For the purposes of section 39 of the Childcare Act 2006 learning and development requirements are specified in [S.I. 2007/1772](https://www.legislation.gov.uk/uksi/2007/1772) (which was amended by [S.I 2012/937](https://www.legislation.gov.uk/uksi/2012/937), [2014/913](https://www.legislation.gov.uk/uksi/2014/913) and [2017/361](https://www.legislation.gov.uk/uksi/2017/361)); welfare requirements are specified in [S.I. 2012/938](https://www.legislation.gov.uk/uksi/2012/938) (which was amended by [S.I. 2014/912](https://www.legislation.gov.uk/uksi/2014/912), [2015/1562](https://www.legislation.gov.uk/uksi/2015/1562) and [2017/361](https://www.legislation.gov.uk/uksi/2017/361)).
@@ -190,10 +196,26 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00006]: Footnote: See section 111(6) of the 2008 Act for the application of that section. See section 92 for the definition of “an independent educational institution”.
 
+[^c-5241eb30ba2021e207511a3b2c3368e2]: Commencement: Reg. 2 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
 [^f00007]: Footnote: See section 138(1) of the 2008 Act for the definition of “proprietor”.
 
 [^f00008]: Footnote: See section 124(5) of the 2008 Act for the definition of “the Tribunal”.
 
+[^c-9351b4b552e9b923170f46e526239769]: Commencement: Reg. 3 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
+[^c-44b9dbed1bd6cef14e91d9c0302b4d3d]: Commencement: Reg. 4 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
 [^f00009]: Footnote: See section 138 of the 2008 Act for the definitions of “registered” and “the register”.
+
+[^c-88806014157b1b4798a318b402f426d3]: Commencement: Reg. 5 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
+[^c-1d99bf8ac0a5e17a2c7b84ef36d8849c]: Commencement: Reg. 6 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
+[^c-417b578e52d23b5f75d7948cc4940ddf]: Commencement: Reg. 7 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
+[^c-c199d27e32beeb55ac347f4c8fb043fe]: Commencement: Reg. 8 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
+
+[^c-54731aedb3f6d5aa3f6f3ad1c2dba2fe]: Commencement: Reg. 9 in force at 1.7.2019, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2019/995/regulation/1/1)
 
 [^f00010]: Footnote: [S.I. 2018/205](https://www.legislation.gov.uk/uksi/2018/205).

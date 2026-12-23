@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 7
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-7
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 7 — ACCESS TO WORKS
+## SCHEDULE 7 — ACCESS TO WORKS[^c-dcb0456a52d1af9589612b91e82df0b2]
+
+*Extent: E+W*
 
 Article 14
 
@@ -75,3 +79,7 @@ Article 14
 | South Cambridgeshire District Council | Vehicular access to the east off Bannold Drove as shown indicatively with a yellow label referenced COA16 on sheet 10 of the access and traffic regulation order plans (Document number 4.7.10 as described in column (2) of Schedule 18) | Construction, operation and maintenance of Work No. 33 |
 | South Cambridgeshire District Council | Vehicular access to the east off Bannold Drove as shown indicatively with a yellow label referenced COA17 on sheet 10 of the access and traffic regulation order plans (Document number 4.7.10 as described in column (2) of Schedule 18) | Construction, operation and maintenance of Work No. 33 |
 | South Cambridgeshire District Council | Vehicular access to the west off Bannold Drove and leading to the Waterbeach Water Recycling Centre as shown indicatively with a yellow label referenced COA18 on sheet 10 of the access and traffic regulation order plans (Document number 4.7.10 as described in column (2) of Schedule 18) | Construction, operation and maintenance of Work No. 33 |
+
+## Annotations
+
+[^c-dcb0456a52d1af9589612b91e82df0b2]: Commencement: Sch. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

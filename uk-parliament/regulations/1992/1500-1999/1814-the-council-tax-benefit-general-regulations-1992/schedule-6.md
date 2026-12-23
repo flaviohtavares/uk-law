@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, SCHEDULE 6
 act: The Council Tax Benefit (General) Regulations 1992
 section: schedule-6
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/schedule/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, SCHEDULE 6
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -47,7 +47,7 @@ that notice shall, subject to paragraph 6, contain a statement only as to all th
 
 ### PART II — AWARDS WHERE INCOME SUPPORT IS PAYABLE
 
-**9.**[^c-ad8b962fee06f2a6d4808a9f3d0dce7c] Where a person on income support is awarded council tax benefit, the notice of determination shall include a statement as to—
+**9.**[^c-ad8b962fee06f2a6d4808a9f3d0dce7c] Where a person on income support or an income-based jobseeker’s allowance[^c-9575166b6530591d03151f6c9082d6f4] is awarded council tax benefit, the notice of determination shall include a statement as to—
 
 - (a) the normal weekly amount of council tax which may be rounded to the nearest penny;
 - (b) the normal weekly amount of the council tax benefit, which amount may be rounded to the nearest penny;
@@ -60,7 +60,7 @@ and in any case where the amount to which sub-paragraph (a) or (b) refers disreg
 
 ### PART III — AWARDS WHERE NO INCOME SUPPORT IS PAYABLE
 
-**10.**[^c-275c1a173d0ee0622c89873944e7cc65] Where a person is not on income support but is awarded council tax benefit, the notice of determination shall include a statement as to—
+**10.**[^c-275c1a173d0ee0622c89873944e7cc65] Where a person is not on income support or an income-based jobseeker’s allowance[^c-4486c4371baef9f1fd825bbb6530aa7a] but is awarded council tax benefit, the notice of determination shall include a statement as to—
 
 - (a) the matters set out in paragraph 9;
 - (b) his applicable amount and how it is calculated;
@@ -80,7 +80,7 @@ and in any case where the amount to which sub-paragraph (a) or (b) refers disreg
 
 - (a) on grounds of income, the notice of determination shall include a statement as to—
   - (i) the matters set out in paragraph 9(a), and
-  - (ii) the matters set out in paragraph 10(b) to (d) where the person is not on income support;
+  - (ii) the matters set out in paragraph 10(b) to (d) where the person is not on income support or an income-based jobseeker’s allowance[^c-e7c68d56ac82e445845b185d997fefe8];
 - (b) on the grounds that the amount of the alternative maximum council tax benefit exceeds the appropriate maximum council tax benefit, the matters set out in paragraph 15;
 - (c) for any reason other than those mentioned in sub-paragraphs (a) or (b), the notice of determination shall include a statement as to the reason why no award has been made.
 
@@ -93,7 +93,7 @@ and in any case where the amount to which sub-paragraph (a) or (b) refers disreg
 - (c) the gross income or incomes and the rate of benefit which apply under Schedule 2;
 - (d) the first day of entitlement to benefit;
 - (e) the date on which the benefit period will end if it is not terminated earlier;
-- (f) the gross income of any second adult used to determine the rate of the alternative maximum council tax benefit or if any such adult is on income support;
+- (f) the gross income of any second adult used to determine the rate of the alternative maximum council tax benefit or if any such adult is on income support or an income-based jobseeker’s allowance[^c-83bbbedeb498ef3e846773b192113915];
 - (g) the claimant’s duty to notify any change of circumstances which might affect his entitlement to, or the amount of the alternative maximum council tax benefit and, without prejudice to the extent of the duty owed under regulation 65 (duty to notify changes of circumstances) the kind of change of circumstances which are to be notified, either upon the notice or by reference to some other document available to the claimant free of charge on application,
 
 and in any case where the amount to which sub-paragraph (a) or (b) refers disregards fractions of a penny, the notice shall include a statement to that effect.
@@ -149,13 +149,21 @@ and in any case where the amount to which sub-paragraph (a) refers disregards fr
 
 [^c-ad8b962fee06f2a6d4808a9f3d0dce7c]: Commencement: [Sch. 6 para. 9](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/9) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-9575166b6530591d03151f6c9082d6f4]: Textual amendment: Words in [Sch. 6 para. 9](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/9) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [50(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/1)[(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/2)
+
 [^c-275c1a173d0ee0622c89873944e7cc65]: Commencement: [Sch. 6 para. 10](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/10) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-4486c4371baef9f1fd825bbb6530aa7a]: Textual amendment: Words in [Sch. 6 para. 10](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/10) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [50(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/1)[(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/2)
 
 [^c-a5c7880afe7d6e37533f599b098a51e0]: Commencement: [Sch. 6 para. 11](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/11) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
 [^c-e3466a1f48830d344afd3b6bdb3edff6]: Commencement: [Sch. 6 para. 12](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/12) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 
+[^c-e7c68d56ac82e445845b185d997fefe8]: Textual amendment: Words in [Sch. 6 para. 12(a)(ii)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/12/a/ii) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [50(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/1)[(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/2)
+
 [^c-062c5913d28226a5cd8fbb6863da8b11]: Commencement: [Sch. 6 para. 13](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/13) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
+
+[^c-83bbbedeb498ef3e846773b192113915]: Textual amendment: Words in [Sch. 6 para. 13(f)](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/13/f) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [50(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/1)[(2)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/50/2)
 
 [^c-97b714f27c291a6901cb359cab2c1a11]: Commencement: [Sch. 6 para. 14](https://www.legislation.gov.uk/uksi/1992/1814/schedule/6/paragraph/14) in force at 1.4.1993, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/1/b)
 

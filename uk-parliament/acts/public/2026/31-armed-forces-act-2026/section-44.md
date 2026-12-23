@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 44
 act: Armed Forces Act 2026
 section: '44'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/44
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 44
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 44. Assaults
+## 44. Assaults[^c-82f941350b588fac9628cf30f8628781]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) [Section 3](https://www.legislation.gov.uk/ukpga/2018/23/section/3) of the [Assaults on Emergency Workers (Offences) Act 2018](https://www.legislation.gov.uk/ukpga/2018/23/contents) (meaning of “**emergency worker**”) is amended as follows.
 
@@ -56,3 +62,7 @@ summary: ''
 - (b) after [subsection (3)](https://www.legislation.gov.uk/asp/2005/2/section/1) insert—
 
   > (4) In subsection (3)(aa), “**service police force**” has the same meaning as in the [Armed Forces Act 2006](https://www.legislation.gov.uk/ukpga/2006/52/contents) (see section 375(1) of that Act).
+
+## Annotations
+
+[^c-82f941350b588fac9628cf30f8628781]: Commencement: S. 44 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

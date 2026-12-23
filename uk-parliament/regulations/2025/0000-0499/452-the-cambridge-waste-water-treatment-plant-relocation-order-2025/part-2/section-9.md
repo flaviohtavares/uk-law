@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 9
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '9'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/9
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 9
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 9. Defence to proceedings in respect of statutory nuisance
+## 9. Defence to proceedings in respect of statutory nuisance[^c-eaf747794e9fa0905bd4907581e2ce75]
+
+*Extent: E+W*
 
 (1) Where proceedings are brought under section 82(1) (summary proceedings by person aggrieved by statutory nuisance) of the Environmental Protection Act 1990[^f00028] in relation to a nuisance falling within sub-paragraphs (d), (fa)[^f00029], (fb)[^f00030], (g) and (ga)[^f00031] of Section 79(1) (statutory nuisances and inspections therefor) of that Act no order is to be made, and no fine may be imposed, under section 82(2)[^f00032] of that Act if the defendant shows that the nuisance—
 
@@ -24,6 +28,8 @@ summary: ''
 - (d) relates to premises used by the undertaker for the purposes of or in connection with the maintenance, operation or use of the authorised development and that the nuisance is attributable to the maintenance, operation or use of the authorised development which is being maintained, operated or used in compliance with a requirement of this Order and that it cannot reasonably be avoided.
 
 ## Annotations
+
+[^c-eaf747794e9fa0905bd4907581e2ce75]: Commencement: Art. 9 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00028]: Footnote: [1990 c. 43](https://www.legislation.gov.uk/ukpga/1990/43). There are amendments to section 82(1) which are not relevant to this Order.
 

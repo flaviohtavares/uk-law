@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 1
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## SCHEDULE 1 — AUTHORISED DEVELOPMENT
+## SCHEDULE 1 — AUTHORISED DEVELOPMENT[^c-40ff3c29eff2643eadb9b3a420021746]
+
+*Extent: E+W*
 
 Article 3
 
@@ -469,5 +473,7 @@ In connection with Work Nos. 1 - 40 above and to the extent that they do not for
 (5) Works associated with decommissioning the existing Cambridge waste water treatment works including the existing outfall north of the A14 and assets in Cowley Road, and the existing Waterbeach Wastewater Treatment Works and diversions of existing utilities and services.
 
 ## Annotations
+
+[^c-40ff3c29eff2643eadb9b3a420021746]: Commencement: Sch. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00093]: Footnote: Section 35 was amended by section 26(2) of the Growth and Infrastructure Act [2013 (c. 27)](https://www.legislation.gov.uk/ukpga/2013/27).

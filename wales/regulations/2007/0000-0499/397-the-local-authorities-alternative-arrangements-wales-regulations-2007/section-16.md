@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 16
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: '16'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/section/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 16
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## 16. Joint exercise of functions
+## 16. Joint exercise of functions[^c-7c127c6737b3eacbe4236374aa659af2]
+
+*Extent: E+W*
 
 (1) A relevant body may make arrangements under section 101(5) of the 1972 Act in accordance with this regulation.
 
@@ -34,3 +38,7 @@ summary: ''
 (7) A relevant body preparing the document referred to in paragraph (6) above must have regard to any guidance issued by the National Assembly for Wales under section 38 of the 2000 Act.
 
 (8) Part VA of the 1972 Act (access to meetings and documents of certain authorities, committees and sub-committees) applies to a joint committee established in accordance with this regulation.
+
+## Annotations
+
+[^c-7c127c6737b3eacbe4236374aa659af2]: Commencement: Reg. 16 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)

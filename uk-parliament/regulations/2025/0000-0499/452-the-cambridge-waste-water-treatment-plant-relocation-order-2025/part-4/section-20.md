@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 20
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '20'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/20
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 20
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 20. Protective works to buildings and structures
+## 20. Protective works to buildings and structures[^c-592896ce48d8894ed5b62bbc78670083]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article, the undertaker may at its own expense carry out such protective works to any building or structure which may be affected by the authorised development which the undertaker considers necessary or expedient.
 
@@ -56,6 +60,8 @@ the undertaker must except in the case of emergency serve on the owners and occu
 (11) In this article “**protective works**” in relation to a building or structure means those works the purpose of which is to prevent damage which may be caused to the building or structure which may include monitoring, underpinning, strengthening and any other works the purpose of which is to prevent damage which may be caused by the carrying out, maintenance or use of the authorised development.
 
 ## Annotations
+
+[^c-592896ce48d8894ed5b62bbc78670083]: Commencement: Art. 20 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00041]: Footnote: Section 13 was amended by section 139 of, paragraph 28 of Schedule 13 and part 3 of Schedule 23 to, the Tribunals, Courts and Enforcement Act [2007 (c. 15)](https://www.legislation.gov.uk/ukpga/2007/15).
 

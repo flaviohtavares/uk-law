@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 2
 act: The Council Tax Benefit (General) Regulations 1992
 section: '2'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 2
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -30,7 +30,7 @@ summary: ''
 - “appropriate authority” means—
   - (a) in England and Wales, the billing authority to which Part I of the 1992 Act refers,
   - (b) in Scotland, the levying authority to which Part II of the 1992 Act refers;
-- “appropriate social security office” means an office of the Department of Social Security which is normally open to the public for the receipt of claims for income support and includes an office of the Department of Employment which is normally open to the public for the receipt of claims for unemployment benefit;
+- “appropriate social security office” means an office of the Department of Social Security which is normally open to the public for the receipt of claims for income support and includes an office of the Department of Employment which is normally open to the public for the receipt of claims for a jobseeker’s allowance[^c-24a11a6a39f53d1cdd9f04e32d2cf612];
 - “assessment period” means such period as is prescribed in regulations 14 to 16 over which income falls to be calculated;
 - “attendance allowance” means—
   - (a) an attendance allowance under Part III of the Contributions and Benefits Act 1992;
@@ -39,6 +39,7 @@ summary: ''
   - (d) an increase of an allowance which is payable in respect of constant attendance under paragraph 4 of Schedule 8 to that Act;
   - (e) a payment by virtue of article 14, 15, 16, 43 or 44 of the Personal Injuries (Civilians) Scheme 1983[^f00005] or any analogous payment;
   - (f) any payment based on need for attendance which is paid as part of a war disablement pension;
+- “the[^c-eca2a84325524b43fb2e5b9acb78c05e] benefit Acts” means the Contributions and Benefits Act 1992 and the Jobseekers Act 1995;
 - “benefit period” has the meaning prescribed in regulation 57;
 - “benefit week” means a period of 7 consecutive days commencing on a Monday and ending on a Sunday;
 - [^c-5feada4581960bd8e6d1ed0957df3b18]...
@@ -56,11 +57,15 @@ summary: ''
 - “disability working allowance” means a disability working allowance under section 123 of the Contributions and Benefits Act 1992;
 - “dwelling” has the same meaning as in section 3 or 72 of the 1992 Act;
 - “earnings” has the meaning prescribed in regulation 19 or, as the case may be, 21;
+- “earnings top-up” means the allowance paid by the Secretary of State under the Earnings Top-up Scheme;[^c-65464a5aa580c32b8491b3313e3d6371]
+- “the Earnings Top-up Scheme” means the Earnings Top-up Scheme 1996;
 - [^c-4bb2e60c23985d7b4a13a9847462b28b]...
 - “employed earner” is to be construed in accordance with section 2(1)(a) of the Contributions and Benefits Act 1992 and also includes a person who is in receipt of a payment which is payable under any enactment having effect in Northern Ireland and which corresponds to statutory sick pay or statutory maternity pay[^c-f0a36c92c1f980ee49e6909fe3c2ab3a];
 - “extended payment” means council tax benefit allowed pursuant to regulation 53A;[^c-194a8dc8c787c83fd20e8d3d9df059a8]
 - “family” has the meaning assigned to it by section 137(1) of the Contributions and Benefits Act 1992;
 - “housing benefit” means housing benefit under Part VII of the Contributions and Benefits Act 1992;
+- “immigration authorities” in regulation 4A(4) (persons from abroad) means an adjudicator, an immigration officer or an immigration appeal tribunal appointed for the purposes of the Immigration Act 1971 and in addition means the Secretary of State;[^c-363d17e3f7a52fad896d4c56d8db7bde]
+- “an income-based jobseeker’s allowance” has the same meaning in these Regulations as it has in the Jobseekers Act 1995 by virtue of section 1(4) of that Act;[^c-4b5a8776524ffe8d61f5be1dbddc9d76]
 - “invalid carriage or other vehicle” means a vehicle propelled by a petrol engine or by electric power supplied for use on the road and to be controlled by the occupant;
 - “lone parent” means a person who has no partner and who is responsible for and a member of the same household as a child or young person;
 - “lower rate” where it relates to rates of tax has the same meaning as in the Income and Corporation Taxes Act 1988 by virtue of section 832(1) of that Act;[^c-629b55544f7a3a4ac8c93f2e3a737830]
@@ -128,7 +133,14 @@ summary: ''
 
 (3) In these Regulations, where an amount is to be rounded to the nearest penny, a fraction of a penny shall be disregarded if it is less than half a penny and shall otherwise be treated as a whole penny.
 
+(3A)[^c-03356cfba6380594eddfc7ac93a75c6c] For the purpose of these Regulations, a person is on an income-based jobseeker’s allowance on any day in respect of which an income-based jobseeker’s allowance is payable to him and on any day—
+
+- (a) in respect of which he satisfies the conditions for entitlement to an income-based jobseeker’s allowance but where the allowance is not paid in accordance with section 19 of the Jobseekers Act 1995 (circumstances in which a jobseeker’s allowance is not payable); or
+- (b) which is a waiting day for the purposes of paragraph 4 of Schedule 1 to that Act and which falls immediately before a day in respect of which an income-based jobseeker’s allowance is payable to him or would be payable to him but for section 19 of that Act.
+
 (4) For the purposes of these Regulations, two persons shall be taken to be estranged only if their estrangement constitutes a breakdown of the relationship between them.
+
+(4A)[^c-f5bb54240303440575c1478193b6c0a4] For the purposes of these Regulations references to “benefit under the benefit Acts” or “benefit payable under the benefit Acts” shall be construed as including a reference to earnings top-up.
 
 (5) In these Regulations, unless the context otherwise requires, a reference—
 
@@ -143,7 +155,11 @@ summary: ''
 
 [^c-7807f74250829f7ea7f646cd1105e468]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulation 1995 (S.I. 1995/626)](https://www.legislation.gov.uk/uksi/1995/626), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/626/regulation/1/1/a), [11](https://www.legislation.gov.uk/uksi/1995/626/regulation/11) (with [regs. 19](https://www.legislation.gov.uk/uksi/1995/626/regulation/19), [20](https://www.legislation.gov.uk/uksi/1995/626/regulation/20))
 
+[^c-24a11a6a39f53d1cdd9f04e32d2cf612]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) substituted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [24(2)(a)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/24/2/a)
+
 [^f00005]: Footnote: S.I. [1983/686](https://www.legislation.gov.uk/uksi/1983/686); the relevant amending instruments are S.I. [1983/1164](https://www.legislation.gov.uk/uksi/1983/1164) and [1984/1675](https://www.legislation.gov.uk/uksi/1984/1675).
+
+[^c-eca2a84325524b43fb2e5b9acb78c05e]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [24(2)(b)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/24/2/b)
 
 [^c-5feada4581960bd8e6d1ed0957df3b18]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) omitted (1.4.1994) by virtue of [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1994 (S.I. 1994/578)](https://www.legislation.gov.uk/uksi/1994/578), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1994/578/regulation/1/1/a), [15(a)](https://www.legislation.gov.uk/uksi/1994/578/regulation/15/a)
 
@@ -155,11 +171,17 @@ summary: ''
 
 [^c-d10b5b83720a61cdd0d648a3ddc6aaaa]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (4.10.1993) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) Regulations 1993 (S.I. 1993/2118)](https://www.legislation.gov.uk/uksi/1993/2118), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/2118/regulation/1/1), [16(a)](https://www.legislation.gov.uk/uksi/1993/2118/regulation/16/a)
 
+[^c-65464a5aa580c32b8491b3313e3d6371]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) added (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [Sch. para. 1(1)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/1/1/made)[(2)(a)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/1/2/a) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
+
 [^c-4bb2e60c23985d7b4a13a9847462b28b]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2) omitted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by virtue of [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [2(1)(b)](https://www.legislation.gov.uk/uksi/1993/688/regulation/2/1/b)
 
 [^c-f0a36c92c1f980ee49e6909fe3c2ab3a]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) added (3.10.1994) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulations 1994 (S.I. 1994/2137)](https://www.legislation.gov.uk/uksi/1994/2137), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/1/1), [15(a)](https://www.legislation.gov.uk/uksi/1994/2137/regulation/15/a)
 
 [^c-194a8dc8c787c83fd20e8d3d9df059a8]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (1.4.1996) by [The Housing Benefit, Supply of Information and Council Tax Benefit (Amendment) Regulations 1996 (S.I. 1996/194)](https://www.legislation.gov.uk/uksi/1996/194), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/194/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1996/194/regulation/8)
+
+[^c-363d17e3f7a52fad896d4c56d8db7bde]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [2(2)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/2/2/made) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))
+
+[^c-4b5a8776524ffe8d61f5be1dbddc9d76]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/1) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [24(2)(c)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/24/2/c)
 
 [^c-629b55544f7a3a4ac8c93f2e3a737830]: Textual amendment: Words in [reg. 2](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2) inserted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [2(1)(c)](https://www.legislation.gov.uk/uksi/1993/688/regulation/2/1/c)
 
@@ -198,3 +220,7 @@ summary: ''
 [^f00012]: Footnote: S.I. [1987/1971](https://www.legislation.gov.uk/uksi/1987/1971); relevant amending instruments are S.I. [1988/1971](https://www.legislation.gov.uk/uksi/1988/1971), [1990/1017](https://www.legislation.gov.uk/uksi/1990/1017) and [1549](https://www.legislation.gov.uk/uksi/1990/1549), [1991/235](https://www.legislation.gov.uk/uksi/1991/235) and [387](https://www.legislation.gov.uk/uksi/1991/387).
 
 [^c-887ed04246fc859c12e2c5303927a912]: Textual amendment: Words in [reg. 2(2)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/2) added (1.4.1995) by [The Housing Benefit, Council Tax Benefit and Income Support (Amendments) Regulations 1995 (S.I. 1995/625)](https://www.legislation.gov.uk/uksi/1995/625), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/625/regulation/1/1/a), [3](https://www.legislation.gov.uk/uksi/1995/625/regulation/3)
+
+[^c-03356cfba6380594eddfc7ac93a75c6c]: Textual amendment: [Reg. 2(3A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/3A) inserted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [24(3)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/24/3)
+
+[^c-f5bb54240303440575c1478193b6c0a4]: Textual amendment: [Reg. 2(4A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/2/4A) added (7.10.1996) by [The Income-related Benefits Schemes and Social Fund (Miscellaneous Amendments) Regulations 1996 (S.I. 1996/1944)](https://www.legislation.gov.uk/uksi/1996/1944), [reg. 1(1)(a)](https://www.legislation.gov.uk/uksi/1996/1944/regulation/1/1/a), [Sch. para. 2(1)](https://www.legislation.gov.uk/uksi/1996/1944/schedule/paragraph/2/1/made) (with [reg. 13](https://www.legislation.gov.uk/uksi/1996/1944/regulation/13))

@@ -3,7 +3,7 @@ title: The Council Tax Benefit (General) Regulations 1992, section 26
 act: The Council Tax Benefit (General) Regulations 1992
 section: '26'
 status: revised-with-pending-changes
-text_date: '1996-09-02'
+text_date: '1996-10-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/1992/1814/section/26
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Council Tax Benefit (General) Regulations 1992, section 26
 
-> **Warning: changes not yet applied to this text (1762).** Text as at 1996-09-02. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
+> **Warning: changes not yet applied to this text (1642).** Text as at 1996-10-15. See https://www.legislation.gov.uk/changes/affected/uksi/1992/1814
 >
 > Extent: England, Wales, Scotland.
 
@@ -49,7 +49,7 @@ the amount of any income foregone shall be treated as possessed by him, but only
 - (a) to a third party in respect of a single claimant or in respect of a member of the family (but not a member of the third party’s family) shall be treated as possessed by that single claimant or by that member to the extent that it is used for the food, ordinary clothing or footwear, household fuel, or rent[^c-cc427cf61c35099162e1e49005121427] of that single claimant or, as the case may be, of any member of that family or is used for any council tax, or water charges for which that claimant or member is liable;
 - (b) to a single claimant or a member of the family in respect of a third party (but not in respect of another member of that family) shall be treated as possessed by that single claimant or, as the case may be, that member of the family to the extent that it is kept or used by him or used by or on behalf of any member of the family.
 
-(4) Where a claimant is in receipt of any benefit (other than council tax benefit) under the Contributions and Benefits Act 1992 and the rate of that benefit is altered with effect from a date on or after 1st April in any year but not more than 14 days thereafter, the appropriate authority shall treat the claimant as possessing such benefit at the altered rate from either 1st April or the first Monday in April in that year whichever date the appropriate authority shall select to apply in its area, to the date on which the altered rate is to take effect.
+(4) Where a claimant is in receipt of any benefit (other than council tax benefit) under the the benefit Acts[^c-8e9d8024d2c2d65e067b05a51f1ea130] and the rate of that benefit is altered with effect from a date on or after 1st April in any year but not more than 14 days thereafter, the appropriate authority shall treat the claimant as possessing such benefit at the altered rate from either 1st April or the first Monday in April in that year whichever date the appropriate authority shall select to apply in its area, to the date on which the altered rate is to take effect.
 
 (4A)[^c-bcbf1ec9031709447a40b77983aa4622] Where a claimant is in receipt of sickness benefit or invalidity pension up to and including 12th April 1995, the appropriate authority shall treat the claimant as possessing incapacity benefit from 1st April 1995 or the first Monday in April 1995, whichever date the appropriate authority shall select to apply in its area, to 12th April 1995 at the rate at which incapacity benefit is payable to him from 13th April 1995.
 
@@ -83,6 +83,8 @@ the appropriate authority shall treat the claimant as possessing such earnings (
 [^c-1c4bc526f9021daaaf9c93119073cfc2]: Textual amendment: Words in [reg. 26(3)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/26/3) substituted (22.4.1993) by [The Social Security Benefits (Miscellaneous Amendments) (No. 2) Regulations 1993 (S.I. 1993/963)](https://www.legislation.gov.uk/uksi/1993/963), [regs. 1](https://www.legislation.gov.uk/uksi/1993/963/regulation/1), [5(3)](https://www.legislation.gov.uk/uksi/1993/963/regulation/5/3/made)[(4)](https://www.legislation.gov.uk/uksi/1993/963/regulation/5/4/made)
 
 [^c-cc427cf61c35099162e1e49005121427]: Textual amendment: Word in [reg. 26(3)(a)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/26/3/a) substituted (1.4.1993 immediately after art. 20 of S.I. 1993/349 comes into force) by [The Council Tax Benefit (General) Amendment Regulations 1993 (S.I. 1993/688)](https://www.legislation.gov.uk/uksi/1993/688), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1993/688/regulation/1/1), [8(a)](https://www.legislation.gov.uk/uksi/1993/688/regulation/8/a)
+
+[^c-8e9d8024d2c2d65e067b05a51f1ea130]: Textual amendment: Words in [reg. 26(4)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/26/4) substituted (7.10.1996) by [The Housing Benefit, Council Tax Benefit and Supply of Information (Jobseeker’s Allowance) (Consequential Amendments) Regulations 1996 (S.I. 1996/1510)](https://www.legislation.gov.uk/uksi/1996/1510), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1996/1510/regulation/1/1), [31](https://www.legislation.gov.uk/uksi/1996/1510/regulation/31)
 
 [^c-bcbf1ec9031709447a40b77983aa4622]: Textual amendment: [Reg. 26(4A)](https://www.legislation.gov.uk/uksi/1992/1814/regulation/26/4A) inserted (1.4.1995) by [The Housing Benefit and Council Tax Benefit (Miscellaneous Amendments) (No. 2) Regulation 1995 (S.I. 1995/626)](https://www.legislation.gov.uk/uksi/1995/626), [regs. 1(1)(a)](https://www.legislation.gov.uk/uksi/1995/626/regulation/1/1/a), [13(2)](https://www.legislation.gov.uk/uksi/1995/626/regulation/13/2) (with [regs. 19](https://www.legislation.gov.uk/uksi/1995/626/regulation/19), [20](https://www.legislation.gov.uk/uksi/1995/626/regulation/20))
 

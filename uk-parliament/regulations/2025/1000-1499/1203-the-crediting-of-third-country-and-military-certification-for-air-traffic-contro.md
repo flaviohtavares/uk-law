@@ -3,16 +3,16 @@ title: The Crediting of Third Country and Military Certification for Air Traffic
 id: uksi/2025/1203
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2025-11-17'
-text_date: null
-extent: null
+text_date: '2025-12-10'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2025/1203
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/1203/pdfs/uksiem_20251203_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2025/1203/pdfs/uksi_20251203_en.pdf
-- http://www.legislation.gov.uk/uksi/2025/1203/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2025/1203/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Crediting of Third Country and Military Certification for Air Traffic Controllers Regulations 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2025-12-10. See https://www.legislation.gov.uk/changes/affected/uksi/2025/1203
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2025 No. 1203
 
@@ -42,15 +46,15 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by Articles 50(1)(c) and 68(3) of [Regulation (EU) 2018/1139](https://www.legislation.gov.uk/european/regulation/2018/1139)[^f00001].
 
-## 1. Citation and commencement
+## 1. Citation and commencement[^c-b7af3994451fc355b93fc6a11b818c2a]
 
 These Regulations may be cited as the Crediting of Third Country and Military Certification for Air Traffic Controllers Regulations 2025 and they come into force on 10th December 2025.
 
-## 2. Extent
+## 2. Extent[^c-4a0ade9503915d3d84527715210b7b78]
 
 These Regulations extend to England and Wales, Scotland and Northern Ireland.
 
-## 3. Interpretation
+## 3. Interpretation[^c-7ddcd53933846329a7bd9f88e1e6cce7]
 
 In these Regulations—
 
@@ -63,7 +67,7 @@ In these Regulations—
 - “**UK ATCO licence**” has the same meaning as “licence” in Article 4(14) of the ATCO Licensing Regulation;
 - “**UK ATCO training requirements**” means the requirements in Subpart D of Annex I to the ATCO Licensing Regulation (air traffic controller training).
 
-## 4. Crediting of ATCO training and experience from third country licence holders
+## 4. Crediting of ATCO training and experience from third country licence holders[^c-3765b7dad9e3208013be3063a85c2315]
 
 (1) Where an applicant for a UK ATCO licence holds a third country licence, the CAA may give credit for any knowledge, experience and skills acquired to obtain that licence which is equivalent to the knowledge, experience and skills required to comply with the UK ATCO training requirements.
 
@@ -79,7 +83,7 @@ In these Regulations—
 
 (5) This regulation does not apply if the applicant’s third country licence was issued by a country which is party to an international agreement with the UK concerning the recognition of certificates referred to in Article 68(1)(a) of [Regulation (EU) 2018/1139](https://www.legislation.gov.uk/european/regulation/2018/1139).
 
-## 5. Crediting of ATCO training and experience from UK military certificate of competence holders
+## 5. Crediting of ATCO training and experience from UK military certificate of competence holders[^c-d5e89480581b7105cfa4b221244140a1]
 
 (1) Where an applicant for a UK ATCO licence who holds a UK military certificate of competence, the CAA may give credit for any knowledge, experience and skills gained in the training for that certification which is equivalent to the knowledge, experience and skills required to comply with the UK ATCO training requirements.
 
@@ -95,7 +99,7 @@ In these Regulations—
 
 (5) “**UK military certificate of competence**” means an ATCO certificate of competence issued by the UK’s Ministry of Defence in accordance with Regulatory Article RA 3202[^f00004].
 
-## 6. Contents of a credit report
+## 6. Contents of a credit report[^c-67919f4c943ae997e6787f10ddfdd426]
 
 A credit report referred to in regulations 4(3) and 5(3) must, as a minimum—
 
@@ -106,7 +110,7 @@ A credit report referred to in regulations 4(3) and 5(3) must, as a minimum—
 - (e) include a copy of any document necessary to demonstrate the elements described in sub-paragraphs (a) to (c), and copies the relevant national requirements and procedures, where such documents are available, and
 - (f) include, where available, a copy of relevant national requirements and procedures.
 
-## 7. Review
+## 7. Review[^c-d4880f1a28ff1f5353f8f6324fc89460]
 
 (1) The Secretary of State must from time to time—
 
@@ -156,10 +160,24 @@ A full impact assessment has not been produced for these Regulations as no, or n
 
 [^f00001]: Footnote: [EUR 2018/1139](https://www.legislation.gov.uk/european/regulation/2018/1139), amended by [S.I. 2019/645](https://www.legislation.gov.uk/uksi/2019/645).
 
+[^c-b7af3994451fc355b93fc6a11b818c2a]: Commencement: Reg. 1 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
+[^c-4a0ade9503915d3d84527715210b7b78]: Commencement: Reg. 2 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
+[^c-7ddcd53933846329a7bd9f88e1e6cce7]: Commencement: Reg. 3 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
 [^f00002]: Footnote: [EUR 2015/340](https://www.legislation.gov.uk/european/regulation/2015/0340), amended by [S.I. 2019/645](https://www.legislation.gov.uk/uksi/2019/645).
 
 [^f00003]: Footnote: The Chicago Convention is the Convention on International Civil Aviation and its Annexes, signed in Chicago on 7th December 1944, as amended.
 
+[^c-3765b7dad9e3208013be3063a85c2315]: Commencement: Reg. 4 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
+[^c-d5e89480581b7105cfa4b221244140a1]: Commencement: Reg. 5 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
 [^f00004]: Footnote: The Ministry of Defence regulates military air traffic controllers and issues Certificates of Competence through Regulatory Article RA 3202, which is available in electronic format from the www.gov.uk website at https://www.gov.uk/government/publications/regulatory-article-ra-3202-air-traffic-management-atm-qualifications. For a hard copy contact the Central Correspondence Unit at MOD Main Building (Zone 5A), Whitehall, London, SW1A 2HB, United Kingdom, or the Military Aviation Authority Regulatory Publications Team at #5102 Level 1, Juniper Building, MoD Abbey Wood (North), Bristol, BS34 8QW, United Kingdom.
+
+[^c-67919f4c943ae997e6787f10ddfdd426]: Commencement: Reg. 6 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
+
+[^c-d4880f1a28ff1f5353f8f6324fc89460]: Commencement: Reg. 7 in force at 10.12.2025, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2025/1203/regulation/1/2)
 
 [^f00005]: Footnote: [2015 c. 26](https://www.legislation.gov.uk/ukpga/2015/26).

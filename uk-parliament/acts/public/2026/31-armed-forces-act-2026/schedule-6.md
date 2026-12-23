@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, Schedule 6
 act: Armed Forces Act 2026
 section: schedule-6
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/schedule/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,21 @@ summary: ''
 
 # Armed Forces Act 2026, Schedule 6
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
 ## Schedule 6 — Reserve Forces and Cadets Association
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 Section 39
 
 ### Part 1 — Constitution etc
 
-**1.** Before Schedule 5 to RFA 1996 insert—
+**1.**[^c-0ef5d641603012dfe65d1f772b0b7ba6] Before Schedule 5 to RFA 1996 insert—
 
 > **Schedule 4A — Reserve Forces and Cadets Association**
 >
@@ -302,11 +308,11 @@ Section 39
 
 ### Part 2 — Transfer of staff and property of abolished bodies
 
-#### 2. The “abolished bodies”
+#### 2. The “abolished bodies”[^c-1a441fd8ace0d8181a016c7cfb7306ba]
 
 In this Part of this Schedule, each of the bodies abolished under section 39(2) is an “abolished body”.
 
-#### 3. Transfer schemes
+#### 3. Transfer schemes[^c-8d8ffca3c49e484cccc5681a76e7a523]
 
 (1) The Secretary of State may make one or more transfer schemes.
 
@@ -341,7 +347,7 @@ In this Part of this Schedule, each of the bodies abolished under section 39(2) 
 
 ### Part 3 — Consequential amendments and repeals
 
-#### 4. RFA 1996
+#### 4. RFA 1996[^c-056eda84b50b2b83eff2cced10aaf61b]
 
 (1) RFA 1996 is amended as follows.
 
@@ -442,7 +448,7 @@ In this Part of this Schedule, each of the bodies abolished under section 39(2) 
   - (iii) in paragraph (e), for the words from “an association” to the end substitute “the RFCA with any local authority or other body”;
 - (c) omit subsection (2).
 
-#### 5. Military Lands Act 1892
+#### 5. Military Lands Act 1892[^c-8be94a51ce37c889347b2d40429ad18d]
 
 (1) The Military Lands Act 1892 is amended as follows.
 
@@ -458,74 +464,116 @@ In this Part of this Schedule, each of the bodies abolished under section 39(2) 
 - (a) for “a volunteer corps” substitute “the Reserve Forces and Cadets Association”;
 - (b) for “or volunteer corps” substitute “or the Reserve Forces and Cadets Association”.
 
-#### 6. Public Records Act 1958
+#### 6. Public Records Act 1958[^c-32ba95e95cb708b5ae68f3f1f2078740]
 
 In paragraph 3 of Schedule 1 to the Public Records Act 1958 (establishments and organisations whose records are public records), in Part 2 of the Table, at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 7. Parliamentary Commissioner Act 1967
+#### 7. Parliamentary Commissioner Act 1967[^c-1b3b9c516d8f7eb8273f47fbc1c84557]
 
 In [Schedule 2](https://www.legislation.gov.uk/ukpga/1967/13/schedule/2) to the [Parliamentary Commissioner Act 1967](https://www.legislation.gov.uk/ukpga/1967/13/contents) (departments etc subject to investigation), at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 8. Immigration Act 1971
+#### 8. Immigration Act 1971[^c-05c8032d2ee482aa62fe5f66aec7dad9]
 
 In [section 24B](https://www.legislation.gov.uk/ukpga/1971/77/section/24B) of the [Immigration Act 1971](https://www.legislation.gov.uk/ukpga/1971/77/contents) (illegal working), in [subsection (12)](https://www.legislation.gov.uk/ukpga/1971/77/section/24B)[(b)](https://www.legislation.gov.uk/ukpga/1971/77/section/24B), for “an association established for the purposes of Part 11 of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 9. House of Commons Disqualification Act 1975
+#### 9. House of Commons Disqualification Act 1975[^c-e9231296981af78fffa7737a763af1ea]
 
 In [Part 2](https://www.legislation.gov.uk/ukpga/1975/24/schedule/1/part/2) of [Schedule 1](https://www.legislation.gov.uk/ukpga/1975/24/schedule/1) to the [House of Commons Disqualification Act 1975](https://www.legislation.gov.uk/ukpga/1975/24/contents) (bodies of which all members are disqualified), at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 10. Northern Ireland Assembly Disqualification Act 1975
+#### 10. Northern Ireland Assembly Disqualification Act 1975[^c-f16fc1476970df8faf592b38e0b3d146]
 
 In [Part 2](https://www.legislation.gov.uk/ukpga/1975/25/schedule/1/part/2) of [Schedule 1](https://www.legislation.gov.uk/ukpga/1975/25/schedule/1) to the [Northern Ireland Assembly Disqualification Act 1975](https://www.legislation.gov.uk/ukpga/1975/25/contents) (bodies of which all members are disqualified), at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 11. Official Secrets Act 1989
+#### 11. Official Secrets Act 1989[^c-d6c4388a22f0560c59fd505f0f705c5b]
 
 In [section 12](https://www.legislation.gov.uk/ukpga/1989/6/section/12)[(1)](https://www.legislation.gov.uk/ukpga/1989/6/section/12) of the [Official Secrets Act 1989](https://www.legislation.gov.uk/ukpga/1989/6/contents) (meaning of “**Crown servant**”), in [paragraph (d)](https://www.legislation.gov.uk/ukpga/1989/6/section/12), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 12. Child Support Act 1991
+#### 12. Child Support Act 1991[^c-d5fe28ac9b2f7e4fabdc3d0bee5f28db]
 
 In [section 44](https://www.legislation.gov.uk/ukpga/1991/48/section/44) of the [Child Support Act 1991](https://www.legislation.gov.uk/ukpga/1991/48/contents) (jurisdiction), in [subsection (2A)](https://www.legislation.gov.uk/ukpga/1991/48/section/44)[(b)](https://www.legislation.gov.uk/ukpga/1991/48/section/44), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 13. Trade Union and Labour Relations (Consolidation) Act 1992
+#### 13. Trade Union and Labour Relations (Consolidation) Act 1992[^c-af25e5dca6dd998fa2d6ce3c20ad5745]
 
 In [section 274](https://www.legislation.gov.uk/ukpga/1992/52/section/274) of the [Trade Union and Labour Relations (Consolidation) Act 1992](https://www.legislation.gov.uk/ukpga/1992/52/contents) (application of Crown employment provisions of that Act to Armed Forces), in [subsection (2)](https://www.legislation.gov.uk/ukpga/1992/52/section/274), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996 (territorial, auxiliary and reserve forces associations)” substitute “the Reserve Forces and Cadets Association”.
 
-#### 14. Employment Tribunals Act 1996
+#### 14. Employment Tribunals Act 1996[^c-86701518564c7090a047ed0b63653a6e]
 
 In [section 38](https://www.legislation.gov.uk/ukpga/1996/17/section/38) of the [Employment Tribunals Act 1996](https://www.legislation.gov.uk/ukpga/1996/17/contents) (Crown employment), in [subsection (4)](https://www.legislation.gov.uk/ukpga/1996/17/section/38)[(b)](https://www.legislation.gov.uk/ukpga/1996/17/section/38), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 15. Employment Rights Act 1996
+#### 15. Employment Rights Act 1996[^c-5e7b5e40205a6e2169e6b6e08e0c1c50]
 
 In [section 192](https://www.legislation.gov.uk/ukpga/1996/18/section/192) of the [Employment Rights Act 1996](https://www.legislation.gov.uk/ukpga/1996/18/contents) (armed forces), in [subsection (1)](https://www.legislation.gov.uk/ukpga/1996/18/section/192)[(b)](https://www.legislation.gov.uk/ukpga/1996/18/section/192), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 16. National Minimum Wage Act 1998
+#### 16. National Minimum Wage Act 1998[^c-bfc3a9b6f963db9eccfad73b9d215d23]
 
 In [section 37](https://www.legislation.gov.uk/ukpga/1998/39/section/37) of the [National Minimum Wage Act 1998](https://www.legislation.gov.uk/ukpga/1998/39/contents) (armed forces), in [subsection (2)](https://www.legislation.gov.uk/ukpga/1998/39/section/37), for “an association established for the purposes of Part XI of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
 
-#### 17. Freedom of Information Act 2000
+#### 17. Freedom of Information Act 2000[^c-73457380c94a9a1985b9ec58943ce600]
 
 In [Part 6](https://www.legislation.gov.uk/ukpga/2000/36/schedule/1/part/6) of [Schedule 1](https://www.legislation.gov.uk/ukpga/2000/36/schedule/1) to the [Freedom of Information Act 2000](https://www.legislation.gov.uk/ukpga/2000/36/contents) (public authorities to which Act applies), at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 18. Education and Skills Act 2008
+#### 18. Education and Skills Act 2008[^c-3ebd8e3c6b72fb8d0502b9fb4d2388f9]
 
 In [section 62](https://www.legislation.gov.uk/ukpga/2008/25/section/62) of the [Education and Skills Act 2008](https://www.legislation.gov.uk/ukpga/2008/25/contents) (Crown employment), in [subsection (6)](https://www.legislation.gov.uk/ukpga/2008/25/section/62)[(b)](https://www.legislation.gov.uk/ukpga/2008/25/section/62), for “an association established for the purposes of Part 11 of the Reserve Forces Act [1996 (c. 14)](https://www.legislation.gov.uk/ukpga/1996/14)” substitute “the Reserve Forces and Cadets Association”.
 
-#### 19. Equality Act 2010
+#### 19. Equality Act 2010[^c-3bd1ca00065577bcaddf8c97ac86b01f]
 
 In [Part 1](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19/part/1) of [Schedule 19](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19) to the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) (public authorities), under the heading “Armed forces”, at the appropriate place insert—
 
 > - Reserve Forces and Cadets Association.
 
-#### 20. Immigration Act 2016
+#### 20. Immigration Act 2016[^c-6b29772586aec50d4fe79ef3d6f41be5]
 
 In [section 77](https://www.legislation.gov.uk/ukpga/2016/19/section/77)[(6)](https://www.legislation.gov.uk/ukpga/2016/19/section/77) of the [Immigration Act 2016](https://www.legislation.gov.uk/ukpga/2016/19/contents) (meaning of “**Crown employment**”), for “an association established for the purposes of Part 11 of the Reserve Forces Act 1996” substitute “the Reserve Forces and Cadets Association”.
+
+## Annotations
+
+[^c-0ef5d641603012dfe65d1f772b0b7ba6]: Commencement: Sch. 6 para. 1 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-1a441fd8ace0d8181a016c7cfb7306ba]: Commencement: Sch. 6 para. 2 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-8d8ffca3c49e484cccc5681a76e7a523]: Commencement: Sch. 6 para. 3 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-056eda84b50b2b83eff2cced10aaf61b]: Commencement: Sch. 6 para. 4 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-8be94a51ce37c889347b2d40429ad18d]: Commencement: Sch. 6 para. 5 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-32ba95e95cb708b5ae68f3f1f2078740]: Commencement: Sch. 6 para. 6 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-1b3b9c516d8f7eb8273f47fbc1c84557]: Commencement: Sch. 6 para. 7 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-05c8032d2ee482aa62fe5f66aec7dad9]: Commencement: Sch. 6 para. 8 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-e9231296981af78fffa7737a763af1ea]: Commencement: Sch. 6 para. 9 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-f16fc1476970df8faf592b38e0b3d146]: Commencement: Sch. 6 para. 10 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-d6c4388a22f0560c59fd505f0f705c5b]: Commencement: Sch. 6 para. 11 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-d5fe28ac9b2f7e4fabdc3d0bee5f28db]: Commencement: Sch. 6 para. 12 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-af25e5dca6dd998fa2d6ce3c20ad5745]: Commencement: Sch. 6 para. 13 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-86701518564c7090a047ed0b63653a6e]: Commencement: Sch. 6 para. 14 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-5e7b5e40205a6e2169e6b6e08e0c1c50]: Commencement: Sch. 6 para. 15 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-bfc3a9b6f963db9eccfad73b9d215d23]: Commencement: Sch. 6 para. 16 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-73457380c94a9a1985b9ec58943ce600]: Commencement: Sch. 6 para. 17 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-3ebd8e3c6b72fb8d0502b9fb4d2388f9]: Commencement: Sch. 6 para. 18 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-3bd1ca00065577bcaddf8c97ac86b01f]: Commencement: Sch. 6 para. 19 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)
+
+[^c-6b29772586aec50d4fe79ef3d6f41be5]: Commencement: Sch. 6 para. 20 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

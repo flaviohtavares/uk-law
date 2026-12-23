@@ -3,7 +3,7 @@ title: Equality Act 2010, SCHEDULE 19
 act: Equality Act 2010
 section: schedule-19
 status: revised-with-pending-changes
-text_date: '2026-10-30'
+text_date: '2026-12-14'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/2010/15/schedule/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Equality Act 2010, SCHEDULE 19
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-30. See https://www.legislation.gov.uk/changes/affected/ukpga/2010/15
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2010/15
 >
 > Extent: England, Wales, Scotland.
 
@@ -37,6 +37,7 @@ Section 150
 
 - Any of the armed forces other than any part of the armed forces which is, in accordance with a requirement of the Secretary of State, assisting the Government Communications Headquarters.
 - Armed Forces Commissioner.[^c-b74ccfb6f649809a5b0583705379bf78]
+- Defence Housing Service.[^c-4485c901632bd91756b26bfbf5dd442c]
 - Service Police Complaints Commissioner.[^c-c6c78b6dcdb4123b1481c8500973b159]
 
 #### Broadcasting[^c21912231]
@@ -469,6 +470,8 @@ Section 150
 [^c-fb7e3e9999ec7d8c4acbd8f954f1aa49]: Textual amendment: Words in Sch. 19 Pt. 1 inserted (18.9.2024) by [Victims and Prisoners Act 2024 (c. 21)](https://www.legislation.gov.uk/ukpga/2024/21), [ss. 45(5)](https://www.legislation.gov.uk/ukpga/2024/21/section/45/5), [81(2)](https://www.legislation.gov.uk/ukpga/2024/21/section/81/2) (with [ss. 39(9)](https://www.legislation.gov.uk/ukpga/2024/21/section/39/9), [43(7)](https://www.legislation.gov.uk/ukpga/2024/21/section/43/7)); [S.I. 2024/966](https://www.legislation.gov.uk/uksi/2024/966), [reg. 2(k)](https://www.legislation.gov.uk/uksi/2024/966/regulation/2/k)
 
 [^c-b74ccfb6f649809a5b0583705379bf78]: Textual amendment: Words in [Sch. 19 Pt. 1](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19/part/1) inserted (2.3.2026) by [Armed Forces Commissioner Act 2025 (c. 23)](https://www.legislation.gov.uk/ukpga/2025/23), [s. 7(2)](https://www.legislation.gov.uk/ukpga/2025/23/section/7/2), [Sch. 1 para. 6](https://www.legislation.gov.uk/ukpga/2025/23/schedule/1/paragraph/6); [S.I. 2026/14](https://www.legislation.gov.uk/uksi/2026/14), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/14/regulation/3/b) (with [reg. 5](https://www.legislation.gov.uk/uksi/2026/14/regulation/5))
+
+[^c-4485c901632bd91756b26bfbf5dd442c]: Textual amendment: Words in [Sch. 19 Pt. 1](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19/part/1) inserted (14.12.2026) by [Armed Forces Act 2026 (c. 31)](https://www.legislation.gov.uk/ukpga/2026/31), [s. 60(1)(b)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/1/b), [Sch. 1 para. 9](https://www.legislation.gov.uk/ukpga/2026/31/schedule/1/paragraph/9)
 
 [^c-c6c78b6dcdb4123b1481c8500973b159]: Textual amendment: Words in [Sch. 19 Pt. 1](https://www.legislation.gov.uk/ukpga/2010/15/schedule/19/part/1) inserted (1.11.2022 for specified purposes, 19.6.2023 in so far as not already in force) by [Armed Forces Act 2021 (c. 35)](https://www.legislation.gov.uk/ukpga/2021/35), [s. 24(1)](https://www.legislation.gov.uk/ukpga/2021/35/section/24/1), [Sch. 4 para. 8](https://www.legislation.gov.uk/ukpga/2021/35/schedule/4/paragraph/8); [S.I. 2022/1095](https://www.legislation.gov.uk/uksi/2022/1095), [reg. 3](https://www.legislation.gov.uk/uksi/2022/1095/regulation/3); [S.I. 2023/621](https://www.legislation.gov.uk/uksi/2023/621), [reg. 2](https://www.legislation.gov.uk/uksi/2023/621/regulation/2)
 

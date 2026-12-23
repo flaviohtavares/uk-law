@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 16
 act: Armed Forces Act 2026
 section: '16'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/16
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 16
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 16. Pre-charge custody
+## 16. Pre-charge custody[^c-9bb11ffb76045597255e43fb9a58e0d2]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) Chapter 1 of Part 4 of AFA 2006 (custody without charge) is amended as follows.
 
@@ -98,3 +104,7 @@ summary: ''
 > - (aa) for the delegation by a Provost Marshal of any of the Provost Marshal’s functions under sections 98 to 102;
 
 .
+
+## Annotations
+
+[^c-9bb11ffb76045597255e43fb9a58e0d2]: Commencement: S. 16 not in force at Royal Assent, see [s. 60(3)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/3)

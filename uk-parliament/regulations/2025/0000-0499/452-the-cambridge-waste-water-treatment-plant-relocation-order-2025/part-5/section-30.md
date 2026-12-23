@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 30
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '30'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/30
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 30
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 30. Acquisition of land limited to subsoil lying more than 7 metres beneath surface
+## 30. Acquisition of land limited to subsoil lying more than 7 metres beneath surface[^c-b527f657eb5886f8d865217859d533cb]
+
+*Extent: E+W*
 
 (1) This article applies to the land specified in columns (1) and (2) of Schedule 11 (land of which only subsoil more than 7 metres beneath the surface may be acquired together with new rights and/or restrictive covenants).
 
@@ -41,6 +45,8 @@ summary: ''
 - (c) Section 153(4A)[^f00059] (reference of objection to Upper Tribunal: general) of the 1990 Act.
 
 ## Annotations
+
+[^c-b527f657eb5886f8d865217859d533cb]: Commencement: Art. 30 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00057]: Footnote: Schedule 2A was inserted by paragraph 3 of Schedule 17 to the Housing and Planning Act [2016 (c. 22)](https://www.legislation.gov.uk/ukpga/2016/22).
 

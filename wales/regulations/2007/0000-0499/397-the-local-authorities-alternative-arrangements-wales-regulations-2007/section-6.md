@@ -2,9 +2,9 @@
 title: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 6
 act: The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007
 section: '6'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2007-02-16'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/397/section/6
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Local Authorities (Alternative Arrangements) (Wales) Regulations 2007, section 6
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (9).** Text as at 2007-02-16. See https://www.legislation.gov.uk/changes/affected/wsi/2007/397
+>
+> Extent: England, Wales.
 
-## 6. Principal Scrutiny Committees and Scrutiny Committees
+## 6. Principal Scrutiny Committees and Scrutiny Committees[^c-88e3e7bdb00fc348ee029400d7ab3428]
+
+*Extent: E+W*
 
 (1) A principal scrutiny committee or a scrutiny committee, or any sub-committee of such a committee:
 
@@ -57,5 +61,7 @@ summary: ''
 (11) Any member of the Board or officer of the authority who is authorised to attend to answer questions in accordance with paragraph (10) is under a duty to do so but any such member or officer is not obliged to answer any question which that person would be entitled to refuse to answer in or for the purposes of proceedings in a court in Wales or England.
 
 ## Annotations
+
+[^c-88e3e7bdb00fc348ee029400d7ab3428]: Commencement: Reg. 6 in force at 16.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/397/regulation/1/1)
 
 [^f00005]: Footnote: [1999 c. 27](https://www.legislation.gov.uk/ukpga/1999/27).

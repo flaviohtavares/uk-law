@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 15
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: schedule-15
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/schedule/15
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,19 +12,23 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, SCHEDULE 15
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 15 — PROTECTIVE PROVISIONS
+
+*Extent: E+W*
 
 Article 47
 
 ### PART 1 — FOR THE PROTECTION OF ELECTRICITY AND GAS UNDERTAKERS
 
-#### 1. Application
+#### 1. Application[^c-bae7c45e8e1e83451019defa1a291fb4]
 
 For the protection of the affected undertakers referred to in this Part of this Schedule (save for Eastern Power Networks Plc which is protected by Part 2 of this Schedule and Cadent Gas Limited which is protected by Part 3 of this Schedule) the following provisions must, unless otherwise agreed in writing between the undertaker and the affected undertaker concerned, have effect.
 
-**2.** In this Part of this Schedule—
+**2.**[^c-98624c0c42cc31e08071b7138389e904] In this Part of this Schedule—
 
 - “**affected undertaker**” means—
   - (a) any licence holder within the meaning of Part 1 (electricity supply) of the 1989 Act;
@@ -38,11 +42,11 @@ For the protection of the affected undertakers referred to in this Part of this 
 - “**functions**” includes power and duties; and
 - “in” in a context referring to apparatus or alternative apparatus in land includes a reference to apparatus or alternative apparatus under, over or upon land.
 
-#### 3. Precedence of the 1991 Act in respect of apparatus in the streets
+#### 3. Precedence of the 1991 Act in respect of apparatus in the streets[^c-667ce4216e6e5c2ba55cd8a62cace532]
 
 This Part of this Schedule does not apply to apparatus in respect of which the relations between the undertaker and the affected undertaker are regulated by the provisions of Part 3 (street works in England and Wales) of the 1991 Act.
 
-#### 4. Removal of apparatus
+#### 4. Removal of apparatus[^c-4c65a460b2343cc3c6e3c8092504cd27]
 
 (1) If, in the exercise of the powers conferred by this Order, the undertaker acquires any interest in any land in which any apparatus is placed, that apparatus must not be removed under this Part of this Schedule and any right of an affected undertaker to maintain that apparatus in that land must not be extinguished until alternative apparatus has been constructed and is in operation to the reasonable satisfaction of the affected undertaker in question.
 
@@ -58,13 +62,13 @@ This Part of this Schedule does not apply to apparatus in respect of which the r
 
 (7) Nothing in sub-paragraph (6) authorises the undertaker to execute the placing, installation, bedding, packing, removal, connection or disconnection of any apparatus, or execute any filling around the apparatus (where the apparatus is laid in a trench) within 300 millimetres of the apparatus.
 
-#### 5. Facilities and rights for alternative apparatus
+#### 5. Facilities and rights for alternative apparatus[^c-2fe156e3f91354df5dfc799318f8263b]
 
 (1) Where, in accordance with the provisions of this Part of this Schedule, the undertaker affords to an affected undertaker facilities and rights for the construction and maintenance in land of the undertaker or alternative apparatus in substitution for apparatus to be removed, those facilities and rights must be granted upon such terms and conditions as may be agreed between the undertaker and the affected undertaker in question or in default of agreement settled by arbitration in accordance with article 52 (arbitration).
 
 (2) If the facilities and rights to be afforded by the undertaker in respect of any alternative apparatus, and the terms and conditions subject to which those facilities and rights are to be granted, are in the opinion of the arbitrator less favourable on the whole to the affected undertaker in question then the facilities and rights enjoyed by it in respect of the apparatus to be removed and the terms and conditions to which those facilities and rights are subject, the arbitrator must make such provision for the payment of compensation by the undertaker to that affected undertaker as appears to the arbitrator to be reasonable having regard to all the circumstance of the particular case.
 
-#### 6. Retained apparatus
+#### 6. Retained apparatus[^c-b73582276ded0da6fe366e7910730d92]
 
 (1) Not less than 28 days before starting the execution of any works in, on or under any land purchased, held, appropriated or used under this Order that are near to, or will or may affect, any apparatus the removal of which has not been required by the undertaker under paragraph 4(2) of this Part of this Schedule, the undertaker must submit to the affected undertaker in question a plan of the works to be executed.
 
@@ -78,7 +82,7 @@ This Part of this Schedule does not apply to apparatus in respect of which the r
 
 (6) The undertaker is not required to comply with sub-paragraph (1) in a case of emergency but in that case it must give to the affected undertaker in question notice as soon as is reasonably practicable and a plan, section and description of those works as soon as reasonably practicable subsequently and must comply with sub-paragraph (3) in so far as is reasonably practicable in the circumstances.
 
-#### 7. Expenses and costs
+#### 7. Expenses and costs[^c-3b23c53711bf7515673e56d4b43d4d78]
 
 (1) Subject to the following provisions of this paragraph, the undertaker must repay to an affected undertaker the reasonable expenses incurred by that affected undertaker in, or in connection with, the inspection, removal, alteration or protection of any apparatus or the construction of any new apparatus which may be required in consequence of the execution of any such works as are referred to in paragraph 4(2) of this Part of this Schedule.
 
@@ -98,7 +102,7 @@ and the placing of apparatus of that type or capacity or of those dimensions or 
 
 (5) An amount which apart from this sub-paragraph would be payable to an affected undertaker in respect of works by virtue of sub-paragraph (1) must, if the works include the placing of apparatus provided in substitution for apparatus placed more than 7 years and 6 months earlier so as to confer on the affected undertaker any financial benefit by deferment of the time for renewal of the apparatus in the ordinary course, be reduced by the amount which represents that benefit.
 
-#### 8. Compensation
+#### 8. Compensation[^c-756bca57be02f191204df2daf47df7a7]
 
 (1) Subject to sub-paragraphs (2) and (3), if by reason or in consequence of the construction of any such works referred to in paragraph 5, any damage is caused to any apparatus (other than apparatus the repair of which is not reasonably necessary in view of its intended removal for the purposes of those works) or property of an affected undertaker, or if there is any interruption in any service provided, or in the supply of any good, by any affected undertaker, the undertaker must—
 
@@ -113,11 +117,11 @@ by reason or in consequence of any such damage or interruption.
 
 ### PART 2 — FOR THE PROTECTION OF EASTERN POWER NETWORKS PLC
 
-#### 9. Application
+#### 9. Application[^c-0f0ea54faaf9cc943a80d917f04220d7]
 
 For the protection of Eastern Power, the following provisions have effect, unless otherwise agreed in writing between the undertaker and Eastern Power.
 
-#### 10. Interpretation
+#### 10. Interpretation[^c-77284a4a657ce5b0f9c8c3e86e7643fc]
 
 In this Part of this Schedule—
 
@@ -127,19 +131,19 @@ In this Part of this Schedule—
 - “in” in a context referring to apparatus or alternative apparatus in land, includes a reference to apparatus or alternative apparatus under, over or upon land; and
 - “**Eastern Power**” means Eastern Power Networks Plc (company registration number 02366906) registered at Newington House, 237 Southwark Bridge Road, London, SE1 6NP.
 
-#### 11. On-street apparatus
+#### 11. On-street apparatus[^c-40d1ccaadffe26c0fbe8cde3f6751c67]
 
 This Part of this Schedule does not apply to apparatus in respect of which the relations between the undertaker and Eastern Power are regulated by the provisions of Part 3 of the 1991 Act.
 
-#### 12. Temporary closure of streets
+#### 12. Temporary closure of streets[^c-3a364aeba859400b13c25c8cf10ec5cc]
 
 Regardless of the temporary prohibition or restriction of use of streets under the powers conferred by article 12 (temporary stopping up of streets), Eastern Power is at liberty at all times to take all necessary access across any such street and to execute and do all such works and things in, upon or under any such street as may be reasonably necessary or desirable to enable it to maintain any apparatus which at the time of the closure or diversion was in that street.
 
-#### 13. Acquisition of land
+#### 13. Acquisition of land[^c-7335b7e3a1cc84e59ff6896037790303]
 
 Regardless of any provision in this Order or anything shown on the land plans, the undertaker must not acquire any apparatus otherwise than by agreement.
 
-#### 14. Removal of apparatus
+#### 14. Removal of apparatus[^c-2da1c7b24b00f3092b9b390bddb7b6fa]
 
 (1) If, in the exercise of the powers conferred by this Order, the undertaker acquires any interest in any land in which any apparatus is placed or over which access to any apparatus is enjoyed or requires that Eastern Power’s apparatus is relocated or diverted, that apparatus must not be removed under this Part of this Schedule, and any right of Eastern Power to maintain that apparatus in that land and to gain access to it must not be extinguished, until alternative apparatus has been constructed and is in operation, and access to it has been provided, to the reasonable satisfaction of Eastern Power in accordance with sub-paragraphs (2) to (7).
 
@@ -155,13 +159,13 @@ Regardless of any provision in this Order or anything shown on the land plans, t
 
 (7) Nothing in sub-paragraph (6) authorises the undertaker to execute the placing, installation, bedding, packing, removal, connection or disconnection of any apparatus, or execute any filling around the apparatus (where the apparatus is laid in a trench) within 300 millimetres of the apparatus.
 
-#### 15. Facilities and rights for alternative apparatus
+#### 15. Facilities and rights for alternative apparatus[^c-18d652de94a46c43e7c463372ba72d7f]
 
 (1) Where, in accordance with the provisions of this Part of this Schedule, the undertaker affords to Eastern Power facilities and rights for the construction and maintenance in land of the undertaker of alternative apparatus in substitution for apparatus to be removed, those facilities and rights must be granted upon such terms and conditions as may be agreed between the undertaker and Eastern Power or in default of agreement settled by arbitration in accordance with article 52 (arbitration).
 
 (2) If the facilities and rights to be afforded by the undertaker in respect of any alternative apparatus, and the terms and conditions subject to which those facilities and rights are to be granted, are in the opinion of the arbitrator less favourable on the whole to Eastern Power than the facilities and rights enjoyed by it in respect of the apparatus to be removed and the terms and conditions to which those facilities and rights are subject, the arbitrator must make such provision for the payment of compensation by the undertaker to Eastern Power as appears to the arbitrator to be reasonable having regard to all the circumstances of the particular case.
 
-#### 16. Retained apparatus
+#### 16. Retained apparatus[^c-85ad667daa0c45aeeb1fd5c533cf2063]
 
 (1) Not less than twenty-eight days before starting the execution of any works in, on or under any land purchased, held, appropriated or used under this Order that are near to, or will or may affect, any apparatus the removal of which has not been required by the undertaker under paragraph 14(2) of this Part of this Schedule, the undertaker must submit to Eastern Power a plan, section and description of the works to be executed.
 
@@ -177,7 +181,7 @@ Regardless of any provision in this Order or anything shown on the land plans, t
 
 (7) The undertaker is not required to comply with sub-paragraph (1) in a case of emergency but in that case it must give to Eastern Power notice as soon as is reasonably practicable and a plan, section and description of those works as soon as reasonably practicable subsequently and must comply with sub-paragraph (2) in so far as is reasonably practicable in the circumstances.
 
-#### 17. Expenses
+#### 17. Expenses[^c-6fe5d9e376d0dabe6ec19b163f5b571c]
 
 (1) Subject to the following provisions of this paragraph 17, the undertaker must repay to Eastern Power the reasonable expenses incurred by Eastern Power in, or in connection with, the inspection, removal, alteration or protection of any apparatus or the construction of any new apparatus which may be required in consequence of the execution of any such works as are referred to in paragraph 14(2) of this Part of this Schedule.
 
@@ -197,7 +201,7 @@ and the placing of apparatus of that type or capacity or of those dimensions or 
 
 (5) An amount which apart from this sub-paragraph (5) would be payable to Eastern Power in respect of works by virtue of sub-paragraph (1), if the works include the placing of apparatus provided in substitution for apparatus placed more than 7 years and 6 months earlier so as to confer on Eastern Power any financial benefit by deferment of the time for renewal of the apparatus in the ordinary course, is to be reduced by the amount which represents that benefit.
 
-#### 18. Indemnity
+#### 18. Indemnity[^c-f6d9f5ae771151a4eef5d537321db39f]
 
 (1) Subject to sub-paragraphs (2) and (3), if by reason or in consequence of the construction of any of the works referred to in paragraph 14(2) of this Part of this Schedule, any damage is caused to any apparatus (other than apparatus the repair of which is not reasonably necessary in view of its intended removal for the purposes of those works) or property of Eastern Power, or there is any interruption in any service provided, or in the supply of any goods, by Eastern Power, the undertaker must—
 
@@ -212,11 +216,11 @@ by reason or in consequence of any such damage or interruption.
 
 ### PART 3 — FOR THE PROTECTION OF CADENT GAS LIMITED AS GAS UNDERTAKER
 
-#### 19. Application
+#### 19. Application[^c-9103c1a00bc68a7c5d3b08796ba7b7a8]
 
 For the protection of Cadent the following provisions will, unless otherwise agreed in writing between the undertaker and Cadent, have effect.
 
-#### 20. Interpretation
+#### 20. Interpretation[^c-0e1903b343b6d130802cb531dd927f02]
 
 In this Part of this Schedule, unless context requires otherwise, the following terms have the following meanings—
 
@@ -249,7 +253,7 @@ In this Part of this Schedule, unless context requires otherwise, the following 
   - (a) will or may be situated over, or within, 15 metres measured in any direction of any apparatus the removal of which has not been required by the undertaker under paragraph 25(2) of this Part of this Schedule or otherwise;
   - (b) include any of the activities that are referred to in CD/SP/SSW/22 (Cadent’s policies for safe working in the vicinity of Cadent’s Assets).
 
-#### 21. On street apparatus
+#### 21. On street apparatus[^c-3c4f501722061489a3ff155e5e694a57]
 
 (1) Except for paragraphs 22 (Apparatus of Cadent in stopped up streets), 25 (Removal of apparatus) in so far as sub-paragraph 21(2) of this Part of this Schedule applies, paragraph 26 (Facilities and rights for alternative apparatus) in so far as sub-paragraph 21(2) of this Part of this Schedule applies, 27 (Retained apparatus: protection of Cadent), 28 (Expenses) and 29 (Indemnity) of this Part of this Schedule which will apply in respect of the exercise of all or any powers under the Order affecting the rights and apparatus of Cadent, the other provisions of this Part of this Schedule do not apply to apparatus in respect of which the relations between the undertaker and Cadent are regulated by the provisions of Part 3 of the 1991 Act.
 
@@ -257,11 +261,11 @@ In this Part of this Schedule, unless context requires otherwise, the following 
 
 (3) Notwithstanding article 11 (power to alter layout, etc, of streets) or any other powers in the Order generally, section 85 (sharing of cost of necessary measures) of the 1991 Act in relation to cost sharing and the regulations made thereunder will not apply in relation to any diversion of apparatus of Cadent under the 1991 Act.
 
-#### 22. Apparatus of Cadent in stopped up streets
+#### 22. Apparatus of Cadent in stopped up streets[^c-5038f507da0dd2a7d603809a2069aa77]
 
 Notwithstanding the temporary stopping up or diversion of any street under the powers of article 12 (temporary stopping up of streets), Cadent will be at liberty at all times to take all necessary access across any such stopped up street and/or to execute and do all such works and things in, upon or under any such street as it would have been entitled to do immediately before such temporary stopping up or diversion in respect of any apparatus which at the time of the stopping up or diversion was in that street.
 
-#### 23. Protective works to buildings
+#### 23. Protective works to buildings[^c-34164ca8642b0060c1ad7705178e6173]
 
 (1) The undertaker, in the case of the powers conferred by article 20 (protective works to buildings and structures), must exercise those powers so as not to obstruct or render less convenient the access to any apparatus without the written consent of Cadent and, if by reason of the exercise of those powers any damage to any apparatus (other than apparatus the repair of which is not reasonably necessary in view of its intended removal or abandonment) or property of Cadent or any interruption in the supply of gas by Cadent, as the case may be, is caused, the undertaker must bear and pay on demand the cost reasonably incurred by Cadent in making good such damage or restoring the supply; and subject to sub-paragraph (2), will—
 
@@ -270,7 +274,7 @@ Notwithstanding the temporary stopping up or diversion of any street under the p
 
 (2) Nothing in this paragraph 23 imposes any liability on the undertaker with respect to any damage or interruption to the extent that such damage or interruption is attributable to the act, neglect or default of Cadent or its contractors or workmen; and Cadent will give to the undertaker reasonable notice of any claim or demand as aforesaid and no settlement or compromise thereof will be made by Cadent, save in respect of any payment required under a statutory compensation scheme, without first consulting the undertaker and giving the undertaker an opportunity to make representations as to the claim or demand.
 
-#### 24. Acquisition of land
+#### 24. Acquisition of land[^c-f3294bd5b4c11925872be3c72d0c8f1c]
 
 (1) Regardless of any provision in this Order or anything shown on the land plans or contained in the book of reference to the Order, the undertaker may not appropriate or acquire any land interest or appropriate, acquire, extinguish, interfere with or override any easement, other interest or right and/or apparatus of Cadent otherwise than by agreement.
 
@@ -287,7 +291,7 @@ Notwithstanding the temporary stopping up or diversion of any street under the p
 - (a) retain any notice of Cadent’s easement, right or other interest on the title to the relevant land when registering the undertaker’s title to such acquired land; and
 - (b) (where no such notice of Cadent’s easement, right or other interest exists in relation to such acquired land or any such notice is registered only on the Land Charges Register) include (with its application to register title to the undertaker’s interest in such acquired land at the Land Registry) a notice of Cadent’s easement, right or other interest in relation to such acquired land.
 
-#### 25. Removal of apparatus
+#### 25. Removal of apparatus[^c-8e4469dfbd27c9c3f93cfd165de26bc1]
 
 (1) If, in the exercise of the agreement reached in accordance with paragraph 24 of this Part of this Schedule or in any other authorised manner, the undertaker acquires any interest in any land in which any apparatus is placed, that apparatus must not be decommissioned or removed under this Part of this Schedule and any right of Cadent to maintain that apparatus in that land must not be extinguished until alternative apparatus has been constructed, is in operation, and the rights and facilities referred to in sub-paragraph (2) have been provided, to the satisfaction of Cadent and in accordance with sub-paragraphs (2) to (5) inclusive.
 
@@ -303,13 +307,13 @@ Notwithstanding the temporary stopping up or diversion of any street under the p
 
 (5) Cadent must, after the alternative apparatus to be provided or constructed has been agreed, and subject to the prior grant to Cadent of any such facilities and rights as are referred to in sub-paragraph (2) or (3), have been afforded to Cadent to its satisfaction, then proceed without unnecessary delay to construct and bring into operation the alternative apparatus and subsequently to decommission or remove any apparatus required by the undertaker to be decommissioned or removed under the provisions of this Part of this Schedule.
 
-#### 26. Facilities and rights for alternative apparatus
+#### 26. Facilities and rights for alternative apparatus[^c-6ebee99a911edcfe03b2d031d9beeb28]
 
 (1) Where, in accordance with the provisions of this Part of this Schedule, the undertaker affords to or secures for Cadent facilities and rights in land for the access to, construction and maintenance of alternative apparatus in substitution for apparatus to be decommissioned or removed, those facilities and rights must be granted upon such terms and conditions as may be agreed between the undertaker and Cadent and must be no less favourable on the whole to Cadent than the facilities and rights enjoyed by it in respect of the apparatus to be decommissioned or removed unless otherwise agreed by Cadent.
 
 (2) If the facilities and rights to be afforded by the undertaker and agreed with Cadent under sub-paragraph (1) in respect of any alternative apparatus, and the terms and conditions subject to which those facilities and rights are to be granted, are less favourable on the whole to Cadent than the facilities and rights enjoyed by it in respect of the apparatus to be decommissioned or removed (in Cadent’s reasonable opinion) then the terms and conditions to which those facilities and rights are subject in the matter will be referred to arbitration in accordance with paragraph 33 of this Part of this Schedule and the arbitrator will make such provision for the payment of compensation by the undertaker to Cadent as appears to the arbitrator to be reasonable having regard to all the circumstance of the particular case.
 
-#### 27. Retained apparatus: protection of Cadent
+#### 27. Retained apparatus: protection of Cadent[^c-9f156d6aaec0720a1200383f5d04dee9]
 
 (1) Not less than 56 days before the commencement of any specified works the undertaker must submit to Cadent a plan and, if reasonably required by Cadent, a ground monitoring scheme in respect of those works.
 
@@ -348,7 +352,7 @@ Notwithstanding the temporary stopping up or diversion of any street under the p
 
 (12) As soon as reasonably practicable after any ground subsidence event attributable to the authorised development the undertaker will implement an appropriate ground mitigation scheme save that Cadent retains the right to carry out any further necessary works for the safeguarding of its apparatus and can recover any such costs in line with paragraph 28 of this Part of this Schedule.
 
-#### 28. Expenses
+#### 28. Expenses[^c-c578c8a19c4bfd50ffc11317de7f6ffe]
 
 (1) Subject to the following provisions of this paragraph 28, the undertaker must pay to Cadent within 28 days of demand all charges, costs and expenses reasonably anticipated or incurred by Cadent in, or in connection with, the inspection, removal, relaying or replacing, alteration or protection of any apparatus or the construction of any new or alternative apparatus which may be required in consequence of the execution of any authorised works as are referred to in this Part of this Schedule including without limitation—
 
@@ -378,7 +382,7 @@ and the placing of apparatus of that type or capacity or of those dimensions or 
 
 (5) An amount which apart from this sub-paragraph (5) would be payable to Cadent in respect of works by virtue of sub-paragraph (1) will, if the works include the placing of apparatus provided in substitution for apparatus placed more than 7 years and 6 months earlier so as to confer on Cadent any financial benefit by deferment of the time for renewal of the apparatus in the ordinary course, be reduced by the amount which represents that benefit.
 
-#### 29. Indemnity
+#### 29. Indemnity[^c-883bf79dc3167216ed1f2a7ec9769da9]
 
 (1) Subject to sub-paragraphs (2) and (3), if by reason or in consequence of the construction of any such works authorised by this Part of this Schedule (including without limitation relocation, diversion, decommissioning, construction and maintenance of apparatus or alternative apparatus) or in consequence of the construction, use, maintenance or failure of any of the authorised works by or on behalf of the undertaker or in consequence of any act or default of the undertaker (or any person employed or authorised by him) in the course of carrying out such works, including without limitation works carried out by the undertaker under this Part of this Schedule or any subsidence resulting from any of these works, any damage is caused to any apparatus or alternative apparatus (other than apparatus the repair of which is not reasonably necessary in view of its intended removal for the purposes of the authorised works) or property of Cadent, or there is any interruption in any service provided, or in the supply of any goods, by Cadent, or Cadent becomes liable to pay any amount to any third party, the undertaker will—
 
@@ -401,33 +405,33 @@ and the placing of apparatus of that type or capacity or of those dimensions or 
 
 (6) In the event that the undertaker fails to comply with sub-paragraph 29(5) of this Part of this Schedule, nothing in this Part of this Schedule will prevent Cadent from seeking injunctive relief (or any other equitable remedy) in any court of competent jurisdiction.
 
-#### 30. Enactments and agreements
+#### 30. Enactments and agreements[^c-103e8cf3463d2b75422817a830e75f13]
 
 Save to the extent provided for to the contrary elsewhere in this Part of this Schedule or by agreement in writing between Cadent and the undertaker, nothing in this Part of this Schedule affects the provisions of any enactment or agreement regulating the relations between the undertaker and Cadent in respect of any apparatus laid or erected in land belonging to the undertaker on the date on which this Order is made.
 
-#### 31. Co-operation
+#### 31. Co-operation[^c-8b6019a17363e28613d0c331d9bde535]
 
 (1) Where in consequence of the proposed construction of any of the authorised works, the undertaker or Cadent requires the removal of apparatus under paragraph 25(2) of this Part of this Schedule or Cadent makes requirements for the protection or alteration of apparatus under paragraph 27 of this Part of this Schedule, the undertaker must use its reasonable endeavours to co-ordinate the execution of the works in the interests of safety and the efficient and economic execution of the authorised development and taking into account the need to ensure the safe and efficient operation of Cadent’s undertaking and Cadent must use its reasonable endeavours to co-operate with the undertaker for that purpose.
 
 (2) For the avoidance of doubt whenever Cadent’s consent, agreement or approval is required in relation to plans, documents or other information submitted by the undertaker or the taking of action by the undertaker, Cadent’s consent must not be unreasonably withheld or delayed.
 
-#### 32. Access
+#### 32. Access[^c-2836013c051916c19a47bd295ea85133]
 
 If in consequence of the powers granted under this Order the access to any apparatus (including appropriate working areas required to reasonably and safely undertake necessary works by Cadent in respect of the apparatus) is materially obstructed, the undertaker must provide such alternative rights and means of access to such apparatus as will enable Cadent to maintain or use the apparatus no less effectively than was possible before such obstruction.
 
-#### 33. Arbitration
+#### 33. Arbitration[^c-338754727dd15553102bfdc0f80a1829]
 
 Save for differences or disputes arising under sub-paragraphs 25(2), 25(4), 26(1), 28(5) and paragraph 27 of this Part of this Schedule any difference or dispute arising between the undertaker and Cadent under this Part of this Schedule must, unless otherwise agreed in writing between the undertaker and Cadent, be determined by arbitration in accordance with article 52 (arbitration) and in settling any difference or dispute, the arbitrator must have regard to the requirements of Cadent for ensuring the safety, economic and efficient operation of Cadent’s apparatus.
 
-#### 34. Notices
+#### 34. Notices[^c-68447fbfd2fd45c50498d2bcb10b9a52]
 
 The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) must be sent to Cadent Gas Limited Plant Protection by e-mail to plantprotection@cadentgas.com copied by e-mail to landservices@cadentgas.com and sent to the General Counsel Department at Cadent’s registered office or such other address as Cadent may from time to time appoint instead for that purpose and notify to the undertaker.
 
 ### PART 4 — FOR THE PROTECTION OF RAILWAY INTERESTS
 
-**35.** The provisions of this Part of this Schedule have effect, unless otherwise agreed in writing between the undertaker and Network Rail and, in the case of paragraph 48 of this Part of this Schedule any other person on whom rights or obligations are conferred by that paragraph.
+**35.**[^c-c84545c543c3c9f9103b7243c49280f3] The provisions of this Part of this Schedule have effect, unless otherwise agreed in writing between the undertaker and Network Rail and, in the case of paragraph 48 of this Part of this Schedule any other person on whom rights or obligations are conferred by that paragraph.
 
-**36.** In this Part of this Schedule—
+**36.**[^c-d1d880216d70ccd1813cbf8fcbd66e4e] In this Part of this Schedule—
 
 - “**asset protection agreement**” means an agreement to regulate the construction and maintenance of the specified work in a form agreed between the undertaker and Network Rail which must accord with the form of basic asset protection agreement already agreed between the undertaker and Network Rail as at the date of this Order;
 - “**construction**” includes execution, placing, alteration and reconstruction and “construct” and “constructed” have corresponding meanings;
@@ -446,7 +450,7 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
   by either the Office of Rail and Road or the Secretary of State for Transport or any other competent body including change procedures and any other consents, approvals of any access or beneficiary that may be required in relation to the authorised development; and
 - “**specified work**” means so much of any of the authorised development as is situated upon, across, under, over or within 15 metres of, or may in any way adversely affect, railway property and, for the avoidance of doubt, includes the maintenance of such works under the powers conferred by article 5 (maintenance of authorised development) in respect of such works.
 
-**37.** (1) Where under this Part of this Schedule Network Rail is required to give its consent or approval in respect of any matter, that consent or approval is subject to the condition that Network Rail complies with any relevant railway operational procedures and any obligations under its network licence or under statute.
+**37.**[^c-b803210b9129179a4703b5ce5427559e] (1) Where under this Part of this Schedule Network Rail is required to give its consent or approval in respect of any matter, that consent or approval is subject to the condition that Network Rail complies with any relevant railway operational procedures and any obligations under its network licence or under statute.
 
 (2) In so far as any specified work or the acquisition or use of railway property is or may be subject to railway operational procedures, Network Rail must—
 
@@ -459,7 +463,7 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 
 (5) The undertaker must enter into an asset protection agreement prior to the carrying out of any specified work.
 
-**38.** (1) The undertaker must before commencing construction of any specified work supply to Network Rail proper and sufficient plans of that work for the reasonable approval of the engineer and the specified work must not be commenced except in accordance with such plans as have been approved in writing by the engineer or settled by arbitration in accordance with article 52 (arbitration) of this Order.
+**38.**[^c-0c28b343dd646bf0440a52dc15d6cfc0] (1) The undertaker must before commencing construction of any specified work supply to Network Rail proper and sufficient plans of that work for the reasonable approval of the engineer and the specified work must not be commenced except in accordance with such plans as have been approved in writing by the engineer or settled by arbitration in accordance with article 52 (arbitration) of this Order.
 
 (2) The approval of the engineer under sub-paragraph (1) must not be unreasonably withheld or delayed (save that it shall never be unreasonable for Network Rail to delay consent where issues of railway and/or public consent are concerned (with such matters being in Network Rail’s absolute discretion)), and if by the end of the period of 28 days beginning with the date on which such plans have been supplied to Network Rail the engineer has not intimated their disapproval of those plans and the grounds of such disapproval the undertaker may serve upon the engineer written notice requiring the engineer to intimate approval or disapproval within a further period of 28 days beginning with the date upon which the engineer receives written notice from the undertaker. If by the expiry of the further 28 days the engineer has not intimated approval or disapproval, the engineer is deemed to have approved the plans as submitted.
 
@@ -467,7 +471,7 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 
 (4) When signifying their approval of the plans the engineer may specify any protective works (whether temporary or permanent) which in the engineer’s opinion should be carried out before the commencement of the construction of a specified work to ensure the safety or stability of railway property or the continuation of safe and efficient operation of the railways of Network Rail or the services of operators using the same (including any relocation, de-commissioning and removal of works, apparatus and equipment necessitated by a specified work and the comfort and safety of passengers who may be affected by the specified works) and such protective works as may be reasonably necessary for those purposes must be constructed by Network Rail or by the undertaker, if Network Rail so desires, and such protective works must be carried out at the expense of the undertaker in either case without unnecessary delay and the undertaker must not commence the construction of the specified works until the engineer has notified the undertaker that the protective works have been completed to their reasonable satisfaction.
 
-**39.** (1) Any specified work and any protective works to be constructed by virtue of paragraph 38(4) of this Part of this Schedule must, when commenced, be constructed—
+**39.**[^c-9e77f2b7ce7853fd0addaed46ef061ac] (1) Any specified work and any protective works to be constructed by virtue of paragraph 38(4) of this Part of this Schedule must, when commenced, be constructed—
 
 - (a) without unnecessary delay in accordance with the plans approved or deemed to have been approved or settled under paragraph 38 of this Part of this Schedule;
 - (b) under the supervision (where appropriate and if given) and to the reasonable satisfaction of the engineer;
@@ -478,14 +482,14 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 
 (3) Nothing in this Part of this Schedule imposes any liability on the undertaker with respect to any damage, costs, expenses or loss attributable to the negligence of Network Rail or its servants, contractors or agents or any liability on Network Rail with respect of any damage, costs, expenses or loss attributable to the negligence of the undertaker or its servants, contractors or agents.
 
-**40.** The undertaker must—
+**40.**[^c-ec92babcde95a5b5612d3c020859fe64] The undertaker must—
 
 - (a) at all times afford reasonable facilities to the engineer for access to a specified work during its construction; and
 - (b) supply the engineer with all such information as they may reasonably require with regard to a specified work or the method of constructing it.
 
-**41.** Network Rail must at all times afford reasonable facilities to the undertaker and its agents for access to any works carried out by Network Rail under this Part of this Schedule during their construction and must supply the undertaker with such information as it may reasonably require with regard to such works or the method of constructing them.
+**41.**[^c-a0b7df8b4cb1d46303be0d81f2c1ebf3] Network Rail must at all times afford reasonable facilities to the undertaker and its agents for access to any works carried out by Network Rail under this Part of this Schedule during their construction and must supply the undertaker with such information as it may reasonably require with regard to such works or the method of constructing them.
 
-**42.** (1) If any permanent or temporary alterations or additions to railway property are reasonably necessary in consequence of the construction or completion of a specified work in order to ensure the safety of railway property or the continued safe operation of the railway of Network Rail, such alterations and additions may be carried out by Network Rail and if Network Rail gives to the undertaker 56 days’ notice (or in the event of an emergency or safety critical issue such notice as is reasonable in the circumstances) of its intention to carry out such alterations or additions (which must be specified in the notice), the undertaker must pay to Network Rail the reasonable cost of the construction of those alterations or additions including, in respect of any such alterations and additions as are to be permanent, a capitalised sum representing the increase of the costs which may be expected to be reasonably incurred by Network Rail in maintaining, working and, when necessary, renewing any such alterations or additions.
+**42.**[^c-cfc652b8005092a906fd65a3fbc2e02c] (1) If any permanent or temporary alterations or additions to railway property are reasonably necessary in consequence of the construction or completion of a specified work in order to ensure the safety of railway property or the continued safe operation of the railway of Network Rail, such alterations and additions may be carried out by Network Rail and if Network Rail gives to the undertaker 56 days’ notice (or in the event of an emergency or safety critical issue such notice as is reasonable in the circumstances) of its intention to carry out such alterations or additions (which must be specified in the notice), the undertaker must pay to Network Rail the reasonable cost of the construction of those alterations or additions including, in respect of any such alterations and additions as are to be permanent, a capitalised sum representing the increase of the costs which may be expected to be reasonably incurred by Network Rail in maintaining, working and, when necessary, renewing any such alterations or additions.
 
 (2) If during the construction of a specified work by the undertaker Network Rail gives notice to the undertaker that Network Rail desires itself to construct that part of the specified work which in the opinion of the engineer is endangering the stability of railway property or the safe operation of traffic on the railways of Network Rail then, if the undertaker decides that part of the specified work is to be constructed, Network Rail must assume construction of that part of the specified work and the undertaker must, notwithstanding any such approval of a specified work under paragraph 38(1) of this Part of this Schedule, pay to Network Rail all reasonable expenses to which Network Rail may be put and compensation for any loss which Network Rail may suffer by reason of the execution by Network Rail of that specified work.
 
@@ -493,7 +497,7 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 
 (4) If the cost of maintaining, working or renewing railway property is reduced in consequence of any such alterations or additions a capitalised sum representing such saving must be set off against any sum payable by the undertaker to Network Rail under this paragraph 42.
 
-**43.** The undertaker must repay to Network Rail all reasonable fees, costs, charges and expenses reasonably incurred by Network Rail—
+**43.**[^c-65e462d9a9bfb2562e5770b68b6232ea] The undertaker must repay to Network Rail all reasonable fees, costs, charges and expenses reasonably incurred by Network Rail—
 
 - (a) in constructing any part of a specified work on behalf of the undertaker as provided by paragraph 38(3) of this Part of this Schedule or in constructing any protective works under the provisions of paragraph 38(4) of this Part of this Schedule including, in respect of any permanent protective works, a capitalised sum representing the cost of maintaining and renewing those works;
 - (b) in respect of the approval by the engineer of plans submitted by the undertaker and the supervision by the engineer of the construction of a specified work;
@@ -501,7 +505,7 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 - (d) in respect of any special traffic working resulting from any speed restrictions which may in the opinion of the engineer, require to be imposed by reason or in consequence of the construction or failure of a specified work or from the substitution or diversion of services which may be reasonably necessary for the same reason; and
 - (e) in respect of any additional temporary lighting of railway property in the vicinity of the specified works, being lighting made reasonably necessary by reason or in consequence of the construction or failure of a specified work.
 
-**44.** (1) In this paragraph 44—
+**44.**[^c-20d395a4433325ab7c184b07f596c1bc] (1) In this paragraph 44—
 
 - “**EMI**” means, subject to sub-paragraph (2), electromagnetic interference with Network Rail apparatus generated by the operation of the authorised development where such interference is of a level which adversely affects the safe operation of Network Rail’s apparatus; and
 - “**Network Rail’s apparatus**” means any lines, circuits, wires, apparatus or equipment (whether or not modified or installed as part of the authorised development) which are owned or used by Network Rail for the purpose of transmitting or receiving electrical energy or of radio, telegraphic, telephonic, electric, electronic or other like means of signalling or other communications.
@@ -538,13 +542,13 @@ The plans submitted to Cadent by the undertaker pursuant to sub-paragraph 27(1) 
 
 (11) In relation to any dispute arising under this paragraph 44 the reference in article 52 (arbitration) to the Institution of Civil Engineers shall be read as a reference to the Institution of Engineering and Technology.
 
-**45.** If at any time after the completion of a specified work, not being a work vested in Network Rail, Network Rail gives notice to the undertaker informing it that the state of maintenance of any part of the specified work appears to be such as adversely affects the operation of railway property (in the reasonable opinion of the engineer (save that it shall never be unreasonable for Network Rail to delay consent where issues of railway and/or public consent are concerned) (with such matters being in Network Rail’s absolute discretion), the undertaker must, on receipt of such notice, take such steps as may be reasonably necessary to put that specified work in such state of maintenance as not adversely to affect railway property.
+**45.**[^c-df482a2bae85f04f2da552037f65b592] If at any time after the completion of a specified work, not being a work vested in Network Rail, Network Rail gives notice to the undertaker informing it that the state of maintenance of any part of the specified work appears to be such as adversely affects the operation of railway property (in the reasonable opinion of the engineer (save that it shall never be unreasonable for Network Rail to delay consent where issues of railway and/or public consent are concerned) (with such matters being in Network Rail’s absolute discretion), the undertaker must, on receipt of such notice, take such steps as may be reasonably necessary to put that specified work in such state of maintenance as not adversely to affect railway property.
 
-**46.** The undertaker must not provide any illumination or illuminated sign or signal on or in connection with a specified work in the vicinity of any railway belonging to Network Rail unless it has first consulted Network Rail and it must comply with Network Rail’s reasonable requirements for preventing confusion between such illumination or illuminated sign or signal and any railway signal or other light used for controlling, directing or securing the safety of traffic on the railway.
+**46.**[^c-0b8d8ed5187e6b8ea867f3e46df60a14] The undertaker must not provide any illumination or illuminated sign or signal on or in connection with a specified work in the vicinity of any railway belonging to Network Rail unless it has first consulted Network Rail and it must comply with Network Rail’s reasonable requirements for preventing confusion between such illumination or illuminated sign or signal and any railway signal or other light used for controlling, directing or securing the safety of traffic on the railway.
 
-**47.** Any additional expenses which Network Rail may reasonably incur in altering, reconstructing or maintaining railway property under any powers existing at the making of this Order by reason of the existence of a specified work must, provided that 56 days’ previous notice of the commencement of such alteration, reconstruction or maintenance has been given to the undertaker, be repaid by the undertaker to Network Rail.
+**47.**[^c-ef5395994ea008a8a1d0b8711864997b] Any additional expenses which Network Rail may reasonably incur in altering, reconstructing or maintaining railway property under any powers existing at the making of this Order by reason of the existence of a specified work must, provided that 56 days’ previous notice of the commencement of such alteration, reconstruction or maintenance has been given to the undertaker, be repaid by the undertaker to Network Rail.
 
-**48.** (1) The undertaker must pay to Network Rail all reasonable costs, charges, damages and expenses not otherwise provided for in this Part of this Schedule (subject to article 39 (no double recovery)) which may be reasonably incurred by Network Rail—
+**48.**[^c-437b044c046ca279136df39481bf71fe] (1) The undertaker must pay to Network Rail all reasonable costs, charges, damages and expenses not otherwise provided for in this Part of this Schedule (subject to article 39 (no double recovery)) which may be reasonably incurred by Network Rail—
 
 - (a) by reason of the construction, maintenance or operation of a specified work or the failure thereof; or
 - (b) by reason of any act or omission of the undertaker or of any person in its employ or of its contractors or others whilst engaged upon a specified work;
@@ -573,35 +577,35 @@ and the undertaker must indemnify and keep indemnified Network Rail from and aga
 - “**the relevant costs**” means the costs, losses and expenses (including loss of revenue) reasonably incurred by each train operator as a consequence of any specified work including but not limited to any restriction of the use of Network Rail’s railway network as a result of the construction, maintenance or failure of a specified work or any such act or omission as mentioned in sub-paragraph (1); and
 - “**train operator**” means any person who is authorised to act as the operator of a train by a licence under section 8 of the Railways Act 1993.
 
-**49.** Network Rail must, on receipt of a request from the undertaker, from time to time provide the undertaker free of charge with written estimates of the costs, charges, expenses and other liabilities for which the undertaker is or will become liable under this Part of this Schedule (including the amount of the relevant costs mentioned in paragraph 48 of this Part of this Schedule) and with such information as may reasonably enable the undertaker to assess the reasonableness of any such estimate or claim made or to be made pursuant to this Part of this Schedule (including any claim relating to those relevant costs).
+**49.**[^c-b78da930156128c4cc08128416a39802] Network Rail must, on receipt of a request from the undertaker, from time to time provide the undertaker free of charge with written estimates of the costs, charges, expenses and other liabilities for which the undertaker is or will become liable under this Part of this Schedule (including the amount of the relevant costs mentioned in paragraph 48 of this Part of this Schedule) and with such information as may reasonably enable the undertaker to assess the reasonableness of any such estimate or claim made or to be made pursuant to this Part of this Schedule (including any claim relating to those relevant costs).
 
-**50.** In the assessment of any sums payable to Network Rail under this Part of this Schedule there must not be taken into account any increase in the sums claimed that is attributable to any action taken by or any agreement entered into by Network Rail if that action or agreement was not reasonably necessary and was taken or entered into with a view to obtaining the payment of those sums by the undertaker under this Part of this Schedule or increasing the sums so payable.
+**50.**[^c-e9c819047ff85cedcaefa8d97fe80b10] In the assessment of any sums payable to Network Rail under this Part of this Schedule there must not be taken into account any increase in the sums claimed that is attributable to any action taken by or any agreement entered into by Network Rail if that action or agreement was not reasonably necessary and was taken or entered into with a view to obtaining the payment of those sums by the undertaker under this Part of this Schedule or increasing the sums so payable.
 
-**51.** The undertaker and Network Rail may, subject in the case of Network Rail to compliance with the terms of its network licence, enter into, and carry into effect, agreements for the transfer to the undertaker of—
+**51.**[^c-ba345676f3c452f4057a7bd997f22f26] The undertaker and Network Rail may, subject in the case of Network Rail to compliance with the terms of its network licence, enter into, and carry into effect, agreements for the transfer to the undertaker of—
 
 - (a) any railway property shown on the works and land plans and described in the book of reference;
 - (b) any lands, works or other property held in connection with any such railway property; and
 - (c) any rights and obligations (whether or not statutory) of Network Rail relating to any railway property or any lands, works or other property referred to in this paragraph.
 
-**52.** Nothing in this Order, or in any enactment incorporated with or applied by this Order, prejudices or affects the operation of Part 1 (the provision of railway services) of the Railways Act 1993.
+**52.**[^c-6f0eaaa6941c1debdc69738ccedc0517] Nothing in this Order, or in any enactment incorporated with or applied by this Order, prejudices or affects the operation of Part 1 (the provision of railway services) of the Railways Act 1993.
 
-**53.** The undertaker must give written notice to Network Rail if any application is proposed to be made by the undertaker for the Secretary of State’s consent which includes any railway land, under article 8 (transfer of benefit of Order) of this Order and any such notice must be given no later than 28 days before any such application is made and must describe or give (as appropriate)—
+**53.**[^c-a13cbc7517865723d9edb971ea8fae31] The undertaker must give written notice to Network Rail if any application is proposed to be made by the undertaker for the Secretary of State’s consent which includes any railway land, under article 8 (transfer of benefit of Order) of this Order and any such notice must be given no later than 28 days before any such application is made and must describe or give (as appropriate)—
 
 - (a) the nature of the application to be made;
 - (b) the extent of the geographical area to which the application relates; and
 - (c) the name and address of the person acting for the Secretary of State to whom the application is to be made.
 
-**54.** The undertaker must no later than 28 days from the date that the plans submitted to and certified by the Secretary of State in accordance with article 51 (certification of plans, etc.) are certified by the Secretary of State, provide a set of those plans to Network Rail via email or by USB.
+**54.**[^c-e1b4971ef6c5b715f77b86813e948447] The undertaker must no later than 28 days from the date that the plans submitted to and certified by the Secretary of State in accordance with article 51 (certification of plans, etc.) are certified by the Secretary of State, provide a set of those plans to Network Rail via email or by USB.
 
 ### PART 5 — FOR THE PROTECTION OF NATIONAL HIGHWAYS LIMITED
 
-#### 55. Application etc.,
+#### 55. Application etc.,[^c-7afa53500cc74776bedcd59c7d591b65]
 
 (1) The provisions of this Part of this Schedule apply for the protection of National Highways and have effect unless otherwise agreed in writing between the undertaker and National Highways.
 
 (2) Except where expressly amended by this Order the operation of the powers and duties of National Highways or the Secretary of State under the 1980 Act, the 1984 Act, the 1991 Act, the Transport Act 2000[^f00109], or Town and Country Planning (General Permitted Development) (England) Order 2015[^f00110] which shall continue to apply in respect of the exercise of all National Highways’ statutory functions.
 
-#### 56. Interpretation
+#### 56. Interpretation[^c-1f2a263ec540b497473063d2c5060160]
 
 (1) Where the terms defined in article 2 (*interpretation*) of this Order are inconsistent with sub-paragraph (2), the latter prevail.
 
@@ -669,17 +673,17 @@ and the undertaker must indemnify and keep indemnified Network Rail from and aga
 - “**utilities**” means any pipes, wires, cables or equipment belonging to any person or body having power or consent to undertake street works under the 1991 Act; and
 - “**winter maintenance**” means maintenance of the road surface to deal with snow and ice.
 
-#### 57. General
+#### 57. General[^c-770e877e56538d03caa5c11e1528e196]
 
 The undertaker acknowledges that parts of the works authorised by this Order affect or may affect parts of the strategic road network in respect of which National Highways have appointed the highway operations and maintenance contractor.
 
-**58.** References to any standards, manuals, contracts, Regulations and Directives including to specific standards forming part of the DMRB are, for the purposes of this Part of this Schedule, to be construed as a reference to the same as amended, substituted or replaced, and with such modifications as are required in those circumstances.
+**58.**[^c-bad6654a649d540bb8cc3c440aa911d1] References to any standards, manuals, contracts, Regulations and Directives including to specific standards forming part of the DMRB are, for the purposes of this Part of this Schedule, to be construed as a reference to the same as amended, substituted or replaced, and with such modifications as are required in those circumstances.
 
-#### 59. Works outside the Order limits
+#### 59. Works outside the Order limits[^c-f8eb8700edbc2cf4cbb9c0556cc9b90d]
 
 If the undertaker proposes to carry out works to the strategic road network that are outside of the Order Limits in connection with the authorised development, the undertaker must enter into an agreement with National Highways in respect of the carrying out of those works prior to the commencement of those works. For the avoidance of doubt, the reference to works in this paragraph 59 does not include traffic regulation orders identified on the access and traffic regulation order plans.
 
-#### 60. Prior approvals and security
+#### 60. Prior approvals and security[^c-736ddfe8bdc18f79e5d45f4ec640a663]
 
 (1) The specified works must not commence until in respect of that part of the specified work, save where an item in (a) to (j) is agreed by National Highways and the undertaker as not being relevant to that part of the specified works—
 
@@ -724,7 +728,7 @@ over any part of the strategic road network without the consent of National High
 
 (5) National Highways must provide the undertaker with a list, which is to be agreed between the parties acting reasonably, of all the structures, assets and pavements to be subject to both a condition survey and reasonable regime of monitoring pursuant to sub-paragraph (1)(j) before the first condition survey is conducted and the reasonable regime of monitoring is implemented.
 
-#### 61. Construction of the specified works
+#### 61. Construction of the specified works[^c-47ea43d1b344fa38070cf9b5e119883f]
 
 (1) The undertaker must give National Highways 28 days’ notice in writing of the date on which part of the specified works will start unless otherwise agreed by National Highways.
 
@@ -755,7 +759,7 @@ National Highways may by notice in writing require the undertaker, at the undert
 
 (10) The undertaker must notify National Highways if it fails to complete the specified works in accordance with the agreed programme pursuant to paragraph 60(1)(b) of this Part of this Schedule or suspends the carrying out of any specified work beyond a reasonable period of time and National Highways reserves the right to withdraw any road space booking granted to the undertaker to ensure compliance with its network occupancy requirements.
 
-#### 62. Payments
+#### 62. Payments[^c-cbd541c3ea6dbdaf939931637c93ed0c]
 
 (1) The undertaker must pay to National Highways a sum equal to the whole of any costs and expenses which National Highways incurs (including costs and expenses for using internal or external staff) in relation to the specified works and in relation to any approvals sought under this Order, or otherwise incurred under this Part of this Schedule, including—
 
@@ -782,7 +786,7 @@ together comprising the “NH costs”.
 - (a) if the final account shows a further sum as due to National Highways the undertaker must pay to National Highways the sum shown due to it;
 - (b) if the account shows that the payment or payments previously made by the undertaker have exceeded the costs incurred by National Highways, National Highways must refund the difference to the undertaker.
 
-#### 63. Provisional Certificate
+#### 63. Provisional Certificate[^c-d4e02c0fcbb189d882bf902df4ad4a8a]
 
 (1) Following any closure or partial closure of any part of the strategic road network for the purposes of carrying out the specified works, National Highways will carry out a site inspection to satisfy itself that the part of the strategic road network is, in its opinion, safe for traffic and the undertaker must comply with any requirements of National Highways prior to reopening of that part of the strategic road network.
 
@@ -806,11 +810,11 @@ National Highways must issue the provisional certificate (not to be unreasonably
 
 (6) The undertaker must submit a stage 4 road safety audits as required by and in line with the timescales stipulated in the road safety audit standard. The undertaker must comply with the findings of the stage 4 road safety audit and must provide updated as-built information to National Highways.
 
-#### 64. Opening
+#### 64. Opening[^c-bd3e1abe59c39f2a4671c73d3c6c988c]
 
 The undertaker must notify National Highways not less than 14 days in advance of the intended date of opening to the public of part (a) of the specified works and the undertaker must notify National Highways of the actual date part (a) of the specified works will be opened to the public within 14 days of that date.
 
-#### 65. Final condition survey
+#### 65. Final condition survey[^c-6432897abb2d2ee40314f9d550491219]
 
 (1) The undertaker must, as soon as reasonably practicable after making its application for a provisional certificate pursuant to paragraph 63(2), arrange for the highways structures and assets that were the subject of the condition survey to be re-surveyed and must submit the re-survey to National Highways for its approval. The re-survey will include a renewed geotechnical assessment required by DMRB CD622 or its equivalent if the specified works include any works beneath the strategic road network.
 
@@ -822,7 +826,7 @@ The undertaker must notify National Highways not less than 14 days in advance of
 
 (5) The undertaker must make available to National Highways upon request copies of any survey or inspection reports produced pursuant to any inspection or survey of any of the specified work following its completion that the undertaker may from time to time carry out.
 
-#### 66. Defects Period
+#### 66. Defects Period[^c-8db5667db51bb03787766d015949a59b]
 
 (1) The undertaker must at its own expense remedy any defects in the specified works as are reasonably required by National Highways to be remedied during the defects period. All identified defects must be remedied in accordance with the following timescales—
 
@@ -832,7 +836,7 @@ The undertaker must notify National Highways not less than 14 days in advance of
 
 (2) On the issue of the provisional certificate National Highways has responsibility for maintenance of the strategic road network save for any soft landscaping works which must be established and which must thereafter be maintained for a period of 3 years by and at the expense of the undertaker.
 
-#### 67. Final Certificate
+#### 67. Final Certificate[^c-101ac58a46351f1f6b47547e493c7cc2]
 
 (1) The undertaker must apply to National Highways for the final certificate no sooner than 12 months from the date of the provisional certificate.
 
@@ -845,24 +849,24 @@ The undertaker must notify National Highways not less than 14 days in advance of
 
 (4) When National Highways is satisfied that any defects or damage arising from defects during the defects period and any defects notified to the undertaker pursuant to sub-paragraph (2) and any remedial works required as a result of the stage 4 road safety audit have been made good to the satisfaction of National Highways, National Highways must issue the final certificate, such certificate not to be unreasonably withheld or delayed, after which the bond shall be released in full.
 
-#### 68. Security
+#### 68. Security[^c-c2e0cf7cb94158f2feeba4b12878fe2b]
 
 The specified works must not commence until—
 
 - (a) the undertaker procures that the specified works are secured by a bond from a bondsman first approved by National Highways in the agreed form between the undertaker and National Highways, to indemnify National Highways against all losses, damages, costs or expenses arising from any breach of any one or more of the obligations of the undertaker in respect of the exercise of the powers under this Order and the specified works under the provisions of this Part of this Schedule provided that the maximum liability of the bond must not exceed the bond sum; and
 - (b) the undertaker has provided the cash surety which may be utilised by National Highways in the event of the undertaker failing to meet its obligations to make payments under paragraph 62 of this Part of this Schedule or to carry out works the need for which arises from a breach of one or more of the obligations of the undertaker under the provisions of this Part of this Schedule.
 
-#### 69. Commuted sums
+#### 69. Commuted sums[^c-25b991eba01087d85e6acc20e1fdf380]
 
 (1) National Highways must provide to the undertaker an estimate of the commuted sum, calculated in accordance with FS Guidance S278 Commuted Lump Sum Calculation Method dated 18 January 2010 or any successor guidance, prior to the commencement of the specified works.
 
 (2) The undertaker must pay to National Highways the commuted sum prior to the issue of the provisional certificate.
 
-#### 70. Insurance
+#### 70. Insurance[^c-e03e267b0364994aebe2a7cf79a401c8]
 
 Prior to the commencement of the specified works the undertaker must effect public liability insurance with an insurer in the minimum sum of £10,000,000.00 (ten million pounds) in respect of any one claim against any legal liability for damage, loss or injury to any property or any person as a direct result of the execution of the specified works or use of the strategic road network by the undertaker.
 
-#### 71. Indemnity
+#### 71. Indemnity[^c-cf4bd067fd63a284260c1e676864ed85]
 
 (1) The undertaker must indemnify National Highways from and against all costs, claims, expenses, damages, losses and liabilities directly suffered by National Highways arising from the construction, maintenance or use of the specified works or exercise of or failure to exercise any power under this Order within 30 days of demand provided that—
 
@@ -871,7 +875,7 @@ Prior to the commencement of the specified works the undertaker must effect publ
 
 (2) The indemnity provided by this clause shall not apply in respect of any cost, expense, damage, loss and/or liability which may arise out of or be incidental to any negligent or defective act, default or omission on the part of National Highways, its agents, workmen or employees.
 
-#### 72. Maintenance of the specified works
+#### 72. Maintenance of the specified works[^c-a44fbcd33fa859bb9f939e22a0ecac59]
 
 (1) The undertaker must, prior to the commencement of any works of maintenance to the specified works, give National Highways 28 days’ notice in writing of the date on which those works will start unless otherwise agreed by National Highways, acting reasonably.
 
@@ -881,11 +885,11 @@ Prior to the commencement of the specified works the undertaker must effect publ
 
 (4) The provisions of paragraph 64 of this Part of this Schedule shall apply to the opening of any part of the strategic road network following occupation of any road space under this paragraph 72.
 
-#### 73. Land or rights
+#### 73. Land or rights[^c-db768a05dfb8b016912087dd0f1a82e6]
 
 If the transfer of any land from or to National Highways or the grant of rights in, on, over or under land for the benefit of the undertaker is required in respect of the specified works, National Highways and the undertaker hereby agree to cooperate in the execution of any transfer or deed of grant or easement as may be necessary. National Highways further agrees that the undertaker may exercise any powers under Part 5 of this Order as may be necessary for the acquisition of such rights.
 
-#### 74. Expert Determination
+#### 74. Expert Determination[^c-329129ceca83a0685ce0b6736875cc07]
 
 (1) Save as set out in sub-paragraph (6), article 52 (arbitration) of the Order does not apply to this Part of this Schedule.
 
@@ -908,11 +912,11 @@ If the transfer of any land from or to National Highways or the grant of rights 
 
 ### PART 6 — FOR THE PROTECTION OF LOCAL HIGHWAY AUTHORITIES
 
-#### 75. Application etc.
+#### 75. Application etc.[^c-766cbb6fc4f0c4621881bcf3eb024ad8]
 
 The provisions of this Part of this Schedule apply for the protection of the local highway authority and have effect unless otherwise agreed in writing between the undertaker and the local highway authority.
 
-#### 76. Interpretation
+#### 76. Interpretation[^c-d317f3dc53dd83fd94e98cb23925a3ae]
 
 (1) Where the terms defined in article 2 (interpretation) of this Order are inconsistent with sub-paragraph (2), the latter prevail.
 
@@ -966,12 +970,12 @@ The provisions of this Part of this Schedule apply for the protection of the loc
 - “**works estimate**” means in relation to each part of the specified works the sum specified in the bill of quantities for the relevant part of the specified works in accordance with paragraph 102(5) of this Part of this Schedule;
 - “**works sum**” means a sum equivalent to the works estimate plus 10% (contingency).
 
-**77.** (1) Wherever in this Part of this Schedule provision is made with respect to the approval or consent of the local highway authority, that approval or consent must—
+**77.**[^c-e671eae59d43d137516fa669b9f67cea] (1) Wherever in this Part of this Schedule provision is made with respect to the approval or consent of the local highway authority, that approval or consent must—
 
 - (a) not be unreasonably withheld or delayed; and
 - (b) be in writing and subject to such reasonable terms and conditions as the local highway authority may require.
 
-#### 78. Dispositions
+#### 78. Dispositions[^c-5e04807e7f8f1d71db12887897596bf3]
 
 (1) Until issue (or deemed issue) of the final certificate the undertaker must give the local highway authority written notice of any disposition of any legal interest in the land adjacent to the specified works within 15 working days of completion of such disposals save in the following circumstances—
 
@@ -985,7 +989,7 @@ The provisions of this Part of this Schedule apply for the protection of the loc
   - (ii) a compulsory sale or acquisition (whether permanent or temporary);
   - (iii) the grant of a garage lease with the use restricted to use in association with a dwelling.
 
-#### 79. Prior approvals and security
+#### 79. Prior approvals and security[^c-a4c41790d98a46882fa45811b58f770b]
 
 (1) The specified works must not commence until in respect of that part of the specified works—
 
@@ -1005,7 +1009,7 @@ The provisions of this Part of this Schedule apply for the protection of the loc
 
 (5) The undertaker must include in any submission made to the local highway authority under this paragraph 79 a statement that the provisions of sub-paragraph (2) apply and if the submission fails to include such statement the provisions of sub-paragraph (2) will not apply.
 
-#### 80. Construction of the specified works
+#### 80. Construction of the specified works[^c-0069e3f974e65aed9c630562c747fd7d]
 
 (1) The undertaker must carry out the specified works as follows—
 
@@ -1041,7 +1045,7 @@ The provisions of this Part of this Schedule apply for the protection of the loc
 - (h) ensure that all operations reasonably necessary for the execution of the specified works must insofar as is reasonably practicable be carried on so as not to interfere unnecessarily or improperly with the public convenience or the access to or use or occupation of local highway or private roads and footpaths; and
 - (i) provide road markings on each applicable local highway at the time and in the manner to be determined by the local highway authority.
 
-#### 81. Programme and method statement/commencement of the specified works
+#### 81. Programme and method statement/commencement of the specified works[^c-e51eb9ab639f09d2bad09405f2f41c8a]
 
 (1) Prior to commencing any of the specified works the undertaker must produce—
 
@@ -1067,7 +1071,7 @@ The provisions of this Part of this Schedule apply for the protection of the loc
 
 (8) The undertaker must include in any submission made to the local highway authority under this paragraph 81 a statement that the provisions of sub-paragraph (5) apply and if the submission fails to include such statement the provisions of sub-paragraph (5) will not apply.
 
-#### 82. Deviations from approved programme and method statement and traffic management proposals
+#### 82. Deviations from approved programme and method statement and traffic management proposals[^c-fe8f843f477ccea2da8abff7a680c38a]
 
 (1) If following approval (or deemed approval) of the programme the undertaker wishes to review, change, alter or amend the approved programme, method statement and/or detailed traffic proposal the undertaker must submit revised details to the local highway authority for its approval at least 25 working days before the intended implementing of such revisions.
 
@@ -1077,11 +1081,11 @@ The provisions of this Part of this Schedule apply for the protection of the loc
 
 (4) The undertaker must include in any submission made to the local highway authority under this paragraph 82 a statement that the provisions of sub-paragraph (2) apply and if the submission fails to include such statement the provisions of sub-paragraph (2) will not apply.
 
-#### 83. Completion of the works
+#### 83. Completion of the works[^c-bbf1b77bfb722fd9aa2e3c3e9c4e5874]
 
 The undertaker must complete the specified works in accordance with the approved programme and method statement and traffic management proposals.
 
-#### 84. Access, inspection and testing
+#### 84. Access, inspection and testing[^c-565adb37d867cb138d55ddce80a8172d]
 
 (1) The undertaker must during the progress of the specified works upon reasonable request give or procure for the local highway authority free access to each and every part of the specified works and permit the local highway authority to inspect the specified works as they proceed and all materials used or intended to be used therein and must give effect to any reasonable and proper requirements made or reasonable and proper direction given by the local highway authority to conform to the programme, the specification and the approved drawings.
 
@@ -1099,17 +1103,17 @@ The undertaker must complete the specified works in accordance with the approved
 
 (8) The undertaker must include in any request made to the local highway authority under this paragraph 84 a statement that the provisions of sub-paragraph (3) apply and if the request fails to include such statement the provisions of sub-paragraph (3) will not apply.
 
-#### 85. Inspection and testing (covered work and foundations)
+#### 85. Inspection and testing (covered work and foundations)[^c-63cf3654bff8d01486dc760c0d36cbc6]
 
 During the construction of the specified works and prior to the issue (or deemed issue) of any provisional certificate of completion the undertaker must upon reasonable request from the local highway authority open up or expose any of the specified works which may have been covered up without previously being inspected by the local highway authority.
 
-#### 86. Statutory undertakers (highways)
+#### 86. Statutory undertakers (highways)[^c-d1cdd2276679f8d38b74765fb7640b3e]
 
 (1) During construction of the specified works prior to the issue (or deemed issue) of any provisional certificate of completion the undertaker must at no cost to the local highway authority carry out or procure the carrying out of such works of protection or alteration as are necessary as a result of the construction of the specified works to the plant, equipment and other apparatus of a statutory undertaker (highways) on the site of the specified works.
 
 (2) The undertaker must cause all new highway or other drains or sewers, gas and water mains, pipes, electric cables (if any) or telecommunications cables and ducts (if any) or other apparatus which are to be laid by the undertaker under the specified works together with all necessary connections from them to the boundary of the specified works to be laid under the specified works before the foundation of the specified works are laid and must also cause the connections from electric cables to street lamps to be laid before the paving of any footways comprised in the specified works is carried out.
 
-#### 87. Progress of the specified works
+#### 87. Progress of the specified works[^c-307017a5e7e7294b6858070945392915]
 
 (1) The undertaker must keep the local highway authority regularly informed of—
 
@@ -1119,7 +1123,7 @@ During the construction of the specified works and prior to the issue (or deemed
 
 (2) The undertaker must arrange for site meetings to be held as necessary between the local highway authority, the undertaker, the contractor and the project team in order to discuss the carrying out and execution of the specified works in accordance with the provisions of this Part of this Schedule.
 
-#### 88. Provisional Certificate of Completion
+#### 88. Provisional Certificate of Completion[^c-2a0545eb082dc4f1e9e62c9dc0efc312]
 
 (1) Subject to sub-paragraph (2) when the local highway authority is notified by the undertaker that the specified works have been substantially completed which must mean that the specified works can be permanently used for the purpose and operate in the manner for which they were designed and the undertaker must clear away and remove from the site of the specified works all construction, plant and temporary works of every kind and leave the specified works in a good workmanlike condition and fully suitable for use as a public highway to the satisfaction of the local highway authority and traffic management measures have been removed from the site of the specified works the local highway authority must inspect the specified works as soon as is reasonably practicable (and in any event within 40 working days).
 
@@ -1146,7 +1150,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (10) The undertaker must include in any notification or request for inspection made to the local highway authority under this paragraph 88 a statement that the provisions of sub-paragraphs (3), (4) and/or (8) apply (as applicable) and if the notification or request fails to include such statement the provisions of sub-paragraph (3), (4) and/or (8) (as applicable) will not apply.
 
-#### 89. Maintenance and defects correction
+#### 89. Maintenance and defects correction[^c-c2f4bd8f055c4fe925c0eb3e4c8a1dc7]
 
 (1) The undertaker must at its own expense maintain to the satisfaction of the local highway authority all the specified works undertaken during the maintenance period.
 
@@ -1158,7 +1162,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (5) On receipt of a written request from the local highway authority the undertaker must allow access to the specified works for the purpose of conducting at the undertaker’s expense any reasonably required borehole test and the undertaker must be responsible for reinstatement of the specified works.
 
-#### 90. Stage 4 safety audit
+#### 90. Stage 4 safety audit[^c-a4fd03952e9b30f84d69230ba120e24b]
 
 (1) The undertaker must notify the local highway authority upon expiry of the maintenance period and invite the local highway authority to inspect the specified works and to reasonably determine whether or not a stage 4 safety audit is required.
 
@@ -1172,7 +1176,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (6) As soon as is reasonably practicable (and in any event within 40 working days) following the invitation to which sub-paragraph (5) refers, the local highway authority must further inspect the specified works.
 
-#### 91. Final Certificate
+#### 91. Final Certificate[^c-d95af9083392b3af22fee8281c6ea1eb]
 
 (1) If after the expiration of the maintenance period and if following the further inspection(s) referred to in paragraph 90 of this Part of this Schedule the specified works have been shown to be satisfactory and the defects have been remedied and the specified works reinstated and otherwise made good to the satisfaction of the local highway authority it must as soon as reasonably practicable issue the final certificate.
 
@@ -1189,7 +1193,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (5) The undertaker must include in any request for inspection made to the local highway authority under paragraphs 90(1) and/or 90(3) of this Part of this Schedule a statement that the provisions of sub-paragraphs (3) or (4) apply (as applicable) and if the notification or request fails to include such statement the provisions of sub-paragraph (3) or (4) (as applicable) will not apply.
 
-#### 92. Indemnity
+#### 92. Indemnity[^c-2ead02c2abb10a75d8c26f0c9b8341fd]
 
 (1) The undertaker must fully indemnify and keep indemnified—
 
@@ -1201,7 +1205,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (2) The indemnities specified in sub-paragraph (1) do not apply in respect of any actions, liabilities, claims, demands and proceedings that may arise as a result of the negligence of the local highway authority or any person authorised thereby.
 
-#### 93. Insurance
+#### 93. Insurance[^c-fe86a9c929369765e505107ab4a65cac]
 
 (1) The undertaker must take out and maintain(or must procure that the contractor takes out and maintain) and whenever required must produce to the local highway authority satisfactory evidence that it has so taken out and maintained insurances—
 
@@ -1214,7 +1218,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (4) Whenever insurance is arranged in the joint names of the parties or on terms containing provisions for indemnity to principals the party effecting such insurance shall procure that the subrogation rights of the insurers against the other party are waived and that such policy shall permit either the co-insured or the other party as the case may be to be joined to and be a party to any negotiations, litigation or arbitration upon the terms of the policy or any claim thereunder.
 
-#### 94. Variation to council specification and approved drawings
+#### 94. Variation to council specification and approved drawings[^c-e5c36f0e65af052a6f2083732099cf16]
 
 (1) Save as provided in sub-paragraph (2) and subject to sub-paragraph (5) the undertaker must not make any variations (that is to say any alterations or additions or omission of anything from the specification and approved drawings nor the use of any materials in substitution for any specified in the specification and approved drawings) without the local highway authority giving prior written approval thereto (such approval not to be unreasonably withheld or delayed).
 
@@ -1228,7 +1232,7 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (6) The undertaker must include in any submission made to the local highway authority under this paragraph 94 a statement that the provisions of sub-paragraph (5) applies and if the submission fails to include such statement the provisions of sub-paragraph (5) will not apply.
 
-#### 95. Default
+#### 95. Default[^c-ea09ecf44d388c15d225169b6b58fb97]
 
 (1) If the undertaker fails to complete or maintain the specified works in accordance with this Part of this Schedule the local highway authority (including its own employees or by contractors or otherwise) may after not less than thirty (30) working days’ notice in writing to the undertaker to carry out the specified works or any such part or parts thereof as is or are not completed by the undertaker in accordance with this Part of this Schedule and the undertaker must within twenty (20) working days of written demand pay to the local highway authority the total amount of the reasonable costs and expenses incurred or to be incurred by the local highway authority in completing the specified works or if such payment is not made the local highway authority must recover the total amount of the reasonable costs from the cash deposit in accordance with paragraph 100 of this Part of this Schedule.
 
@@ -1240,25 +1244,25 @@ lying outside the limits of the local highway and the local highway authority mu
 
 (5) If within 20 working days after the undertaker requesting recommencement of the specified works following the receipt of a cessation of works notice pursuant to sub-paragraph (3) the local highway authority has not responded, the undertaker may recommence the specified works.
 
-#### 96. CDM Regulations
+#### 96. CDM Regulations[^c-dd5c76aa78352af2e9b6ed832fe4ead6]
 
 The undertaker shall assume the obligations of the client for the purposes of the CDM Regulations and shall ensure that the execution of the specified works complies with the CDM Regulations and in the course of carrying out those obligations the undertaker shall act as principal designer and appoint a principal contractor in respect of the specified works in accordance with the CDM Regulations.
 
-#### 97. Telecommunications apparatus
+#### 97. Telecommunications apparatus[^c-c711af1cbe79fcb7bd9a4a2bf9403caf]
 
 Save as provided in the specification and approved drawings the undertaker must not at any time give consent to any telecommunications company for the installation of any services in the specified works without the prior written consent in writing of the local highway authority such consent not to be unreasonably withheld or delayed.
 
-#### 98. Commuted sum and asset fees
+#### 98. Commuted sum and asset fees[^c-befe199379ddb56e1ddd3f3ec0e4f425]
 
 (1) If a commuted sum is required by the local highway authority the undertaker will pay the agreed commuted sum to the local highway authority prior to commencement of the part of the specified works to which the commuted sum relates.
 
 (2) The undertaker shall pay the asset management fee and the asset planning fee to the local highway authority prior to commencement of the specified works.
 
-#### 99. Safety Audit Costs
+#### 99. Safety Audit Costs[^c-9bd05dfa912567e6bb5828c4360cbb96]
 
 The undertaker must within 10 working days of the local highway authority’s request pay all costs incurred by the local highway authority in undertaking any road safety audit (whatever their stage) which shall include all costs incurred in testing of materials.
 
-#### 100. Cash Deposit
+#### 100. Cash Deposit[^c-01e01ee6914c809a839395729d10a5ee]
 
 (1) The undertaker shall prior to the commencement of any of the specified works deposit with the local highway authority the cash deposit as security for the performance by the undertaker of its obligations in this Part of this Schedule provided that if the undertaker—
 
@@ -1276,7 +1280,7 @@ the cash deposit plus any accrued interest (at a rate of 1% below the Bank of En
 
 (5) The remainder of the cash deposit shall subject to sub-paragraph (1) be refunded in full upon issue of the final certificate by the local highway authority.
 
-#### 101. Dispute provisions
+#### 101. Dispute provisions[^c-de7f4337f637e477c41318a3b03c87c6]
 
 (1) Article 52 (Arbitration) of the Order does not apply to this Part of this Schedule.
 
@@ -1291,7 +1295,7 @@ the cash deposit plus any accrued interest (at a rate of 1% below the Bank of En
 
 (3) Nothing in this clause must prevent either party having recourse to law, including necessity for court action in relation to public safety.
 
-#### 102. Documents submitted for approval
+#### 102. Documents submitted for approval[^c-67b797a2e551eba5c4dd8cea4d4667b7]
 
 (1) Any documents submitted by the undertaker to the local highway authority shall conform to the following requirements—
 
@@ -1311,7 +1315,7 @@ the cash deposit plus any accrued interest (at a rate of 1% below the Bank of En
 
 and this figure will be the works estimate.
 
-#### 103. Agreement Fee
+#### 103. Agreement Fee[^c-e2014f777429471db7088f63ca67835c]
 
 (1) The undertaker will pay to the local highway authority upon technical submission an amount being 50% of the undertaker’s reasonable calculation of the agreement fee.
 
@@ -1321,11 +1325,11 @@ and this figure will be the works estimate.
 
 (4) The deeming provisions to which paragraph 79(2) of this Part of this Schedule refers shall not apply to the technical submission to which sub-paragraph (1) refers unless and until the undertaker has paid the agreement fee in full to the local highway authority in accordance with this paragraph 103 provided that this sub-paragraph does not affect such deeming provisions insofar as they relate to approval of the works estimate (or any other approval required to be given) by the local highway authority.
 
-#### 104. Additional technical vetting costs
+#### 104. Additional technical vetting costs[^c-e80031c39cff1f1ac95ebb4d34a56138]
 
 Additional technical vetting costs are applicable in respect of all road safety audits, structures, traffic signals and street lighting within the local highway.
 
-#### 105. Submissions of Drawings
+#### 105. Submissions of Drawings[^c-40247855cbb9fae58eb5928f9ef04101]
 
 (1) The undertaker must supply electronic versions of the drawings and all other information required.
 
@@ -1351,7 +1355,7 @@ Additional technical vetting costs are applicable in respect of all road safety 
 - (i) general arrangement drawing showing location and nature of utilities/ statutory undertakers’ apparatus; and
 - (j) all changes to drawings through the technical vetting process must be clouded in red.
 
-#### 106. As built drawings
+#### 106. As built drawings[^c-6b9450837d5ae20864ea19eb4ca69e6f]
 
 (1) The undertaker will immediately prior to the issuing of the final certificate for each of the specified works at a specific specified works location provide to the local highway authority six copies of an as built drawing at a true scale of not less than 1:500, showing the following information—
 
@@ -1362,14 +1366,14 @@ Additional technical vetting costs are applicable in respect of all road safety 
 
 ### PART 7 — FOR THE PROTECTION OF THE RELEVANT NAVIGATION AUTHORITY
 
-**107.** For the protection of the relevant navigation authority the following provisions of this Part of this Schedule shall, unless otherwise agreed in writing between the undertaker and the relevant navigation authority, have effect.
+**107.**[^c-1739453f8a849942ba12c80220150aeb] For the protection of the relevant navigation authority the following provisions of this Part of this Schedule shall, unless otherwise agreed in writing between the undertaker and the relevant navigation authority, have effect.
 
-**108.** In this Part of this Schedule—
+**108.**[^c-e172308a724591b1960f92b0d34c5b33] In this Part of this Schedule—
 
 - “**river work**” means any works forming part of the authorised development which are in or over the river Cam or which require interference with the movement of river traffic on the river Cam;
 - “**temporary river work**” means those river works which are temporary in nature and which do not form part of the permanent works in or over the river Cam.
 
-#### 109. River works
+#### 109. River works[^c-0239bd92f2c41c5404d6e010faa97e62]
 
 (1) Save in an emergency, the undertaker will not commence any river work until—
 
@@ -1394,7 +1398,7 @@ Additional technical vetting costs are applicable in respect of all road safety 
 - (a) deposit in or allow to fall or be washed into the river Cam any gravel, soil or other material except to the extent permitted by this Order; and
 - (b) discharge or allow to escape either directly or indirectly into the river Cam any offensive or injurious matter.
 
-#### 110. Details for approval
+#### 110. Details for approval[^c-f9d5d299664288422c6f58947d414337]
 
 (1) The undertaker must, at the same time as the provision of the plans pursuant to paragraph 109(1)(a) of this Part of this Schedule, provide for the approval of the relevant navigation authority—
 
@@ -1409,15 +1413,15 @@ Additional technical vetting costs are applicable in respect of all road safety 
 
 (5) The undertaker must pay the relevant navigation authority a sum equal to the whole of any costs and expenses reasonably and properly incurred by the relevant navigation authority in relation to any approvals sought under this paragraph 110 within 30 days of written evidence of such costs and expenses.
 
-#### 111. Intention to commence Work No. 31 and Work No. 32
+#### 111. Intention to commence Work No. 31 and Work No. 32[^c-bd908f263a2f859429e681229fd2edbf]
 
 The undertaker will provide to the relevant navigation authority at least 42 days’ written notice of the intention to commence Work No. 31 and Work No. 32.
 
-#### 112. Expenses
+#### 112. Expenses[^c-b21f3728831df401411f2d3a8d99e1fd]
 
 Any reasonable and proper additional expenses not otherwise provided for in this Part of this Schedule which the relevant navigation authority incurs in managing or maintaining the river under any powers existing at the making of this Order by reason of the construction of any river work or temporary river work must be repaid by the undertaker to the relevant navigation authority (but subject to the submission to the undertaker, to its reasonable satisfaction, of written evidence that the additional expenses are a direct result of the construction of the river work or temporary river work and on the proviso that there will be no double recovery).
 
-#### 113. Indemnity
+#### 113. Indemnity[^c-3ec7c67dc080efb9b8577b5469df65b0]
 
 (1) Subject to the provisions of this paragraph 113, the undertaker agrees to indemnify the relevant navigation authority from and against such charges, claims, demands, damages, expenses, liabilities and losses, (together, “losses”) suffered or reasonably incurred by the relevant navigation authority to the extent that any losses are directly caused by—
 
@@ -1435,15 +1439,15 @@ Any reasonable and proper additional expenses not otherwise provided for in this
 
 (4) The relevant navigation authority must give to the undertaker notice in writing of any losses for which the undertaker may be liable under this paragraph 113 as soon as reasonably possible and no settlement or compromise of them may be made without the prior written consent of the undertaker which, if it notifies the relevant navigation authority that it desires to do so, shall have the sole conduct of any settlement or compromise or of any proceedings necessary to resist the claim or demand provided that no settlement or compromise of any such claim or demand shall be made without the consent of the relevant navigation authority (which shall not be unreasonably withheld). If consent is not given by the undertaker, the relevant navigation authority shall diligently defend such claim or demand.
 
-#### 114. Disputes
+#### 114. Disputes[^c-3ef5b34bf92768417b492a31269285bc]
 
 Any difference arising between the undertaker and the relevant navigation authority under this Part of this Schedule (other than a difference as to the meaning or construction of this Part of this Schedule) must be referred to and settled by arbitration in accordance with article 52 (arbitration).
 
 ### PART 8 — FOR THE PROTECTION OF OPERATORS OF ELECTRONIC COMMUNICATIONS CODE NETWORKS
 
-**115.** For the protection of any operator, the following provisions have effect, unless otherwise agreed in writing, between the undertaker and the operator.
+**115.**[^c-a4df83e0ed9edfc76e8fee62e4224f64] For the protection of any operator, the following provisions have effect, unless otherwise agreed in writing, between the undertaker and the operator.
 
-**116.** In this Part of this Schedule—
+**116.**[^c-5aa6d0856a8d95f115b12fe63337cbe5] In this Part of this Schedule—
 
 - “**the 2003 Act**” means the Communications Act 2003;
 - “**the code rights**” has the same meaning as in the paragraph 3 of the electronic communications code[^f00117];
@@ -1456,9 +1460,9 @@ Any difference arising between the undertaker and the relevant navigation author
 - “**infrastructure system**” has the same meaning as in the electronic communications code and references to providing an infrastructure system are to be construed in accordance with paragraph 7(2) of that code; and
 - “**operator**” means the operator of an electronic communications code network.
 
-**117.** The exercise of the powers conferred by this Order is subject to Part 10 (undertaker’s works affecting electronic communications apparatus) of the electronic communications code.
+**117.**[^c-1b40a79ab90776082583df32dc130cc5] The exercise of the powers conferred by this Order is subject to Part 10 (undertaker’s works affecting electronic communications apparatus) of the electronic communications code.
 
-**118.** (1) Subject to sub-paragraph (2) and paragraph 119 of this Part of this Schedule, if as a result of the authorised development or its construction, or of any subsidence resulting from any of the authorised development—
+**118.**[^c-2c9e50cff15bb80d3a849d7356e54d0f] (1) Subject to sub-paragraph (2) and paragraph 119 of this Part of this Schedule, if as a result of the authorised development or its construction, or of any subsidence resulting from any of the authorised development—
 
 - (a) any damage is caused to any electronic communications apparatus belonging to an operator (other than apparatus the repair of which is not reasonably necessary in view of its intended removal for the purposed of the authorised development), or other property of an operator; or
 - (b) there is any interruption in the supply of the service supplied by an operator,
@@ -1467,24 +1471,24 @@ the undertaker, must bear and pay the cost reasonably incurred by the operator i
 
 (2) Nothing in sub-paragraph (1) imposes any liability on the undertaker with respect to any damage or interruption to the extent that it is attributable to the act, neglect or default of an operator, its officers, servants, contractors or agents.
 
-**119.** The operator must give the undertaker reasonable notice of any such claim or demand and no settlement or compromise of the claim or demand is to be made without the consent of the undertaker and if such consent is withheld the undertaker has the sole conduct of any settlement or compromise or of any proceedings necessary to resist the claim or demand.
+**119.**[^c-ed245d80e42024d21c1e5c9ccceed950] The operator must give the undertaker reasonable notice of any such claim or demand and no settlement or compromise of the claim or demand is to be made without the consent of the undertaker and if such consent is withheld the undertaker has the sole conduct of any settlement or compromise or of any proceedings necessary to resist the claim or demand.
 
-**120.** Any difference arising between the undertaker and the operator under this Part of this Schedule must be referred to and settled by arbitration under article 52 (arbitration).
+**120.**[^c-0d2d2acc092371869034b35cbd9f2b43] Any difference arising between the undertaker and the operator under this Part of this Schedule must be referred to and settled by arbitration under article 52 (arbitration).
 
-**121.** This Part of this Schedule does not apply to—
+**121.**[^c-490c2e08bc1fd1cf126aa74c043492f4] This Part of this Schedule does not apply to—
 
 - (a) any apparatus in respect of which the relations between the undertaker and an operator are regulated by the provisions of Part 3 of the 1991 Act; or
 - (b) any damage, or any interruption, caused by electro-magnetic interference arising from the construction or use of the authorised development.
 
-**122.** Nothing in this Part of this Schedule affects the provisions of any enactment or agreement regulating the relations between the undertaker and an operator in respect of any apparatus in land belonging to the undertaker on the date on which this Order is made.
+**122.**[^c-a9531667481bed3ccf66826bcd9294bf] Nothing in this Part of this Schedule affects the provisions of any enactment or agreement regulating the relations between the undertaker and an operator in respect of any apparatus in land belonging to the undertaker on the date on which this Order is made.
 
 ### PART 9 — FOR THE PROTECTION OF CAMBRIDGE WATER
 
-**123.** For the protection of Cambridge Water the following provisions of this Part of this Schedule have effect unless otherwise agreed in writing between the undertaker and Cambridge Water.
+**123.**[^c-bf6561713f8df19a83ac2597883a6e1c] For the protection of Cambridge Water the following provisions of this Part of this Schedule have effect unless otherwise agreed in writing between the undertaker and Cambridge Water.
 
-**124.** This Part of this Schedule does not apply to apparatus in respect of which the relations between the undertaker and Cambridge Water are regulated by the provisions of Part 3 of the Water Industry Act 1991.
+**124.**[^c-064de4d1c44008e7364d4093801f77e8] This Part of this Schedule does not apply to apparatus in respect of which the relations between the undertaker and Cambridge Water are regulated by the provisions of Part 3 of the Water Industry Act 1991.
 
-**125.** In this Part of this Schedule—
+**125.**[^c-3ee5b3541e15f0b60c293efb15c2af6c] In this Part of this Schedule—
 
 - “**alternative apparatus**” means alternative apparatus adequate to enable Cambridge Water to fulfil its statutory functions in no less efficient a manner than previously;
 - “**apparatus**” means any works, mains, pipes or other apparatus belonging to or maintained by Cambridge Water for the purposes of water supply and any drain or works vested in Cambridge Water under the Water Industry Act 1991 and any sewer which is so vested in Cambridge Water or is the subject of a notice of intention to adopt by Cambridge Water given under section 102(4)[^f00118] (adoption of sewers and disposal works) of that Act or an agreement to adopt by Cambridge Water made under section 104[^f00119] (agreements to adopt sewer, drain or sewage disposal works, at future date) of that Act, and includes a sludge main, disposal main (within the meaning of section 219[^f00120] (general interpretation) of that Act) or sewer outfall and any manholes, ventilating shafts, pumps or other accessories forming part of any such sewer, drain or works, and any structure in which apparatus is or is to be lodged or which gives or will give access to apparatus;
@@ -1494,11 +1498,11 @@ the undertaker, must bear and pay the cost reasonably incurred by the operator i
 - “**plan**” includes sections, drawings, specifications and method statements; and
 - “**standard protection strips**” means the strips of land falling the following distances to either side of the medial line of any relevant pipe or apparatus: 2.25 metres where the diameter of the pipe is less than 150 millimetres, 3.5 metres where the diameter of the pipe is between 150 and 450 millimetres, 5 metres where the diameter of the pipe is between 450 and 750 millimetres and 6 metres where the diameter of the pipe exceeds 750 millimetres.
 
-#### 126. Apparatus of Cambridge Water
+#### 126. Apparatus of Cambridge Water[^c-43c62548f0a56529eb3ae88efc1c937c]
 
 The undertaker must not interfere with, build over or build within 6 metres of any apparatus within the Order land or execute the placing, installation, bedding, packing, removal, connection or disconnection of any apparatus or execute any filling around the apparatus (where the apparatus is laid in a trench) within the standard protection strips unless otherwise agreed in writing with Cambridge Water.
 
-**127.** If, in the exercise of the powers conferred by this Order, the undertaker requires the alteration, extension, removal or re-location of any apparatus, then that alteration, extension, removal or re-location of any apparatus must not be implemented by the undertaker until—
+**127.**[^c-c1082da17f203cae420bc81b083a5347] If, in the exercise of the powers conferred by this Order, the undertaker requires the alteration, extension, removal or re-location of any apparatus, then that alteration, extension, removal or re-location of any apparatus must not be implemented by the undertaker until—
 
 - (a) any requirement for any permits under the Environmental Permitting (England and Wales) Regulations 2016 or other legislation and any other associated consents are obtained, and any approval or agreement required from Cambridge Water on alternative outfall locations as a result of such re-location are approved;
 - (b) the undertaker has made the appropriate application required under the Water Industry Act 1991 together with a plan and section of the works proposed and Cambridge Water has agreed all of the contractual documentation required under the Water Industry Act 1991; and
@@ -1506,13 +1510,13 @@ The undertaker must not interfere with, build over or build within 6 metres of a
 
 and such works to be executed only in accordance with the plan, section and description submitted and in accordance with the written approval of, and such reasonable requirements as may be made by Cambridge Water for the alteration or otherwise for the protection of the apparatus, or for securing access to it, and an officer of Cambridge Water is entitled to watch and inspect the execution of those works.
 
-**128.** Regardless of any provision in this Order or anything shown on any plan, the undertaker must not acquire any apparatus otherwise than by agreement.
+**128.**[^c-4a5cd8b6576b38f2ca93a177e5c685e5] Regardless of any provision in this Order or anything shown on any plan, the undertaker must not acquire any apparatus otherwise than by agreement.
 
-#### 129. Acquisition of land
+#### 129. Acquisition of land[^c-e0bdf703e6a717b6c4e2d07d5857f4f4]
 
 In the situation, where in exercise of the powers conferred by the Order, the undertaker acquires any interest in any land in which apparatus is placed, or which has the effect of impacting on any existing apparatus owned by Cambridge Water, and such apparatus is to be relocated, extended, removed or altered in any way, no alteration or extension can take place until the undertaker has given Cambridge Water written notice of that requirement and Cambridge Water has established to its reasonable satisfaction, contingency arrangement in order to conduct its functions for the duration of the works to relocate, extend, remove or alter the apparatus and for the avoidance of doubt the undertaker will indemnify Cambridge Water in respect of the costs of any such contingency arrangements reasonably required by Cambridge Water including any requirement to remove any existing apparatus.
 
-**130.** Where the undertaker is notifying Cambridge Water of any proposed works under this Part of this Schedule then unless otherwise agreed between the parties, the following will be provided to Cambridge Water—
+**130.**[^c-ed2faf056af4bb4c4386db5e06379e1f] Where the undertaker is notifying Cambridge Water of any proposed works under this Part of this Schedule then unless otherwise agreed between the parties, the following will be provided to Cambridge Water—
 
 - (a) the exact position of the works;
 - (b) the level at which they are proposed to be constructed, renewed or moved;
@@ -1521,17 +1525,17 @@ In the situation, where in exercise of the powers conferred by the Order, the un
 - (e) detailed drawings showing the alterations proposed to the apparatus; and
 - (f) any maintenance required.
 
-**131.** Before extinguishing any existing rights for Cambridge Water to use, keep, inspect, renew and maintain its apparatus in the Order land, the undertaker must, with the agreement of Cambridge Water, create a new right to use, keep, inspect, renew and maintain the apparatus and such right must not be materially more onerous for Cambridge Water, such agreement not to be unreasonably withheld or delayed, and to be subject to arbitration under article 52 (arbitration).
+**131.**[^c-1f59166e1a860a7e39d5fed98969bbe8] Before extinguishing any existing rights for Cambridge Water to use, keep, inspect, renew and maintain its apparatus in the Order land, the undertaker must, with the agreement of Cambridge Water, create a new right to use, keep, inspect, renew and maintain the apparatus and such right must not be materially more onerous for Cambridge Water, such agreement not to be unreasonably withheld or delayed, and to be subject to arbitration under article 52 (arbitration).
 
-#### 132. Access
+#### 132. Access[^c-eb9833ebd346311de2f9fdc85520da39]
 
 If in consequence of the exercise of the powers conferred by the Order the access to any apparatus is materially obstructed the undertaker must provide such alternative means of access to such apparatus as will enable Cambridge Water to maintain or use the apparatus no less effectively and no less onerously (including having regard to maintenance costs) than was possible before such obstruction.
 
-#### 133. Unmapped apparatus
+#### 133. Unmapped apparatus[^c-94165a2b7a2a21680ec6e96b8e01f669]
 
 If in consequence of the exercise of the powers conferred by the Order, previously unmapped lateral drains or other apparatus are identified by the undertaker, notification of the location of such assets will immediately be given to Cambridge Water and afforded the same protection as other Cambridge Water assets.
 
-#### 134. Costs
+#### 134. Costs[^c-b4449d98493bd3526ebf026c0ab4506c]
 
 If for any reason or in consequence of the construction of any of the works referred to in paragraphs 129 to 131 and 133 of this Part of this Schedule any damage is caused to any apparatus (other than apparatus the repair of which is not reasonably necessary in the view of Cambridge Water due to its intended removal for the purposes of those works) or property of Cambridge Water, or there is any interruption in any service provided, or in the supply of any goods, by Cambridge Water, the undertaker must—
 
@@ -1540,7 +1544,7 @@ If for any reason or in consequence of the construction of any of the works refe
 
 by reason or in consequence of any such damage or interruption save that nothing in this paragraph 134 shall impose liability on the undertaker to the extent that such costs are attributable to the neglect or default of Cambridge Water, its officers, employees, contractors or other agents.
 
-#### 135. Expenses
+#### 135. Expenses[^c-95509540ec3b45b479d95723a67a122c]
 
 (1) The undertaker must repay to Cambridge Water the expenses incurred by Cambridge Water in, or in connection with, the inspection, removal, alteration or protection of any apparatus or the construction of any new apparatus (including costs or compensation payable in connection with the acquisition of land for that purpose) which may be required in consequence of the execution of any of the authorised works.
 
@@ -1560,7 +1564,7 @@ and the placing of apparatus of that type or capacity or of those dimensions or 
 
 (5) An amount which apart from this sub-paragraph would be payable to Cambridge Water in respect of works by virtue of sub-paragraph (1) will, if the works include the placing of apparatus provided in substitution for apparatus placed more than 7 years and 6 months earlier so as to confer on Cambridge Water any financial benefit by deferment of the time for renewal of the apparatus in the ordinary course, be reduced by the amount which represents that benefit.
 
-#### 136. Co-operation
+#### 136. Co-operation[^c-4a1274188b5393c7e13699e3bdb542c5]
 
 Any approval of Cambridge Water required under this Part of this Schedule—
 
@@ -1570,16 +1574,16 @@ Any approval of Cambridge Water required under this Part of this Schedule—
 
 ### PART 10 — FOR THE PROTECTION OF THE LEAD LOCAL FLOOD AUTHORITY
 
-**137.** The following provisions apply for the protection of the lead local flood authority unless otherwise agreed in writing between the undertaker and the lead local flood authority.
+**137.**[^c-efe78c119cdf67ed215c8b4ce2c528bb] The following provisions apply for the protection of the lead local flood authority unless otherwise agreed in writing between the undertaker and the lead local flood authority.
 
-**138.** In this Part of this Schedule—
+**138.**[^c-b5495e4937cc4192debd034469d8e44c] In this Part of this Schedule—
 
 - “**construction**” includes execution, placing, altering, replacing, relaying, removing and excavation and “construct” and “constructed” are to be construed accordingly;
 - “**ordinary watercourse**” has the meaning given by section 72 (interpretation) of the Land Drainage Act 1991[^f00121];
 - “**plans**” includes sections, drawings, specifications, calculations, method statements and details of maintenance regimes;
 - “**specified work**” means so much of any work or operation authorised by this Order and the construction of any works authorised by this Part of this Schedule as is in, on, under, over or within 8 metres of an ordinary watercourse or is otherwise likely to affect any ordinary watercourse.
 
-**139.** (1) Before beginning to construct any specified work, the undertaker must submit to the lead local flood authority plans of the specified work and such further particulars available to it as the lead local flood authority may within 2 months of the receipt of the plans reasonably request.
+**139.**[^c-d7a801dc0a952614ed82d6fe456903d5] (1) Before beginning to construct any specified work, the undertaker must submit to the lead local flood authority plans of the specified work and such further particulars available to it as the lead local flood authority may within 2 months of the receipt of the plans reasonably request.
 
 (2) Any such specified work must not be constructed except in accordance with such plans as may be approved pursuant to sub-paragraph (3), or determined under paragraph 143 of this Part of this Schedule.
 
@@ -1599,7 +1603,7 @@ Any approval of Cambridge Water required under this Part of this Schedule—
 - (a) a requirement for the undertaker to carry out monitoring during the implementation of any de-watering scheme approved by the lead local flood authority under this paragraph 139; and
 - (b) a requirement for the undertaker not to prevent or materially restrict the lead local flood authority’s use of any access route during construction of the specified work or, where that is not possible owing to the nature of the work, a requirement for the undertaker to provide for use by the lead local flood authority during construction of the specified work a reasonably suitable alternative to the access route on land over which the undertaker has control or the ability to provide such alternative access.
 
-**140.** Without limitation on the scope of paragraph 139 of this Part of this Schedule, but subject always to the provisions of that paragraph as to reasonableness, the requirements which the lead local flood authority may make under that paragraph include conditions requiring the undertaker at its own expense to construct such protective works, within the Order limits whether temporary or permanent, before or during the construction of the specified works (including the provision of walls or embankments or other new works and the strengthening, repair or renewal of existing banks, walls or embankments) as are reasonably necessary—
+**140.**[^c-c925066d34cbe81ebbc50fdbf6c721b8] Without limitation on the scope of paragraph 139 of this Part of this Schedule, but subject always to the provisions of that paragraph as to reasonableness, the requirements which the lead local flood authority may make under that paragraph include conditions requiring the undertaker at its own expense to construct such protective works, within the Order limits whether temporary or permanent, before or during the construction of the specified works (including the provision of walls or embankments or other new works and the strengthening, repair or renewal of existing banks, walls or embankments) as are reasonably necessary—
 
 - (a) to safeguard any ordinary watercourse against damage; or
 - (b) to secure that the risk of flooding is not otherwise increased,
@@ -1616,13 +1620,13 @@ by reason of any specified work.
 
 (6) In the event of any dispute as to whether sub-paragraph (4) is properly applicable to any work in respect of which notice has been served under that sub-paragraph, or as to the reasonableness of any requirement of such a notice, the lead local flood authority must not except in the case of an emergency exercise the powers conferred by sub-paragraph (5) until the dispute has been finally determined in accordance with paragraph 143 of this Part of this Schedule.
 
-**141.** The undertaker must make reasonable compensation for costs, charges and expenses which the lead local flood authority may reasonably incur—
+**141.**[^c-ee8a56ed8cd96b3e04be1fcce7cbf132] The undertaker must make reasonable compensation for costs, charges and expenses which the lead local flood authority may reasonably incur—
 
 - (a) in the examination or approval of plans under this Part of this Schedule;
 - (b) in inspecting the construction of the specified work or any protective works required by the lead local flood authority under this Part of this Schedule; and
 - (c) in carrying out any surveys or tests by the lead local flood authority which are reasonably required in connection with the construction of the specified work.
 
-**142.** (1) The undertaker must make reasonable compensation for liabilities, costs and losses which may be reasonably incurred or suffered by the lead local flood authority by reason of—
+**142.**[^c-89b1fb135e055eb159f4c9725e8e9c96] (1) The undertaker must make reasonable compensation for liabilities, costs and losses which may be reasonably incurred or suffered by the lead local flood authority by reason of—
 
 - (a) the construction of any specified works comprised within any work or operation or any associated maintenance authorised by this Order; or
 - (b) any act or omission of the undertaker, its employees, contractors or agents or others while engaged upon the construction of any work or operation or any associated maintenance authorised by this Order.
@@ -1641,33 +1645,283 @@ by reason of any specified work.
 
 (8) Nothing in sub-paragraph (1) imposes any liability on the undertaker in respect of any liabilities, costs or losses attributable to the neglect or default of the lead local flood authority, its officers, servants, contractors or agents.
 
-**143.** Any dispute arising between the undertaker and the lead local flood authority under this Part of this Schedule is to be determined by arbitration under article 52 (Arbitration).
+**143.**[^c-78f8e65e510d65b3eeb39ed364f2764a] Any dispute arising between the undertaker and the lead local flood authority under this Part of this Schedule is to be determined by arbitration under article 52 (Arbitration).
 
 ## Annotations
 
+[^c-bae7c45e8e1e83451019defa1a291fb4]: Commencement: Sch. 15 para. 1 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-98624c0c42cc31e08071b7138389e904]: Commencement: Sch. 15 para. 2 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00106]: Footnote: [1986 c. 44](https://www.legislation.gov.uk/ukpga/1986/44). Section 7 was substituted by section 5 of the Gas Act [1995 (c. 45)](https://www.legislation.gov.uk/ukpga/1995/45) and was further amended by section 76 of the Utilities Act [2000 (c. 27)](https://www.legislation.gov.uk/ukpga/2000/27). There are other amendments to section 7 which are not relevant to this Order.
+
+[^c-667ce4216e6e5c2ba55cd8a62cace532]: Commencement: Sch. 15 para. 3 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-4c65a460b2343cc3c6e3c8092504cd27]: Commencement: Sch. 15 para. 4 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2fe156e3f91354df5dfc799318f8263b]: Commencement: Sch. 15 para. 5 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b73582276ded0da6fe366e7910730d92]: Commencement: Sch. 15 para. 6 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3b23c53711bf7515673e56d4b43d4d78]: Commencement: Sch. 15 para. 7 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-756bca57be02f191204df2daf47df7a7]: Commencement: Sch. 15 para. 8 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0f0ea54faaf9cc943a80d917f04220d7]: Commencement: Sch. 15 para. 9 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-77284a4a657ce5b0f9c8c3e86e7643fc]: Commencement: Sch. 15 para. 10 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-40d1ccaadffe26c0fbe8cde3f6751c67]: Commencement: Sch. 15 para. 11 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3a364aeba859400b13c25c8cf10ec5cc]: Commencement: Sch. 15 para. 12 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-7335b7e3a1cc84e59ff6896037790303]: Commencement: Sch. 15 para. 13 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2da1c7b24b00f3092b9b390bddb7b6fa]: Commencement: Sch. 15 para. 14 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-18d652de94a46c43e7c463372ba72d7f]: Commencement: Sch. 15 para. 15 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-85ad667daa0c45aeeb1fd5c533cf2063]: Commencement: Sch. 15 para. 16 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6fe5d9e376d0dabe6ec19b163f5b571c]: Commencement: Sch. 15 para. 17 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f6d9f5ae771151a4eef5d537321db39f]: Commencement: Sch. 15 para. 18 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9103c1a00bc68a7c5d3b08796ba7b7a8]: Commencement: Sch. 15 para. 19 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0e1903b343b6d130802cb531dd927f02]: Commencement: Sch. 15 para. 20 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00107]: Footnote: Section 7 was substituted by section 5 of the Gas Act [1995 (c. 45)](https://www.legislation.gov.uk/ukpga/1995/45) and was further amended by section 76 of the Utilities Act [2000 (c. 27)](https://www.legislation.gov.uk/ukpga/2000/27). There are other amendments to section 7 which are not relevant to this Order.
 
+[^c-3c4f501722061489a3ff155e5e694a57]: Commencement: Sch. 15 para. 21 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-5038f507da0dd2a7d603809a2069aa77]: Commencement: Sch. 15 para. 22 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-34164ca8642b0060c1ad7705178e6173]: Commencement: Sch. 15 para. 23 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f3294bd5b4c11925872be3c72d0c8f1c]: Commencement: Sch. 15 para. 24 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-8e4469dfbd27c9c3f93cfd165de26bc1]: Commencement: Sch. 15 para. 25 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6ebee99a911edcfe03b2d031d9beeb28]: Commencement: Sch. 15 para. 26 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9f156d6aaec0720a1200383f5d04dee9]: Commencement: Sch. 15 para. 27 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c578c8a19c4bfd50ffc11317de7f6ffe]: Commencement: Sch. 15 para. 28 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-883bf79dc3167216ed1f2a7ec9769da9]: Commencement: Sch. 15 para. 29 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-103e8cf3463d2b75422817a830e75f13]: Commencement: Sch. 15 para. 30 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-8b6019a17363e28613d0c331d9bde535]: Commencement: Sch. 15 para. 31 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2836013c051916c19a47bd295ea85133]: Commencement: Sch. 15 para. 32 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-338754727dd15553102bfdc0f80a1829]: Commencement: Sch. 15 para. 33 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-68447fbfd2fd45c50498d2bcb10b9a52]: Commencement: Sch. 15 para. 34 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c84545c543c3c9f9103b7243c49280f3]: Commencement: Sch. 15 para. 35 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d1d880216d70ccd1813cbf8fcbd66e4e]: Commencement: Sch. 15 para. 36 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00108]: Footnote: [1993 c. 43](https://www.legislation.gov.uk/ukpga/1993/43). Section 8 was amended by paragraph 4 of Schedule 17 and Part 4 of Schedule 31 to, the Transport Act [2000 (c. 38)](https://www.legislation.gov.uk/ukpga/2000/38), paragraph 5 of Schedule 2 to the Railways and Transport Safety Act [2003 (c. 20)](https://www.legislation.gov.uk/ukpga/2003/20), paragraph 3 of Schedule 1, and Part 1 of Schedule 13, to the Railways Act [2005 (c. 14)](https://www.legislation.gov.uk/ukpga/2005/14) and [S.I. 2015/1682](https://www.legislation.gov.uk/uksi/2015/1682).
+
+[^c-b803210b9129179a4703b5ce5427559e]: Commencement: Sch. 15 para. 37 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0c28b343dd646bf0440a52dc15d6cfc0]: Commencement: Sch. 15 para. 38 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9e77f2b7ce7853fd0addaed46ef061ac]: Commencement: Sch. 15 para. 39 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ec92babcde95a5b5612d3c020859fe64]: Commencement: Sch. 15 para. 40 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a0b7df8b4cb1d46303be0d81f2c1ebf3]: Commencement: Sch. 15 para. 41 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-cfc652b8005092a906fd65a3fbc2e02c]: Commencement: Sch. 15 para. 42 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-65e462d9a9bfb2562e5770b68b6232ea]: Commencement: Sch. 15 para. 43 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-20d395a4433325ab7c184b07f596c1bc]: Commencement: Sch. 15 para. 44 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-df482a2bae85f04f2da552037f65b592]: Commencement: Sch. 15 para. 45 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0b8d8ed5187e6b8ea867f3e46df60a14]: Commencement: Sch. 15 para. 46 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ef5395994ea008a8a1d0b8711864997b]: Commencement: Sch. 15 para. 47 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-437b044c046ca279136df39481bf71fe]: Commencement: Sch. 15 para. 48 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b78da930156128c4cc08128416a39802]: Commencement: Sch. 15 para. 49 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e9c819047ff85cedcaefa8d97fe80b10]: Commencement: Sch. 15 para. 50 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ba345676f3c452f4057a7bd997f22f26]: Commencement: Sch. 15 para. 51 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6f0eaaa6941c1debdc69738ccedc0517]: Commencement: Sch. 15 para. 52 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a13cbc7517865723d9edb971ea8fae31]: Commencement: Sch. 15 para. 53 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e1b4971ef6c5b715f77b86813e948447]: Commencement: Sch. 15 para. 54 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-7afa53500cc74776bedcd59c7d591b65]: Commencement: Sch. 15 para. 55 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00109]: Footnote: [2000 c. 38](https://www.legislation.gov.uk/ukpga/2000/38).
 
 [^f00110]: Footnote: [S.I. 2015/596](https://www.legislation.gov.uk/uksi/2015/596).
 
+[^c-1f2a263ec540b497473063d2c5060160]: Commencement: Sch. 15 para. 56 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00111]: Footnote: [S.I. 2015/51](https://www.legislation.gov.uk/uksi/2015/51).
+
+[^c-770e877e56538d03caa5c11e1528e196]: Commencement: Sch. 15 para. 57 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bad6654a649d540bb8cc3c440aa911d1]: Commencement: Sch. 15 para. 58 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f8eb8700edbc2cf4cbb9c0556cc9b90d]: Commencement: Sch. 15 para. 59 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-736ddfe8bdc18f79e5d45f4ec640a663]: Commencement: Sch. 15 para. 60 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-47ea43d1b344fa38070cf9b5e119883f]: Commencement: Sch. 15 para. 61 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00112]: Footnote: [S.I. 2016/362](https://www.legislation.gov.uk/uksi/2016/362).
 
+[^c-cbd541c3ea6dbdaf939931637c93ed0c]: Commencement: Sch. 15 para. 62 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d4e02c0fcbb189d882bf902df4ad4a8a]: Commencement: Sch. 15 para. 63 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bd3e1abe59c39f2a4671c73d3c6c988c]: Commencement: Sch. 15 para. 64 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6432897abb2d2ee40314f9d550491219]: Commencement: Sch. 15 para. 65 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-8db5667db51bb03787766d015949a59b]: Commencement: Sch. 15 para. 66 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-101ac58a46351f1f6b47547e493c7cc2]: Commencement: Sch. 15 para. 67 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c2e0cf7cb94158f2feeba4b12878fe2b]: Commencement: Sch. 15 para. 68 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-25b991eba01087d85e6acc20e1fdf380]: Commencement: Sch. 15 para. 69 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e03e267b0364994aebe2a7cf79a401c8]: Commencement: Sch. 15 para. 70 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-cf4bd067fd63a284260c1e676864ed85]: Commencement: Sch. 15 para. 71 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a44fbcd33fa859bb9f939e22a0ecac59]: Commencement: Sch. 15 para. 72 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-db768a05dfb8b016912087dd0f1a82e6]: Commencement: Sch. 15 para. 73 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-329129ceca83a0685ce0b6736875cc07]: Commencement: Sch. 15 para. 74 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-766cbb6fc4f0c4621881bcf3eb024ad8]: Commencement: Sch. 15 para. 75 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d317f3dc53dd83fd94e98cb23925a3ae]: Commencement: Sch. 15 para. 76 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00113]: Footnote: Section 329(1) was amended by Part 1 of Schedule 9 to the Gas Act [1986 (c. 44)](https://www.legislation.gov.uk/ukpga/1986/44), Schedule 18 to the Electricity Act [1989 (c. 29)](https://www.legislation.gov.uk/ukpga/1989/29) and Schedule 27 to the Water Act [1989 (c. 15)](https://www.legislation.gov.uk/ukpga/1989/15). There are other amendments to section 329(1) which are not relevant to this Order.
+
+[^c-e671eae59d43d137516fa669b9f67cea]: Commencement: Sch. 15 para. 77 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-5e04807e7f8f1d71db12887897596bf3]: Commencement: Sch. 15 para. 78 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a4c41790d98a46882fa45811b58f770b]: Commencement: Sch. 15 para. 79 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0069e3f974e65aed9c630562c747fd7d]: Commencement: Sch. 15 para. 80 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00114]: Footnote: Section 106 was amended by section 12(1) of the Planning and Compensation Act [1991 (c. 34)](https://www.legislation.gov.uk/ukpga/1991/34), paragraph 3 of Schedule 2 to the Growth and Infrastructure Act [2013 (c. 27)](https://www.legislation.gov.uk/ukpga/2013/27), paragraph 3(13) of Schedule 14 to the Environment Act [2021 (c. 30)](https://www.legislation.gov.uk/ukpga/2021/30), section 174(2) of the Planning Act [2008 (c. 29)](https://www.legislation.gov.uk/ukpga/2008/29). There are other amendments to section 106 which are not relevant to this Order.
 
 [^f00115]: Footnote: Section 174 was amended by section 38 of the Criminal Justice Act [1982 (c. 48)](https://www.legislation.gov.uk/ukpga/1982/48), paragraph 7 of Schedule 8 to the New Roads and Street Works Act [1991 (c. 22)](https://www.legislation.gov.uk/ukpga/1991/22), section 71 of the Traffic Management Act [2004 (c. 18)](https://www.legislation.gov.uk/ukpga/2004/18), paragraph 42 of Schedule 1 to the Infrastructure Act [2015 (c. 7)](https://www.legislation.gov.uk/ukpga/2015/7) and [S.I. 2001/1149](https://www.legislation.gov.uk/uksi/2001/1149).
 
+[^c-e51eb9ab639f09d2bad09405f2f41c8a]: Commencement: Sch. 15 para. 81 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00116]: Footnote: [S.I. 2007/3372](https://www.legislation.gov.uk/uksi/2007/3372).
 
+[^c-fe8f843f477ccea2da8abff7a680c38a]: Commencement: Sch. 15 para. 82 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bbf1b77bfb722fd9aa2e3c3e9c4e5874]: Commencement: Sch. 15 para. 83 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-565adb37d867cb138d55ddce80a8172d]: Commencement: Sch. 15 para. 84 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-63cf3654bff8d01486dc760c0d36cbc6]: Commencement: Sch. 15 para. 85 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d1cdd2276679f8d38b74765fb7640b3e]: Commencement: Sch. 15 para. 86 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-307017a5e7e7294b6858070945392915]: Commencement: Sch. 15 para. 87 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2a0545eb082dc4f1e9e62c9dc0efc312]: Commencement: Sch. 15 para. 88 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c2f4bd8f055c4fe925c0eb3e4c8a1dc7]: Commencement: Sch. 15 para. 89 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a4fd03952e9b30f84d69230ba120e24b]: Commencement: Sch. 15 para. 90 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-d95af9083392b3af22fee8281c6ea1eb]: Commencement: Sch. 15 para. 91 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2ead02c2abb10a75d8c26f0c9b8341fd]: Commencement: Sch. 15 para. 92 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-fe86a9c929369765e505107ab4a65cac]: Commencement: Sch. 15 para. 93 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e5c36f0e65af052a6f2083732099cf16]: Commencement: Sch. 15 para. 94 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ea09ecf44d388c15d225169b6b58fb97]: Commencement: Sch. 15 para. 95 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-dd5c76aa78352af2e9b6ed832fe4ead6]: Commencement: Sch. 15 para. 96 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c711af1cbe79fcb7bd9a4a2bf9403caf]: Commencement: Sch. 15 para. 97 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-befe199379ddb56e1ddd3f3ec0e4f425]: Commencement: Sch. 15 para. 98 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-9bd05dfa912567e6bb5828c4360cbb96]: Commencement: Sch. 15 para. 99 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-01e01ee6914c809a839395729d10a5ee]: Commencement: Sch. 15 para. 100 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-de7f4337f637e477c41318a3b03c87c6]: Commencement: Sch. 15 para. 101 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-67b797a2e551eba5c4dd8cea4d4667b7]: Commencement: Sch. 15 para. 102 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e2014f777429471db7088f63ca67835c]: Commencement: Sch. 15 para. 103 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e80031c39cff1f1ac95ebb4d34a56138]: Commencement: Sch. 15 para. 104 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-40247855cbb9fae58eb5928f9ef04101]: Commencement: Sch. 15 para. 105 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-6b9450837d5ae20864ea19eb4ca69e6f]: Commencement: Sch. 15 para. 106 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-1739453f8a849942ba12c80220150aeb]: Commencement: Sch. 15 para. 107 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e172308a724591b1960f92b0d34c5b33]: Commencement: Sch. 15 para. 108 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0239bd92f2c41c5404d6e010faa97e62]: Commencement: Sch. 15 para. 109 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-f9d5d299664288422c6f58947d414337]: Commencement: Sch. 15 para. 110 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bd908f263a2f859429e681229fd2edbf]: Commencement: Sch. 15 para. 111 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b21f3728831df401411f2d3a8d99e1fd]: Commencement: Sch. 15 para. 112 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3ec7c67dc080efb9b8577b5469df65b0]: Commencement: Sch. 15 para. 113 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3ef5b34bf92768417b492a31269285bc]: Commencement: Sch. 15 para. 114 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a4df83e0ed9edfc76e8fee62e4224f64]: Commencement: Sch. 15 para. 115 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-5aa6d0856a8d95f115b12fe63337cbe5]: Commencement: Sch. 15 para. 116 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00117]: Footnote: See section 106 of the 2003 Act. Section 106 was amended by section 4(3) to (9) of the Digital Economy Act [2017 (c. 30)](https://www.legislation.gov.uk/ukpga/2017/30).
+
+[^c-1b40a79ab90776082583df32dc130cc5]: Commencement: Sch. 15 para. 117 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-2c9e50cff15bb80d3a849d7356e54d0f]: Commencement: Sch. 15 para. 118 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ed245d80e42024d21c1e5c9ccceed950]: Commencement: Sch. 15 para. 119 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-0d2d2acc092371869034b35cbd9f2b43]: Commencement: Sch. 15 para. 120 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-490c2e08bc1fd1cf126aa74c043492f4]: Commencement: Sch. 15 para. 121 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-a9531667481bed3ccf66826bcd9294bf]: Commencement: Sch. 15 para. 122 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-bf6561713f8df19a83ac2597883a6e1c]: Commencement: Sch. 15 para. 123 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-064de4d1c44008e7364d4093801f77e8]: Commencement: Sch. 15 para. 124 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-3ee5b3541e15f0b60c293efb15c2af6c]: Commencement: Sch. 15 para. 125 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00118]: Footnote: Section 102(4) was amended by section 96(1) of the Water Act [2003 (c. 37)](https://www.legislation.gov.uk/ukpga/2003/37) and paragraph 90 of Schedule 7 to, the Water Act [2014 (c. 21)](https://www.legislation.gov.uk/ukpga/2014/21).
 
@@ -1675,4 +1929,40 @@ by reason of any specified work.
 
 [^f00120]: Footnote: Section 219 was amended by paragraph 110 of Schedule 17 to the Communications Act [2003 (c. 21)](https://www.legislation.gov.uk/ukpga/2003/21). There are other amendments to section 219 which are not relevant to this Order.
 
+[^c-43c62548f0a56529eb3ae88efc1c937c]: Commencement: Sch. 15 para. 126 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c1082da17f203cae420bc81b083a5347]: Commencement: Sch. 15 para. 127 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-4a5cd8b6576b38f2ca93a177e5c685e5]: Commencement: Sch. 15 para. 128 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-e0bdf703e6a717b6c4e2d07d5857f4f4]: Commencement: Sch. 15 para. 129 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ed2faf056af4bb4c4386db5e06379e1f]: Commencement: Sch. 15 para. 130 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-1f59166e1a860a7e39d5fed98969bbe8]: Commencement: Sch. 15 para. 131 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-eb9833ebd346311de2f9fdc85520da39]: Commencement: Sch. 15 para. 132 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-94165a2b7a2a21680ec6e96b8e01f669]: Commencement: Sch. 15 para. 133 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b4449d98493bd3526ebf026c0ab4506c]: Commencement: Sch. 15 para. 134 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-95509540ec3b45b479d95723a67a122c]: Commencement: Sch. 15 para. 135 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-4a1274188b5393c7e13699e3bdb542c5]: Commencement: Sch. 15 para. 136 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-efe78c119cdf67ed215c8b4ce2c528bb]: Commencement: Sch. 15 para. 137 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-b5495e4937cc4192debd034469d8e44c]: Commencement: Sch. 15 para. 138 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
 [^f00121]: Footnote: [1991 c. 59](https://www.legislation.gov.uk/ukpga/1991/59).
+
+[^c-d7a801dc0a952614ed82d6fe456903d5]: Commencement: Sch. 15 para. 139 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-c925066d34cbe81ebbc50fdbf6c721b8]: Commencement: Sch. 15 para. 140 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-ee8a56ed8cd96b3e04be1fcce7cbf132]: Commencement: Sch. 15 para. 141 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-89b1fb135e055eb159f4c9725e8e9c96]: Commencement: Sch. 15 para. 142 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
+
+[^c-78f8e65e510d65b3eeb39ed364f2764a]: Commencement: Sch. 15 para. 143 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)

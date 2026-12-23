@@ -2,9 +2,9 @@
 title: Armed Forces Act 2026, section 52
 act: Armed Forces Act 2026
 section: '52'
-status: as-enacted
-text_date: null
-extent: null
+status: not-yet-in-force
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/31/section/52
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,15 @@ summary: ''
 
 # Armed Forces Act 2026, section 52
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> This provision is not yet in force.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
 
-## 52. Protection of military remains
+## 52. Protection of military remains[^c-97bceabd309a4eb4f66c18cb600c8b80]
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 (1) Section 1 of the Protection of Military Remains Act 1986 (application of Act) is amended as follows.
 
@@ -44,3 +50,7 @@ summary: ''
 (6) In subsection (4), omit paragraph (a).
 
 (7) Omit subsection (8).
+
+## Annotations
+
+[^c-97bceabd309a4eb4f66c18cb600c8b80]: Commencement: S. 52 in force at 14.2.2027, see [s. 60(2)(e)](https://www.legislation.gov.uk/ukpga/2026/31/section/60/2/e)

@@ -2,9 +2,9 @@
 title: The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 32
 act: The Cambridge Waste Water Treatment Plant Relocation Order 2025
 section: '32'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2025-04-23'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/452/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Cambridge Waste Water Treatment Plant Relocation Order 2025, section 32
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (22).** Text as at 2025-04-23. See https://www.legislation.gov.uk/changes/affected/uksi/2025/452
+>
+> Extent: England, Wales.
 
-## 32. Power to override easements and other rights
+## 32. Power to override easements and other rights[^c-bc51ed43d87b4083356f1381abd63375]
+
+*Extent: E+W*
 
 (1) Any authorised activity which takes place within the Order limits (whether the activity is undertaken by the undertaker or by any person deriving title from the undertaker or by any contractors, servants or agents of the undertaker) and the doing of anything else authorised by this Order is authorised for the purpose specified in section 158(2) (nuisance: statutory authority) of the 2008 Act, notwithstanding that it involves—
 
@@ -50,5 +54,7 @@ the liability is enforceable against the undertaker.
 (8) Any rule or principle applied to the construction of section 10 of the 1965 Act applies to the construction of paragraph (4) with any necessary modifications.
 
 ## Annotations
+
+[^c-bc51ed43d87b4083356f1381abd63375]: Commencement: Art. 32 in force at 23.4.2025, see [art. 1](https://www.legislation.gov.uk/uksi/2025/452/article/1)
 
 [^f00062]: Footnote: Section 10 was amended by paragraph 13(2) of Schedule 2 to the Planning (Consequential Provisions) Act [1990 (c. 11)](https://www.legislation.gov.uk/ukpga/1990/11) and [S.I. 2009/1307](https://www.legislation.gov.uk/uksi/2009/1307).

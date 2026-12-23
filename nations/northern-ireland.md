@@ -13,7 +13,7 @@ Repealed laws are not listed here; they are still in their folders. Laws marked 
 - [Administrative and Financial Provisions Act (Northern Ireland) 2026](../northern-ireland/acts/2026/10-administrative-and-financial-provisions-act-northern-ireland-2026.md) *(changes pending)*
 - [Budget Act (Northern Ireland) 2026](../northern-ireland/acts/2026/3-budget-act-northern-ireland-2026.md)
 - [Deaths, Still-Births and Baby Loss Act (Northern Ireland) 2026](../northern-ireland/acts/2026/2-deaths-still-births-and-baby-loss-act-northern-ireland-2026.md)
-- [Dilapidation Act (Northern Ireland) 2026](../northern-ireland/acts/2026/11-dilapidation-act-northern-ireland-2026.md) *(as originally made)*
+- [Dilapidation Act (Northern Ireland) 2026](../northern-ireland/acts/2026/11-dilapidation-act-northern-ireland-2026.md) *(changes pending)*
 - [Hospital Parking Charges Act (Northern Ireland) 2026](../northern-ireland/acts/2026/4-hospital-parking-charges-act-northern-ireland-2026.md)
 - [Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026](../northern-ireland/acts/2026/9-inquiry-mother-and-baby-institutions-magdalene-laundries-and-workhouses-and-redr.md)
 - [Insolvency (Amendment) Act (Northern Ireland) 2026](../northern-ireland/acts/2026/6-insolvency-amendment-act-northern-ireland-2026/README.md) *(changes pending)*
