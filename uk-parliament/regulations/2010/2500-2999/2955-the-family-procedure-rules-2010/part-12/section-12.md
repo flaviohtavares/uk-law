@@ -2,8 +2,8 @@
 title: The Family Procedure Rules 2010, section 12
 act: The Family Procedure Rules 2010
 section: '12'
-status: revised-with-pending-changes
-text_date: '2026-10-01'
+status: revised
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/2955/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Family Procedure Rules 2010, section 12
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2010/2955
+> Text as at 2026-12-18.
 >
 > Extent: England, Wales.
 
@@ -47,7 +47,7 @@ In this Part—
 - “activity direction” has the meaning given to it by section 11A(3) of the 1989 Act;
 - “**advocate**” means a person exercising a right of audience as a representative of, or on behalf of, a party;
 - “**care proceedings**” means proceedings for a care order under section 31(1)(a) of the 1989 Act;
-- “[^c-fb61445cb19f78ad988901f03a9b8203]Case Management Order” means an order in the form referred to in Practice Direction 12A;
+- “Case Management Order” means an order in the form referred to in Practice Direction 12A;[^c-fb61445cb19f78ad988901f03a9b8203]
 - “**child assessment order**” has the meaning assigned to it by section 43(2) of the 1989 Act;
 - [^c-8bec5740b7fd382bcec5304b3386350f]...
 - [^c-8bec5740b7fd382bcec5304b3386350f]...
@@ -80,7 +80,7 @@ In this Part—
   - (i) an order under section 39(3B) of the 1989 Act varying or discharging an interim care order in so far as it confers a power of arrest attached to an exclusion requirement; or
   - (j) the substitution of a supervision order for a care order under section 39(4) of the 1989 Act;
 - “**private law proceedings**” means proceedings for—
-  - (a) a section 8 order except a child arrangements order to which section 9(6B) of the 1989 Act applies with respect to a child who is in the care of a local authority;[^c-2f8ace7e43801c9028bb9d87691d8325]
+  - (a) a section 8 order[^c-2f8ace7e43801c9028bb9d87691d8325] , including proceedings for the review of a prohibited steps order made under section 10A(3) of the 1989 Act,[^c-cacc6408cebe2bf88287f1f2f6342342] except a child arrangements order to which section 9(6B) of the 1989 Act applies with respect to a child who is in the care of a local authority;
   - (b) a parental responsibility order under sections 4(1)(c) [^c20648441], 4ZA(1)(c) [^c20648451] or 4A(1)(b) of the 1989 Act [^c20648461] or an order terminating parental responsibility under sections 4(2A), 4ZA(5) or 4A(3) of that Act*;*
   - (c) an order appointing a child's guardian under section 5(1) of the 1989 Act or an order terminating the appointment under section 6(7) of that Act;
   - (d) an order giving permission to change a child's surname or remove a child from the United Kingdom under sections 13(1) or 14C(3) of the 1989 Act;
@@ -119,7 +119,9 @@ In this Part—
 | An order terminating a parental responsibility order or agreement (section 4(2A), 4ZA(5) or section 4A(3) of the 1989 Act [^c20648551]. | Any person who has parental responsibility for the child; or<br>with the court's permission , the child (section 4(3), 4ZA(6) and section 4A(3) of the 1989 Act). | As above. |
 | An order appointing a guardian (section 5(1) of the 1989 Act [^c20648561]). | An individual who wishes to be appointed as guardian (section 5(1) of the 1989 Act). | As above. |
 | An order terminating the appointment of a guardian (section 6(7) of the 1989 Act). | Any person who has parental responsibility for the child; or<br>with the court's permission, the child (section 6(7) of the 1989 Act). | As above. |
-| A section 8 order. | Any person who is entitled to apply for a section 8 order with respect to the child (section 10(4) to (7) of the 1989 Act [^c20648571]); or<br>with the court's permission, any person (section10(2)(b) of the 1989 Act). | As above. |
+| A section 8 order , except where the application is one to which either of the next two rows of this table applies[^c-6e933433723ddca2644ff70f98fe4e92]. | Any person who is entitled to apply for a section 8 order with respect to the child (section 10(4) to (7) of the 1989 Act [^c20648571]); or<br>with the court's permission, any person (section10(2)(b) of the 1989 Act). | As above. |
+| The review of a prohibited steps order made by the Crown Court under section 10A(3) of the 1989 Act.[^c-aacdb312709e84d291e6fd87af9371ba] | The relevant local authority. | Every person whom the applicant believes to have parental responsibility for the child, including those for whom parental responsibility has been restricted under section 10A of the 1989 Act;<br>where the child is the subject of a care order, every person whom the applicant believes to have had parental responsibility immediately prior to the making of the care order; and<br>every person whom the applicant believes is caring for the child if that person is a relative of the child. |
+| The variation or discharge of a prohibited steps order made by the Crown Court under section 10A(3) of the 1989 Act in cases where the original order made in the Crown Court has not yet been reviewed or varied by the High Court or the family court. | Any person who is entitled to apply for a section 8 order with respect to the child (section 10(4) to (7) of the 1989 Act) including a parent whose parental responsibility has been restricted under section 10A of the 1989 Act; or<br>with the court’s permission, any person (section 10(2)(b) of the 1989 Act). | The relevant local authority; and<br>every person whom the applicant believes to have parental responsibility for the child, including those for whom parental responsibility has been restricted under section 10A of the 1989 Act;<br>where the child is the subject of a care order, every person whom the applicant believes to have had parental responsibility immediately prior to the making of the care order; and<br>every person whom the applicant believes is caring for the child if that person is a relative of the child. |
 | An enforcement order (section 11J of the 1989 Act [^c20648581]). | A person who is, for the purposes of the child arrangements order[^c-4460d956f9ee625fe99b109005217552], a person with whom the child concerned lives or is to live;<br>any person whose contact with the child concerned is provided for in the child arrangements order;<br>any individual subject to a condition under section 11(7)(b) of the 1989 Act or an activity[^c-9559f0d35816f887f33b338286908df4] condition imposed by a child arrangements order; or<br>with the court's permission, the child (section 11J(5) of the 1989 Act). | The person the applicant alleges has failed to comply with the child arrangements order. |
 | A financial compensation order (section 11O of the 1989 Act). | Any person who is, for the purposes of the child arrangements order[^c-4586dc0092636e3038f6718c6fdc02f9], a person with whom the child concerned lives or is to live;<br>any person whose contact with the child concerned is provided for in the child arrangements order;<br>any individual subject to a condition under section 11(7)(b) of the 1989 Act or an activity[^c-96f0e84b14f8dd68f0a9234504b3aa27] condition imposed by a child arrangements order; or<br>with the court's permission, the child (section 11O(6) of the 1989 Act). | The person the applicant alleges has failed to comply with the child arrangements order. |
 | An order permitting the child's name to be changed or the removal of the child from the United Kingdom (section 13(1), 14C(3) or 33(7) of the 1989 Act). | Any person (section 13(1), 14C(3), 33(7) of the 1989 Act). | As for a parental responsibility order. |
@@ -184,7 +186,8 @@ In this Part—
 (5) In this rule—
 
 - “**a local authority foster parent**” has the meaning assigned to it by section 23(3) of the 1989 Act; and
-- “care home”, “**independent hospital**”, “**local authority**” and “integrated care board” have the meanings assigned to them by section 105 of the 1989 Act.
+- “care home”, “**independent hospital**”, “**local authority**” , relative[^c-35a5359434cede30ad6041c47aafac5f] and “integrated care board” have the meanings assigned to them by section 105 of the 1989 Act; and[^c-ad5e1e65a1418df6699381901e6c5c4b]
+- “[^c-4b570507ea98c348d9430c6248bf78af]**relevant local authority**” has the meaning assigned to it by section 10B(7) of the 1989 Act.
 
 (Part 16 contains the rules relating to the representation of children.)
 
@@ -269,7 +272,9 @@ Within a day of the issue of Part 4 proceedings or the transfer of Part 4 Procee
 - (a) the applicant requests to do so; or
 - (b) the court directs the applicant to do so.
 
-(3) In this Rule, “section 8 private law proceedings” are proceedings for a section 8 order except proceedings for a child arrangements order to which section 9(6B) of the 1989 Act applies with respect to a child who is in the care of a local authority.
+(3) In this Rule, “section 8 private law proceedings” are proceedings for a section 8 order except proceedings for a child arrangements order to which section 9(6B) of the 1989 Act applies with respect to a child who is in the care of a local authority or proceedings for the review, variation or discharge of a prohibited steps order made under section 10A(3) of the 1989 Act[^c-dd0af5d4fba3f4975494e77b279ff5ce].
+
+(3A)[^c-55e918b31473fc2110e883e6a7deaa10] In proceedings for the variation or discharge of a prohibited steps order made under section 10A(3) of the 1989 Act, subject to rule 6.23A, service under paragraph (1) will be effected by the court officer, unless the court directs the applicant to do so.
 
 (4) In any other proceedings to which this Part applies, subject to rule 6.23A,[^c-cf684d9acca693b9db08b7eefbf5e6d9] service under paragraph (1) must be effected by the applicant.
 
@@ -445,7 +450,7 @@ it may approve them without a hearing and give directions in the terms proposed.
 
 (1) This rule applies to—
 
-- (a) proceedings for a section 8 order;
+- (a) proceedings for a section 8 order , excluding proceedings for the review of a prohibited steps order made under section 10A(3) of the 1989 Act[^c-3fe97065d1c3841e5c1971e95718528d];
 - (b) emergency proceedings; and
 - (c) proceedings relating to the exercise of the court's inherent jurisdiction (other than an application for the court's permission to start such proceedings and proceedings for collection, location and passport orders where Chapter 6 applies).
 
@@ -516,7 +521,7 @@ is made without notice, the applicant must serve a copy of the application on ea
 
 *Extent: E+W*
 
-(1) This rule applies to proceedings for a section 8 order or a special guardianship order.
+(1) This rule applies to proceedings for a section 8 order , including proceedings for the review of a prohibited steps order made under section 10A(3) of the 1989 Act,[^c-77f4812bc3c2db418a889fec778f7993] or a special guardianship order.
 
 (2) Unless the court directs otherwise, a party must not—
 
@@ -1376,6 +1381,8 @@ where the question arises by virtue of the application of Article 16 of the 1996
 
 [^c-2f8ace7e43801c9028bb9d87691d8325]: Textual amendment: Words in rule 12.2 substituted (22.4.2014) by [The Family Procedure (Amendment No. 3) Rules 2014 (S.I. 2014/843)](https://www.legislation.gov.uk/uksi/2014/843), [rules 1](https://www.legislation.gov.uk/uksi/2014/843/rule/1), [15(e)(i)](https://www.legislation.gov.uk/uksi/2014/843/rule/15/e/i)
 
+[^c-cacc6408cebe2bf88287f1f2f6342342]: Textual amendment: Words in [rule 12.2](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.2) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(1)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/1)
+
 [^c20648441]: Marginal citation: [Section 4(1)(c)](https://www.legislation.gov.uk/uksi/2010/2955/section/4/1/c) was amended by section 111(1) and (2) of the Adoption and Children Act 2002 and section 56 of and paragraphs 21(1) and (2) of Schedule 6 to the [Welfare Reform Act 2009 (c.29)](https://www.legislation.gov.uk/ukpga/2009/29).
 
 [^c20648451]: Marginal citation: [Section 4ZA](https://www.legislation.gov.uk/uksi/2010/2955/section/4ZA) was inserted by section 56 of and paragraph 2 of Schedule 6 to the Human Fertilisation and Embryology Act 2008.
@@ -1402,7 +1409,11 @@ where the question arises by virtue of the application of Article 16 of the 1996
 
 [^c20648561]: Marginal citation: [Section 5(1)](https://www.legislation.gov.uk/uksi/2010/2955/section/5/1) was amended by section 115(2), and (4)(a)(i) and (ii) of the Adoption and Children Act 2002.
 
+[^c-6e933433723ddca2644ff70f98fe4e92]: Textual amendment: Words in [rule 12.3(1)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.3/1) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(2)(a)(i)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/2/a/i)
+
 [^c20648571]: Marginal citation: [Section 10(4)](https://www.legislation.gov.uk/uksi/2010/2955/section/10/4) was amended by section 139(1) of and paragraphs 54, 56(a) and (b) of Schedule 3 to the Adoption and Children Act 2002. Section 10(5) was inserted by section 77 of the Civil Partnership Act 2004. Section 10(5A) was inserted by section 139(1) and paragraphs 54 and 56(c) of Schedule 3 to the Adoption and Children Act 2002. Section 10(5B) was inserted by section 36 of the Children and Young Persons Act 2008. Section 10(7A) was inserted by section 139(1) of and paragraphs 54 and 56(d) of Schedule 3 to the Adoption and Children Act 2002.
+
+[^c-aacdb312709e84d291e6fd87af9371ba]: Textual amendment: Words in [rule 12.3(1)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.3/1) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(2)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/2/a/ii)
 
 [^c20648581]: Marginal citation: [Section 11J](https://www.legislation.gov.uk/uksi/2010/2955/section/11J) was inserted by section 4(1) of the [Children and Adoption Act 2006 (c.20)](https://www.legislation.gov.uk/ukpga/2006/20).
 
@@ -1450,6 +1461,12 @@ where the question arises by virtue of the application of Article 16 of the 1996
 
 [^c-2098a72530d3f2ab286ceca73b73a415]: Textual amendment: Words in rule 12.3(1) substituted (22.4.2014) by [The Family Procedure (Amendment No. 3) Rules 2014 (S.I. 2014/843)](https://www.legislation.gov.uk/uksi/2014/843), [rules 1](https://www.legislation.gov.uk/uksi/2014/843/rule/1), [16(h)(ii)](https://www.legislation.gov.uk/uksi/2014/843/rule/16/h/ii)
 
+[^c-35a5359434cede30ad6041c47aafac5f]: Textual amendment: Word in [rule 12.3(5)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.3/5) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(2)(b)(i)(aa)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/2/b/i/aa)
+
+[^c-ad5e1e65a1418df6699381901e6c5c4b]: Textual amendment: Words in [rule 12.3(5)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.3/5) substituted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(2)(b)(i)(bb)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/2/b/i/bb)
+
+[^c-4b570507ea98c348d9430c6248bf78af]: Textual amendment: Words in [rule 12.3(5)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.3/5) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/2/b/ii)
+
 [^c-0e62ba1083436de508c6a176ffec4e53]: Textual amendment: Words in [rule 12.4(2)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.4/2) inserted (6.4.2020) by [The Family Procedure (Amendment) Rules 2020 (S.I. 2020/135)](https://www.legislation.gov.uk/uksi/2020/135), [rules 1](https://www.legislation.gov.uk/uksi/2020/135/rule/1), [16(a)](https://www.legislation.gov.uk/uksi/2020/135/rule/16/a)
 
 [^c-806e0283a67051ad6930d69781f1edc9]: Textual amendment: [Rule 12.4(2A)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.4/2A) inserted (6.4.2020) by [The Family Procedure (Amendment) Rules 2020 (S.I. 2020/135)](https://www.legislation.gov.uk/uksi/2020/135), [rules 1](https://www.legislation.gov.uk/uksi/2020/135/rule/1), [16(b)](https://www.legislation.gov.uk/uksi/2020/135/rule/16/b)
@@ -1486,6 +1503,10 @@ where the question arises by virtue of the application of Article 16 of the 1996
 
 [^c-3ad53376091b2f0bffd9ddd8d1d954d0]: Textual amendment: Words in [rule 12.8(2)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.8/2) inserted (13.1.2025) by [The Family Procedure (Amendment) Rules 2024 (S.I. 2024/1016)](https://www.legislation.gov.uk/uksi/2024/1016), [rules 1(3)(b)](https://www.legislation.gov.uk/uksi/2024/1016/rule/1/3/b), [8(1)(a)](https://www.legislation.gov.uk/uksi/2024/1016/rule/8/1/a)
 
+[^c-dd0af5d4fba3f4975494e77b279ff5ce]: Textual amendment: Words in [rule 12.8(3)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.8/3) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(3)(a)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/3/a)
+
+[^c-55e918b31473fc2110e883e6a7deaa10]: Textual amendment: [Rule 12.8(3A)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.8/3A) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(3)(b)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/3/b)
+
 [^c-cf684d9acca693b9db08b7eefbf5e6d9]: Textual amendment: Words in [rule 12.8(4)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.8/4) inserted (13.1.2025) by [The Family Procedure (Amendment) Rules 2024 (S.I. 2024/1016)](https://www.legislation.gov.uk/uksi/2024/1016), [rules 1(3)(b)](https://www.legislation.gov.uk/uksi/2024/1016/rule/1/3/b), [8(1)(b)](https://www.legislation.gov.uk/uksi/2024/1016/rule/8/1/b)
 
 [^c-c4bf2684350a83aa939092b713cd02d2]: Textual amendment: Words in rule 12.8 inserted (22.4.2014) by [The Family Procedure (Amendment No. 3) Rules 2014 (S.I. 2014/843)](https://www.legislation.gov.uk/uksi/2014/843), [rules 1](https://www.legislation.gov.uk/uksi/2014/843/rule/1), [20](https://www.legislation.gov.uk/uksi/2014/843/rule/20)
@@ -1506,11 +1527,15 @@ where the question arises by virtue of the application of Article 16 of the 1996
 
 [^c-49d2b730d67a406136b2ed03857aa76d]: Textual amendment: Words in rule 12.15 inserted (22.4.2014) by [The Family Procedure (Amendment No. 3) Rules 2014 (S.I. 2014/843)](https://www.legislation.gov.uk/uksi/2014/843), [rules 1](https://www.legislation.gov.uk/uksi/2014/843/rule/1), [22](https://www.legislation.gov.uk/uksi/2014/843/rule/22)
 
+[^c-3fe97065d1c3841e5c1971e95718528d]: Textual amendment: Words in [rule 12.16(1)(a)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.16/1/a) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(4)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/4)
+
 [^c-595675682e40057d542273023f46762e]: Textual amendment: Words in rule 12.16(2) omitted (22.4.2014) by virtue of [The Family Procedure (Amendment No.3) Rules 2013 (S.I. 2013/3204)](https://www.legislation.gov.uk/uksi/2013/3204), [rules 1](https://www.legislation.gov.uk/uksi/2013/3204/rule/1), [48(a)](https://www.legislation.gov.uk/uksi/2013/3204/rule/48/a) (with [rule 137](https://www.legislation.gov.uk/uksi/2013/3204/rule/137)); [S.I. 2014/954](https://www.legislation.gov.uk/uksi/2014/954), [art. 2](https://www.legislation.gov.uk/uksi/2014/954/article/2)
 
 [^c-b0af86aca7a3575bc488d527d3dba971]: Textual amendment: Rule 12.16(3) omitted (22.4.2014) by virtue of [The Family Procedure (Amendment No.3) Rules 2013 (S.I. 2013/3204)](https://www.legislation.gov.uk/uksi/2013/3204), [rules 1](https://www.legislation.gov.uk/uksi/2013/3204/rule/1), [48(b)](https://www.legislation.gov.uk/uksi/2013/3204/rule/48/b) (with [rule 137](https://www.legislation.gov.uk/uksi/2013/3204/rule/137)); [S.I. 2014/954](https://www.legislation.gov.uk/uksi/2014/954), [art. 2](https://www.legislation.gov.uk/uksi/2014/954/article/2)
 
 [^c20648621]: Marginal citation: [Sections 14A(8)](https://www.legislation.gov.uk/uksi/2010/2955/section/14A/8) and (9) were inserted by section 115(1) of the Adoption and Children Act 2002.
+
+[^c-77f4812bc3c2db418a889fec778f7993]: Textual amendment: Words in [rule 12.19(1)](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.19/1) inserted (18.12.2026) by [The Family Procedure (Amendment No. 2) Rules 2026 (S.I. 2026/1124)](https://www.legislation.gov.uk/uksi/2026/1124), [rules 1(3)](https://www.legislation.gov.uk/uksi/2026/1124/rule/1/3), [3(5)](https://www.legislation.gov.uk/uksi/2026/1124/rule/3/5)
 
 [^c-d27837b35d975fc6cf836c42b3bfb241]: Textual amendment: [Rule 12.20](https://www.legislation.gov.uk/uksi/2010/2955/rule/12.20) omitted (31.1.2013) by virtue of [The Family Procedure (Amendment) (No.5) Rules 2012 (S.I. 2012/3061)](https://www.legislation.gov.uk/uksi/2012/3061), [rules 1](https://www.legislation.gov.uk/uksi/2012/3061/article/1), [4](https://www.legislation.gov.uk/uksi/2012/3061/rule/4)
 

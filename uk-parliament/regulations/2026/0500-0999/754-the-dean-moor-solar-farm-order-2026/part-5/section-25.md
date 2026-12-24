@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 25
 act: The Dean Moor Solar Farm Order 2026
 section: '25'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/25
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 25
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 25. Private rights over land
+## 25. Private rights over land[^c-0bcfe7fa051878b25f7de983523c482f]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article, all private rights or restrictive covenants over land under article 21 (compulsory acquisition of land) are extinguished—
 
@@ -57,3 +61,7 @@ whichever is the earliest.
 the agreement is effective in respect of the persons so deriving title, whether the title was derived before or after the making of the agreement.
 
 (9) References in this article to private rights over land include any right of way, trust, incident, easement, liberty, privilege, right or advantage annexed to land and adversely affecting other land, including any natural right to support; and include restrictions as to the use of land arising by virtue of a contract, agreement or undertaking having that effect.
+
+## Annotations
+
+[^c-0bcfe7fa051878b25f7de983523c482f]: Commencement: Art. 25 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

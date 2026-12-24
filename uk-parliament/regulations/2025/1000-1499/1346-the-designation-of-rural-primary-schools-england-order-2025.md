@@ -3,15 +3,15 @@ title: The Designation of Rural Primary Schools (England) Order 2025
 id: uksi/2025/1346
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2025-12-17'
-text_date: null
-extent: null
+text_date: '2025-12-18'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2025/1346
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2025/1346/pdfs/uksi_20251346_en.pdf
-- http://www.legislation.gov.uk/uksi/2025/1346/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2025/1346/data.pdf
+pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Designation of Rural Primary Schools (England) Order 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2025-12-18. See https://www.legislation.gov.uk/changes/affected/uksi/2025/1346
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2025 No. 1346
 
@@ -37,7 +41,7 @@ Coming into force
 
 The Secretary of State makes this Order in exercise of the power conferred by [section 15](https://www.legislation.gov.uk/ukpga/2006/40/section/15)[(7)](https://www.legislation.gov.uk/ukpga/2006/40/section/15)[(b)](https://www.legislation.gov.uk/ukpga/2006/40/section/15) of the [Education and Inspections Act 2006](https://www.legislation.gov.uk/ukpga/2006/40/contents)[^f00001].
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-0ab1a0fd6928bc694f890ef7272da745]
 
 (1) This Order may be cited as the Designation of Rural Primary Schools (England) Order 2025.
 
@@ -45,11 +49,11 @@ The Secretary of State makes this Order in exercise of the power conferred by [s
 
 (3) This Order extends to England and Wales.
 
-## 2. Designation of rural primary schools
+## 2. Designation of rural primary schools[^c-193af705668fa4dccd3f27523e388960]
 
 The schools named in the list called “List of local authority maintained rural primary schools 2025”, published on the Gov.uk website on 16th December 2025, are designated as rural primary schools in England.
 
-## 3. Revocation
+## 3. Revocation[^c-2c20f4729c6a9063085eff09df5134d6]
 
 The Designation of Rural Primary Schools (England) Order 2024[^f00002] is revoked.
 
@@ -78,5 +82,11 @@ A full regulatory impact assessment has not been produced for this instrument as
 ## Annotations
 
 [^f00001]: Footnote: [2006 c. 40](https://www.legislation.gov.uk/ukpga/2006/40/contents).
+
+[^c-0ab1a0fd6928bc694f890ef7272da745]: Commencement: Art. 1 in force at 18.12.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2025/1346/article/1/2)
+
+[^c-193af705668fa4dccd3f27523e388960]: Commencement: Art. 2 in force at 18.12.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2025/1346/article/1/2)
+
+[^c-2c20f4729c6a9063085eff09df5134d6]: Commencement: Art. 3 in force at 18.12.2025, see [art. 1(2)](https://www.legislation.gov.uk/uksi/2025/1346/article/1/2)
 
 [^f00002]: Footnote: [S.I. 2024/1354](https://www.legislation.gov.uk/uksi/2024/1354).

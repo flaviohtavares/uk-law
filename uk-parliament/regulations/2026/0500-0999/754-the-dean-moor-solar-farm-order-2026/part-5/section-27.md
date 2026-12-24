@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 27
 act: The Dean Moor Solar Farm Order 2026
 section: '27'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/27
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 27
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 27. Application of the 1981 Act
+## 27. Application of the 1981 Act[^c-260010170fb3cc01e9ca7f37b505c7c2]
+
+*Extent: E+W*
 
 (1) The 1981 Act applies as if this Order were a compulsory purchase order.
 
@@ -41,3 +45,7 @@ summary: ''
 .
 
 (9) References to the 1965 Act in the 1981 Act must be construed as references to the 1965 Act as applied by section 125 (application of compulsory acquisition provisions) of the 2008 Act (and as modified by article 29 (modification of Part 1 of the Compulsory Purchase Act 1965) to the compulsory acquisition of land under this Order.
+
+## Annotations
+
+[^c-260010170fb3cc01e9ca7f37b505c7c2]: Commencement: Art. 27 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

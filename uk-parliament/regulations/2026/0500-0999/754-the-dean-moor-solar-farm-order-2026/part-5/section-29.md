@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 29
 act: The Dean Moor Solar Farm Order 2026
 section: '29'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/29
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 29
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 29. Modification of Part 1 of the Compulsory Purchase Act 1965
+## 29. Modification of Part 1 of the Compulsory Purchase Act 1965[^c-351966b5b8c61e3cef200bb8518677f5]
+
+*Extent: E+W*
 
 (1) Part 1 (compulsory acquisition under Acquisition of Land Act 1946) of the 1965 Act, as applied to this Order by section 125 (application of compulsory acquisition provisions) of the 2008 Act, is modified as follows.
 
@@ -39,3 +43,7 @@ summary: ''
   > **30.** In this Schedule, references to entering on and taking possession of land do not include doing so under article 16 (use of private roads), article 19 (protective works to buildings), article 20 (authority to survey and investigate the land), article 31 (temporary use of land for carrying out the authorised development) or article 32 (temporary use of land for maintaining the authorised development) of the Dean Moor Solar Farm Order  2026.
 
   .
+
+## Annotations
+
+[^c-351966b5b8c61e3cef200bb8518677f5]: Commencement: Art. 29 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

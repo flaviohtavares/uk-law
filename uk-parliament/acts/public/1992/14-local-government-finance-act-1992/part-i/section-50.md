@@ -3,7 +3,7 @@ title: Local Government Finance Act 1992, section 50
 act: Local Government Finance Act 1992
 section: '50'
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1992/14/section/50
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Finance Act 1992, section 50
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales.
 
-## 50. Calculation of budget requirement by authorities in Wales .[^c12078841][^c-f63efd0f6b496305856782fb596741e4][^c-b6f8ce4d9560d84c1ac60dd5e3ecce12][^c-37a2db14c80e0f5be2885945ad9de534][^c-eaa125f8abc15b2f2a6e60236adad37b][^c-4c387257991d44a0ad199eb5dfd4ddb5][^c-befc40c2378be342467a76af70d2e26a]
+## 50. Calculation of budget requirement by authorities in Wales .[^c12078841][^c-f63efd0f6b496305856782fb596741e4][^c-b6f8ce4d9560d84c1ac60dd5e3ecce12][^c-37a2db14c80e0f5be2885945ad9de534][^c-eaa125f8abc15b2f2a6e60236adad37b][^c-4c387257991d44a0ad199eb5dfd4ddb5][^c-b83c2c6eae02aa247a8658c9f0ff278b][^c-befc40c2378be342467a76af70d2e26a]
 
 *Extent: E+W*
 
@@ -58,6 +58,8 @@ summary: ''
 [^c-eaa125f8abc15b2f2a6e60236adad37b]: Modification: [S. 50](https://www.legislation.gov.uk/ukpga/1992/14/section/50) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County of Swansea (Communities) Order 2026 (W.S.I. 2026/95)](https://www.legislation.gov.uk/wsi/2026/95), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/95/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/95/article/1/3), [104(5)](https://www.legislation.gov.uk/wsi/2026/95/article/104/5)[(6)](https://www.legislation.gov.uk/wsi/2026/95/article/104/6)
 
 [^c-4c387257991d44a0ad199eb5dfd4ddb5]: Modification: [S. 50](https://www.legislation.gov.uk/ukpga/1992/14/section/50) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County Borough of Caerphilly (Communities) Order 2026 (W.S.I. 2026/102)](https://www.legislation.gov.uk/wsi/2026/102), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/102/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/102/article/1/3), [53(5)](https://www.legislation.gov.uk/wsi/2026/102/article/53/5)[(6)](https://www.legislation.gov.uk/wsi/2026/102/article/53/6)
+
+[^c-b83c2c6eae02aa247a8658c9f0ff278b]: Modification: [S. 50](https://www.legislation.gov.uk/ukpga/1992/14/section/50) applied (with modifications) (22.12.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The Newport (Communities) and the Torfaen (Communities) (Consequential and Miscellaneous Provisions) Regulations 2026 (W.S.I. 2026/140)](https://www.legislation.gov.uk/wsi/2026/140), [regs. 1](https://www.legislation.gov.uk/wsi/2026/140/regulation/1), [3(5)](https://www.legislation.gov.uk/wsi/2026/140/regulation/3/5)
 
 [^c-befc40c2378be342467a76af70d2e26a]: Textual amendment: Words in s. 50 heading inserted (3.12.2011) by [Localism Act 2011 (c. 20)](https://www.legislation.gov.uk/ukpga/2011/20), [s. 240(2)](https://www.legislation.gov.uk/ukpga/2011/20/section/240/2), [Sch. 7 para. 27(2)](https://www.legislation.gov.uk/ukpga/2011/20/schedule/7/paragraph/27/2); [S.I. 2011/2896](https://www.legislation.gov.uk/uksi/2011/2896), [art. 2(i)](https://www.legislation.gov.uk/uksi/2011/2896/article/2/i)
 

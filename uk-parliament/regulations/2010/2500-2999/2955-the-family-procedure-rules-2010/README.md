@@ -3,16 +3,16 @@ title: The Family Procedure Rules 2010
 id: uksi/2010/2955
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2010-12-13'
-text_date: '2026-10-01'
+text_date: '2026-12-18'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2010/2955
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2010/2955/pdfs/uksiem_20102955_en.pdf
 - http://www.legislation.gov.uk/uksi/2010/2955/pdfs/uksi_20102955_en.pdf
 - http://www.legislation.gov.uk/uksi/2010/2955/data.pdf
-pending_changes: 10
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Family Procedure Rules 2010
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2010/2955
+> Text as at 2026-12-18.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 

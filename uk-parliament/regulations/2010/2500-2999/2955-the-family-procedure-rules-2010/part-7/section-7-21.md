@@ -2,8 +2,8 @@
 title: The Family Procedure Rules 2010, section 7.21
 act: The Family Procedure Rules 2010
 section: '7.21'
-status: revised-with-pending-changes
-text_date: '2026-10-01'
+status: revised
+text_date: '2026-12-18'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/2955/section/7.21
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Family Procedure Rules 2010, section 7.21
 
-> **Warning: changes not yet applied to this text (10).** Text as at 2026-10-01. See https://www.legislation.gov.uk/changes/affected/uksi/2010/2955
+> Text as at 2026-12-18.
 >
 > Extent: England, Wales.
 

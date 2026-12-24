@@ -3,15 +3,15 @@ title: The Dean Moor Solar Farm Order 2026
 id: uksi/2026/754
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-07-02'
-text_date: null
-extent: null
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/754/pdfs/uksi_20260754_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/754/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/754/data.pdf
+pending_changes: 7
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2026 No. 754
 
@@ -51,10 +55,14 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 
 ### PART 1 — PRELIMINARY
 
+*Extent: E+W*
+
 - [Section 1 — Citation and commencement](part-1/section-1.md)
 - [Section 2 — Interpretation](part-1/section-2.md)
 
 ### PART 2 — PRINCIPAL POWERS
+
+*Extent: E+W*
 
 - [Section 3 — Development consent etc. granted by this Order](part-2/section-3.md)
 - [Section 4 — Operation of generating station](part-2/section-4.md)
@@ -65,6 +73,8 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 - [Section 9 — Defence to proceedings in respect of statutory nuisance](part-2/section-9.md)
 
 ### PART 3 — STREETS
+
+*Extent: E+W*
 
 - [Section 10 — Street works](part-3/section-10.md)
 - [Section 11 — Application of the 1991 Act](part-3/section-11.md)
@@ -77,11 +87,15 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 
 ### PART 4 — SUPPLEMENTAL POWERS
 
+*Extent: E+W*
+
 - [Section 18 — Discharge of water](part-4/section-18.md)
 - [Section 19 — Protective work to buildings](part-4/section-19.md)
 - [Section 20 — Authority to survey and investigate the land](part-4/section-20.md)
 
 ### PART 5 — POWERS OF ACQUISITION
+
+*Extent: E+W*
 
 - [Section 21 — Compulsory acquisition of land](part-5/section-21.md)
 - [Section 22 — Compulsory acquisition of land – incorporation of the mineral code](part-5/section-22.md)
@@ -101,6 +115,8 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 
 ### PART 6 — MISCELLANEOUS AND GENERAL
 
+*Extent: E+W*
+
 - [Section 36 — Application of landlord and tenant law](part-6/section-36.md)
 - [Section 37 — Operational land for purposes of the 1990 Act](part-6/section-37.md)
 - [Section 38 — Felling or lopping of trees and removal of hedgerows](part-6/section-38.md)
@@ -111,6 +127,8 @@ Accordingly, the Secretary of State, in exercise of the powers conferred by sect
 - [Section 43 — Protective provisions](part-6/section-43.md)
 - [Section 44 — Funding](part-6/section-44.md)
 - [Section 45 — No double recovery](part-6/section-45.md)
+
+*Extent: E+W*
 
 SCHEDULES
 
@@ -129,6 +147,8 @@ SCHEDULES
 - [SCHEDULE 13](schedule-13.md)
 - [SCHEDULE 14](schedule-14.md)
 
+*Extent: E+W*
+
 Signed by Authority of the Secretary of State for Energy Security and Net Zero
 
 David Wagstaff
@@ -138,6 +158,8 @@ Head of Energy Infrastructure Planning
 Department for Energy Security and Net Zero
 
 2nd July 2026
+
+*Extent: E+W*
 
 EXPLANATORY NOTE
 

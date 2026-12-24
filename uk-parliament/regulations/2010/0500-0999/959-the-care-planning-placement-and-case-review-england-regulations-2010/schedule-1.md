@@ -3,7 +3,7 @@ title: The Care Planning, Placement and Case Review (England) Regulations 2010, 
 act: The Care Planning, Placement and Case Review (England) Regulations 2010
 section: schedule-1
 status: revised
-text_date: '2023-11-06'
+text_date: '2026-12-16'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/959/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # The Care Planning, Placement and Case Review (England) Regulations 2010, SCHEDULE 1
 
-> Text as at 2023-11-06.
+> Text as at 2026-12-16.
 >
 > Extent: England, Wales.
 
@@ -60,6 +60,13 @@ Regulation 5
 
 (2) If C is looked after by, but is not in the care of, the responsible authority, details of any order relating to C made under section 8.
 
+(2A)[^c-2c670337075636dbd6ff21f5117bbc7b] Subject to sub-paragraph (2B), if C is in the care of the responsible authority, details of the arrangements made in accordance with section 34(1) for C’s contact with any person mentioned in section 34(1)(e), including the following—
+
+- (a) the nature of the contact, and
+- (b) the intended frequency of the contact.
+
+(2B) Where contact has not been arranged by the responsible authority, the reasons for this and what steps will be taken by the responsible authority to make arrangements as appropriate.
+
 (3) If C is in the care of the responsible authority, details of any order relating to C made under section 34 (*parental contact etc with children in care*).
 
 (4) Any other arrangements made to promote and maintain contact in accordance with paragraph 15 of Schedule 2 of the 1989 Act, so far as is reasonably practicable and consistent with C's welfare, between C and—
@@ -74,3 +81,5 @@ Regulation 5
 [^c-6071ce2dc944c411042b464acc5b246b]: Textual amendment: Words in Sch. 1 para. 2(2) inserted (19.4.2013) by [The Care Planning, Placement and Case Review (England) (Miscellaneous Amendments) Regulations 2013 (S.I. 2013/706)](https://www.legislation.gov.uk/uksi/2013/706), [regs. 1](https://www.legislation.gov.uk/uksi/2013/706/regulation/1), [7](https://www.legislation.gov.uk/uksi/2013/706/regulation/7) (with [reg. 14](https://www.legislation.gov.uk/uksi/2013/706/regulation/14))
 
 [^c-139d4aed19d62ee1897cb28023fe4d05]: Textual amendment: Words in Sch. 1 para. 2(2) substituted (25.7.2014) by [The Adoption and Care Planning (Miscellaneous Amendments) Regulations 2014 (S.I. 2014/1556)](https://www.legislation.gov.uk/uksi/2014/1556), [regs. 1](https://www.legislation.gov.uk/uksi/2014/1556/regulation/1), [12](https://www.legislation.gov.uk/uksi/2014/1556/regulation/12)
+
+[^c-2c670337075636dbd6ff21f5117bbc7b]: Textual amendment: [Sch. 1 para. 3(2A)](https://www.legislation.gov.uk/uksi/2010/959/schedule/1/paragraph/3/2A)[(2B)](https://www.legislation.gov.uk/uksi/2010/959/schedule/1/paragraph/3/2B) inserted (16.12.2026) by [The Care Planning, Placement and Case Review (England) (Amendment and Transitional Provision) Regulations 2026 (S.I. 2026/1232)](https://www.legislation.gov.uk/uksi/2026/1232), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2026/1232/regulation/1/2), [2(5)](https://www.legislation.gov.uk/uksi/2026/1232/regulation/2/5) (with [reg. 3](https://www.legislation.gov.uk/uksi/2026/1232/regulation/3))

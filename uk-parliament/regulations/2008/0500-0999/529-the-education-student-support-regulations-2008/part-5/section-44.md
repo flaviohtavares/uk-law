@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 44
 act: The Education (Student Support) Regulations 2008
 section: '44'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/44
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,20 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 44
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 44. Parents’ learning allowance[^c-85dbd49e79e1c0cf0cd3f06f69eb3da4]
+## 44. Parents’ learning allowance[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) An eligible student qualifies in connection with his attendance on a designated course for the parents’ learning allowance if he has one or more dependants who are dependent children.
-
-(2) The amount of parents’ learning allowance payable in respect of an academic year is calculated in accordance with regulation 45, the basic amount being £1,470.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-85dbd49e79e1c0cf0cd3f06f69eb3da4]: Commencement: Reg. 44 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

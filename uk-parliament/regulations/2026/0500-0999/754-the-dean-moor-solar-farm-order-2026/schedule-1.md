@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, SCHEDULE 1
 act: The Dean Moor Solar Farm Order 2026
 section: schedule-1
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/schedule/1
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, SCHEDULE 1
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 1 — AUTHORISED DEVELOPMENT
 
+*Extent: E+W*
+
 Article 3
 
-**1.** In this Schedule—
+**1.**[^c-d5147fc3f6dc1e6b59581d8fbe043540] In this Schedule—
 
 - “**electrical cables**” means—
   - (a) cables of differing types and voltages installed for the purposes of conducting electricity, auxiliary cables, cables connecting to direct current (DC) boxes, earthing cables and optical fibre cables; and
@@ -31,7 +35,7 @@ Article 3
 - “**solar pv panel**” means a solar photovoltaic panel designed to convert solar irradiance to DC electrical energy; and
 - “**transformer**” means equipment required to transform electricity including inverter-transformers, auxiliary transformers, collector transformers, voltage regulators, and earthing transformers.
 
-**2.** In the administrative area of Cumberland Council a nationally significant infrastructure project as defined in sections 14 and 15 of the 2008 Act and associated development under section 115 of the 2008 Act.
+**2.**[^c-0e77880a23a45a2211d726a1fa79a82d] In the administrative area of Cumberland Council a nationally significant infrastructure project as defined in sections 14 and 15 of the 2008 Act and associated development under section 115 of the 2008 Act.
 
 The nationally significant infrastructure project comprises all or part of the following works—
 
@@ -122,3 +126,9 @@ In connection with, and in addition to Works Nos. 1 to 6 further associated deve
 - (v) earthworks;
 
 and further associated development comprising such other works or operations as may be necessary or expedient for the purposes of or in connection with the construction, operation, maintenance and decommissioning of the authorised development insofar as they are unlikely to give rise to any materially new or materially different environmental effects from those assessed in the environmental statement.
+
+## Annotations
+
+[^c-d5147fc3f6dc1e6b59581d8fbe043540]: Commencement: Sch. 1 para. 1 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-0e77880a23a45a2211d726a1fa79a82d]: Commencement: Sch. 1 para. 2 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

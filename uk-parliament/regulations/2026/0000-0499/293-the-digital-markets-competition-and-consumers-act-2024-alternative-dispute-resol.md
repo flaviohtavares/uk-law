@@ -3,16 +3,16 @@ title: The Digital Markets, Competition and Consumers Act 2024 (Alternative Disp
 id: uksi/2026/293
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-03-11'
-text_date: null
-extent: null
+text_date: '2026-04-06'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/293
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/293/pdfs/uksiem_20260293_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/293/pdfs/uksi_20260293_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/293/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/293/data.pdf
+pending_changes: 2
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Information) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (2).** Text as at 2026-04-06. See https://www.legislation.gov.uk/changes/affected/uksi/2026/293
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 293
 
@@ -42,7 +46,7 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by section 303(1), (2), (3) and (5) of the Digital Markets, Competition and Consumers Act 2024[^f00001].
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-4cb46e820a7b33f581809a6d727ec579]
 
 (1) These Regulations may be cited as the Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Information) Regulations 2026.
 
@@ -50,7 +54,7 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 
 (3) These Regulations extend to England and Wales, Scotland and Northern Ireland.
 
-## 2. Interpretation
+## 2. Interpretation[^c-b6e9cd96f01b4da581ebadb44c44efd2]
 
 In these Regulations—
 
@@ -63,7 +67,7 @@ In these Regulations—
   - (b) enables the recipient to store the information in a way accessible for future reference for a period that is long enough for the purposes of the information; and
   - (c) allows the unchanged reproduction of the information stored.
 
-## 3. Accredited ADR providers
+## 3. Accredited ADR providers[^c-d9049a9882221ca3d5c5519e76ca4ca4]
 
 (1) An accredited ADR provider[^f00002] must, within a month of the first anniversary of the date on which accreditation takes effect and within a month of each subsequent anniversary, provide a report relating to the preceding year which contains the information in Part 1 of the Schedule.
 
@@ -86,7 +90,7 @@ In these Regulations—
 
 (6) The information must be provided to the ADR authority in writing on a durable medium.
 
-## 4. Former accredited ADR providers
+## 4. Former accredited ADR providers[^c-cd79f1b1cce725b112ac6fd98c661eaa]
 
 (1) A person who has been, but is no longer, an accredited ADR provider and who is not an exempt ADR provider[^f00005] (a “former accredited ADR provider”), must, within a month of the date on which the accreditation ceases to be in force, provide a report which contains the information in Part 1 of the Schedule.
 
@@ -105,7 +109,7 @@ In these Regulations—
 - (a) the ADR authority in writing on a durable medium; and
 - (b) consumers by publishing it on the former accredited ADR provider’s website, if any.
 
-## 5. Exempt ADR providers
+## 5. Exempt ADR providers[^c-2f88f90951905b87999817ddffece788]
 
 (1) Exempt ADR providers must provide the information in Parts 1 and 2 of the Schedule to the ADR authority to the extent such information—
 
@@ -140,7 +144,7 @@ Regulations 3 to 5
 
 ### Part 1 — Reporting requirements
 
-**1.** The information required by regulations 3(1), 4(1) and 5(1) is—
+**1.**[^c-4f945823de663550bb0dac15d8cb5cfa] The information required by regulations 3(1), 4(1) and 5(1) is—
 
 - (a) the number of requests for ADR[^f00007] received;
 - (b) the number and percentage of such requests that were—
@@ -171,7 +175,7 @@ Regulations 3 to 5
 - (k) information on any training provided to persons engaged by the information provider to carry out ADR; and
 - (l) any other information that the information provider considers relevant.
 
-**2.** In this Part of this Schedule—
+**2.**[^c-3102305b9deabdf5257c17e3fe904695] In this Part of this Schedule—
 
 - “**information provider**” means—
   - (a) an accredited ADR provider;
@@ -180,7 +184,7 @@ Regulations 3 to 5
 
 ### Part 2 — Information updates
 
-**3.** The information required by regulations 3(4) and 5(1) is—
+**3.**[^c-20224a69ed4f5e64731aa3c66c6e6ef1] The information required by regulations 3(4) and 5(1) is—
 
 - (a) the name, contact details and website address of the ADR provider;
 - (b) the kinds of ADR carried out, including the possible outcomes of each kind;
@@ -214,14 +218,30 @@ An impact assessment has not been produced for these Regulations as no, or no si
 
 [^f00001]: Footnote: [2024 c. 13](https://www.legislation.gov.uk/ukpga/2024/13).
 
+[^c-4cb46e820a7b33f581809a6d727ec579]: Commencement: Reg. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
+[^c-b6e9cd96f01b4da581ebadb44c44efd2]: Commencement: Reg. 2 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
+[^c-d9049a9882221ca3d5c5519e76ca4ca4]: Commencement: Reg. 3 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
 [^f00002]: Footnote: See section 291(10) of the Act for the definition of “accredited ADR provider”.
 
 [^f00003]: Footnote: See section 291(6) of the Act for the definition of “ADR provider”.
 
 [^f00004]: Footnote: See section 291(7) of the Act for the definition of “special ADR arrangements”.
 
+[^c-cd79f1b1cce725b112ac6fd98c661eaa]: Commencement: Reg. 4 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
 [^f00005]: Footnote: See section 295(1) of the Act for the definition of “exempt ADR provider”.
+
+[^c-2f88f90951905b87999817ddffece788]: Commencement: Reg. 5 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
 
 [^f00006]: Footnote: See section 292(11) and (12) of the Act for the definition of “consumer contract dispute”.
 
+[^c-4f945823de663550bb0dac15d8cb5cfa]: Commencement: Sch. para. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
 [^f00007]: Footnote: See section 291(2) of the Act for the definition of “ADR”.
+
+[^c-3102305b9deabdf5257c17e3fe904695]: Commencement: Sch. para. 2 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)
+
+[^c-20224a69ed4f5e64731aa3c66c6e6ef1]: Commencement: Sch. para. 3 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/293/regulation/1/2)

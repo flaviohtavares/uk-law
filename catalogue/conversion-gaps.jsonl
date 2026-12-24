@@ -109,7 +109,6 @@
 {"id": "uksi/2006/1135", "missing_total": 1, "missing": {"laeq": 1}}
 {"id": "uksi/2008/2924", "missing_total": 2, "missing": {"n-0": 2}}
 {"id": "uksi/2008/3133", "missing_total": 16, "missing": {"lae": 6, "80lae": 3, "laemeas": 2, "84lae": 1, "76lae": 1, "lamax": 1, "laewhere": 1, "laeref": 1}}
-{"id": "uksi/2008/529", "missing_total": 2, "missing": {"where": 1, "y": 1}}
 {"id": "uksi/2009/1555", "missing_total": 2, "missing": {"where": 1, "y": 1}}
 {"id": "uksi/2011/1986", "missing_total": 2, "missing": {"is": 1, "x": 1}}
 {"id": "uksi/2013/2533", "missing_total": 4, "missing": {"18": 2, "bis": 2}}

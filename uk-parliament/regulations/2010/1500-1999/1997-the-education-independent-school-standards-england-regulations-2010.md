@@ -3,16 +3,16 @@ title: The Education (Independent School Standards) (England) Regulations 2010
 id: uksi/2010/1997
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2010-08-04'
-text_date: '2010-09-01'
+text_date: '2014-09-29'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/1997
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2010/1997/pdfs/uksiem_20101997_en.pdf
 - http://www.legislation.gov.uk/uksi/2010/1997/pdfs/uksi_20101997_en.pdf
 - http://www.legislation.gov.uk/uksi/2010/1997/data.pdf
-pending_changes: 42
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,7 @@ summary: ''
 
 # The Education (Independent School Standards) (England) Regulations 2010
 
-> **Warning: changes not yet applied to this text (42).** Text as at 2010-09-01. See https://www.legislation.gov.uk/changes/affected/uksi/2010/1997
+> Text as at 2014-09-29.
 >
 > Extent: England, Wales.
 
@@ -58,15 +58,16 @@ The Secretary of State for Education makes these Regulations in exercise of the 
 
 - “the 2002 Act” means the Education Act 2002;
 - “boarder” means a pupil for whom a school provides accommodation, whether or not the pupil is a pupil at that school;
+- “EHC plan” means a plan within the meaning of section 37(2) of the Children and Families Act 2014[^c-ff0d81187e2d62f1da8ed61c6f1e83ae];
 - “employment business” has the meaning given in section 13(3) of the Employment Agencies Act 1973[^f00002];
 - “enhanced criminal record certificate” means an enhanced criminal record certificate as defined in section 113B of the Police Act 1997[^f00003] which includes suitability information relating to children as defined in section 113BA(2)[^f00004] of that Act;
 - “maintained school” means a community, foundation or voluntary school or a community or foundation special school[^f00005];
-- “the National Minimum Standards for Boarding Schools” means the statement of national minimum standards published under that title in July 2010 by the Secretary of State for Education under section 87C(1) of the Children Act 1989[^f00006];
-- “the National Minimum Standards for Residential Special Schools” means the standards published under that title in March 2002 by the Secretary of State for Health under section 87C of the Children Act 1989;
-- “school” means an independent school[^f00007];
-- “the School Premises Regulations” means the Education (School Premises) Regulations 1999[^f00008];
+- “the National Minimum Standards for Boarding Schools” means the statement of national minimum standards published under that title in November 2012[^c-d0120e9d7e45fd2017176d1b0649dba8] by the Secretary of State for Education under section 87C(1) of the Children Act 1989[^f00006];
+- “the National Minimum Standards for Residential Special Schools” means the standards published under that title in November 2012[^c-bf49bb4366bb2d376fadf099ee7418f6] by the Secretary of State for Education[^c-156b71a0aaa8404ed437739483dce0d7] under section 87C of the Children Act 1989;
+- “school” means an independent school[^f00007] or an alternative provision Academy that is not an independent school[^c-1571c3d616dc7a71c7896c097f866268];
+- [^c-b5c8a5feb07c1de30654cb45f22284fb]...
 - “staff” means any person working at the school whether under a contract of employment, under a contract for services or otherwise than under a contract, but does not include supply staff or a volunteer;
-- “statement” (except in paragraphs 24(2)(d) and 25(k) of Schedule 1) means a statement of special educational needs made under section 324 of the Education Act 1996[^f00009];
+- [^c-22d36f15a7854b7b0b55bbf7772565d5]...
 - “supply staff” means any person working at the school supplied by an employment business.
 
 (2) For the purposes of these Regulations an “enhanced criminal record check” is made if—
@@ -85,11 +86,20 @@ The Secretary of State for Education makes these Regulations in exercise of the 
   - (i) the proprietor takes reasonable steps to ensure that parents of pupils and parents of prospective pupils are made aware that they may request the information or a copy of the document; and
   - (ii) the information or a copy of the document is sent or given to such parents free of charge, in response to a request.
 
+(4)[^c-0a550262c3b3a13a80b37e36b26ced92] In these Regulations, where an element of a standard is information or a document being “provided” to a person, that element of the standard is met—
+
+- (a) where the person has provided the school with a valid electronic mail address, by sending to that address—
+  - (i) the information or a copy of the document in electronic form; or
+  - (ii) the address for an internet website where the information or a copy of the document can be downloaded by the person,
+
+  in which case the information or copy of the document must be available for inspection by the person on the school’s premises during the school day; or
+- (b) by sending or giving the information or a copy of the document to the person.
+
 ## 3. Independent school standards[^c-94392e1c2e426f75f5e95512ae1750f5]
 
 (1) The provisions contained in Schedule 1 are the independent school standards for the purposes of Part 10 of the 2002 Act.
 
-(2) Except as provided in paragraphs (3) and (4), these standards apply to any independent school.
+(2) Except as provided in paragraphs (3) and (4), these standards apply to any [^c-5d984098b688c793420b90bd45f52cc5]... school.
 
 (3) The standards contained in the following provisions of Schedule 1 do not apply to an Academy—
 
@@ -124,12 +134,13 @@ Regulation 3(1)
 (2) The matters are—
 
 - (a) full-time supervised education for pupils of compulsory school age (construed in accordance with section 8 of the Education Act 1996[^f00011]), which gives pupils experience in linguistic, mathematical, scientific, technological, human and social, physical and aesthetic and creative education;
-- (b) subject matter appropriate for the ages and aptitudes of pupils, including those pupils with a statement;
+- (b) subject matter appropriate for the ages and aptitudes of pupils, including those pupils with an EHC plan[^c-c7ed47f882f4fffe8e419ec4743c5f36];
 - (c) that pupils acquire speaking, listening, literacy and numeracy skills;
 - (d) where the principal language of instruction is a language other than English, lessons in written and spoken English, except that this matter does not apply in respect of a school which provides education for pupils who are all temporarily resident in England and which follows the curriculum of another country;
-- (e) where a pupil has a statement, education which fulfils its requirements;
+- (e) where a pupil has an EHC plan[^c-a375e5f8f67999ffaef64d1cfc07b605], education which fulfils its requirements;
 - (f) personal, social and health education which reflects the school’s aim and ethos;
 - (g) appropriate careers guidance for pupils receiving secondary education;
+- (ga)[^c-720138abed74b4f8c6a1bf77f80c7da0] where the school has pupils below compulsory school age, a programme of activities which is appropriate to their educational needs in relation to personal, social, emotional and physical development and communication and language skills;
 - (h) where the school has pupils above compulsory school age, a programme of activities which is appropriate to their needs;
 - (i) that all pupils have the opportunity to learn and make progress; and
 - (j) adequate preparation of pupils for the opportunities, responsibilities and experiences of adult life.
@@ -149,13 +160,24 @@ Regulation 3(1)
 
 ### PART 2 — Spiritual, moral, social and cultural development of pupils
 
-**5.**[^c-1f81698ca7fb373873023b91a333fcbf] The standard about the spiritual, moral, social and cultural development of pupils at the school is met if the proprietor ensures that principles are promoted which—
+**5.**[^c-1f81698ca7fb373873023b91a333fcbf][^c-92e1dc877136786e34eca6676f7afe4d] The standard about the spiritual, moral, social and cultural development of pupils at the school is met if the proprietor—
 
-- (a) enable pupils to develop their self-knowledge, self-esteem and self-confidence;
-- (b) enable pupils to distinguish right from wrong and to respect the law;
-- (c) encourage pupils to accept responsibility for their behaviour, show initiative and understand how they can contribute to community life;
-- (d) provide pupils with a broad general knowledge of public institutions and services in England; and
-- (e) assist pupils to acquire an appreciation of and respect for their own and other cultures in a way that promotes tolerance and harmony between different cultural traditions.
+- (a) actively promotes the fundamental British values of democracy, the rule of law, individual liberty, and mutual respect and tolerance of those with different faiths and beliefs;
+- (b) ensures that principles are actively promoted which—
+  - (i) enable pupils to develop their self-knowledge, self-esteem and self-confidence;
+  - (ii) enable pupils to distinguish right from wrong and to respect the civil and criminal law of England;
+  - (iii) encourage pupils to accept responsibility for their behaviour, show initiative and understand how they can contribute positively to the lives of those living and working in the locality in which the school is situated and to society more widely;
+  - (iv) enable pupils to acquire a broad general knowledge of and respect for public institutions and services in England;
+  - (v) further tolerance and harmony between different cultural traditions by enabling pupils to acquire an appreciation of and respect for their own and other cultures;
+  - (vi) encourage respect for other people, paying particular regard to the protected characteristics set out in the Equality Act 2010; and
+  - (vii) encourage respect for democracy and support for participation in the democratic process, including respect for the basis on which the law is made and applied in England;
+- (c) precludes the promotion of partisan political views in the teaching of any subject in the school; and
+- (d) takes such steps as are reasonably practicable to ensure that where political issues are brought to the attention of pupils—
+  - (i) while they are in attendance at the school;
+  - (ii) while they are taking part in extra-curricular activities which are provided or organised by or on behalf of the school; or
+  - (iii) in the promotion at the school, including through the distribution of promotional material, of extra-curricular activities taking place at the school or elsewhere;
+
+  they are offered a balanced presentation of opposing views.
 
 ### PART 3 — Welfare, health and safety of pupils
 
@@ -173,11 +195,11 @@ Regulation 3(1)
 
 **9.**[^c-252dcd9e28e8a4bd031955da10328a6d] The standard in this paragraph is met if the proprietor ensures that a written policy to promote good behaviour amongst pupils and set out the sanctions to be adopted in the event of pupil misbehaviour is drawn up and effectively implemented.
 
-**10.**[^c-0f1fc2d4386412791e4c2f786f5e81c6] The standard in this paragraph is met if the proprietor ensures that regard is had to the DCSF Guidance “Safe to Learn: Embedding anti-bullying work in schools”[^f00012].
+**10.**[^c-0f1fc2d4386412791e4c2f786f5e81c6] The standard in this paragraph is met if the proprietor ensures that an effective anti-bullying strategy is drawn up and implemented.[^c-ae234dafeefec431e61223766829513b]
 
-**11.**[^c-77dc0c9d72c51b89edecf092cbdd45b2] The standard in this paragraph is met if the proprietor ensures that regard is had to the DfES Guidance “Health and Safety: Responsibilities and Powers”[^f00013].
+**11.**[^c-77dc0c9d72c51b89edecf092cbdd45b2][^c-8754aa59362762535d132438966fd794] The standard in this paragraph is met if the proprietor ensures that a written policy on compliance with relevant health and safety laws is drawn up and effectively implemented.
 
-**12.**[^c-faa5b2d5e49c565ceb49a01aeff39a8c] The standard in this paragraph is met if the proprietor ensures that regard is had to the DfES Guidance “Health and Safety of Pupils on Educational Visits”[^f00014].
+**12.**[^c-5bed4bcd3c283d53e725eabbe59ff732] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 **13.**[^c-e11481e801ee0b6d835585a833f187ce] The standard in this paragraph is met if the proprietor ensures that the Regulatory Reform (Fire Safety) Order 2005[^f00015] is complied with.
 
@@ -205,7 +227,7 @@ Regulation 3(1)
   - (iv) where appropriate, the person’s qualifications;
 - (c) an enhanced criminal record check is made by the proprietor in respect of any such person and the resulting enhanced criminal record certificate is obtained before or as soon as practicable after the person’s appointment;
 - (d) in the case of any person for whom, by reason of that person living or having lived outside the United Kingdom, obtaining such a certificate is not sufficient to establish the person’s suitability to work in a school, such further checks are made as the proprietor considers appropriate, having regard to any guidance issued by the Secretary of State; and
-- (e) in the case of staff who care for, train, supervise or are in charge of boarders, in addition to the matters specified in paragraphs (a) to (d), the proprietor checks that Standard 38 of the National Minimum Standards for Boarding Schools or, where applicable, Standard 27 of the National Minimum Standards for Residential Special Schools, is complied with,
+- (e) in the case of staff who care for, train, supervise or are in charge of boarders, in addition to the matters specified in paragraphs (a) to (d), the proprietor checks that Standard 14[^c-06b01449e1c36d4ffa763a998f53584e] of the National Minimum Standards for Boarding Schools or, where applicable, Standard 14 of the National Minimum Standards for Residential Special Schools, is complied with,
 
 and in the light of the information from the checks referred to in paragraphs (b) to (e) the proprietor considers that the person is suitable for the position to which the person is appointed.
 
@@ -213,13 +235,13 @@ and in the light of the information from the checks referred to in paragraphs (b
 
 (4) The checks specified in sub-paragraphs (2)(c), (d) and (e) do not need to be carried out where the new member of staff (“M”) has worked in—
 
-- (a) a school in England in a position which brought M regularly into contact with children or young persons;
+- (a) a school or a maintained school[^c-c3fd1e0df792bb236c0025dfbbca27c7] in England in a position which brought M regularly into contact with children or young persons;
 - (b) a maintained school in England in a position to which M was appointed on or after 12th May 2006 and which did not bring M regularly into contact with children or young persons; or
 - (c) an institution within the further education sector in England in a position which involved the provision of education or which brought M regularly into contact with children or young persons,
 
 during a period which ended not more than three months before M’s appointment.
 
-**20.**[^c-010d86d9ca9dbf0eefa80ddf9bec8f00] (1) This paragraph relates to the suitability of supply staff at an independent school.
+**20.**[^c-010d86d9ca9dbf0eefa80ddf9bec8f00] (1) This paragraph relates to the suitability of supply staff at the school[^c-ba54c5053c9b5015a7ddd7ce64db5900].
 
 (2) The standard in this paragraph is met if—
 
@@ -236,19 +258,19 @@ during a period which ended not more than three months before M’s appointment.
   - (ii) if any enhanced criminal record certificate which the employment business obtains contains any matter or information, or if any information was supplied to the employment business in accordance with section 113B(6) of the Police Act 1997, to provide a copy of the certificate,
 
   in respect of any person whom the employment business supplies to the school; and
-- (e) except for those persons to whom sub-paragraph (4) applies, in the case of supply staff who care for, train, supervise or are in charge of boarders, the proprietor checks that the relevant parts of Standard 38 of the National Minimum Standards for Boarding Schools or where applicable, Standard 27 of the National Minimum Standards for Residential Special Schools are complied with.
+- (e) except for those persons to whom sub-paragraph (4) applies, in the case of supply staff who care for, train, supervise or are in charge of boarders, the proprietor checks that the relevant parts of Standard 14[^c-7a9a7be33d1a437b12642eb759c59267] of the National Minimum Standards for Boarding Schools or where applicable, Standard 14 of the National Minimum Standards for Residential Special Schools are complied with.
 
 (3) Except in the case of a person to whom sub-paragraph (4) applies, the certificate referred to in sub-paragraph (2)(a)(i)(bb) must have been obtained not more than 3 months before the date on which the person is due to begin work at the school.
 
 (4) This sub-paragraph applies to a person (“P”) who has worked in—
 
-- (a) a school in England in a position which brought P regularly into contact with children or young persons;
+- (a) a school or a maintained school[^c-e11f89fca9dcb3be1b3aff770b70d794] in England in a position which brought P regularly into contact with children or young persons;
 - (b) a maintained school in England in a position to which P was appointed on or after 12th May 2006 and which did not bring P regularly into contact with children or young persons; or
 - (c) an institution within the further education sector in England in a position which involved the provision of education or which brought P regularly into contact with young children or young persons,
 
 during a period which ended not more than three months before P is due to begin work at the school.
 
-**21.**[^c-35f48b5a72d9feefdbb466359b749f4f] (1) The standard in this paragraph relates to the suitability of the proprietor of an independent school.
+**21.**[^c-35f48b5a72d9feefdbb466359b749f4f] (1) The standard in this paragraph relates to the suitability of the proprietor of the school[^c-e50291d152da469decda996325ba0da8].
 
 (2) Sub-paragraph (3) relates to the suitability of the proprietor where the proprietor is an individual.
 
@@ -339,28 +361,61 @@ including the date on which each such check was completed or the certificate obt
 
 ### PART 5 — Premises of and accommodation at schools
 
-**23.**[^c-01ae64428882c174dc3a169810777679] The standard about the premises of and accommodation at the school is met if the proprietor ensures that—
+**23.**[^c-01ae64428882c174dc3a169810777679][^c-b09a7916534e77043978e3a11f239e3a] The standards about the premises of and accommodation at the school are those contained in this Part.
 
-- (a) the water supply complies with the provisions of regulation 22 of the School Premises Regulations;
-- (b) there is an adequate drainage system for hygienic purposes and the disposal of waste water and surface water;
-- (c) each load bearing structure complies with the provisions of regulation 15 of the School Premises Regulations;
-- (d) the school has adequate security arrangements for the grounds and buildings;
-- (e) where premises are used for a purpose other than conducting the school, the health, safety and welfare of pupils are safeguarded and their education is not interrupted by other users;
-- (f) the school buildings provide reasonable resistance to penetration by rain, snow, wind and moisture from the ground;
-- (g) there is sufficient access so that emergency evacuations can be accomplished safely for all pupils, including those with special educational needs and disabilities;
-- (h) access to the school allows all pupils, including those with special educational needs and disabilities, to enter and leave the school in safety;
-- (i) having regard to the number, age and needs (including any special educational needs and disabilities) of pupils, classrooms are appropriate in size to allow effective teaching, and no area of the school compromises health or safety;
-- (j) there are sufficient washrooms for staff and pupils, including facilities for pupils with special educational needs and disabilities, having regard to the provisions of regulations 3 and 4 of the School Premises Regulations;
-- (k) there are appropriate facilities for pupils who are ill, having regard to regulation 5 of the School Premises Regulations;
-- (l) where food is served, there are adequate facilities for its hygienic preparation, serving and consumption;
-- (m) classrooms and other parts of the school are maintained in a tidy, clean and hygienic state;
-- (n) sound insulation and acoustics allow effective teaching and communication;
-- (o) lighting, heating and ventilation in classrooms and other parts of the school are appropriate having regard to regulations 19 to 21 of the School Premises Regulations;
-- (p) there is a satisfactory standard and adequate maintenance of decoration;
-- (q) the furniture and fittings are appropriately designed for the age and needs (including any special educational needs and disabilities) of registered pupils;
-- (r) there is appropriate flooring in good condition;
-- (s) there are appropriate arrangements for providing outside space for pupils to play safely; and
-- (t) where the school provides accommodation, regard is had to Standards 40 to 52 of the National Minimum Standards for Boarding Schools or, where applicable, Standards 23 to 26 of the National Minimum Standards for Residential Special Schools.
+**23A.** (1) Subject to sub-paragraph (2), the standard in this paragraph is met if the proprietor ensures that—
+
+- (a) suitable toilet and washing facilities are provided for the sole use of pupils;
+- (b) separate toilet facilities for boys and girls aged 8 years or over are provided except where the toilet facility is provided in a room that can be secured from the inside and that is intended for use by one pupil at a time; and
+- (c) suitable changing accommodation and showers are provided for pupils aged 11 years or over at the start of the school year who receive physical education.
+
+(2) Where separate facilities are provided under sub-paragraph (1)(a) for pupils who are disabled, they may also be used by other pupils, staff, supply staff, volunteers and visitors, whether or not they are disabled.
+
+**23B.** (1) The standard in this paragraph is met if the proprietor ensures that suitable accommodation is provided in order to cater for the medical and therapy needs of pupils, including—
+
+- (a) accommodation for the medical examination and treatment of pupils;
+- (b) accommodation for the short term care of sick and injured pupils, which includes a washing facility and is near to a toilet facility; and
+- (c) where a school caters for pupils with complex needs, additional medical accommodation which caters for those needs.
+
+(2) The accommodation provided under sub-paragraphs (1)(a) and (b) may be used for other purposes (apart from teaching) provided it is always readily available to be used for the purposes set out in sub-paragraphs (1)(a) and (b).
+
+(3) For the purposes of sub-paragraph (1)(c), a pupil has “complex needs” if the pupil has profound and multiple learning difficulties in addition to other significant difficulties, such as a physical disability or sensory impairment, which require provision which is additional to or different from that generally required by children of the same age in schools other than special schools or by children with special requirements.
+
+**23C.** The standard in this paragraph is met if the proprietor ensures that the school premises and the accommodation and facilities provided therein are maintained to a standard such that, so far as is reasonably practicable, the health, safety and welfare of pupils are ensured.
+
+**23D.** The standard in this paragraph is met if the proprietor ensures that the acoustic conditions and sound insulation of each room or other space are suitable, having regard to the nature of the activities which normally take place therein.
+
+**23E.** The standard in this paragraph is met if the proprietor ensures that—
+
+- (a) the lighting in each room or other internal space is suitable, having regard to the nature of the activities which normally take place therein; and
+- (b) external lighting is provided in order to ensure that people can safely enter and leave the school premises.
+
+**23F.** (1) The standard in this paragraph is met if the proprietor ensures that—
+
+- (a) suitable drinking water facilities are provided;
+- (b) toilets and urinals have an adequate supply of cold water and washing facilities have an adequate supply of hot and cold water;
+- (c) cold water supplies that are suitable for drinking are clearly marked as such; and
+- (d) the temperature of hot water at the point of use does not pose a scalding risk to users.
+
+(2) The facilities provided under sub-paragraph (1)(a) will be suitable only if—
+
+- (a) they are readily accessible at all times when the premises are in use; and
+- (b) they are in a separate area from the toilet facilities.
+
+**23G.** (1) The standard in this paragraph is met if the proprietor ensures that suitable outdoor space is provided in order to enable—
+
+- (a) physical education to be provided to pupils in accordance with the school curriculum; and
+- (b) pupils to play outside.
+
+(2) Sub-paragraph (1) does not apply in relation to an alternative provision Academy.
+
+**23H.** The standard in this paragraph is met if the proprietor ensures that, where the school provides accommodation, regard is had to Standard 5 of the National Minimum Standards for Boarding Schools or, where applicable, Standard 5 of the National Minimum Standards for Residential Special Schools.
+
+**23I.** For the purposes of this Part—
+
+- (a) “physical education” includes the playing of games;
+- (b) any requirement that anything provided under this Part must be “suitable” means that it must be suitable for the pupils in respect of whom it is provided, having regard to their ages, numbers and sex and any special requirements they may have; and
+- (c) a pupil has “special requirements” if the pupil has any needs arising from physical, medical, sensory, learning, emotional or behavioural difficulties which require provision which is additional to or different from that generally required by children of the same age in schools other than special schools.
 
 ### PART 6 — Provision of information
 
@@ -368,13 +423,13 @@ including the date on which each such check was completed or the certificate obt
 
 - (a) the information specified in sub-paragraph (2) is provided to parents of pupils and parents of prospective pupils and, on request, to the Chief Inspector, the Secretary of State or an independent inspectorate;
 - (b) the information specified in sub-paragraph (3) is made available to parents of pupils and parents of prospective pupils and, on request, to the Chief Inspector, the Secretary of State or an independent inspectorate;
-- (c) particulars of the arrangements for meeting the standard contained in paragraph 7 are published on the school’s internet website or, where no such website exists, are sent to parents on request;
-- (d) following an inspection under section 162A of the 2002 Act, a copy of the report of the inspection (if it has been sent to the proprietor) is sent to the parents of each registered pupil, by any date specified by the body who conducted the inspection;
-- (e) following an inspection under section 87(1) of the Children Act 1989, a copy of the report of the inspection is sent to the parents of each boarder;
-- (f) an annual written report of each registered pupil’s progress and attainment in the main subject areas taught is sent to the parents of that registered pupil except that no report need be sent where the parent has agreed otherwise;
-- (g) any information reasonably requested in connection with an inspection under section 162A of the 2002 Act which is required for the purposes of the inspection, and access to the school’s admission and attendance registers, is provided to the body conducting the inspection;
-- (h) where a pupil wholly or partly funded by a local authority is registered at the school, an annual account of income received and expenditure incurred by the school in respect of that pupil is submitted to the local authority and, on request, to the Secretary of State; and
-- (i) where a pupil with a statement is registered at the school, such information as may reasonably be required for the purpose of the annual review of the statement is supplied to the responsible local authority.
+- (c) particulars of the arrangements for meeting the standard contained in paragraph 7 are published on the school’s internet website or, where no such website exists, are provided[^c-5da73e733a212926a5bd3db2c13210fd] to parents on request;
+- (d) following an inspection under section 162A of the 2002 Act, a copy of the report of the inspection (if it has been sent to the proprietor) is provided[^c-a82f17613624554cd1cc2685f3aa0383] to the parents of each registered pupil, by any date specified by the body who conducted the inspection;
+- (e) following an inspection under section 87(1) of the Children Act 1989, a copy of the report of the inspection is provided[^c-004b838f1fb6e1d15dd54750e857b191] to the parents of each boarder;
+- (f) an annual written report of each registered pupil’s progress and attainment in the main subject areas taught is provided[^c-cdb5856cdf2766743137e51fb1e82ba1] to the parents of that registered pupil except that no report need be provided where the parent has agreed otherwise;
+- (g) any information reasonably requested in connection with an inspection under section 162A of the 2002 Act which is required for the purposes of the inspection [^c-e20db3f6e77c40c3a050d57581f69cbf]... is provided to the body conducting the inspection and that body is given access to the school’s admission and attendance registers[^c-3b4d6c5da7a48618deb73be7a4da0098];
+- (h) where a pupil wholly or partly funded by a local authority (except where funding is solely for free of charge early years provision in accordance with the duty contained in section 7 of the Childcare Act 2006)[^c-dbb9724934a2eae3e30d585039bc3c22] is registered at the school, an annual account of income received and expenditure incurred by the school in respect of that pupil is provided[^c-072e3ec89ca3ea30e0f74141ed7c2439] to the local authority and, on request, to the Secretary of State; and
+- (i) where a pupil with an EHC plan[^c-9200bd88160d68cf22c5823b25b954e9] wholly or partly funded by a local authority or other body through public funds[^c-7b528669918a7888addd9877a27cade8] is registered at the school, such information as may reasonably be required for the purpose of the annual review of the EHC plan[^c-998db2b90b3ca077606c263423699c73] is provided[^c-a8bf344463ce511004cc3abe355fb4f1] to the responsible local authority.
 
 (2) The information specified in this sub-paragraph is—
 
@@ -388,10 +443,10 @@ including the date on which each such check was completed or the certificate obt
 (3) The information specified in this sub-paragraph is—
 
 - (a) particulars of the school’s policy on and arrangements for admissions, misbehaviour and exclusions;
-- (b) particulars of educational and welfare provision for pupils with statements and pupils for whom English is an additional language;
+- (b) particulars of educational and welfare provision for pupils with EHC plans[^c-6d249f335d171c36746a8c4c3dd9a93a] and pupils for whom English is an additional language;
 - (c) particulars of the policy referred to in paragraph 2;
 - (d) particulars of the policy referred to in paragraph 9;
-- (e) particulars of arrangements for meeting the standards contained in paragraphs 10, 11 and 12;
+- (e) particulars of arrangements for meeting the standards contained in paragraphs 10 and 11[^c-462bec4a796abff7545eb29470a96292];
 - (f) particulars of the school’s academic performance during the preceding school year, including the results of any public examinations;
 - (g) details of the complaints procedure referred to in paragraph 25, and the number of complaints registered under the formal procedure during the preceding school year; and
 - (h) the number of staff at the school, including temporary staff, and a summary of their qualifications.
@@ -409,11 +464,11 @@ including the date on which each such check was completed or the certificate obt
 - (g) ensures that, where there is a panel hearing of a complaint, one panel member is independent of the management and running of the school;
 - (h) allows for a parent to attend and be accompanied at a panel hearing if they wish;
 - (i) provides for the panel to make findings and recommendations and stipulates that a copy of those findings and recommendations is—
-  - (i) sent by electronic mail or otherwise given to the complainant and, where relevant, the person complained about; and
+  - (i) provided[^c-def8dfff9da97879e661f39bc2eaa5bf] to the complainant and, where relevant, the person complained about; and
   - (ii) available for inspection on the school premises by the proprietor and the head teacher;
 - (j) provides for a written record to be kept of all complaints, and of whether they are resolved at the preliminary stage or proceed to a panel hearing;
-- (k) provides that correspondence, statements and records relating to individual complaints are to be kept confidential except where the Secretary of State or a body conducting an inspection under section 162A of the 2002 Act requests access to them; and
-- (l) where the school provides accommodation, is drawn up having regard to Standard 5 of the National Minimum Standards for Boarding Schools or where applicable Standard 4 of the National Minimum Standards for Residential Special Schools.
+- (k) provides that correspondence, statements and records relating to individual complaints are to be kept confidential except where the Secretary of State or a body conducting an inspection under section 162A of the 2002 Act requests access to them; [^c-91f79fff097b47cdad4abd3fdb9a5219]...
+- (l)[^c-91f79fff097b47cdad4abd3fdb9a5219] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## SCHEDULE 2 — Instruments revoked[^c-71d393cc4a8cd943aaf977ded63b0a37]
 
@@ -468,6 +523,8 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^c-3d68f8bcef439747b3bf7765442bcb75]: Commencement: Reg. 2 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
+[^c-ff0d81187e2d62f1da8ed61c6f1e83ae]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) inserted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(2)(a)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/2/a)
+
 [^f00002]: Footnote: [1973 c.35](https://www.legislation.gov.uk/ukpga/1973/35).
 
 [^f00003]: Footnote: [1997 c.50](https://www.legislation.gov.uk/ukpga/1997/50); section 113B was inserted by section 163(2) of the Serious Organised Crime and Police Act [2005 (c.15)](https://www.legislation.gov.uk/ukpga/2005/15).
@@ -476,15 +533,27 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00005]: Footnote: See section 20 of the School Standards and Framework Act [1998 (c.31)](https://www.legislation.gov.uk/ukpga/1998/31) as to the categories of maintained school.
 
+[^c-d0120e9d7e45fd2017176d1b0649dba8]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(2)(a)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/2/a)
+
 [^f00006]: Footnote: [1989 c.41](https://www.legislation.gov.uk/ukpga/1989/41); section 87 was amended by section 105 of the Care Standards Act [2000 (c. 41)](https://www.legislation.gov.uk/ukpga/2000/41) and section 87C was inserted by section 107 of that Act.
+
+[^c-bf49bb4366bb2d376fadf099ee7418f6]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(2)(b)(i)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/2/b/i)
+
+[^c-156b71a0aaa8404ed437739483dce0d7]: Textual amendment: Word in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/2/b/ii)
 
 [^f00007]: Footnote: “Independent school” is defined in section 463 of the Education Act [1996 (c.56)](https://www.legislation.gov.uk/ukpga/1996/56), which was substituted by section 172 of the Education Act [2002 (c. 32)](https://www.legislation.gov.uk/ukpga/2002/32).
 
-[^f00008]: Footnote: [S.I. 1999/2](https://www.legislation.gov.uk/uksi/1999/2).
+[^c-1571c3d616dc7a71c7896c097f866268]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) inserted (1.5.2012) by [The Alternative Provision Academies and 16 to 19 Academies (Consequential Amendments to Subordinate Legislation) (England) Order 2012 (S.I. 2012/979)](https://www.legislation.gov.uk/uksi/2012/979), [art. 1(b)](https://www.legislation.gov.uk/uksi/2012/979/article/1/b), [Sch. para. 29(2)](https://www.legislation.gov.uk/uksi/2012/979/schedule/paragraph/29/2)
 
-[^f00009]: Footnote: [1996 c.56](https://www.legislation.gov.uk/ukpga/1996/56).
+[^c-b5c8a5feb07c1de30654cb45f22284fb]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) omitted (1.1.2013) by virtue of [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(2)(c)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/2/c)
+
+[^c-22d36f15a7854b7b0b55bbf7772565d5]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/1) omitted (1.9.2014) by virtue of [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(2)(b)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/2/b)
+
+[^c-0a550262c3b3a13a80b37e36b26ced92]: Textual amendment: [Reg. 2(4)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/2/4) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(3)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/3)
 
 [^c-94392e1c2e426f75f5e95512ae1750f5]: Commencement: Reg. 3 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
+
+[^c-5d984098b688c793420b90bd45f52cc5]: Textual amendment: Word in [reg. 3(2)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/3/2) omitted (1.5.2012) by virtue of [The Alternative Provision Academies and 16 to 19 Academies (Consequential Amendments to Subordinate Legislation) (England) Order 2012 (S.I. 2012/979)](https://www.legislation.gov.uk/uksi/2012/979), [art. 1(b)](https://www.legislation.gov.uk/uksi/2012/979/article/1/b), [Sch. para. 29(3)](https://www.legislation.gov.uk/uksi/2012/979/schedule/paragraph/29/3)
 
 [^f00010]: Footnote: City technology colleges and city colleges for the technology of the arts were established under section 482 of the Education Act [1996 (c. 56)](https://www.legislation.gov.uk/ukpga/1996/56) as originally enacted.
 
@@ -496,11 +565,19 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00011]: Footnote: [1996 c. 56](https://www.legislation.gov.uk/ukpga/1996/56). Section 8 is amended by section 52 of the Education Act [1997 (c. 44)](https://www.legislation.gov.uk/ukpga/1997/44).
 
+[^c-c7ed47f882f4fffe8e419ec4743c5f36]: Textual amendment: Words in [Sch. 1 para. 2(b)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/2/b) substituted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(3)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/3)
+
+[^c-a375e5f8f67999ffaef64d1cfc07b605]: Textual amendment: Words in [Sch. 1 para. 2(e)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/2/e) substituted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(3)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/3)
+
+[^c-720138abed74b4f8c6a1bf77f80c7da0]: Textual amendment: [Sch. 1 para. 2(2)(ga)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/2/2/ga) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(4)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/4)
+
 [^c-4fd64137157122b7edb5df1f20afe47b]: Commencement: Sch. 1 para. 3 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
 [^c-256814de6a2837da6d4bba1bfcb51a54]: Commencement: Sch. 1 para. 4 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
 [^c-1f81698ca7fb373873023b91a333fcbf]: Commencement: Sch. 1 para. 5 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
+
+[^c-92e1dc877136786e34eca6676f7afe4d]: Textual amendment: [Sch. 1 para. 5](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/5) substituted (29.9.2014) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2014 (S.I. 2014/2374)](https://www.legislation.gov.uk/uksi/2014/2374), [regs. 1](https://www.legislation.gov.uk/uksi/2014/2374/regulation/1), [2(2)](https://www.legislation.gov.uk/uksi/2014/2374/regulation/2/2)
 
 [^c-7075de24c2a17c2c236cdd2ca8023a6c]: Commencement: Sch. 1 para. 6 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
@@ -512,15 +589,13 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^c-0f1fc2d4386412791e4c2f786f5e81c6]: Commencement: Sch. 1 para. 10 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
-[^f00012]: Footnote: ISBN 978-1-84775-027-3.
+[^c-ae234dafeefec431e61223766829513b]: Textual amendment: Words in [Sch. 1 para. 10](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/10) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(6)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/6)
 
 [^c-77dc0c9d72c51b89edecf092cbdd45b2]: Commencement: Sch. 1 para. 11 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
-[^f00013]: Footnote: DfES publication number 0803/2001.
+[^c-8754aa59362762535d132438966fd794]: Textual amendment: [Sch. 1 para. 11](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/11) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(6)(b)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/6/b)
 
-[^c-faa5b2d5e49c565ceb49a01aeff39a8c]: Commencement: Sch. 1 para. 12 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
-
-[^f00014]: Footnote: HSPV2.
+[^c-5bed4bcd3c283d53e725eabbe59ff732]: Textual amendment: [Sch. 1 para. 12](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/12) omitted (1.1.2013) by virtue of [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(6)(c)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/6/c)
 
 [^c-e11481e801ee0b6d835585a833f187ce]: Commencement: Sch. 1 para. 13 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
@@ -544,16 +619,62 @@ An impact assessment of the effect that this instrument will have on the costs o
 
 [^f00018]: Footnote: [2002 c.32](https://www.legislation.gov.uk/ukpga/2002/32).
 
+[^c-06b01449e1c36d4ffa763a998f53584e]: Textual amendment: Word in [Sch. 1 para. 19(2)(e)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/19/2/e) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(7)(a)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/7/a)
+
+[^c-c3fd1e0df792bb236c0025dfbbca27c7]: Textual amendment: Words in [Sch. 1 para. 19(4)(a)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/19/4/a) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(7)(b)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/7/b)
+
 [^c-010d86d9ca9dbf0eefa80ddf9bec8f00]: Commencement: Sch. 1 para. 20 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
+[^c-ba54c5053c9b5015a7ddd7ce64db5900]: Textual amendment: Words in [Sch. 1 para. 20(1)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/20/1) substituted (1.5.2012) by [The Alternative Provision Academies and 16 to 19 Academies (Consequential Amendments to Subordinate Legislation) (England) Order 2012 (S.I. 2012/979)](https://www.legislation.gov.uk/uksi/2012/979), [art. 1(b)](https://www.legislation.gov.uk/uksi/2012/979/article/1/b), [Sch. para. 29(4)](https://www.legislation.gov.uk/uksi/2012/979/schedule/paragraph/29/4)
+
+[^c-7a9a7be33d1a437b12642eb759c59267]: Textual amendment: Word in [Sch. 1 para. 20(2)(e)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/20/2/e) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(7)(c)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/7/c)
+
+[^c-e11f89fca9dcb3be1b3aff770b70d794]: Textual amendment: Words in [Sch. 1 para. 20(4)(a)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/20/4/a) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(7)(d)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/7/d)
+
 [^c-35f48b5a72d9feefdbb466359b749f4f]: Commencement: Sch. 1 para. 21 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
+
+[^c-e50291d152da469decda996325ba0da8]: Textual amendment: Words in [Sch. 1 para. 21(1)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/21/1) substituted (1.5.2012) by [The Alternative Provision Academies and 16 to 19 Academies (Consequential Amendments to Subordinate Legislation) (England) Order 2012 (S.I. 2012/979)](https://www.legislation.gov.uk/uksi/2012/979), [art. 1(b)](https://www.legislation.gov.uk/uksi/2012/979/article/1/b), [Sch. para. 29(4)](https://www.legislation.gov.uk/uksi/2012/979/schedule/paragraph/29/4)
 
 [^c-45984557fd2bbf5de46a81e6bafd0839]: Commencement: Sch. 1 para. 22 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
 [^c-01ae64428882c174dc3a169810777679]: Commencement: Sch. 1 para. 23 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
+[^c-b09a7916534e77043978e3a11f239e3a]: Textual amendment: [Sch. 1 paras. 23-23I](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/23) substituted for [Sch. 1](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1) [para. 23](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/23) (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(8)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/8)
+
 [^c-36fc1159e1e414827e6f0a3f3f28960a]: Commencement: Sch. 1 para. 24 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
 
+[^c-5da73e733a212926a5bd3db2c13210fd]: Textual amendment: Word in [Sch. 1 para. 24(1)(c)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/c) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(a)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/a)
+
+[^c-a82f17613624554cd1cc2685f3aa0383]: Textual amendment: Word in [Sch. 1 para. 24(1)(d)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/d) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(b)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/b)
+
+[^c-004b838f1fb6e1d15dd54750e857b191]: Textual amendment: Word in [Sch. 1 para. 24(1)(e)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/e) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(c)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/c)
+
+[^c-cdb5856cdf2766743137e51fb1e82ba1]: Textual amendment: Word in [Sch. 1 para. 24(1)(f)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/f) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(d)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/d)
+
+[^c-e20db3f6e77c40c3a050d57581f69cbf]: Textual amendment: Words in [Sch. 1 para. 24(1)(g)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/g) omitted (1.1.2013) by virtue of [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(e)(i)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/e/i)
+
+[^c-3b4d6c5da7a48618deb73be7a4da0098]: Textual amendment: Words in [Sch. 1 para. 24(1)(g)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/g) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(e)(ii)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/e/ii)
+
+[^c-dbb9724934a2eae3e30d585039bc3c22]: Textual amendment: Words in [Sch. 1 para. 24(1)(h)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/h) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(f)(i)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/f/i)
+
+[^c-072e3ec89ca3ea30e0f74141ed7c2439]: Textual amendment: Word in [Sch. 1 para. 24(1)(h)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/h) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(f)(ii)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/f/ii)
+
+[^c-9200bd88160d68cf22c5823b25b954e9]: Textual amendment: Words in [Sch. 1 para. 24(1)(i)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/i) substituted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(4)(a)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/4/a)
+
+[^c-7b528669918a7888addd9877a27cade8]: Textual amendment: Words in [Sch. 1 para. 24(1)(i)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/i) inserted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(g)(i)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/g/i)
+
+[^c-998db2b90b3ca077606c263423699c73]: Textual amendment: Words in [Sch. 1 para. 24(1)(i)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/i) substituted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(4)(b)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/4/b)
+
+[^c-a8bf344463ce511004cc3abe355fb4f1]: Textual amendment: Word in [Sch. 1 para. 24(1)(i)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/1/i) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(g)(ii)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/g/ii)
+
+[^c-6d249f335d171c36746a8c4c3dd9a93a]: Textual amendment: Words in [Sch. 1 para. 24(3)(b)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/3/b) substituted (1.9.2014) by [The Special Educational Needs (Consequential Amendments to Subordinate Legislation) Order 2014 (S.I. 2014/2103)](https://www.legislation.gov.uk/uksi/2014/2103), [arts. 1](https://www.legislation.gov.uk/uksi/2014/2103/article/1), [35(5)](https://www.legislation.gov.uk/uksi/2014/2103/article/35/5)
+
+[^c-462bec4a796abff7545eb29470a96292]: Textual amendment: Words in [Sch. 1 para. 24(3)(e)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/24/3/e) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(9)(h)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/9/h)
+
 [^c-cefef67e42dad7b068ad02c1c8c27f2b]: Commencement: Sch. 1 para. 25 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)
+
+[^c-def8dfff9da97879e661f39bc2eaa5bf]: Textual amendment: Words in [Sch. 1 para. 25(i)(i)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/25/i/i) substituted (1.1.2013) by [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(10)(a)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/10/a)
+
+[^c-91f79fff097b47cdad4abd3fdb9a5219]: Textual amendment: [Sch. 1 para. 25(l)](https://www.legislation.gov.uk/uksi/2010/1997/schedule/1/paragraph/25/l) and word omitted (1.1.2013) by virtue of [The Education (Independent School Standards) (England) (Amendment) Regulations 2012 (S.I. 2012/2962)](https://www.legislation.gov.uk/uksi/2012/2962), [regs. 1](https://www.legislation.gov.uk/uksi/2012/2962/regulation/1), [2(10)(b)](https://www.legislation.gov.uk/uksi/2012/2962/regulation/2/10/b)
 
 [^c-71d393cc4a8cd943aaf977ded63b0a37]: Commencement: Sch. 2 in force at 1.9.2010, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2010/1997/regulation/1/1)

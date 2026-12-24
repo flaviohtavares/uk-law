@@ -3,16 +3,16 @@ title: The Deposit and Return Scheme for Scotland (Designation of Scheme Adminis
 id: ssi/2025/189
 type: ScottishStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2025-06-19'
-text_date: null
-extent: null
+text_date: '2025-06-20'
+extent: S
 source_url: https://www.legislation.gov.uk/ssi/2025/189
 pdf_urls:
 - http://www.legislation.gov.uk/ssi/2025/189/pdfs/ssipn_20250189_en_001.pdf
 - http://www.legislation.gov.uk/ssi/2025/189/pdfs/ssi_20250189_en.pdf
-- http://www.legislation.gov.uk/ssi/2025/189/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ssi/2025/189/data.pdf
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Deposit and Return Scheme for Scotland (Designation of Scheme Administrator) Order 2025
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (10).** Text as at 2025-06-20. See https://www.legislation.gov.uk/changes/affected/ssi/2025/189
+>
+> Extent: Scotland.
+
+*Extent: S*
 
 2025 No. 189
 
@@ -42,11 +46,11 @@ In accordance with section 96(4) of that Act, a draft of this instrument has bee
 
 ## PART 1 — General
 
-### 1. Citation and commencement
+### 1. Citation and commencement[^c-4d4271fdfd39c71debd87872ede8703f]
 
 This Order may be cited as the Deposit and Return Scheme for Scotland (Designation of Scheme Administrator) Order 2025 and comes into force on the day after it is made.
 
-### 2. Interpretation
+### 2. Interpretation[^c-15c63f7e84fa21e586d0b91bef94f865]
 
 In this Order—
 
@@ -84,11 +88,11 @@ In this Order—
 
 ### CHAPTER 1 — Designation of scheme administrator and operational plan
 
-#### 3. Designation of scheme administrator
+#### 3. Designation of scheme administrator[^c-e39b3f067315abdf019a2d4a20503690]
 
 UK Deposit Management Organisation Limited[^f00008] is designated as the scheme administrator for the Deposit and Return Scheme.
 
-#### 4. Operational plan
+#### 4. Operational plan[^c-2534b961e50b48fc7954e96b6104da25]
 
 (1) The scheme administrator must submit its operational plan to SEPA by 31 March 2026.
 
@@ -115,7 +119,7 @@ UK Deposit Management Organisation Limited[^f00008] is designated as the scheme 
 
 ### CHAPTER 2 — Scheme logo, scheme multipack logo and scheme return code
 
-#### 5. Scheme logo and scheme multipack logo
+#### 5. Scheme logo and scheme multipack logo[^c-ff3485a1c641b05775a31935af5aa466]
 
 (1) The scheme administrator—
 
@@ -130,7 +134,7 @@ UK Deposit Management Organisation Limited[^f00008] is designated as the scheme 
 
 (5) The date specified for the purposes of paragraph (4) must be a date which the scheme administrator is satisfied gives registered producers sufficient notice of the change before it takes effect.
 
-#### 6. Publication of scheme logo and scheme multipack logo
+#### 6. Publication of scheme logo and scheme multipack logo[^c-df08715ebbb4757a5d72a6b8401b4f86]
 
 The scheme administrator must publish—
 
@@ -139,7 +143,7 @@ The scheme administrator must publish—
 
 in such manner as the scheme administrator considers appropriate to bring them to the attention of retailers and consumers.
 
-#### 7. Scheme return code
+#### 7. Scheme return code[^c-bd0121cc6caf5c0df2f65a8af348c286]
 
 (1) In this Order “**scheme return code**”, in relation to a scheme article, means a code which—
 
@@ -168,7 +172,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 
 (9) The scheme administrator must take such steps as it considers appropriate to ensure that registered producers are aware of the code requirements (if any) and any changes to them.
 
-#### 8. Agreement on a scheme logo, scheme packaging logo, and scheme return code
+#### 8. Agreement on a scheme logo, scheme packaging logo, and scheme return code[^c-def06c68ac1ab2e5e4defb2357b0249b]
 
 (1) The scheme administrator must use its best endeavours to reach agreement with any other scheme administrator on a scheme logo, scheme multipack logo, and on code requirements specified under article 7(2).
 
@@ -182,7 +186,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 
 ### CHAPTER 3 — Deposit
 
-#### 9. Requirement to determine the amount of the deposit
+#### 9. Requirement to determine the amount of the deposit[^c-08a1469b4fed40c93325f139c951bbad]
 
 (1) The scheme administrator must determine the amount of the deposit in respect of scheme articles.
 
@@ -195,7 +199,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 
 (4) If requested to do so, the scheme administrator must inform the Scottish Ministers of the methodology, data and evidence relied upon to calculate and determine the amount of the deposit.
 
-#### 10. Determination of revised amount of the deposit
+#### 10. Determination of revised amount of the deposit[^c-6a6ea6de31b20a251ddd43ddd92b32cf]
 
 (1) The scheme administrator may determine a revised amount of the deposit in respect of any scheme articles.
 
@@ -206,7 +210,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 
 (3) The date specified for the purposes of paragraph (2)(b) must not be before the end of the period of three calendar months beginning with the date on which the relevant notice is published.
 
-#### 11. The amount of the deposit: supplementary provisions
+#### 11. The amount of the deposit: supplementary provisions[^c-6dda51d14b211bd357367d78f5b450b8]
 
 (1) The amount of the deposit may be—
 
@@ -243,7 +247,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 - (b) of the same size as the scheme packaging in which the scheme article is contained or sold, and
 - (c) marketed, offered for sale or sold in a multipack, if the scheme article is marketed, offered for sale or sold in a scheme multipack.
 
-#### 12. Use of amounts received as deposits
+#### 12. Use of amounts received as deposits[^c-e63b8c6ef2ea4ab96b05ff4c452b6fe7]
 
 (1) The scheme administrator must—
 
@@ -256,7 +260,7 @@ in such manner as the scheme administrator considers appropriate to bring them t
 
 ### CHAPTER 4 — Return Points
 
-#### 13. Review of operation of return points
+#### 13. Review of operation of return points[^c-a5ba213c220b6baefc66fca532ef5206]
 
 (1) The scheme administrator must, at such intervals as it considers appropriate, carry out a review of the operation of all return points in Scotland.
 
@@ -303,7 +307,7 @@ the scheme administrator may take one or more of the steps specified in paragrap
 - (a) must have regard to the likely impact on the costs of operating the Deposit and Return Scheme,
 - (b) may take different steps in relation to different parts of Scotland.
 
-#### 14. The handling payment
+#### 14. The handling payment[^c-c70041f1aa2fc62809bce27f8ceb41c5]
 
 (1) The scheme administrator must provide for a payment (a “handling payment”) to be paid by the scheme administrator to each return point operator, other than the scheme administrator itself.
 
@@ -333,7 +337,7 @@ and have regard to the views expressed in responses to the consultation.
 - (a) may make a further determination under paragraph (2) of the amount of the handling payment at any time, and
 - (b) must make a further determination under paragraph (2) to take effect at the end of the period of three years from the date of the previous determination.
 
-#### 15. Amounts received in connection with recycling arrangements
+#### 15. Amounts received in connection with recycling arrangements[^c-b8f1684f5adc7c3aa00cb9bc80fb5d34]
 
 (1) The scheme administrator may retain any amount that it receives in connection with any arrangements made by it for the recycling of any scheme packaging which it has collected.
 
@@ -344,11 +348,11 @@ and have regard to the views expressed in responses to the consultation.
 
 ### CHAPTER 5 — SEPA
 
-#### 16. Amounts to be paid to SEPA
+#### 16. Amounts to be paid to SEPA[^c-ea64d716ce2ce4d4e9a2f35684e7f6e0]
 
 The scheme administrator must make any payment required to be made to SEPA under this Part by such means or in such manner and at such intervals as are agreed with SEPA.
 
-#### 17. Co-operation
+#### 17. Co-operation[^c-47de46353c6145d1c2ab0df0e82254f0]
 
 (1) The scheme administrator must enter into and maintain arrangements with SEPA for securing the co-operation and the exchange of information for the carrying out of SEPA’s enforcement functions under the Regulations or SEPA’s functions under this Order.
 
@@ -359,7 +363,7 @@ The scheme administrator must make any payment required to be made to SEPA under
 
 ### CHAPTER 6 — Co-operation with other scheme administrators
 
-#### 18. Co-operation and joint working with other scheme administrators
+#### 18. Co-operation and joint working with other scheme administrators[^c-3f7d0851db1e0860944eb8e938ff313f]
 
 (1) The scheme administrator may—
 
@@ -372,13 +376,13 @@ The scheme administrator must make any payment required to be made to SEPA under
 - (b) arrangements intended to simplify the process of returning scheme packaging or returnable packaging for the final user or consumer,
 - (c) arrangements for the recycling, or to facilitate the recycling of, any scheme material recovered from scheme packaging or returnable packaging returned through any other deposit and return scheme.
 
-#### 19. Payments to any other scheme administrator
+#### 19. Payments to any other scheme administrator[^c-00da58d3ee870d29b2cf0d46e841b204]
 
 The scheme administrator may make payments to any other scheme administrator in connection with the operation of the Deposit and Return Scheme or any other deposit and return scheme, including, but not limited to, payments of the total amount of sums equal to the deposits which have been paid by any other scheme administrator in respect of scheme packaging returned through any other deposit and return scheme.
 
 ### CHAPTER 7 — Review of decisions of the scheme administrator
 
-#### 20. Internal review of decisions made by the scheme administrator
+#### 20. Internal review of decisions made by the scheme administrator[^c-a8a12300c3c8fc71ec33f2d382f6d1c1]
 
 (1) This article applies if—
 
@@ -413,7 +417,7 @@ The scheme administrator may make payments to any other scheme administrator in 
 | Decision to refuse registration of a takeback service provider under article 34 | person making the application |
 | Decision to cancel registration of a takeback service provider under article 34 | person whose registration is cancelled |
 
-#### 21. Internal review: procedure
+#### 21. Internal review: procedure[^c-e02da730f46c87ace51c515cd3c9528f]
 
 (1) The scheme administrator may specify the procedure for the internal review of a relevant decision and, in particular, may—
 
@@ -429,7 +433,7 @@ The scheme administrator may make payments to any other scheme administrator in 
 
 (3) In this article “**relevant decision**” has the meaning given in article 20(2)(a).
 
-#### 22. Status of certain decisions pending outcome of internal review
+#### 22. Status of certain decisions pending outcome of internal review[^c-585e58362de256565a20724d523be6f5]
 
 (1) This article applies where an affected person applies for an internal review of a relevant decision.
 
@@ -444,7 +448,7 @@ The scheme administrator may make payments to any other scheme administrator in 
 
 ### CHAPTER 1 — Registration of producers and fees for registration
 
-#### 23. Producer registration
+#### 23. Producer registration[^c-4a1baf85b1c68544258e03aeec92f292]
 
 (1) Where the scheme administrator receives a registration application, the scheme administrator—
 
@@ -464,7 +468,7 @@ The scheme administrator may make payments to any other scheme administrator in 
 
 (5) In this article, “**registration application**” means an application made by a producer under regulation 7(1)[^f00012] of the Regulations for registration with the scheme administrator.
 
-#### 24. Cancellation of registration of producer
+#### 24. Cancellation of registration of producer[^c-f8cfabe83cee34514da96eed857310ab]
 
 (1) The scheme administrator must cancel the registration of a producer where—
 
@@ -503,7 +507,7 @@ The scheme administrator may make payments to any other scheme administrator in 
 
 (8) The date specified for the purposes of paragraph (7)(b) must not be before the end of the expiry of the time limit for requesting a review of the decision under article 20.
 
-#### 25. Registration fees for registered producers
+#### 25. Registration fees for registered producers[^c-390a341bd445d9ebeb7ee013d90a3dcf]
 
 (1) The scheme administrator may, for each relevant year, charge any registered producer during all or part of that relevant year, a fee.
 
@@ -560,7 +564,7 @@ and have regard to the views expressed in responses to the consultation.
 - (a) must ensure that any registration fee charged to a registered producer in accordance with paragraph (1) does not include a fee in respect of packaging from an item which is a low volume drink product during the relevant year concerned,
 - (b) may make arrangements for registration fees to be reduced, waived or refunded (whether in whole or in part).
 
-#### 26. Use of registration fees
+#### 26. Use of registration fees[^c-8d3b4cb282254b0d67aad7bffe6821de]
 
 (1) If the scheme administrator charges registration fees only for the purposes of meeting any or all of SEPA’s costs, it must pay such amounts of the registration fees that it receives to SEPA for the purposes of meeting SEPA’s costs.
 
@@ -573,7 +577,7 @@ and have regard to the views expressed in responses to the consultation.
 
 ### CHAPTER 2 — Registration of groceries retailers as return point operators
 
-#### 27. Registration of groceries retailer as a return point operator
+#### 27. Registration of groceries retailer as a return point operator[^c-1926ac1edf40afed1a296b9262fb5869]
 
 (1) The scheme administrator must within a reasonable period of receiving an application for registration of a groceries retailer as a return point operator which complies with regulation 20ZA(2)[^f00014] (application for registration of a groceries retailer as return point operator) of the Regulations—
 
@@ -582,7 +586,7 @@ and have regard to the views expressed in responses to the consultation.
 
 (2) The scheme administrator may register the groceries retailer under paragraph (1) before 1 October 2027.
 
-#### 28. Cancellation of registration of a groceries retailer as a return point operator
+#### 28. Cancellation of registration of a groceries retailer as a return point operator[^c-81b507aa806a5dce0589f474662abdd7]
 
 (1) The scheme administrator must—
 
@@ -624,7 +628,7 @@ and have regard to the views expressed in responses to the consultation.
 
 ### CHAPTER 3 — Registration of exemptions for groceries retailers from operating return point
 
-#### 29. Exemptions for groceries retailers from operating return points
+#### 29. Exemptions for groceries retailers from operating return points[^c-6c34b20e46d041854fe0ad148799d827]
 
 (1) The scheme administrator must within a reasonable period of receiving an application that complies with regulation 24(2) (application for exemption of a return point) of the Regulations from a groceries retailer for an exemption from the obligation specified in regulation 19(2)[^f00015] (retailer obligations) of the Regulations—
 
@@ -653,7 +657,7 @@ and have regard to the views expressed in responses to the consultation.
 
 (5) The scheme administrator must publish and maintain a list of groceries retailers that have been granted an exemption under this article in such manner as it considers appropriate.
 
-#### 30. Revocation of an exemption for a return point
+#### 30. Revocation of an exemption for a return point[^c-858fe7115da57a6d6bac2ec6c8ef934b]
 
 (1) The scheme administrator must revoke a groceries retailer’s exemption from operating a return point in respect of any particular retail premises, if the groceries retailer requests that the exemption is revoked.
 
@@ -684,7 +688,7 @@ and have regard to the views expressed in responses to the consultation.
 
 ### CHAPTER 4 — Registration of voluntary return point operators
 
-#### 31. Registration of voluntary return point operators
+#### 31. Registration of voluntary return point operators[^c-108226cd9f5d9895aba749aa26c58b51]
 
 (1) The scheme administrator must within a reasonable period of receiving an application from a person for registration as a voluntary return point operator that complies with regulation 25(2)[^f00017] (voluntary return point operators) of the Regulations—
 
@@ -735,14 +739,14 @@ and have regard to the views expressed in responses to the consultation.
 
 ### CHAPTER 5 — Return points
 
-#### 32. Operation of return points by the scheme administrator
+#### 32. Operation of return points by the scheme administrator[^c-e22cfd94f7562c982ce5c8ebabeb72b1]
 
 The scheme administrator may operate a return point at or on any premises other than—
 
 - (a) any premises in respect of which a person is required or registered to operate a return point, or
 - (b) any premises in respect of which a return point exemption is in effect.
 
-#### 33. Register of return points
+#### 33. Register of return points[^c-20364836640b2ddc49cae3b022b3d49d]
 
 The scheme administrator must publish and maintain, in such manner as it considers appropriate, a register of the following return points—
 
@@ -752,7 +756,7 @@ The scheme administrator must publish and maintain, in such manner as it conside
 
 ### CHAPTER 6 — Registration of takeback service providers
 
-#### 34. Registration as a takeback service provider
+#### 34. Registration as a takeback service provider[^c-0d38b9ac44b98b217e0cacf681cb9a66]
 
 (1) The scheme administrator must within a reasonable period of receiving an application from a person for registration as a takeback service provider that complies with regulation 21(4) (takeback services) of the Regulations—
 
@@ -837,6 +841,10 @@ Articles 27 and 28 provide for registration of return point operators. Articles 
 
 [^f00001]: Footnote: [2009 asp 12](https://www.legislation.gov.uk/asp/2009/12); section 85(4) is substituted by section 25(2) of the Circular Economy (Scotland) Act [2024 asp 13](https://www.legislation.gov.uk/asp/2024/13).
 
+[^c-4d4271fdfd39c71debd87872ede8703f]: Commencement: Art. 1 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-15c63f7e84fa21e586d0b91bef94f865]: Commencement: Art. 2 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00002]: Footnote: Regulation 16(5) is inserted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
 [^f00003]: Footnote: Regulation 2(1) is amended by [S.S.I. 2022/76](https://www.legislation.gov.uk/ssi/2022/76), [S.S.I. 2023/201](https://www.legislation.gov.uk/ssi/2023/201) and [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
@@ -849,24 +857,88 @@ Articles 27 and 28 provide for registration of return point operators. Articles 
 
 [^f00007]: Footnote: Regulation 30A is inserted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
+[^c-e39b3f067315abdf019a2d4a20503690]: Commencement: Art. 3 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00008]: Footnote: UK Deposit Management Organisation Limited is a private limited company bearing company number 16278705 and having its registered office at 27 Old Gloucester Street, London, United Kingdom, WC1N 3AX.
+
+[^c-2534b961e50b48fc7954e96b6104da25]: Commencement: Art. 4 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-ff3485a1c641b05775a31935af5aa466]: Commencement: Art. 5 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-df08715ebbb4757a5d72a6b8401b4f86]: Commencement: Art. 6 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-bd0121cc6caf5c0df2f65a8af348c286]: Commencement: Art. 7 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-def06c68ac1ab2e5e4defb2357b0249b]: Commencement: Art. 8 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-08a1469b4fed40c93325f139c951bbad]: Commencement: Art. 9 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-6a6ea6de31b20a251ddd43ddd92b32cf]: Commencement: Art. 10 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-6dda51d14b211bd357367d78f5b450b8]: Commencement: Art. 11 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-e63b8c6ef2ea4ab96b05ff4c452b6fe7]: Commencement: Art. 12 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
 
 [^f00009]: Footnote: Regulation 11(1)(b) is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
 [^f00010]: Footnote: Regulation 16A is inserted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
+[^c-a5ba213c220b6baefc66fca532ef5206]: Commencement: Art. 13 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-c70041f1aa2fc62809bce27f8ceb41c5]: Commencement: Art. 14 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-b8f1684f5adc7c3aa00cb9bc80fb5d34]: Commencement: Art. 15 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-ea64d716ce2ce4d4e9a2f35684e7f6e0]: Commencement: Art. 16 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-47de46353c6145d1c2ab0df0e82254f0]: Commencement: Art. 17 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-3f7d0851db1e0860944eb8e938ff313f]: Commencement: Art. 18 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-00da58d3ee870d29b2cf0d46e841b204]: Commencement: Art. 19 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-a8a12300c3c8fc71ec33f2d382f6d1c1]: Commencement: Art. 20 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-e02da730f46c87ace51c515cd3c9528f]: Commencement: Art. 21 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-585e58362de256565a20724d523be6f5]: Commencement: Art. 22 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-4a1baf85b1c68544258e03aeec92f292]: Commencement: Art. 23 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00011]: Footnote: Regulation 7(3) is amended by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
 [^f00012]: Footnote: Regulation 7(1) is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
+[^c-f8cfabe83cee34514da96eed857310ab]: Commencement: Art. 24 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00013]: Footnote: Regulation 10(3) is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
+[^c-390a341bd445d9ebeb7ee013d90a3dcf]: Commencement: Art. 25 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-8d3b4cb282254b0d67aad7bffe6821de]: Commencement: Art. 26 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-1926ac1edf40afed1a296b9262fb5869]: Commencement: Art. 27 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00014]: Footnote: Regulation 20ZA is inserted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
+
+[^c-81b507aa806a5dce0589f474662abdd7]: Commencement: Art. 28 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-6c34b20e46d041854fe0ad148799d827]: Commencement: Art. 29 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
 
 [^f00015]: Footnote: Regulation 19(2) is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
 [^f00016]: Footnote: Regulation 22(2) is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
 
+[^c-858fe7115da57a6d6bac2ec6c8ef934b]: Commencement: Art. 30 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-108226cd9f5d9895aba749aa26c58b51]: Commencement: Art. 31 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
 [^f00017]: Footnote: Regulation 25 is amended by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).
+
+[^c-e22cfd94f7562c982ce5c8ebabeb72b1]: Commencement: Art. 32 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-20364836640b2ddc49cae3b022b3d49d]: Commencement: Art. 33 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
+
+[^c-0d38b9ac44b98b217e0cacf681cb9a66]: Commencement: Art. 34 in force at 20.6.2025, see [art. 1](https://www.legislation.gov.uk/ssi/2025/189/article/1)
 
 [^f00018]: Footnote: Regulation 21 is substituted by [S.S.I. 2025/188](https://www.legislation.gov.uk/ssi/2025/188).

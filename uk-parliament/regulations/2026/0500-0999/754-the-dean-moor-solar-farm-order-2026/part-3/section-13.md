@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 13
 act: The Dean Moor Solar Farm Order 2026
 section: '13'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/13
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 13
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 13. Construction and maintenance of altered streets
+## 13. Construction and maintenance of altered streets[^c-1fdcede3f34b7776707b363eda56e185]
+
+*Extent: E+W*
 
 (1) The permanent alterations to each of the streets specified in column (1) of the table in Schedule 5 (alteration of streets) to this Order must be completed to the reasonable satisfaction of the street authority and, unless otherwise agreed by the street authority, the alterations must be maintained by and at the expense of the undertaker for a period of 12 months from their completion and from the expiry of that period by and at the expense of the street authority.
 
@@ -33,3 +37,7 @@ summary: ''
 but for the purposes of such a defence it is not relevant that the undertaker had arranged for a competent person to carry out or supervise the maintenance of that part of the street to which the action relates unless it is also proved that the undertaker had given that person proper instructions with regard to the maintenance of the street and that those instructions had been carried out.
 
 (5) Paragraphs (2) to (4) do not apply where the undertaker is the street authority for a street in which the works are being carried out.
+
+## Annotations
+
+[^c-1fdcede3f34b7776707b363eda56e185]: Commencement: Art. 13 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

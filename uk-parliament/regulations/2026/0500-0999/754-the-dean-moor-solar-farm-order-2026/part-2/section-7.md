@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 7
 act: The Dean Moor Solar Farm Order 2026
 section: '7'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/7
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 7
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 7. Consent to transfer benefit of Order
+## 7. Consent to transfer benefit of Order[^c-c9f0cf0bfdf2e07152ff83f62a56c5c7]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (3) the undertaker may with the written consent of the Secretary of State—
 
@@ -56,5 +60,7 @@ summary: ''
 - (c) the exercise by a person of any benefits or rights conferred in accordance with any transfer or grant is subject to the same restrictions, liabilities and obligations as would apply under this Order if those benefits or rights were exercised by the undertaker.
 
 ## Annotations
+
+[^c-c9f0cf0bfdf2e07152ff83f62a56c5c7]: Commencement: Art. 7 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00026]: Footnote: [1989 c. 29](https://www.legislation.gov.uk/ukpga/1989/29).

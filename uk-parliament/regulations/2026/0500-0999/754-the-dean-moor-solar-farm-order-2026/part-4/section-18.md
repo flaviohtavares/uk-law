@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 18
 act: The Dean Moor Solar Farm Order 2026
 section: '18'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/18
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 18
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 18. Discharge of water
+## 18. Discharge of water[^c-230e35e75442452839655faa035cb5b4]
+
+*Extent: E+W*
 
 (1) Subject to sub-paragraphs (3), (4) and (8) the undertaker may use any watercourse, public sewer or drain for the drainage of water in connection with the construction, maintenance or decommissioning of the authorised development and for that purpose may lay down, take up and alter pipes and may, on any land within the Order limits, make openings into, and connections with, the watercourse, public sewer or drain.
 
@@ -45,6 +49,8 @@ summary: ''
 (11) If an application for consent under paragraph (3) or approval under paragraph (4)(a) does not include the statement required under paragraph (10), then the provisions of paragraph (10) will not apply to that application.
 
 ## Annotations
+
+[^c-230e35e75442452839655faa035cb5b4]: Commencement: Art. 18 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00040]: Footnote: [1991 c. 56](https://www.legislation.gov.uk/ukpga/1991/56). Section 106 was amended by section 35(8)(a) of the Competition and Service (Utilities) Act [1992 (c. 43)](https://www.legislation.gov.uk/ukpga/1992/43) and sections 36(2) and 99 of the Water Act [2003 (c. 37)](https://www.legislation.gov.uk/ukpga/2003/37). There are other amendments to this section which are not relevant to this Order.
 

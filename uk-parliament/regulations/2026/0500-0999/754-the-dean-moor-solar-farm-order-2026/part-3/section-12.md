@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 12
 act: The Dean Moor Solar Farm Order 2026
 section: '12'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 12. Power to alter layout, etc., of streets
+## 12. Power to alter layout, etc., of streets[^c-8ff31b66c98f5466d91d4ea224a674a8]
+
+*Extent: E+W*
 
 (1) The undertaker may for the purposes of the authorised development, or in connection with the authorised development, alter the layout of or carry out any works in the street specified in column (1) of the table in Schedule 5 (alteration of streets) in the manner specified in relation to that street in column (2).
 
@@ -37,3 +41,7 @@ summary: ''
 (7) For deemed consent under paragraph (6) to apply to any application for consent under paragraph (4) the application must include a statement that the provisions of paragraph (6) apply to that application.
 
 (8) If an application for consent under paragraph (6) does not include the statement required under paragraph (7), then the provisions of paragraph (6) will not apply to that application.
+
+## Annotations
+
+[^c-8ff31b66c98f5466d91d4ea224a674a8]: Commencement: Art. 12 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

@@ -3,7 +3,7 @@ title: Local Government Finance Act 1992, section 52X
 act: Local Government Finance Act 1992
 section: 52X
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1992/14/section/52X
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Government Finance Act 1992, section 52X
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales.
 
@@ -20,7 +20,7 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c-d512b9f88f1ccd6399ca5b4e6a14bd5f][^c-59c544e5e9c6965b6bb4487fb46d90d6][^c-08e85f54a0c72ff16e0a8253be6251d8][^c-4239c8844b31c8577ecc8fba87c229aa][^c-c9ab7a26d6631df39935192297c5cf3b][^c-f2e2c0d4d0f2cfcacafa427603db7538][^c-2449299afd94fed7e6480a1d08ec63da][^c-28569aab99654ec727fbd5777f819825] The amount referred to in section 52W(3) above shall be taken to be the amount calculated as there mentioned less the aggregate amount for the year of any precepts which were (or could be) taken into account by the authority in making the calculation under section 32(2) above and which were (or could be)—
+(1)[^c-d512b9f88f1ccd6399ca5b4e6a14bd5f][^c-59c544e5e9c6965b6bb4487fb46d90d6][^c-08e85f54a0c72ff16e0a8253be6251d8][^c-4239c8844b31c8577ecc8fba87c229aa][^c-c9ab7a26d6631df39935192297c5cf3b][^c-f2e2c0d4d0f2cfcacafa427603db7538][^c-2449299afd94fed7e6480a1d08ec63da][^c-28569aab99654ec727fbd5777f819825][^c-a026dbb26567acbe98c417601214244a] The amount referred to in section 52W(3) above shall be taken to be the amount calculated as there mentioned less the aggregate amount for the year of any precepts which were (or could be) taken into account by the authority in making the calculation under section 32(2) above and which were (or could be)—
 
 - (a) issued to it by local precepting authorities, or
 - (b)[^c-c4ef2308debb7ed11e7db21075474f10] anticipated by it in pursuance of regulations under section 41 above.
@@ -66,6 +66,8 @@ summary: ''
 [^c-2449299afd94fed7e6480a1d08ec63da]: Modification: [S. 52X(1)](https://www.legislation.gov.uk/ukpga/1992/14/section/52X/1) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County Borough of Caerphilly (Communities) Order 2026 (W.S.I. 2026/102)](https://www.legislation.gov.uk/wsi/2026/102), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/102/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/102/article/1/3), [53(4)](https://www.legislation.gov.uk/wsi/2026/102/article/53/4)[(6)](https://www.legislation.gov.uk/wsi/2026/102/article/53/6)
 
 [^c-28569aab99654ec727fbd5777f819825]: Modification: [S. 52X(1)](https://www.legislation.gov.uk/ukpga/1992/14/section/52X/1) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County of Ceredigion (Communities) Order 2026 (W.S.I. 2026/94)](https://www.legislation.gov.uk/wsi/2026/94), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/94/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/94/article/1/3), [285(4)](https://www.legislation.gov.uk/wsi/2026/94/article/285/4)[(6)](https://www.legislation.gov.uk/wsi/2026/94/article/285/6)
+
+[^c-a026dbb26567acbe98c417601214244a]: Modification: [S. 52X(1)](https://www.legislation.gov.uk/ukpga/1992/14/section/52X/1) applied (with modifications) ((22.12.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The Newport (Communities) and the Torfaen (Communities) (Consequential and Miscellaneous Provisions) Regulations 2026 (W.S.I. 2026/140)](https://www.legislation.gov.uk/wsi/2026/140), [regs. 1](https://www.legislation.gov.uk/wsi/2026/140/regulation/1), [3(4)](https://www.legislation.gov.uk/wsi/2026/140/regulation/3/4)
 
 [^c-c4ef2308debb7ed11e7db21075474f10]: Modification: S. 52X(1)(b) modified (29.1.2009) by [Local Government (Structural Changes) (Further Financial Provisions and Amendment) Regulations 2009 (S.I. 2009/5)](https://www.legislation.gov.uk/uksi/2009/5), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/5/regulation/1/1), [6(3)(b)](https://www.legislation.gov.uk/uksi/2009/5/regulation/6/3/b) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/2009/5/regulation/1/2))
 

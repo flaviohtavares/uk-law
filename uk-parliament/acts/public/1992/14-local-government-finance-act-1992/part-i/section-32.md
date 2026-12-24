@@ -3,7 +3,7 @@ title: Local Government Finance Act 1992, section 32
 act: Local Government Finance Act 1992
 section: '32'
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1992/14/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Finance Act 1992, section 32
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales.
 
-## 32. Calculation of budget requirement by authorities in Wales.[^M_C_5856f7ea-f56f-4848-ce74-637c5b84f2be][^c-1529574ace6ef21196ad20443ca018b7][^c-1304ad51e0298e9c29d2496b54843766][^c-fbff27956b139a8c99794826e2f0905d][^c-76467721274efd0a9bb5b840a40591db][^c-bdf2d44ab298fd7452964195dd5a65b7][^c-95acfda7a680ff54b5f9235ad28cd557][^c-5ffccb525ea0df6980562c28422830b3][^c-a06f48bacadf935988dbf13ae0454c88][^c-1304ad51e0298e9c29d2496b54843766][^c-a532d8d3fbb89adc3a41ab2851d87bc5]
+## 32. Calculation of budget requirement by authorities in Wales.[^M_C_5856f7ea-f56f-4848-ce74-637c5b84f2be][^c-1529574ace6ef21196ad20443ca018b7][^c-1304ad51e0298e9c29d2496b54843766][^c-fbff27956b139a8c99794826e2f0905d][^c-76467721274efd0a9bb5b840a40591db][^c-bdf2d44ab298fd7452964195dd5a65b7][^c-95acfda7a680ff54b5f9235ad28cd557][^c-5ffccb525ea0df6980562c28422830b3][^c-a06f48bacadf935988dbf13ae0454c88][^c-d4894dfc05032e50caf81408363dd563][^c-1304ad51e0298e9c29d2496b54843766][^c-a532d8d3fbb89adc3a41ab2851d87bc5]
 
 *Extent: E+W*
 
@@ -192,6 +192,8 @@ but (except as provided by regulations under section 41 below or regulations und
 [^c-5ffccb525ea0df6980562c28422830b3]: Modification: [S. 32](https://www.legislation.gov.uk/ukpga/1992/14/section/32) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County Borough of the Vale of Glamorgan (Communities) Order 2026 (W.S.I. 2026/87)](https://www.legislation.gov.uk/wsi/2026/87), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/87/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/87/article/1/3), [165(2)](https://www.legislation.gov.uk/wsi/2026/87/article/165/2)
 
 [^c-a06f48bacadf935988dbf13ae0454c88]: Modification: [S. 32](https://www.legislation.gov.uk/ukpga/1992/14/section/32) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County of Ceredigion (Communities) Order 2026 (W.S.I. 2026/94)](https://www.legislation.gov.uk/wsi/2026/94), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/94/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/94/article/1/3), [285(2)](https://www.legislation.gov.uk/wsi/2026/94/article/285/2)
+
+[^c-d4894dfc05032e50caf81408363dd563]: Modification: [S. 32](https://www.legislation.gov.uk/ukpga/1992/14/section/32) applied (with modifications) (22.12.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The Newport (Communities) and the Torfaen (Communities) (Consequential and Miscellaneous Provisions) Regulations 2026 (W.S.I. 2026/140)](https://www.legislation.gov.uk/wsi/2026/140), [regs. 1](https://www.legislation.gov.uk/wsi/2026/140/regulation/1), [3(2)](https://www.legislation.gov.uk/wsi/2026/140/regulation/3/2)
 
 [^c-a532d8d3fbb89adc3a41ab2851d87bc5]: Textual amendment: Words in s. 32 heading inserted (3.12.2011) by [Localism Act 2011 (c. 20)](https://www.legislation.gov.uk/ukpga/2011/20), [s. 240(2)](https://www.legislation.gov.uk/ukpga/2011/20/section/240/2), [Sch. 7 para. 10(2)](https://www.legislation.gov.uk/ukpga/2011/20/schedule/7/paragraph/10/2); [S.I. 2011/2896](https://www.legislation.gov.uk/uksi/2011/2896), [art. 2(i)](https://www.legislation.gov.uk/uksi/2011/2896/article/2/i)
 

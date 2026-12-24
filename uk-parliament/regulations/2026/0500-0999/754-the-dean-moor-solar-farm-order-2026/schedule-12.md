@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, SCHEDULE 12
 act: The Dean Moor Solar Farm Order 2026
 section: schedule-12
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/schedule/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, SCHEDULE 12
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## SCHEDULE 12 — DOCUMENTS TO BE CERTIFIED
+## SCHEDULE 12 — DOCUMENTS TO BE CERTIFIED[^c-c61ca9e130562cd60bab59cce47fbeb5]
+
+*Extent: E+W*
 
 Article 39
 
@@ -57,3 +61,7 @@ Article 39
 | ES Chapter 8 - Biodiversity | 2.30 | REP2-053 | 2 | August 2025 |
 | ES Figure 8.1 - Statutory Designated Sites | 6.2 | AS-012 | 2 | July 2025 |
 | ES Appendix 8.7 - Shadow Habitat Regulation Assessment | 5.17 | REP5-018 | 2 | November 2025 |
+
+## Annotations
+
+[^c-c61ca9e130562cd60bab59cce47fbeb5]: Commencement: Sch. 12 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

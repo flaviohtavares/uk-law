@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 31
 act: The Dean Moor Solar Farm Order 2026
 section: '31'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/31
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 31
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 31. Temporary use of land for carrying out the authorised development
+## 31. Temporary use of land for carrying out the authorised development[^c-4e0a7976585aae49b307fa0254a4f18d]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (2), the undertaker may, in connection with the carrying out of the authorised development—
 
@@ -61,3 +65,7 @@ summary: ''
 (11) Section 13 (refusal to give possession to acquiring authority) of the 1965 Act applies to the temporary use of land under this article to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125 (application of compulsory acquisition provisions) of the 2008 Act.
 
 (12) Nothing in this article prevents the taking of temporary possession more than once in relation to any land under paragraph (1).
+
+## Annotations
+
+[^c-4e0a7976585aae49b307fa0254a4f18d]: Commencement: Art. 31 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

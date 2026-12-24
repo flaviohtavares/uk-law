@@ -128,7 +128,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The County Court (Amendment) Rules (Northern Ireland) 2010](../northern-ireland/regulations/2010/0000-0499/115-the-county-court-amendment-rules-northern-ireland-2010.md) *(as originally made)*
 - [The Courts Act 2003 (Commencement No. 14) Order 2010](../uk-parliament/regulations/2010/2500-2999/2921-the-courts-act-2003-commencement-no-14-order-2010.md) *(as originally made)*
 - [The Family Procedure (Civil Partnership: Staying of Proceedings) Rules 2010](../uk-parliament/regulations/2010/2500-2999/2986-the-family-procedure-civil-partnership-staying-of-proceedings-rules-2010.md) *(as originally made)*
-- [The Family Procedure Rules 2010](../uk-parliament/regulations/2010/2500-2999/2955-the-family-procedure-rules-2010/README.md) *(changes pending)*
+- [The Family Procedure Rules 2010](../uk-parliament/regulations/2010/2500-2999/2955-the-family-procedure-rules-2010/README.md)
 - [The Family Proceedings (Amendment) (No.2) Rules 2010](../uk-parliament/regulations/2010/1000-1499/1064-the-family-proceedings-amendment-no-2-rules-2010.md) *(as originally made)*
 - [The Family Proceedings (Amendment) Rules 2010](../uk-parliament/regulations/2010/0500-0999/786-the-family-proceedings-amendment-rules-2010.md) *(as originally made)*
 - [The Family Proceedings Fees (Amendment) Order 2010](../uk-parliament/regulations/2010/1500-1999/1916-the-family-proceedings-fees-amendment-order-2010.md) *(as originally made)*

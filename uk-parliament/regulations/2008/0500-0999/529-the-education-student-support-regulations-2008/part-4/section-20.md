@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 20
 act: The Education (Student Support) Regulations 2008
 section: '20'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/20
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,40 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 20
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 20. Standard entitlement of current system students on end-on courses and certain degree courses[^c-f66c8ea9014ba68e13e50b21c4eadd8c]
+## 20. Standard entitlement of current system students on end-on courses and certain degree courses[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) This regulation applies to—
-
-- (a) a current system student who is on an end-on course of the kind described in paragraph (a) or (b) of the definition of “end-on course” in regulation 2;
-- (b) a current system student who—
-  - (i) has completed a full-time course mentioned in paragraph 2 or 3 of Schedule 2;
-  - (ii) is on a full-time first degree course (other than a first degree course for the initial training of teachers) that he did not begin immediately after the course referred to in paragraph (i); and
-  - (iii) has not taken a full-time first degree course after the course referred to in paragraph (i) and before the current course;
-- (c) a current system student who—
-  - (i) has completed a full-time foundation degree course;
-  - (ii) is on a full-time honours degree course that he did not begin immediately after the course referred to in paragraph (i); and
-  - (iii) has not taken a full-time first degree course after the course referred to in paragraph (i) and before the current course.
-
-(2) Regulations 18 and 19 do not apply to students to whom this regulation applies.
-
-(3) The standard entitlement of a student to whom this regulation applies is calculated as follows—
-
-[formula: see source](https://www.legislation.gov.uk/uksi/2008/529)
-
-where
-
-- *D* is the greater of 3 and the number of academic years that make up the ordinary duration of the course
-- *X* is 1 where the ordinary duration of the preliminary course was less than three years and 2 where the ordinary duration of the preliminary course was three years
-- *PrC* is the number of academic years that the student spent on the preliminary course excluding any years of repeat study for compelling personal reasons.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-f66c8ea9014ba68e13e50b21c4eadd8c]: Commencement: Reg. 20 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

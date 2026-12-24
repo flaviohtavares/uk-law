@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 17
 act: The Dean Moor Solar Farm Order 2026
 section: '17'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/17
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 17
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 17. Traffic regulation measures
+## 17. Traffic regulation measures[^c-5de71d9b1e789deb7360c3a36a3c7624]
+
+*Extent: E+W*
 
 (1) Subject to the provisions of this article the undertaker may at any time, in the interests of safety and for the purposes of, or in connection with, the construction, maintenance or decommissioning of the authorised development temporarily make provision in respect of the lengths of road specified in column (2) of the table in Schedule 8 (traffic regulation measures) imposing the temporary measures mentioned in column (3).
 
@@ -56,6 +60,8 @@ either at all times or at times, on days or during such periods as may be reason
 (10) If an application for consent under paragraph (4)(b) does not include the statement required under paragraph (9), then the provisions of paragraph (8) will not apply to that application.
 
 ## Annotations
+
+[^c-5de71d9b1e789deb7360c3a36a3c7624]: Commencement: Art. 17 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00038]: Footnote: [S.I. 2011/935](https://www.legislation.gov.uk/uksi/2011/935).
 

@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 24
 act: The Dean Moor Solar Farm Order 2026
 section: '24'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/24
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 24
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 24. Compulsory acquisition of rights and imposition of restrictive covenants
+## 24. Compulsory acquisition of rights and imposition of restrictive covenants[^c-a79a13c4c1e4f5bc20f2013d783f4ff4]
+
+*Extent: E+W*
 
 (1) Subject to paragraphs (2) to (3) and article 31 (temporary use of land for carrying out the authorised development), the undertaker may acquire such rights over the Order land, or impose restrictive covenants affecting the Order land, as may be required for any purpose for which that land may be acquired under article 21 (compulsory acquisition of land), by creating them as well as by acquiring rights already in existence.
 
@@ -27,3 +31,7 @@ summary: ''
 (5) In any case where the acquisition of new rights of imposition of a restriction under paragraphs (1) or (2) is required for the purpose of diverting, replacing or protecting apparatus of a statutory undertaker, the undertaker may, with the consent of the Secretary of State, transfer the power to acquire such rights to the statutory undertaker in question.
 
 (6) The exercise by a statutory undertaker of any power in accordance with a transfer under paragraph (5) is subject to the same restrictions, liabilities and obligations as would apply under this Order if that power were exercised by the undertaker.
+
+## Annotations
+
+[^c-a79a13c4c1e4f5bc20f2013d783f4ff4]: Commencement: Art. 24 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

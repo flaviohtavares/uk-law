@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, SCHEDULE 3
 act: The Dean Moor Solar Farm Order 2026
 section: schedule-3
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/schedule/3
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,13 +12,17 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, SCHEDULE 3
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 3 — LEGISLATION TO BE DISAPPLIED
 
+*Extent: E+W*
+
 Article 8
 
-**1.** The following provisions do not apply in so far as they relate to the construction of any numbered work or the carrying out of any operation required for the purpose of, or in connection with, the construction, operation, maintenance or decommissioning of the authorised development—
+**1.**[^c-bad3ace8ad5fcfb53281e2a7c9bab8a3] The following provisions do not apply in so far as they relate to the construction of any numbered work or the carrying out of any operation required for the purpose of, or in connection with, the construction, operation, maintenance or decommissioning of the authorised development—
 
 - (a) Cumbria Act 1982[^f00049];
 - (b) Dean (Cumberland) Inclosure Act 1809[^f00050];
@@ -32,6 +36,8 @@ Article 8
 - (j) Workington and Winscales Inclosures Act 1809[^f00058].
 
 ## Annotations
+
+[^c-bad3ace8ad5fcfb53281e2a7c9bab8a3]: Commencement: Sch. 3 para. 1 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00049]: Footnote: [1982 c. xv](https://www.legislation.gov.uk/ukla/1982/15).
 

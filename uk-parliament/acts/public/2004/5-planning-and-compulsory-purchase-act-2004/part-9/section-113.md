@@ -3,7 +3,7 @@ title: Planning and Compulsory Purchase Act 2004, section 113
 act: Planning and Compulsory Purchase Act 2004
 section: '113'
 status: revised-with-pending-changes
-text_date: '2026-11-04'
+text_date: '2026-11-26'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/2004/5/section/113
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Planning and Compulsory Purchase Act 2004, section 113
 
-> **Warning: changes not yet applied to this text (90).** Text as at 2026-11-04. See https://www.legislation.gov.uk/changes/affected/ukpga/2004/5
+> **Warning: changes not yet applied to this text (78).** Text as at 2026-11-26. See https://www.legislation.gov.uk/changes/affected/ukpga/2004/5
 >
 > Extent: England, Wales.
 
@@ -97,7 +97,10 @@ and anything falling within paragraphs (a) to (g) is referred to in this section
 - (c) Part 2 of this Act in the case of a local plan, minerals and waste plan or supplementary plan[^c-819af6c5817c490a3747b5891980a004] or any revision of it;
 - (d) sections 62 to 78 above in the case of a local development plan or any revision of it;
 - (e) sections 334 to 343 of the Greater London Authority Act 1999 (c. 29) in the case of the spatial development strategy for London[^c-ad1d90e1aef50cc9352748490ee70ef3] or any alteration or replacement of it.
-- (f)[^c-e0ceb1bc82ef77c0782acd3089509f16] in the case of a spatial development strategy adopted by a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009, or any alteration or replacement of it, whichever provisions of (or applied by) an order under that Act give the combined authority powers in relation to such a strategy;
+- (f)[^c-e0ceb1bc82ef77c0782acd3089509f16] in the case of a spatial development strategy adopted before Part 1A comes into force[^c-04e24f260f3d86117e7f919187984f17] by a combined authority established under section 103 of the Local Democracy, Economic Development and Construction Act 2009, or any alteration or replacement of it, whichever provisions of (or applied by) an order under that Act give the combined authority powers in relation to such a strategy;
+- (fa)[^c-ab99ca5685b59f40f63d5b3ce5834e20] in the case of a spatial development strategy adopted before Part 1A comes into force by a combined county authority established under section 9 of the Levelling-up and Regeneration Act 2023, or any alteration or replacement of it, whichever provisions of (or applied by) an order under that Act give the combined county authority powers in relation to such a strategy;
+- (fb) Part 1A of this Act in the case of a spatial development strategy within the meaning of that Part (see section 12W(1)), or any alteration or replacement of it.
+- (g)[^c-94a2ba0c87d220b3ad3d5bb8c5dadf97] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (10) A procedural requirement is a requirement under the appropriate power or contained in regulations or an order made under that power which relates to the adoption, publication or approval of a relevant document.
 
@@ -112,7 +115,7 @@ and anything falling within paragraphs (a) to (g) is referred to in this section
 
 (12)[^c-1fbd4cb6428008b271d98492a04d8eb4] In this section references to a revision of the regional strategy include a revised strategy under section 79 of the Local Democracy, Economic Development and Construction Act 2009.
 
-(13)[^c-a9bc80c00009123670cc6d78bce7c4b0] In this section, “spatial development strategy”, “**spatial development strategy for London**” and “**joint spatial development strategy**” must be construed in accordance with section 15LH.
+(13)[^c-a9bc80c00009123670cc6d78bce7c4b0] In this section, “spatial development strategy”, and “spatial development strategy for London”[^c-1aadeaad10bd7125e06f85e23cb66d07] must be construed in accordance with section 15LH.
 
 ## Annotations
 
@@ -166,6 +169,12 @@ and anything falling within paragraphs (a) to (g) is referred to in this section
 
 [^c-e0ceb1bc82ef77c0782acd3089509f16]: Textual amendment: [S. 113(9)(f)(g)](https://www.legislation.gov.uk/ukpga/2004/5/section/113/9/f/g) inserted (25.3.2026 except for the insertion of s. 113(9)(g)) by [Levelling Up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b), [Sch. 8 para. 23(3)(c)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/3/c) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247)); [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(viii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/viii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
 
+[^c-04e24f260f3d86117e7f919187984f17]: Textual amendment: Words in s. 113(9)(f) inserted (26.11.2026) by [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 5(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/5/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-ab99ca5685b59f40f63d5b3ce5834e20]: Textual amendment: S. 113(9)(fa)(fb) inserted (26.11.2026) by [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 5(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/5/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
+[^c-94a2ba0c87d220b3ad3d5bb8c5dadf97]: Textual amendment: S. 113(9)(g) omitted in earlier amending provision 2023 c. 55, Sch 8 para 23(3)(c) (26.11.2026) by virtue of [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(4)(a)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/4/a) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)
+
 [^c-44e0129caac06ec2ff0c27724144f3ce]: Textual amendment: S. 113(11)(a) substituted (1.4.2010) by [Local Democracy, Economic Development and Construction Act 2009 (c. 20)](https://www.legislation.gov.uk/ukpga/2009/20), [s. 148(5)](https://www.legislation.gov.uk/ukpga/2009/20/section/148/5), [Sch. 5 para. 19(4)](https://www.legislation.gov.uk/ukpga/2009/20/schedule/5/paragraph/19/4); [S.I. 2009/3318](https://www.legislation.gov.uk/uksi/2009/3318), [art. 4(gg)](https://www.legislation.gov.uk/uksi/2009/3318/article/4/gg)
 
 [^c-a1e40ca8f09aca2e05abaeed9fc851c0]: Textual amendment: S. 113(11)(b)(ba) substituted for s. 113(11)(b) (6.9.2015 for specified purposes, 4.12.2020 in so far as not already in force) by [Planning (Wales) Act 2015 (anaw 4)](https://www.legislation.gov.uk/anaw/2015/4), [s. 58(2)(b)](https://www.legislation.gov.uk/anaw/2015/4/section/58/2/b)[(4)(b)](https://www.legislation.gov.uk/anaw/2015/4/section/58/4/b), [Sch. 2 para. 27(4)](https://www.legislation.gov.uk/anaw/2015/4/schedule/2/paragraph/27/4); [S.I. 2020/1216](https://www.legislation.gov.uk/wsi/2020/1216), [reg. 2(b)](https://www.legislation.gov.uk/wsi/2020/1216/regulation/2/b)
@@ -183,3 +192,5 @@ and anything falling within paragraphs (a) to (g) is referred to in this section
 [^c-1fbd4cb6428008b271d98492a04d8eb4]: Textual amendment: S. 113(12) inserted (1.4.2010) by [Local Democracy, Economic Development and Construction Act 2009 (c. 20)](https://www.legislation.gov.uk/ukpga/2009/20), [s. 148(5)](https://www.legislation.gov.uk/ukpga/2009/20/section/148/5), [Sch. 5 para. 19(5)](https://www.legislation.gov.uk/ukpga/2009/20/schedule/5/paragraph/19/5); [S.I. 2009/3318](https://www.legislation.gov.uk/uksi/2009/3318), [art. 4(gg)](https://www.legislation.gov.uk/uksi/2009/3318/article/4/gg)
 
 [^c-a9bc80c00009123670cc6d78bce7c4b0]: Textual amendment: [S. 113(13)](https://www.legislation.gov.uk/ukpga/2004/5/section/113/13) inserted (25.3.2026 except for the words “and “joint spatial development strategy"") by [Levelling Up and Regeneration Act 2023 (c. 55)](https://www.legislation.gov.uk/ukpga/2023/55), [s. 255(3)(b)](https://www.legislation.gov.uk/ukpga/2023/55/section/255/3/b), [Sch. 8 para. 23(5)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/5) (with [s. 247](https://www.legislation.gov.uk/ukpga/2023/55/section/247)); [S.I. 2026/169](https://www.legislation.gov.uk/uksi/2026/169), [reg. 3(f)(viii)](https://www.legislation.gov.uk/uksi/2026/169/regulation/3/f/viii) (with [Sch. 1](https://www.legislation.gov.uk/uksi/2026/169/schedule/1))
+
+[^c-1aadeaad10bd7125e06f85e23cb66d07]: Textual amendment: Words in [s. 113(13)](https://www.legislation.gov.uk/ukpga/2004/5/section/113/13) inserted in earlier amending provision [2023 c. 55](https://www.legislation.gov.uk/ukpga/2023/55), [Sch. 8 para. 23(5)](https://www.legislation.gov.uk/ukpga/2023/55/schedule/8/paragraph/23/5) (26.11.2026) by [Planning and Infrastructure Act 2025 (c. 34)](https://www.legislation.gov.uk/ukpga/2025/34), [s. 118(2)(g)](https://www.legislation.gov.uk/ukpga/2025/34/section/118/2/g), [Sch. 2 para. 11(4)(b)](https://www.legislation.gov.uk/ukpga/2025/34/schedule/2/paragraph/11/4/b) (with [s. 116](https://www.legislation.gov.uk/ukpga/2025/34/section/116)); [S.I. 2026/1157](https://www.legislation.gov.uk/uksi/2026/1157), [reg. 3(b)](https://www.legislation.gov.uk/uksi/2026/1157/regulation/3/b)

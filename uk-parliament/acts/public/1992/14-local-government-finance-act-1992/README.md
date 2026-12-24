@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1992-03-06'
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/1992/14
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Local Government Finance Act 1992
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales, Scotland.
 

@@ -3,15 +3,15 @@ title: Sporting Events Act 2026
 id: ukpga/2026/29
 type: UnitedKingdomPublicGeneralAct
 category: primary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-12-14'
-text_date: null
-extent: null
+text_date: '2026-12-14'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/ukpga/2026/29
 pdf_urls:
 - http://www.legislation.gov.uk/ukpga/2026/29/pdfs/ukpga_20260029_en.pdf
-- http://www.legislation.gov.uk/ukpga/2026/29/enacted/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/ukpga/2026/29/data.pdf
+pending_changes: 78
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,13 @@ summary: ''
 
 # Sporting Events Act 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (78).** Text as at 2026-12-14. See https://www.legislation.gov.uk/changes/affected/ukpga/2026/29
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
+
+**Not yet in force.**
 
 Sporting Events Act 2026
 
@@ -35,7 +41,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Application of sporting events framework
 
-#### 1. Sporting events framework
+#### 1. Sporting events framework[^c-93d37d9641fc70ac0bdc9029c4620b2b]
 
 (1) This Part enables a common set of legislative provisions to be applied to certain sporting events which are held in the United Kingdom.
 
@@ -54,7 +60,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 (4) The sporting events framework has effect in relation to a sporting event only if, and to the extent that, it is applied to the event by regulations under section 2.
 
-#### 2. Application of framework to major sporting events
+#### 2. Application of framework to major sporting events[^c-78f104253bde8846acfed5e36a065319]
 
 (1) An appropriate national authority may by regulations apply one or more of the following parts of the sporting events framework to a sporting event—
 
@@ -94,7 +100,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
   - (c) a Northern Ireland department;
 - “**domestic sporting event**” means a sporting event which is of a kind that is regularly held wholly or partly in the United Kingdom.
 
-#### 3. Framework conditions
+#### 3. Framework conditions[^c-24610eb3fd6c9ab6af06d3f0d2e181fc]
 
 (1) This section has effect for the purposes of section 2(3).
 
@@ -132,7 +138,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (b) the prominence of the event within its field of sport, and
 - (c) such other matters as the appropriate national authority considers relevant.
 
-#### 4. Restrictions on application of framework
+#### 4. Restrictions on application of framework[^c-dbc9f473029797c97775a6452015ab43]
 
 (1) Before making regulations under section 2(1) in relation to a sporting event, the Secretary of State must obtain the consent of a devolved authority so far as the regulations contain provision which would be within devolved competence in relation to the authority.
 
@@ -161,7 +167,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Ticket touting
 
-#### 5. Ticket touting regulations
+#### 5. Ticket touting regulations[^c-e20ac7a274b3fc64578cb8e0c2447c6b]
 
 (1) This section and sections 6 and 7 apply in relation to regulations under section 2(1) which apply the ticket touting provisions to a sporting event.
 
@@ -175,7 +181,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (a) paragraph 2 of Schedule 1 (extra-territorial application);
 - (b) Part 2 of Schedule 1 (financial penalties).
 
-#### 6. Persons granting ticketing authorisations
+#### 6. Persons granting ticketing authorisations[^c-22ae3f6b8dedbe3682f27ad63450e536]
 
 (1) The regulations must designate one or more persons to grant authorisations under paragraph 3 of Schedule 1 (“ticketing authorisations”) in relation to the sporting event.
 
@@ -191,7 +197,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (a) maintain a register containing information about ticketing authorisations granted by the person in relation to the sporting event;
 - (b) arrange for any such register to be made available to the public.
 
-#### 7. Exceptions to the ticket touting offence
+#### 7. Exceptions to the ticket touting offence[^c-d40e7bc773c621f65d9dc03277cb7ff9]
 
 (1) The regulations may specify in relation to the sporting event descriptions of activities in relation to which the ticket touting offence does not apply.
 
@@ -204,7 +210,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Advertising
 
-#### 8. Advertising regulations
+#### 8. Advertising regulations[^c-eac29b3f11b8f6092835497bac2ef995]
 
 (1) This section and sections 9 and 10 apply in relation to regulations under section 2(1) which apply the advertising provisions to a sporting event.
 
@@ -247,7 +253,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 (10) References in this section to a “place” include Crown land.
 
-#### 9. Persons granting advertising authorisations
+#### 9. Persons granting advertising authorisations[^c-591be7548282d60b72b5135957e7a994]
 
 (1) The regulations may designate one or more persons to grant authorisations under paragraph 2 of Schedule 2 (“advertising authorisations”) in relation to the sporting event.
 
@@ -264,7 +270,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (b) arrange for any such register to be made available to the public;
 - (c) provide reports to the appropriate national authority making the regulations about advertising authorisations granted by the person in relation to the sporting event.
 
-#### 10. Exceptions to the advertising offence
+#### 10. Exceptions to the advertising offence[^c-a5c55b7ad4e8cd2cdd950f5cc9fbce94]
 
 (1) The regulations may specify in relation to the sporting event descriptions of activities in relation to which the advertising offence does not apply.
 
@@ -301,7 +307,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Trading
 
-#### 11. Trading regulations
+#### 11. Trading regulations[^c-946800191e66646d67c2958f092ec813]
 
 (1) This section and sections 12 and 13 apply in relation to regulations under section 2(1) which apply the trading provisions to a sporting event.
 
@@ -348,7 +354,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 (12) References in this section to a “place” include Crown land.
 
-#### 12. Persons granting trading authorisations
+#### 12. Persons granting trading authorisations[^c-68d3e670453bdda078c2ebb6819c0b76]
 
 (1) The regulations may designate one or more persons to grant authorisations under paragraph 2 of Schedule 3 (“trading authorisations”) in relation to the sporting event.
 
@@ -366,7 +372,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (c) provide reports to the appropriate national authority making the regulations about trading authorisations granted by the person in relation to the sporting event;
 - (d) arrange for a decision to grant, or to refuse to grant, a trading authorisation to be reviewed.
 
-#### 13. Exceptions to the trading offence
+#### 13. Exceptions to the trading offence[^c-957e5e3ebba9bc83b30b525513ff6f36]
 
 (1) The regulations may specify in relation to the sporting event descriptions of activities in relation to which the trading offence does not apply.
 
@@ -400,7 +406,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Unauthorised association
 
-#### 14. Unauthorised association regulations
+#### 14. Unauthorised association regulations[^c-a2636fb41e4ead37b0d446be97fe3f90]
 
 (1) This section and sections 15 and 16 apply in relation to regulations under section 2(2) which apply the unauthorised association provisions to a sporting event.
 
@@ -426,7 +432,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 (7) In subsection (6), “**use**”, in relation to a representation, is to be read in accordance with paragraph 1(3) of Schedule 4.
 
-#### 15. Persons granting association authorisations
+#### 15. Persons granting association authorisations[^c-c2ad1126342925326f889cf1345e8657]
 
 (1) The regulations must designate one or more persons to grant authorisations under paragraph 2 of Schedule 4 (“association authorisations”) in relation to the sporting event.
 
@@ -442,7 +448,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 - (a) maintain a register containing information about association authorisations granted by the person in relation to the sporting event;
 - (b) arrange for any such register to be made available to the public.
 
-#### 16. Exceptions to the prohibition on unauthorised association
+#### 16. Exceptions to the prohibition on unauthorised association[^c-e8ed9d6516eb49d04a4caaf1a14c9e8e]
 
 (1) The regulations may specify in relation to the sporting event descriptions of activities in relation to which the prohibition on unauthorised association does not apply.
 
@@ -455,7 +461,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Transport
 
-#### 17. Transport regulations
+#### 17. Transport regulations[^c-64a565be5a36c02a5621303c42ef43e7]
 
 (1) Regulations under section 2(2) which apply the transport provisions to a sporting event may designate one or more local traffic authorities for the purposes of paragraph 3 of Schedule 5 (concurrent exercise of powers of a designated local traffic authority).
 
@@ -465,7 +471,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Enforcement
 
-#### 18. Enforcement of offences
+#### 18. Enforcement of offences[^c-83ced2b224ed7f582104749fe3cb378a]
 
 (1) An offence under this Part may be enforced in relation to a sporting event by an enforcement authority.
 
@@ -492,7 +498,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
 
 ### Supplementary and general
 
-#### 19. Exceptions for internet service providers
+#### 19. Exceptions for internet service providers[^c-8c8d8a4582120199e77676937e17d485]
 
 (1) An internet service provider does not engage in prohibited conduct by—
 
@@ -547,7 +553,7 @@ Be it enacted by the King’s most Excellent Majesty, by and with the advice and
   - (d) a breach of the prohibition on unauthorised association;
 - “**user**”, in relation to an internet service provider, means a user of a service provided by the internet service provider.
 
-#### 20. Offences by bodies corporate etc
+#### 20. Offences by bodies corporate etc[^c-a7b5a69f353769d96eab188becb28794]
 
 (1) Where an offence under this Part committed by a body corporate is proved—
 
@@ -576,7 +582,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
   - (b) any person purporting to act in such a capacity;
 - “**partner**” includes any person purporting to act in that capacity.
 
-#### 21. Maximum penalty amounts
+#### 21. Maximum penalty amounts[^c-59e43d094384ec132d7d780bd5935fee]
 
 (1) An appropriate national authority may by regulations modify the amounts mentioned in—
 
@@ -602,7 +608,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 
 (8) Regulations under this section are subject to the negative resolution procedure.
 
-#### 22. Fees
+#### 22. Fees[^c-610d080c819f627f943e30a4635da530]
 
 (1) Where regulations under section 2(1) apply the advertising provisions or the trading provisions to a domestic sporting event, a relevant authority may require the event organiser to pay fees to the authority in connection with some or all of the relevant costs incurred by the authority in relation to the event.
 
@@ -618,7 +624,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 - (a) where the relevant authority is an enforcement authority, the costs incurred by the authority in connection with enforcing the advertising offence or the trading offence;
 - (b) where the relevant authority is a local authority, the costs incurred by the authority in exercising its functions in relation to the advertising offence or the trading offence.
 
-#### 23. Guidance etc
+#### 23. Guidance etc[^c-1f3ab4b4be71c239950fba04a6c5d6df]
 
 (1) Regulations under section 2 which apply the advertising provisions or the trading provisions to a sporting event must include provision for guidance or other information to be provided about the application of those provisions to the sporting event by virtue of the regulations.
 
@@ -630,7 +636,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 - (b) may require the guidance or other information to address such matters, and be provided in accordance with such requirements, as may be provided for in the regulations;
 - (c) may require the guidance or other information to be provided to persons of a specified description.
 
-#### 24. Consequential amendments
+#### 24. Consequential amendments[^c-1a4389dcfceb80516e0642654e02e9f3]
 
 (1) In Schedule 7B to the Government of Wales Act 2006 (general restrictions on legislative competence of Senedd Cymru)—
 
@@ -672,7 +678,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 > | --- | --- |
 > | Sporting Events Act 2026 | Paragraph 1 of Schedule 1 |
 
-#### 25. Interpretation
+#### 25. Interpretation[^c-2947a3a44c5dd2fe4022b94f4d64e2f8]
 
 (1) In this Part—
 
@@ -760,7 +766,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 
 ## Part 2 — Financial assistance for sporting events
 
-### 26. Power to give financial assistance
+### 26. Power to give financial assistance[^c-2a6d74d2483627066fda3fc26ad25bb8]
 
 (1) The appropriate national authority may give financial assistance to any person—
 
@@ -793,7 +799,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 
 ## Part 3 — Final provisions
 
-### 27. Power to make consequential provision
+### 27. Power to make consequential provision[^c-a14bf75d3261a00ebb9e4b4287f239c9]
 
 (1) The Secretary of State or a devolved authority may by regulations make provision that is consequential on this Act.
 
@@ -823,7 +829,7 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
   - (b) a Measure or Act of Senedd Cymru, or
   - (c) Northern Ireland legislation.
 
-### 28. Regulations
+### 28. Regulations[^c-20fecac9e1149356b4be7dce65157417]
 
 (1) A power to make regulations under this Act includes power to—
 
@@ -894,17 +900,17 @@ the partner (as well as the partnership) is guilty of the offence and liable to 
 
 (12) If a statutory instrument, or a draft of a statutory instrument containing regulations under this Act made by the Secretary of State would, apart from this subsection, be treated for the purposes of the standing orders of either House of Parliament as a hybrid instrument, it is to proceed in that House as if it were not a hybrid instrument.
 
-### 29. Extent
+### 29. Extent[^c-57f0b696be4e6227d4136a89fbb9520d]
 
 (1) This Act extends to England and Wales, Scotland and Northern Ireland, subject to subsection (2).
 
 (2) Any amendment made by this Act has the same extent as the provision amended.
 
-### 30. Commencement
+### 30. Commencement[^c-4942a42c38cfeec9935647bccce30196]
 
 This Act comes into force at the end of the period of two months beginning with the day on which it is passed.
 
-### 31. Short title
+### 31. Short title[^c-f2bb99b438501b7e736c7983873b10bd]
 
 This Act may be cited as the Sporting Events Act 2026.
 
@@ -916,7 +922,7 @@ Section 1(2)(a)
 
 ### Part 1 — Ticket touting offence
 
-#### 1. Ticket touting offence
+#### 1. Ticket touting offence[^c-52e31d15c5ab6360047dcaddb77f002b]
 
 (1) It is an offence for a person to tout an event ticket in the relevant area at any time during the specified period.
 
@@ -964,7 +970,7 @@ Section 1(2)(a)
 
   and the reference to “advertising that an event ticket is available for purchase” is to be read accordingly.
 
-#### 2. Ticket touting offence: extra-territorial application
+#### 2. Ticket touting offence: extra-territorial application[^c-aa1133e35eaa27c1941da2f989ba57f0]
 
 (1) A UK person commits an offence under paragraph 1 if the person carries out an activity outside the relevant area which, if carried out in that area, would constitute an offence under that paragraph.
 
@@ -990,7 +996,7 @@ Section 1(2)(a)
 
 (7) In this paragraph “**non-UK person**” means a person other than a UK person.
 
-#### 3. Authorised ticketing activities
+#### 3. Authorised ticketing activities[^c-910f4e680b94eaedaf8e6c8504c3bfb7]
 
 (1) A designated authorising person may authorise a person to carry out ticketing activities.
 
@@ -1006,7 +1012,7 @@ Section 1(2)(a)
 
 ### Part 2 — Financial penalties
 
-#### 4. Power to impose financial penalties
+#### 4. Power to impose financial penalties[^c-9b4af6b374ffe8a126ff514a4b51ac87]
 
 (1) A relevant enforcement authority may impose a financial penalty on a person if satisfied beyond reasonable doubt that the person has committed an offence under paragraph 1 in relation to the sporting event.
 
@@ -1032,7 +1038,7 @@ Section 1(2)(a)
 
 (7) A “**relevant enforcement authority**” means an enforcement authority of the kind mentioned in section 18(2)(a), (b) or (c).
 
-#### 5. Notice of intention to impose financial penalty
+#### 5. Notice of intention to impose financial penalty[^c-df3b45d4b35972d3c9780b9658e52e79]
 
 (1) Before imposing a financial penalty on a person under paragraph 4, a relevant enforcement authority must give the person a notice (a “notice of intention”) stating that the authority proposes to do so.
 
@@ -1044,13 +1050,13 @@ Section 1(2)(a)
 - (b) the reasons for proposing to impose the financial penalty, and
 - (c) information about the right to make representations under paragraph 6.
 
-#### 6. Right to make representations
+#### 6. Right to make representations[^c-85d124cfa69b231b7206155336834a53]
 
 (1) A person who is given a notice of intention may make written representations to the relevant enforcement authority which gave the notice about the proposal to impose a financial penalty.
 
 (2) Any representations must be made within the period of 28 days beginning with the day after that on which the notice of intention was given to the person.
 
-#### 7. Final notice
+#### 7. Final notice[^c-19552d1cd405e7a0f696eb6d1630ed04]
 
 (1) After the end of the period mentioned in paragraph 6(2) the relevant enforcement authority must—
 
@@ -1070,7 +1076,7 @@ Section 1(2)(a)
 - (e) information about rights of appeal, and
 - (f) the consequences of failure to comply with the notice.
 
-#### 8. Withdrawal or amendment of notice
+#### 8. Withdrawal or amendment of notice[^c-2fc8a9083645bc25fa48320d130e19db]
 
 (1) The relevant enforcement authority may at any time—
 
@@ -1079,7 +1085,7 @@ Section 1(2)(a)
 
 (2) The power in sub-paragraph (1) is to be exercised by giving notice to the person on whom the notice was given.
 
-#### 9. Appeals
+#### 9. Appeals[^c-4bfe766a1ee436031d9134f0cf4e3d8a]
 
 (1) A person to whom a final notice is given may appeal against—
 
@@ -1105,7 +1111,7 @@ Section 1(2)(a)
 
 (7) The final notice may not be varied under sub-paragraph (6) so as to make it impose a financial penalty of a greater amount than the relevant enforcement authority could have imposed.
 
-#### 10. Recovery of financial penalty
+#### 10. Recovery of financial penalty[^c-90e9bbbeb2340de7536139f79a0eee91]
 
 (1) This paragraph applies if a person fails to pay the whole or any part of a financial penalty which has been imposed on a person in accordance with this Schedule (and references in this paragraph to “the penalty” include references to a part of a penalty).
 
@@ -1120,13 +1126,13 @@ Section 1(2)(a)
 - (a) in relation to England and Wales, is to be treated for the purposes of section 98 of the Courts Act 2003 (register of judgments and orders etc) as if it were a judgment entered in the county court;
 - (b) in relation to Northern Ireland, is to be treated for the purposes of Article 116 of the Judgments Enforcement (Northern Ireland) Order 1981 ([S.I. 1981/226 (N.I. 6)](https://www.legislation.gov.uk/nisi/1981/226)) (register of judgments) as if it were a judgment in respect of which an application has been accepted under Article 22 or 23(1) of that Order.
 
-#### 11. Proceeds of financial penalties
+#### 11. Proceeds of financial penalties[^c-8138f207df792796fb328daf1da3dca2]
 
 Where a relevant enforcement authority imposes a financial penalty under paragraph 4, it may use the proceeds for the purposes of any of its functions.
 
 ### Part 3 — Interpretation
 
-**12.** (1) In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
+**12.**[^c-d50e799bf01ee678e7021a926199bb94] (1) In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
 
 - (a) the appropriate national authority, are to the appropriate national authority which made the regulations;
 - (b) a designated authorising person, are to a person designated by the regulations as required by section 6(1);
@@ -1142,7 +1148,7 @@ Section 1(2)(b)
 
 ### Part 1 — Advertising offence
 
-#### 1. Advertising offence
+#### 1. Advertising offence[^c-b319de3ffaec11d87cd3654c6808fd9c]
 
 (1) It is an offence for a person—
 
@@ -1175,7 +1181,7 @@ Section 1(2)(b)
 - (b) exceptions contained in regulations made by virtue of section 10 in relation to the sporting event (power to provide for further exceptions);
 - (c) section 19 (exceptions for internet service providers).
 
-#### 2. Authorised advertising
+#### 2. Authorised advertising[^c-8cb3ab2bd8345ea69c9977ded8928450]
 
 (1) It is not an offence under paragraph 1—
 
@@ -1214,7 +1220,7 @@ Section 1(2)(b)
 
 ### Part 2 — Fixed penalty notices
 
-#### 3. Power to give fixed penalty notice
+#### 3. Power to give fixed penalty notice[^c-fce38d4536a5ca31149fbda2bc29990d]
 
 (1) An enforcement authority may give a fixed penalty notice to a person the authority has reason to believe has committed the advertising offence in relation to the sporting event.
 
@@ -1249,7 +1255,7 @@ is evidence of the facts stated.
 
 (8) An enforcement authority may use the proceeds of a fixed penalty for the purposes of any of its functions.
 
-#### 4. Requirement to provide name and address
+#### 4. Requirement to provide name and address[^c-31212a7f2e76f515aeab4822a787fdc3]
 
 (1) An enforcement authority may require a person to provide their name and address for the purpose of facilitating the giving of a fixed penalty notice to the person under paragraph 3.
 
@@ -1262,7 +1268,7 @@ is evidence of the facts stated.
 
 ### Part 3 — Interpretation
 
-**5.** In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
+**5.**[^c-e5754400353fd6010859cc16f46fd0f8] In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
 
 - (a) the appropriate national authority, are to the appropriate national authority which made the regulations;
 - (b) a designated authorising person, are to a person designated by the regulations by virtue of section 9(1);
@@ -1276,7 +1282,7 @@ Section 1(2)(c)
 
 ### Part 1 — Trading offence
 
-#### 1. Trading offence
+#### 1. Trading offence[^c-2642497737e7e5b220cbdb82cbac7fd9]
 
 (1) It is an offence for a person—
 
@@ -1335,7 +1341,7 @@ Section 1(2)(c)
 - (b) a railway station, or
 - (c) a tramway station.
 
-#### 2. Authorised trading
+#### 2. Authorised trading[^c-11cacc00ba580187cbfb67452a251a2d]
 
 (1) It is not an offence under paragraph 1—
 
@@ -1368,7 +1374,7 @@ Section 1(2)(c)
 
 (6) An authorisation granted under this paragraph must be in writing.
 
-#### 3. Exceptions for premises adjoining a highway
+#### 3. Exceptions for premises adjoining a highway[^c-3c9cfe6e219b06b19768718dac1042e3]
 
 (1) Paragraph 1(1) does not apply in relation to the following trading activities—
 
@@ -1383,7 +1389,7 @@ Section 1(2)(c)
 
 ### Part 2 — Fixed penalty notices
 
-#### 4. Power to give fixed penalty notice
+#### 4. Power to give fixed penalty notice[^c-429f839683fb4ebf9ccc6cbeabfe3344]
 
 (1) An enforcement authority may give a fixed penalty notice to a person the authority has reason to believe has committed the trading offence in relation to the sporting event.
 
@@ -1418,7 +1424,7 @@ is evidence of the facts stated.
 
 (8) An enforcement authority may use the proceeds of a fixed penalty for the purposes of any of its functions.
 
-#### 5. Requirement to provide name and address
+#### 5. Requirement to provide name and address[^c-0a2086106fb8db80e73356bf9486876a]
 
 (1) An enforcement authority may require a person to provide their name and address for the purpose of facilitating the giving of a fixed penalty notice to the person under paragraph 4.
 
@@ -1431,7 +1437,7 @@ is evidence of the facts stated.
 
 ### Part 3 — Interpretation
 
-**6.** (1) In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
+**6.**[^c-261a5eaa0786b7afe92253fb4963a336] (1) In the application of this Schedule to a sporting event by regulations under section 2(1), references to—
 
 - (a) the appropriate national authority, are to the appropriate national authority which made the regulations;
 - (b) a designated authorising person, are to a person designated by the regulations by virtue of section 12(1);
@@ -1446,7 +1452,7 @@ is evidence of the facts stated.
 
 Section 1(2)(d)
 
-### 1. Unauthorised association prohibition
+### 1. Unauthorised association prohibition[^c-c700b0e7c15a182afa59a22d862becd7]
 
 (1) A person acting in the course of a business may not, at any time during the specified period, engage in the unauthorised use of a representation (of any kind) in a manner likely to suggest to the public that there is an association between the sporting event and—
 
@@ -1510,7 +1516,7 @@ Section 1(2)(d)
 - (b) in Scotland, the Court of Session or the Sheriff Court, and
 - (c) in Northern Ireland, the High Court or the county court.
 
-### 2. Authorised association
+### 2. Authorised association[^c-46eb75f4ed6f2f3ff7e17eaef3c1ff47]
 
 (1) A designated authorising person may authorise a person to use a representation in the manner described in paragraph 1(1).
 
@@ -1525,7 +1531,7 @@ Section 1(2)(d)
 
 (4) An authorisation granted under this paragraph must be in writing.
 
-### 3. Exceptions to prohibition on unauthorised association
+### 3. Exceptions to prohibition on unauthorised association[^c-7e1e8b33aa97bee25ff41c546bfa0ecf]
 
 (1) Subject to sub-paragraph (2), paragraph 1(1) is not breached by—
 
@@ -1587,7 +1593,7 @@ does not include a reference to material that is published or broadcast for the 
 - (a) a designated authorising person, or
 - (b) a designated enforcer.
 
-### 4. Enforcement of prohibition in relation to goods and documents
+### 4. Enforcement of prohibition in relation to goods and documents[^c-c3238ac6141c5e878adf182d0aa2508e]
 
 (1) This paragraph applies where a designated enforcer applies to a court for an order under this paragraph in respect of any infringing goods or documents held in the course of a business.
 
@@ -1627,7 +1633,7 @@ does not include a reference to material that is published or broadcast for the 
 - “**court**” has the meaning given by paragraph 1(13);
 - “**infringing goods or documents**” has the meaning given by paragraph 1(7).
 
-### 5. Interpretation
+### 5. Interpretation[^c-0d580b1e019cdeb4c0cd31089e233120]
 
 (1) In the application of this Schedule to a sporting event by regulations under section 2(2), references to—
 
@@ -1653,7 +1659,7 @@ does not include a reference to material that is published or broadcast for the 
 
 Section 1(2)(e)
 
-### 1. Transport plans
+### 1. Transport plans[^c-7de05d924d26bc25eda042d1e64f7fa3]
 
 (1) The Secretary of State may direct a qualifying person to prepare a plan that addresses matters which—
 
@@ -1692,7 +1698,7 @@ Section 1(2)(e)
 - (a) must be in writing, and
 - (b) may be revoked.
 
-### 2. Temporary prohibition or restriction on roads
+### 2. Temporary prohibition or restriction on roads[^c-73cd2055b21a83466c739b59cdf2c2b0]
 
 (1) [Section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14) of [the RTRA 1984](https://www.legislation.gov.uk/ukpga/1984/27/contents) (temporary prohibition or restriction on roads) has effect in relation to a traffic authority for a road in England as if [subsection (1)](https://www.legislation.gov.uk/ukpga/1984/27/section/14)[(c)](https://www.legislation.gov.uk/ukpga/1984/27/section/14) of [that section](https://www.legislation.gov.uk/ukpga/1984/27/section/14) included the following purposes—
 
@@ -1717,7 +1723,7 @@ Section 1(2)(e)
   - (i) 5 days after the day on which the sporting event ends, or
   - (ii) if earlier, 21 days after the day on which the notice comes into force.
 
-### 3. Concurrent exercise of powers of a designated local traffic authority
+### 3. Concurrent exercise of powers of a designated local traffic authority[^c-ba313bd60658a9586fd58012a8d48cdd]
 
 (1) Subject to sub-paragraph (3), a person directed under paragraph 1(1) may make an order, or issue a notice, under [section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14) of [the RTRA 1984](https://www.legislation.gov.uk/ukpga/1984/27/contents) by virtue of paragraph 2 in respect of a road despite not being the local traffic authority for that road.
 
@@ -1733,7 +1739,7 @@ Section 1(2)(e)
 
 (4) The duty in [section 122](https://www.legislation.gov.uk/ukpga/1984/27/section/122) of [the RTRA 1984](https://www.legislation.gov.uk/ukpga/1984/27/contents) (exercise of functions by local authorities) applies to a local traffic authority as though the consenting function conferred on the authority by sub-paragraph (3)(b) were conferred by [the RTRA 1984](https://www.legislation.gov.uk/ukpga/1984/27/contents).
 
-### 4. Power to direct a local traffic authority
+### 4. Power to direct a local traffic authority[^c-cedc9a9a3b72c8c4721fb80f8250d079]
 
 (1) The Secretary of State may direct a local traffic authority to make an order, or issue a notice, under [section 14](https://www.legislation.gov.uk/ukpga/1984/27/section/14) of [the RTRA 1984](https://www.legislation.gov.uk/ukpga/1984/27/contents) by virtue of paragraph 2 if—
 
@@ -1768,7 +1774,7 @@ Section 1(2)(e)
 - (a) [section 23A](https://www.legislation.gov.uk/ukpga/2023/55/section/23A)[(1)](https://www.legislation.gov.uk/ukpga/2023/55/section/23A) of the [Levelling-up and Regeneration Act 2023](https://www.legislation.gov.uk/ukpga/2023/55/contents);
 - (b) section 89ZA(1) of the Local Transport Act 2008 as it has effect by virtue of [section 104](https://www.legislation.gov.uk/ukpga/2009/20/section/104) of the [Local Democracy, Economic Development and Construction Act 2009](https://www.legislation.gov.uk/ukpga/2009/20/contents).
 
-### 5. Interpretation
+### 5. Interpretation[^c-38521808a7b8a006a68868979e1d063f]
 
 (1) In the application of this Schedule to a sporting event by regulations under section 2(2)—
 
@@ -1793,7 +1799,7 @@ Section 1(2)(e)
 
 Section 18
 
-### 1. Introduction
+### 1. Introduction[^c-9d74b3e909d074cef15f2aa6da54d302]
 
 In this Schedule—
 
@@ -1801,7 +1807,7 @@ In this Schedule—
 - “**officer**”, in relation to an enforcement authority, is to be read in accordance with [paragraph 7](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/7)[(1)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/7) and [(2)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/7) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents), but as if the powers conferred by this Schedule were powers in [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5);
 - “**Part 1 offence**” means an offence under Part 1 of this Act.
 
-### 2. Conditions for seizure and detention under [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents)
+### 2. Conditions for seizure and detention under [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents)[^c-3bff0f1d3c9ee343149b3d2b6e15b01e]
 
 (1) For the purposes of enforcing a Part 1 offence, an officer of an enforcement authority may exercise a power in [paragraph 28](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28) or [29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) to seize and detain any goods or documents only if the officer reasonably suspects that it is necessary to do so for the purpose of—
 
@@ -1811,7 +1817,7 @@ In this Schedule—
 
 (2) Sub-paragraph (1) does not prevent the exercise of the power in relation to any other legislation or notices that are “the enforcer’s legislation” of the authority (within the meaning of [paragraph 9](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/9) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5)).
 
-### 3. Additional powers of search and seizure under this Schedule
+### 3. Additional powers of search and seizure under this Schedule[^c-90e1a66a2e59d37e914ccb9fa081cc40]
 
 (1) This paragraph applies where—
 
@@ -1836,15 +1842,15 @@ In this Schedule—
 - (b) preventing the commission of the offence;
 - (c) enabling the item to be used as evidence in proceedings for the offence.
 
-**4.** [Paragraph 31](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/31) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) (power to break open container etc) applies for the purpose of exercising any power conferred by paragraph 3 of this Schedule as it applies for the purpose of exercising a power in [paragraph 28](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28) or [29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5).
+**4.**[^c-0ebc45c5eb6169df7288ac0df59d570c] [Paragraph 31](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/31) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) (power to break open container etc) applies for the purpose of exercising any power conferred by paragraph 3 of this Schedule as it applies for the purpose of exercising a power in [paragraph 28](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28) or [29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5).
 
-### 5. Protections relating to search and seizure under paragraph 3
+### 5. Protections relating to search and seizure under paragraph 3[^c-9569e6d3f2fdef5793460386fdd9dfee]
 
 (1) Before exercising any power under paragraph 3 in relation to a person, an officer must produce evidence of the officer’s identity and authority to the person.
 
 (2) The officer need not comply with sub-paragraph (1) if it is not reasonably practicable to do so.
 
-**6.** (1) An officer seizing any item from a person under paragraph 3(3)(b) must take reasonable steps to—
+**6.**[^c-265c0a0ec8b29a5cea760ba03ca6d0eb] (1) An officer seizing any item from a person under paragraph 3(3)(b) must take reasonable steps to—
 
 - (a) inform the person that it has been seized, and
 - (b) provide that person with a written record of what has been seized.
@@ -1854,11 +1860,11 @@ In this Schedule—
 - (a) where the officer is acting in England or Wales, a code of practice under [section 66](https://www.legislation.gov.uk/ukpga/1984/60/section/66) of the [Police and Criminal Evidence Act 1984](https://www.legislation.gov.uk/ukpga/1984/60/contents);
 - (b) where the officer is acting in Northern Ireland, a code of practice under [Article 65](https://www.legislation.gov.uk/nisi/1989/1341/article/65) of the [Police and Criminal Evidence (Northern Ireland) Order 1989](https://www.legislation.gov.uk/nisi/1989/1341/contents) ([S.I. 1989/1341 (N.I. 12)](https://www.legislation.gov.uk/nisi/1989/1341)).
 
-**7.** [Paragraph 29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29)[(6)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) and [(7)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) (which prohibits the seizure of legally privileged items) applies in relation to the power conferred by paragraph 3(3)(b) as it applies in relation to the power in [paragraph 29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5).
+**7.**[^c-0d110bb7afff12c3c3e8940769ba9761] [Paragraph 29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29)[(6)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) and [(7)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) (which prohibits the seizure of legally privileged items) applies in relation to the power conferred by paragraph 3(3)(b) as it applies in relation to the power in [paragraph 29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5).
 
-**8.** Nothing in paragraph 3 or 4 confers any power to search a person.
+**8.**[^c-b36ad69832b510f68b28c83d1add196c] Nothing in paragraph 3 or 4 confers any power to search a person.
 
-### 9. Retention etc of items seized under paragraph 3
+### 9. Retention etc of items seized under paragraph 3[^c-01574fb634e387059e709f06cc854706]
 
 An item seized under paragraph 3 by an officer of an enforcement authority may not be detained—
 
@@ -1867,12 +1873,12 @@ An item seized under paragraph 3 by an officer of an enforcement authority may n
 
 (For corresponding provision in relation to seizure under [paragraph 28](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28) or [29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents), see [paragraphs 28](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28)[(7)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/28) and [29](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29)[(8)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/29) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5).)
 
-**10.** The following provisions of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) apply in relation to items detained as the result of the exercise of the power conferred by paragraph 3 of this Schedule as they apply in relation to goods or documents detained as the result of the exercise of a power in [Part 4](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/part/4) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5)—
+**10.**[^c-81bb48dca5f9fedfa1bd6f7bd22fbce3] The following provisions of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) apply in relation to items detained as the result of the exercise of the power conferred by paragraph 3 of this Schedule as they apply in relation to goods or documents detained as the result of the exercise of a power in [Part 4](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/part/4) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5)—
 
 - (a) [paragraph 38](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/38) (access to seized goods and documents);
 - (b) [paragraph 40](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/40) (appeals against detention of goods and documents).
 
-### 11. Disposal of seized items
+### 11. Disposal of seized items[^c-0f39c6e916a69f6c939aa7692f494f97]
 
 (1) This paragraph applies where—
 
@@ -1894,7 +1900,7 @@ An item seized under paragraph 3 by an officer of an enforcement authority may n
 - (a) the person from whom it was seized;
 - (b) (if different) any person to whom it belongs.
 
-### 12. Power under this Schedule to conceal or destroy prohibited advertising
+### 12. Power under this Schedule to conceal or destroy prohibited advertising[^c-5c21d321313c4d53818828a226720138]
 
 (1) An officer of an enforcement authority may do anything which the officer considers necessary or expedient to conceal any item which the officer reasonably suspects has been used to commit the advertising offence.
 
@@ -1911,14 +1917,14 @@ This does not affect any power of the officer to seize the item.
 - (a) to uncover the item as soon as reasonably practicable after the concealment ceased to be necessary for the purpose mentioned in that sub-paragraph, or
 - (b) to ensure that any other person was able to do so.
 
-### 13. Obstruction of officers etc
+### 13. Obstruction of officers etc[^c-6203287535130433308726b70372f193]
 
 The following provisions of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) have effect as if the powers conferred by this Schedule were powers in [Part 4](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/part/4) of [that Schedule](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5)—
 
 - (a) [paragraph 36](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/36)[(1)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/36)[(a)](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/36) (offence of obstruction);
 - (b) [paragraph 37](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/37) (offence of purporting to act as an officer of an enforcer).
 
-### 14. Compensation
+### 14. Compensation[^c-786c4b51664561f2f47363d2357f7173]
 
 (1) A person whose property is damaged in the course of the exercise of a relevant power by an officer of an enforcement authority is entitled to compensation from that authority if—
 
@@ -1947,3 +1953,161 @@ The following provisions of [Schedule 5](https://www.legislation.gov.uk/ukpga/20
 (6) [Paragraph 41](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5/paragraph/41) of [Schedule 5](https://www.legislation.gov.uk/ukpga/2015/15/schedule/5) to [the 2015 Act](https://www.legislation.gov.uk/ukpga/2015/15/contents) (compensation) does not apply in relation to the exercise of a relevant power of the kind mentioned in sub-paragraph (2)(b).
 
 (7) In this paragraph, references to the exercise of a power include its purported exercise.
+
+## Annotations
+
+[^c-93d37d9641fc70ac0bdc9029c4620b2b]: Commencement: S. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-78f104253bde8846acfed5e36a065319]: Commencement: S. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-24610eb3fd6c9ab6af06d3f0d2e181fc]: Commencement: S. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-dbc9f473029797c97775a6452015ab43]: Commencement: S. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-e20ac7a274b3fc64578cb8e0c2447c6b]: Commencement: S. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-22ae3f6b8dedbe3682f27ad63450e536]: Commencement: S. 6 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-d40e7bc773c621f65d9dc03277cb7ff9]: Commencement: S. 7 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-eac29b3f11b8f6092835497bac2ef995]: Commencement: S. 8 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-591be7548282d60b72b5135957e7a994]: Commencement: S. 9 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-a5c55b7ad4e8cd2cdd950f5cc9fbce94]: Commencement: S. 10 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-946800191e66646d67c2958f092ec813]: Commencement: S. 11 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-68d3e670453bdda078c2ebb6819c0b76]: Commencement: S. 12 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-957e5e3ebba9bc83b30b525513ff6f36]: Commencement: S. 13 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-a2636fb41e4ead37b0d446be97fe3f90]: Commencement: S. 14 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-c2ad1126342925326f889cf1345e8657]: Commencement: S. 15 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-e8ed9d6516eb49d04a4caaf1a14c9e8e]: Commencement: S. 16 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-64a565be5a36c02a5621303c42ef43e7]: Commencement: S. 17 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-83ced2b224ed7f582104749fe3cb378a]: Commencement: S. 18 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-8c8d8a4582120199e77676937e17d485]: Commencement: S. 19 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-a7b5a69f353769d96eab188becb28794]: Commencement: S. 20 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-59e43d094384ec132d7d780bd5935fee]: Commencement: S. 21 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-610d080c819f627f943e30a4635da530]: Commencement: S. 22 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-1f3ab4b4be71c239950fba04a6c5d6df]: Commencement: S. 23 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-1a4389dcfceb80516e0642654e02e9f3]: Commencement: S. 24 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-2947a3a44c5dd2fe4022b94f4d64e2f8]: Commencement: S. 25 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-2a6d74d2483627066fda3fc26ad25bb8]: Commencement: S. 26 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-a14bf75d3261a00ebb9e4b4287f239c9]: Commencement: S. 27 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-20fecac9e1149356b4be7dce65157417]: Commencement: S. 28 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-57f0b696be4e6227d4136a89fbb9520d]: Commencement: S. 29 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-4942a42c38cfeec9935647bccce30196]: Commencement: S. 30 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-f2bb99b438501b7e736c7983873b10bd]: Commencement: S. 31 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-52e31d15c5ab6360047dcaddb77f002b]: Commencement: Sch. 1 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-aa1133e35eaa27c1941da2f989ba57f0]: Commencement: Sch. 1 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-910f4e680b94eaedaf8e6c8504c3bfb7]: Commencement: Sch. 1 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-9b4af6b374ffe8a126ff514a4b51ac87]: Commencement: Sch. 1 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-df3b45d4b35972d3c9780b9658e52e79]: Commencement: Sch. 1 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-85d124cfa69b231b7206155336834a53]: Commencement: Sch. 1 para. 6 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-19552d1cd405e7a0f696eb6d1630ed04]: Commencement: Sch. 1 para. 7 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-2fc8a9083645bc25fa48320d130e19db]: Commencement: Sch. 1 para. 8 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-4bfe766a1ee436031d9134f0cf4e3d8a]: Commencement: Sch. 1 para. 9 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-90e9bbbeb2340de7536139f79a0eee91]: Commencement: Sch. 1 para. 10 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-8138f207df792796fb328daf1da3dca2]: Commencement: Sch. 1 para. 11 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-d50e799bf01ee678e7021a926199bb94]: Commencement: Sch. 1 para. 12 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-b319de3ffaec11d87cd3654c6808fd9c]: Commencement: Sch. 2 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-8cb3ab2bd8345ea69c9977ded8928450]: Commencement: Sch. 2 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-fce38d4536a5ca31149fbda2bc29990d]: Commencement: Sch. 2 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-31212a7f2e76f515aeab4822a787fdc3]: Commencement: Sch. 2 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-e5754400353fd6010859cc16f46fd0f8]: Commencement: Sch. 2 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-2642497737e7e5b220cbdb82cbac7fd9]: Commencement: Sch. 3 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-11cacc00ba580187cbfb67452a251a2d]: Commencement: Sch. 3 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-3c9cfe6e219b06b19768718dac1042e3]: Commencement: Sch. 3 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-429f839683fb4ebf9ccc6cbeabfe3344]: Commencement: Sch. 3 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-0a2086106fb8db80e73356bf9486876a]: Commencement: Sch. 3 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-261a5eaa0786b7afe92253fb4963a336]: Commencement: Sch. 3 para. 6 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-c700b0e7c15a182afa59a22d862becd7]: Commencement: Sch. 4 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-46eb75f4ed6f2f3ff7e17eaef3c1ff47]: Commencement: Sch. 4 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-7e1e8b33aa97bee25ff41c546bfa0ecf]: Commencement: Sch. 4 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-c3238ac6141c5e878adf182d0aa2508e]: Commencement: Sch. 4 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-0d580b1e019cdeb4c0cd31089e233120]: Commencement: Sch. 4 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-7de05d924d26bc25eda042d1e64f7fa3]: Commencement: Sch. 5 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-73cd2055b21a83466c739b59cdf2c2b0]: Commencement: Sch. 5 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-ba313bd60658a9586fd58012a8d48cdd]: Commencement: Sch. 5 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-cedc9a9a3b72c8c4721fb80f8250d079]: Commencement: Sch. 5 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-38521808a7b8a006a68868979e1d063f]: Commencement: Sch. 5 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-9d74b3e909d074cef15f2aa6da54d302]: Commencement: Sch. 6 para. 1 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-3bff0f1d3c9ee343149b3d2b6e15b01e]: Commencement: Sch. 6 para. 2 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-90e1a66a2e59d37e914ccb9fa081cc40]: Commencement: Sch. 6 para. 3 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-0ebc45c5eb6169df7288ac0df59d570c]: Commencement: Sch. 6 para. 4 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-9569e6d3f2fdef5793460386fdd9dfee]: Commencement: Sch. 6 para. 5 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-265c0a0ec8b29a5cea760ba03ca6d0eb]: Commencement: Sch. 6 para. 6 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-0d110bb7afff12c3c3e8940769ba9761]: Commencement: Sch. 6 para. 7 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-b36ad69832b510f68b28c83d1add196c]: Commencement: Sch. 6 para. 8 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-01574fb634e387059e709f06cc854706]: Commencement: Sch. 6 para. 9 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-81bb48dca5f9fedfa1bd6f7bd22fbce3]: Commencement: Sch. 6 para. 10 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-0f39c6e916a69f6c939aa7692f494f97]: Commencement: Sch. 6 para. 11 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-5c21d321313c4d53818828a226720138]: Commencement: Sch. 6 para. 12 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-6203287535130433308726b70372f193]: Commencement: Sch. 6 para. 13 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)
+
+[^c-786c4b51664561f2f47363d2357f7173]: Commencement: Sch. 6 para. 14 in force at 14.2.2027, see [s. 30](https://www.legislation.gov.uk/ukpga/2026/29/section/30)

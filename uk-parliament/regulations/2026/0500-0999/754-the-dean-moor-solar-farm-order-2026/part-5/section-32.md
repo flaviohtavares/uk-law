@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 32
 act: The Dean Moor Solar Farm Order 2026
 section: '32'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/32
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 32
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 32. Temporary use of land for maintaining the authorised development
+## 32. Temporary use of land for maintaining the authorised development[^c-11741219cda5cb72934e0bf9f06b785c]
+
+*Extent: E+W*
 
 (1) Subject to paragraph (2), at any time during the maintenance period (as defined in paragraph (12) relating to any part of the authorised development, the undertaker may—
 
@@ -44,3 +48,7 @@ summary: ''
 (10) Section 13 (refusal to give possession to acquiring authority) of the 1965 Act applies to the temporary use of land under this article to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125 (application of compulsory acquisition provisions) of the 2008 Act.
 
 (11) In this article “**the maintenance period**” means the period of five years beginning with the date of final commissioning save that in relation to landscaping works where “**the maintenance period**” means such period as may be approved in a landscaping and ecological management plan in accordance with requirement 7 of Schedule 2 to this Order beginning with the date on which that part of the landscape or ecological works is completed.
+
+## Annotations
+
+[^c-11741219cda5cb72934e0bf9f06b785c]: Commencement: Art. 32 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

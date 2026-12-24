@@ -3,16 +3,16 @@ title: The Digital Markets, Competition and Consumers Act 2024 (Alternative Disp
 id: uksi/2026/259
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2026-03-09'
-text_date: null
-extent: null
+text_date: '2026-04-06'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/259
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/259/pdfs/uksiem_20260259_en_001.pdf
 - http://www.legislation.gov.uk/uksi/2026/259/pdfs/uksi_20260259_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/259/made/data.pdf
-pending_changes: 0
+- http://www.legislation.gov.uk/uksi/2026/259/data.pdf
+pending_changes: 12
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,11 @@ summary: ''
 
 # The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (12).** Text as at 2026-04-06. See https://www.legislation.gov.uk/changes/affected/uksi/2026/259
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 259
 
@@ -40,7 +44,7 @@ The Secretary of State makes these Regulations in exercise of the powers conferr
 
 In accordance with sections 307(6) and 337(3) of that Act, a draft of these Regulations has been laid before and approved by a resolution of each House of Parliament.
 
-## 1. Citation, commencement and extent
+## 1. Citation, commencement and extent[^c-185b4a77c3a1d25f128ed710b6dd4c79]
 
 (1) These Regulations may be cited as the Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026.
 
@@ -48,7 +52,7 @@ In accordance with sections 307(6) and 337(3) of that Act, a draft of these Regu
 
 (3) These Regulations extend to England and Wales, Scotland and Northern Ireland.
 
-## 2. Interpretation
+## 2. Interpretation[^c-4791655a20dfebceee4f6edebe119425]
 
 In these Regulations—
 
@@ -59,7 +63,7 @@ In these Regulations—
   - (b) enables the recipient to store the information in a way accessible for future reference for a period that is long enough for the purposes of the information; and
   - (c) allows the unchanged reproduction of the information stored.
 
-## 3. Conferral of functions
+## 3. Conferral of functions[^c-3da7737878e2ad026c9c7ebaac9f3342]
 
 The exercise of the functions under the following provisions of the Act is conferred on the CTSI—
 
@@ -72,7 +76,7 @@ The exercise of the functions under the following provisions of the Act is confe
 - (g) section 304 (functions relating to ADR information directions); and
 - (h) section 305 (functions relating to disclosure of ADR information) (but see regulations 9 and 10).
 
-## 4. Approval of fees provisions
+## 4. Approval of fees provisions[^c-c7b02c59bcd31e45f94a5d3f898d5a7a]
 
 When exercising the function of approving provisions for charging fees to consumers under section 294(2)(b) of the Act, the CTSI must—
 
@@ -82,18 +86,18 @@ When exercising the function of approving provisions for charging fees to consum
   - (i) of its decision; and
   - (ii) the reasons for its decision.
 
-## 5. Application for accreditation
+## 5. Application for accreditation[^c-57c8810892d3577f8ae068b239f527fe]
 
 When exercising the function of determining the procedure to be followed for an application for accreditation to carry out ADR[^f00003] under section 296(6) and (7)(d) of the Act, the CTSI must require that the applicant includes the information in Schedule 2 in their application in relation to—
 
 - (a) the applicant for ADR accreditation; and
 - (b) any other person that the applicant for ADR accreditation makes special ADR arrangements[^f00004] with.
 
-## 6. Publication of application for accreditation or variation procedures
+## 6. Publication of application for accreditation or variation procedures[^c-4f6182ad5c780f32b325bb344e047315]
 
 When exercising the function of publishing the procedures to be followed for an application for accreditation and an application for variation of accreditation under section 296(9) of the Act, the CTSI must publish such procedures on its website.
 
-## 7. Revocation or suspension of accreditation
+## 7. Revocation or suspension of accreditation[^c-19d2859fa6bcb54c45c76325d46a5fc0]
 
 When exercising the function of revoking or suspending an accreditation to carry out ADR under section 298(2), (4)(b) or (4)(c) of the Act, the CTSI must—
 
@@ -102,11 +106,11 @@ When exercising the function of revoking or suspending an accreditation to carry
   - (ii) any other person that the ADR provider makes special ADR arrangements with; and
 - (b) in relation to functions under section 298(4)(b) or (c), inform the Secretary of State in writing on a durable medium of any ADR provider that the CTSI considers meets one or more of the conditions in section 298(3) of the Act.
 
-## 8. Publication of enforcement notices
+## 8. Publication of enforcement notices[^c-8f4cc829fa86c1afcaeb15e1cd891670]
 
 Before exercising the function of publishing information about enforcement notices under section 302(9) of the Act, the CTSI must have regard to the benefit of publishing information concerning systemic issues or other issues of public interest.
 
-## 9. Disclosure of ADR information
+## 9. Disclosure of ADR information[^c-6f580b2b8dda00f380f29b6cac0e958b]
 
 When exercising the function of publishing information for the purpose of providing information to consumers under section 305(2) of the Act, the CTSI must—
 
@@ -115,7 +119,7 @@ When exercising the function of publishing information for the purpose of provid
   - (ii) each exempt ADR provider[^f00006]; and
 - (b) publish such information on its website.
 
-## 10. Duty to provide reports
+## 10. Duty to provide reports[^c-cf86c49afb2455a0d8ffae5f9ea4d0f1]
 
 (1) The CTSI must prepare—
 
@@ -152,7 +156,7 @@ Department for Business and Trade
 
 Regulation 4
 
-**1.** The information required by regulation 4 is—
+**1.**[^c-8845de07a6c6e22f6fd66fd92cdf21cb] The information required by regulation 4 is—
 
 - (a) the proposed fee;
 - (b) the reasons for charging fees to consumers;
@@ -165,7 +169,7 @@ Regulation 4
 
 Regulations 5 and 9
 
-**1.** The information required by regulations 5 and 9 is—
+**1.**[^c-949b4b75547356c4b75eea9c97726397] The information required by regulations 5 and 9 is—
 
 - (a) the name, contact details and website address of the ADR provider;
 - (b) the kinds of ADR carried out, including the possible outcomes of each kind;
@@ -185,7 +189,7 @@ Regulations 5 and 9
 
 Regulation 7
 
-### 1. Information
+### 1. Information[^c-7a1a2b1187670638e13fd6ba69b38827]
 
 The information required by regulation 7 is—
 
@@ -194,7 +198,7 @@ The information required by regulation 7 is—
 - (c) where an outstanding ADR process is being transferred to another ADR provider, the name, contact details and website address of that other ADR provider; and
 - (d) a forwarding address for invoicing any outstanding fees payable to the CTSI.
 
-### 2. Interpretation
+### 2. Interpretation[^c-896c0a48d9960385b0668c8fdfb47983]
 
 In this Schedule—
 
@@ -206,7 +210,7 @@ In this Schedule—
 
 Regulation 10
 
-**1.** The information that must be provided in the reports required by regulation 10 is—
+**1.**[^c-fbc2ac18b7ad209f82dbf0d53e61c5b0] The information that must be provided in the reports required by regulation 10 is—
 
 - (a) in relation to approval of provisions to charge fees to consumers under section 294(2)(b) of the Act—
   - (i) the number of requests received from accredited ADR providers;
@@ -264,12 +268,42 @@ An impact assessment has not been produced for these Regulations as no, or no si
 
 [^f00001]: Footnote: [2024 c. 13](https://www.legislation.gov.uk/ukpga/2024/13).
 
+[^c-185b4a77c3a1d25f128ed710b6dd4c79]: Commencement: Reg. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-4791655a20dfebceee4f6edebe119425]: Commencement: Reg. 2 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-3da7737878e2ad026c9c7ebaac9f3342]: Commencement: Reg. 3 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-c7b02c59bcd31e45f94a5d3f898d5a7a]: Commencement: Reg. 4 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
 [^f00002]: Footnote: See section 291(10) of the Act for the definition of “accredited ADR provider”.
+
+[^c-57c8810892d3577f8ae068b239f527fe]: Commencement: Reg. 5 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
 
 [^f00003]: Footnote: See section 291(2) to (5) of the Act for the definition of “ADR”.
 
 [^f00004]: Footnote: See section 291(7) of the Act for the definition of “special ADR arrangements”.
 
+[^c-4f6182ad5c780f32b325bb344e047315]: Commencement: Reg. 6 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-19d2859fa6bcb54c45c76325d46a5fc0]: Commencement: Reg. 7 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
 [^f00005]: Footnote: See section 291(6) of the Act for the definition of “ADR provider”.
 
+[^c-8f4cc829fa86c1afcaeb15e1cd891670]: Commencement: Reg. 8 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-6f580b2b8dda00f380f29b6cac0e958b]: Commencement: Reg. 9 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
 [^f00006]: Footnote: See section 295(1) of the Act for the definition of “exempt ADR provider”.
+
+[^c-cf86c49afb2455a0d8ffae5f9ea4d0f1]: Commencement: Reg. 10 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-8845de07a6c6e22f6fd66fd92cdf21cb]: Commencement: Sch. 1 para. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-949b4b75547356c4b75eea9c97726397]: Commencement: Sch. 2 para. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-7a1a2b1187670638e13fd6ba69b38827]: Commencement: Sch. 3 para. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-896c0a48d9960385b0668c8fdfb47983]: Commencement: Sch. 3 para. 2 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)
+
+[^c-fbc2ac18b7ad209f82dbf0d53e61c5b0]: Commencement: Sch. 4 para. 1 in force at 6.4.2026, see [reg. 1(2)](https://www.legislation.gov.uk/uksi/2026/259/regulation/1/2)

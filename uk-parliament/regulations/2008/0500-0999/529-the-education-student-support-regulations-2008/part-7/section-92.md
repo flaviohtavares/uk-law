@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 92
 act: The Education (Student Support) Regulations 2008
 section: '92'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/92
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,22 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 92
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 92. Transfers[^c-ee3e1bd508ae4f68ddb88bb1760c54f4]
+## 92. Transfers[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-Despite regulation 7, where a qualifying student transfers from one qualifying course to another qualifying course—
-
-- (a) the Secretary of State must transfer the student’s status as a qualifying student to the other course on the request of the student unless the period of eligibility has terminated;
-- (b) subject to paragraph (c), if the student transfers before the end of the academic year after applying for a college fee loan, the amount applied for is paid to the relevant college or permanent private hall in respect of the qualifying course to which the student transfers provided that the conditions in regulation 109 are met and he cannot qualify for another college fee loan in respect of that academic year;
-- (c) if the student transfers after the college fee loan is paid and before the end of the academic year, he cannot apply for another college fee loan in connection with the academic year of the qualifying course to which he transfers.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-ee3e1bd508ae4f68ddb88bb1760c54f4]: Commencement: Reg. 92 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

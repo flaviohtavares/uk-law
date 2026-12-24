@@ -3,7 +3,7 @@ title: Local Government Finance Act 1992, section 22B
 act: Local Government Finance Act 1992
 section: 22B
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1992/14/section/22B
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Government Finance Act 1992, section 22B
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales.
 
@@ -33,7 +33,7 @@ summary: ''
 
 (3A)[^c-d994f03b1d80a44339e6356d10819a2c] After that, a new list must be compiled, in relation to billing authorities in Wales, on 1 April in each revaluation year.
 
-(3B) Revaluation years are 2028 and every fifth year afterwards.
+(3B) Revaluation years are 2032[^c-0d0fc611ab4fca732663954a74e5736b] and every fifth year afterwards.
 
 (3C) The Welsh Ministers may by order amend subsection (3B) so as to—
 
@@ -89,6 +89,8 @@ summary: ''
 [^c-02e407835cccdf912913b4a450da3489]: Textual amendment: Words in [s. 22B(3)](https://www.legislation.gov.uk/ukpga/1992/14/section/22B/3) inserted (16.11.2024) by [Local Government Finance (Wales) Act 2024 (asc 6)](https://www.legislation.gov.uk/asc/2024/6), [ss. 20(1)(a)](https://www.legislation.gov.uk/asc/2024/6/section/20/1/a), [23(2)(i)](https://www.legislation.gov.uk/asc/2024/6/section/23/2/i)
 
 [^c-d994f03b1d80a44339e6356d10819a2c]: Textual amendment: [S. 22B(3A)-(3C)](https://www.legislation.gov.uk/ukpga/1992/14/section/22B/3A) inserted (16.11.2024) by [Local Government Finance (Wales) Act 2024 (asc 6)](https://www.legislation.gov.uk/asc/2024/6), [ss. 20(1)(b)](https://www.legislation.gov.uk/asc/2024/6/section/20/1/b), [23(2)(i)](https://www.legislation.gov.uk/asc/2024/6/section/23/2/i)
+
+[^c-0d0fc611ab4fca732663954a74e5736b]: Textual amendment: Word in [s. 22B(3B)](https://www.legislation.gov.uk/ukpga/1992/14/section/22B/3B) substituted (22.12.2026) by [The Council Tax (Revaluation Year) (Amendment) (Wales) Order 2026 (W.S.I. 2026/150)](https://www.legislation.gov.uk/wsi/2026/150), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/150/article/1/2), [2](https://www.legislation.gov.uk/wsi/2026/150/article/2)
 
 [^c-131efbfe60dc8d264015ac91485555e9]: Textual amendment: Words in [s. 22B(7)](https://www.legislation.gov.uk/ukpga/1992/14/section/22B/7) substituted (16.11.2024) by [Local Government Finance (Wales) Act 2024 (asc 6)](https://www.legislation.gov.uk/asc/2024/6), [ss. 20(1)(c)](https://www.legislation.gov.uk/asc/2024/6/section/20/1/c), [23(2)(i)](https://www.legislation.gov.uk/asc/2024/6/section/23/2/i)
 

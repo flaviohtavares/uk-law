@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 66
 act: The Education (Student Support) Regulations 2008
 section: '66'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/66
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,48 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 66
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 66. 2008 cohort students with full entitlement[^c-30ca8d30f8d2fa30b03e0e1e0c330683]
+## 66. 2008 cohort students with full entitlement except type 1 and type 2 teacher training students[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) This regulation applies to a 2008 cohort student with full entitlement.
-
-(2) Subject to Chapter 4 of this Part, the maximum amount of loan for living costs for which a student to whom this regulation applies qualifies in respect of an academic year other than the final year of a course that is not an intensive course is equal to [formula: see source](https://www.legislation.gov.uk/uksi/2008/529)where—
-
-- *X* is—
-  - (i) for a student in category A, £3,580;
-  - (ii) for a student in category B, £6,475;
-  - (iii) for a student in category C, £5,510;
-  - (iv) for a student in category D, £4,625;
-- *Y* is the maintenance grant amount;
-- Subject to paragraph (4), Z is £1 for every complete £9.50 by which the household income exceeds £61,061.
-
-(3) Subject to Chapter 4 of this Part, the maximum amount of loan for living costs for which a student to whom this regulation applies qualifies in respect of an academic year that is the final year of a course that is not an intensive course is equal to [formula: see source](https://www.legislation.gov.uk/uksi/2008/529)where—
-
-- *X* is—
-  - (i) for a student in category A, £3,235;
-  - (ii) for a student in category B, £5,895;
-  - (iii) for a student in category C, £4,790;
-  - (iv) for a student in category D, £4,280;
-- *Y* is the maintenance grant amount;
-- Subject to paragraph (4), Z is £1 for every complete £9.50 by which the household income exceeds £61,061.
-
-(4) Where the same household income is used to assess the amount of a statutory award for which two or more persons qualify, Z in paragraphs (2) and (3) must be divided by the number of such persons before being deducted from X.
-
-(5) Where the maximum amount of loan for living costs calculated in accordance with this regulation is less than the minimum level for the academic year specified in regulation 101, the minimum level for the academic year is payable.
-
-(6) In this regulation, “the maintenance grant amount” is—
-
-- (a) where the student qualifies under Chapter 6 of Part 5 for an amount of maintenance grant not exceeding £1,260, the amount of maintenance grant payable;
-- (b) where the student qualifies under Chapter 6 of Part 5 for an amount of maintenance grant exceeding £1,260, £1,260; and
-- (c) where no maintenance grant is payable, nil.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-30ca8d30f8d2fa30b03e0e1e0c330683]: Commencement: Reg. 66 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

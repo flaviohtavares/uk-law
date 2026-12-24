@@ -3,7 +3,7 @@ title: Local Government Finance Act 1992, section 41
 act: Local Government Finance Act 1992
 section: '41'
 status: revised-with-pending-changes
-text_date: '2026-11-13'
+text_date: '2026-12-22'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1992/14/section/41
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Finance Act 1992, section 41
 
-> **Warning: changes not yet applied to this text (35).** Text as at 2026-11-13. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
+> **Warning: changes not yet applied to this text (35).** Text as at 2026-12-22. See https://www.legislation.gov.uk/changes/affected/ukpga/1992/14
 >
 > Extent: England, Wales.
 
-## 41. Issue of precepts by local precepting authorities.[^c12077081][^c12077091][^c12077101][^c12077111][^c-14805d4fc0a13d61dfd8fab9d712cfd7][^c-1fca347fb2e88a52f0b5147485a9ff23][^c-fb6728ba818363f3bc24a7cbcf5ef263][^c-cf9cac488b85e6eaabed10e51a9234d3][^c-9b43e64b94bc96b1fe3f527f780b4051][^c-e485191068eadbe2fa98b109eb7f8159][^c-3def20e45ddd17385fc7165724255671][^c-7e4f196ea14a0213428680e6b8c9600f]
+## 41. Issue of precepts by local precepting authorities.[^c12077081][^c12077091][^c12077101][^c12077111][^c-14805d4fc0a13d61dfd8fab9d712cfd7][^c-1fca347fb2e88a52f0b5147485a9ff23][^c-fb6728ba818363f3bc24a7cbcf5ef263][^c-cf9cac488b85e6eaabed10e51a9234d3][^c-9b43e64b94bc96b1fe3f527f780b4051][^c-e485191068eadbe2fa98b109eb7f8159][^c-3def20e45ddd17385fc7165724255671][^c-7e4f196ea14a0213428680e6b8c9600f][^c-6cca0b909909ab9d3743230ce6651417]
 
 *Extent: E+W*
 
@@ -72,6 +72,8 @@ summary: ''
 [^c-3def20e45ddd17385fc7165724255671]: Modification: [S. 41](https://www.legislation.gov.uk/ukpga/1992/14/section/41) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County of Swansea (Communities) Order 2026 (W.S.I. 2026/95)](https://www.legislation.gov.uk/wsi/2026/95), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/95/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/95/article/1/3), [104(3)](https://www.legislation.gov.uk/wsi/2026/95/article/104/3)
 
 [^c-7e4f196ea14a0213428680e6b8c9600f]: Modification: [S. 41](https://www.legislation.gov.uk/ukpga/1992/14/section/41) applied (with modifications) (6.5.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The County of Ceredigion (Communities) Order 2026 (W.S.I. 2026/94)](https://www.legislation.gov.uk/wsi/2026/94), [arts. 1(2)](https://www.legislation.gov.uk/wsi/2026/94/article/1/2)[(3)](https://www.legislation.gov.uk/wsi/2026/94/article/1/3), [285(3)](https://www.legislation.gov.uk/wsi/2026/94/article/285/3)
+
+[^c-6cca0b909909ab9d3743230ce6651417]: Modification: [S. 41](https://www.legislation.gov.uk/ukpga/1992/14/section/41) applied (with modifications) (22.12.2026 for specified purposes and otherwise at 23:59 hours on the day before the ordinary day of election of councillors in 2027) by [The Newport (Communities) and the Torfaen (Communities) (Consequential and Miscellaneous Provisions) Regulations 2026 (W.S.I. 2026/140)](https://www.legislation.gov.uk/wsi/2026/140), [regs. 1](https://www.legislation.gov.uk/wsi/2026/140/regulation/1), [3(3)](https://www.legislation.gov.uk/wsi/2026/140/regulation/3/3)
 
 [^c-5c1346c34ae2a487c814261d60d65f7e]: Modification: S. 41(1) excluded (1.4.2009) by [The Charter Trustees Regulations 2009 (S.I. 2009/467)](https://www.legislation.gov.uk/uksi/2009/467), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/467/regulation/1/1), [12(1)](https://www.legislation.gov.uk/uksi/2009/467/regulation/12/1) (with [reg. 1(2)](https://www.legislation.gov.uk/uksi/2009/467/regulation/1/2))
 

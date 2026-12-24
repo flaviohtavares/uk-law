@@ -1,6 +1,6 @@
 # Coverage
 
-What this repository holds, built on 2026-12-22 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
+What this repository holds, built on 2026-12-23 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
 
 ## Laws with text
 
@@ -19,16 +19,16 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 
 | type | folder | revised | revised-with-pending-changes | as-enacted | repealed | catalogue only |
 |---|---|---|---|---|---|---|
-| `ukpga` | uk-parliament/acts/public | 2546 | 908 | 89 | 854 | 13169 |
+| `ukpga` | uk-parliament/acts/public | 2546 | 909 | 88 | 854 | 13169 |
 | `ukla` | uk-parliament/acts/local | 17 | 1 | 180 | 1 | 19972 |
 | `ukppa` | uk-parliament/acts/private | 0 | 0 | 0 | 0 | 869 |
 | `ukcm` | uk-parliament/church-measures | 101 | 28 | 0 | 28 | 87 |
 | `ukci` | uk-parliament/church-instruments | 0 | 0 | 60 | 0 | 0 |
-| `uksi` | uk-parliament/regulations | 5403 | 911 | 50167 | 4339 | 48826 |
+| `uksi` | uk-parliament/regulations | 5405 | 912 | 50163 | 4341 | 48826 |
 | `uksro` | uk-parliament/regulations | 0 | 0 | 0 | 0 | 307 |
 | `ukmo` | uk-parliament/regulations | 0 | 0 | 1 | 0 | 124 |
 | `asp` | scotland/acts | 275 | 109 | 0 | 18 | 0 |
-| `ssi` | scotland/regulations | 1008 | 172 | 6432 | 1164 | 2754 |
+| `ssi` | scotland/regulations | 1008 | 173 | 6431 | 1164 | 2754 |
 | `anaw` | wales/acts | 26 | 16 | 0 | 2 | 0 |
 | `asc` | wales/acts | 19 | 14 | 0 | 1 | 0 |
 | `mwa` | wales/measures | 13 | 6 | 0 | 3 | 0 |
@@ -49,11 +49,11 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `eudr` | eu-origin/directives | 1185 | 137 | 0 | 713 | 2133 |
 | `eut` | eu-origin/treaties | 5 | 0 | 0 | 0 | 0 |
 | `ukmd` | (catalogue only) | 0 | 0 | 0 | 0 | 1 |
-| **total** |  | **42070** | **5091** | **65585** | **17902** | **228893** |
+| **total** |  | **42072** | **5094** | **65579** | **17904** | **228893** |
 
 ## Known conversion gaps
 
-Every law is checked word by word against its source. 137 laws lose 995 words between them, mostly symbols with subscripts, numbering such as `18ter` and technical tables. The list, with the missing words, is in `catalogue/conversion-gaps.jsonl`. No law failed to convert.
+Every law is checked word by word against its source. 136 laws lose 993 words between them, mostly symbols with subscripts, numbering such as `18ter` and technical tables. The list, with the missing words, is in `catalogue/conversion-gaps.jsonl`. No law failed to convert.
 
 ## Not included
 

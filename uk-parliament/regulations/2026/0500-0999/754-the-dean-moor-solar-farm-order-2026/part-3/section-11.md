@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 11
 act: The Dean Moor Solar Farm Order 2026
 section: '11'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/11
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 11
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 11. Application of the 1991 Act
+## 11. Application of the 1991 Act[^c-61a5cb42047c14b9cb087d53906a3282]
+
+*Extent: E+W*
 
 (1) Works executed under this Order in relation to a highway, which consists of or includes a carriageway are to be treated for the purposes of Part 3 (street works in England and Wales) of the 1991 Act as major highway works if—
 
@@ -67,6 +71,8 @@ and all such other provisions as apply for the purposes of the provisions mentio
 (10) Without restricting the undertaker’s recourse to any appeal mechanism which may be available under a permit scheme the undertaker may appeal any decision to refuse to grant a permit or to grant a permit subject to conditions in accordance with the permit schemes in accordance with the mechanism set out in Part 2 of Schedule 2 (requirements) of this Order.
 
 ## Annotations
+
+[^c-61a5cb42047c14b9cb087d53906a3282]: Commencement: Art. 11 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00033]: Footnote: Sections 55, 57, 60, 68 and 69 were amended by the Traffic Management Act 2004.
 

@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 61
 act: The Education (Student Support) Regulations 2008
 section: '61'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/61
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,25 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 61
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 61. Qualifying conditions for the higher education grant[^c-79ef652dcbee2f8c89e92184bc3ea3de]
+## 61. Qualifying conditions for the higher education grant[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) An old system student qualifies in accordance with this regulation for a higher education grant in connection with his attendance on a designated course to defray the cost of books, equipment, travel or childcare incurred for the purpose of attending that course.
-
-(2) An old system student does not qualify for a higher education grant unless he began the specified designated course on or after 1st September 2004.
-
-(3) If an old system student does not qualify for a grant for fees in respect of an academic year of the designated course, he cannot qualify for a higher education grant for that year unless the reason that he does not qualify for a grant for fees is that—
-
-- (a) the year is an Erasmus year; or
-- (b) the designated course is an old flexible postgraduate course for the initial training of teachers.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-79ef652dcbee2f8c89e92184bc3ea3de]: Commencement: Reg. 61 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

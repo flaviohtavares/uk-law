@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 73
 act: The Education (Student Support) Regulations 2008
 section: '73'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/73
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,26 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 73
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 73. Students falling into more than one category[^c-4737aa98ea7147537edc8cc910c00662]
+## 73. Students falling into more than one category[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-Where an eligible student falls into more than one of the categories set out in regulation 80 in the course of the academic year—
-
-- (a) the maximum amount of loan for living costs for the academic year is the aggregate of the maximum amount of loan for living costs for each quarter in respect of which the loan for living costs is payable;
-- (b) the maximum amount of loan for living costs for each such quarter is one third of the maximum amount of loan for living costs which would apply for the academic year if the student fell into the category which applies to the relevant quarter for the duration of the academic year;
-- (c) the maximum amount of long courses loan for the academic year is the aggregate of the maximum amount of long courses loan for each quarter in respect of which the long courses loan is payable;
-- (d) the maximum amount of long courses loan for each such quarter is one third of the maximum amount of long courses loan which would apply for the academic year if the student fell into the category which applies to the relevant quarter for the duration of the academic year; and
-- (e) the category which applies to a quarter is—
-  - (i) the category into which the student falls for the longer or longest period in that quarter; or
-  - (ii) if the student falls into more than one category for an equal period in that quarter, the category with the higher or highest rate of loan for living costs for the academic year.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-4737aa98ea7147537edc8cc910c00662]: Commencement: Reg. 73 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

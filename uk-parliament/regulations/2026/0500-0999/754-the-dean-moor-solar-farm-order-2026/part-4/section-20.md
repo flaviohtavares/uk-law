@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 20
 act: The Dean Moor Solar Farm Order 2026
 section: '20'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/20
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 20
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 20. Authority to survey and investigate the land
+## 20. Authority to survey and investigate the land[^c-fc0a5907a08d024c2ecbde5c21bfa9c8]
+
+*Extent: E+W*
 
 (1) The undertaker may for the purposes of this Order enter on any land shown within the Order limits or which may be affected by the authorised development and—
 
@@ -51,3 +55,7 @@ that authority will be deemed to have granted consent.
 (8) If an application for consent under paragraphs (4)(a) or (4)(b) does not include the statement required under paragraph (7), then the provisions of paragraph (6) will not apply to that application.
 
 (9) Section 13 (refusal to give possession to acquiring authority) of the 1965 Act applies to the entry onto, or possession of land under this article to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125 (application of compulsory acquisition provisions) of the 2008 Act.
+
+## Annotations
+
+[^c-fc0a5907a08d024c2ecbde5c21bfa9c8]: Commencement: Art. 20 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

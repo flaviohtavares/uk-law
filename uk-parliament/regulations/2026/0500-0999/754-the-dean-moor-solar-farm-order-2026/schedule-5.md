@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, SCHEDULE 5
 act: The Dean Moor Solar Farm Order 2026
 section: schedule-5
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/schedule/5
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, SCHEDULE 5
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## SCHEDULE 5 — ALTERATION OF STREETS
+## SCHEDULE 5 — ALTERATION OF STREETS[^c-558181bccb5bc2b44d469bd3c169c224]
+
+*Extent: E+W*
 
 Article 12
 
@@ -28,3 +32,7 @@ Article 12
 | C2054 102 Branthwaite Edge Road | Works to enhance the existing means of access to the authorised development within the area shown as AS/11 to AS/12 shaded purple on sheet 2 of the streets and access plans |
 | C2054 102 Branthwaite Edge Road | Works to enhance the existing means of access to the authorised development within the area shown as AS/13 to AS/14 shaded purple on sheets 2 and 3 of the streets and access plans |
 | C2054 102 Branthwaite Edge Road | Works to enhance the existing means of access to the authorised development within the area shown as AS/15 to AS/16 shaded purple on sheet 3 of the streets and access plans |
+
+## Annotations
+
+[^c-558181bccb5bc2b44d469bd3c169c224]: Commencement: Sch. 5 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

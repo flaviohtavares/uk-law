@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, SCHEDULE 2
 act: The Dean Moor Solar Farm Order 2026
 section: schedule-2
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/schedule/2
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,15 +12,19 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, SCHEDULE 2
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
 ## SCHEDULE 2 — REQUIREMENTS
+
+*Extent: E+W*
 
 Article 3
 
 ### PART 1 — REQUIREMENTS
 
-#### 1. Interpretation
+#### 1. Interpretation[^c-25511e7ecdf82a9cbff943d7e04e8509]
 
 In this Schedule—
 
@@ -41,11 +45,11 @@ In this Schedule—
 - “**outline OMP**” means the document certified by the Secretary of State under article 39 as the outline operational management plan for the purposes of this Order; and
 - “**outline soil management plan**” means the document certified by the Secretary of State under article 39 as the outline soil management plan for the purposes of this Order.
 
-#### 2. Time limits
+#### 2. Time limits[^c-6dcdf284edd93e5f6c5c15ab1800af5a]
 
 (1) The authorised development must commence no later than the expiration of five years beginning with the date that this Order comes into force.
 
-#### 3. Detailed design approval
+#### 3. Detailed design approval[^c-8b8bc1321905af6f5ce46df20dbeb9a2]
 
 (1) No part of the authorised development may commence until details of—
 
@@ -65,7 +69,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (4) Sub-paragraph (1) does not apply to the matters listed under sub-paragraph (1)(f) if consent has already been given to the details of those works in accordance with articles 12 (power to alter layout, etc. of streets), 13 (construction and maintenance of altered streets) or 15 (access to works).
 
-#### 4. Construction environmental management plan
+#### 4. Construction environmental management plan[^c-3e02182c5850b280d296e0f4bf00ccb5]
 
 (1) No part of the authorised development may commence until a CEMP for that part has been submitted to and approved by the local planning authority following consultation by the undertaker with the Mining Remediation Authority, Environment Agency, and Natural England.
 
@@ -77,7 +81,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (5) The plan submitted and approved pursuant to sub-paragraph (1) must include a site waste management plan that must be in accordance with the framework site waste management plan and must be implemented as approved.
 
-#### 5. Construction traffic management plan
+#### 5. Construction traffic management plan[^c-91c9c8eed1c965d13be1d074448d9ee5]
 
 (1) No part of the authorised development may commence until a CTMP for that part has been submitted to and approved by the local planning authority following consultation by the undertaker with the local highway authority and National Highways on matters relevant to their functions.
 
@@ -85,7 +89,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (3) The construction of any part of the authorised development must be carried out in accordance with the CTMP approved for that part.
 
-#### 6. Landscaping design
+#### 6. Landscaping design[^c-5e1f586b6f8c130e36cf743c97046794]
 
 (1) No part of the authorised development containing landscaping mitigation may commence until a LEP which relates to that part has been submitted to and approved in writing by the local planning authority.
 
@@ -98,7 +102,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (4) The authorised development must be constructed in accordance with the LEP approved under sub-paragraph (1) and thereafter maintained in accordance with the relevant LEMP for that part approved under paragraph 7.
 
-#### 7. Landscape and ecological management plan
+#### 7. Landscape and ecological management plan[^c-9e2373d35e4db83403a2c7a91afa5613]
 
 (1) No part of the authorised development may commence until a LEMP for that part has been submitted to and approved by the local planning authority following consultation by the undertaker with Natural England.
 
@@ -108,7 +112,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (4) Any LEMP approved under sub-paragraph (1) must be implemented as approved and maintained throughout the operation of the relevant part of the authorised development to which the LEMP relates.
 
-#### 8. Fencing and other means of enclosure
+#### 8. Fencing and other means of enclosure[^c-69dff92893e1f87777479eff732b0f0b]
 
 (1) No part of the authorised development may commence until written details of any proposed temporary fences, walls or other means of enclosure for that part have been submitted to and approved by the local planning authority.
 
@@ -122,7 +126,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (6) Prior to the date of final commissioning of the authorised development, any permanent fencing, walls or other means of enclosure approved under sub-paragraph (2) must be completed and properly maintained for the operational lifetime of that part of the authorised development.
 
-#### 9. Surface water drainage strategy
+#### 9. Surface water drainage strategy[^c-ca4a2885afea8bb018c18c5028163017]
 
 (1) No part of the authorised development may commence until written details of the surface water drainage strategy (including means of pollution control) for that part have been submitted to and approved by the local planning authority following consultation by the undertaker with the lead relevant flood authority and the Environment Agency.
 
@@ -130,7 +134,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (3) Any approved strategy must be implemented as approved.
 
-#### 10. Archaeology
+#### 10. Archaeology[^c-108a6ce3a51ae8d7895c1a95c84fe6e1]
 
 (1) No part of the authorised development may commence until a written scheme of investigation for the investigation of areas of archaeological interest within that part has been submitted to and approved by the local planning authority.
 
@@ -140,7 +144,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (4) For the purposes of sub-paragraph (1) “**commence**” includes any intrusive archaeological surveys (including trenching).
 
-#### 11. Soil management plan
+#### 11. Soil management plan[^c-957551dfcc0a0d2ad0dd3867d8363122]
 
 (1) No part of the authorised development may commence until a soil management plan for that part has been submitted to and approved by the local planning authority following consultation by the undertaker with Natural England and Mining Remediation Authority.
 
@@ -148,7 +152,7 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (3) The construction of any part of the authorised development must be carried out in accordance with the approved soil management plan for that part.
 
-#### 12. Operational management plan
+#### 12. Operational management plan[^c-4ba699ea0d0864235538da53389e9fa4]
 
 (1) Prior to the date of final commissioning for any part of the authorised development, an OMP for that part must be submitted to and approved by the local planning authority.
 
@@ -156,13 +160,13 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (3) The operation of the authorised development must be carried out in accordance with the approved OMP for that part.
 
-#### 13. Operational noise
+#### 13. Operational noise[^c-5596cc760836b881b13d0df0d4b39c18]
 
 (1) No part of Work No. 1 may be operational until a noise assessment demonstrating that Work No. 1 will not have a significant operational noise effect for that part has been submitted to and approved by the local planning authority.
 
 (2) The design as modelled in the noise assessment must be implemented as approved and maintained throughout the operation of the relevant part of the authorised development to which the plan relates.
 
-#### 14. Decommissioning and restoration
+#### 14. Decommissioning and restoration[^c-2a2f2cffb7c99a8b3f561611749f5a1f]
 
 (1) Unless otherwise agreed with the local planning authority no later than 6 months prior to the intended date of decommissioning of any part of the authorised development, the undertaker must submit to the local planning authority for approval a DMP for that part.
 
@@ -174,11 +178,11 @@ relating to that part have been submitted to and approved in writing by the loca
 
 (5) This requirement is without prejudice to any other consents or permissions that may be required to decommission any part of the authorised development.
 
-#### 15. Requirement for written approval
+#### 15. Requirement for written approval[^c-408f801073fc73b0c6da0ecb56ea45fe]
 
 Where under any of the requirements the approval, agreement or confirmation of the Secretary of State, local planning authority or another person is required, that approval, agreement or confirmation must be given in writing.
 
-#### 16. Amendments to approved details
+#### 16. Amendments to approved details[^c-21577d385dda9303475f07ad520c100d]
 
 (1) The undertaker must submit any amendments to the approved documents to the local planning authority for approval and, following approval, the relevant approved document is to be taken to include the amendments as approved under this paragraph.
 
@@ -186,13 +190,13 @@ Where under any of the requirements the approval, agreement or confirmation of t
 
 (3) In this paragraph, “**approved document**” means any document certified under article 39 (certification of documents, etc) and any plans, details or schemes which have been approved pursuant to any requirement.
 
-#### 17. Consultation
+#### 17. Consultation[^c-d7247e080ba4a9534bd3e340e959b873]
 
 In relation to any provision of this Schedule requiring details to be submitted to the local planning authority for approval following consultation by the undertaker with another party, the undertaker must provide such other party with not less than 21 business days for any response to the consultation and thereafter the details submitted to the Secretary of State for approval must be accompanied by a summary report setting out the consultation undertaken by the undertaker to inform the details submitted including copies of any representations made by a consultee about the proposed application and the undertaker’s response to those representations.
 
 ### PART 2 — PROCEDURE FOR DISCHARGE OF REQUIREMENTS
 
-#### 18. Applications made under Part 1
+#### 18. Applications made under Part 1[^c-3cdd0014846c2013440f220d3f13ff77]
 
 (1) Where an application has been made to the local planning authority for any consent, agreement or approval required by a requirement (including consent, agreement or approval in respect of part of a requirement included in this Order), the local planning authority must give notice to the undertaker of its decision on the application within a period of 56 days beginning with the later of—
 
@@ -213,7 +217,7 @@ and where consent, agreement or approval is refused or granted subject to condit
 
 (5) If an application for consent under sub-paragraph (1) does not include the statement required under paragraph (4), then the provisions of sub-paragraph (3) will not apply to that application.
 
-#### 19. Further information regarding requirements
+#### 19. Further information regarding requirements[^c-76f04912aa14924052643186001a5c0d]
 
 (1) In relation to any application made under this Schedule 2, the local planning authority may request such further information from the undertaker as it considers necessary to enable it to consider the application.
 
@@ -223,7 +227,7 @@ and where consent, agreement or approval is refused or granted subject to condit
 
 (4) If the requirement concerned contained in Part I of this Schedule specifies that a consultation with a consultee is required, the local planning authority must issue the application to the consultee within 14 days of receipt of the application, and notify the undertaker in writing specifying any further information requested by the consultee within 14 days of receipt of such a request.
 
-#### 20. Appeals
+#### 20. Appeals[^c-0b697f3598e1c94b3ffb24a10eb7a2ad]
 
 (1) The undertaker may appeal to the Secretary of State in the event that the local planning authority—
 
@@ -270,7 +274,7 @@ and may deal with the application as if it had been made to the appointed person
 
 (14) In considering whether to make any such direction and the terms on which it is to be made, the appointed person must have regard to relevant guidance on planning appeals and award costs published in Planning Practice Guidance: Appeals (March 2024) or any circular or guidance which may from time to time replace it.
 
-#### 21. Fees
+#### 21. Fees[^c-3f492c6ce63c9e26b0b71508d493e04d]
 
 (1) Where an application is made to the local planning authority for written consent, agreement or approval in respect of a requirement, the fee prescribed under regulation 16(1)(b) of the Town and Country Planning (Fees for Applications, Deemed Applications, Requests and Site Visits) (England) Regulations 2012[^f00048] (as may be amended or replaced from time to time) is to apply and must be paid to the local planning authority for each application.
 
@@ -282,5 +286,47 @@ and may deal with the application as if it had been made to the appointed person
   - (ii) a longer period of time for determining the application has been agreed under paragraph 18 of this Schedule.
 
 ## Annotations
+
+[^c-25511e7ecdf82a9cbff943d7e04e8509]: Commencement: Sch. 2 para. 1 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-6dcdf284edd93e5f6c5c15ab1800af5a]: Commencement: Sch. 2 para. 2 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-8b8bc1321905af6f5ce46df20dbeb9a2]: Commencement: Sch. 2 para. 3 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-3e02182c5850b280d296e0f4bf00ccb5]: Commencement: Sch. 2 para. 4 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-91c9c8eed1c965d13be1d074448d9ee5]: Commencement: Sch. 2 para. 5 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-5e1f586b6f8c130e36cf743c97046794]: Commencement: Sch. 2 para. 6 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-9e2373d35e4db83403a2c7a91afa5613]: Commencement: Sch. 2 para. 7 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-69dff92893e1f87777479eff732b0f0b]: Commencement: Sch. 2 para. 8 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-ca4a2885afea8bb018c18c5028163017]: Commencement: Sch. 2 para. 9 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-108a6ce3a51ae8d7895c1a95c84fe6e1]: Commencement: Sch. 2 para. 10 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-957551dfcc0a0d2ad0dd3867d8363122]: Commencement: Sch. 2 para. 11 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-4ba699ea0d0864235538da53389e9fa4]: Commencement: Sch. 2 para. 12 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-5596cc760836b881b13d0df0d4b39c18]: Commencement: Sch. 2 para. 13 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-2a2f2cffb7c99a8b3f561611749f5a1f]: Commencement: Sch. 2 para. 14 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-408f801073fc73b0c6da0ecb56ea45fe]: Commencement: Sch. 2 para. 15 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-21577d385dda9303475f07ad520c100d]: Commencement: Sch. 2 para. 16 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-d7247e080ba4a9534bd3e340e959b873]: Commencement: Sch. 2 para. 17 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-3cdd0014846c2013440f220d3f13ff77]: Commencement: Sch. 2 para. 18 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-76f04912aa14924052643186001a5c0d]: Commencement: Sch. 2 para. 19 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-0b697f3598e1c94b3ffb24a10eb7a2ad]: Commencement: Sch. 2 para. 20 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
+
+[^c-3f492c6ce63c9e26b0b71508d493e04d]: Commencement: Sch. 2 para. 21 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00048]: Footnote: [S.I. 2012/2920](https://www.legislation.gov.uk/uksi/2012/2920).

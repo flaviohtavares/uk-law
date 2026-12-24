@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 81
 act: The Education (Student Support) Regulations 2008
 section: '81'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/81
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,26 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 81
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 81. Interpretation of Part 6[^c-2752d18235a0cc6ee529d90b8daabc1c]
+## 81. Interpretation of Part 6[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-In this Part—
-
-- (a) a “current system student with full entitlement” is a current system student other than a student with reduced entitlement;
-- (b) an “old system student with full entitlement” is an old system student other than a student with reduced entitlement;
-- (c) the “**relevant date**” means the first day of the first academic year of the specified designated course;
-- (d) a “student with reduced entitlement” is an eligible student who—
-  - (i) does not qualify for a grant for living and other costs in respect of the academic year because of regulation 37(3)(a) or (b) or 37(5); or
-  - (ii) opts when applying for a loan for living costs not to provide the information needed to calculate the household income;
-- (e) where the duration of a graduate-entry or postgraduate-level course for the initial training of teachers is only one academic year, that year is not to be treated as the final year.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-2752d18235a0cc6ee529d90b8daabc1c]: Commencement: Reg. 81 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

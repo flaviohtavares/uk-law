@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 70
 act: The Education (Student Support) Regulations 2008
 section: '70'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/70
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,66 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 70
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 70. Students with reduced entitlement[^c-948293a72c2c262be2425a30ee7da812]
+## 70. Students with reduced entitlement[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Subject to Chapter 4 of this Part, the maximum amount of loan for living costs for which a student with reduced entitlement qualifies in respect of an academic year of a course other than the final year of a course that is not an intensive course is—
-
-- (a) where the student does not qualify for a grant for living and other costs in relation to the academic year because of regulation 37(3)(a)—
-  - (i) for a student in category A, £1,700;
-  - (ii) for a student in category B, £3,180;
-  - (iii) for a student in category C or D, £2,265.
-- (b) where the student does not qualify for a grant for living and other costs in relation to the academic year because of regulation 37(3)(b) or (5)—
-  - (i) for a student in category A, £1,700;
-  - (ii) for a student in category B, £3,180;
-  - (iii) for a student in category C, £2,710;
-  - (iv) for a student in category D, £2,265.
-- (c) where the student applies for a loan for living costs and opts not to provide the information needed to calculate the household income an amount equal to [formula: see source](https://www.legislation.gov.uk/uksi/2008/529)where—
-
-  *X* is—
-
-  - (i) for a student in category A, £2,685;
-  - (ii) for a student in category B, £4,855;
-  - (iii) for a student in category C, £4,135;
-  - (iv) for a student in category D, £3,470;
-
-  *Y* is the amount specified in paragraph (3).
-
-(2) Subject to Chapter 4 of this Part, the maximum amount of loan for living costs for which a student with reduced entitlement qualifies in respect of an academic year that is the final year of a course that is not an intensive course is—
-
-- (a) where the student does not qualify for a grant for living and other costs in relation to the academic year because of regulation 37(3)(a)—
-  - (i) for a student in category A, £1,290;
-  - (ii) for a student in category B, £2,435;
-  - (iii) for a student in category C or D, £1,765;
-- (b) where the student does not qualify for a grant for living and other costs in relation to the academic year because of regulation 37(3)(b) or (5)—
-  - (i) for a student in category A, £1,290;
-  - (ii) for a student in category B, £2,435;
-  - (iii) for a student in category C, £1,980;
-  - (iv) for a student in category D, £1,765;
-- (c) where the student applies for a loan for living costs and opts not to provide the information needed to calculate the household income an amount equal to [formula: see source](https://www.legislation.gov.uk/uksi/2008/529)where—
-
-  *X* is—
-
-  - (i) for a student in category A, £2,425;
-  - (ii) for a student in category B, £4,420;
-  - (iii) for a student in category C, £3,595;
-  - (iv) for a student in category D, £3,210;
-
-  *Y* is the amount specified in paragraph (3).
-
-(3) The specified amount is—
-
-- (a) £630 where the student is a type 1 teacher training student who opts not to provide the information needed to calculate the household income when applying for a maintenance grant and who qualifies for a maintenance grant of £630;
-- (b) £1,260 where the student is a type 2 teacher training student who opts not to provide the information needed to calculate the household income when applying for a maintenance grant and who qualifies for a maintenance grant of £1,260;
-- (c) nil where the student is not a type 1 or type 2 teacher training student.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-948293a72c2c262be2425a30ee7da812]: Commencement: Reg. 70 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

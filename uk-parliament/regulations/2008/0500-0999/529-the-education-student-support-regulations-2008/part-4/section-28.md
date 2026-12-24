@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 28
 act: The Education (Student Support) Regulations 2008
 section: '28'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/28
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,40 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 28
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 28. Amount of the grant for fees for a course at a publicly funded institution[^c-84c9e75d08e555fe956ee1419a5bcfcd]
+## 28. Amount of the grant for fees for a course at a publicly funded institution[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) Unless one of the cases set out in regulation 21(3) applies, the basic amount of the grant for fees in respect of an academic year of a designated course at a publicly funded institution is the lesser of—
-
-- (a) £1,255; and
-- (b) the fees payable by the student in connection with that year.
-
-(2) In the cases set out in regulation 21(3), the basic amount of the grant for fees in respect of an academic year is the lesser of—
-
-- (a) £625; and
-- (b) the fees payable by the student in connection with that year.
-
-(3) Where a contribution exceeding nil is calculated under Schedule 4, a deduction will be made from the basic amount of the grant for fees determined under paragraph (1) or (2) in accordance with regulation 98.
-
-(4) Paragraphs (1) to (3) do not apply to designated courses at Heythrop College or at Guildhall School of Music and Drama.
-
-(5) In the case of a designated course at Heythrop College, the amount of grant for fees in respect of an academic year is the lesser of—
-
-- (a) £2,245; and
-- (b) the fees payable by the student in connection with that year.
-
-(6) In the case of a designated course at Guildhall School of Music and Drama, the amount of grant for fees in respect of an academic year is the lesser of—
-
-- (a) £4,565; and
-- (b) the fees payable by the student in connection with that year.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-84c9e75d08e555fe956ee1419a5bcfcd]: Commencement: Reg. 28 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

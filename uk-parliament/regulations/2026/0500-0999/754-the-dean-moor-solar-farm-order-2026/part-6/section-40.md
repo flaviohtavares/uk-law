@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 40
 act: The Dean Moor Solar Farm Order 2026
 section: '40'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/40
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 40
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 40. Service of notices
+## 40. Service of notices[^c-f21ca708ac1b6626e34647d9ef8c6738]
+
+*Extent: E+W*
 
 (1) A notice or other document required or authorised to be served for the purposes of this Order may be served—
 
@@ -55,5 +59,7 @@ summary: ''
 (10) In this article “**legible in all material respects**” means that the information contained in the notice or document is available to that person to no lesser extent than it would be if served, given or supplied by means of a notice or document in printed form.
 
 ## Annotations
+
+[^c-f21ca708ac1b6626e34647d9ef8c6738]: Commencement: Art. 40 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00047]: Footnote: [1978 c. 30](https://www.legislation.gov.uk/ukpga/1978/30).

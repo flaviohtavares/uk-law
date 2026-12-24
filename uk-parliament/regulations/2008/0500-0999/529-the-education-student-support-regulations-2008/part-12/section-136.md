@@ -2,8 +2,8 @@
 title: The Education (Student Support) Regulations 2008, section 136
 act: The Education (Student Support) Regulations 2008
 section: '136'
-status: not-yet-in-force
-text_date: '2008-02-27'
+status: repealed
+text_date: '2009-04-09'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2008/529/section/136
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,45 +12,18 @@ summary: ''
 
 # The Education (Student Support) Regulations 2008, section 136
 
-> This provision is not yet in force.
+> This provision is no longer in force.
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
-## 136. Assistance for part-time courses[^c-bdfc838f3386954c2da352386aa2422b]
+## 136. Assistance for part-time courses[^c-92f43325a996a7af1c7a48137399b957]
 
 *Extent: E+W+S+N.I.*
 
-**Not yet in force.**
+**No longer in force.**
 
-(1) For the purposes of this regulation, the assistance available is—
-
-- (a) a grant in respect of fees not exceeding the lesser of the following amounts—
-  - (i) the basic grant, and
-  - (ii) the “actual fees”, being the amount of fees charged to the student in respect of an academic year of the designated part-time course; and
-- (b) a grant not exceeding £255 for books, travel and other expenditure in connection with the designated part-time course.
-
-(2) An eligible part-time student does not qualify for assistance under paragraph (1)(b) if the only paragraph in Part 2 of Schedule 1 into which he falls is paragraph 9.
-
-(3) An eligible part-time student qualifies for assistance—
-
-- (a) under paragraph (1)(a) if the Secretary of State considers that he is undertaking the designated part-time course in England; and
-- (b) under paragraph (1)(b) if the Secretary of State considers that he is undertaking the designated part-time course in the United Kingdom.
-
-(4) An eligible part-time student does not qualify for support under this regulation if he has undertaken one or more part-time courses for eight academic years in aggregate and he has received in respect of each of those academic years a loan or a grant of the kind described in paragraph (5).
-
-(5) The loans and grants are—
-
-- (a) a loan, a grant in respect of fees or a grant for books, travel and other expenditure each made in respect of an academic year of a part-time course pursuant to regulations made under section 22 of the 1998 Act;
-- (b) a loan, a grant in respect of fees or a grant for books, travel and other expenditure each made in respect of an academic year of a part-time course by the Department for Employment and Learning (Northern Ireland) pursuant to regulations made under Articles 3 and 8(4) of the Education (Student Support) (Northern Ireland) Order 1998; or
-- (c) a loan in respect of an academic year of a part-time course made pursuant to regulations made under sections 73(f), 73B and 74(1) of the Education (Scotland) Act 1980.
-
-(6) An eligible part-time student does not qualify for support under this regulation if he holds a first degree from an educational institution in the United Kingdom.
-
-(7) For the purposes of paragraph (6), a degree is not to be treated as a first degree where—
-
-- (a) it is a degree (other than an honours degree) that has been awarded to an eligible part-time student who has completed the required modules, examinations or other forms of assessment for his first degree course; and
-- (b) the eligible part-time student is registered to continue the course at the same educational institution after the award of his degree so as to obtain an honours degree on completion of the required modules, examinations or other form of assessment.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ## Annotations
 
-[^c-bdfc838f3386954c2da352386aa2422b]: Commencement: Reg. 136 in force at 1.4.2008, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2008/529/regulation/1/1)
+[^c-92f43325a996a7af1c7a48137399b957]: Textual amendment: Regulations revoked (1.9.2008) by [The Education (Student Support) (No.2) Regulations 2008 (S.I. 2008/1582)](https://www.legislation.gov.uk/uksi/2008/1582), [regs. 1(3)(7)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/1/3/7), [4(1)(a)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/1/a) (with [reg. 4(2)-(6)](https://www.legislation.gov.uk/uksi/2008/1582/regulation/4/2)) as amended by [S.I. 2008/2094](https://www.legislation.gov.uk/uksi/2008/2094), [Sch. 1 paras. 5-8](https://www.legislation.gov.uk/uksi/2008/2094/schedule/1/paragraph/5); [S.I. 2008/2939](https://www.legislation.gov.uk/uksi/2008/2939), [Sch. 1 para. 1](https://www.legislation.gov.uk/uksi/2008/2939/schedule/1/paragraph/1); [S.I. 2009/862](https://www.legislation.gov.uk/uksi/2009/862), [regs. 3-5](https://www.legislation.gov.uk/uksi/2009/862/regulation/3))

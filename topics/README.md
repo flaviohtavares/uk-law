@@ -162,7 +162,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Crown](crown.md) | 1 | 4 |
 | [Crown Court](crown-court.md) | 0 | 12 |
 | [Cultural Objects](cultural-objects.md) | 0 | 13 |
-| [Customs](customs.md) | 4 | 290 |
+| [Customs](customs.md) | 4 | 291 |
 | [Customs and Excise](customs-and-excise.md) | 10 | 443 |
 | [Damages](damages.md) | 4 | 37 |
 | [Dangerous Drugs](dangerous-drugs.md) | 2 | 219 |
@@ -191,7 +191,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Drainage](drainage.md) | 0 | 4 |
 | [Ecclesiastical Law](ecclesiastical-law.md) | 19 | 220 |
 | [Economic Development](economic-development.md) | 0 | 5 |
-| [Education](education/README.md) | 76 | 4611 |
+| [Education](education/README.md) | 76 | 4610 |
 | [Electoral Commission](electoral-commission.md) | 0 | 16 |
 | [Electricity](electricity.md) | 12 | 559 |
 | [Electromagnetic Compatibility](electromagnetic-compatibility.md) | 0 | 22 |
@@ -271,7 +271,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Health and Personal Social Services](health-and-personal-social-services.md) | 10 | 398 |
 | [Health and Safety](health-and-safety.md) | 7 | 612 |
 | [Health and Social Care](health-and-social-care.md) | 0 | 33 |
-| [Health Care and Associated Professions](health-care-and-associated-professions.md) | 7 | 315 |
+| [Health Care and Associated Professions](health-care-and-associated-professions.md) | 7 | 314 |
 | [Health Professions](health-professions.md) | 0 | 11 |
 | [Health Services](health-services.md) | 1 | 22 |
 | [Health Services Charges](health-services-charges.md) | 1 | 21 |

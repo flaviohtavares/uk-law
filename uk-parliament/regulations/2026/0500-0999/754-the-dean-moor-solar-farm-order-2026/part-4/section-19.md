@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 19
 act: The Dean Moor Solar Farm Order 2026
 section: '19'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/19
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 19
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 19. Protective work to buildings
+## 19. Protective work to buildings[^c-64768aaffd8ee6140273d7aab1caeede]
+
+*Extent: E+W*
 
 (1) Subject to the following provisions of this article, the undertaker may at its own expense carry out such protective works to any building or structure located within the Order limits or which may be affected by the authorised development as the undertaker considers necessary or expedient.
 
@@ -61,3 +65,7 @@ the undertaker must compensate the owners and occupiers of the building for any 
 - (b) any works the purpose of which is to remedy any damage that has been caused to the building by the construction, maintenance, use or decommissioning of the authorised development.
 
 (12) Section 13 (refusal to give possession to acquiring authority) of the 1965 Act applies to the entry onto, or possession of land under this article, to the same extent as it applies to the compulsory acquisition of land under this Order by virtue of section 125 (application of compulsory acquisition provisions) of the 2008 Act.
+
+## Annotations
+
+[^c-64768aaffd8ee6140273d7aab1caeede]: Commencement: Art. 19 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)

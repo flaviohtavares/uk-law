@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '2010-03-24'
-text_date: '2023-11-06'
+text_date: '2026-12-16'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2010/959
 pdf_urls:
@@ -20,7 +20,7 @@ summary: ''
 
 # The Care Planning, Placement and Case Review (England) Regulations 2010
 
-> Text as at 2023-11-06.
+> Text as at 2026-12-16.
 >
 > Extent: England, Wales.
 
@@ -65,6 +65,7 @@ The Secretary of State for Children, Schools and Families makes the following Re
 - [Section 6](part-2/section-6.md)
 - [Section 7 — Health care](part-2/section-7.md)
 - [Section 8ZA — Contact with a child in care](part-2/section-8za.md)
+- [Section 8](part-2/section-8.md)
 
 ### PART 3 — Placements – general provisions
 

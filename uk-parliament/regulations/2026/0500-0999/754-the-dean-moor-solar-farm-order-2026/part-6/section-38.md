@@ -2,9 +2,9 @@
 title: The Dean Moor Solar Farm Order 2026, section 38
 act: The Dean Moor Solar Farm Order 2026
 section: '38'
-status: as-enacted
-text_date: null
-extent: null
+status: revised-with-pending-changes
+text_date: '2026-07-24'
+extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/2026/754/section/38
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -12,9 +12,13 @@ summary: ''
 
 # The Dean Moor Solar Farm Order 2026, section 38
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (7).** Text as at 2026-07-24. See https://www.legislation.gov.uk/changes/affected/uksi/2026/754
+>
+> Extent: England, Wales.
 
-## 38. Felling or lopping of trees and removal of hedgerows
+## 38. Felling or lopping of trees and removal of hedgerows[^c-82d7301fc9b730e39f6e9fc6a268f9bf]
+
+*Extent: E+W*
 
 (1) The undertaker may fell or lop any tree or shrub near the Order limits, or cut back its roots, if it reasonably believes it to be necessary to do so to prevent the tree or shrub from—
 
@@ -33,5 +37,7 @@ summary: ''
 (6) In this article “**hedgerow**” has the same meaning as in the Hedgerows Regulations 1997[^f00046] and includes important hedgerows.
 
 ## Annotations
+
+[^c-82d7301fc9b730e39f6e9fc6a268f9bf]: Commencement: Art. 38 in force at 24.7.2026, see [art. 1](https://www.legislation.gov.uk/uksi/2026/754/article/1)
 
 [^f00046]: Footnote: [S.I. 1997/1160](https://www.legislation.gov.uk/uksi/1997/1160).
