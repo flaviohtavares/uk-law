@@ -305,7 +305,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Industrial Relations](industrial-relations.md) | 1 | 17 |
 | [Industrial Training](industrial-training.md) | 5 | 97 |
 | [Industrial Tribunals](industrial-tribunals.md) | 2 | 26 |
-| [Infrastructure Planning](infrastructure-planning.md) | 2 | 447 |
+| [Infrastructure Planning](infrastructure-planning.md) | 2 | 448 |
 | [Inheritance Tax](inheritance-tax.md) | 2 | 162 |
 | [Injuries in War Compensation](injuries-in-war-compensation.md) | 0 | 15 |
 | [Inquiries](inquiries.md) | 1 | 4 |
@@ -398,7 +398,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [National Crime Agency](national-crime-agency.md) | 0 | 12 |
 | [National Debt](national-debt.md) | 3 | 85 |
 | [National Election Expenditure](national-election-expenditure.md) | 0 | 14 |
-| [National Health Service](national-health-service/README.md) | 29 | 4842 |
+| [National Health Service](national-health-service/README.md) | 29 | 4843 |
 | [National Insurance](national-insurance.md) | 0 | 24 |
 | [National Lottery](national-lottery.md) | 3 | 62 |
 | [National Security](national-security.md) | 2 | 30 |
