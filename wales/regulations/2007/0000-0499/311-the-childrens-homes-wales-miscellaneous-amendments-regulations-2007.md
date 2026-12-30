@@ -3,15 +3,15 @@ title: The Children’s Homes (Wales) (Miscellaneous Amendments) Regulations 200
 id: wsi/2007/311
 type: WelshStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-02-06'
-text_date: null
-extent: null
+text_date: '2007-02-15'
+extent: E+W
 source_url: https://www.legislation.gov.uk/wsi/2007/311
 pdf_urls:
 - http://www.legislation.gov.uk/wsi/2007/311/pdfs/wsi_20070311_mi.pdf
-- http://www.legislation.gov.uk/wsi/2007/311/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/wsi/2007/311/data.pdf
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,7 +19,11 @@ summary: ''
 
 # The Children’s Homes (Wales) (Miscellaneous Amendments) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (4).** Text as at 2007-02-15. See https://www.legislation.gov.uk/changes/affected/wsi/2007/311
+>
+> Extent: England, Wales.
+
+*Extent: E+W*
 
 2007 No. 311 (W.28)
 
@@ -37,7 +41,9 @@ Coming into force
 
 The National Assembly for Wales in exercise of the powers conferred upon it by sections 1(4), 12(2), 16(1), 22(1), (2)(a) to (d), (f) to (j), (3), (4), (5)(a) and (c), (7)(c) and 118 (5) to (7) of the Care Standards Act 2000[^f00001] and having consulted such persons as it considers appropriate, makes the following Regulations:
 
-## 1. Title, commencement, interpretation and application
+## 1. Title, commencement, interpretation and application[^c-1ce6f74ba804ce0fb547d3cec7eca5c0]
+
+**Not yet in force.**
 
 (1) The title of these Regulations is the Children’s Homes (Wales) (Miscellaneous Amendments) Regulations 2007 and they will come into force on 1 July 2007, except for regulation 2(12), which comes into force on 15 February 2007.
 
@@ -45,7 +51,7 @@ The National Assembly for Wales in exercise of the powers conferred upon it by s
 
 (3) These Regulations apply in relation to Wales.
 
-## 2. Amendment of the Principal Regulations.
+## 2. Amendment of the Principal Regulations.[^c-7c063bcdd42136a103d7a1839fd41011][^c-b3d2b174b2632691e6f121f4e4053ef4]
 
 (1) In this regulation, unless the context otherwise requires, any reference to a numbered regulation is to the regulation in the Principal Regulations bearing that number and any reference in a regulation to a numbered paragraph is to the paragraph of that regulation bearing that number.
 
@@ -182,7 +188,9 @@ The National Assembly for Wales in exercise of the powers conferred upon it by s
 
 .
 
-## 3. Amendments to the Registration of Social Care and Independent Health Care (Wales) Regulations 2002
+## 3. Amendments to the Registration of Social Care and Independent Health Care (Wales) Regulations 2002[^c-63baa1729c5d41a62845954e44305c07]
+
+**Not yet in force.**
 
 (1) The Registration of Social Care and Independent Health Care (Wales) Regulations 2002[^f00005] are amended in relation to children’s homes, in accordance with the following provisions of this regulation.
 
@@ -212,11 +220,19 @@ These Regulations amend the Children’s Homes (Wales) Regulations 2002. The Reg
 
 [^f00001]: Footnote: [2000 c14](https://www.legislation.gov.uk/ukpga/2000/14).
 
+[^c-1ce6f74ba804ce0fb547d3cec7eca5c0]: Commencement: Reg. 1 in force at 1.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/311/regulation/1/1)
+
 [^f00002]: Footnote: [S.I.2002/327 (W.40)](https://www.legislation.gov.uk/wsi/2002/327).
+
+[^c-7c063bcdd42136a103d7a1839fd41011]: Commencement: Reg. 2(12) in force at 15.2.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/311/regulation/1/1)
+
+[^c-b3d2b174b2632691e6f121f4e4053ef4]: Commencement: [Reg. 2(1)-(11)](https://www.legislation.gov.uk/wsi/2007/311/regulation/2/1)(13)(14) in force at 1.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/311/regulation/1/1)
 
 [^f00003]: Footnote: [S.I. 2007/307 (W.26)](https://www.legislation.gov.uk/wsi/2007/307).
 
 [^f00004]: Footnote: New regulation 33 inserted into the Children’s Homes (Wales) Regulations 2002 S.I. [2002/327 (W.40)](https://www.legislation.gov.uk/wsi/2002/327) by regulation 3 of the Care Standards Act 2000 and the Children Act 1989 (Regulatory Reform and Complaints) (Wales) Regulations 2006 S.I. [2006/3251 (W.295)](https://www.legislation.gov.uk/wsi/2006/3251) which came into force on 1 January 2007.
+
+[^c-63baa1729c5d41a62845954e44305c07]: Commencement: Reg. 3 in force at 1.7.2007, see [reg. 1(1)](https://www.legislation.gov.uk/wsi/2007/311/regulation/1/1)
 
 [^f00005]: Footnote: S.I. [2002/919 (W.107)](https://www.legislation.gov.uk/wsi/2002/919).
 

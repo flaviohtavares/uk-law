@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-608 in force.
+607 in force.
 
 **2026**
 
@@ -472,7 +472,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1997**
 
-- [Conservation of Scallops Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/89-conservation-of-scallops-regulations-northern-ireland-1997.md) *(changes pending)*
 - [The Camus an Lighe, Loch Ceann Traigh, Argyll, Oysters and Scallops Several Fishery Order 1997](../uk-parliament/regulations/1997/2500-2999/2711-the-camus-an-lighe-loch-ceann-traigh-argyll-oysters-and-scallops-several-fishery.md) *(as originally made)*
 - [The Fish Health Regulations 1997](../uk-parliament/regulations/1997/1500-1999/1881-the-fish-health-regulations-1997.md) *(as originally made)*
 - [The Fishery Limits Order 1997](../uk-parliament/regulations/1997/1500-1999/1750-the-fishery-limits-order-1997.md) *(as originally made)*

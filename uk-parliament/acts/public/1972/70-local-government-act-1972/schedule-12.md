@@ -3,7 +3,7 @@ title: Local Government Act 1972, SCHEDULE 12
 act: Local Government Act 1972
 section: schedule-12
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/schedule/12
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Government Act 1972, SCHEDULE 12
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
@@ -561,7 +561,7 @@ he shall—
 
 **38B.**[^c-387e7188a2a383606e0abe4e8e60b826] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-### Part VI — Provisions Relating to Local Authorities Generally[^c15132311][^c15132321][^c15132331][^c18895641][^M_C_a6d54f1b-e984-4cc9-f038-c0446cc9e6a6][^c-787a1ea3d4e28333e26bdf727cea5933][^c-4ecccce1e4e6606f0679c81a5f410196][^c-65ba8ab871e46e09210fc24ea3633781][^c-ddf8c794207d8e16cd060dc92339564e][^c-ba5bd8062a62fe2a9ad532c3f777420e]
+### Part VI — Provisions Relating to Local Authorities Generally[^c15132311][^c15132321][^c15132331][^c18895641][^M_C_a6d54f1b-e984-4cc9-f038-c0446cc9e6a6][^c-787a1ea3d4e28333e26bdf727cea5933][^c-4ecccce1e4e6606f0679c81a5f410196][^c-65ba8ab871e46e09210fc24ea3633781][^c-ddf8c794207d8e16cd060dc92339564e][^c-ba5bd8062a62fe2a9ad532c3f777420e][^c-467a9edb305749f845f2a643b0b849b2]
 
 **39.**[^c15132341][^c20520791][^c20528651][^c-9724452262cca04df6d37c3e2977a2bf] (1)[^c15132351] Subject to the provisions of any enactment (including any enactment in this Act) all questions coming or arising before a local authority shall be decided by a majority of the members of the authority present and voting thereon at a meeting of the authority.
 
@@ -890,6 +890,8 @@ he shall—
 [^c-4ecccce1e4e6606f0679c81a5f410196]: Modification: Sch. 12 Pt. 6 applied (with modifications) (E.) (31.3.2017) by [The Weymouth Port Health Authority Order 2017 (S.I. 2017/558)](https://www.legislation.gov.uk/uksi/2017/558), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2017/558/article/1/1), [8](https://www.legislation.gov.uk/uksi/2017/558/article/8), [Sch. 1](https://www.legislation.gov.uk/uksi/2017/558/schedule/1)
 
 [^c-65ba8ab871e46e09210fc24ea3633781]: Modification: Sch. 12 Pt. 6 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
+
+[^c-467a9edb305749f845f2a643b0b849b2]: Modification: Sch. 12 Pt. 6 applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15132341]: Modification: Sch. 12 paras. 39-43 applied (with modifications)(8.1.1996) by [1995 c. x](https://www.legislation.gov.uk/ukla/1995/10), [ss. 1(3)](https://www.legislation.gov.uk/ukla/1995/10/section/1/3), [44](https://www.legislation.gov.uk/ukla/1995/10/section/44), [Sch. Pt. II](https://www.legislation.gov.uk/ukla/1995/10/schedule/part/II)
 

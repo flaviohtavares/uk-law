@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 121
 act: Local Government Act 1972
 section: '121'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/121
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 121
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 121. Acquisition of land compulsorily by principal councils.[^c15107681][^c15107691][^c15107701][^c18892021][^c-beece0ab7ef1b24c1621feed87974177][^c-7e83d6b379cb519b885b0b214265e09f][^c-314756c87c0b2fa759a3283dec983a95][^c-4b496e5469639e375bb925ac399810e9][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-ae338feb044dbafd930dca47518530ba][^c-0249f7fad4b01877faf1e9cb70ebc335]
+## 121. Acquisition of land compulsorily by principal councils.[^c15107681][^c15107691][^c15107701][^c18892021][^c-beece0ab7ef1b24c1621feed87974177][^c-7e83d6b379cb519b885b0b214265e09f][^c-314756c87c0b2fa759a3283dec983a95][^c-4b496e5469639e375bb925ac399810e9][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-ae338feb044dbafd930dca47518530ba][^c-0249f7fad4b01877faf1e9cb70ebc335][^c-b2dc305282b14005620f63647b1f0c19]
 
 *Extent: E+W*
 
@@ -39,15 +39,15 @@ summary: ''
 
 [^c15107681]: Modification: S. 121 modified by [Local Government (Miscellaneous Provisions) Act 1976 (c. 57, SIF 81:1)](https://www.legislation.gov.uk/ukpga/1976/57), [s. 19(4)](https://www.legislation.gov.uk/ukpga/1976/57/section/19/4)
 
-[^c15107691]: Modification: S. 121 modified (07.08.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/1773/article/8/2), [Sch.2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2).
+[^c15107691]: Modification: [S. 121](https://www.legislation.gov.uk/ukpga/1972/70/section/121) modified (7.8.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/1773/article/8/2), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2)
 
-    S. 121: certain functions transferred (07.08.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8](https://www.legislation.gov.uk/uksi/1991/1773/article/8), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2).
+    [S. 121](https://www.legislation.gov.uk/ukpga/1972/70/section/121): certain functions transferred (7.8.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8](https://www.legislation.gov.uk/uksi/1991/1773/article/8), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2)
 
     S. 121: power conferred to make provisions about matters of the kind dealt with in this section (1.9.1997) by [1997 c. 50](https://www.legislation.gov.uk/ukpga/1997/50), [s. 44(1)](https://www.legislation.gov.uk/ukpga/1997/50/section/44/1), [Sch. 4(a)(vii)](https://www.legislation.gov.uk/ukpga/1997/50/schedule/4/a/vii); [S.I. 1997/1930](https://www.legislation.gov.uk/uksi/1997/1930), [art. 2(1)(2)(m)](https://www.legislation.gov.uk/uksi/1997/1930/article/2/1/2/m)
 
-[^c15107701]: Modification: S. 121 modified (10.01.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/2913/article/8/2), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2).
+[^c15107701]: Modification: [S. 121](https://www.legislation.gov.uk/ukpga/1972/70/section/121) modified (10.1.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/2913/article/8/2), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2)
 
-    S. 121: certain functions transferred (10.01.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8](https://www.legislation.gov.uk/uksi/1991/2913/article/8), [Sch.2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2).
+    [S. 121](https://www.legislation.gov.uk/ukpga/1972/70/section/121): certain functions transferred (10.1.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8](https://www.legislation.gov.uk/uksi/1991/2913/article/8), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2)
 
 [^c18892021]: Modification: S. 121 applied (with modifications) (20.11.2006) by [The Devon and Somerset Fire and Rescue Authority (Combination Scheme) Order 2006 (S.I. 2006/2790)](https://www.legislation.gov.uk/uksi/2006/2790), [art. 2](https://www.legislation.gov.uk/uksi/2006/2790/article/2), [Sch. para. 15](https://www.legislation.gov.uk/uksi/2006/2790/schedule/paragraph/15)
 
@@ -64,6 +64,8 @@ summary: ''
 [^c-ae338feb044dbafd930dca47518530ba]: Modification: S. 121 modified (1.4.2018) by [The Sub-national Transport Body (Transport for the North) Regulations 2018 (S.I. 2018/103)](https://www.legislation.gov.uk/uksi/2018/103), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2018/103/regulation/1/2), [19(4)](https://www.legislation.gov.uk/uksi/2018/103/regulation/19/4)
 
 [^c-0249f7fad4b01877faf1e9cb70ebc335]: Modification: S. 121 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
+
+[^c-b2dc305282b14005620f63647b1f0c19]: Modification: [S. 121](https://www.legislation.gov.uk/ukpga/1972/70/section/121) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15107711]: Modification: S. 121(1) modified (1.7.1999) by [S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672), [art. 2](https://www.legislation.gov.uk/uksi/1999/672/article/2), [Sch. 1](https://www.legislation.gov.uk/uksi/1999/672/schedule/1)
 

@@ -5,7 +5,7 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised
 made_date: '1987-11-26'
-text_date: '2024-09-09'
+text_date: '2026-11-09'
 extent: E+W
 source_url: https://www.legislation.gov.uk/uksi/1987/2088
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # The Registration of Births and Deaths Regulations 1987
 
-> Text as at 2024-09-09.
+> Text as at 2026-11-09.
 >
 > Extent: England, Wales.
 
@@ -54,6 +54,7 @@ These Regulations may be cited as the Registration of Births and Deaths Regulati
 - “the[^c-626c30dc4680cc9440698e6be9ae00d0] 2009 Act” means the Coroners and Justice Act 2009”
 - “[^c-ec6589580332ebab6c3013e4cc5f938e]**approved electronic form**” means any form of electronic communication or electronic storage (including an electronic signature) approved by the Registrar General pursuant to the powers conferred under section 9(2) of the Births and Deaths Registration Act 1926, or under section 39(2) of the Act;
 - “the Act” means the Births and Deaths Registration Act 1953[^f00003];
+- “[^c-33ecb0d0f0400334e22067744f8b29d1]**appropriate registration officer**” has the meaning given in section 29(5) of the Act;
 - “approved form” means a form approved by the Registrar General for the purpose for which it is used;
 - [^c-046e04030288aed0d8b8ad795256e744]...
 - “coroner” includes—[^c-778a53d93e5de3823f4eea3624c28e7d]
@@ -70,6 +71,7 @@ These Regulations may be cited as the Registration of Births and Deaths Regulati
 - [^c-b1005812ba79cdf921b86ecb7f6298c5]...
 - “other parent” means a woman who is a parent by virtue of section 42 or 43 of the Human Fertilisation and Embryology Act 2008.[^c-04e20b82129c34eac463fa5f49b7d40f]
 - “relevant registrar”, in relation to the registration of a birth or death, means (subject to paragraph (3)(b) below) the registrar of the sub-district in which the birth or death occurred.[^c-93ab674f82ae67b45846baca76b1c90f]
+- “**relevant registration officer**” has the meaning given in section 13(2A) of the Act.
 
 (2) In these Regulations, unless the context otherwise requires–
 
@@ -95,6 +97,8 @@ Where any notice, information, declaration, certificate, return or other documen
 (2) The forms are—
 
 - (a) form 2,
+- (aa)[^c-78c8684f56c877ca8c425e895cc89783] form 2A;
+- (ab) form 2B;
 - (b) form 3,
 - (c) form 4,
 - (d) form 6A,
@@ -112,10 +116,7 @@ Where any notice, information, declaration, certificate, return or other documen
 
 ### 3. Preparation of draft particulars[^c-2f304b484e630d6a9e9c22fa98a3c6c6][^c-8ec61d02b5757b738f5777c32bbebba0]
 
-(1) Before commencing registration of a birth or death whether or not in the presence of a qualified informant, the registrar shall, except where paragraph (2) applies, prepare a draft of the particulars to be entered in the register, either:—
-
-- (a) on an approved form; or
-- (b)[^c-795c12e225ed90a6c171817d1e718777] in an approved electronic form.
+(1) Before commencing registration of a birth or death whether or not in the presence of a qualified informant, the registrar shall, except where paragraph (2) applies, prepare a draft of the particulars to be entered in the register in an approved electronic form.[^c-9f3c90cace3d7bb7680485af6176824b]
 
 (2) Before a qualified informant makes a declaration under Regulation 13, 34A, or 42A[^c-053623d0fa92edf862c06d260f3d87b1] or a statement under Regulation 17(7)(a)[^c-787d453e7c205b5302ccdfbef59ea9fd] the officer before whom the declaration or statement is to be made shall prepare a draft of the particulars to be entered in the register, either:—
 
@@ -126,13 +127,13 @@ Where any notice, information, declaration, certificate, return or other documen
 
 ### 4. Absence of particulars[^c-f8ba5ab5da51c4b79d7bd8197272252b]
 
-Where during the registration of a birth or death it appears to the registrar that he cannot enter the particulars required in any space on the appropriate form, other than space 17 on form 1, he shall, subject to any other provision of these Regulations, enter a line through that space[^c-ecbfb5ec1fead95568aab5cd46048bc3] before the informant is called upon to certify the entry.
+Where during the registration of a birth or death it appears to the registrar that he cannot enter the particulars required in any space on the appropriate form, other than space 17 on form 1, he shall, subject to any other provision of these Regulations, enter a line through that space[^c-ecbfb5ec1fead95568aab5cd46048bc3] before the informant is called upon to verify[^c-81b8a9f2557a66bb60ca41ab276ce30f] the entry.
 
 ### 5. Signature by mark or in foreign characters[^c-e1edf2a84b2cc61453bb863898fa2446]
 
 Where–
 
-- (a) under any provision of these Regulations a person is required to sign a register, declaration or statement in the presence of [^c-227dc8e923de9dc42ee94e8ad73e7318]... a registrar;
+- (a) under any provision of these Regulations a person is required to sign a [^c-141563f13ee23f07ce13df9b26273b4d]... declaration or statement in the presence of [^c-227dc8e923de9dc42ee94e8ad73e7318]... a registrar;
 - (b) that person makes a mark or signs in characters other than those used in the English or Welsh language,
 
 the [^c-8501e8127bdeab212b83106ebb0836a6]... registrar concerned shall write against the mark or signature the words “The mark \[or signature\] of ”, inserting the name and surname of the person.
@@ -144,12 +145,17 @@ the [^c-8501e8127bdeab212b83106ebb0836a6]... registrar concerned shall write aga
 - (a) in accordance with Regulation 36, or 45[^c-dad30017acc3a15e9b33a941c8e09ce5]; or
 - (b) where the Registrar General gives his authority.
 
-(2) Where it appears to a registrar that a birth or death has nevertheless been registered more than once–
+(2) Where it appears to a registrar that a birth or death has nevertheless been registered more than once—
 
-- (a) if there is no material difference in the particulars recorded, he shall write in the margin of every entry but the original the words “Inadvertently re-registered. For correct entry see No Register No ”, inserting the number of the original entry and the number of the register in which it is recorded;
+- (a) if there is no material difference in the particulars recorded, he shall enter[^c-855f13f5654c3ebc33febac06872fdcd] in the margin of every entry but the original , as applicable,[^c-f6e3ec02b306625a56b3f62a6de6c266] the words “Inadvertently re-registered. For correct entry see No Register No ”, inserting the number of the original entry and the number of the register in which it is recorded;
 - (b) if there is any material difference, he shall report the matter to the Registrar General and shall make such note in the margins of all or any of the entries as the Registrar General may authorise.
 
-(3) Where a birth or death is re-registered on the authority of the Registrar General, the registrar making the new entry and the registrar or superintendent registrar having custody of the register in which the original entry was made shall make such notes, if any, in the margin of the respective entries as the Registrar General may authorise.
+(3)[^c-ae5b83b5e3dd2771f6b571fe0ba7b9dc] Where a birth or death is re-registered on the authority of the Registrar General—
+
+- (a) the registrar making the new entry, and
+- (b) the appropriate registration officer for the register in which the birth or death was registered,
+
+shall make such notes in the margin of the respective entries as the Registrar General may authorise (if any).
 
 ## PART III — REGISTRATION OF LIVE-BIRTHS
 
@@ -168,9 +174,9 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 - (c) the mother under section 10(1B)(b)(i); or
 - (d) the other parent under section 10(1B)(c)(i).
 
-### 9. Entry of particulars on registration[^c-0d2b36bc64b1c9fe56c06045cfa1c0cc][^c-63527caa0e1757bffe919d57bf8ceef7]
+### 9. Particulars for birth registration[^c-0d2b36bc64b1c9fe56c06045cfa1c0cc][^c-9b498ea959378afe4be6f7c034b01c09]
 
-(1) Where the relevant registrar receives from any qualified informant [^c-64bbfc97ca91f4b018923804603f7319]... information of the particulars required by Regulation 7(1) he shall [^c-d3ba80ade511c8584fbb92345d68ba4e]... register the birth and the particulars, if not previously registered, [^c-e412172607485e7a024c07225aaaf935]... on form 1, entering the particulars required in spaces 1 to 13 in accordance, where applicable, with the following provisions of this Regulation.
+(1) Where the relevant registrar receives from any qualified informant [^c-64bbfc97ca91f4b018923804603f7319]... information of the particulars required by Regulation 7(1) he shall [^c-d3ba80ade511c8584fbb92345d68ba4e]... register the birth , if not previously registered,[^c-801caa29372fbed9d17f15e7691d79bb] and enter[^c-730a11f48ebdc68b2d2f5b8fbc711eb2] the particulars into the register[^c-735152c0a699e7e070f86fb86bac7c81] in accordance, where applicable, with the following provisions of this Regulation.
 
 (2) With respect to space 1 (date and place of birth), if more than one living child is born at the confinement the registrar shall after the date of birth enter the time of birth.
 
@@ -179,9 +185,9 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 - (a) if a name is not given, the registrar shall enter only the surname, preceded by a horizontal line;
 - (b) the surname to be entered shall be the surname by which at the date of the registration of the birth it is intended that the child shall be known.
 
-(4)[^c-f2a34fb5792863691dbb92332b37b5d4] With respect to space 4 (father’s, or other parent’s, name and surname) —
+(4)[^c-f2a34fb5792863691dbb92332b37b5d4] With respect to space 4 (father’s, or other parent’s, name and surname)—
 
-- (a) If, other than in a case to which sub-paragraph (b) applies, the father or other parent acquired after the child’s birth a name or surname different from their name at the date of the birth, the registrar shall enter in space 4 the name and surname as at the date of birth followed by the name and surname as at the date of registration preceded by the word ‘now’; or if the father or other parent has died between the birth and the date of registration and changed their name between the birth and their subsequent death, their name and surname at birth is provided followed by the word “afterwards” and then their name at the date of their death is inserted into space 4;
+- (a) If, other than in a case to which sub-paragraph (b) applies, the father or other parent acquired after the child’s birth a name or surname different from their name and surname[^c-8f9569482ecedde2ad8883631385f085] at the date of the birth, the registrar shall enter in space 4 the name and surname as at the date of birth followed by the name and surname as at the date of registration preceded by the word ‘now’; or if the father or other parent has died between the birth and the date of registration and changed their name and surname between the birth and their subsequent death, their name and surname at birth is provided followed by the word “afterwards” and then their name and surname at the date of their death is inserted into space 4;
 - (b) In the case of a request made under paragraph (d), (e), (f) or (g) of section 10(1) or paragraph (d), (e), (f) of section 10(1B) and upon production of a declaration in Form 6A, the registrar shall enter in space 4 of Form 1, the name and surname of the father or putative father or other parent or putative other parent as appropriate and as recorded in the parental responsibility agreement mentioned in section 10(1)(d)(i) or 10(1B)(d)(i) or the orders mentioned in section 10(1)(e)(i), (f)(i), (g)(i),or section 10(1B) (e)(i) or (f)(i).
 - (c) In the case of a request under section 10ZA of the Act (Registration of father or second female parent by virtue of certain provisions of the Human Fertilisation and Embryology Act 2008) the registrar shall enter in space 4, as the father or other parent of the child, the name and surname as at the date of death, of the man who is the father or the woman who is the other parent.
 
@@ -203,9 +209,9 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 (7)[^c-245ccf96f4fec4934a24c2e73cb58b2f] With respect to space 9(b) (mother’s surname at marriage or civil partnership if different from maiden surname) the surname to be entered shall be—
 
 - (a)[^c-dd0d0bf4afa740a8e9391c323a08ab12] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- (b) the name in which she contracted her marriage with, or in which she entered into a civil partnership with, the father or[^c-3a49fd363aae765e6012d9549aa982f6] other parent of the child (and where the marriage results from the conversion of a civil partnership under section 9 of the Marriage (Same Sex Couples) Act 2013 and regulations made under that section, the name to be entered is that used for the conversion, if different)[^c-12766d803c1a4d5cf4dfe7124523e2b8].
+- (b) the surname[^c-50a02828fb42975bd9cac8cba9298799] in which she contracted her marriage with, or in which she entered into a civil partnership with, the father or[^c-3a49fd363aae765e6012d9549aa982f6] other parent of the child (and where the marriage results from the conversion of a civil partnership under section 9 of the Marriage (Same Sex Couples) Act 2013 and regulations made under that section, the[^c-12766d803c1a4d5cf4dfe7124523e2b8] surname to be entered is that used for the conversion, if different).
 
-(8)[^c-d48c1a6b6cb31ca8fe9394ea7cb537ab] For space 13 (informant’s usual address) —
+(8)[^c-d48c1a6b6cb31ca8fe9394ea7cb537ab] For space 13 (informant’s usual address)—
 
 - (a) the address required is the address at registration of the birth;
 - (b) if under sections 10(1)(a) or 10(1B)(a) of the Act an entry of the father or other parent has been made, the registrar shall enter the father’s or other parent’s address followed by the mother’s address if different;
@@ -213,31 +219,31 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 
 (9) After completing spaces 1 to 13 of the entry the registrar shall call upon the informant to verify the particulars entered.
 
-(10) If any error has been made in those particulars, the registrar, in the presence of the informant, shall, where the entry is being completed in manuscript, make the correction in accordance with regulation 54[^c-b97749015e9a60bee2d186ec9f5f2eac].
+(10)[^c-d1581eea5a33b56727a21cac30f35f1b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 10. Completion of registration[^c-bed9e4ece5f1d0f7fdf9a7cb1a4ba1de]
 
-(1) When spaces 1 to 13 of form 1 have been completed and verified the registrar shall call upon the following persons to sign the entry in space 14 of the form–
+(1) When spaces 1 to 13 of form 1 have been completed and verified the registrar shall enter the name and surname of each of the following persons[^c-1cef7fce4a88f607eb8270bc7c80079f] in space 14 of the form—
 
 - (a) subject to sub-paragraph (b) or (c)[^c-c5c9cdc6628fca65d725fbbc29970e47], the informant;
-- (b) where an entry has been made under section 10(1)[^c-217e7190038a206b420cfe46c51e9ebb] of the Act–
+- (b) where an entry has been made under section 10(1)[^c-217e7190038a206b420cfe46c51e9ebb] of the Act—
   - (i) if made pursuant to paragraph (a) of that sub-section[^c-5de875922a22abd000f01489ad2fa2e9], the person acknowledging himself to be the father, and then the mother,
-  - (ii) if made pursuant to paragraph (b) of that sub-section, the mother, in which case the registrar shall add after her signature the words “Statutory declaration made by on ”, inserting the name and surname of the person acknowledging himself to be the father and the date on which the statutory declaration was made by him,
-  - (iii)[^c-70cc01174de1571d18a4bb5def6a4f69] if made pursuant to paragraph (c) of that sub-section, the person stating himself to be the father of the child, in which case the registrar shall add after his signature the words “Statutory declaration made by on ”, inserting the name and surname of the mother and the date on which the statutory declaration was made by her,
-  - (iv)[^c-9a35ddef64e6a58d21dbd0b19dad77b0] if made pursuant to paragraph (d) of that sub-section, the person making the request in which case the registrar shall add after his signature the words “Pursuant to section 10(1)(d) of the Births and Deaths Registration Act 1953”,
-  - (v) if made pursuant to paragraph (e) of that sub-section, the person making the request, in which case the registrar shall add after his signature the words “Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953,”
-  - (vi) if made pursuant to paragraph (f) of that sub-section, the person making the request in which case the registrar shall add after his signature the words “Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953,”
-  - (vii) if made pursuant to paragraph (g) of that sub-section, the person making the request in which case the Registrar shall add after his signature the words “Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953”.
-- (c)[^c-51fc27f00e4b7a8b4134d381b9894dd1] where an entry has been made under section 10(1B) of the Act the following persons shall sign the entry in space 14 —
+  - (ii) if made pursuant to paragraph (b) of that sub-section, the mother, in which case the registrar shall add after her name and surname,[^c-042e8d9fe2c17dc85334c9a08b0aadf6] the words “Statutory declaration made by on ”, inserting the name and surname of the person acknowledging himself to be the father and the date on which the statutory declaration was made by him,
+  - (iii)[^c-70cc01174de1571d18a4bb5def6a4f69] if made pursuant to paragraph (c) of that sub-section, the person stating himself to be the father of the child, in which case the registrar shall add after his name and surname, the words “Statutory declaration made by on ”, inserting the name and surname of the mother and the date on which the statutory declaration was made by her,
+  - (iv)[^c-9a35ddef64e6a58d21dbd0b19dad77b0] if made pursuant to paragraph (d) of that sub-section, the person making the request in which case the registrar shall add after his name and surname, the words “Pursuant to section 10(1)(d) of the Births and Deaths Registration Act 1953”,
+  - (v) if made pursuant to paragraph (e) of that sub-section, the person making the request, in which case the registrar shall add after his name and surname, the words “Pursuant to section 10(1)(e) of the Births and Deaths Registration Act 1953,”
+  - (vi) if made pursuant to paragraph (f) of that sub-section, the person making the request in which case the registrar shall add after his name and surname, the words “Pursuant to section 10(1)(f) of the Births and Deaths Registration Act 1953,”
+  - (vii) if made pursuant to paragraph (g) of that sub-section, the person making the request in which case the Registrar shall add after his name and surname, the words “Pursuant to section 10(1)(g) of the Births and Deaths Registration Act 1953”.
+- (c)[^c-51fc27f00e4b7a8b4134d381b9894dd1] where an entry has been made under section 10(1B) of the Act the name and surname of each of the following persons shall be entered[^c-de3b9a743b734a6ffb8144387116798b] in space 14—
   - (i) the person acknowledging herself to be the other parent and then the mother if made under paragraph (a) of section 10(1B);
-  - (ii) the mother if made pursuant to paragraph (b) of section 10(1B), in which case the registrar shall add after the mother’s signature the words “Statutory declaration made by … on …” , inserting the name and surname of the person acknowledging herself to be the other parent and the date on which the statutory declaration was made by her;
-  - (iii) the person stating herself to be the other parent if made under paragraph (c) of section 10(1B) in which case the registrar shall add after her signature the words “Statutory declaration made by … on …” inserting the name and surname of the mother and the date on which the statutory declaration was made by her;
-  - (iv) the mother or other parent making the request if made under paragraph (d) of section 10(1B), in which case the registrar shall add after his signature the words ‘Pursuant to section 10(1B)(d) of the Births and Deaths Registration Act 1953’;
-  - (v) the person making the request if made under paragraph (e) of section 10(1B), in which case the registrar shall add after his signature the words ‘Pursuant to section 10(1B)(e) of the Births and Deaths Registration Act 1953’; or
-  - (vi) the person making the request if made under paragraph (f) of section 10(1B), in which case the registrar shall add after his signature the words ‘Pursuant to section 10(1B)(f) of the Births and Deaths Registration Act 1953’.
-- (d)[^c-c91f8c7e30833b8fc2396a17872593c0] Where an entry has been made under section 10ZA of the Act, the person making the request shall sign the entry in space 14, in which case the registrar shall add after his signature the words “Pursuant to section 10ZA of the Births and Deaths Registration Act 1953.
+  - (ii) the mother if made pursuant to paragraph (b) of section 10(1B), in which case the registrar shall add after the mother’s name and surname, the words “Statutory declaration made by … on …” , inserting the name and surname of the person acknowledging herself to be the other parent and the date on which the statutory declaration was made by her;
+  - (iii) the person stating herself to be the other parent if made under paragraph (c) of section 10(1B) in which case the registrar shall add after her name and surname, the words “Statutory declaration made by … on …” inserting the name and surname of the mother and the date on which the statutory declaration was made by her;
+  - (iv) the mother or other parent making the request if made under paragraph (d) of section 10(1B), in which case the registrar shall add after his name and surname, the words ‘Pursuant to section 10(1B)(d) of the Births and Deaths Registration Act 1953’;
+  - (v) the person making the request if made under paragraph (e) of section 10(1B), in which case the registrar shall add after his name and surname, the words ‘Pursuant to section 10(1B)(e) of the Births and Deaths Registration Act 1953’; or
+  - (vi) the person making the request if made under paragraph (f) of section 10(1B), in which case the registrar shall add after his name and surname, the words ‘Pursuant to section 10(1B)(f) of the Births and Deaths Registration Act 1953’.
+- (d)[^c-c91f8c7e30833b8fc2396a17872593c0] Where an entry has been made under section 10ZA of the Act, [^c-8df060afe23ea5cc76cdf865b8973a1c]... the registrar shall add after the name and surname of the person making the request,[^c-e11fa06cdeb519704e57120d2d28472e] the words “Pursuant to section 10ZA of the Births and Deaths Registration Act 1953.
 
-(2) The registrar shall then enter in space 15 the date on which the entry is made and shall sign the entry in space 16, adding his official description.
+(2) The registrar shall then enter in space 15 the date on which the entry is made and shall enter his name and surname[^c-e4da3117a378b42e01b89b1af1150717] in space 16, adding his official description.
 
 ### 11. Registration between three and twelve months from date of birth[^c-d406db72ce024defaeb1ea2e45c52dce][^c-7c64aeca673e1d4c2f68e14dc6b3a3aa]
 
@@ -261,30 +267,32 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 
 (2) The officer before whom the declaration is to be made shall–
 
-- (a) enter in the declaration the particulars required to be registered concerning the birth, using an approved form for the purpose;
-- (b) show or read the declaration to the informant and correct any error or omission, requiring the informant to initial any amendment if the declaration is prepared in manuscript, and then to sign the declaration[^c-f53e90e5f84547ff715547afbcb6093c];
-- (c) attest the declaration himself;
+- (a) enter in the declaration the particulars required to be registered concerning the birth, using an approved form or an approved electronic form[^c-20c5920ddc76f142b4a6b72958a0e446] for the purpose;
+- (b) show or read the declaration to the informant and correct any error or omission, requiring the informant to initial any amendment if the declaration is prepared in manuscript, and then to sign the declaration[^c-f53e90e5f84547ff715547afbcb6093c] , either by written or electronic signature[^c-b02ec599d86381c1a0bfa043345452e6];
+- (c) attest the declaration himself , either by written or electronic signature[^c-28f67236e39fb13c6640bd6fae70a553];
 - (d) send the declaration to the relevant registrar in accordance with section 9(2) of the Act.
 
 (3) Where it appears to the relevant registrar that the particulars contained in the declaration are in any material respect not proper to be registered, he shall return the declaration to the officer before whom it was attested together with a note of the matters in which it appears to need amendment, and–
 
-- (a) that officer shall then [^c-b7f10802e06993310c14e37099d6a06c]... amend any error by striking out any incorrect particulars and inserting the correct particulars;
-- (b) any amendment so made shall be initialled by the declarant, and the declaration shall be returned to the relevant registrar.
+- (a)[^c-f8b2f53c3a3bbc17affdd540f6a4c2c7] that officer shall then—
+  - (i) where the declaration is in an approved electronic form, delete the incorrect particulars and insert the correct particulars;
+  - (ii) otherwise, strike out any incorrect particulars and insert the correct particulars;
+- (b) any amended[^c-f17508e3d338d13205d57de3ecd5bb6d] declaration shall be returned to the relevant registrar.
 
-(4) On receiving the declaration the registrar shall, subject to paragraph (3), enter the particulars of the birth in the register in the following manner–
+(4) On receiving the declaration the registrar shall, subject to paragraph (3), enter the particulars of the birth in the register in the following manner—
 
-- (a) in spaces 1 to 13 of form 1, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected, omitting any incorrect particular which has been struck out and the initials of the declarant;
-- (b) in space 14 of form 1 (signature of informant)–
+- (a) in spaces 1 to 13 of form 1, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected[^c-4bed22de1cacee3dd53e7160419beb8b]...;
+- (b) in space 14 of form 1 (signature of informant)—
   - (i) he shall enter the name of the declarant in the form in which he signed the declaration and shall add the words “by declaration dated ”, inserting the date on which the declaration was made and signed,
   - (ii) if, pursuant to section 9(4) of the Act[^f00010], a request made under paragraph (b), (c), (d), (e), (f) or (g) of section 10(1) of the Act[^c-584e44979875e89198787aa14ccff809] , or a request made under paragraph (b), (c), (d), (e), or (f) of section 10(1B) of[^c-45a75830382ae1e0d6dd4131dc4d81a6] the Act, was included in the declaration, he shall after the words required by head (i) make the same addition as, on completion of registration under Regulation 10, would be required under (as the case may be) head (ii), (iii), (iv), (v), (vi) or (vii)[^c-adef413bb5f79ce1863f12d9273880a7] of paragraph (1)(b) of that Regulation.
   - (iii)[^c-49115dc48c07bce8ab8565c11c06bea3] if, pursuant to section 9(4)(A) of the Act, a request made under section 10ZA of the Act was included in the declaration, he shall after the words “by declaration dated…” add “Pursuant to section 10ZA of the Births and Deaths Registration Act 1953.”
 
 (5)[^c-8eeaca00c8e446ca1f6b2a7316d4d688] If—
 
-- (a) not more than twelve months have elapsed from the date of the birth, the registrar shall enter the date on which the entry is made in space 15 of form 1 and shall sign the entry in space 16 of that form, adding his official description;
+- (a) not more than twelve months have elapsed from the date of the birth, the registrar shall enter the date on which the entry is made in space 15 of form 1 and shall enter his name and surname[^c-3b23c0641bb45617558d613510dac700] in space 16 of that form, adding his official description;
 - (b) more than twelve months have elapsed since the date of the birth, the registrar shall, on being satisfied that the Registrar General has given written authority in accordance with section 7 of the Act—
   - (i) enter the date on which the entry is made and the words “On the authority of the Registrar General” in space 15 of form 1; and
-  - (ii) sign the entry in space 16 of that form, adding his official description.
+  - (ii) enter his name and surname in space 16 of that form, adding his official description.
 
 ### 14. Alteration or giving of name after registration[^c-33f9e4828ce6c3fa63ecb6810a51c4aa]
 
@@ -293,7 +301,7 @@ Form 2 is the prescribed form of the declaration to be made under the Act by—
 - (a) where the name was altered or given in baptism, form 3;
 - (b) where the name was altered or given otherwise than in baptism, form 4.
 
-(2) Upon delivery to him of a certificate duly signed in accordance with section 13(1), the registrar or superintendent registrar having custody of the register in which the birth is entered shall (in pursuance of section 13(1)) enter in space 17 of the entry the name shown in the certificate, followed by the surname recorded in space 2 of the entry and–
+(2) Upon delivery to him of a certificate duly signed in accordance with section 13(1), the relevant registration officer for the register in which the birth is entered,[^c-a620caa3fc2b09e10dc2c1c1558c5e23] shall (in pursuance of section 13(1)) enter in space 17 of the entry the name shown in the certificate, followed by the surname recorded in space 2 of the entry and–
 
 - (a) where the name was altered or given in baptism[^c-7de278d3425f8a218b7cb08464680a43] he shall add the words “by baptism on ”, inserting the date on which the child was baptised;
 - (b) where the name was altered or given otherwise than in baptism[^c-0f3e4710de9892038e9610e2fb0fcc62], he shall add the words “on certificate of naming dated ”, inserting the date on which the certificate was signed.
@@ -315,11 +323,11 @@ Form 2 shall be the prescribed form of the declaration to be made —
 
 (1) The relevant registrar shall re-register a birth under section 10A or 10A(1B) of the Act in accordance with the following provisions.
 
-(2) In a section 10A(1)(a) case, the registrar shall enter the particulars to be registered concerning the birth in spaces 1 to 13 on form 1, and call upon the mother and father to verify the particulars entered, and to sign the entry in space 14.[^c-9f7014095ac55c12b3d632bfd4005629]
+(2) In a section 10A(1)(a) case, the registrar shall enter the particulars to be registered concerning the birth in spaces 1 to 13 on form 1, and call upon the mother and father to verify the particulars entered, and to[^c-9f7014095ac55c12b3d632bfd4005629] enter their names and surnames[^c-297de693ebe5308bcf52e50e5f60e0de] in space 14.
 
 - (a)[^c-815e57c1c22c7e7ab50cc380ccad249c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2A)[^c-9851710424e5a21d5ccf6cd5f081f75c] Where a mother or father separately attend, the registrar shall, after their signature—
+(2A)[^c-9851710424e5a21d5ccf6cd5f081f75c] Where a mother or father provide the particulars separately, the registrar shall, after their name and surname—[^c-38bfa009b2dcff4e2c771dd35783b34e]
 
 - (i) in a section 10A(1)(b) case, add the words “Statutory declaration made by …   on …” inserting the name and surname of the person acknowledging himself as the father and the date on which the statutory declaration was made by him;
 - (ii) in a section 10A(1)(c) case, add the words, “Statutory declaration made by …   on …,” inserting the name and surname of the mother and the date on which the statutory declaration was made by her;
@@ -329,12 +337,12 @@ Form 2 shall be the prescribed form of the declaration to be made —
 - (vi) in a section 10A(1)(ff) case, add the words “Pursuant to section 10A(1)(ff) of the Births and Deaths Registration Act 1953”; or
 - (vii) in a section 10A(1)(g) case, add the words “Pursuant to section 10A(1)(g) of the Births and Deaths Registration Act 1953”.
 
-(3)[^c-27f87628c8bc04f58585619267ffe444] In a section 10A(1B)(a) case, the registrar shall enter the particulars to be registered concerning the birth in spaces 1 to 13 on form 1, and call upon the mother and other parent to verify the particulars entered, and to sign the entry in space 14.
+(3)[^c-27f87628c8bc04f58585619267ffe444] In a section 10A(1B)(a) case, the registrar shall enter the particulars to be registered concerning the birth in spaces 1 to 13 on form 1, and call upon the mother and other parent to verify the particulars entered, and to enter their names and surnames[^c-a8cccd7b19acd0e9c1301dc9080a10f9] in space 14.
 
-(4) Where the mother or other parent separately attend, the registrar shall, after their signature —
+(4) Where a mother or other parent provide the particulars separately, the registrar shall, after their name and surname—[^c-8dd7e83a4c1f3059221c02d6ed81830a]
 
-- (i) in a section 10A(1B)(b) case, add the words “Statutory declaration made by on ….” inserting the name of the person acknowledging herself to be the other parent and the date on which the statutory declaration was made by her;
-- (ii) in a section 10A(1B)(c) case, add the words “Statutory declaration made by …on…” inserting the name of the mother and the date on which the statutory declaration was made by her;
+- (i) in a section 10A(1B)(b) case, add the words “Statutory declaration made by on ….” inserting the name and surname[^c-44c60c9edb1161af5b02b57a1cd2a3f0] of the person acknowledging herself to be the other parent and the date on which the statutory declaration was made by her;
+- (ii) in a section 10A(1B)(c) case, add the words “Statutory declaration made by …on…” inserting the name and surname[^c-2f397364b148348c156a8b90895ec0d1] of the mother and the date on which the statutory declaration was made by her;
 - (iii) in a section 10A(1B)(d) case, add the words “Pursuant to section 10A(1B)(d) of the Births and Deaths Registration Act 1953”;
 - (iv) in a section 10A(1B)(e) case, add the words “Pursuant to section 10(1B)(e) of the Births and Deaths Registration Act 1953”;
 - (v) in a section 10A(1B)(f) case, add the words “Pursuant to section 10A(1B)(f) of the Births and Deaths Registration Act 1953”; or
@@ -342,67 +350,67 @@ Form 2 shall be the prescribed form of the declaration to be made —
 
 (5) The registrar shall enter in space 15 the date on which the entry is made, and add the words “On the authority of the Registrar General”.
 
-(6) The registrar shall sign the entry in space 16, and add his official description.
+(6) The registrar shall enter his name and surname[^c-ee7a30d7d8a0b95e883f05f0ee0fc8ab] in space 16, and add his official description.
 
 (7) Where a father, mother or other parent attends to register the birth [^c-4d6b384cd48ddda0f4069d275c84b0da]... before an officer mentioned in regulation 15 (Officers before whom statements may be made) that officer shall—
 
 - (a) call upon the mother, father or other parent to make and sign a statement in form 2 in accordance with the authority of the Registrar General;
-- (b) attest the statement and deliver it to the relevant registrar together with the authority of the Registrar General and also —
+- (b) attest the statement , either by written or electronic signature,[^c-32e3edbb61dd2cd7870514bb45245e7a] and deliver it to the relevant registrar together with the authority of the Registrar General and also—
   - (i) in a section 10A(1)(b)or (c), or 10A(1B)(b) or (c) case, the statutory declaration;
   - (ii) in a case under paragraph (d), (e),(f) or (g) of section 10A(1) a declaration in form 6B and either the parental responsibility agreement in a case mentioned in paragraph (d) or the order mentioned in paragraphs (e) to (g) of that section;
   - (iii) in a case under paragraph (d), (e) or (f) of section 10A(1B) a declaration in Form 6B and either the parental responsibility agreement in a case mentioned in paragraph (d) or the order mentioned in paragraphs (e) to (f) of that section.
 
 (8) Form 6B is the prescribed form of the declaration for the purpose of paragraphs (d) to (g) of section 10A(1) and paragraphs (d) to (f) of section 10A(1B) of the Act.
 
-(9) Upon receiving the documents referred to in paragraph 7 above the relevant registrar shall —
+(9) Upon receiving the documents referred to in paragraph 7 above the relevant registrar shall—
 
 - (a) copy the particulars recorded in the spaces of the particular statement into the corresponding spaces of form 1;
-- (b) enter in space 14 the name of the mother, father or other parent in the form in which the statement was signed and —
+- (b) enter in space 14 the name and surname[^c-97769b03a7dd20fe8406d8d3f58d4857] of the mother, father or other parent in the form in which the statement was signed and—
   - (i) add the words “by declaration dated …”, inserting the date on which the declaration was made and signed; or
   - (ii) in a case under paragraph (b), (c), (d), (e), (f), (ff) or (g) of section 10A(1) make the further addition specified in paragraph 2(b) or under section 10A(1B)(b),(c),(d),(e),(f) or (g) make the further addition specified in paragraph 4;
 - (c) enter in space 15 the date on which the entry is made, adding the words “On the authority of the Registrar General”; and
-- (d) [^c-ec935b71e51692c2636e9287981ce64c]... sign the entry in space 16 and add his official description.[^M_F_a1496554-c777-40ba-922c-2692b56f50f1]
+- (d) [^c-ec935b71e51692c2636e9287981ce64c]... enter his name and surname[^c-f4b5759d3f14710cd5c76bfda48f4e0b] in space 16 and add his official description.[^M_F_a1496554-c777-40ba-922c-2692b56f50f1]
 - (e)[^c-f53aed18cd98fdd9cc6709ef963d081f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (10) In a section 10A(1)(ff) case, or a section 10A(1B)(g) case any reference in these Regulations to the mother shall be to another qualified informant in the case of the death or inability of the mother.
 
 ### 18. Noting of previous entry[^c-18e52734e17972e944b3779891550477][^c-d611a4b8c87a3dba941ea0213fa8c137]
 
-Where the Registrar General has directed that there shall be a re-registration in accordance with this Part of these Regulations, the registrar or superintendent registrar who has custody of the register in which the birth was previously registered shall, when so directed by the Registrar General, enter a note in the margin of the entry with the following words—
+Where the Registrar General has directed that there shall be a re-registration in accordance with this Part of these Regulations, the appropriate registration officer for the register in which the birth is entered,[^c-701902b20dce694ab25a871d794c3ecb] shall, when so directed by the Registrar General, enter a note in the margin of the entry with the following words—
 
 - (i) “Re-registered under section 10A of the Births and Deaths Registration Act 1953 on …” inserting the date of the re-registration; or
 - (ii) “Re-registered under section 10A (1B) of the Births and Deaths Registration Act 1953 on …” inserting the date of the re-registration.
 
 ## PART V — RE-REGISTRATION OF BIRTHS OF LEGITIMATED PERSONS
 
-### 19. Attendance and particulars on re-registration[^c-b6e3e0378066d965c51ce6f2fa269f6d]
+### 19. Particulars on re-registration[^c-b6e3e0378066d965c51ce6f2fa269f6d][^c-f09c939c4025cfdecec0d1a7c853ee0e]
 
 Where under section 14(1) of the Act[^f00015] the Registrar General authorises the re-registration of the birth of a legitimated person–
 
-- (a) except where Regulation 21 or 23 applies, and subject to section 14(2) of the Act[^f00016] (personal attendance as required by the Registrar General), a mother, father or other parent[^c-8292bac22adce6f23a9be29a98aa992f] of the legitimated person shall attend personally at the office of the relevant registrar for re-registration of the birth within such time as the Registrar General may direct;
+- (a) except where Regulation 21 or 23 applies, and subject to section 14(2) of the Act[^f00016] (personal attendance as required by the Registrar General), a mother, father or other parent[^c-8292bac22adce6f23a9be29a98aa992f] of the legitimated person may[^c-7476c0bb5efa3d0dd3cdda27a2d5e0d2] attend personally at the office of the relevant registrar , or may give the particulars on an approved electronic form[^c-8b2d466eead8187ff222ba9929b2f999] for re-registration of the birth within such time as the Registrar General may direct;
 - (b) Regulation 7(2) shall apply as to the particulars to be recorded in respect of the mother, father or other parent[^c-d60b4ce175be0a6949c417785184ce83] except that–
   - (i)[^c-b80741f803fcd31c0ec6af0ceed7acd1] in spaces 6 and 8b of form 1 (occupations) the occupations of the father and mother, or the other parent and mother[^c-e83b4f0863d0dd7c5b3aca3427c242b6] respectively need not be recorded as at both the date of birth and the date of the entry,
   - (ii) in space 7 of form 1, the surname to be recorded in respect of the mother of the child shall be her surname immediately after[^c-6456871bd7d688e7444cdd99a6adf6eb] [^c-10dd6ffbf958f8b3465e3b555f99ec78]... her marriage to, or civil partnership with, the father or[^c-f95ad765ef0cc5cc33c75c7a4c047653] other parent, and
   - (iii)[^c-19756859aabb978910c4d63f15f3c2dc] in space 9(b) of form 1 the surname (if any) to be entered shall be that in which the mother contracted her marriage or civil partnership to the father or other parent [^c-5f99607127985e228aea50aa63d618cf]... of the child prior to re-registration.
 
-### 20. Re-registration where mother, father or other parent attends[^c-6e3cf198cef7e421e4b15fb7bb301f08][^c-fbec96dadeb6c3b0bbf489c671d6b785]
+### 20. Re-registration where mother, father or other parent provides particulars[^c-6e3cf198cef7e421e4b15fb7bb301f08][^c-fbec96dadeb6c3b0bbf489c671d6b785][^c-c1e31e05978175557e71cc7aee98acad]
 
-Where the mother, father or other parent as the case may be, attend at the office of the relevant registrar to re-register a birth, the registrar must —
+Where the mother, father or other parent as the case may be, provide the particulars[^c-17578985da9096f2e14da1a52206d617] to re-register a birth, the registrar must—
 
 - (a) ascertain from them the particulars to be registered and enter them in spaces 1 to 13 of form 1 and;
-- (b) ask whoever is acting as the informant to verify the particulars and to sign the entry in space 14 of form 1;
+- (b) ask whoever is acting as the informant to verify the particulars and enter their name and surname[^c-6cd6b457d9b5396225ad527a084f2af2] in space 14 of form 1;
 - (c) enter in space 15 of form 1 the date on which the entry is made and add the words “On the authority of the Registrar General”; and
-- (d) sign the entry in space 16 of form 1 and add his official description.
+- (d) enter his name and surname[^c-4a3d3a9b21d572f143dc7b2011b80a31] in space 16 of form 1 and add his official description.
 
 ### 21. Making of declaration where parent does not attend[^c-745a5260181639416d2a6d254ac8ef97]
 
 (1) Instead of attending personally at the office of the relevant registrar, a parent may [^c-8eeadadca786ce133fa9702b7ebbe4e4]... verify the particulars required on re-registration in accordance with the following provisions of this Regulation , provided that if the parent is not in England and Wales, he has obtained the written consent of the Registrar General[^c-a19b31b06b4184186e829d3181c14f48].
 
-(2) A parent who is in England or Wales may verify the particulars by making and signing before any registrar other than the relevant registrar a declaration of the particulars on an approved form.
+(2) A parent who is in England or Wales may verify the particulars by making and signing , either by written or electronic signature,[^c-fd8f6d728c44a045fe56ee24fdb5691a] before any registrar other than the relevant registrar a declaration of the particulars on an approved form or an approved electronic form[^c-cb32d3b1c3fc618f98e42fbb77352fe7].
 
-(3) Any such declaration shall be attested by the registrar before whom it is made and sent by him to the relevant registrar.
+(3) Any such declaration shall be attested by the registrar before whom it is made , either by written or electronic signature[^c-91f96344314b0eac1c53c7511b4f9292] and sent by him to the relevant registrar.
 
-(4) A parent who is not in England or Wales may verify the particulars by making and signing before a relevant authority, and sending to the Registrar General, a declaration of the particulars on an approved form.
+(4) A parent who is not in England or Wales may verify the particulars by making and signing , either by written or electronic signature,[^c-54fa28b3405a004c1ee57bff160a5896] before a relevant authority, and sending to the Registrar General, a declaration of the particulars on an approved form or an approved electronic form[^c-f8778bb0bde92e8808ed4a7353249ad6].
 
 (5) In paragraph (4) “relevant authority” means–
 
@@ -418,8 +426,8 @@ On receiving the Registrar General’s authority to re-register a birth together
 
 - (a) copy the particulars recorded in the spaces of the declaration into the corresponding spaces of form 1;
 - (b) enter in space 12 of form 1 the qualification of the informant as “father” or “mother” or “other parent”[^c-3beb832cf7437739d9144a6fd946274c], as the case may be;
-- (c) enter in space 14 of form 1 the name of the declarant in the form in which he signed the declaration and add the words “by declaration dated ”, inserting the date on which the declaration was made and signed;
-- (d) complete the entry as provided in regulation 20(3)(c) and (d).
+- (c) enter in space 14 of form 1 the name and surname[^c-09d8ac500a873ed2178565b694ad1373] of the declarant in the form in which he signed the declaration and add the words “by declaration dated ”, inserting the date on which the declaration was made and signed;
+- (d) complete the entry as provided in regulation 20(c) and (d)[^c-78e35ae31e27fa22c7ee5b5f7ccc658f].
 
 ### 23. Re-registration where particulars not verified by parent[^c-fb4dd4b85f0666d555df8c11a397662b]
 
@@ -427,17 +435,17 @@ Where, in a case to which any of the provisos to section 14(1)[^f00017] of[^c-e0
 
 - (a) copy the particulars recorded in the spaces of the authority into the corresponding spaces of form 1;
 - (b) enter in space 14 the words “On the authority of the Registrar General” without any further entry in that space;
-- (c) enter in space 15 the date on which the entry is made and sign the entry in space 16, adding his official description.
+- (c) enter in space 15 the date on which the entry is made and enter his name and surname[^c-fe8e8d4309553edacc4a956af3388166] in space 16, adding his official description.
 
 (2)[^c-64fb0e76458584748cbf5b383a774109] In this regulation, parent means mother, father or other parent.
 
 ### 24. Noting of previous entry[^c-967ef493ed849833956ee2f6f3980346]
 
-Where the birth of a legitimated person is re-registered in accordance with Regulation 20, 22 or 23 the superintendent registrar or registrar having custody of the register in which the birth was previously registered shall, when so directed by the Registrar General, note in the margin of the previous entry the words “Re-registered under section 14 of the Births and Deaths Registration Act 1953, on ”, inserting the date of the re-registration.
+Where the birth of a legitimated person is re-registered in accordance with Regulation 20, 22 or 23 the appropriate registration officer for,[^c-62b03e1190e36bfdb0c2ec24d5b1c7be] the register in which the birth was previously registered shall, when so directed by the Registrar General, note in the margin of the previous entry the words “Re-registered under section 14 of the Births and Deaths Registration Act 1953, on ”, inserting the date of the re-registration.
 
 ### 25. Certified copies of re-registered entries[^c-fcd563b178f59f9cfa1af5c7e5424e38]
 
-Where an application is made to a superintendent registrar or registrar for a certified copy of the entry of the birth of a legitimated person whose birth has been re-registered in a register in his custody–
+Where an application is made to a appropriate registration officer[^c-7b7528fdc30b8351e8f248ac94fa0672] for a certified copy of the entry of the birth of a legitimated person whose birth has been re-registered [^c-06acbc70e35e1ff7631b642199ccb967]...–
 
 - (a) he shall supply a certified copy of the entry of re-registration;
 - (b) a certified copy of the superseded entry shall not be supplied except with the authority of the Registrar General.
@@ -465,12 +473,12 @@ Where under section 14A of the Act the Registrar General authorises the relevant
 - (b) enter across such of spaces 11 to 14 as are needed for the purpose:—
   - (i) if the re-registration follows a declaration under section 56(1)(a) of the Family Law Act 1986 the words “Pursuant to section 14A of the Births and Deaths Registration Act 1953 on the authority of the Registrar General”; or
   - (ii) if the re-registration follows a declaration under section 56(1)(b) of the Family Law Act 1986 the words “on the authority of the Registrar General”;
-- (c) draw a line through any unused space; and
-- (d) enter in space 15 the date on which the entry is made and sign the entry in space 16, adding his official description.
+- (c) enter[^c-a9e8bfb3ba3891159670021ec7abbc8c] a line through any unused space; and
+- (d) enter in space 15 the date on which the entry is made and enter his name and surname[^c-a7c4d01fb0dd290a9c23f7dc6d840e5e] in space 16, adding his official description.
 
 ### 26B. Noting of previous entry
 
-Where a birth is re-registered in accordance with regulation 26A, the superintendent registrar or registrar having custody of the register in which the birth was previously registered shall, when so directed by the Registrar General, note the margin of the previous entry with the words “Re-registered under section 14A of the Births and Deaths Registration Act 1953, on ”, inserting the date of the re-registration.
+Where a birth is re-registered in accordance with regulation 26A, the appropriate registration officer for[^c-326b40233d711ed8683f96c70cfb3b8e] the register in which the birth was previously registered shall, when so directed by the Registrar General, note the margin of the previous entry with the words “Re-registered under section 14A of the Births and Deaths Registration Act 1953, on ”, inserting the date of the re-registration.
 
 ### 26C. Re-registration where person born at sea
 
@@ -487,9 +495,9 @@ Where under section 14A of the Act the Registrar General authorises the re-regis
 (1) When so directed by the Registrar General acting pursuant to any of the relevant provisions, a superintendent registrar or a registrar shall–
 
 - (a) mark the entry specified in the direction with the word “Adopted” [^c-35af87b8b653af5d76d97d493c8ba418]... followed immediately, where the direction so specifies, by the name, in brackets, of the country in which the adoption order was made;
-- (b) strike through any marking as to adoption in the margin of the entry specified in the direction and underneath write, as may be specified in the direction, the words “Adoption order quashed”, “Adoption order revoked”, “Appeal against adoption order allowed” or “Direction for the marking of this entry revoked”,
+- (b) note the margin of the entry with[^c-7a04ccaab02035ea5402a681f3c93c66], as may be specified in the direction, the words “Adoption order quashed”, “Adoption order revoked”, “Appeal against adoption order allowed” or “Direction for the marking of this entry revoked”,
 
-and, after marking the entry or striking through the marking (as the case may be), the officer concerned shall add his signature and official description.
+and, after marking the entry or making the additional[^c-391e3a1914a7d05276fa975ab91f36d8] marking (as the case may be), the officer concerned shall add his name and surname[^c-22584948c17c004d2444e179c3c4c94f] and official description.
 
 (2) In paragraph (1) “the relevant provisions” means sections 77(6) of, and paragraphs 1(2), 2, 3(2)(a), 4(5)(b), (6)(b) and (9), 5 and 6(2)(b) of Schedule 1 to, the Adoption and Children Act 2002[^c-e7a7a2999435bf4c8248711d76e314fe].
 
@@ -499,7 +507,7 @@ Where–
 
 - (a) a certified copy of an entry of birth relating to an adopted person is given pursuant to section 30(2), 31(2) or 32 of the Act[^f00019];
 - (b) the entry has been marked pursuant to sub-paragraph (a) of paragraph (1) of Regulation 27; and
-- (c) the marking has not been struck through pursuant to sub-paragraph (b) of that paragraph,
+- (c) there is no additional marking[^c-ca3251627600f00a3d5346a2c2836abd] pursuant to sub-paragraph (b) of that paragraph,
 
 the certified copy shall include a copy of the marking.
 
@@ -507,11 +515,11 @@ the certified copy shall include a copy of the marking.
 
 ### 29. Particulars to be registered[^c-5c53a222ec4153679fc647fc57377dd7]
 
-The particulars required to be registered pursuant to section 3A(2)(c) of the Act[^f00020] (registration of births of abandoned children in register at the General Register Office) shall be those required in spaces 1 to 6 in form 8.
+The particulars required to be registered pursuant to section 3A(2)(c) of the Act[^f00020] (registration of births of abandoned children in register at the General Register Office) shall be those required in spaces 3[^c-2f4a6015899078e43a5923d10a272492] to 6 in form 8.
 
 ### 30. Noting of previous entry[^c-6730e08e8ec51df06f6ca894bf304f7e]
 
-Where the Registrar General re-registers a birth under section 3A(5) of the Act the superintendent registrar or registrar having custody of the register in which the birth was previously registered shall, when so directed by the Registrar General, note in the margin of the previous entry the words “Re-registered under section 3A(5) of the Births and Deaths Registration Act 1953 on ”, inserting the date of the re-registration as notified by the Registrar General.
+Where the Registrar General re-registers a birth under section 3A(5) of the Act the appropriate registration officer for[^c-2b1733fe3826a34ed81415475ca20caf] the register in which the birth was previously registered shall, when so directed by the Registrar General, note in the margin of the previous entry the words “Re-registered under section 3A(5) of the Births and Deaths Registration Act 1953 on ”, inserting the date of the re-registration as notified by the Registrar General.
 
 ## PART VIII — REGISTRATION OF STILL-BIRTHS
 
@@ -571,32 +579,32 @@ the relevant registrar shall forthwith register the birth and the particulars, i
 
 (2) The officer before whom the declaration is to be made shall—
 
-- (a) enter in the declaration the particulars required to be registered concerning the still-birth, using an approved form for the purpose;
-- (b) show or read the declaration to the informant and correct any error or omission, requiring the informant to initial any amendment if the declaration is prepared in manuscript, and then to sign the declaration[^c-05a8470bfe7a65ed893e327167cb002d];
-- (c) attest the declaration himself; and
+- (a) enter in the declaration the particulars required to be registered concerning the still-birth, using [^c-d29c22de0e9d8f3daaadc585695cac2b]... approved form or approved electronic form 2B[^c-0a0bdec442e9944c9e9099a9c152b758] for the purpose;
+- (b) show or read the declaration to the informant and correct any error or omission, requiring the informant to initial any amendment if the declaration is prepared in manuscript, and then to sign the declaration[^c-05a8470bfe7a65ed893e327167cb002d] , either by written or electronic signature[^c-fda598b259ee7c495636bf14442d0731];
+- (c) attest the declaration himself , either by written or electronic signature[^c-0b543e87a3e1c90c7ae244b8c84027fc]; and
 - (d) send the declaration and either the certificate in form 10 or the declaration in form 11 to the relevant registrar in accordance with section 11(1B)(b) of the Act.
 
 (3) Except in a case to which regulation 33 applies, where it appears to the relevant registrar that the particulars contained in the declaration are in any material respect not proper to be registered, he shall return the declaration to the officer before whom it was attested together with a note of the matters in which it appears to need amendment, and—
 
-- (a) that officer shall then in the presence of the declarant amend any error by striking out any incorrect particulars and inserting the correct particulars;
-- (b) any amendment so made shall be initialled by the declarant and the declaration shall be returned to the relevant registrar.
+- (a) that officer shall then [^c-5a5f07ded64e952083d38250fe9744cb]... amend any error [^c-5a5f07ded64e952083d38250fe9744cb]... and insert[^c-b4ee0f39f8ecb02bdf9ac9366136612b] the correct particulars;
+- (b) any amended[^c-09379cad41b5d454cfcd68e7398b3607] declaration shall be returned to the relevant registrar.
 
 (4) On receiving the declaration and either the certificate in form 10 or the declaration in form 11 the registrar shall, subject to paragraph (3), enter the particulars of the birth in the register in the following manner—
 
-- (a) in spaces 1 and 3 to 13 of form 9, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected, omitting any incorrect particular which has been struck out and the initials of the declarant;
+- (a) in spaces 1 and 3 to 13 of form 9, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected[^c-828fc91942261731e302c8d6e9041a13]...;
 - (b) in space 2 of form 9, he shall enter the cause of death and nature of the evidence that the child was still-born—
   - (i) if he has received a certificate in form 10, as they appear in that certificate; or
-  - (ii) if he has received a declaration in form 11, as they appear in the corresponding spaces of the declaration for the purposes of section 9(1) of the Act, except that where those particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected, omitting any incorrect particular which has been struck out and the initials of the declarant.
+  - (ii) if he has received a declaration in form 11, as they appear in the corresponding spaces of the declaration for the purposes of section 9(1) of the Act, except that where those particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected[^c-e2f74019f738bfe7723f0b3412a399f8]....
 - (c) in space 14 of form 9—
-  - (i) he shall enter the name of the declarant in the form in which he signed the declaration and shall add the words “by declaration dated….”, inserting the date on which the declaration was made and signed;
+  - (i) he shall enter the name and surname[^c-3bbf7cd4cc1dc72fcbdf165977bda7ad] of the declarant in the form in which he signed the declaration and shall add the words “by declaration dated….”, inserting the date on which the declaration was made and signed;
   - (ii) if, pursuant to section 9(4) of the Act, a request made under paragraph (b) or (c) of section 10(1) , or paragraphs (b) or (c) of section 10(1B)[^c-99c80e4e09aed8868874e1b43a0009a9] of the Act was included in the declaration, he shall after the words required by head (i) make the same addition as, on completion of registration under regulation 10, would be required under (as the case may be) head (ii) or (iii) of paragraph (1)(b) or (ii) or (iii) of paragraph (1)(c)[^c-173e2b67ec5528710195c905445ef9f0] of that regulation;
   - (iii)[^c-beee0e4c73d013d230f9e156bf92fca4] if, pursuant to section 9(4A) of the Act, a request made under section 10ZA of the Act was included in the declaration, he shall after the words required by head (i) make the same addition as, on completion of registration under regulation 10, would be required under paragraph 1(d) of regulation 10[^c-0f162a25584419e28cbc3f9416fb1027];
 - (d) in space 15 of form 9 he shall enter the date on which the entry is made; and
-- (e) in space 16 of form 9 he shall sign the entry, adding his official description.
+- (e) in space 16 of form 9 he shall enter his name and surname[^c-2403350baab664468b3d5f71a4243d35], adding his official description.
 
 ### 35. Registration on coroner’s notification where no inquest is held[^c-e2636e20d97587586458e1045bafc27a]
 
-(1) Where, in relation to[^c-a462700f8fc14dfd243baa8dd6e0658d] a still-birth which has not already been registered, the relevant registrar receives from a coroner notification that he does not intend to hold an inquest, the registrar shall, subject to paragraph (2)[^c-2975a3eff9c839daab745d9002200682], take such action as may be required to register the still-birth [^c-e00804dcbd449551904a81042fe94c14]... on form 9 in the presence of a qualified informant, entering the particulars required in spaces 1 to 13 in accordance with Regulation 34(2) or, if a declaration is made for the purposes of section 9(1) of the Act, in accordance with regulation 34A(4)[^c-17bad6c31d8e77057ce4d0dfda41c840].
+(1) Where, in relation to[^c-a462700f8fc14dfd243baa8dd6e0658d] a still-birth which has not already been registered, the relevant registrar receives from a coroner notification that he does not intend to hold an inquest, the registrar shall, subject to paragraph (2)[^c-2975a3eff9c839daab745d9002200682], take such action as may be required to register the still-birth [^c-e00804dcbd449551904a81042fe94c14]... on form 9 [^c-415023333b5e33588284a5d044324efc]..., entering the particulars required in spaces 1 to 13 in accordance with Regulation 34(2) or, if a declaration is made for the purposes of section 9(1) of the Act, in accordance with regulation 34A(4)[^c-17bad6c31d8e77057ce4d0dfda41c840] as provided by the qualified informant[^c-9979c6e8d4bf85502c80a62b21e28bf1].
 
 (2) Where the coroner–
 
@@ -614,20 +622,20 @@ the registrar shall enter in space 2 of form 9 the cause of death precisely as s
 - (a) in spaces 1 a, 1b[^c-fd5b9c6291badad8f7731961c6ea95de] and 3 to 10, he shall enter, precisely as stated in the coroner’s certificate, the particulars contained in the certificate as the particulars to be entered in the respective spaces;
 - (b) in space 2, he shall enter the cause of death precisely as stated in the coroner’s certificate followed by the words “Certificate after inquest held on ”, inserting the date of the inquest as stated in the certificate;
 - (c) in spaces 11 and 12 together, he shall enter the name, surname and description of the coroner;
-- (d) he shall draw a line through spaces 13 and 14;
+- (d) he shall enter[^c-fa0a76763e973780a7746a8bfb57f33c] a line through spaces 13 and 14;
 - (e) in space 15, he shall enter the date on which the entry is made;
-- (f) in space 16 he shall sign the entry and add his official description.
+- (f) in space 16 he shall enter his name and surname[^c-dca2380da152c9bbbf6122a14c695b72] and add his official description.
 
 (2)[^c-1a29d2c473e46bb629930405c92eb7de] If the still-birth has already been registered, the relevant registrar shall register the still-birth and the particulars in accordance with paragraph (1) without making any alteration of the original entry.
 
 ### 37. Noting of previous entry after coroner’s certificate after inquest[^c-78a8ac310d08f24285c27c9b0b89cbe7]
 
-Where, in any case to which Regulation 36 applies, the registrar ascertains that an entry in respect of the child has previously been made in any register of live-births, still-births or deaths he shall, after registering the still-birth in accordance with that Regulation–
+Where, in any case to which Regulation 36 applies, the appropriate registration officer[^c-9b542c943ef2b0be2cc2a30165b39fcb] ascertains that an entry in respect of the child has previously been made in any register of live-births, still-births or deaths he shall, after registering the still-birth in accordance with that Regulation–
 
-- (a) if the previous entry is in a still-birth register in his custody, write in the margin of the previous entry the words “Re-registered on coroner’s certificate at entry No ”, inserting the number of the new entry;
-- (b) if the previous entry is in a live-birth or death register in his custody, write in the margin of the previous entry the words “This entry relates to a still-birth and is registered at entry No in the still-birth register No ”, inserting the numbers of the new entry and of the register;
-- (c) if the previous entry is in a live-birth or death register in the custody of a superintendent registrar, give him a copy of the new entry together with particulars of the previous entry whereupon the superintendent registrar shall write in the margin of the previous entry the words “This entry relates to a still-birth and is registered at entry No in the still-birth register No ”, inserting the numbers of the new entry and of the register;
-- (d) if the previous entry is in a still-birth register in the custody of the Registrar General, send to the Registrar General a copy of the new entry together with particulars of the previous entry.
+- (a) if the previous entry is in a still-birth register , enter[^c-5bde980c566693f9c1fbcb23fee1f48e] in the margin of the previous entry the words “Re-registered on coroner’s certificate at entry No ”, inserting the number of the new entry;
+- (b) if the previous entry is in a live-birth or death register , enter[^c-25d162ab820df58c985b049507f99863] in the margin of the previous entry the words “This entry relates to a still-birth and is registered at entry , as applicable[^c-aa7e43e752434b464307aa5104157341] No in the still-birth register No ”, inserting the numbers of the new entry and of the register;
+- (c) if the previous entry is in a live-birth or death register in the custody of a superintendent registrar, give him a copy of the new entry together with particulars of the previous entry whereupon the superintendent registrar shall enter[^c-c85d4c65a5552a672c965ab4e68a5563] in the margin of the previous entry the words , as applicable[^c-34988770967887cab2a104b72a5dac0e] “This entry relates to a still-birth and is registered at entry No in the still-birth register No ”, inserting the numbers of the new entry and of the register;
+- (d)[^c-c1fcbf0526cd54ac4e5d412f5517c357] if the previous entry is in a still-birth register kept by the Registrar General, he shall provide the details of the new entry together with particulars of the previous entry to the Registrar General.
 
 ## PART IX — DISPOSAL OF BODIES OF STILL-BORN CHILDREN
 
@@ -664,7 +672,7 @@ The particulars concerning a death required to be registered pursuant to section
   - (i) the registrar is given a confirmed attending practitioner’s certificate, or a medical examiner’s certificate, and
   - (ii) the registrar is not required to invite the medical examiner to issue a revised confirmed attending practitioner’s certificate, or a revised medical examiner’s certificate.
 
-(1A) The registrar shall register the death and the particulars, if not previously registered, in the presence of the informant on form 13, entering the particulars required in spaces 1 to 7 and 9 in accordance, where applicable, with the following provisions of this regulation.
+(1A) The registrar shall register the death and the particulars, if not previously registered, [^c-c1b008cd96498830308abb32c4d9501e]... on form 13, entering the particulars required in spaces 1 to 7 and 9 in accordance, where applicable, with the following provisions of this regulation.
 
 (2) In space 1 (date and place of death)–
 
@@ -694,13 +702,13 @@ The particulars concerning a death required to be registered pursuant to section
 
 (5) After entering the required particulars in spaces 1 to 7 and 9[^c-9eefd5c1157508f84ec3bca34c21cf11], the registrar shall call upon the informant to verify the particulars in spaces 1 to 7.
 
-(6) If any error has been made in those particulars, the registrar shall, in the presence of the informant, make the necessary correction as provided in Regulation 54 when the entry is being prepared in manuscript[^c-1855027fd49edaaf5f665f9a43d4bd00].
+(6)[^c-5231efbe89652c4b65c28fa865989f21] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (7) The registrar shall then–
 
-- (a) call upon the informant to sign the entry in space 8[^c-0858740cbbf2f1ea1180a85380d6fba9];
+- (a)[^c-30fb5b463bed7b48ba64e5c94eec2335] enter the informant’s name and surname in space 8;
 - (b) enter in space 10 the date on which the entry is made; and
-- (c) sign the entry in space 11, adding his official description.
+- (c) enter his name and surname[^c-9123a14cbf894cfd5c11438c31827c00] in space 11, adding his official description.
 
 ### 42A. Declaration and registration under section 23A of the Act[^c-e5690aca640423abb9511f134f4f1568]
 
@@ -708,23 +716,23 @@ The particulars concerning a death required to be registered pursuant to section
 
 (2) The officer before whom the declaration is to be made shall—
 
-- (a) enter in the declaration the particulars required to be registered concerning the death, using an approved form for the purpose;
-- (b) show or read the particulars entered on the form to the informant and correct any error or omission, where the declaration is being prepared in manuscript[^c-759e3fe53c9fddeddfcba6c30175a0c6] requiring the informant to initial any amendment and then to sign the declaration;
-- (c) attest the declaration himself; and
+- (a) enter in the declaration the particulars required to be registered concerning the death, using [^c-a3faf7d88ff256d6324d4266f5227e7c]... approved form or approved electronic form 2A[^c-4870793139f5d0371c473103cd7030a9] for the purpose;
+- (b) show or read the particulars entered on the form to the informant and correct any error or omission, where the declaration[^c-759e3fe53c9fddeddfcba6c30175a0c6] , either by written or electronic signature[^c-6e687245aa26e94cddf43f204d025b6b] is being prepared in manuscript requiring the informant to initial any amendment and then to sign the declaration;
+- (c) attest the declaration himself , either by written or electronic signature[^c-9406ba4d6d7debe3b920a9b3cc7e5a1c]; and
 - (d) send the declaration to the relevant registrar in accordance with section 23A(3) of the Act.
 
 (3) Where[^c-1e8b065e655da0a737c8ad4ef5a1bdc2] it appears to the relevant registrar that the particulars contained in the declaration are in any material respect not proper to be registered, he shall return the declaration to the officer before whom it was attested together with a note of the matters in which it appears to need amendment, and—
 
-- (a) that officer shall then [^c-1c497eceeb23d22e712d240ad13ec97e]... amend any error by striking out any incorrect particulars and inserting the correct particulars;
-- (b) any amendment so made shall be initialled by the declarant and the declaration shall be returned to the relevant registrar.
+- (a) that officer shall then [^c-1c497eceeb23d22e712d240ad13ec97e]... amend any error [^c-911b6b1d8619665b648e9c79b474e1f0]... and insert[^c-45a4b34c39fb06284ad023c792f39102] the correct particulars;
+- (b) any amended[^c-ba5eef103fee821324f3bb0c106cea85] declaration shall be returned to the relevant registrar.
 
 (4) On receiving the declaration the registrar shall, subject to paragraph (3), enter the particulars of the death in the register in the following manner—
 
-- (a) in spaces 1 to 7 of form 13, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected, omitting any incorrect particular which has been struck out and the initials of the declarant;
+- (a) in spaces 1 to 7 of form 13, he shall enter the particulars as appearing in the corresponding spaces of the declaration, except that where any particulars have been corrected in pursuance of paragraph (3) he shall enter in the register only the particulars as corrected[^c-2d1913874e0b9c56c240b2513ed061a8]...;
 - (b) in space 9[^c-d756ef90c5f1d06019fa57d8982db0bb] of form 13 he shall enter the cause of death as it appears in the confirmed attending practitioner’s certificate or in the medical examiner’s certificate given to the registrar in accordance with regulations under section 20 of the 2009 Act[^c-271c28618b78e0b292809e69169661a2];
-- (c) in space 8[^c-e2ed0987aced78a129df05afffa11409] of form 13 he shall enter the name of the declarant in the form in which he signed the declaration and shall add the words “by declaration dated ”, inserting the date on which the declaration was made and signed;
+- (c) in space 8[^c-e2ed0987aced78a129df05afffa11409] of form 13 he shall enter the name and surname[^c-dc1f1da24c57c4899d406d0ff4faf753] of the declarant in the form in which he signed the declaration and shall add the words “by declaration dated ”, inserting the date on which the declaration was made and signed;
 - (d) in space 10 of form 13 he shall enter the date on which the entry is made; and
-- (e) in space 11 of form 13 he shall sign the entry, adding his official description.
+- (e) in space 11 of form 13 he shall enter his name and surname[^c-a5ad1a1dc0acbaab6efb02f63c802d94], adding his official description.
 
 ### 43. Registration where inquest is not held[^c-fa3f8c12d739164f7a6aceb97c5b956d]
 
@@ -762,15 +770,12 @@ as the case may be, inserting in the places provided the name, surname and descr
 (3) On receipt of the coroner’s certificate the registrar shall register the death and the particulars in form 13, in accordance with regulation 45, except that—
 
 - (a) in space 7.(a) the registrar shall enter the words “Certificate received from .. .. pursuant to section 23(4) of the Births and Deaths Registration Act 1953.”, inserting the name and surname of the coroner in the place provided as stated in the certificate from the coroner;
-- (b) in spaces 7.(b), 7.(c) the registrar shall enter no particulars and draw a line through those spaces;
+- (b) in spaces 7.(b), 7.(c) the registrar shall enter no particulars and enter[^c-7ecf99811bfdce8f2fefa5750f21964f] a line through those spaces;
 - (c) in space 9 the registrar shall enter the cause of death precisely as stated in the certificate from the coroner, in accordance with regulation 43(2).
 
 ### 44. Noting of existing entry on coroner’s notification of cause of death[^c-fce78c3309b248e543c191c3526e1b7a]
 
-Where the registrar receives a notification as mentioned in Regulation 43(1)[^c-ab1ff80aa245e3e2f7e5d92f3d2d0ae3] in respect of a death which he has already registered on the information of a qualified informant–
-
-- (a) if the register containing the entry is in his custody, he shall, without altering the entry in space 9[^c-975fb558e27ad0a9ab2dfa5d675045ae] of form 13, enter in its margin the words “ Inquest discontinued under section 4 of the Coroners and Justice Act 2009 by .. ..[^c-73da959c1db1148a1845c2ccd207acf9]”, inserting the name, surname and description of the coroner, followed by the words “and cause of death disclosed as ”, inserting the cause of death as certified by the coroner;
-- (b) if the register containing the entry is in the custody of the superintendent registrar, he shall deliver the notification to the superintendent registrar who shall, without altering the entry of the death, enter in its margin the particulars required by paragraph (a).
+Where the relevant registration officer[^c-0b02ee17c20caa8d4b20ac2d7fdfe23f] receives a notification as mentioned in Regulation 43(1)[^c-ab1ff80aa245e3e2f7e5d92f3d2d0ae3] in respect of a death which is[^c-605e03e72e8ce2be0236cf3323a8df73] already registered on the information of a qualified informant he shall, without altering the entry in space \[9\]2 of form 13, enter in its margin the words \[“Inquest discontinued under section 4 of the Coroners and Justice Act 2009 by.. ..”\], inserting the name, surname and description of the coroner, followed by the words “and cause of death disclosed as …”, inserting the cause of death as certified by the coroner[^c-ba90ac41f8ce8bbc6176c8bcbd4fb9dc].
 
 ### 44A. Registration after receipt of declaration and coroner’s notification of cause of death[^c-ad4e607f3d9799e9f54b9aaa020d36df]
 
@@ -784,16 +789,13 @@ Where the relevant registrar receives with reference to a death a coroner’s ce
 - (b) in space 7–
   - (i) subject to head (ii) below, he shall enter the words “Certificate received from ”, inserting the name, surname and description of the coroner followed by the words “Inquest held on ”, inserting the date of inquest as stated in the certificate,
   - (ii) if the inquest was adjourned, instead of the words “Certificate received from” he shall enter the words “Certificate on inquest adjourned received from”,
-- (c) he shall draw a line through space 8[^c-c2ec3db47344e5d08301afeee89c1b5c];
+- (c) he shall enter[^c-11d046186f2b995be2ed8812d7a03ae9] a line through space 8[^c-c2ec3db47344e5d08301afeee89c1b5c];
 - (d) in space 10, he shall enter the date on which the entry is made;
-- (e) in space 11, he shall sign the entry and add his official description.
+- (e) in space 11, he shall enter his name and surname[^c-3b03bb4191673292bb4f866832ce162a] and add his official description.
 
 ### 46. Noting of previous entry on registration after inquest[^c-1bc70734416b6d1a722835f3eac0504c]
 
-Where under regulation 45 [^c-790aaae7611d23e4ea6b718dfd66c788]... the registrar registers a death which has already been registered on the information of a qualified informant–
-
-- (a) if the registrar has custody of the register containing the previous entry, he shall, without altering that entry, write in its margin the words “Re-registered on coroner’s certificate at entry No ”, inserting the number of the new entry;
-- (b) where the previous entry is in a register in the custody of a superintendent registrar, he shall give him a copy of the new entry together with particulars of the previous entry whereupon the superintendent registrar shall, without altering the previous entry, write in its margin the words “Re-registered on coroner’s certificate at entry No in register No ”, inserting the number of the new entry and of the register.
+Where under regulation 45 [^c-790aaae7611d23e4ea6b718dfd66c788]... the registrar registers a death which has already been registered on the information of a qualified informant the appropriate registration officer shall, without altering that entry, enter in its margin the words “Re-registered on coroner’s certificate at entry No … … … ...”, inserting the number of the new entry.[^c-861515d0bbb8b7f70711918be0499650]
 
 ### 47. Registration after twelve months[^c-0e41d962f1c222c3a3fc867496b35152][^c-d12bcdb815b0642aac84b49c36c063c4]
 
@@ -849,23 +851,15 @@ The form of a certificate of a registrar for the purposes of section 24(2) of th
 
 ### 53. Time when entry is complete[^c-5cafbcec3185a1e5c8d81105f353d646]
 
-An entry of a birth or death made by a registrar shall for the purposes of these Regulations be deemed to have been completed when the registrar has signed the entry and added his official description.
+An entry [^c-db5659916dd046f3992a942013f213a7]... made by a registrar shall for the purposes of these Regulations be deemed to have been completed when the registrar has entered his name and surname in[^c-fde823d2864e417b12f61cf17330e29e] the entry ,[^c-f8afc012c23eb5a1b615032e9061dcce] added his official description and submitted it into the register[^c-e2a596e6aa66e4c5fe6288926f49bd5d].
 
-### 54. Correction of entry before completion[^c-418071cd7e416216762ac359cfdf902e]
+### 54. Correction of entry before completion[^c-5ae12d3235d8f1b26ec6124da37c002b]
 
-(1) Where under these Regulations a registrar is required to correct an error in an entry , which he is preparing in manuscript[^c-cbed03753bf016f2286f3ff9aca2fcfa] of a birth or death before the completion of the entry, he shall, subject to paragraph (2), make the correction in the following manner–
-
-- (a) if a word is incorrect, he shall strike it out by a line drawn through it, but so that the word remains legible, and shall write the correct word above it;
-- (b) if in any group of figures one or more is incorrect, he shall strike out all the figures by a line drawn through them, but so that they remain legible, and shall write the correct figures above them;
-- (c) if a word has been omitted, he shall place a caret where the omission occurs and above the caret he shall write the omitted word, except that if there is sufficient space he shall write the word where the omission occurs and underline it;
-- (d)[^c-16f49ae00b0ece7aed1fa42057135826] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- (e) if the particulars required to be entered in any two spaces have been inadvertently transposed, the registrar shall, without any other correction, write in the margin of the entry a note of the error in the following form: “The particulars in and inadvertently transposed”, inserting the numbers of the spaces and adding his initials.
-
-(2) If it appears that an error has been made in his signature, the informant shall make the correction[^c-82f386910a1da7adae514e4ff951c149]....
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 55. Correction of minor clerical errors after completion[^c-d87f444de81e9be6981b1aaabf6d73f8]
 
-(1) Where it appears or is represented to the superintendent registrar or the registrar that in any completed entry made [^c-5edba2fdf4b1cfc6207a9000a485a7d7]... in a register of live-births, still-births or deaths in his custody there is any clerical error to which this Regulation applies he shall, correct the error as provided in regulation 55(3)[^c-21bfffc5ea13d369d00b1cc7a8be6955].
+(1) Where it appears or is represented to the appropriate registration officer[^c-41d5249bab32daa3447f9dfc7b90eefa] that in any completed entry made [^c-5edba2fdf4b1cfc6207a9000a485a7d7]... in a register of live-births, still-births or deaths [^c-10e26099cbe5ea90251d75bec0dec58c]... there is any clerical error to which this Regulation applies he shall, correct the error as provided in regulation 55(3)[^c-21bfffc5ea13d369d00b1cc7a8be6955].
 
 (2) The clerical errors to which this Regulation applies are–
 
@@ -875,7 +869,7 @@ An entry of a birth or death made by a registrar shall for the purposes of these
 
   made on entering the particulars other than by copying from a document specified in sub-paragraph (f);
 - (b) the incorrect statement or omission–
-  - (i) in the date of registration, of the day or the month (but not both) provided it is evident from the preceding and succeeding entries which day or month should have been inserted,
+  - (i) in the date of registration, of the day or the month (but not both) [^c-60ff96c191e0de2d4762a5e5962c176d]...,
   - (ii) of the year of the birth or death to which an entry relates or of the year of registration (but not of both);
 - (c) the omission of all the words required to be added, in space 14 of a birth entry, under these Regulations[^c-baf1f3618b5a7f46e7df608c07e1b88c];
 - (cc)[^c-7dc609ad65a7131214329f1e67de955e] omission of the words required to be added in space 15 of a birth entry under these Regulations[^c-110934b131dcc20c5c9c041521737c10];
@@ -890,49 +884,50 @@ An entry of a birth or death made by a registrar shall for the purposes of these
   - (ii) a certificate of name given in baptism, or a certificate of name given other than in baptism, delivered in pursuance of section 13(1) of the Act[^f00031],
   - (iii) a certificate of cause of death, confirmed attending practitioner’s certificate, or medical examiner certificate,[^c-df5b41668e24b96af822c12c62c92f9c]
   - (iv) a doctor’s or midwife’s certificate of still-birth,
-  - (v) a coroner’s notification that an investigation into a death has been discontinued under section 4 of the 2009 Act[^c-def4d6fa84f31b4797363b9f216bfed2]; or
-  - (vi) a coroner’s certificate after inquest;
+  - (v) a coroner’s notification that an investigation into a death has been discontinued under section 4 of the 2009 Act[^c-def4d6fa84f31b4797363b9f216bfed2]; [^c-8105877568cf99214582bdd075d99663]...
+  - (vi) a coroner’s certificate after inquest; or[^c-3edc36cdac0afecf2adb2e4630f557b8]
+  - (vii)[^c-d472aabd5702bcf3615f28db84b51c87] a coroner’s certificate sent under section 23 of the Act;
 - (g)[^c-db2d901c3afccbe90bb7160911e5e5d5] any error, in space 14 of a birth entry, in copying the date of a statutory declaration as required by regulations 10(1)(b)(ii) or (iii), or 10(1)(c)(ii) or (iii) or 17(2)(b)(i) or (ii), or 17(4)(i) or (ii)
 
 and the references in this paragraph to provisions of these Regulations include any corresponding provision of regulations revoked by these Regulations.
 
-(3)[^c-a1d5c0def4fdffe15daa731ebcecaec7] Where any correction is made under paragraph (1), the superintendent registrar or registrar concerned shall enter a marginal note providing details of the correction and where an error has occurred the following wording shall apply—
+(3)[^c-a1d5c0def4fdffe15daa731ebcecaec7] Where any correction is made under paragraph (1), the appropriate registration officer[^c-30940f5d54b5488d961c97824f030ab6] shall enter a marginal note providing details of the correction and where an error has occurred the following wording shall apply—
 
-> In space \[or column\].. .. corrected to.. .. on .. ..by me .. .. registrar \[or superintendent registrar\]
+> In space \[or column\].. .. corrected to.. .. on .. ..by me .. .. registrar \[or superintendent registrar or Registrar General[^c-1457eaa300f20a02692e56da984d37ae]\]
 
-and the registrar or superintendent registrar shall complete and sign the note in the places provided;
+and the appropriate registration officer[^c-b23c2885c8d8580842906ec7bcbe3ffe] shall complete and enter his name and surname after[^c-61da3ee03dc2bbf80e39a0aa7a77453f] the note in the places provided;
 
-where an omission has occurred the following wording shall apply —
+where an omission has occurred the following wording shall apply—
 
-> In space \[or column\] .. .. for .. .. read .. .. corrected on .. .. by me .. .. registrar \[or superintendent registrar\]
+> In space \[or column\] .. .. for .. .. read .. .. corrected on .. .. by me .. .. registrar \[or superintendent registrar or Registrar General[^c-8f9e539a7308615128e151e286625b36]\]
 
-and the registrar or superintendent registrar shall complete and sign the note in the places provided; and
+and the appropriate registration officer[^c-9af54949a5f9f9753495ce28e2d439cf] shall complete and enter his name and surname after the note in the places provided; and
 
-where particulars have been transposed the following wording shall apply —
+where particulars have been transposed the following wording shall apply—
 
 > The particulars in .. .. .. and .. .. inadvertently transposed
 
 ,
 
-and the registrar or superintendent registrar shall complete and sign the marginal note.
+and the registrar or superintendent registrar shall complete and enter his name and surname after the marginal note.
 
 (4)[^c-8d3acaaf6e76c3f15f9798b6f9e6e879] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 56. Correction of other minor clerical errors after completion[^c-1c3d654978e569b411d85084c58d93e0]
 
-(1)[^c-5631f3ac81f4ae21be6a3f5eeca73ace] Where it appears or is represented to the superintendent registrar or the registrar that there is any clerical error to which this regulation applies in a completed entry made on the information of a qualified informant in a register of live-births in his custody, he shall correct the error [^c-c2c677e853cae14db1265d6d430055ab]....
+(1)[^c-5631f3ac81f4ae21be6a3f5eeca73ace] Where it appears or is represented to the appropriate registration officer[^c-f1e9c35fed6cbac074027d5861135b4d] that there is any clerical error to which this regulation applies in a completed entry made on the information of a qualified informant in a register of live-births [^c-0427c881f551e7cd8f73ad8e3b30205f]..., he shall correct the error [^c-c2c677e853cae14db1265d6d430055ab]....
 
 (2)[^c-91da9e9f63f1e907573089a581a21ebb] Where an error is corrected in accordance with paragraph (1) the following wording shall apply—
 
-> In space \[or column\] .. ..corrected to .. .. on .. .. by me .. .. registrar \[or superintendent registrar\] [^c-51d9118275a5aebd21a28f83c9838540]...
+> In space \[or column\] .. ..corrected to .. .. on .. .. by me .. .. registrar \[or superintendent registrar or Registrar General[^c-5d48e4d71155a4440c0a1caa8367680c]\] [^c-51d9118275a5aebd21a28f83c9838540]...
 
 ,
 
 and where an omission is corrected in accordance with paragraph (1) the following wording shall apply—
 
-> In space \[or column\] .. .. for .. .. read.. .. corrected on .. .. by me .. .. registrar \[or superintendent registrar\] [^c-51d9118275a5aebd21a28f83c9838540]...
+> In space \[or column\] .. .. for .. .. read.. .. corrected on .. .. by me .. .. registrar \[or superintendent registrar or Registrar General\] [^c-51d9118275a5aebd21a28f83c9838540]...
 
-and the registrar or superintendent registrar shall complete and sign the note in the places provided.
+and the appropriate registration officer[^c-875b16ce2cd77c24d5f93cd4594b8ab3] shall complete and enter his name and surname after[^c-8d3d8dde7e4725c7101dc670082c35ef] the note in the places provided.
 
 (3) This[^c-751238ec0949065b4d45f07a486f0efb] Regulation applies to the following clerical errors–
 
@@ -942,7 +937,7 @@ and the registrar or superintendent registrar shall complete and sign the note i
   - (iii) in space 6, in the father’s or other parent’s[^c-70185d66635b7b72a7d0fd2ca144b3aa] occupation,
   - (iv)[^c-fc3d3c8e947a7b04a2e674ba93154ea8] in space 8a, in the mother’s place of birth and in space 8b in the mother’s occupation,
   - (v) in space 10, in the mother’s usual address,
-  - (vi) in space 12, in the qualification of the informant, unless neither the father nor the mother, nor the other parent[^c-fe09b44598b56f916ea3fdb6287636fb] provided the identity of the informant is clear from the signature in space 14 and this is consistent with the information in space 4 or 7,
+  - (vi) in space 12, in the qualification of the informant, unless neither the father nor the mother, nor the other parent[^c-fe09b44598b56f916ea3fdb6287636fb] provided the identity of the informant is clear from the information[^c-fb2ee19719ee348053fcfe2d02333932] in space 14 and this is consistent with the information in space 4 or 7,
   - (vii) in space 13, in the usual address of informant,
 - (b) in a death entry (form 13)–
   - (i) in space 1, in the date or place of death, but not both, provided the corrected place of death is within the sub-district in which the death was registered and the corrected date of death is within 12 months of the date of registration,
@@ -950,7 +945,7 @@ and the registrar or superintendent registrar shall complete and sign the note i
   - (iii) in space 4, in the deceased’s maiden surname,
   - (iv) in space 5, consisting of the incorrect statement or omission of one, but not both, of the date or place of birth but, in the case of an incorrect statement of the former[^c-cc75f367851dbee0b2e40400a3845163] only if the date is not corrected by more than one year,
   - (v) in space 6, consisting of the incorrect statement or omission of the occupation of the deceased or of the deceased’s husband or wife or civil partner[^c-a15fc454992f5e46308707c4efa0b500] or parents or of the usual address of the deceased or of the omission of the words “son \[or daughter\] of ” and of the names and surnames of the deceased’s parents,
-  - (vi) in space 7(a), in the informant’s name or surname provided this is consistent with the signature in space 9,
+  - (vi) in space 7(a), in the informant’s name or surname provided this is consistent with the information in space 8[^c-0fffd39287d813d1edeb951fb5665f71],
   - (vii) in space 7(c), in the informant’s usual address.
 
 (4)[^c-91ca35057e250ce3a9bf88faae7eb37e] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -959,54 +954,63 @@ and the registrar or superintendent registrar shall complete and sign the note i
 
 ### 57. Correction of other clerical errors after completion[^c-bbea6d12a762084282e5082487f245ec]
 
-(1) Where it appears or is represented to a superintendent registrar or a registrar that in a completed entry made [^c-71571c365b7e47001c1b9e47dc588d9f]..., on the information of a qualified informant, in a register of live-births, still-births or deaths in his custody, there is a clerical error other than one to which Regulation 55[^c-175808d76f5ce02ee3a087919a90bf4d], 56 , 58A[^c-e6f59941551368181a5ace65f1febcb1] or 59(2) applies, he shall send a report to the Registrar General and shall include with his report–
+(1) Where it appears or is represented to the appropriate registration officer[^c-bb2d1f7ecf12f62bf35fe1ba57f0d87a] that in a completed entry made [^c-71571c365b7e47001c1b9e47dc588d9f]..., on the information of a qualified informant, in a register of live-births[^c-f0018fce99df4812b111808d304e30f3]... or deaths [^c-5f3fb39debf65ba519fdd35d1a4771c2]..., there is a clerical error other than one to which Regulation 55[^c-175808d76f5ce02ee3a087919a90bf4d], 56 , 58A[^c-e6f59941551368181a5ace65f1febcb1] or 59(2) applies, he shall send a report to the Registrar General and shall include with his report–
 
 - (a) such evidence as the Registrar General may require for the purpose of verifying the facts;
 - (b)[^c-dafe951aeca47c8e2fb344dbcf7fd9c9] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- (c) a copy of the entry.
+- (c)[^c-35000ab75600754cd0139523fb71813a] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2) On receiving the authority of the Registrar General the superintendent registrar or the registrar concerned shall correct the error [^c-6dc5528db9b0bab6ccab77b6c76e2998]...[^c-70fd8156393867b9d615bf655fd5e8c7]....
+(2) On receiving the authority of the Registrar General the appropriate registration officer[^c-4b5706b3f93de464cdea809ca0f174a7] shall correct the error [^c-6dc5528db9b0bab6ccab77b6c76e2998]...[^c-70fd8156393867b9d615bf655fd5e8c7]....
 
-(3)[^c-e10889a9607fbfbcdb5df110a10ec8df] Where any correction is made under paragraph (2) the registrar or the superintendent registrar concerned shall—[^c-6180a4bdfaa54cc73783c569b98f2f6e]
+(2A)[^c-47bcb944ec1d4bcd5fdd3a80a7bc6e3b] Where it appears or is represented to the Registrar General that in a completed entry, made on the information of a qualified informant, in a register of still-births, there is a clerical error other than one to which regulation 55, 56, 58A or 59(2) applies, he shall request from the relevant registration officer such evidence as may be required for the purpose of verifying the facts and shall correct the error.
+
+(3)[^c-e10889a9607fbfbcdb5df110a10ec8df] Where any correction is made under paragraph (2) or (2A), the appropriate registration officer[^c-0cdd9f8138462bbb0b1e9e341d42a8cb] [^c-3a5a1ae51faf789f6f5f7d771c5340df]... shall—[^c-6180a4bdfaa54cc73783c569b98f2f6e]
 
 - (a) enter a marginal note in the following form—
 
   “In space \[or column\] .. .. corrected to .. .. on .. .. by me .. .. \[registrar or superintendent registrar\] on authority of the Registrar General”;
-- (b) complete and sign the note in the places provided; and
+- (b) complete and enter his name and surname after[^c-5d3dbad808dfb5101b5ff3f7985dec00] the note in the places provided; and
 - (c) record on the marginal note the informant’s qualification for giving information concerning the correction.
 
-(4) Where no qualified informant is available to witness the correction, the superintendent registrar or the registrar concerned shall write a marginal note in the following form—
+(4) Where no qualified informant is available to witness the correction, the appropriate registration officer[^c-848ad7eadc8045d0fe559d78ffefeb5e] shall enter[^c-41466494189f0fed2a7b8df14588de28] a marginal note in the following form—
 
 > In space \[or column\] …corrected to …..on …. by me ….. registrar \[or superintendent registrar\] on the authority of the Registrar General
 
-and he shall complete and sign the note in the places provided.
+and he shall complete and enter his name and surname after[^c-31d5c62b9c96c29a67525a0cc036abf4] the note in the places provided.
 
 ### 58. Correction of errors of fact or substance[^c-7a96773e23a6cfffb11c5761f032fb79]
 
-(1) Where it appears or is represented to a superintendent registrar or a registrar that there is an error of fact or substance in a completed entry in a register of live-births, still-births or deaths in his custody, other than an entry to which Regulation 58A or[^c-9f5ae8581ceebad10d3553a924c3c41b] 59 applies, he shall–
+(1) Where it appears or is represented to the appropriate registration officer[^c-3519c6e155491257f276309d5a62217e] that there is an error of fact or substance in a completed entry in a register of live-births[^c-1593bfb2644676ae296ac905d0a48c8e]... or deaths [^c-a2be5961ec6a76216af676f20100ce40]..., other than an entry to which Regulation 58A or[^c-9f5ae8581ceebad10d3553a924c3c41b] 59 applies, he shall–
 
-- (a) send a report to the Registrar General giving such information as the Registrar General may require and enclosing a copy of the entry; and
+- (a) send a report to the Registrar General giving such information as the Registrar General may require [^c-97477f5a35a266f08589e473a1903e86]...; and
 - (b) comply with any instructions which the Registrar General may give for the purpose of verifying the facts of the case and ascertaining whether there are available two persons qualified to make a statutory declaration required by section 29(3) of the Act[^f00032].
 
-(2) On being informed by the Registrar General that the error may be corrected on production of such a statutory declaration, the superintendent registrar or the registrar concerned shall on production to him of the statutory declaration correct the error in the following manner–
+(2) On being informed by the Registrar General that the error may be corrected on production of such a statutory declaration, the appropriate registration officer[^c-b0fb228ef20013d6e5acaf6679a1662a] shall on production to him of the statutory declaration correct the error in the following manner–
 
 - (a)[^c-7d578f69ee9237566c2ae55a2e208c44] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-- (b) he shall write in the margin of the entry a note in the following form (or such other form as the Registrar General may authorise in any particular case)–
+- (b) he shall enter[^c-39a868e3ffc43c55de3977dcdf585b05] in the margin of the entry a note in the following form (or such other form as the Registrar General may authorise in any particular case)–
 
 - “In No in for read Corrected on by me Superintendent Registrar \[*or* Registrar\] on production of a statutory declaration made by and ”,
 
-and he shall enter the particulars of the correction and of the declarants and complete and sign the note in the places provided.
+and he shall enter the particulars of the correction and of the declarants and complete and enter his name and surname after[^c-25c3c5dfbdefc35f7fa0520aeb52f8d0] the note in the places provided.
+
+(2A)[^c-b559d889fd1acab449411aacb530691a] Where it appears or is represented to the Registrar General that there is an error of fact or substance in a completed entry in a register of still-births, other than an entry to which regulation 58A or 59 applies, he shall request from the relevant registration officer such information as may be required—
+
+- (a) for the purpose of verifying the facts; and
+- (b) ascertaining whether there are available two persons qualified to make a statutory declaration required by section 29(3) of the Act,
+
+prior to correcting any error or omission.
 
 ### 58A. Correction of errors on notification by medical examiner[^c-dee62464767f35fc5137acd094f3c9de]
 
 (1)  This regulation applies—
 
 - (a) to a death in relation to which the registrar has been given a confirmed attending practitioner’s certificate, or a medical examiner’s certificate, in accordance with regulations under section 20 of the 2009 Act; and
-- (b) the registrar, or the superintendent registrar having the custody of the register where the death has been registered, receives notification from the medical examiner of any error of fact or substance relating to the cause of death pursuant to section 29(3A)(b) of the Act.
+- (b) to[^c-8d80db6fc9a7c42a638c33c83937a395] the appropriate registration officer, who[^c-c92c6731afeb02b33afc8c91653e00f3] receives notification from the medical examiner of any error of fact or substance relating to the cause of death pursuant to section 29(3A)(b) of the Act.
 
-(2) The registrar, or the superintendent registrar—
+(2) The appropriate registration officer[^c-5901fb0c4803501c0653be5ec3a0c11e]—
 
-- (a) shall send a report to the Registrar General, enclosing a copy of the entry and of the medical examiner’s notification; and
+- (a) shall send a report to the Registrar General, enclosing a copy [^c-38539233934796b7fa3e20917ea34144]... of the medical examiner’s notification; and
 - (b) shall correct the error by entering a marginal note in the following form—
 
   > In space .. .. corrected to .. .. on .. .. by me .. .. registrar \[or superintendent registrar\] on receipt of notification from the medical examiner”
@@ -1017,20 +1021,20 @@ and he shall enter the particulars of the correction and of the declarants and c
 
 ### 59. Correction of error on coroner’s certificate[^c-350b1b19d54883ba814f8df4e751756c]
 
-(1) Where the superintendent registrar or the registrar having the custody of a register containing an entry made in pursuance of a coroner’s certificate after inquest receives–
+(1) Where the appropriate registration officer, in relation to[^c-53b95c8dd5c9f7f897be5832056a369f] an entry made in pursuance of a coroner’s certificate after inquest receives–
 
 - (a) notification from the coroner of a clerical error in the certificate [^c-ef78bf5b02b9892c1fe36436bb7089ed]...; or
 - (b) a certificate relating to that entry given by the coroner pursuant to section 29(4)(a) or (b) of the Act[^f00033], as to an error of fact or substance in the certificate after inquest and as to the true facts of the case,
 
-he shall send a report to the Registrar General, enclosing a copy of the entry and (as the case may be) of the coroner’s certificate and notification, or of the coroner’s certificates, relating to the entry.
+he shall send a report to the Registrar General, [^c-20d241683868861b53c1a3d5a5c547d0]... (as the case may be) , a copy[^c-6c241230606e541ed750fccd3af45a63] of the coroner’s certificate and notification, or of the coroner’s certificates, relating to the entry.
 
-(2)[^c-c179dce72fc876feb2929b3c78c62478] Where the error is a clerical error, the superintendent registrar or the registrar shall correct the error by entering a marginal note in the following form—
+(2)[^c-c179dce72fc876feb2929b3c78c62478] Where the error is a clerical error, the appropriate registration officer[^c-cbc161dc4713cad7ab19cef1ad77f00d] shall correct the error by entering a marginal note in the following form—
 
 > Clerical error in space \[or column\] .. .. .. corrected to .. .. .. on .. .. .. by me .. .. .. registrar \[or superintendent registrar \] on receipt of notification from the Coroner
 
 ,
 
-and he shall complete and sign the note in the places provided.
+and he shall complete and enter his name and surname after[^c-9e5b384cb181c86d0e590ba4d60c17a2] the note in the places provided.
 
 (3) Where the error is one of fact or substance the superintendent registrar or the registrar shall correct the error by–
 
@@ -1041,7 +1045,7 @@ and he shall complete and sign the note in the places provided.
 
   ,
 
-- and he shall complete and sign the note in the places provided.
+- and he shall complete and enter his name and surname after[^c-8a2ecb3bb73e53a54fca73e61faeab35] the note in the places provided.
 
 ### 60. Correction of clerical errors in entries made before 1st April 1969[^c-73f25fffc6bb613405620ea5d3f3c4ee]
 
@@ -1049,17 +1053,17 @@ and he shall complete and sign the note in the places provided.
 
 ### 61. Copy of corrected or annotated entry to be sent to Registrar General[^c-91ddd2bf0272be327d35c6e8314ce5a0]
 
-(1) Where a superintendent registrar or a registrar makes any correction or annotation to a completed entry in a register of live-births, still-births or deaths, whether by marginal note or otherwise, he shall, subject to paragraph (2), within seven days make and send to the Registrar General a copy of the entry as corrected or annotated (or both), including a copy of any marginal note, certified by–
+(1) Where a superintendent registrar [^c-97894640e9e92e9831ed256115e64efd]... makes any correction or annotation to a completed entry , made prior to 1 July 2009,[^c-7090a715b91b6d6932749a82300324fd] in a register of live-births, still-births or deaths, whether by marginal note or otherwise, he shall, subject to paragraph (2), within seven days make and send to the Registrar General a copy of the entry as corrected or annotated (or both), including a copy of any marginal note, certified by them,[^c-c6de3beea1d906c8f1c84768de426f37][^c-eaabd5320610a8d3eee75cbbeebf9c03]...
 
-- (a) the registrar, if the register containing the entry is in his custody [^c-436acea99cb1e1b243c33546560f4f10]...
-- (b)[^c-436acea99cb1e1b243c33546560f4f10] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ; or
-- (c) the superintendent registrar, where the register containing that entry is in his custody,
+- (a)[^c-7a28303fd9c69918d5d5ff7d6f2e8433] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (b)[^c-436acea99cb1e1b243c33546560f4f10] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+- (c)[^c-01d8d241a22b2fb89d1bc48dfb43f47b] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-together, in any case where a birth is re-registered under section 10A of the Act[^f00034], with a copy of the new entry, certified by the registrar who made that entry.
+together, in any case where a birth is re-registered under section 10A of the Act[^f00034], with a copy of the new entry, certified by the appropriate registration officer[^c-80e3da149d79b5f360beafdc52026d5a] who made that entry.
 
-(2) Paragraph (1) shall apply in relation to a correction or annotation made by a registrar under Regulations 55 and 56 only if the correction or annotation is made after the registrar has certified a true copy of the original entry pursuant to section 26(1)(a) of the Act (quarterly returns).
+(2)[^c-c163e130432a303847b53c633ea3161f] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3) Where a registrar has re-registered a birth under either section 10A , 14(1) or 14A[^c-0041589cf16098fbc38879382291cd84] of the Act[^f00035] and the previous entry is in a register in the custody of a superintendent registrar the registrar shall within seven days of the re-registration provide the superintendent registrar with a certified copy of the new entry.
+(3) Where a registrar has re-registered a birth under either section 10A , 14(1) or 14A[^c-0041589cf16098fbc38879382291cd84] of the Act[^f00035] and the previous entry was made prior to 1st July 2009,[^c-40901231c1715b5a559ef32b127260c4] the registrar shall within seven days of the re-registration provide the superintendent registrar with a certified copy of the new entry.
 
 (4)[^c-35d0f9379f8d75882a0373d57fddc29e] Where the information in a completed entry in a register of live-births, still-births or deaths exists in an electronic form approved by the Registrar General under the Act, then the information in a correction or annotation made under paragraph (1) must be incorporated into the information in that electronic form after the correction or annotation has been made.
 
@@ -1101,7 +1105,7 @@ The form of short certificate of birth to be issued under section 33 of the Act�
 
 ### 65. Compilation of short certificate of birth[^c-a53b7932991f2ca4b69416be9348fa4a]
 
-(1) A short certificate of birth under section 33 of the Act shall be compiled, from the records and registers in the custody of the Registrar General or from the registers in the custody of the superintendent registrar or registrar (as the case may be), in accordance with the following provisions of this Regulation.
+(1) A short certificate of birth under section 33 of the Act shall be compiled by the appropriate registration officer[^M_F_e4a8d249-4f6c-4394-d2ec-8eb7f903443b] [^c-b3b095d2ad608236f27ff51f4931f036]..., in accordance with the following provisions of this Regulation.
 
 (2) In the case of a certificate in form 21–
 
@@ -1109,7 +1113,7 @@ The form of short certificate of birth to be issued under section 33 of the Act�
   - (i) where the name and surname are recorded in the birth entry, that name and surname (being, in a case where these are recorded in both spaces 2 and 17 of form 1, the name and surname recorded in space 17),
   - (ii) where the person’s name but not his surname is recorded in the entry, that name (being in a case where this is recorded in both columns 2 and 10 of the entry, the name recorded in column 10) followed immediately, if the entry contains a surname which appears from the entry to have been used by his father or his mother at or after the date of birth, by that surname;
 - (b) opposite the words “Sex” and “Date of Birth” respectively there shall be inserted the relevant particulars from the birth entry;
-- (c) opposite the words “Place of Birth” there shall be inserted the names of the registration district and sub-district in which the birth was registered,
+- (c) for the[^c-047480ca42fa0eb176a1e52f5d9865c2] “Place of Birth” there shall be inserted the names of the registration district and sub-district in which the birth was registered,
 
 so however that if the place of birth is not recorded in the birth entry, the superintendent registrar or registrar shall remit the application to the Registrar General.
 
@@ -1122,7 +1126,7 @@ so however that if the place of birth is not recorded in the birth entry, the su
     - (bb) if the entry contains the surname of his adopter or (as the case may be) his adopters, and the applicant so requests, that surname;
 - (b) opposite the word “Sex” there shall be entered the relevant particulars contained in the birth entry;
 - (c) opposite the words “Date of Birth” there shall be entered the date of birth recorded in the birth entry or, if no date is recorded, such date (if any) as may appear to the Registrar General from the information recorded in the birth entry to be the probable date of birth;
-- (d) opposite the words “Place of Birth” there shall be entered such (if any) of the following particulars as may be appropriate–
+- (d) for the[^c-5fc901963ff71bd6162c53f48ff0dc15] “Place of Birth” there shall be entered such (if any) of the following particulars as may be appropriate–
   - (i) where the register or other record containing the birth entry includes particulars of the registration district and sub-district in which the birth occurred or in which the birth is treated under any enactment as having occurred, the names of that registration district and sub-district,
   - (ii) where the birth is recorded as having occurred on a British ship (within the meaning of section 1 of the Merchant Shipping Act 1894[^f00038]), the words “At Sea” followed by the name of the ship on which the birth occurred,
   - (iii) where the birth is recorded as having occurred in an aircraft, the words “In an aircraft” followed by the particulars of the place of birth in the birth entry,
@@ -1138,7 +1142,7 @@ so however that if the place of birth is not recorded in the birth entry, the su
 - (a) opposite the words “Name and Surname” there shall be entered the name and surname given to the person on his admission to the Foundling Hospital;
 - (b) opposite the word “Sex” there shall be entered the relevant particulars contained in the birth entry;
 - (c) opposite the words “Date of Birth” there shall be entered the date of birth recorded in the birth entry or, if no date of birth is recorded, such date (if any) as may appear to the Registrar General from the information recorded in the entry to be the probable date of birth;
-- (d) opposite the words “Place of Birth” there shall be entered particulars of the person’s country of birth.
+- (d) for the[^c-f31de93a931e94bb1046e8aac906ea95] “Place of Birth” there shall be entered particulars of the person’s country of birth.
 
 ### 66A. Application for short certificate of death[^c-d2926e5b728d08f1a81ce3ee68e79e35]
 
@@ -1161,7 +1165,7 @@ The form of short certificate of death to be issued under section 33A of the Act
 
 ### 66C. Compilation of short certificate of death
 
-(1)  A short certificate of death under section 33A of the Act shall be compiled, from the records and registers in the custody of the Registrar General or from the registers in the custody of the superintendent registrar or registrar, in accordance with the following provisions of this regulation.
+(1)  A short certificate of death under section 33A of the Act shall be compiled by the appropriate registration officer[^c-978130be10e031c9147b65cd85769823] in accordance with the following provisions of this regulation.
 
 (2) In the case of a certificate in form 22A the superintendent registrar or registrar shall complete the certificate in the places provided inserting the relevant particulars from the death entry.
 
@@ -1225,25 +1229,17 @@ the [^c-6b88a5c1ca65e79ea28dda8d81eac1fd]... registrar concerned shall require t
 
 (2) The [^c-c87527924df0a7acd76caaa59be64a2a]... registrar concerned shall show or read to the informant the particulars entered on the approved form or, if he has one, on a computer[^c-3f5f2fd3c55779f8eb900e3bb29f5f5b] and shall correct any error or omission.
 
-### 70. Draft of particulars to be sent to the Registrar General[^c-35c78bbf7bdf9915fd41077e138a304c][^c-482136840efde2aa5c6379d4f777d722]
+### 70. Draft of particulars to be sent to the Registrar General[^c-1a2ae615d1ba0f2c046a906a35802951]
 
-(1) The registrar shall send to the Registrar General the draft of particulars[^c-388e43a1289e9914912e3913ea3297e8] prepared pursuant to Regulations 3 and 69–
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in the case of a live-birth, not later than the Saturday of the week following the week in which he registered the birth; and
-- (b) in the case of a still-birth or death, not later than the Saturday of the week in which he registered the still-birth or death.
+### 70A. Transmission of draft particulars[^c-24e5e34c87decf7d52e69cf9dccedca8][^c-bf98bb2a83098424564d1ca42cc8a0c3]
 
-(2)[^c-5028169e71f21be5819821d72deff484] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+The draft particulars referred to in regulations 3 and 69 may be transmitted electronically.
 
-### 70A. Transmission of draft particulars[^c-bf98bb2a83098424564d1ca42cc8a0c3]
+### 71. Quarterly returns[^c-0eac31057ee447ea820203f3336159e7]
 
-The draft particulars referred to in regulations 3, 11, 69 and 70 may, if prepared on approved forms be sent on such forms, or, if prepared electronically be transmitted electronically[^c-9e6f9e1401ec2b2b51f6874569cd263b].
-
-### 71. Quarterly returns[^c-5a53b8b139ff7193cd3ab271f3c1290b]
-
-For the purposes of section 26(1) of the Act (quarterly returns to be made by registrars to superintendent registrars)–
-
-- (a) the forms of a true copy of all the entries of live-births, still-births and deaths made in the registers during a period shall be forms 1, 9 and 13 respectively and any such copy shall be certified by the registrar completing a form in form 23, signing and dating the form in the space provided;
-- (b) the form of certificate , unless section 26(1)(b)(ii) of[^c-6736b82d1764c172eb67c85c6c53982f] the Act applies, that no birth, still-birth or death has been registered in a sub-district during that period shall be form 24.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 ### 72. Offences and proceedings[^c-e7e5da6622f33fa8aafeeef74eda9d88]
 
@@ -1326,7 +1322,7 @@ Department of Health and Social Security
 
 [^f00051][^f00050][^f00053][^f00052][^f00054][^f00055][^f00056][^f00057][^f00058][^f00059][^f00060][^f00061][^f00062][^f00063][^f00064]
 
-## SCHEDULE 2[^c-2cc3669041fcd0e1b65cc4c9e3b4fd39][^c-097a5be43defb84451f411fcd79ce791][^c-a3bbcf4bed7f04edc1c9830ba49353d7][^c-74ea806b2fdebcca9537037b7f1b1458][^c-7fc2eb99a246b762c17333eae6faa784][^c-9b6553e6d6e14988b4e50af42b7a5689][^c-c67debd22cf43624419706617fec3203][^c-77647a5b6bcb720149d17160e0a27232][^c-b00f849bcb876a7dfa0bdf7eb3b10266][^c-8913a774ce8385460b2767ee5c416b22][^c-5bdd2258cf0c516f16d27d6da33bfa66][^c-611beb366b06f2d87849ac14ab975960][^c-84e4b68cdc87b138a420fce87c7996cf][^c-c5b8039453d614cc820bb99f5035b1c9][^c-793dc7d31df2b6f16546eeaa98bdc311][^c-c01c06bff978be6febcfbb265a71d7da][^c-0c0436d3ff46e6785280ffbac241cf5e][^c-af6911a33a0d2a5433e60302ae518491][^c-8a380e4f146a9f9c158756f3ac9b8528][^c-aa141b3fcc911e41326bc32aabe3f456][^c-562a316db9a39474bb77f65bb724ce57][^c-fecdca19753755c3b6a6ceaf5b018b44][^c-9df8693083d8bd44809214c54ab8ba78]
+## SCHEDULE 2[^c-2cc3669041fcd0e1b65cc4c9e3b4fd39][^c-74ea806b2fdebcca9537037b7f1b1458][^c-b00f849bcb876a7dfa0bdf7eb3b10266][^c-8913a774ce8385460b2767ee5c416b22][^c-0c0436d3ff46e6785280ffbac241cf5e][^c-af6911a33a0d2a5433e60302ae518491][^c-8a380e4f146a9f9c158756f3ac9b8528][^c-aa141b3fcc911e41326bc32aabe3f456][^c-562a316db9a39474bb77f65bb724ce57][^c-fecdca19753755c3b6a6ceaf5b018b44][^c-9df8693083d8bd44809214c54ab8ba78]
 
 PRESCRIBED FORMS
 
@@ -1337,11 +1333,15 @@ Regulation 2(2)(b)
 | *Form* | *Relevant Regulation* | *Description* | *Statutory purpose* |
 | --- | --- | --- | --- |
 | 1 | 7(1) | Particulars of live-birth | The Act (ie the Births and Deaths Registration Act 1953), sections 1(1) and 5 |
-| 2 | 8, 16, 17(3)(a)(ii) | Declaration/statement by mother for the registration/re-registration of a birth | The Act, sections 9(5), 10(b)(i), 10A(1)(b)(i) |
+| 2 | 8, 16[^c-c5b421369a73115d67ce643e1ad12298]... | Declaration/statement by mother for the registration/re-registration of a birth | The Act, sections 9(5), 10(b)(i), 10A(1)(b)(i) |
+| 2A[^c-7923b04600d3d6a405d8291812b23371] | 42A | Declaration of particulars for the registration of a death | The Act, section 23A |
+| 2B | 34A | Declaration of particulars for the registration of a still birth | The Act, section 9(1) |
 | 3 | 14(1)(a) | Certificate that name was given in baptism | The Act, section 13(1) |
 | 4 | 14(1)(b) | Certificate that name was given other than in baptism | The Act, section 13(1) |
 | 5 | 17(3)(a)(i) | Statement by parent for the re-registration of a birth | The Act, sections 9(5), 10A(1)(a) |
 | 6 | 17(3)(a)(iii) | Statement by mother for the re-registration of a birth | The Act, sections 9(5), 10A(1)(c) |
+| 6A[^c-48c4219b6a80c1f6483b166ef4fff03f] | 9(4) and (4A) | Declaration by parent on request for the registration of a birth | The Act, section 10(1)(d) to (g) |
+| 6B | 17(3) | Declaration by parent on request for the re-registration of a birth | The Act, section 10A(1)(d) to (g) |
 | 7 | 26(2)(a) | Particulars of birth at sea | The Act, section 14(4) |
 | 8 | 29 | Particulars of birth of abandoned child | The Act, section 3A(2)(c) |
 | 9 | 31 | Particulars of still-birth | The Act, sections 1(1) and 5 |
@@ -1360,38 +1360,76 @@ Regulation 2(2)(b)
 | 22 | 64(b), 66(1) | Short certificate of birth issued by Registrar General | The Act, section 33; Foundling Hospital Act 1953, section 5(2) |
 | 22A[^c-38481fb6d75b66471fd4e4b3df1c8e99] | 66B(a) | Short certificate of death issued by superintendent registrar/registrar | The Act, section 33A |
 | 22B | 66B | Short certificate of death issued by Registrar General | The Act, section 33A |
-| 23 | 71(a) | Quarterly return of live-births, still-births and deaths | The Act, section 26(1)(a) |
-| 24 | 71(b) | Certificate of no registration | The Act, section 26(1)(b) |
+| [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . |
+| [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . | [^c-5aeea7daad502a9fc9b395eebdc94db3]. . . |
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_019.gif)
+FORM 1[^c-b56814c041b7f25481fd9d369c383710]
 
-FORM 2
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_026.gif)
 
-DECLARATION/STATEMENT FOR THE REGISTRATION/RE-REGISTRATION OF A BIRTH
+FORM 2[^c-068e42a7102f2d99dfe9b8e9615a8be4]
 
-Regulations 8, 16, 17(3)(a)(ii) Births and Deaths Registration Act 1953, ss.9(5), 10(1)(b)(i) and (c)(i) and 10A(1)(b)(i) and (c)(i)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_036.gif)
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_020.gif)
+FORM 2A[^c-fe63ba9782dde1c4611407e23981254e]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_032.gif)
+
+FORM 2B[^c-fe63ba9782dde1c4611407e23981254e]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_037.gif)
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_003)
 
-FORM 6A
+FORM 6A[^c-7243de5a9a97cad0d434470b90d576de]
 
-DECLARATION BY PARENT ON REQUEST FOR THE REGISTRATION OF A BIRTH
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_033.gif)
 
-Regulation 9(4) and (4A) Births and Deaths Registration Act 1953, s.10(1)(d)–(g)
+FORM 6B[^c-857f5d4be77eef4b5a6fd2784048ffe3]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_021.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_034.gif)
 
-FORM 6B
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_006)
 
-DECLARATION BY PARENT ON REQUEST FOR THE RE-REGISTRATION OF A BIRTH
+FORM 8[^c-bda1475c911c38d3969eb954b025a405]
 
-Regulation 17(3) Births and Deaths Registration Act 1953, s.10A(1)(d)–(g)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_031.gif)
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_022.gif)
+FORM 9[^M_F_7019697d-e7cd-4c00-ec2b-b47a34af728f]
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_006)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_023.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_008)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_009)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_018.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_013)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_014)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_015)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_024.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_025.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_035.gif)
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_008)
+
+FORM 11[^M_F_18788841-757f-4036-84d8-db2e0470d413]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_038.gif)
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_044.png)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_018.gif)
+
+FORM 13[^M_F_12982a5d-4089-45eb-c6fa-b954ca4acba6]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_039.gif)
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_013)
+
+FORM 19
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_043.png)
+
+FORM 20[^M_F_7779478c-f905-4119-a3ad-f9150ab592a6]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_040.gif)
+
+FORM 21[^M_F_f6007908-c807-4a78-a3f0-58008aacbec6]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_041.gif)
+
+FORM 22[^M_F_450d4eb8-3db9-4aaf-c754-a562d95c2edf]
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_042.gif)
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_024.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_025.gif)
 
 ## SCHEDULE 3 — REVOCATIONS[^c-acf13cb2040c5defcf5bb11c262a9a78]
 
@@ -1462,6 +1500,8 @@ Among the changes of substance are the introduction of an additional category of
 
 [^f00003]: Footnote: [1953 c. 20](https://www.legislation.gov.uk/ukpga/1953/20).
 
+[^c-33ecb0d0f0400334e22067744f8b29d1]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/2026/1172/regulation/3)
+
 [^c-046e04030288aed0d8b8ad795256e744]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2/1) omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(2)(a)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/2/a) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
 [^c-778a53d93e5de3823f4eea3624c28e7d]: Textual amendment: Words in [reg. 2(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2/1) substituted (25.7.2013) by [The Coroners and Justice Act 2009 (Commencement No. 15, Consequential and Transitory Provisions) Order 2013 (S.I. 2013/1869)](https://www.legislation.gov.uk/uksi/2013/1869), [art. 4](https://www.legislation.gov.uk/uksi/2013/1869/article/4), [Sch. para. 2(2)(b)](https://www.legislation.gov.uk/uksi/2013/1869/schedule/paragraph/2/2/b)
@@ -1480,6 +1520,8 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-beaa6a00e1bdfb3599bca2212210b313]: Textual amendment: [Regs. 2A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2A), [2B](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2B) inserted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/3)
 
+[^c-78c8684f56c877ca8c425e895cc89783]: Textual amendment: [Reg. 2B(2)(aa)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2B/2/aa)[(bb)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2B/2/bb) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [4](https://www.legislation.gov.uk/uksi/2026/1172/regulation/4)
+
 [^c-55da7141e329db583d988f471c5b7938]: Textual amendment: [Reg. 2B(2)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2B/2/i) omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/3) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
 [^c-cc8329871fc96d88ae245c0c0b5a29cc]: Textual amendment: [Reg. 2B(2)(j)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/2B/2/j) omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(3)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/3) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
@@ -1490,7 +1532,7 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-8ec61d02b5757b738f5777c32bbebba0]: Textual amendment: [Reg. 3](https://www.legislation.gov.uk/uksi/1987/2088/regulation/3) substituted (1.1.1993) by [The Registration of Births and Deaths (Amendment) Regulations 1992 (S.I. 1992/2753)](https://www.legislation.gov.uk/uksi/1992/2753), [regs. 1](https://www.legislation.gov.uk/uksi/1992/2753/regulation/1), [3](https://www.legislation.gov.uk/uksi/1992/2753/regulation/3)
 
-[^c-795c12e225ed90a6c171817d1e718777]: Textual amendment: [Reg. 3(1)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/3/1/b) substituted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(4)(a)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/4/a)
+[^c-9f3c90cace3d7bb7680485af6176824b]: Textual amendment: Words in [reg. 3(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/3/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [5](https://www.legislation.gov.uk/uksi/2026/1172/regulation/5)
 
 [^c-053623d0fa92edf862c06d260f3d87b1]: Textual amendment: Words in [reg. 3(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/3/2) substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/2012/1203/regulation/3)
 
@@ -1506,7 +1548,11 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-ecbfb5ec1fead95568aab5cd46048bc3]: Textual amendment: Words in [reg. 4](https://www.legislation.gov.uk/uksi/1987/2088/regulation/4) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/2006/2827/regulation/2)
 
+[^c-81b8a9f2557a66bb60ca41ab276ce30f]: Textual amendment: Word in [reg. 4](https://www.legislation.gov.uk/uksi/1987/2088/regulation/4) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [6](https://www.legislation.gov.uk/uksi/2026/1172/regulation/6)
+
 [^c-e1edf2a84b2cc61453bb863898fa2446]: Commencement: [Reg. 5](https://www.legislation.gov.uk/uksi/1987/2088/regulation/5) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-141563f13ee23f07ce13df9b26273b4d]: Textual amendment: Word in [reg. 5(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/5/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [7](https://www.legislation.gov.uk/uksi/2026/1172/regulation/7)
 
 [^c-227dc8e923de9dc42ee94e8ad73e7318]: Textual amendment: Words in [reg. 5(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/5/a) omitted (28.5.2012) by virtue of [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [4(2)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/4/2)
 
@@ -1515,6 +1561,12 @@ Among the changes of substance are the introduction of an additional category of
 [^c-b60bda5f626f28403706a3073b6e8ed0]: Commencement: [Reg. 6](https://www.legislation.gov.uk/uksi/1987/2088/regulation/6) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^c-dad30017acc3a15e9b33a941c8e09ce5]: Textual amendment: Words in [reg. 6(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/6/1/a) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(4)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/4) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
+
+[^c-855f13f5654c3ebc33febac06872fdcd]: Textual amendment: Word in [reg. 6(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/6/2/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [8(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/8/2/a)
+
+[^c-f6e3ec02b306625a56b3f62a6de6c266]: Textual amendment: Words in [reg. 6(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/6/2/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [8(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/8/2/b)
+
+[^c-ae5b83b5e3dd2771f6b571fe0ba7b9dc]: Textual amendment: [Reg. 6(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/6/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [8(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/8/3)
 
 [^c-4484f5872c7025cc45bd3ccd2154f270]: Commencement: [Reg. 7](https://www.legislation.gov.uk/uksi/1987/2088/regulation/7) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -1528,15 +1580,21 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-0d2b36bc64b1c9fe56c06045cfa1c0cc]: Commencement: [Reg. 9](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
-[^c-63527caa0e1757bffe919d57bf8ceef7]: Textual amendment: [Reg. 9](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9) heading substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [5(2)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/5/2)
+[^c-9b498ea959378afe4be6f7c034b01c09]: Textual amendment: [Reg. 9](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9) heading substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/2)
 
 [^c-64bbfc97ca91f4b018923804603f7319]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) omitted (28.5.2012) by virtue of [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [5(3)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/5/3)
 
 [^c-d3ba80ade511c8584fbb92345d68ba4e]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(5)(a)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/5/a)
 
-[^c-e412172607485e7a024c07225aaaf935]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) omitted (9.6.2020) by virtue of [The Registration of Births and Deaths (Coronavirus) (Amendment) Regulations 2020 (S.I. 2020/577)](https://www.legislation.gov.uk/uksi/2020/577), [regs. 1](https://www.legislation.gov.uk/uksi/2020/577/regulation/1), [2](https://www.legislation.gov.uk/uksi/2020/577/regulation/2)
+[^c-801caa29372fbed9d17f15e7691d79bb]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/3/a)
+
+[^c-730a11f48ebdc68b2d2f5b8fbc711eb2]: Textual amendment: Word in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/3/b)
+
+[^c-735152c0a699e7e070f86fb86bac7c81]: Textual amendment: Words in [reg. 9(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(3)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/3/c)
 
 [^c-f2a34fb5792863691dbb92332b37b5d4]: Textual amendment: [Reg. 9(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/4) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [7(2)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/7/2)
+
+[^c-8f9569482ecedde2ad8883631385f085]: Textual amendment: Words in [reg. 9(4)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/4/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/4)
 
 [^c-668888578d0be2bfec3bc7923a2a7d66]: Textual amendment: [Reg. 9(4A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/4A) inserted (14.10.1991) by [The Registration of Births and Deaths (Amendment) Regulations 1991 (S.I. 1991/2275)](https://www.legislation.gov.uk/uksi/1991/2275), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1991/2275/regulation/1/1), [2(3)](https://www.legislation.gov.uk/uksi/1991/2275/regulation/2/3)
 
@@ -1552,15 +1610,19 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-dd0d0bf4afa740a8e9391c323a08ab12]: Textual amendment: [Reg. 9(7)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/7/a) omitted (2.12.2019) by virtue of [The Civil Partnership (Opposite-sex Couples) Regulations 2019 (S.I. 2019/1458)](https://www.legislation.gov.uk/uksi/2019/1458), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/1/2), [18(2)(a)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/18/2/a)
 
+[^c-50a02828fb42975bd9cac8cba9298799]: Textual amendment: Word in [reg. 9(7)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/7/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(5)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/5)
+
 [^c-3a49fd363aae765e6012d9549aa982f6]: Textual amendment: Words in [reg. 9(7)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/7/b) inserted (2.12.2019) by [The Civil Partnership (Opposite-sex Couples) Regulations 2019 (S.I. 2019/1458)](https://www.legislation.gov.uk/uksi/2019/1458), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/1/2), [18(2)(b)](https://www.legislation.gov.uk/uksi/2019/1458/regulation/18/2/b)
 
 [^c-12766d803c1a4d5cf4dfe7124523e2b8]: Textual amendment: Words in [reg. 9(7)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/7/b) inserted (10.12.2014) by [The Marriage (Same Sex Couples) Act 2013 and Marriage and Civil Partnership (Scotland) Act 2014 (Consequential Provisions) Order 2014 (S.I. 2014/3061)](https://www.legislation.gov.uk/uksi/2014/3061), [art. 1(2)](https://www.legislation.gov.uk/uksi/2014/3061/article/1/2), [Sch. 1 para. 7](https://www.legislation.gov.uk/uksi/2014/3061/schedule/1/paragraph/7)
 
 [^c-d48c1a6b6cb31ca8fe9394ea7cb537ab]: Textual amendment: [Reg. 9(8)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/8) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [7(6)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/7/6)
 
-[^c-b97749015e9a60bee2d186ec9f5f2eac]: Textual amendment: Words in [reg. 9(10)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/10) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [3(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/3/2)
+[^c-d1581eea5a33b56727a21cac30f35f1b]: Textual amendment: [Reg. 9(10)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/9/10) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [9(6)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/9/6)
 
 [^c-bed9e4ece5f1d0f7fdf9a7cb1a4ba1de]: Commencement: [Reg. 10](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-1cef7fce4a88f607eb8270bc7c80079f]: Textual amendment: Words in [reg. 10(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/2/a)
 
 [^c-c5c9cdc6628fca65d725fbbc29970e47]: Textual amendment: Words in [reg. 10(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/a) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [8(2)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/8/2)
 
@@ -1568,13 +1630,23 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-5de875922a22abd000f01489ad2fa2e9]: Textual amendment: Word in [reg. 10(1)(b)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/i)[(ii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/ii) substituted (1.4.1989) by [The Registration of Births and Deaths (Amendment) Regulations 1989 (S.I. 1989/497)](https://www.legislation.gov.uk/uksi/1989/497), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/497/regulation/1/1), [4(b)](https://www.legislation.gov.uk/uksi/1989/497/regulation/4/b) (with [reg. 13](https://www.legislation.gov.uk/uksi/1989/497/regulation/13))
 
+[^c-042e8d9fe2c17dc85334c9a08b0aadf6]: Textual amendment: Words in [reg. 10(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/2/b)
+
 [^c-70cc01174de1571d18a4bb5def6a4f69]: Textual amendment: [Reg. 10(1)(b)(iii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/iii)[(iv)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/iv) substituted for [reg. 10(1)(b)(iii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/iii) (1.4.1989) by [The Registration of Births and Deaths (Amendment) Regulations 1989 (S.I. 1989/497)](https://www.legislation.gov.uk/uksi/1989/497), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/497/regulation/1/1), [4(c)](https://www.legislation.gov.uk/uksi/1989/497/regulation/4/c) (with [reg. 13](https://www.legislation.gov.uk/uksi/1989/497/regulation/13))
 
 [^c-9a35ddef64e6a58d21dbd0b19dad77b0]: Textual amendment: [Reg. 10(1)(b)(iv)-(vii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/iv) substituted for [reg. 10(1)(b)(iv)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/b/iv) (14.10.1991) by [The Registration of Births and Deaths (Amendment) Regulations 1991 (S.I. 1991/2275)](https://www.legislation.gov.uk/uksi/1991/2275), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1991/2275/regulation/1/1), [3](https://www.legislation.gov.uk/uksi/1991/2275/regulation/3)
 
 [^c-51fc27f00e4b7a8b4134d381b9894dd1]: Textual amendment: [Reg. 10(1)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/c) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [8(3)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/8/3)
 
+[^c-de3b9a743b734a6ffb8144387116798b]: Textual amendment: Words in [reg. 10(1)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/2/c)
+
 [^c-c91f8c7e30833b8fc2396a17872593c0]: Textual amendment: [Reg. 10(1)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/d) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [8(4)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/8/4)
+
+[^c-8df060afe23ea5cc76cdf865b8973a1c]: Textual amendment: Words in [reg. 10(1)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/d) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(2)(d)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/2/d/i)
+
+[^c-e11fa06cdeb519704e57120d2d28472e]: Textual amendment: Words in [reg. 10(1)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/1/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(2)(d)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/2/d/ii)
+
+[^c-e4da3117a378b42e01b89b1af1150717]: Textual amendment: Words in [reg. 10(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/10/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [10(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/10/3)
 
 [^c-d406db72ce024defaeb1ea2e45c52dce]: Textual amendment: [Reg. 11](https://www.legislation.gov.uk/uksi/1987/2088/regulation/11) revoked (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [6](https://www.legislation.gov.uk/uksi/2012/1203/regulation/6)
 
@@ -1594,9 +1666,19 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-1bc1076daa24f5c9b6a00b16e133b907]: Textual amendment: [Reg. 13(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/1) substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [8(2)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/8/2) (with [reg. 9](https://www.legislation.gov.uk/uksi/2012/1203/regulation/9))
 
+[^c-20c5920ddc76f142b4a6b72958a0e446]: Textual amendment: Words in [reg. 13(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/2/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/2/a)
+
 [^c-f53e90e5f84547ff715547afbcb6093c]: Textual amendment: Words in [reg. 13(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/2/b) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [6(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/6/1)
 
-[^c-b7f10802e06993310c14e37099d6a06c]: Textual amendment: Words in [reg. 13(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/3/a) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(6)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/6)
+[^c-b02ec599d86381c1a0bfa043345452e6]: Textual amendment: Words in [reg. 13(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/2/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/2/b)
+
+[^c-28f67236e39fb13c6640bd6fae70a553]: Textual amendment: Words in [reg. 13(2)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/2/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/2/c)
+
+[^c-f8b2f53c3a3bbc17affdd540f6a4c2c7]: Textual amendment: [Reg. 13(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/3/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/3/a)
+
+[^c-f17508e3d338d13205d57de3ecd5bb6d]: Textual amendment: Word in [reg. 13(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/3/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/3/b)
+
+[^c-4bed22de1cacee3dd53e7160419beb8b]: Textual amendment: Words in [reg. 13(4)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/4/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/4)
 
 [^f00010]: Footnote: Section 9(4) was added by section 93(3) of the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72).
 
@@ -1610,7 +1692,11 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-8eeaca00c8e446ca1f6b2a7316d4d688]: Textual amendment: [Reg. 13(5)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/5) substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [8(3)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/8/3) (with [reg. 9](https://www.legislation.gov.uk/uksi/2012/1203/regulation/9))
 
+[^c-3b23c0641bb45617558d613510dac700]: Textual amendment: Words in [reg. 13(5)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/13/5) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [11(5)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/11/5)
+
 [^c-33f9e4828ce6c3fa63ecb6810a51c4aa]: Commencement: [Reg. 14](https://www.legislation.gov.uk/uksi/1987/2088/regulation/14) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-a620caa3fc2b09e10dc2c1c1558c5e23]: Textual amendment: Words in [reg. 14(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/14/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [12](https://www.legislation.gov.uk/uksi/2026/1172/regulation/12)
 
 [^c-7de278d3425f8a218b7cb08464680a43]: Textual amendment: Words in [reg. 14(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/14/2/a) substituted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(7)(a)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/7/a)
 
@@ -1632,15 +1718,35 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-9f7014095ac55c12b3d632bfd4005629]: Textual amendment: Words in [reg. 17(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/2) substituted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(8)(a)(i)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/8/a/i)
 
+[^c-297de693ebe5308bcf52e50e5f60e0de]: Textual amendment: Words in [reg. 17(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/2)
+
 [^c-815e57c1c22c7e7ab50cc380ccad249c]: Textual amendment: [Reg. 17(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/2/a) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(8)(a)(ii)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/8/a/ii)
 
 [^c-9851710424e5a21d5ccf6cd5f081f75c]: Textual amendment: [Reg. 17(2A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/2A): reg. 17(2)(b) renumbered as reg. 17(2A) (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(8)(a)(iii)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/8/a/iii)
 
+[^c-38bfa009b2dcff4e2c771dd35783b34e]: Textual amendment: Words in [reg. 17(2A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/2A) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/3)
+
 [^c-27f87628c8bc04f58585619267ffe444]: Textual amendment: [Reg. 17(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/3) substituted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(8)(b)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/8/b)
+
+[^c-a8cccd7b19acd0e9c1301dc9080a10f9]: Textual amendment: Words in [reg. 17(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/4)
+
+[^c-8dd7e83a4c1f3059221c02d6ed81830a]: Textual amendment: Words in [reg. 17(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/4) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(5)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/5/a)
+
+[^c-44c60c9edb1161af5b02b57a1cd2a3f0]: Textual amendment: Words in [reg. 17(4)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/4/i) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(5)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/5/b)
+
+[^c-2f397364b148348c156a8b90895ec0d1]: Textual amendment: Words in [reg. 17(4)(ii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/4/ii) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(5)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/5/b)
+
+[^c-ee7a30d7d8a0b95e883f05f0ee0fc8ab]: Textual amendment: Words in [reg. 17(6)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/6) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(6)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/6)
 
 [^c-4d6b384cd48ddda0f4069d275c84b0da]: Textual amendment: Words in [reg. 17(7)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/7) omitted (28.5.2012) by virtue of [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [11(3)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/11/3) (with [reg. 12](https://www.legislation.gov.uk/uksi/2012/1203/regulation/12))
 
+[^c-32e3edbb61dd2cd7870514bb45245e7a]: Textual amendment: Words in [reg. 17(7)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/7/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(7)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/7)
+
+[^c-97769b03a7dd20fe8406d8d3f58d4857]: Textual amendment: Words in [reg. 17(9)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/9/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(8)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/8/a)
+
 [^c-ec935b71e51692c2636e9287981ce64c]: Textual amendment: Words in [reg. 17(9)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/9/d) omitted (28.5.2012) by virtue of [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [11(4)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/11/4) (with [reg. 12](https://www.legislation.gov.uk/uksi/2012/1203/regulation/12))
+
+[^c-f4b5759d3f14710cd5c76bfda48f4e0b]: Textual amendment: Words in [reg. 17(9)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/9/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [13(8)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/13/8/b)
 
 [^M_F_a1496554-c777-40ba-922c-2692b56f50f1]: Textual amendment: [Reg. 17(9)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/17/9/e) full-stop substituted for word (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [11(4)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/11/4) (with [reg. 12](https://www.legislation.gov.uk/uksi/2012/1203/regulation/12))
 
@@ -1650,13 +1756,21 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-d611a4b8c87a3dba941ea0213fa8c137]: Textual amendment: [Reg. 18](https://www.legislation.gov.uk/uksi/1987/2088/regulation/18) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [12](https://www.legislation.gov.uk/uksi/2009/2165/regulation/12)
 
+[^c-701902b20dce694ab25a871d794c3ecb]: Textual amendment: Words in [reg. 18](https://www.legislation.gov.uk/uksi/1987/2088/regulation/18) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [14](https://www.legislation.gov.uk/uksi/2026/1172/regulation/14)
+
 [^c-b6e3e0378066d965c51ce6f2fa269f6d]: Commencement: [Reg. 19](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-f09c939c4025cfdecec0d1a7c853ee0e]: Textual amendment: [Reg. 19](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19) heading substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [15(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/15/2)
 
 [^f00015]: Footnote: Section 14(1) was amended by section 1(2) of the Legitimation (Re-registration of Birth) Act [1957 (c. 39)](https://www.legislation.gov.uk/ukpga/1957/39); by paragraph 1(b) of Schedule 1 to the Matrimonial Causes Act [1973 (c. 18)](https://www.legislation.gov.uk/ukpga/1973/18); and by paragraph 13(3) of Schedule 3 to the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72).
 
 [^f00016]: Footnote: Section 14(2) was amended by section 1(2) of the Legitimation (Re-registration of Birth) Act [1957 (c. 39)](https://www.legislation.gov.uk/ukpga/1957/39).
 
 [^c-8292bac22adce6f23a9be29a98aa992f]: Textual amendment: Words in [reg. 19(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19/a) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [13(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/13/1)
+
+[^c-7476c0bb5efa3d0dd3cdda27a2d5e0d2]: Textual amendment: Word in [reg. 19(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [15(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/15/3/a)
+
+[^c-8b2d466eead8187ff222ba9929b2f999]: Textual amendment: Words in [reg. 19(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [15(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/15/3/b)
 
 [^c-d60b4ce175be0a6949c417785184ce83]: Textual amendment: Words in [reg. 19(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/19/b) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [13(2)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/13/2)
 
@@ -1678,11 +1792,29 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-fbec96dadeb6c3b0bbf489c671d6b785]: Textual amendment: [Reg. 20](https://www.legislation.gov.uk/uksi/1987/2088/regulation/20) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [14](https://www.legislation.gov.uk/uksi/2009/2165/regulation/14)
 
+[^c-c1e31e05978175557e71cc7aee98acad]: Textual amendment: Words in [reg. 20](https://www.legislation.gov.uk/uksi/1987/2088/regulation/20) heading substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [16(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/16/2)
+
+[^c-17578985da9096f2e14da1a52206d617]: Textual amendment: Words in [reg. 20](https://www.legislation.gov.uk/uksi/1987/2088/regulation/20) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [16(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/16/3)
+
+[^c-6cd6b457d9b5396225ad527a084f2af2]: Textual amendment: Words in [reg. 20(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/20/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [16(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/16/4)
+
+[^c-4a3d3a9b21d572f143dc7b2011b80a31]: Textual amendment: Words in [reg. 20(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/20/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [16(5)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/16/5)
+
 [^c-745a5260181639416d2a6d254ac8ef97]: Commencement: [Reg. 21](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^c-8eeadadca786ce133fa9702b7ebbe4e4]: Textual amendment: Words in [reg. 21(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/1) omitted (1.7.1997) by virtue of [The Registration of Births and Deaths (Amendment No. 2) Regulations 1997 (S.I. 1997/1533)](https://www.legislation.gov.uk/uksi/1997/1533), [regs. 1](https://www.legislation.gov.uk/uksi/1997/1533/regulation/1), [2(4)(a)](https://www.legislation.gov.uk/uksi/1997/1533/regulation/2/4/a)
 
 [^c-a19b31b06b4184186e829d3181c14f48]: Textual amendment: Words in [reg. 21(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/1) inserted (1.7.1997) by [The Registration of Births and Deaths (Amendment No. 2) Regulations 1997 (S.I. 1997/1533)](https://www.legislation.gov.uk/uksi/1997/1533), [regs. 1](https://www.legislation.gov.uk/uksi/1997/1533/regulation/1), [2(4)(b)](https://www.legislation.gov.uk/uksi/1997/1533/regulation/2/4/b)
+
+[^c-fd8f6d728c44a045fe56ee24fdb5691a]: Textual amendment: Words in [reg. 21(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/2) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [17(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/17/2/a)
+
+[^c-cb32d3b1c3fc618f98e42fbb77352fe7]: Textual amendment: Words in [reg. 21(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/2) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [17(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/17/2/b)
+
+[^c-91f96344314b0eac1c53c7511b4f9292]: Textual amendment: Words in [reg. 21(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/3) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [17(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/17/3)
+
+[^c-54fa28b3405a004c1ee57bff160a5896]: Textual amendment: Words in [reg. 21(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/4) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [17(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/17/2/a)
+
+[^c-f8778bb0bde92e8808ed4a7353249ad6]: Textual amendment: Words in [reg. 21(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/4) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [17(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/17/2/b)
 
 [^c-52ca0f613be5f62f45ea233d8ba20e06]: Textual amendment: [Reg. 21(6)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/21/6) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [15](https://www.legislation.gov.uk/uksi/2009/2165/regulation/15)
 
@@ -1690,17 +1822,29 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-3beb832cf7437739d9144a6fd946274c]: Textual amendment: Words in [reg. 22(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/22/b) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [16](https://www.legislation.gov.uk/uksi/2009/2165/regulation/16)
 
+[^c-09d8ac500a873ed2178565b694ad1373]: Textual amendment: Words in [reg. 22(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/22/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [18(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/18/2)
+
+[^c-78e35ae31e27fa22c7ee5b5f7ccc658f]: Textual amendment: Words in [reg. 22(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/22/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [18(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/18/3)
+
 [^c-fb4dd4b85f0666d555df8c11a397662b]: Commencement: [Reg. 23](https://www.legislation.gov.uk/uksi/1987/2088/regulation/23) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^f00017]: Footnote: Proviso (a) was amended by paragraph 13(3) of Schedule 3 to the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72) and proviso (c) by paragraph 1(b) of Schedule 1 to the Matrimonial Causes Act [1973 (c. 18)](https://www.legislation.gov.uk/ukpga/1973/18).
 
 [^c-e0822bced1464433afbb51d41944bdc6]: Textual amendment: Words in [reg. 23](https://www.legislation.gov.uk/uksi/1987/2088/regulation/23) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [17(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/17/1)
 
+[^c-fe8e8d4309553edacc4a956af3388166]: Textual amendment: Words in [reg. 23(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/23/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [19](https://www.legislation.gov.uk/uksi/2026/1172/regulation/19)
+
 [^c-64fb0e76458584748cbf5b383a774109]: Textual amendment: Words in [reg. 23](https://www.legislation.gov.uk/uksi/1987/2088/regulation/23) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [17(2)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/17/2)
 
 [^c-967ef493ed849833956ee2f6f3980346]: Commencement: [Reg. 24](https://www.legislation.gov.uk/uksi/1987/2088/regulation/24) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
+[^c-62b03e1190e36bfdb0c2ec24d5b1c7be]: Textual amendment: Words in [reg. 24](https://www.legislation.gov.uk/uksi/1987/2088/regulation/24) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [20](https://www.legislation.gov.uk/uksi/2026/1172/regulation/20)
+
 [^c-fcd563b178f59f9cfa1af5c7e5424e38]: Commencement: [Reg. 25](https://www.legislation.gov.uk/uksi/1987/2088/regulation/25) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-7b7528fdc30b8351e8f248ac94fa0672]: Textual amendment: Words in [reg. 25](https://www.legislation.gov.uk/uksi/1987/2088/regulation/25) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [21(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/21/2/a)
+
+[^c-06acbc70e35e1ff7631b642199ccb967]: Textual amendment: Words in [reg. 25](https://www.legislation.gov.uk/uksi/1987/2088/regulation/25) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [21(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/21/2/b)
 
 [^c-c235f335ddc8842a48e85aaca6ed4513]: Commencement: [Reg. 26](https://www.legislation.gov.uk/uksi/1987/2088/regulation/26) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -1712,9 +1856,21 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-0007e2310558c1694e944a482a286a49]: Textual amendment: [Pt. 5A](https://www.legislation.gov.uk/uksi/1987/2088/part/5A) inserted (4.4.1988) by [The Registration of Births and Deaths (Amendment) Regulations 1988 (S.I. 1988/638)](https://www.legislation.gov.uk/uksi/1988/638), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1988/638/regulation/1/1), [2](https://www.legislation.gov.uk/uksi/1988/638/regulation/2)
 
+[^c-a9e8bfb3ba3891159670021ec7abbc8c]: Textual amendment: Word in [reg. 26A(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/26A/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [22(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/22/2)
+
+[^c-a7c4d01fb0dd290a9c23f7dc6d840e5e]: Textual amendment: Words in [reg. 26A(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/26A/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [22(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/22/3)
+
+[^c-326b40233d711ed8683f96c70cfb3b8e]: Textual amendment: Words in [reg. 26B](https://www.legislation.gov.uk/uksi/1987/2088/regulation/26B) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [23](https://www.legislation.gov.uk/uksi/2026/1172/regulation/23)
+
 [^c-bcc48f4b95e1ce5788bbf627884a3e22]: Commencement: [Reg. 27](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^c-35af87b8b653af5d76d97d493c8ba418]: Textual amendment: Words in [reg. 27(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27/1/a) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [7(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/7/1)
+
+[^c-7a04ccaab02035ea5402a681f3c93c66]: Textual amendment: Words in [reg. 27(1)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27/1/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [24(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/24/2)
+
+[^c-391e3a1914a7d05276fa975ab91f36d8]: Textual amendment: Words in [reg. 27(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [24(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/24/3/a)
+
+[^c-22584948c17c004d2444e179c3c4c94f]: Textual amendment: Words in [reg. 27(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [24(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/24/3/b)
 
 [^c-e7a7a2999435bf4c8248711d76e314fe]: Textual amendment: Words in [reg. 27(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/27/2) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [7(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/7/2)
 
@@ -1722,11 +1878,17 @@ Among the changes of substance are the introduction of an additional category of
 
 [^f00019]: Footnote: Sections 30(2), 31(2) and 32 were amended by Schedule 2 to the Registration of Births, Deaths and Marriages (Fees) Order 1968 ([S.I. 1968/1242](https://www.legislation.gov.uk/uksi/1968/1242)) and by the Schedule to the Registration of Births, Deaths and Marriages (Fees) Order 1987 ([S.I. 1987/50](https://www.legislation.gov.uk/uksi/1987/50)).
 
+[^c-ca3251627600f00a3d5346a2c2836abd]: Textual amendment: Words in [reg. 28(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/28/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [25](https://www.legislation.gov.uk/uksi/2026/1172/regulation/25)
+
 [^c-5c53a222ec4153679fc647fc57377dd7]: Commencement: [Reg. 29](https://www.legislation.gov.uk/uksi/1987/2088/regulation/29) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^f00020]: Footnote: Section 3A was inserted by section 92 of the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72).
 
+[^c-2f4a6015899078e43a5923d10a272492]: Textual amendment: Word in [reg. 29](https://www.legislation.gov.uk/uksi/1987/2088/regulation/29) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [26](https://www.legislation.gov.uk/uksi/2026/1172/regulation/26)
+
 [^c-6730e08e8ec51df06f6ca894bf304f7e]: Commencement: [Reg. 30](https://www.legislation.gov.uk/uksi/1987/2088/regulation/30) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-2b1733fe3826a34ed81415475ca20caf]: Textual amendment: Words in [reg. 30](https://www.legislation.gov.uk/uksi/1987/2088/regulation/30) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [27](https://www.legislation.gov.uk/uksi/2026/1172/regulation/27)
 
 [^c-b03b640b8e6b27c9d1f200bb266fe41f]: Commencement: [Reg. 31](https://www.legislation.gov.uk/uksi/1987/2088/regulation/31) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -1764,7 +1926,27 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-25bf06f90ffd8f99fdb7145fae253496]: Textual amendment: [Reg. 34A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A) inserted (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [2(4)](https://www.legislation.gov.uk/uksi/1997/844/regulation/2/4)
 
+[^c-d29c22de0e9d8f3daaadc585695cac2b]: Textual amendment: Word in [reg. 34A(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/2) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/2/a)
+
+[^c-0a0bdec442e9944c9e9099a9c152b758]: Textual amendment: Words in [reg. 34A(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/2/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/2/b)
+
 [^c-05a8470bfe7a65ed893e327167cb002d]: Textual amendment: Words in [reg. 34A(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/2/b) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/2006/2827/regulation/8)
+
+[^c-fda598b259ee7c495636bf14442d0731]: Textual amendment: Words in [reg. 34A(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/2/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/2/c)
+
+[^c-0b543e87a3e1c90c7ae244b8c84027fc]: Textual amendment: Words in [reg. 34A(2)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/2/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(2)(d)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/2/d)
+
+[^c-5a5f07ded64e952083d38250fe9744cb]: Textual amendment: Words in [reg. 34A(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/3/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(3)(a)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/3/a/i)
+
+[^c-b4ee0f39f8ecb02bdf9ac9366136612b]: Textual amendment: Word in [reg. 34A(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/3/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(3)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/3/a/ii)
+
+[^c-09379cad41b5d454cfcd68e7398b3607]: Textual amendment: Word in [reg. 34A(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/3/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/3/b)
+
+[^c-828fc91942261731e302c8d6e9041a13]: Textual amendment: Words in [reg. 34A(4)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/4/a)
+
+[^c-e2f74019f738bfe7723f0b3412a399f8]: Textual amendment: Words in [reg. 34A(4)(b)(ii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/b/ii) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/4/a)
+
+[^c-3bbf7cd4cc1dc72fcbdf165977bda7ad]: Textual amendment: Words in [reg. 34A(4)(c)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/c/i) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/4/b)
 
 [^c-99c80e4e09aed8868874e1b43a0009a9]: Textual amendment: Words in [reg. 34A(4)(c)(ii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/c/ii) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [19(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/19/1)
 
@@ -1774,6 +1956,8 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-0f162a25584419e28cbc3f9416fb1027]: Textual amendment: Words in [reg. 34A(4)(c)(iii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/c/iii) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [19(3)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/19/3)
 
+[^c-2403350baab664468b3d5f71a4243d35]: Textual amendment: Words in [reg. 34A(4)(e)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/34A/4/e) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [28(4)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/28/4/c)
+
 [^c-e2636e20d97587586458e1045bafc27a]: Commencement: [Reg. 35](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^c-a462700f8fc14dfd243baa8dd6e0658d]: Textual amendment: Words in [reg. 35(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/1) substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [15(2)(a)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/15/2/a)
@@ -1782,7 +1966,11 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-e00804dcbd449551904a81042fe94c14]: Textual amendment: Words in [reg. 35(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/1) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(10)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/10)
 
+[^c-415023333b5e33588284a5d044324efc]: Textual amendment: Words in [reg. 35(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [29](https://www.legislation.gov.uk/uksi/2026/1172/regulation/29)
+
 [^c-17bad6c31d8e77057ce4d0dfda41c840]: Textual amendment: Words in [reg. 35(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/1) inserted (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [2(5)](https://www.legislation.gov.uk/uksi/1997/844/regulation/2/5)
+
+[^c-9979c6e8d4bf85502c80a62b21e28bf1]: Textual amendment: Words in [reg. 35(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [29](https://www.legislation.gov.uk/uksi/2026/1172/regulation/29)
 
 [^c-51bc2702bfc0ca4166f09043ca47324c]: Textual amendment: [Reg. 35(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/35/3) omitted (28.5.2012) by virtue of [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [15(3)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/15/3)
 
@@ -1792,9 +1980,27 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-fd5b9c6291badad8f7731961c6ea95de]: Textual amendment: Words in [reg. 36(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/36/1/a) inserted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [6](https://www.legislation.gov.uk/uksi/1994/1948/regulation/6)
 
+[^c-fa0a76763e973780a7746a8bfb57f33c]: Textual amendment: Word in [reg. 36(1)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/36/1/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [30(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/30/2)
+
+[^c-dca2380da152c9bbbf6122a14c695b72]: Textual amendment: Words in [reg. 36(1)(f)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/36/1/f) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [30(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/30/3)
+
 [^c-1a29d2c473e46bb629930405c92eb7de]: Textual amendment: [Reg. 36(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/36/2) substituted (28.5.2012) by [The Registration of Births and Deaths Regulations 1987 (Amendment) Regulations 2012 (S.I. 2012/1203)](https://www.legislation.gov.uk/uksi/2012/1203), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/1/1), [16(3)](https://www.legislation.gov.uk/uksi/2012/1203/regulation/16/3)
 
 [^c-78a8ac310d08f24285c27c9b0b89cbe7]: Commencement: [Reg. 37](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-9b542c943ef2b0be2cc2a30165b39fcb]: Textual amendment: Words in [reg. 37](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/2)
+
+[^c-5bde980c566693f9c1fbcb23fee1f48e]: Textual amendment: Words in [reg. 37(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/3)
+
+[^c-25d162ab820df58c985b049507f99863]: Textual amendment: Word in [reg. 37(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/4/a)
+
+[^c-aa7e43e752434b464307aa5104157341]: Textual amendment: Words in [reg. 37(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/4/b)
+
+[^c-c85d4c65a5552a672c965ab4e68a5563]: Textual amendment: Word in [reg. 37(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(5)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/5/a)
+
+[^c-34988770967887cab2a104b72a5dac0e]: Textual amendment: Words in [reg. 37(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(5)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/5/b)
+
+[^c-c1fcbf0526cd54ac4e5d412f5517c357]: Textual amendment: [Reg. 37(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/37/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [31(6)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/31/6)
 
 [^c-135154409e55409e5e5717c9df8b26d7]: Commencement: [Reg. 38](https://www.legislation.gov.uk/uksi/1987/2088/regulation/38) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -1816,6 +2022,8 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-512efdb542b8c3d0f6e95461200fca9d]: Textual amendment: [Reg. 42(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/1)[(1A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/1A) substituted for [reg. 42(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/1) (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(6)(b)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/6/b) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
+[^c-c1b008cd96498830308abb32c4d9501e]: Textual amendment: Words in [reg. 42(1A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/1A) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [32(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/32/2)
+
 [^c-d2c5195deefdc2248051157f7bcf203e]: Textual amendment: Words in [reg. 42(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/3/a) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [20(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/20/1)
 
 [^c-154b41a28e16dd920f63f009f6859c32]: Textual amendment: [Reg. 42(3)(a)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/3/a/i) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [20(2)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/20/2)
@@ -1834,17 +2042,35 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-9eefd5c1157508f84ec3bca34c21cf11]: Textual amendment: Words in [reg. 42(5)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/5) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [10(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/10/3)
 
-[^c-1855027fd49edaaf5f665f9a43d4bd00]: Textual amendment: Words in [reg. 42(6)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/6) inserted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [10(4)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/10/4)
+[^c-5231efbe89652c4b65c28fa865989f21]: Textual amendment: [Reg. 42(6)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/6) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [32(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/32/3)
 
-[^c-0858740cbbf2f1ea1180a85380d6fba9]: Textual amendment: Word in [reg. 42(7)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/7/a) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [10(5)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/10/5)
+[^c-30fb5b463bed7b48ba64e5c94eec2335]: Textual amendment: [Reg. 42(7)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/7/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [32(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/32/4/a)
+
+[^c-9123a14cbf894cfd5c11438c31827c00]: Textual amendment: Words in [reg. 42(7)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42/7/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [32(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/32/4/b)
 
 [^c-e5690aca640423abb9511f134f4f1568]: Textual amendment: [Reg. 42A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A) inserted (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [3(2)](https://www.legislation.gov.uk/uksi/1997/844/regulation/3/2)
 
+[^c-a3faf7d88ff256d6324d4266f5227e7c]: Textual amendment: Word in [reg. 42A(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/2/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(2)(a)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/2/a/i)
+
+[^c-4870793139f5d0371c473103cd7030a9]: Textual amendment: Words in [reg. 42A(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/2/a) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(2)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/2/a/ii)
+
 [^c-759e3fe53c9fddeddfcba6c30175a0c6]: Textual amendment: Words in [reg. 42A(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/2/b) inserted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [11(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/11/1)
+
+[^c-6e687245aa26e94cddf43f204d025b6b]: Textual amendment: Words in [reg. 42A(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/2/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/2/b)
+
+[^c-9406ba4d6d7debe3b920a9b3cc7e5a1c]: Textual amendment: Words in [reg. 42A(2)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/2/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/2/c)
 
 [^c-1e8b065e655da0a737c8ad4ef5a1bdc2]: Textual amendment: Word in [reg. 42A(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/3) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(7)(a)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/7/a) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
 [^c-1c497eceeb23d22e712d240ad13ec97e]: Textual amendment: Words in [reg. 42A(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/3/a) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(13)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/13)
+
+[^c-911b6b1d8619665b648e9c79b474e1f0]: Textual amendment: Words in [reg. 42A(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/3/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(3)(a)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/3/a/i)
+
+[^c-45a4b34c39fb06284ad023c792f39102]: Textual amendment: Word in [reg. 42A(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/3/a) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(3)(a)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/3/a/ii)
+
+[^c-ba5eef103fee821324f3bb0c106cea85]: Textual amendment: Word in [reg. 42A(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/3/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/3/b)
+
+[^c-2d1913874e0b9c56c240b2513ed061a8]: Textual amendment: Words in [reg. 42A(4)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/4/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/4/a)
 
 [^c-d756ef90c5f1d06019fa57d8982db0bb]: Textual amendment: Word in [reg. 42A(4)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/4/b) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [11(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/11/2)
 
@@ -1852,17 +2078,25 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-e2ed0987aced78a129df05afffa11409]: Textual amendment: Word in [reg. 42A(4)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/4/c) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [11(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/11/2)
 
+[^c-dc1f1da24c57c4899d406d0ff4faf753]: Textual amendment: Words in [reg. 42A(4)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/4/c) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/4/b)
+
+[^c-a5ad1a1dc0acbaab6efb02f63c802d94]: Textual amendment: Words in [reg. 42A(4)(e)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/42A/4/e) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [33(4)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/33/4/c)
+
 [^c-fa3f8c12d739164f7a6aceb97c5b956d]: Textual amendment: [Reg. 43](https://www.legislation.gov.uk/uksi/1987/2088/regulation/43) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(8)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/8)
 
 [^c-1016d1f699c274febf1d646b5709a7c0]: Textual amendment: [Reg. 43A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/43A) inserted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(9)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/9)
 
+[^c-7ecf99811bfdce8f2fefa5750f21964f]: Textual amendment: Word in [reg. 43A(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/43A/3/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [34](https://www.legislation.gov.uk/uksi/2026/1172/regulation/34)
+
 [^c-fce78c3309b248e543c191c3526e1b7a]: Commencement: [Reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-0b02ee17c20caa8d4b20ac2d7fdfe23f]: Textual amendment: Words in [reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [35(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/35/2/a)
 
 [^c-ab1ff80aa245e3e2f7e5d92f3d2d0ae3]: Textual amendment: Words in [reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(10)(a)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/10/a)
 
-[^c-975fb558e27ad0a9ab2dfa5d675045ae]: Textual amendment: Word in [reg. 44(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44/a) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [13](https://www.legislation.gov.uk/uksi/2006/2827/regulation/13)
+[^c-605e03e72e8ce2be0236cf3323a8df73]: Textual amendment: Word in [reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [35(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/35/2/b)
 
-[^c-73da959c1db1148a1845c2ccd207acf9]: Textual amendment: Words in [reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(10)(b)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/10/b)
+[^c-ba90ac41f8ce8bbc6176c8bcbd4fb9dc]: Textual amendment: Words in [reg. 44](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [35(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/35/2/c)
 
 [^c-ad4e607f3d9799e9f54b9aaa020d36df]: Textual amendment: [Reg. 44A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/44A) inserted (1.4.1997) by [The Registration of Births and Deaths (Amendment) Regulations 1997 (S.I. 1997/844)](https://www.legislation.gov.uk/uksi/1997/844), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1997/844/regulation/1/1), [3(4)](https://www.legislation.gov.uk/uksi/1997/844/regulation/3/4)
 
@@ -1876,11 +2110,17 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-3ac242533ebf52dcf9ae521d55b43cfa]: Textual amendment: Word in [reg. 45(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/45/a) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [14(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/14/1)
 
+[^c-11d046186f2b995be2ed8812d7a03ae9]: Textual amendment: Word in [reg. 45(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/45/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [36(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/36/2)
+
 [^c-c2ec3db47344e5d08301afeee89c1b5c]: Textual amendment: Word in [reg. 45(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/45/c) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [14(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/14/2)
+
+[^c-3b03bb4191673292bb4f866832ce162a]: Textual amendment: Words in [reg. 45(e)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/45/e) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [36(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/36/3)
 
 [^c-1bc70734416b6d1a722835f3eac0504c]: Commencement: [Reg. 46](https://www.legislation.gov.uk/uksi/1987/2088/regulation/46) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^c-790aaae7611d23e4ea6b718dfd66c788]: Textual amendment: Words in [reg. 46](https://www.legislation.gov.uk/uksi/1987/2088/regulation/46) omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(13)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/13) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
+
+[^c-861515d0bbb8b7f70711918be0499650]: Textual amendment: Words in [reg. 46](https://www.legislation.gov.uk/uksi/1987/2088/regulation/46) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [37](https://www.legislation.gov.uk/uksi/2026/1172/regulation/37)
 
 [^c-0e41d962f1c222c3a3fc867496b35152]: Textual amendment: [Reg. 47](https://www.legislation.gov.uk/uksi/1987/2088/regulation/47) omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(14)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/14) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
@@ -1912,19 +2152,27 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-5cafbcec3185a1e5c8d81105f353d646]: Commencement: [Reg. 53](https://www.legislation.gov.uk/uksi/1987/2088/regulation/53) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
-[^c-418071cd7e416216762ac359cfdf902e]: Commencement: [Reg. 54](https://www.legislation.gov.uk/uksi/1987/2088/regulation/54) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+[^c-db5659916dd046f3992a942013f213a7]: Textual amendment: Words in [reg. 53](https://www.legislation.gov.uk/uksi/1987/2088/regulation/53) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [38(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/38/2)
 
-[^c-cbed03753bf016f2286f3ff9aca2fcfa]: Textual amendment: Words in [reg. 54(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/54/1) inserted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [16(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/16/1)
+[^c-fde823d2864e417b12f61cf17330e29e]: Textual amendment: Words in [reg. 53](https://www.legislation.gov.uk/uksi/1987/2088/regulation/53) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [38(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/38/3)
 
-[^c-16f49ae00b0ece7aed1fa42057135826]: Textual amendment: [Reg. 54(1)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/54/1/d) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [16(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/16/2)
+[^c-f8afc012c23eb5a1b615032e9061dcce]: Textual amendment: [Reg. 53](https://www.legislation.gov.uk/uksi/1987/2088/regulation/53): comma substituted for word (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [38(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/38/4)
 
-[^c-82f386910a1da7adae514e4ff951c149]: Textual amendment: Words in [reg. 54(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/54/2) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [16(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/16/3)
+[^c-e2a596e6aa66e4c5fe6288926f49bd5d]: Textual amendment: Words in [reg. 53](https://www.legislation.gov.uk/uksi/1987/2088/regulation/53) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [38(5)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/38/5)
+
+[^c-5ae12d3235d8f1b26ec6124da37c002b]: Textual amendment: [Reg. 54](https://www.legislation.gov.uk/uksi/1987/2088/regulation/54) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [39](https://www.legislation.gov.uk/uksi/2026/1172/regulation/39)
 
 [^c-d87f444de81e9be6981b1aaabf6d73f8]: Commencement: [Reg. 55](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
+[^c-41d5249bab32daa3447f9dfc7b90eefa]: Textual amendment: Words in [reg. 55(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/2/a)
+
 [^c-5edba2fdf4b1cfc6207a9000a485a7d7]: Textual amendment: Words in [reg. 55(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/1) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [17(1)(a)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/17/1/a)
 
+[^c-10e26099cbe5ea90251d75bec0dec58c]: Textual amendment: Words in [reg. 55(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/2/b)
+
 [^c-21bfffc5ea13d369d00b1cc7a8be6955]: Textual amendment: Words in [reg. 55(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/1) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [17(1)(b)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/17/1/b)
+
+[^c-60ff96c191e0de2d4762a5e5962c176d]: Textual amendment: Words in [reg. 55(2)(b)(i)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/b/i) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/3)
 
 [^c-baf1f3618b5a7f46e7df608c07e1b88c]: Textual amendment: Words in [reg. 55(2)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/c) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [17(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/17/2)
 
@@ -1944,9 +2192,27 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-def4d6fa84f31b4797363b9f216bfed2]: Textual amendment: Words in [reg. 55(2)(f)(v)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/f/v) substituted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(16)(b)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/16/b) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
+[^c-8105877568cf99214582bdd075d99663]: Textual amendment: Word in [reg. 55(2)(f)(v)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/f/v) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/4/a)
+
+[^c-3edc36cdac0afecf2adb2e4630f557b8]: Textual amendment: Word in [reg. 55(2)(f)(vi)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/f/vi) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/4/b)
+
+[^c-d472aabd5702bcf3615f28db84b51c87]: Textual amendment: [Reg. 55(2)(f)(vii)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/f/vii) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(4)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/4/c)
+
 [^c-db2d901c3afccbe90bb7160911e5e5d5]: Textual amendment: Words in [reg. 55(2)(g)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/2/g) substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [21](https://www.legislation.gov.uk/uksi/2009/2165/regulation/21)
 
 [^c-a1d5c0def4fdffe15daa731ebcecaec7]: Textual amendment: [Reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [17(5)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/17/5)
+
+[^c-30940f5d54b5488d961c97824f030ab6]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/a)
+
+[^c-1457eaa300f20a02692e56da984d37ae]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/b)
+
+[^c-b23c2885c8d8580842906ec7bcbe3ffe]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/c)
+
+[^c-61da3ee03dc2bbf80e39a0aa7a77453f]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(f)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/f)
+
+[^c-8f9e539a7308615128e151e286625b36]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(d)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/d)
+
+[^c-9af54949a5f9f9753495ce28e2d439cf]: Textual amendment: Words in [reg. 55(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [40(5)(e)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/40/5/e)
 
 [^c-8d3acaaf6e76c3f15f9798b6f9e6e879]: Textual amendment: [Reg. 55(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/55/4) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [17(6)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/17/6)
 
@@ -1954,11 +2220,21 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-5631f3ac81f4ae21be6a3f5eeca73ace]: Textual amendment: [Reg. 56(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/1) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [18(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/18/1)
 
+[^c-f1e9c35fed6cbac074027d5861135b4d]: Textual amendment: Words in [reg. 56(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/2/a)
+
+[^c-0427c881f551e7cd8f73ad8e3b30205f]: Textual amendment: Words in [reg. 56(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/2/b)
+
 [^c-c2c677e853cae14db1265d6d430055ab]: Textual amendment: Words in [reg. 56(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/1) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(17)(a)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/17/a)
 
 [^c-91da9e9f63f1e907573089a581a21ebb]: Textual amendment: [Reg. 56(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/2) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [18(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/18/2)
 
+[^c-5d48e4d71155a4440c0a1caa8367680c]: Textual amendment: Words in [reg. 56(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/2) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/3/a)
+
 [^c-51d9118275a5aebd21a28f83c9838540]: Textual amendment: Words in [reg. 56(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/2) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(17)(b)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/17/b)
+
+[^c-875b16ce2cd77c24d5f93cd4594b8ab3]: Textual amendment: Words in [reg. 56(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/3/b)
+
+[^c-8d3d8dde7e4725c7101dc670082c35ef]: Textual amendment: Words in [reg. 56(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(3)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/3/c)
 
 [^c-751238ec0949065b4d45f07a486f0efb]: Textual amendment: Word in [reg. 56(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [18(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/18/3)
 
@@ -1970,15 +2246,25 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-fe09b44598b56f916ea3fdb6287636fb]: Textual amendment: Words in [reg. 56(3)(a)(vi)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3/a/vi) inserted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [22(3)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/22/3)
 
+[^c-fb2ee19719ee348053fcfe2d02333932]: Textual amendment: Word in [reg. 56(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(4)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/4/a)
+
 [^c-cc75f367851dbee0b2e40400a3845163]: Textual amendment: Word in [reg. 56(3)(b)(iv)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3/b/iv) substituted (1.4.1989) by [The Registration of Births and Deaths (Amendment) Regulations 1989 (S.I. 1989/497)](https://www.legislation.gov.uk/uksi/1989/497), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1989/497/regulation/1/1), [10(b)](https://www.legislation.gov.uk/uksi/1989/497/regulation/10/b) (with [reg. 13](https://www.legislation.gov.uk/uksi/1989/497/regulation/13))
 
 [^c-a15fc454992f5e46308707c4efa0b500]: Textual amendment: Words in [reg. 56(3)(b)(v)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3/b/v) inserted (5.12.2005) by [The Registration of Births, Deaths and Marriages (Amendment) Regulations 2005 (S.I. 2005/3177)](https://www.legislation.gov.uk/uksi/2005/3177), [regs. 1](https://www.legislation.gov.uk/uksi/2005/3177/regulation/1), [6(3)](https://www.legislation.gov.uk/uksi/2005/3177/regulation/6/3)
+
+[^c-0fffd39287d813d1edeb951fb5665f71]: Textual amendment: Word in [reg. 56(3)(b)(vi)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/3/b/vi) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [41(4)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/41/4/b)
 
 [^c-91ca35057e250ce3a9bf88faae7eb37e]: Textual amendment: [Reg. 56(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/4)[(5)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/56/5) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [18(4)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/18/4)
 
 [^c-bbea6d12a762084282e5082487f245ec]: Commencement: [Reg. 57](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
+[^c-bb2d1f7ecf12f62bf35fe1ba57f0d87a]: Textual amendment: Words in [reg. 57(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/2/a)
+
 [^c-71571c365b7e47001c1b9e47dc588d9f]: Textual amendment: Words in [reg. 57(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [19(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/19/1)
+
+[^c-f0018fce99df4812b111808d304e30f3]: Textual amendment: Words in [reg. 57(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(2)(b)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/2/b/i)
+
+[^c-5f3fb39debf65ba519fdd35d1a4771c2]: Textual amendment: Words in [reg. 57(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/2/b/ii)
 
 [^c-175808d76f5ce02ee3a087919a90bf4d]: Textual amendment: Word in [reg. 57(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1) substituted (4.4.1988) by [The Registration of Births and Deaths (Amendment) Regulations 1988 (S.I. 1988/638)](https://www.legislation.gov.uk/uksi/1988/638), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1988/638/regulation/1/1), [5](https://www.legislation.gov.uk/uksi/1988/638/regulation/5)
 
@@ -1986,47 +2272,119 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-dafe951aeca47c8e2fb344dbcf7fd9c9]: Textual amendment: [Reg. 57(1)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1/b) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(18)(a)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/18/a)
 
+[^c-35000ab75600754cd0139523fb71813a]: Textual amendment: [Reg. 57(1)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/1/c) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(2)(b)(iii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/2/b/iii)
+
+[^c-4b5706b3f93de464cdea809ca0f174a7]: Textual amendment: Words in [reg. 57(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/3)
+
 [^c-6dc5528db9b0bab6ccab77b6c76e2998]: Textual amendment: Words in [reg. 57(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/2) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [19(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/19/2)
 
 [^c-70fd8156393867b9d615bf655fd5e8c7]: Textual amendment: Words in [reg. 57(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/2) omitted (20.12.2021) by virtue of [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(18)(b)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/18/b)
 
+[^c-47bcb944ec1d4bcd5fdd3a80a7bc6e3b]: Textual amendment: [Reg. 57(2A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/2A) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/4)
+
 [^c-e10889a9607fbfbcdb5df110a10ec8df]: Textual amendment: [Reg. 57(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/3)[(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/4) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [19(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/19/3)
+
+[^c-0cdd9f8138462bbb0b1e9e341d42a8cb]: Textual amendment: Words in [reg. 57(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/3) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(5)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/5/a)
+
+[^c-3a5a1ae51faf789f6f5f7d771c5340df]: Textual amendment: Words in [reg. 57(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/3) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(5)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/5/b)
 
 [^c-6180a4bdfaa54cc73783c569b98f2f6e]: Textual amendment: Words in [reg. 57(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/3) substituted (20.12.2021) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2021 (S.I. 2021/1436)](https://www.legislation.gov.uk/uksi/2021/1436), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/1/2), [2(18)(c)](https://www.legislation.gov.uk/uksi/2021/1436/regulation/2/18/c)
 
+[^c-5d3dbad808dfb5101b5ff3f7985dec00]: Textual amendment: Words in [reg. 57(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/3/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(5)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/5/c)
+
+[^c-848ad7eadc8045d0fe559d78ffefeb5e]: Textual amendment: Words in [reg. 57(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/4) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(6)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/6/a)
+
+[^c-41466494189f0fed2a7b8df14588de28]: Textual amendment: Word in [reg. 57(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/4) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(6)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/6/b)
+
+[^c-31d5c62b9c96c29a67525a0cc036abf4]: Textual amendment: Words in [reg. 57(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/57/4) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [42(6)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/42/6/c)
+
 [^c-7a96773e23a6cfffb11c5761f032fb79]: Commencement: [Reg. 58](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-3519c6e155491257f276309d5a62217e]: Textual amendment: Words in [reg. 58(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/2/a)
+
+[^c-1593bfb2644676ae296ac905d0a48c8e]: Textual amendment: Words in [reg. 58(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(2)(b)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/2/b/i)
+
+[^c-a2be5961ec6a76216af676f20100ce40]: Textual amendment: Words in [reg. 58(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/2/b/ii)
 
 [^c-9f5ae8581ceebad10d3553a924c3c41b]: Textual amendment: Words in [reg. 58](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58) inserted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(18)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/18) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
+[^c-97477f5a35a266f08589e473a1903e86]: Textual amendment: Words in [reg. 58(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/1/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/2/c)
+
 [^f00032]: Footnote: Section 29(3) was amended by Schedule 2 to the Registration of Births, Deaths and Marriages (Fees) Order 1968 ([S.I. 1968/1242](https://www.legislation.gov.uk/uksi/1968/1242)).
+
+[^c-b0fb228ef20013d6e5acaf6679a1662a]: Textual amendment: Words in [reg. 58(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/3/a)
 
 [^c-7d578f69ee9237566c2ae55a2e208c44]: Textual amendment: [Reg. 58(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/2/a) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [20](https://www.legislation.gov.uk/uksi/2006/2827/regulation/20)
 
+[^c-39a868e3ffc43c55de3977dcdf585b05]: Textual amendment: Word in [reg. 58(2)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/2/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/3/b)
+
+[^c-25c3c5dfbdefc35f7fa0520aeb52f8d0]: Textual amendment: Words in [reg. 58(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(3)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/3/c)
+
+[^c-b559d889fd1acab449411aacb530691a]: Textual amendment: [Reg. 58(2A)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58/2A) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [43(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/43/4)
+
 [^c-dee62464767f35fc5137acd094f3c9de]: Textual amendment: [Reg. 58A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58A) inserted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(19)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/19) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
+[^c-8d80db6fc9a7c42a638c33c83937a395]: Textual amendment: Word in [reg. 58A(1)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58A/1/b) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [44(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/44/2/a)
+
+[^c-c92c6731afeb02b33afc8c91653e00f3]: Textual amendment: Words in [reg. 58A(1)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58A/1/b) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [44(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/44/2/b)
+
+[^c-5901fb0c4803501c0653be5ec3a0c11e]: Textual amendment: Words in [reg. 58A(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58A/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [44(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/44/3/a)
+
+[^c-38539233934796b7fa3e20917ea34144]: Textual amendment: Words in [reg. 58A(2)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/58A/2/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [44(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/44/3/b)
+
 [^c-350b1b19d54883ba814f8df4e751756c]: Commencement: [Reg. 59](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+
+[^c-53b95c8dd5c9f7f897be5832056a369f]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/2/a)
 
 [^c-ef78bf5b02b9892c1fe36436bb7089ed]: Textual amendment: Words in [reg. 59(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/1/a) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [21(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/21/1)
 
 [^f00033]: Footnote: Section 29(4) was amended by Schedule 12 to the Criminal Law Act [1977 (c. 45)](https://www.legislation.gov.uk/ukpga/1977/45) and by Schedule 2 to the Coroners Act [1980 (c. 38)](https://www.legislation.gov.uk/ukpga/1980/38).
 
+[^c-20d241683868861b53c1a3d5a5c547d0]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(2)(b)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/2/b/i)
+
+[^c-6c241230606e541ed750fccd3af45a63]: Textual amendment: Words in [reg. 59(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(2)(b)(ii)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/2/b/ii)
+
 [^c-c179dce72fc876feb2929b3c78c62478]: Textual amendment: [Reg. 59(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/2) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [21(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/21/2)
+
+[^c-cbc161dc4713cad7ab19cef1ad77f00d]: Textual amendment: Words in [reg. 59(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(3)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/3/a)
+
+[^c-9e5b384cb181c86d0e590ba4d60c17a2]: Textual amendment: Words in [reg. 59(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/2) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(3)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/3/b)
 
 [^c-e82be21cde89b3dc9d879f731d9f7c43]: Textual amendment: [Reg. 59(3)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/3/a) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [21(3)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/21/3)
 
 [^c-6b9084179f14b5ddb0e6bb4486102dc3]: Textual amendment: [Reg. 59(3)(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/3/b) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [21(4)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/21/4)
 
+[^c-8a2ecb3bb73e53a54fca73e61faeab35]: Textual amendment: Words in [reg. 59(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/59/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [45(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/45/4)
+
 [^c-73f25fffc6bb613405620ea5d3f3c4ee]: Textual amendment: [Reg. 60](https://www.legislation.gov.uk/uksi/1987/2088/regulation/60) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [22](https://www.legislation.gov.uk/uksi/2006/2827/regulation/22)
 
 [^c-91ddd2bf0272be327d35c6e8314ce5a0]: Commencement: [Reg. 61](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
+[^c-97894640e9e92e9831ed256115e64efd]: Textual amendment: Words in [reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/a)
+
+[^c-7090a715b91b6d6932749a82300324fd]: Textual amendment: Words in [reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/b)
+
+[^c-c6de3beea1d906c8f1c84768de426f37]: Textual amendment: Word in [reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/c)
+
+[^c-eaabd5320610a8d3eee75cbbeebf9c03]: Textual amendment: [Reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) EM dash omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/c)
+
+[^c-7a28303fd9c69918d5d5ff7d6f2e8433]: Textual amendment: [Reg. 61(1)(a)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1/a) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(d)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/d)
+
 [^c-436acea99cb1e1b243c33546560f4f10]: Textual amendment: Words in [reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) omitted (13.11.2006) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [23(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/23/1)
 
+[^c-01d8d241a22b2fb89d1bc48dfb43f47b]: Textual amendment: [Reg. 61(1)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1/c) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(d)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/d)
+
 [^f00034]: Footnote: Section 10A was inserted by section 93(2) of the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72).
+
+[^c-80e3da149d79b5f360beafdc52026d5a]: Textual amendment: Words in [reg. 61(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(2)(e)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/2/e)
+
+[^c-c163e130432a303847b53c633ea3161f]: Textual amendment: [Reg. 61(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/2) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/3)
 
 [^c-0041589cf16098fbc38879382291cd84]: Textual amendment: Words in [reg. 61(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/3) substituted (4.4.1988) by [The Registration of Births and Deaths (Amendment) Regulations 1988 (S.I. 1988/638)](https://www.legislation.gov.uk/uksi/1988/638), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1988/638/regulation/1/1), [6](https://www.legislation.gov.uk/uksi/1988/638/regulation/6)
 
 [^f00035]: Footnote: Section 14(1) was amended by paragraph 13(3) of Schedule 3 to the Children Act [1975 (c. 72)](https://www.legislation.gov.uk/ukpga/1975/72) and by paragraph 1(b) of Schedule 1 to the Matrimonial Causes Act [1973 (c. 18)](https://www.legislation.gov.uk/ukpga/1973/18).
+
+[^c-40901231c1715b5a559ef32b127260c4]: Textual amendment: Words in [reg. 61(3)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/3) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [46(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/46/4)
 
 [^c-35d0f9379f8d75882a0373d57fddc29e]: Textual amendment: [Reg. 61(4)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/61/4) inserted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [23(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/23/2)
 
@@ -2046,13 +2404,25 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-a53b7932991f2ca4b69416be9348fa4a]: Commencement: [Reg. 65](https://www.legislation.gov.uk/uksi/1987/2088/regulation/65) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
+[^M_F_e4a8d249-4f6c-4394-d2ec-8eb7f903443b]: Textual amendment: Words in [reg. 65(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/65/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [47(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/47/2)
+
+[^c-b3b095d2ad608236f27ff51f4931f036]: Textual amendment: Words in [reg. 65(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/65/1) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [47(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/47/2)
+
+[^c-047480ca42fa0eb176a1e52f5d9865c2]: Textual amendment: Words in [reg. 65(2)(c)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/65/2/c) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [47(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/47/3)
+
+[^c-5fc901963ff71bd6162c53f48ff0dc15]: Textual amendment: Words in [reg. 65(3)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/65/3/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [47(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/47/4)
+
 [^f00038]: Footnote: [1894 c. 60](https://www.legislation.gov.uk/ukpga/1894/60); section 1 was amended by Part I of Schedule 4 to the British Nationality Act [1948 (c. 56)](https://www.legislation.gov.uk/ukpga/1948/56) (repealed).
 
 [^c-cad9675f506b450c1580bb85441a642d]: Commencement: [Reg. 66](https://www.legislation.gov.uk/uksi/1987/2088/regulation/66) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
 [^f00039]: Footnote: [1953 c.xxxvi](https://www.legislation.gov.uk/ukla/1953/36).
 
+[^c-f31de93a931e94bb1046e8aac906ea95]: Textual amendment: Words in [reg. 66(2)(d)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/66/2/d) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [48](https://www.legislation.gov.uk/uksi/2026/1172/regulation/48)
+
 [^c-d2926e5b728d08f1a81ce3ee68e79e35]: Textual amendment: [Regs. 66A-66C](https://www.legislation.gov.uk/uksi/1987/2088/regulation/66A) inserted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(20)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/20)
+
+[^c-978130be10e031c9147b65cd85769823]: Textual amendment: Words in [reg. 66C(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/66C/1) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [49](https://www.legislation.gov.uk/uksi/2026/1172/regulation/49)
 
 [^c-c6559b1ccdd642ae13dc9a76abc516e7]: Commencement: [Reg. 67](https://www.legislation.gov.uk/uksi/1987/2088/regulation/67) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -2090,21 +2460,13 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-3f5f2fd3c55779f8eb900e3bb29f5f5b]: Textual amendment: Words in [reg. 69(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/69/2) substituted (1.1.1993) by [The Registration of Births and Deaths (Amendment) Regulations 1992 (S.I. 1992/2753)](https://www.legislation.gov.uk/uksi/1992/2753), [regs. 1](https://www.legislation.gov.uk/uksi/1992/2753/regulation/1), [5(b)](https://www.legislation.gov.uk/uksi/1992/2753/regulation/5/b)
 
-[^c-35c78bbf7bdf9915fd41077e138a304c]: Commencement: [Reg. 70](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
+[^c-1a2ae615d1ba0f2c046a906a35802951]: Textual amendment: [Reg. 70](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [50](https://www.legislation.gov.uk/uksi/2026/1172/regulation/50)
 
-[^c-482136840efde2aa5c6379d4f777d722]: Textual amendment: Words in [reg. 70](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70) Title substituted (1.1.1993) by [The Registration of Births and Deaths (Amendment) Regulations 1992 (S.I. 1992/2753)](https://www.legislation.gov.uk/uksi/1992/2753), [regs. 1](https://www.legislation.gov.uk/uksi/1992/2753/regulation/1), [6(a)](https://www.legislation.gov.uk/uksi/1992/2753/regulation/6/a)
-
-[^c-388e43a1289e9914912e3913ea3297e8]: Textual amendment: Words in [reg. 70(1)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70/1) substituted (1.1.1993) by [The Registration of Births and Deaths (Amendment) Regulations 1992 (S.I. 1992/2753)](https://www.legislation.gov.uk/uksi/1992/2753), [regs. 1](https://www.legislation.gov.uk/uksi/1992/2753/regulation/1), [6(b)](https://www.legislation.gov.uk/uksi/1992/2753/regulation/6/b)
-
-[^c-5028169e71f21be5819821d72deff484]: Textual amendment: [Reg. 70(2)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70/2) omitted (25.7.2013) by virtue of [The Coroners and Justice Act 2009 (Commencement No. 15, Consequential and Transitory Provisions) Order 2013 (S.I. 2013/1869)](https://www.legislation.gov.uk/uksi/2013/1869), [art. 4](https://www.legislation.gov.uk/uksi/2013/1869/article/4), [Sch. para. 2(4)](https://www.legislation.gov.uk/uksi/2013/1869/schedule/paragraph/2/4)
+[^c-24e5e34c87decf7d52e69cf9dccedca8]: Textual amendment: Words in [reg. 70A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70A) substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [51](https://www.legislation.gov.uk/uksi/2026/1172/regulation/51)
 
 [^c-bf98bb2a83098424564d1ca42cc8a0c3]: Textual amendment: [Reg. 70A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70A) inserted (1.1.1993) by [The Registration of Births and Deaths (Amendment) Regulations 1992 (S.I. 1992/2753)](https://www.legislation.gov.uk/uksi/1992/2753), [regs. 1](https://www.legislation.gov.uk/uksi/1992/2753/regulation/1), [7](https://www.legislation.gov.uk/uksi/1992/2753/regulation/7)
 
-[^c-9e6f9e1401ec2b2b51f6874569cd263b]: Textual amendment: Words in [reg. 70A](https://www.legislation.gov.uk/uksi/1987/2088/regulation/70A) substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2006/2827/regulation/24)
-
-[^c-5a53b8b139ff7193cd3ab271f3c1290b]: Commencement: [Reg. 71](https://www.legislation.gov.uk/uksi/1987/2088/regulation/71) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
-
-[^c-6736b82d1764c172eb67c85c6c53982f]: Textual amendment: Words in [reg. 71(b)](https://www.legislation.gov.uk/uksi/1987/2088/regulation/71/b) inserted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [25](https://www.legislation.gov.uk/uksi/2006/2827/regulation/25)
+[^c-0eac31057ee447ea820203f3336159e7]: Textual amendment: [Reg. 71](https://www.legislation.gov.uk/uksi/1987/2088/regulation/71) omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [52](https://www.legislation.gov.uk/uksi/2026/1172/regulation/52)
 
 [^c-e7e5da6622f33fa8aafeeef74eda9d88]: Commencement: [Reg. 72](https://www.legislation.gov.uk/uksi/1987/2088/regulation/72) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
@@ -2150,35 +2512,11 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-2cc3669041fcd0e1b65cc4c9e3b4fd39]: Commencement: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)
 
-[^c-097a5be43defb84451f411fcd79ce791]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Forms 6A 6B inserted (14.10.1991) by [The Registration of Births and Deaths (Amendment) Regulations 1991 (S.I. 1991/2275)](https://www.legislation.gov.uk/uksi/1991/2275), [reg. 1(1)](https://www.legislation.gov.uk/uksi/1991/2275/regulation/1/1), [Sch. Pt. II](https://www.legislation.gov.uk/uksi/1991/2275/schedule/part/II)
-
-[^c-a3bbcf4bed7f04edc1c9830ba49353d7]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 1 substituted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1994/1948/regulation/8), [Sch.](https://www.legislation.gov.uk/uksi/1994/1948/schedule) Form 1
-
 [^c-74ea806b2fdebcca9537037b7f1b1458]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6 substituted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1994/1948/regulation/8), [Sch.](https://www.legislation.gov.uk/uksi/1994/1948/schedule) Form 6
-
-[^c-7fc2eb99a246b762c17333eae6faa784]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 9 substituted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1994/1948/regulation/8), [Sch.](https://www.legislation.gov.uk/uksi/1994/1948/schedule) Form 9
-
-[^c-9b6553e6d6e14988b4e50af42b7a5689]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 11 substituted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1994/1948/regulation/8), [Sch.](https://www.legislation.gov.uk/uksi/1994/1948/schedule) Form 11
-
-[^c-c67debd22cf43624419706617fec3203]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 20 substituted (1.4.1995) by [The Registration of Births and Deaths (Amendment) Regulations 1994 (S.I. 1994/1948)](https://www.legislation.gov.uk/uksi/1994/1948), [regs. 1(1)](https://www.legislation.gov.uk/uksi/1994/1948/regulation/1/1), [8](https://www.legislation.gov.uk/uksi/1994/1948/regulation/8), [Sch.](https://www.legislation.gov.uk/uksi/1994/1948/schedule) Form 20
-
-[^c-77647a5b6bcb720149d17160e0a27232]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 2 substituted (1.7.1997) by [The Registration of Births and Deaths (Amendment No. 2) Regulations 1997 (S.I. 1997/1533)](https://www.legislation.gov.uk/uksi/1997/1533), [regs. 1](https://www.legislation.gov.uk/uksi/1997/1533/regulation/1), [2(6)(a)](https://www.legislation.gov.uk/uksi/1997/1533/regulation/2/6/a), [Sch. 1](https://www.legislation.gov.uk/uksi/1997/1533/schedule/1)
 
 [^c-b00f849bcb876a7dfa0bdf7eb3b10266]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 5 omitted (1.7.1997) by virtue of [The Registration of Births and Deaths (Amendment No. 2) Regulations 1997 (S.I. 1997/1533)](https://www.legislation.gov.uk/uksi/1997/1533), [regs. 1](https://www.legislation.gov.uk/uksi/1997/1533/regulation/1), [2(6)(b)](https://www.legislation.gov.uk/uksi/1997/1533/regulation/2/6/b)
 
 [^c-8913a774ce8385460b2767ee5c416b22]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6 omitted (1.7.1997) by virtue of [The Registration of Births and Deaths (Amendment No. 2) Regulations 1997 (S.I. 1997/1533)](https://www.legislation.gov.uk/uksi/1997/1533), [regs. 1](https://www.legislation.gov.uk/uksi/1997/1533/regulation/1), [2(6)(b)](https://www.legislation.gov.uk/uksi/1997/1533/regulation/2/6/b)
-
-[^c-5bdd2258cf0c516f16d27d6da33bfa66]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 13 substituted (13.11.2006) by [The Registration of Births and Deaths (Amendment) Regulations 2006 (S.I. 2006/2827)](https://www.legislation.gov.uk/uksi/2006/2827), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/1/1), [26(1)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/26/1), [Sch. 1](https://www.legislation.gov.uk/uksi/2006/2827/schedule/1) (with [reg. 26(2)](https://www.legislation.gov.uk/uksi/2006/2827/regulation/26/2))
-
-[^c-611beb366b06f2d87849ac14ab975960]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 1 substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2009/2165/regulation/24), [Sch. 1](https://www.legislation.gov.uk/uksi/2009/2165/schedule/1)
-
-[^c-84e4b68cdc87b138a420fce87c7996cf]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 2 substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2009/2165/regulation/24), [Sch. 1](https://www.legislation.gov.uk/uksi/2009/2165/schedule/1)
-
-[^c-c5b8039453d614cc820bb99f5035b1c9]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6A substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2009/2165/regulation/24), [Sch. 1](https://www.legislation.gov.uk/uksi/2009/2165/schedule/1)
-
-[^c-793dc7d31df2b6f16546eeaa98bdc311]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6B substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2009/2165/regulation/24), [Sch. 1](https://www.legislation.gov.uk/uksi/2009/2165/schedule/1)
-
-[^c-c01c06bff978be6febcfbb265a71d7da]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 9 substituted (1.9.2009) by [The Registration of Births and Deaths (Amendment) (England and Wales) Regulations 2009 (S.I. 2009/2165)](https://www.legislation.gov.uk/uksi/2009/2165), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2009/2165/regulation/1/1), [24](https://www.legislation.gov.uk/uksi/2009/2165/regulation/24), [Sch. 1](https://www.legislation.gov.uk/uksi/2009/2165/schedule/1)
 
 [^c-0c0436d3ff46e6785280ffbac241cf5e]: Modification: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 14 expiry of earlier affecting provision [2020 c. 7](https://www.legislation.gov.uk/ukpga/2020/7), [Sch. 13 para. 4](https://www.legislation.gov.uk/ukpga/2020/7/schedule/13/paragraph/4) (25.3.2022) by [Coronavirus Act 2020 (c. 7)](https://www.legislation.gov.uk/ukpga/2020/7), [s. 89](https://www.legislation.gov.uk/ukpga/2020/7/section/89) (with [s. 90](https://www.legislation.gov.uk/ukpga/2020/7/section/90))
 
@@ -2194,8 +2532,40 @@ Among the changes of substance are the introduction of an additional category of
 
 [^c-9df8693083d8bd44809214c54ab8ba78]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) form 16 form omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(21)(b)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/21/b) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
+[^c-c5b421369a73115d67ce643e1ad12298]: Textual amendment: Word in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(2)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/2)
+
+[^c-7923b04600d3d6a405d8291812b23371]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(3)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/3)
+
+[^c-48c4219b6a80c1f6483b166ef4fff03f]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(4)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/4)
+
 [^c-81c3a2f609e4a31df21b8fc211770c40]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table omitted (9.9.2024) by virtue of [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(21)(a)(i)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/21/a/i) (with [art. 3](https://www.legislation.gov.uk/uksi/2024/885/article/3)) (as amended by [S.I. 2024/904](https://www.legislation.gov.uk/uksi/2024/904), [arts. 1(2)](https://www.legislation.gov.uk/uksi/2024/904/article/1/2), [2](https://www.legislation.gov.uk/uksi/2024/904/article/2))
 
 [^c-38481fb6d75b66471fd4e4b3df1c8e99]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table inserted (9.9.2024) by [The Registration of Births and Deaths (England and Wales) (Amendment) Regulations 2024 (S.I. 2024/885)](https://www.legislation.gov.uk/uksi/2024/885), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2024/885/regulation/1/2), [2(21)(a)(ii)](https://www.legislation.gov.uk/uksi/2024/885/regulation/2/21/a/ii)
+
+[^c-5aeea7daad502a9fc9b395eebdc94db3]: Textual amendment: Words in [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) table omitted (9.11.2026) by virtue of [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [regs. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(5)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/5)
+
+[^c-b56814c041b7f25481fd9d369c383710]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 1 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(a)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/a), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^c-068e42a7102f2d99dfe9b8e9615a8be4]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 2 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(b)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/b), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^c-fe63ba9782dde1c4611407e23981254e]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Forms 2A 2B inserted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(c)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/c), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^c-7243de5a9a97cad0d434470b90d576de]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6A substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(d)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/d), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^c-857f5d4be77eef4b5a6fd2784048ffe3]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 6B substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(e)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/e), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^c-bda1475c911c38d3969eb954b025a405]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 8 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(f)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/f), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_7019697d-e7cd-4c00-ec2b-b47a34af728f]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 9 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(g)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/g), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_18788841-757f-4036-84d8-db2e0470d413]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 11 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(h)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/h), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_12982a5d-4089-45eb-c6fa-b954ca4acba6]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 13 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(i)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/i), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_7779478c-f905-4119-a3ad-f9150ab592a6]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 20 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(j)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/j), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_f6007908-c807-4a78-a3f0-58008aacbec6]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 21 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(k)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/k), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
+
+[^M_F_450d4eb8-3db9-4aaf-c754-a562d95c2edf]: Textual amendment: [Sch. 2](https://www.legislation.gov.uk/uksi/1987/2088/schedule/2) Form 22 substituted (9.11.2026) by [The Registration of Births and Deaths (Amendment) Regulations 2026 (S.I. 2026/1172)](https://www.legislation.gov.uk/uksi/2026/1172), [reg. 1(1)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/1/1), [53(6)(l)](https://www.legislation.gov.uk/uksi/2026/1172/regulation/53/6/l), [Sch. 1](https://www.legislation.gov.uk/uksi/2026/1172/schedule/1)
 
 [^c-acf13cb2040c5defcf5bb11c262a9a78]: Commencement: [Sch. 3](https://www.legislation.gov.uk/uksi/1987/2088/schedule/3) in force at 1.1.1988, see [reg. 1](https://www.legislation.gov.uk/uksi/1987/2088/regulation/1)

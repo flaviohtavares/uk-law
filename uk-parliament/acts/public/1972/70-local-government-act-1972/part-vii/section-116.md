@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 116
 act: Local Government Act 1972
 section: '116'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/116
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 116
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 116. Members of local authorities in England not to be appointed as officers.[^c15107331][^c15107341][^c15107351][^c15107361][^c18607091][^c18607101][^c18858411][^c18891431][^c20521031][^c-8fafe89064f4c009f1abc0056e24a654][^c-af878fb062a04d44ef26509b608fc944][^c-4b4f2336644906072c47e23d5c0cdefa][^c-ddabf4eb92251a76ef623d4f0b3eeead][^c-e69457f593e374ee53b843e47588f01d]
+## 116. Members of local authorities in England not to be appointed as officers.[^c15107331][^c15107341][^c15107351][^c15107361][^c18607091][^c18607101][^c18858411][^c18891431][^c20521031][^c-8fafe89064f4c009f1abc0056e24a654][^c-af878fb062a04d44ef26509b608fc944][^c-4b4f2336644906072c47e23d5c0cdefa][^c-ddabf4eb92251a76ef623d4f0b3eeead][^c-3ac1904a5f189e9baf87115d175af7e9][^c-e69457f593e374ee53b843e47588f01d]
 
 *Extent: E+W*
 
@@ -71,6 +71,8 @@ A person shall, so long as he is, and for twelve months after he ceases to be, a
 [^c-4b4f2336644906072c47e23d5c0cdefa]: Modification: S. 116 modified (1.4.2018) by [The Sub-national Transport Body (Transport for the North) Regulations 2018 (S.I. 2018/103)](https://www.legislation.gov.uk/uksi/2018/103), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2018/103/regulation/1/2), [19(3)(b)](https://www.legislation.gov.uk/uksi/2018/103/regulation/19/3/b)
 
 [^c-ddabf4eb92251a76ef623d4f0b3eeead]: Modification: S. 116 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 22](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/22)
+
+[^c-3ac1904a5f189e9baf87115d175af7e9]: Modification: [Ss. 114-116](https://www.legislation.gov.uk/ukpga/1972/70/section/114) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 20](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/20) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c-e69457f593e374ee53b843e47588f01d]: Textual amendment: Words in [s. 116](https://www.legislation.gov.uk/ukpga/1972/70/part/VII/crossheading/staff) heading inserted (17.11.2021) by [Local Government and Elections (Wales) Act 2021 (asc 1)](https://www.legislation.gov.uk/asc/2021/1), [s. 175(7)](https://www.legislation.gov.uk/asc/2021/1/section/175/7), [Sch. 2 para. 1(7)(b)](https://www.legislation.gov.uk/asc/2021/1/schedule/2/paragraph/1/7/b); [S.I. 2021/1249](https://www.legislation.gov.uk/wsi/2021/1249), [art. 2(b)](https://www.legislation.gov.uk/wsi/2021/1249/article/2/b) (with [art. 4](https://www.legislation.gov.uk/wsi/2021/1249/article/4))
 

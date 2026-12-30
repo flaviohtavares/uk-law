@@ -191,7 +191,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Drainage](drainage.md) | 0 | 4 |
 | [Ecclesiastical Law](ecclesiastical-law.md) | 19 | 220 |
 | [Economic Development](economic-development.md) | 0 | 5 |
-| [Education](education/README.md) | 76 | 4610 |
+| [Education](education/README.md) | 76 | 4608 |
 | [Electoral Commission](electoral-commission.md) | 0 | 16 |
 | [Electricity](electricity.md) | 12 | 559 |
 | [Electromagnetic Compatibility](electromagnetic-compatibility.md) | 0 | 22 |
@@ -248,7 +248,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Fish Farming](fish-farming.md) | 1 | 23 |
 | [Fisheries](fisheries.md) | 1 | 127 |
 | [Flood Risk Management](flood-risk-management.md) | 3 | 45 |
-| [Food](food/README.md) | 13 | 1248 |
+| [Food](food/README.md) | 13 | 1247 |
 | [Food Safety](food-safety.md) | 0 | 11 |
 | [Foreign Compensation](foreign-compensation.md) | 1 | 35 |
 | [Forensic Medical Services](forensic-medical-services.md) | 1 | 4 |
@@ -268,8 +268,8 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Harbours](harbours.md) | 0 | 17 |
 | [Harbours, Docks, etc](harbours-docks-etc.md) | 0 | 2 |
 | [Harbours, Docks, Piers and Ferries](harbours-docks-piers-and-ferries.md) | 6 | 421 |
-| [Health and Personal Social Services](health-and-personal-social-services.md) | 10 | 398 |
-| [Health and Safety](health-and-safety.md) | 7 | 612 |
+| [Health and Personal Social Services](health-and-personal-social-services.md) | 10 | 397 |
+| [Health and Safety](health-and-safety.md) | 7 | 611 |
 | [Health and Social Care](health-and-social-care.md) | 0 | 33 |
 | [Health Care and Associated Professions](health-care-and-associated-professions.md) | 7 | 314 |
 | [Health Professions](health-professions.md) | 0 | 11 |
@@ -286,7 +286,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Horse Racing and Betting](horse-racing-and-betting.md) | 0 | 1 |
 | [Horticulture](horticulture.md) | 1 | 40 |
 | [Houses in Multiple Occupation](houses-in-multiple-occupation.md) | 0 | 9 |
-| [Housing](housing/README.md) | 44 | 1520 |
+| [Housing](housing/README.md) | 44 | 1519 |
 | [Housing, England and Wales Housing](housing-england-and-wales-housing.md) | 1 | 7 |
 | [Hovercraft](hovercraft.md) | 1 | 27 |
 | [Human Fertilisation and Embryology](human-fertilisation-and-embryology.md) | 2 | 39 |
@@ -435,7 +435,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Payment Scheme](payment-scheme.md) | 2 | 37 |
 | [Peace Treaties](peace-treaties.md) | 0 | 5 |
 | [Pension](pension.md) | 0 | 11 |
-| [Pensions](pensions/README.md) | 47 | 2049 |
+| [Pensions](pensions/README.md) | 47 | 2045 |
 | [Pensions (Northern Ireland)](pensions-northern-ireland.md) | 0 | 6 |
 | [Period Products (Free Provision)](period-products-free-provision.md) | 0 | 10 |
 | [Pesticides](pesticides.md) | 0 | 76 |
@@ -537,7 +537,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Scottish Courts and Tribunals Service](scottish-courts-and-tribunals-service.md) | 0 | 14 |
 | [Scottish Land Court](scottish-land-court.md) | 1 | 20 |
 | [Scottish Public Services Ombudsman](scottish-public-services-ombudsman.md) | 1 | 14 |
-| [Sea Fisheries](sea-fisheries.md) | 10 | 608 |
+| [Sea Fisheries](sea-fisheries.md) | 10 | 607 |
 | [Secure Training Centres](secure-training-centres.md) | 0 | 8 |
 | [Securities](securities.md) | 2 | 19 |
 | [Security Industry](security-industry.md) | 2 | 56 |

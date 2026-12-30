@@ -325,7 +325,7 @@ Articles 21(a) and 43(4)
 
 [^c-22776b11f758e9afe72c6b8db585b286]: Commencement: [Sch. 2 Pt. 3 para. 4](https://www.legislation.gov.uk/nisr/2007/144/schedule/2/part/3/paragraph/4) in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 
-[^M_F_b2be7a90-84e8-427e-ffdb-364df4d1d862]: Textual amendment: Formula in [Sch. 2 para. 4(b)](https://editorial.legislation.gov.uk/nisr/2007/144/schedule/2/part/III/2006-04-01/revision) substituted by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [Sch. para. 3](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/3/made)
+[^M_F_b2be7a90-84e8-427e-ffdb-364df4d1d862]: Textual amendment: Formula in [Sch. 2 Pt. 3 para. 4(2)(b)](https://editorial.legislation.gov.uk/nisr/2007/144/schedule/2/part/III/2006-04-01/revision) substituted (16.10.2008 with effect from 1.4.2006) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)(4)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 3](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/3)
 
 [^c-038f03b43315fd39a0c1fb99029d0b82]: Commencement: [Sch. 2 Pt. 3 para. 5](https://www.legislation.gov.uk/nisr/2007/144/schedule/2/part/3/paragraph/5) in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 

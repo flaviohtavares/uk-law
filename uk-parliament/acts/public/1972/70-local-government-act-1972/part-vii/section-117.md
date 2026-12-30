@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 117
 act: Local Government Act 1972
 section: '117'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/117
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Government Act 1972, section 117
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
@@ -20,11 +20,11 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c15107441][^c18891441][^c-ee35793e2d21d2ca8b666922f8adfde9][^c-8c46ce04183f636bdee220c352338c41] If it comes to the knowledge of an officer employed, whether under this Act or any other enactment, by a local authority that a contract in which he has any pecuniary interest, whether direct or indirect (not being a contract to which he is himself a party), has been, or is proposed to be, entered into by the authority or any committee thereof, he shall as soon as practicable give notice in writing to the authority of the fact that he is interested therein.
+(1)[^c15107441][^c18891441][^c-ee35793e2d21d2ca8b666922f8adfde9][^c-8c46ce04183f636bdee220c352338c41][^c-e9c7af4d4428cec9be19ebc8970bbb34] If it comes to the knowledge of an officer employed, whether under this Act or any other enactment, by a local authority that a contract in which he has any pecuniary interest, whether direct or indirect (not being a contract to which he is himself a party), has been, or is proposed to be, entered into by the authority or any committee thereof, he shall as soon as practicable give notice in writing to the authority of the fact that he is interested therein.
 
 For the purposes of this section an officer shall be treated as having indirectly a pecuniary interest in a contract or proposed contract if he would have been so treated by virtue of section 95 above had he been a member of the authority.
 
-(2)[^c15107441][^c18891451][^c-0906fe4e4584b8a9e674f37abf74f345][^c-8c46ce04183f636bdee220c352338c41] An officer of a local authority shall not, under colour of his office or employment, accept any fee or reward whatsoever other than his proper remuneration.
+(2)[^c15107441][^c18891451][^c-0906fe4e4584b8a9e674f37abf74f345][^c-8c46ce04183f636bdee220c352338c41][^c-e9c7af4d4428cec9be19ebc8970bbb34] An officer of a local authority shall not, under colour of his office or employment, accept any fee or reward whatsoever other than his proper remuneration.
 
 (3)[^c15107441][^c18891461][^c-8c46ce04183f636bdee220c352338c41] Any person who contravenes the provisions of subsection (1) or (2) above shall be liable on summary conviction to a fine not exceeding level 4 on the standard scale[^c15107471].
 
@@ -92,6 +92,8 @@ For the purposes of this section an officer shall be treated as having indirectl
 [^c-ee35793e2d21d2ca8b666922f8adfde9]: Modification: S. 117(1) applied (with modifications) (1.4.2015) by [The Dorset and Wiltshire Fire and Rescue Authority (Combination Scheme) Order 2015 (S.I. 2015/435)](https://www.legislation.gov.uk/uksi/2015/435), [art. 1(2)](https://www.legislation.gov.uk/uksi/2015/435/article/1/2), [Sch. para. 19](https://www.legislation.gov.uk/uksi/2015/435/schedule/paragraph/19)
 
 [^c-8c46ce04183f636bdee220c352338c41]: Modification: S. 117(1)(2)(3) applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 22](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/22)
+
+[^c-e9c7af4d4428cec9be19ebc8970bbb34]: Modification: [S. 117(1)](https://www.legislation.gov.uk/ukpga/1972/70/section/117/1)[(2)](https://www.legislation.gov.uk/ukpga/1972/70/section/117/2) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 20](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/20) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c18891451]: Modification: S. 117(2) applied (with modifications) (20.11.2006) by [The Devon and Somerset Fire and Rescue Authority (Combination Scheme) Order 2006 (S.I. 2006/2790)](https://www.legislation.gov.uk/uksi/2006/2790), [art. 2](https://www.legislation.gov.uk/uksi/2006/2790/article/2), [Sch. para. 19](https://www.legislation.gov.uk/uksi/2006/2790/schedule/paragraph/19)
 

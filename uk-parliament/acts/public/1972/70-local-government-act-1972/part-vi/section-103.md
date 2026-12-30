@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 103
 act: Local Government Act 1972
 section: '103'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/103
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 103
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 103. Expenses of joint committees.[^c19911691][^c19911651][^c15105691][^c18860091][^c18889691][^c20528731][^c-05106ba3aefe72c135496df136523c2d][^c-4a954e6abb73c2fc0030490aceec4318][^c-79d95eaf0146bae95acab1781bb680d2][^c-c29719cecec2a605218201f8d5d0c0bb][^c-63cd26864969a65472a2a31328d9e213][^c-66f2d907ca5c1d3648d8333e3a010c59][^c-7b89c2617c35362a09e1971f6b47f6f6][^c-17a196ec229ea41c1e41553c871c6f8f][^c-abd053d46d86d1be00285d6c55aee930][^c-2c8ead881cdf9ac0b498701b6dde5edf][^c-495f9c2b7edaff9eeedd8e6c42f9129e][^c-5815a57f2d933c2f9cd8b86b01089bf8][^c-3d07a0f58ff1a5399a86c66fab6ebca3][^c-5b3210e1a663cf5be7bcde7f40a1b594][^c-d1b99b7de178d24341492abafeeac553]
+## 103. Expenses of joint committees.[^c19911691][^c19911651][^c15105691][^c18860091][^c18889691][^c20528731][^c-05106ba3aefe72c135496df136523c2d][^c-4a954e6abb73c2fc0030490aceec4318][^c-79d95eaf0146bae95acab1781bb680d2][^c-c29719cecec2a605218201f8d5d0c0bb][^c-63cd26864969a65472a2a31328d9e213][^c-66f2d907ca5c1d3648d8333e3a010c59][^c-7b89c2617c35362a09e1971f6b47f6f6][^c-17a196ec229ea41c1e41553c871c6f8f][^c-abd053d46d86d1be00285d6c55aee930][^c-2c8ead881cdf9ac0b498701b6dde5edf][^c-495f9c2b7edaff9eeedd8e6c42f9129e][^c-5815a57f2d933c2f9cd8b86b01089bf8][^c-3d07a0f58ff1a5399a86c66fab6ebca3][^c-5b3210e1a663cf5be7bcde7f40a1b594][^c-d1b99b7de178d24341492abafeeac553][^c-635e485d61e36573ca41b7109a7e1e00]
 
 *Extent: E+W*
 
@@ -85,6 +85,8 @@ The expenses incurred by a joint committee of two or more local authorities whet
 [^c-5b3210e1a663cf5be7bcde7f40a1b594]: Modification: [S. 103](https://www.legislation.gov.uk/ukpga/1972/70/section/103) applied (18.3.2022) by [The Cumbria (Structural Changes) Order 2022 (S.I. 2022/331)](https://www.legislation.gov.uk/uksi/2022/331), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2022/331/article/1/1), [18(1)](https://www.legislation.gov.uk/uksi/2022/331/article/18/1)
 
 [^c-d1b99b7de178d24341492abafeeac553]: Modification: [S. 103](https://www.legislation.gov.uk/ukpga/1972/70/section/103) applied (10.3.2026) by [The Surrey (Structural Changes) Order 2026 (S.I. 2026/264)](https://www.legislation.gov.uk/uksi/2026/264), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2026/264/article/1/1), [28(1)(b)(iv)](https://www.legislation.gov.uk/uksi/2026/264/article/28/1/b/iv), [40(1)(b)(iv)](https://www.legislation.gov.uk/uksi/2026/264/article/40/1/b/iv)
+
+[^c-635e485d61e36573ca41b7109a7e1e00]: Modification: [Ss. 101-103](https://www.legislation.gov.uk/ukpga/1972/70/section/101) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15105701]: Textual amendment: Words in s. 103(a) substituted (1.4.1996) by [1994 c. 19](https://www.legislation.gov.uk/ukpga/1994/19), [s. 66(5)](https://www.legislation.gov.uk/ukpga/1994/19/section/66/5), [Sch. 15 para. 27](https://www.legislation.gov.uk/ukpga/1994/19/schedule/15/paragraph/27) (with [ss. 54(5)(7)](https://www.legislation.gov.uk/ukpga/1994/19/section/54/5/7), [55(5)](https://www.legislation.gov.uk/ukpga/1994/19/section/55/5), [Sch. 17 paras. 22(1)](https://www.legislation.gov.uk/ukpga/1994/19/schedule/17/paragraph/22/1), [23(2)](https://www.legislation.gov.uk/ukpga/1994/19/schedule/17/paragraph/23/2)); [S.I. 1996/396](https://www.legislation.gov.uk/uksi/1996/396), [art. 4](https://www.legislation.gov.uk/uksi/1996/396/article/4), [Sch. 2](https://www.legislation.gov.uk/uksi/1996/396/schedule/2)
 

@@ -260,6 +260,128 @@ he becomes entitled to a deferred pension calculated in accordance with Part V o
 
 (5) A person who under article 49(7)(b) relinquishes his entitlement to a deferred pension ceases to be entitled to it.
 
+#### 16A. Entitlement to two pensions[^M_F_707fbc32-f0ac-4a4a-9121-f2d75a7ae829]
+
+(1) A regular firefighter who—
+
+- (a) on taking up a different role; or
+- (b) becoming entitled to a different rate of pay in his existing role,
+
+suffers a reduction in the amount of his pensionable pay such that the amount to be taken into account in the calculation of the pension to which he will be entitled at normal pension age is less than it would otherwise have been, is entitled to two pensions.
+
+(2) The amounts of the pensions shall be those found by applying the formulae set out in paragraphs (3) and (4) but, where the aggregate of those amounts exceeds that of the single award to which the firefighter would be entitled—
+
+- (a) under paragraph (6) if he were to give notice under that paragraph, or
+- (b) under paragraph (7) if he were to make an election under article 59,
+
+his entitlement shall be to an amount equal to the amount of that single award.
+
+(3) The amount of the first pension is that found by applying the formula—
+
+[formula: Enittlement to two pensions formula](https://www.legislation.gov.uk/nisr/2007/144)
+
+where—
+
+A is the firefighter’s average pensionable pay for the year ending with his last day of service at the higher rate of pay;
+
+B is the firefighter’s pensionable service up to that day;
+
+C is the firefighter’s total pensionable service; and
+
+D is the total number of 60ths that would have been used in the calculation of his single award had he given the instruction referred to in paragraph (6).
+
+(4) The amount of the second pension is that found by applying the formula—
+
+[formula: Entitlement to two pensions formula 2](https://www.legislation.gov.uk/nisr/2007/144)
+
+where—
+
+C and D have the same meanings as in paragraph (3);
+
+E is the firefighter’s average pensionable pay for the year ending with his last day of service; and
+
+F is—
+
+- (a) where the aggregate of—
+  - (i) the pensionable service used to ascertain the value of B in his case for the purpose of the formula in paragraph (3); and
+  - (ii) his pensionable service for the period commencing with his first day of service at the lower rate of pay and ending with his last day of service,
+
+  exceeds 30, the difference between B and 30;
+- (b) in any other case, his pensionable service for the period commencing with his first day of service at the lower rate of pay and ending with his last day of service.
+
+(5) Subject to paragraph (6), the pensions become payable on the date on which a pension would have become payable to the firefighter in whichever of the circumstances referred to in articles 13, 14, 15 and 16 applies in his case.
+
+(6) A firefighter who is entitled to two pensions under this rule may, before leaving the employment of the Board by which he is employed, by written notice instruct the Board to make a single award which shall be calculated in accordance with whichever of articles 13, 14, 15 and 16 is applicable in his case.
+
+(7) Where a firefighter who would be entitled to two pensions under paragraph (1) makes an election under article 59, he shall be entitled instead to a single pension, calculated as if it were a deferred pension to which he was entitled under article 16.
+
+(8) In paragraph (1), “role”, in relation to a firefighter, means the role in which he is for the time being employed, being a role set out in “Fire and Rescue Services Rolemaps” issued by the National Joint Council for Local Authority Fire and Rescue Services in August 2005.
+
+#### 16B. Additional pension benefit: long service increment[^M_F_4e7d3a63-4366-4c79-8a9f-d77a0e8abffc]
+
+(1) A regular firefighter who—
+
+- (a) in respect of a period that includes 30<sup>th</sup> June 2007 is entitled to a long service increment or to an interim or transitional payment connected with long service, and
+- (b) on or after 1<sup>st</sup> October 2007—
+  - (i) retires from employment as a regular firefighter, or
+  - (ii) becomes entitled to a deferred pension under article 16
+
+shall be credited with an amount of additional pension benefit.
+
+(2) Subject to paragraph (3), the amount of additional pension benefit is that calculated in accordance with the formula—
+
+[formula: long service increment formula](https://www.legislation.gov.uk/nisr/2007/144)
+
+where—
+
+A is the number of years (counting part of a year as the appropriate fraction) by which the firefighter’s pensionable service up to and including 30<sup>th</sup> June 2007 exceeds 15 but does not exceed 20; and
+
+B is the number in years (counting part of a year as the appropriate fraction) by which his pensionable service up to and including 30<sup>th</sup> June 2007 exceeds 20.
+
+(3) Where the Retail Prices Index for the month of September preceding the relevant tax year is higher than it was for September 2007, the amount of additional pension benefit (as calculated in accordance with paragraph (2) and, if applicable, this paragraph) shall be increased by the same percentage as the percentage increase in the Retail Prices Index.
+
+(4) Any increase in accordance with paragraph (3) shall be applied with effect from the first Monday of the relevant tax year.
+
+(5) In this article—
+
+- “relevant tax year” means a tax year in relation to which—
+  - (a) the amount of a firefighter’s pension benefits is calculated for the purposes of this Scheme; and
+  - (b) he is not in receipt of a pension under this Scheme or entitled to a deferred pension under this Scheme or entitled to a deferred pension under article 16; and
+- “tax year” means the period of 12 months beginning with 6<sup>th</sup> April.
+
+#### 16C. Additional pension benefit: continual professional development[^M_F_62e7bafb-fe9e-47e2-dbb2-37ade54970a6]
+
+(1) A regular firefighter who, in any CPD year beginning with the year commencing on 1<sup>st</sup> July 2007, received CPD payments, shall be credited with an amount of additional pension benefit in respect of that year.
+
+(2) Subject to paragraph (3), the amount of additional pension benefit in respect of a CPD year shall be determined on 1<sup>st</sup> July immediately following the year in question in accordance with guidance and tables provided by the Scheme Actuary.
+
+(3) Where the Retail Prices Index for the month of September preceding the relevant tax year is higher than it was for the month of September in the CPD year in question, the amount of additional pension benefit for that CPD year (as calculated in accordance with paragraph (2) and, if applicable, this paragraph) shall be increased by the same percentage as the percentage increase in the Retail Prices Index.
+
+(4) Any increase in accordance with paragraph (3) shall be applied with effect from the first Monday of the relevant tax year.
+
+(5) In this article—
+
+- “CPD payments”, as regards a firefighter, means payments made to him by the Board in respect of his continual professional development;
+- “CPD year” means a period of 12 months beginning with 1<sup>st</sup> July in which a firefighter is in receipt of CPD payments;
+- “relevant tax year” means a tax year in relation to which—
+  - (a) the amount of a firefighters’ pension benefits is calculated for the purposes of this Scheme, and
+  - (b) he is not in receipt of a pension under this Scheme or entitled to a deferred pension under article 16;
+
+  and a tax year is a relevant tax year in relation to a particular CPD year if it is the tax year in which CPD payments for that CPD year are taken into account; and
+- “tax year” means the period of 12 months beginning with 6<sup>th</sup> April.
+
+#### 16D. Additional pension benefit: supplementary provisions[^M_F_8697db33-b5eb-4563-827d-039c1c37ef90]
+
+(1) Subject to paragraphs (2) and (3), additional pension benefit under article 16B or 16C is payable from normal pension age or, in the case of a regular firefighter to whom article 13 (ordinary pension) applies, from the date of his retirement.
+
+(2) Where the firefighter resigns or is dismissed or makes an election under article 59 additional pension benefit is payable at normal benefit age; and paragraphs (4) and (5) of article 16 (deferred pension) shall apply in relation to that benefit as if it were a deferred pension to which he was entitled under that article.
+
+(3) Where the firefighter is required to retire on grounds of permanent disablement (article 11), his additional pension benefit is payable immediately.
+
+(4) For the purposes of articles 18 and 19, additional pension benefit shall be treated as if it were a pension payable under this Part.
+
+(5) For the purposes of determining the amount of any survivor’s pension under Part C, Part D or Part E or pension credit under Part J additional pension benefit shall be treated as if it were a pension payable under this Part.
+
 #### 17. Repayment of aggregate pension contributions[^c-a83f6b837b8412514da218743dd8cb9a]
 
 (1) This article applies to a regular firefighter, with less than 2 years’ pensionable service, who ceases to be a regular member of the fire and rescue service or elects under article 59 not to pay pension contributions, in circumstances in which—
@@ -1045,12 +1167,10 @@ the Board shall subject to paragraph (2) pay to the fire authority maintaining t
 
 #### 56. Pensionable pay and average pensionable pay[^c-5cd6adb734317782943f556cfdc9cba5]
 
-(1) Subject to paragraph (2), the pensionable pay of a regular firefighter is the pay he receives (whether as a whole-time or part-time member of the fire and rescue service) in the ordinary course of fulfilling his duties as determined—
+(1)[^M_F_262be836-8a22-419b-adc2-d95239feb21f] Subject to paragraph (2), the pensionable pay of a regular firefighter is the aggregate of—
 
-- (a) in relation to his role; or
-- (b) in the case of a chief fire officer, deputy chief fire officer or assistant chief fire officer, for the post
-
-during the period used to calculate his average pensionable pay in paragraph (4).
+- (a) the amount determined in relation to the performance of the duties of his role (whether as a whole-time or part-time employee); and
+- (b) the amount (if any) paid to him in respect of his continual professional development.
 
 (2) For the purposes of paragraph (1), in the case of a person by whom pension contributions became payable after 31st May 1989 either—
 
@@ -1061,7 +1181,7 @@ except where regulation 4 of the Retirement Benefit Schemes (Tax Reliefs on Cont
 
 (3) For the purposes of article 58 the pensionable pay of a regular firefighter during a period of maternity, paternity or adoption leave shall be deemed to be the pay to which the person is entitled for that period including any statutory maternity, paternity or adoption pay under the Social Security Contributions and Benefits (Northern Ireland) Act 1992.
 
-(4) The average pensionable pay of a regular firefighter is, subject to paragraphs (6) to (8), the aggregate of his pensionable pay for the year ending with the relevant date.
+(4) The average pensionable pay of a regular firefighter is, subject to paragraphs (6) to (8D)[^M_F_132dc278-6c1e-4fdb-eeae-da84adc66467], the aggregate of his pensionable pay for the year ending with the relevant date.
 
 (5) Pay is pensionable pay when it is paid to a regular firefighter at the rate applicable to his role and in the ordinary course of fulfilling his duties under this contract of employment during the relevant period used to determine average pensionable pay.
 
@@ -1079,12 +1199,38 @@ shall be disregarded.
 
 (8) If the amount determined in accordance with paragraphs (3) to (6) is less than it would have been if the relevant date had been the corresponding date in whichever of the two preceding years yields the highest amount, that corresponding date shall be taken to be the relevant date.
 
+(8A)[^M_F_18a539b3-22df-44db-b8cf-efac36d26b7c] The average pensionable pay of a regular firefighter who—
+
+- (a) is entitled to a long service increment; and
+- (b) retires after 30<sup>th</sup> September 2006 and before 1<sup>st</sup> October 2007, or becomes entitled to a deferred pension under article 16 within that period,
+
+shall be calculated—
+
+- (i) as if his long service increment had accrued at the rate of £990 per annum (disregarding the reduction in the amount of the long service increment that had effect in relation to times on and after 1<sup>st</sup> October 2006), and
+- (ii) disregarding any LS-related payment.
+
+(8B) The average pensionable pay of a regular firefighter who—
+
+- (a) is entitled to additional pension benefit under article 16B (additional pension benefit: long service increment), and
+- (b) retires on or after 1<sup>st</sup> October 2007,
+
+shall be calculated on the basis of whichever of the following paragraphs yields the greater amount—
+
+- (i) the calculation is made with regard to the amount credited to him under article 16B, but without regard to his long service increment and any LS-related payment, or
+- (ii) the calculation is made with regard to his long service increment and any LS-related payment, but without regard to the amount credited to him under article 16B.
+
+(8C) The average pensionable pay of a regular firefighter shall be calculated without reference to any continual professional development allowance credited under article 16C (additional pension benefit: continual professional development).
+
+(8D) In paragraphs (8A) and (8B) “LS-related payment” means an interim or transitional payment made to a regular firefighter in connection with his long service.
+
 (9) The relevant date is—
 
 - (a) for the purposes of article 29 (spouse’s or civil partner’s award where no other award payable) the date of the person’s last day of service as a regular firefighter; and
 - (b) for all other purposes of this Scheme, the date of his last day of service in a period during which pension contributions were payable under article 57(1).
 
 (10) A regular firefighter’s average pensionable pay for a week is his average pensionable pay divided by 52 1/6th.
+
+(11)[^M_F_2ba0df17-1db5-4dbc-b1af-53d872d66b8d] In this article “role”, in relation to a firefighter, means the role in which he is for the time being employed, being a role set out in “Fire and Rescue Services Rolemaps” issued by the National Joint Council for Local Authority Fire and Rescue Services in August 2005.
 
 #### 57. Pension contributions[^c-00b1d84528b99cdb32c0727190fd8835]
 
@@ -1129,7 +1275,9 @@ may elect to pay pension contributions in respect of such period.
 
 #### 59. Election not to pay pension contributions[^c-ab1ae72acba38d7e164e5d9040315eb8]
 
-(1) Subject to paragraph (11), a regular firefighter may at any time, by giving written notice to the Board, elect that article 57 is not to apply in his case.
+(1) Subject to paragraphs (1A) and (11)[^M_F_a743bf2d-3d15-4bbe-84cd-ca19e0f844d0], a regular firefighter may at any time, by giving written notice to the Board, elect that article 57 is not to apply in his case.
+
+(1A)[^M_F_1d7fae8e-38c8-4d92-bea7-9acc35522393] An election not to pay contributions may not be made solely in respect of contributions relevant to additional pension benefit under article 16C (additional pension benefit: continual professional development).
 
 (2) Subject to paragraphs (3) and (4), an election under paragraph (1) takes effect on the first date after the notice is received on which an instalment of pay falls due.
 
@@ -1966,6 +2114,14 @@ In exercising its functions under this Part the Board shall have regard to such 
 
 [^c-989c2c7ccbad8b44df8987d94d2383ac]: Commencement: ANNEX Scheme Pt. B art. 16 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 
+[^M_F_707fbc32-f0ac-4a4a-9121-f2d75a7ae829]: Textual amendment: Annex Scheme Pt. B art. 16A inserted (16.10.2008 with effect from 1.4.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)(3)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 1](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/1)
+
+[^M_F_4e7d3a63-4366-4c79-8a9f-d77a0e8abffc]: Textual amendment: Annex Scheme Pt. B arts. 16B-16D inserted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 1](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/1)
+
+[^M_F_62e7bafb-fe9e-47e2-dbb2-37ade54970a6]: Textual amendment: Annex Scheme Pt. B arts. 16B-16D inserted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 1](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/1)
+
+[^M_F_8697db33-b5eb-4563-827d-039c1c37ef90]: Textual amendment: Annex Scheme Pt. B arts. 16B-16D inserted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 1](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/1)
+
 [^c-a83f6b837b8412514da218743dd8cb9a]: Commencement: ANNEX Scheme Pt. B art. 17 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 
 [^c-f6941dd147761fc35a1526df8823462c]: Commencement: ANNEX Scheme Pt. B art. 18 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
@@ -2070,9 +2226,17 @@ In exercising its functions under this Part the Board shall have regard to such 
 
 [^c-5cd6adb734317782943f556cfdc9cba5]: Commencement: ANNEX Scheme Pt. G art. 56 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 
+[^M_F_262be836-8a22-419b-adc2-d95239feb21f]: Textual amendment: Annex Scheme Pt. G art. 56(1) substituted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(a)(i)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/a/i)
+
 [^f00021]: Footnote: [S.I. 1990/586](https://www.legislation.gov.uk/uksi/1990/586)
 
 [^f00022]: Footnote: [1988 c. 1](https://www.legislation.gov.uk/ukpga/1988/1):section 590C was inserted, and section 594 amended, by the Finance Act [1989 (c.26)](https://www.legislation.gov.uk/ukpga/1989/26), section 75 and Schedule 6 paragraphs 4 and 6.
+
+[^M_F_132dc278-6c1e-4fdb-eeae-da84adc66467]: Textual amendment: Words in Annex Scheme Pt. G art. 56(4) substituted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(a)(ii)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/a/ii)
+
+[^M_F_18a539b3-22df-44db-b8cf-efac36d26b7c]: Textual amendment: Annex Scheme Pt. G art. 56(8A)-(8D) inserted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(a)(iii)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/a/iii)
+
+[^M_F_2ba0df17-1db5-4dbc-b1af-53d872d66b8d]: Textual amendment: Annex Scheme Pt. G art. 56(11) added (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(a)(iv)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/a/iv)
 
 [^c-00b1d84528b99cdb32c0727190fd8835]: Commencement: ANNEX Scheme Pt. G art. 57 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 
@@ -2085,6 +2249,10 @@ In exercising its functions under this Part the Board shall have regard to such 
 [^f00023]: Footnote: [1992 c.7](https://www.legislation.gov.uk/ukpga/1992/7)
 
 [^c-ab1ae72acba38d7e164e5d9040315eb8]: Commencement: ANNEX Scheme Pt. G art. 59 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
+
+[^M_F_a743bf2d-3d15-4bbe-84cd-ca19e0f844d0]: Textual amendment: Words in Annex Scheme Pt. G art. 59(1) substituted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(b)(i)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/b/i)
+
+[^M_F_1d7fae8e-38c8-4d92-bea7-9acc35522393]: Textual amendment: Annex Scheme Pt. G art. 59(1A) inserted (16.10.2008 with effect from 1.7.2007) by [The Firefighters’ Pension Scheme (Amendment) Order (Northern Ireland) 2008 (S.R. 2008/382)](https://www.legislation.gov.uk/nisr/2008/382), [arts. 1(2)](https://www.legislation.gov.uk/nisr/2008/382/article/1/2), [Sch. para. 2(b)(ii)](https://www.legislation.gov.uk/nisr/2008/382/schedule/paragraph/2/b/ii)
 
 [^c-04e28d58b1e434aea281a1ab73b05f11]: Commencement: ANNEX Scheme Pt. G art. 60 in operation at 1.4.2006, see [art. 1(2)](https://www.legislation.gov.uk/nisr/2007/144/article/1/2)
 

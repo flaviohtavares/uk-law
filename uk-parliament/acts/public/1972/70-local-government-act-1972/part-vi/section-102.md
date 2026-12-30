@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 102
 act: Local Government Act 1972
 section: '102'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/102
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 102
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 102. Appointment of committees.[^c15105241][^c15105251][^c18606661][^c18606671][^c18860081][^c-4a954e6abb73c2fc0030490aceec4318][^c-23cb90f71449e19b69246e9a9faa40d2][^c-63cd26864969a65472a2a31328d9e213][^c-8c763e47c9e7661ce2b5daef7bf1a1e7][^c-682485d0420296cfd1e5293d8b885822][^c-3d07a0f58ff1a5399a86c66fab6ebca3]
+## 102. Appointment of committees.[^c15105241][^c15105251][^c18606661][^c18606671][^c18860081][^c-4a954e6abb73c2fc0030490aceec4318][^c-23cb90f71449e19b69246e9a9faa40d2][^c-63cd26864969a65472a2a31328d9e213][^c-8c763e47c9e7661ce2b5daef7bf1a1e7][^c-682485d0420296cfd1e5293d8b885822][^c-3d07a0f58ff1a5399a86c66fab6ebca3][^c-635e485d61e36573ca41b7109a7e1e00]
 
 *Extent: E+W*
 
@@ -112,6 +112,8 @@ summary: ''
 [^c-682485d0420296cfd1e5293d8b885822]: Modification: Ss. 101-102 applied (with modifications) (E.) (31.3.2017) by [The Weymouth Port Health Authority Order 2017 (S.I. 2017/558)](https://www.legislation.gov.uk/uksi/2017/558), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2017/558/article/1/1), [8](https://www.legislation.gov.uk/uksi/2017/558/article/8), [Sch. 1](https://www.legislation.gov.uk/uksi/2017/558/schedule/1)
 
 [^c-3d07a0f58ff1a5399a86c66fab6ebca3]: Modification: Ss. 101-103 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
+
+[^c-635e485d61e36573ca41b7109a7e1e00]: Modification: [Ss. 101-103](https://www.legislation.gov.uk/ukpga/1972/70/section/101) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15105261]: Modification: S. 102(1)(b)(c)(2)(3)(5) modified (8.5.2000) by [1999 c. 29](https://www.legislation.gov.uk/ukpga/1999/29), [s. 154(4)](https://www.legislation.gov.uk/ukpga/1999/29/section/154/4), [Sch. 10 para. 9(1)(b)](https://www.legislation.gov.uk/ukpga/1999/29/schedule/10/paragraph/9/1/b) (with [Sch. 12 para. 9(1)](https://www.legislation.gov.uk/ukpga/1999/29/schedule/12/paragraph/9/1)); [S.I. 2000/801](https://www.legislation.gov.uk/uksi/2000/801), [art. 2(2)(b)](https://www.legislation.gov.uk/uksi/2000/801/article/2/2/b), [Sch. Pt. 2](https://www.legislation.gov.uk/uksi/2000/801/schedule/part/2)
 

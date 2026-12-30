@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 120
 act: Local Government Act 1972
 section: '120'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/120
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 120
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 120. Acquisition of land by agreement by principal councils.[^c15107621][^c15107631][^c15107641][^c15107651][^c15107661][^c18891531][^c-119e4cc5aa04b006173a90c09b68dd8b][^c-393c490034ccee27e7bacbf1ee5cda6a][^c-314756c87c0b2fa759a3283dec983a95][^c-586eec021f5466412cf99e6fc3f1cf10][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-d19c5d06b9460e6624d0c17dc6a56f9b][^c-b075f9609d727072b4f25f2c3af694bb]
+## 120. Acquisition of land by agreement by principal councils.[^c15107621][^c15107631][^c15107641][^c15107651][^c15107661][^c18891531][^c-119e4cc5aa04b006173a90c09b68dd8b][^c-393c490034ccee27e7bacbf1ee5cda6a][^c-314756c87c0b2fa759a3283dec983a95][^c-586eec021f5466412cf99e6fc3f1cf10][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-d19c5d06b9460e6624d0c17dc6a56f9b][^c-b075f9609d727072b4f25f2c3af694bb][^c-4de4b11ca7e3b70f92033927d309692a]
 
 *Extent: E+W*
 
@@ -52,9 +52,9 @@ a principal council may acquire by agreement any land, whether situated inside o
 
 [^c15107651]: Modification: S. 120 modified (07.08.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/1773/article/8/2), [Sch.2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2).
 
-    S. 120: certain functions transferred (07.08.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8](https://www.legislation.gov.uk/uksi/1991/1773/article/8), [Sch.2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2)
+    [S. 120](https://www.legislation.gov.uk/ukpga/1972/70/section/120): certain functions transferred (7.8.1991) by [S.I. 1991/1773](https://www.legislation.gov.uk/uksi/1991/1773), [art. 8](https://www.legislation.gov.uk/uksi/1991/1773/article/8), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/1773/schedule/2)
 
-[^c15107661]: Modification: S. 120 modified (10.01.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/2913/article/8/2), [Sch.2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2).
+[^c15107661]: Modification: [S. 120](https://www.legislation.gov.uk/ukpga/1972/70/section/120) modified (10.1.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8(2)](https://www.legislation.gov.uk/uksi/1991/2913/article/8/2), [Sch. 2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2).
 
     S. 120: certain functions transferred (10.01.1992) by [S.I. 1991/2913](https://www.legislation.gov.uk/uksi/1991/2913), [art. 8](https://www.legislation.gov.uk/uksi/1991/2913/article/8), [Sch.2](https://www.legislation.gov.uk/uksi/1991/2913/schedule/2).
 
@@ -80,9 +80,11 @@ a principal council may acquire by agreement any land, whether situated inside o
 
 [^c-b075f9609d727072b4f25f2c3af694bb]: Modification: S. 120 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
 
-[^c18891961]: Modification: S. 120(3) applied (1.3.2007) by [National Health Service Act 2006 (c. 41)](https://www.legislation.gov.uk/ukpga/2006/41), ss. {211(6)}, 277(1) (subject to s. 277(2)-(5))
+[^c-4de4b11ca7e3b70f92033927d309692a]: Modification: [S. 120](https://www.legislation.gov.uk/ukpga/1972/70/section/120) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
-    S. 120(3) applied (1.3.2007) by [National Health (Wales) Service Act 2006 (c. 42)](https://www.legislation.gov.uk/ukpga/2006/42), ss. {159(6)}, 208(1) (subject to s. 208(2)-(5)) (with s. 19(3))
+[^c18891961]: Modification: [S. 120(3)](https://www.legislation.gov.uk/ukpga/1972/70/section/120/3) applied (1.3.2007) by [National Health Service Act 2006 (c. 41)](https://www.legislation.gov.uk/ukpga/2006/41), [ss. 211(6)](https://www.legislation.gov.uk/ukpga/2006/41/section/211/6), [277(1)](https://www.legislation.gov.uk/ukpga/2006/41/section/277/1) (subject to [s. 277(2)-(5)](https://www.legislation.gov.uk/ukpga/2006/41/section/277/2))
+
+    [S. 120(3)](https://www.legislation.gov.uk/ukpga/1972/70/section/120/3) applied (1.3.2007) by [National Health (Wales) Service Act 2006 (c. 42)](https://www.legislation.gov.uk/ukpga/2006/42), [ss. 159(6)](https://www.legislation.gov.uk/ukpga/2006/42/section/159/6), [208(1)](https://www.legislation.gov.uk/ukpga/2006/42/section/208/1) (subject to [s. 208(2)-(5)](https://www.legislation.gov.uk/ukpga/2006/42/section/208/2)) (with s. 19(3))
 
 [^c15107671]: Marginal citation: [1965 c. 56](https://www.legislation.gov.uk/ukpga/1965/56).
 

@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 85
 act: Local Government Act 1972
 section: '85'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/85
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 85
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 85. Vacation of office by failure to attend meetings.[^c15095691][^c15095701][^c15095711][^c-f3b613e46171833e924e31b8391cf442][^c-684d7148f2eb1243936b6fa7d6482315][^c-62e9b9971c6e6d8f7ba70f1f93d0d355][^c-e3f07d9eccf075d63bd36d76cc792d30][^c-1551ddf38c187376cac27b875c328132][^c-5a0b3fba4c43364fb4776cd4586ee41e]
+## 85. Vacation of office by failure to attend meetings.[^c15095691][^c15095701][^c15095711][^c-f3b613e46171833e924e31b8391cf442][^c-684d7148f2eb1243936b6fa7d6482315][^c-62e9b9971c6e6d8f7ba70f1f93d0d355][^c-5444c56f449dead57562dca3fc503553][^c-e3f07d9eccf075d63bd36d76cc792d30][^c-1551ddf38c187376cac27b875c328132][^c-5a0b3fba4c43364fb4776cd4586ee41e]
 
 *Extent: E+W*
 
@@ -71,6 +71,8 @@ shall each be deemed to be attendance at a meeting of the executive.
 [^c-684d7148f2eb1243936b6fa7d6482315]: Modification: S. 85 applied (with modifications) (E.) (31.3.2017) by [The Weymouth Port Health Authority Order 2017 (S.I. 2017/558)](https://www.legislation.gov.uk/uksi/2017/558), [arts. 1(1)](https://www.legislation.gov.uk/uksi/2017/558/article/1/1), [8](https://www.legislation.gov.uk/uksi/2017/558/article/8), [Sch. 1](https://www.legislation.gov.uk/uksi/2017/558/schedule/1)
 
 [^c-62e9b9971c6e6d8f7ba70f1f93d0d355]: Modification: S. 85 modified (W.) (22.4.2020) by [The Local Authorities (Coronavirus) (Meetings) (Wales) Regulations 2020 (S.I. 2020/442)](https://www.legislation.gov.uk/wsi/2020/442), [regs. 1(3)](https://www.legislation.gov.uk/wsi/2020/442/regulation/1/3), [10](https://www.legislation.gov.uk/wsi/2020/442/regulation/10)
+
+[^c-5444c56f449dead57562dca3fc503553]: Modification: [S. 85](https://www.legislation.gov.uk/ukpga/1972/70/section/85) applied in part (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c-e3f07d9eccf075d63bd36d76cc792d30]: Modification: Pt. 5 applied (23.5.2019) by [The Buckinghamshire (Structural Changes) Order 2019 (S.I. 2019/957)](https://www.legislation.gov.uk/uksi/2019/957), [arts. 1](https://www.legislation.gov.uk/uksi/2019/957/article/1), [15(1)](https://www.legislation.gov.uk/uksi/2019/957/article/15/1)
 

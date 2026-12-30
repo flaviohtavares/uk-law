@@ -9,11 +9,11 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Pension Schemes Act 1993](../../uk-parliament/acts/public/1993/48-pension-schemes-act-1993/README.md) *(changes pending)* — 279 regulations on this topic made under it
 - [Superannuation Act 1972](../../uk-parliament/acts/public/1972/11-superannuation-act-1972/README.md) *(changes pending)* — 247 regulations on this topic made under it
 - [Pensions Act 2004](../../uk-parliament/acts/public/2004/35-pensions-act-2004/README.md) *(changes pending)* — 195 regulations on this topic made under it
-- [Pension Schemes (Northern Ireland) Act 1993](../../uk-parliament/acts/public/1993/49-pension-schemes-northern-ireland-act-1993/README.md) *(changes pending)* — 190 regulations on this topic made under it
+- [Pension Schemes (Northern Ireland) Act 1993](../../uk-parliament/acts/public/1993/49-pension-schemes-northern-ireland-act-1993/README.md) *(changes pending)* — 187 regulations on this topic made under it
 - [The Pensions (Northern Ireland) Order 2005](../../northern-ireland/orders-in-council/2005/255-the-pensions-northern-ireland-order-2005/README.md) *(changes pending)* — 145 regulations on this topic made under it
 - [Pensions Act 1995](../../uk-parliament/acts/public/1995/26-pensions-act-1995/README.md) *(changes pending)* — 129 regulations on this topic made under it
 - [Social Security Pensions Act 1975](../../uk-parliament/acts/public/1975/60-social-security-pensions-act-1975/README.md) — 107 regulations on this topic made under it
-- [The Pensions (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/3213-the-pensions-northern-ireland-order-1995/README.md) *(changes pending)* — 106 regulations on this topic made under it
+- [The Pensions (Northern Ireland) Order 1995](../../northern-ireland/orders-in-council/1995/3213-the-pensions-northern-ireland-order-1995/README.md) *(changes pending)* — 104 regulations on this topic made under it
 - [Pensions (Increase) Act 1971](../../uk-parliament/acts/public/1971/56-pensions-increase-act-1971/README.md) — 75 regulations on this topic made under it
 - [Pensions Act 2008](../../uk-parliament/acts/public/2008/30-pensions-act-2008/README.md) *(changes pending)* — 64 regulations on this topic made under it
 - [Social Security (Miscellaneous Provisions) Act 1977](../../uk-parliament/acts/public/1977/5-social-security-miscellaneous-provisions-act-1977.md) — 56 regulations on this topic made under it
@@ -56,7 +56,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-2049 in force, by year:
+2045 in force, by year:
 
 | year | in force |
 |---|---|
@@ -89,7 +89,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2000](2000.md) | 82 |
 | [1999](1999.md) | 33 |
 | [1998](1998.md) | 36 |
-| [1997](1997.md) | 76 |
+| [1997](1997.md) | 72 |
 | [1996](1996.md) | 79 |
 | [1995](1995.md) | 49 |
 | [1994](1994.md) | 22 |

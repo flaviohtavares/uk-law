@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 99
 act: Local Government Act 1972
 section: '99'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/99
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 99
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 99. Meetings and proceedings of local authorities.[^c15099841][^c15099851][^c15099861][^c15099871][^c18887941][^c-5d790444f1f5aef9f762d21cb08ab500][^c-8f491805d920f8d59c1a1e644fe25133][^c-c70af0f2698e177c396571314533820c][^c-dbc220d8f865f255b44988cb6e9da752][^c-3eadbdf5a232c4ed45275b0ea6af6f97][^c-5bccae45f4b2e1634e3c76449f238261][^c-18b4efe1f57f4299a1c8a373fd7be980]
+## 99. Meetings and proceedings of local authorities.[^c15099841][^c15099851][^c15099861][^c15099871][^c18887941][^c-5d790444f1f5aef9f762d21cb08ab500][^c-8f491805d920f8d59c1a1e644fe25133][^c-c70af0f2698e177c396571314533820c][^c-dbc220d8f865f255b44988cb6e9da752][^c-3eadbdf5a232c4ed45275b0ea6af6f97][^c-5bccae45f4b2e1634e3c76449f238261][^c-18b4efe1f57f4299a1c8a373fd7be980][^c-eb59bb30be7a111e01428accd644bb4e]
 
 *Extent: E+W*
 
@@ -63,6 +63,8 @@ The provisions of Schedule 12 to this Act shall have effect with respect to the 
 [^c-5bccae45f4b2e1634e3c76449f238261]: Modification: S. 99 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
 
 [^c-18b4efe1f57f4299a1c8a373fd7be980]: Modification: [S. 99](https://www.legislation.gov.uk/ukpga/1972/70/section/99) modified (5.10.2026) by [The Surrey (Structural Changes) (Pensions etc.) Order 2026 (S.I. 2026/1011)](https://www.legislation.gov.uk/uksi/2026/1011), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1011/article/1/2), [Sch. para. 3(f)](https://www.legislation.gov.uk/uksi/2026/1011/schedule/paragraph/3/f) (with [Sch. para. 10](https://www.legislation.gov.uk/uksi/2026/1011/schedule/paragraph/10))
+
+[^c-eb59bb30be7a111e01428accd644bb4e]: Modification: [S. 99](https://www.legislation.gov.uk/ukpga/1972/70/section/99) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15099881]: Textual amendment: Words inserted by [Local Government Act 1985 (c. 51, SIF 81:1)](https://www.legislation.gov.uk/ukpga/1985/51), [s. 84](https://www.legislation.gov.uk/ukpga/1985/51/section/84), [Sch. 14 Pt. I para. 14](https://www.legislation.gov.uk/ukpga/1985/51/schedule/14/part/I/paragraph/14)
 

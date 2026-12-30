@@ -7,7 +7,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND SAFETY**
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
 - [Health and Safety at Work etc. Act 1974](../uk-parliament/acts/public/1974/37-health-and-safety-at-work-etc-act-1974/README.md) *(changes pending)* — 271 regulations on this topic made under it
-- [Health and Safety at Work (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1039-health-and-safety-at-work-northern-ireland-order-1978/README.md) — 133 regulations on this topic made under it
+- [Health and Safety at Work (Northern Ireland) Order 1978](../northern-ireland/orders-in-council/1978/1039-health-and-safety-at-work-northern-ireland-order-1978/README.md) — 132 regulations on this topic made under it
 - [The Offshore, and Pipelines, Safety (Northern Ireland) Order 1992](../northern-ireland/orders-in-council/1992/1728-the-offshore-and-pipelines-safety-northern-ireland-order-1992.md) *(changes pending)* — 11 regulations on this topic made under it
 - [Offshore Safety Act 1992](../uk-parliament/acts/public/1992/15-offshore-safety-act-1992.md) — 6 regulations on this topic made under it
 - [Poisons Act 1972](../uk-parliament/acts/public/1972/66-poisons-act-1972.md) — 4 regulations on this topic made under it
@@ -16,7 +16,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-612 in force.
+611 in force.
 
 **2026**
 
@@ -481,7 +481,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Carriage of Dangerous Goods by Road (Driver Training) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/249-carriage-of-dangerous-goods-by-road-driver-training-regulations-northern-ireland.md) *(changes pending)*
 - [Carriage of Dangerous Goods by Road Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/248-carriage-of-dangerous-goods-by-road-regulations-northern-ireland-1997/README.md) *(changes pending)*
 - [Construction (Use of Explosives) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0500-0999/555-construction-use-of-explosives-regulations-northern-ireland-1997.md)
-- [Gas Safety (Installation and Use) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/194-gas-safety-installation-and-use-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Gas Safety (Management) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/195-gas-safety-management-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Health and Safety (Repeals and Modifications) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/149-health-and-safety-repeals-and-modifications-regulations-northern-ireland-1997.md) *(as originally made)*
 - [Pipelines Safety Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/193-pipelines-safety-regulations-northern-ireland-1997.md) *(changes pending)*

@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND PERSONAL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 179 regulations on this topic made under it
+- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 178 regulations on this topic made under it
 - [Superannuation (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1073-superannuation-northern-ireland-order-1972.md) *(changes pending)* — 51 regulations on this topic made under it
 - [The Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003](../northern-ireland/orders-in-council/2003/431-the-health-and-personal-social-services-quality-improvement-and-regulation-north.md) *(changes pending)* — 37 regulations on this topic made under it
 - [The Health and Personal Social Services (Northern Ireland) Order 1991](../northern-ireland/orders-in-council/1991/194-the-health-and-personal-social-services-northern-ireland-order-1991.md) *(changes pending)* — 32 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-398 in force.
+397 in force.
 
 **2026**
 
@@ -460,7 +460,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1997**
 
-- [Charges for Drugs and Appliances (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/125-charges-for-drugs-and-appliances-amendment-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Charges for Drugs and Appliances Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/382-charges-for-drugs-and-appliances-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Dental Charges (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/111-dental-charges-amendment-regulations-northern-ireland-1997.md) *(as originally made)*
 - [General Medical Services Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/380-general-medical-services-regulations-northern-ireland-1997/README.md) *(changes pending)*
@@ -484,7 +483,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Newry and Mourne Health and Social Services Trust (Establishment) (Amendment) Order (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/221-the-newry-and-mourne-health-and-social-services-trust-establishment-amendment-or.md) *(as originally made)*
 - [The Personal Social Services (Direct Payments) (1996 Order) (Commencement) Order (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/133-the-personal-social-services-direct-payments-1996-order-commencement-order-north.md) *(as originally made)*
 - [The Personal Social Services (Direct Payments) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/131-the-personal-social-services-direct-payments-regulations-northern-ireland-1997.md)
-- [Travelling Expenses and Remission of Charges (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/185-travelling-expenses-and-remission-of-charges-amendment-regulations-northern-irel.md) *(as originally made)*
+- [Travelling Expenses and Remission of Charges (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/185-travelling-expenses-and-remission-of-charges-amendment-regulations-northern-irel.md) *(changes pending)*
 - [Tribunal (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/71-tribunal-amendment-regulations-northern-ireland-1997.md) *(as originally made)*
 
 **1996**

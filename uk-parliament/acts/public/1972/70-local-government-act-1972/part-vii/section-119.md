@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 119
 act: Local Government Act 1972
 section: '119'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/119
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,7 +12,7 @@ summary: ''
 
 # Local Government Act 1972, section 119
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
@@ -20,9 +20,9 @@ summary: ''
 
 *Extent: E+W*
 
-(1)[^c15107571][^c15107581][^c-02a4db8004cb69e6e2ba5fa3f42dbec5] If, on the death of any person who is or has been an officer of a local authority, there is due to him or his legal personal representatives from a local authority a sum not exceeding £500 and not being a pension, allowance or gratuity payable by virtue of section 7 of the [^c15107591]Superannuation Act 1972, the authority may, without requiring the production of probate or letters of administration of the estate of the officer, pay the whole or any part of that sum to the officer’s personal representatives or to the person, or to or among any one or more of any persons, appearing to the authority to be beneficially entitled to the estate of the officer, and any person to whom such a payment is made, and not the authority, shall be liable to account for the sum paid to him under this subsection.
+(1)[^c15107571][^c15107581][^c-02a4db8004cb69e6e2ba5fa3f42dbec5][^c-fb6ed4c82feb4b2eab9462824f563bdc] If, on the death of any person who is or has been an officer of a local authority, there is due to him or his legal personal representatives from a local authority a sum not exceeding £500 and not being a pension, allowance or gratuity payable by virtue of section 7 of the [^c15107591]Superannuation Act 1972, the authority may, without requiring the production of probate or letters of administration of the estate of the officer, pay the whole or any part of that sum to the officer’s personal representatives or to the person, or to or among any one or more of any persons, appearing to the authority to be beneficially entitled to the estate of the officer, and any person to whom such a payment is made, and not the authority, shall be liable to account for the sum paid to him under this subsection.
 
-(2)[^c-a7b7090509c16f5d030c0e2ecaea5b26] The authority may, if they think fit, pay out of the said sum the funeral expenses of the officer or so much thereof as they consider reasonable [^c15107601]. . .
+(2)[^c-a7b7090509c16f5d030c0e2ecaea5b26][^c-fb6ed4c82feb4b2eab9462824f563bdc] The authority may, if they think fit, pay out of the said sum the funeral expenses of the officer or so much thereof as they consider reasonable [^c15107601]. . .
 
 (3) Subsection (1) above shall be included among the provisions with respect to which the Treasury may make an order under section 6(1) of the [^c15107611]Administration of Estates (Small Payments) Act 1965, substituting for references to £500 references to such higher amount as may be specified in the order.
 
@@ -77,6 +77,8 @@ summary: ''
 [^c15107581]: Modification: S. 119(1) amended by [Local Government Act 1985 (c. 51, SIF 81:1)](https://www.legislation.gov.uk/ukpga/1985/51), [ss. 1](https://www.legislation.gov.uk/ukpga/1985/51/section/1), [57(7)](https://www.legislation.gov.uk/ukpga/1985/51/section/57/7), [Sch. 13 para. 12](https://www.legislation.gov.uk/ukpga/1985/51/schedule/13/paragraph/12)(*b*)
 
 [^c-02a4db8004cb69e6e2ba5fa3f42dbec5]: Modification: S. 119(1) applied (with modifications) (1.4.2015) by [The Dorset and Wiltshire Fire and Rescue Authority (Combination Scheme) Order 2015 (S.I. 2015/435)](https://www.legislation.gov.uk/uksi/2015/435), [art. 1(2)](https://www.legislation.gov.uk/uksi/2015/435/article/1/2), [Sch. para. 19](https://www.legislation.gov.uk/uksi/2015/435/schedule/paragraph/19)
+
+[^c-fb6ed4c82feb4b2eab9462824f563bdc]: Modification: [S. 119(1)](https://www.legislation.gov.uk/ukpga/1972/70/section/119/1)[(2)](https://www.legislation.gov.uk/ukpga/1972/70/section/119/2) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 20](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/20) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c15107591]: Marginal citation: [1972 c. 11](https://www.legislation.gov.uk/ukpga/1972/11).
 

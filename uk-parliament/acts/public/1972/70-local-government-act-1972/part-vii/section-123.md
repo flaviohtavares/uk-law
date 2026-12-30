@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 123
 act: Local Government Act 1972
 section: '123'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/123
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 123
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 123. Disposal of land by principal councils.[^c15107941][^c15107951][^c15107961][^c15107971][^c18646301][^c18892031][^c19654791][^c-a36ea088b4d3782cb23c33b38bfa3518][^c-27ad0046f4ed8fdb0b9a8b54a0c07037][^c-314756c87c0b2fa759a3283dec983a95][^c-cda71d231c15ef847543d527f20a216f][^c-1ea4a788e0d6bdf57948bc6213fb21ef][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-c8f2b56c6cf9e7acf9ec7c8356c291f5][^c-61af34a8ed0ba72761dc732448ed2906]
+## 123. Disposal of land by principal councils.[^c15107941][^c15107951][^c15107961][^c15107971][^c18646301][^c18892031][^c19654791][^c-a36ea088b4d3782cb23c33b38bfa3518][^c-27ad0046f4ed8fdb0b9a8b54a0c07037][^c-314756c87c0b2fa759a3283dec983a95][^c-cda71d231c15ef847543d527f20a216f][^c-1ea4a788e0d6bdf57948bc6213fb21ef][^c-4b6ff0b3878b405f55f29e4b717dffdd][^c-c8f2b56c6cf9e7acf9ec7c8356c291f5][^c-61af34a8ed0ba72761dc732448ed2906][^c-2cbfede7676793cad4edbd5cd733cdca]
 
 *Extent: E+W*
 
@@ -99,6 +99,8 @@ and in this section “**public trust land**” has the meaning assigned to it b
 [^c-c8f2b56c6cf9e7acf9ec7c8356c291f5]: Modification: S. 123 modified (1.4.2018) by [The Sub-national Transport Body (Transport for the North) Regulations 2018 (S.I. 2018/103)](https://www.legislation.gov.uk/uksi/2018/103), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2018/103/regulation/1/2), [19(4)](https://www.legislation.gov.uk/uksi/2018/103/regulation/19/4)
 
 [^c-61af34a8ed0ba72761dc732448ed2906]: Modification: S. 123 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/17)
+
+[^c-2cbfede7676793cad4edbd5cd733cdca]: Modification: [S. 123](https://www.legislation.gov.uk/ukpga/1972/70/section/123) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 17](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/17) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^c-52d88f6b59d0dc7706c01515bb90f068]: Textual amendment: Words in s. 123(1) inserted (15.12.2010) by [Playing Fields (Community Involvement in Disposal Decisions) (Wales) Measure 2010 (nawm 6)](https://www.legislation.gov.uk/mwa/2010/6), [ss. 2(2)(a)](https://www.legislation.gov.uk/mwa/2010/6/section/2/2/a), [5(2)](https://www.legislation.gov.uk/mwa/2010/6/section/5/2)
 

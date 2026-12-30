@@ -5,7 +5,7 @@ type: UnitedKingdomPublicGeneralAct
 category: primary
 status: revised-with-pending-changes
 made_date: '1972-10-26'
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W+S
 source_url: https://www.legislation.gov.uk/ukpga/1972/70
 pdf_urls:
@@ -19,7 +19,7 @@ summary: ''
 
 # Local Government Act 1972
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales, Scotland.
 

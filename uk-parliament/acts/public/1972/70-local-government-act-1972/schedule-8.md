@@ -3,7 +3,7 @@ title: Local Government Act 1972, SCHEDULE 8
 act: Local Government Act 1972
 section: schedule-8
 status: repealed
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/schedule/8
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.

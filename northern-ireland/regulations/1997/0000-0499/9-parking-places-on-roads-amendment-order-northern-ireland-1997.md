@@ -3,14 +3,14 @@ title: Parking Places on Roads (Amendment) Order (Northern Ireland) 1997
 id: nisr/1997/9
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1997-01-14'
-text_date: '1997-01-14'
+text_date: '1997-05-22'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1997/9
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1997/9/data.pdf
-pending_changes: 46
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,13 +18,11 @@ summary: ''
 
 # Parking Places on Roads (Amendment) Order (Northern Ireland) 1997
 
-> **Warning: changes not yet applied to this text (46).** Text as at 1997-01-14. See https://www.legislation.gov.uk/changes/affected/nisr/1997/9
+> Text as at 1997-05-22.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 1997 No. 9
 
@@ -151,6 +149,8 @@ Assistant Secretary
 
 ## SCHEDULE 2[^c-ef15229283149e64fbf1b2ce5dfc3ae0]
 
+[^c-ef15229283149e64fbf1b2ce5dfc3ae0]
+
 - Item No. 37 relating to Glenvarlock Street, Belfast.
 - Item No. 43 relating to Hillsborough Parade, Belfast.
 - Item No. 112 relating to Russell Drive, Lurgan.
@@ -168,94 +168,94 @@ The amendments provide for the introduction of parking places on the parts of th
 
 [^f00001]: Footnote: [S.I. 1981/154 (N.I. 1)](https://www.legislation.gov.uk/nisi/1981/154); *see* Article 2(2) for the definition of “Department”
 
-[^c-133bc521bdbeb21bfb42c0bcba43c64c]: Commencement: Art. 1 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-133bc521bdbeb21bfb42c0bcba43c64c]: Commencement: [Art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-2f5fcd5b6e19011803812548ba12fe26]: Commencement: Art. 2 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-2f5fcd5b6e19011803812548ba12fe26]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/1997/9/article/2) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
 [^f00002]: Footnote: [S.R. 1993 No. 201](https://www.legislation.gov.uk/nisr/1993/201); relevant amending rules are [S.R. 1994 No. 207](https://www.legislation.gov.uk/nisr/1994/207), [S.R. 1995 No. 398](https://www.legislation.gov.uk/nisr/1995/398) and [S.R. 1996 No. 309](https://www.legislation.gov.uk/nisr/1996/309)
 
-[^c-7e082a473b100273961e70cd560a1713]: Commencement: Sch. 1 para. 473 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-7e082a473b100273961e70cd560a1713]: Commencement: [Sch. 1 para. 473](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/473) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-e4b83825651d65cb09e828b3aa67b7f5]: Commencement: Sch. 1 para. 474 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-e4b83825651d65cb09e828b3aa67b7f5]: Commencement: [Sch. 1 para. 474](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/474) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-2ee28917d7f98069481113358db82b12]: Commencement: Sch. 1 para. 475 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-2ee28917d7f98069481113358db82b12]: Commencement: [Sch. 1 para. 475](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/475) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-9c849d2ccce40ddd37a581aa9ce1be82]: Commencement: Sch. 1 para. 476 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-9c849d2ccce40ddd37a581aa9ce1be82]: Commencement: [Sch. 1 para. 476](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/476) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-42b889fed61f20358dde0cf99b935565]: Commencement: Sch. 1 para. 477 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-42b889fed61f20358dde0cf99b935565]: Commencement: [Sch. 1 para. 477](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/477) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-68050267daa953840fb1c3d63674db59]: Commencement: Sch. 1 para. 478 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-68050267daa953840fb1c3d63674db59]: Commencement: [Sch. 1 para. 478](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/478) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-3c087688d1ccabc3c66f894fb3bbfa73]: Commencement: Sch. 1 para. 479 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-3c087688d1ccabc3c66f894fb3bbfa73]: Commencement: [Sch. 1 para. 479](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/479) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-07e3ed6c30123b6318613ec0731f7c23]: Commencement: Sch. 1 para. 480 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-07e3ed6c30123b6318613ec0731f7c23]: Commencement: [Sch. 1 para. 480](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/480) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-10c22cd772514d26a4cb84c9414660f2]: Commencement: Sch. 1 para. 481 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-10c22cd772514d26a4cb84c9414660f2]: Commencement: [Sch. 1 para. 481](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/481) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-c5e2e677ad4ddd17fa15f270a03943a7]: Commencement: Sch. 1 para. 482 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-c5e2e677ad4ddd17fa15f270a03943a7]: Commencement: [Sch. 1 para. 482](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/482) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-1fdd31431f846a91f95d2558fd6d29b5]: Commencement: Sch. 1 para. 483 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-1fdd31431f846a91f95d2558fd6d29b5]: Commencement: [Sch. 1 para. 483](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/483) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-33431d1f3acde43268c1e73248c1a311]: Commencement: Sch. 1 para. 484 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-33431d1f3acde43268c1e73248c1a311]: Commencement: [Sch. 1 para. 484](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/484) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-db1f8551a4f697418d5a56511a54b749]: Commencement: Sch. 1 para. 485 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-db1f8551a4f697418d5a56511a54b749]: Commencement: [Sch. 1 para. 485](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/485) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-437321dcd72c4aec0a11fffedbd6ecbe]: Commencement: Sch. 1 para. 486 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-437321dcd72c4aec0a11fffedbd6ecbe]: Commencement: [Sch. 1 para. 486](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/486) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-c5739a5e0a13991e0dd462e1ba2d5ef6]: Commencement: Sch. 1 para. 487 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-c5739a5e0a13991e0dd462e1ba2d5ef6]: Commencement: [Sch. 1 para. 487](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/487) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-52a657935fa62bd00ea66db502ca03fc]: Commencement: Sch. 1 para. 488 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-52a657935fa62bd00ea66db502ca03fc]: Commencement: [Sch. 1 para. 488](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/488) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-1a47de767dc95b3bc57049983fbb4e1b]: Commencement: Sch. 1 para. 489 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-1a47de767dc95b3bc57049983fbb4e1b]: Commencement: [Sch. 1 para. 489](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/489) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-035c5fa772d1085db263380c218a5c0e]: Commencement: Sch. 1 para. 490 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-035c5fa772d1085db263380c218a5c0e]: Commencement: [Sch. 1 para. 490](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/490) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-872feb85ca688ae1d22b75c3a0775672]: Commencement: Sch. 1 para. 491 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-872feb85ca688ae1d22b75c3a0775672]: Commencement: [Sch. 1 para. 491](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/491) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-0e3133127e15467ea6d95ad84bdcd2af]: Commencement: Sch. 1 para. 492 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-0e3133127e15467ea6d95ad84bdcd2af]: Commencement: [Sch. 1 para. 492](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/492) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-3459c447608ea007cf5a4c680ba625d4]: Commencement: Sch. 1 para. 493 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-3459c447608ea007cf5a4c680ba625d4]: Commencement: [Sch. 1 para. 493](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/493) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-1033b97a7cfb469ab9c08d189ca195b4]: Commencement: Sch. 1 para. 494 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-1033b97a7cfb469ab9c08d189ca195b4]: Commencement: [Sch. 1 para. 494](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/494) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-76fe2ec1c1f5abb208d2b543f00d77f8]: Commencement: Sch. 1 para. 495 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-76fe2ec1c1f5abb208d2b543f00d77f8]: Commencement: [Sch. 1 para. 495](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/495) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-f76aa44305d11306c654bd4b3c287f3b]: Commencement: Sch. 1 para. 496 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-f76aa44305d11306c654bd4b3c287f3b]: Commencement: [Sch. 1 para. 496](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/496) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-eac56e35ed5db818b547d01e15fe7d56]: Commencement: Sch. 1 para. 497 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-eac56e35ed5db818b547d01e15fe7d56]: Commencement: [Sch. 1 para. 497](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/497) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-370be5f1c4c3d9f264b095fce5adeafc]: Commencement: Sch. 1 para. 498 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-370be5f1c4c3d9f264b095fce5adeafc]: Commencement: [Sch. 1 para. 498](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/498) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-4384fc22bce08d59a1eb80b37ac6df2b]: Commencement: Sch. 1 para. 499 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-4384fc22bce08d59a1eb80b37ac6df2b]: Commencement: [Sch. 1 para. 499](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/499) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-8a7c1cf42c9da5737da3accdd4c7ed4d]: Commencement: Sch. 1 para. 500 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-8a7c1cf42c9da5737da3accdd4c7ed4d]: Commencement: [Sch. 1 para. 500](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/500) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-bdec4bd514964347ed6d990492da6abe]: Commencement: Sch. 1 para. 501 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-bdec4bd514964347ed6d990492da6abe]: Commencement: [Sch. 1 para. 501](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/501) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-ba1f33ea5b1582dcc7c3e971e0328766]: Commencement: Sch. 1 para. 502 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-ba1f33ea5b1582dcc7c3e971e0328766]: Commencement: [Sch. 1 para. 502](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/502) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-45a6a31ce8664b5ccc209542fa58a90c]: Commencement: Sch. 1 para. 503 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-45a6a31ce8664b5ccc209542fa58a90c]: Commencement: [Sch. 1 para. 503](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/503) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-08f12cf4a7c524652fd33a545327d2a4]: Commencement: Sch. 1 para. 504 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-08f12cf4a7c524652fd33a545327d2a4]: Commencement: [Sch. 1 para. 504](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/504) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-8680acf73fa72170df41209fee102db2]: Commencement: Sch. 1 para. 505 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-8680acf73fa72170df41209fee102db2]: Commencement: [Sch. 1 para. 505](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/505) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-7d951e614b2223eaf5ecd1efe4665664]: Commencement: Sch. 1 para. 506 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-7d951e614b2223eaf5ecd1efe4665664]: Commencement: [Sch. 1 para. 506](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/506) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-8fc80f5558ef88e93f237ea0b4af139b]: Commencement: Sch. 1 para. 507 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-8fc80f5558ef88e93f237ea0b4af139b]: Commencement: [Sch. 1 para. 507](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/507) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-28ea6e3b56f74c611a5d7b47c7570532]: Commencement: Sch. 1 para. 508 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-28ea6e3b56f74c611a5d7b47c7570532]: Commencement: [Sch. 1 para. 508](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/508) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-8dabb5204d0c69b3805a5c3f3ae199d4]: Commencement: Sch. 1 para. 509 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-8dabb5204d0c69b3805a5c3f3ae199d4]: Commencement: [Sch. 1 para. 509](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/509) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-6bd70dac43900b6c7a0bd2bd073cc1d3]: Commencement: Sch. 1 para. 510 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-6bd70dac43900b6c7a0bd2bd073cc1d3]: Commencement: [Sch. 1 para. 510](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/510) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-d958188041c5f07d3cd4dacd6a4157e4]: Commencement: Sch. 1 para. 511 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-d958188041c5f07d3cd4dacd6a4157e4]: Commencement: [Sch. 1 para. 511](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/511) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-5aca737658c0c61d0b71bbd4be17d20d]: Commencement: Sch. 1 para. 512 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-5aca737658c0c61d0b71bbd4be17d20d]: Commencement: [Sch. 1 para. 512](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/512) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-cd5a0666f87b417d10af7daf9b7b4b11]: Commencement: Sch. 1 para. 513 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-cd5a0666f87b417d10af7daf9b7b4b11]: Commencement: [Sch. 1 para. 513](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/513) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-61401afd66c89fc9e5cac706ff796f69]: Commencement: Sch. 1 para. 514 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-61401afd66c89fc9e5cac706ff796f69]: Commencement: [Sch. 1 para. 514](https://www.legislation.gov.uk/nisr/1997/9/schedule/1/paragraph/514) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
 
-[^c-ef15229283149e64fbf1b2ce5dfc3ae0]: Commencement: Sch. 2 in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)
+[^c-ef15229283149e64fbf1b2ce5dfc3ae0]: Commencement: [Sch. 2](https://www.legislation.gov.uk/nisr/1997/9/schedule/2) in operation at 3.3.1997, see [art. 1](https://www.legislation.gov.uk/nisr/1997/9/article/1)

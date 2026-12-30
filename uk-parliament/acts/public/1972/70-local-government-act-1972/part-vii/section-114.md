@@ -3,7 +3,7 @@ title: Local Government Act 1972, section 114
 act: Local Government Act 1972
 section: '114'
 status: revised-with-pending-changes
-text_date: '2026-10-05'
+text_date: '2026-12-15'
 extent: E+W
 source_url: https://www.legislation.gov.uk/ukpga/1972/70/section/114
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -12,11 +12,11 @@ summary: ''
 
 # Local Government Act 1972, section 114
 
-> **Warning: changes not yet applied to this text (30).** Text as at 2026-10-05. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
+> **Warning: changes not yet applied to this text (30).** Text as at 2026-12-15. See https://www.legislation.gov.uk/changes/affected/ukpga/1972/70
 >
 > Extent: England, Wales.
 
-## 114. Security to be taken in relation to officers.[^c15107201][^c15107211][^c15107221][^c15107231][^c18858381][^c18891391][^c20521001][^c-8fafe89064f4c009f1abc0056e24a654][^c-118fc077afb2740e963c7fdda378c472][^c-568cc38541e16153fddd972a2c963ab6]
+## 114. Security to be taken in relation to officers.[^c15107201][^c15107211][^c15107221][^c15107231][^c18858381][^c18891391][^c20521001][^c-8fafe89064f4c009f1abc0056e24a654][^c-118fc077afb2740e963c7fdda378c472][^c-568cc38541e16153fddd972a2c963ab6][^c-3ac1904a5f189e9baf87115d175af7e9]
 
 *Extent: E+W*
 
@@ -73,5 +73,7 @@ summary: ''
 [^c-118fc077afb2740e963c7fdda378c472]: Modification: S. 114 applied (with modifications) (1.4.2015) by [The Dorset and Wiltshire Fire and Rescue Authority (Combination Scheme) Order 2015 (S.I. 2015/435)](https://www.legislation.gov.uk/uksi/2015/435), [art. 1(2)](https://www.legislation.gov.uk/uksi/2015/435/article/1/2), [Sch. para. 19](https://www.legislation.gov.uk/uksi/2015/435/schedule/paragraph/19)
 
 [^c-568cc38541e16153fddd972a2c963ab6]: Modification: S. 114 applied (with modifications) (1.4.2020) by [The Hampshire and Isle of Wight Fire and Rescue Authority (Combination Scheme) Order 2020 (S.I. 2020/186)](https://www.legislation.gov.uk/uksi/2020/186), [art. 1(2)](https://www.legislation.gov.uk/uksi/2020/186/paragraph/1/2), [Sch. para. 22](https://www.legislation.gov.uk/uksi/2020/186/schedule/paragraph/22)
+
+[^c-3ac1904a5f189e9baf87115d175af7e9]: Modification: [Ss. 114-116](https://www.legislation.gov.uk/ukpga/1972/70/section/114) applied (with modifications) (15.12.2026) by [The Surrey Fire and Rescue Authority (Combination Scheme) Order 2026 (S.I. 2026/1214)](https://www.legislation.gov.uk/uksi/2026/1214), [art. 1(2)](https://www.legislation.gov.uk/uksi/2026/1214/article/1/2), [Sch. para. 20](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/20) (with [Sch. para. 22](https://www.legislation.gov.uk/uksi/2026/1214/schedule/paragraph/22))
 
 [^M_F_de9efdce-8f1c-4d76-be94-4c6789d0260e]: Textual amendment: S. 114(4) inserted (25.3.2022) by [The Corporate Joint Committees (General) (Wales) Regulations 2022 (S.I. 2022/372)](https://www.legislation.gov.uk/uksi/2022/372), [regs. 1(2)](https://www.legislation.gov.uk/uksi/2022/372/regulation/1/2), [33](https://www.legislation.gov.uk/uksi/2022/372/regulation/33)

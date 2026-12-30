@@ -5,14 +5,14 @@ type: UnitedKingdomStatutoryInstrument
 category: secondary
 status: revised-with-pending-changes
 made_date: '2005-09-28'
-text_date: '2005-09-28'
+text_date: '2005-12-05'
 extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2005/2703
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2005/2703/pdfs/uksiem_20052703_en.pdf
 - http://www.legislation.gov.uk/uksi/2005/2703/pdfs/uksi_20052703_en.pdf
 - http://www.legislation.gov.uk/uksi/2005/2703/data.pdf
-pending_changes: 11
+pending_changes: 4
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Disability Discrimination (Questions and Replies) Order 2005
 
-> **Warning: changes not yet applied to this text (11).** Text as at 2005-09-28. See https://www.legislation.gov.uk/changes/affected/uksi/2005/2703
+> **Warning: changes not yet applied to this text (4).** Text as at 2005-12-05. See https://www.legislation.gov.uk/changes/affected/uksi/2005/2703
 >
 > Extent: England, Wales, Scotland, Northern Ireland.
 
 *Extent: E+W+S+N.I.*
-
-**Not yet in force.**
 
 2005 No. 2703
 
@@ -135,7 +133,7 @@ Article 2
 
 Article 2
 
-[image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_003) [image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_004) [image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_005)
+[image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_003)[image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_004)[image: see source](https://www.legislation.gov.uk/uksi/2005/2703/images/uksi_20052703_en_005)
 
 (This note is not part of the Order)
 
@@ -155,28 +153,28 @@ An assessment of the impact of this Order on business, charities and the volunta
 
 [^f00001]: Footnote: [1995 c. 50](https://www.legislation.gov.uk/ukpga/1995/50). Section 56 of the 1995 Act was substituted by section 17 of the Disability Discrimination Act [2005 (c. 13)](https://www.legislation.gov.uk/ukpga/2005/13) (“the 2005 Act”) and section 67(3) of the 1995 Act was amended by paragraphs 1, 33(1) and (3) of Schedule 1 to the 2005 Act.
 
-[^c-9d7578d7bec5817e279407976197b904]: Commencement: Art. 1 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-9d7578d7bec5817e279407976197b904]: Commencement: [Art. 1](https://www.legislation.gov.uk/uksi/2005/2703/article/1) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
-[^c-8d5ca9dfdec87799b47436af68dd88d4]: Commencement: Art. 2 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-8d5ca9dfdec87799b47436af68dd88d4]: Commencement: [Art. 2](https://www.legislation.gov.uk/uksi/2005/2703/article/2) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
 [^f00002]: Footnote: Section 21A was inserted by S.I. [2003/1673](https://www.legislation.gov.uk/uksi/2003/1673) and amended by paragraphs 1 and 15 of Schedule 1 to the 2005 Act.
 
 [^f00003]: Footnote: The definition of “group insurance arrangement” was inserted in section 68(1) of the Disability Discrimination Act 1995 by section 11(3) of the 2005 Act.
 
-[^c-f819561b09715016c8480d6a126424e6]: Commencement: Art. 3 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-f819561b09715016c8480d6a126424e6]: Commencement: [Art. 3](https://www.legislation.gov.uk/uksi/2005/2703/article/3) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
 [^f00004]: Footnote: Section 28 was substituted by section 10 of the Disability Rights Commission Act [1999 (c. 17)](https://www.legislation.gov.uk/ukpga/1999/17).
 
-[^c-499bf7fd7e6583ec7c7bcceed3bcd262]: Commencement: Art. 4 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-499bf7fd7e6583ec7c7bcceed3bcd262]: Commencement: [Art. 4](https://www.legislation.gov.uk/uksi/2005/2703/article/4) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
 [^f00005]: Footnote: [1992 c. 52](https://www.legislation.gov.uk/ukpga/1992/52).
 
-[^c-458eaf781d90a6620b4c40f76d9286d4]: Commencement: Art. 5 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-458eaf781d90a6620b4c40f76d9286d4]: Commencement: [Art. 5](https://www.legislation.gov.uk/uksi/2005/2703/article/5) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
 [^f00006]: Footnote: S.I. [2004/1168](https://www.legislation.gov.uk/uksi/2004/1168).
 
 [^f00007]: Footnote: The definition of “group insurance arrangement” was inserted in section 68(1) of the Disability Discrimination Act 1995 by section 11(3) of the Disability Discrimination Act 2005.
 
-[^c-ced3ac8bfe6f1d526379e2cf5054bc89]: Commencement: Sch. 1 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-ced3ac8bfe6f1d526379e2cf5054bc89]: Commencement: [Sch. 1](https://www.legislation.gov.uk/uksi/2005/2703/schedule/1) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
 
-[^c-5e28fa61ba692dbc012be43e99db238e]: Commencement: Sch. 2 in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)
+[^c-5e28fa61ba692dbc012be43e99db238e]: Commencement: [Sch. 2](https://www.legislation.gov.uk/uksi/2005/2703/schedule/2) in force at 5.12.2005, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2005/2703/article/1/1)

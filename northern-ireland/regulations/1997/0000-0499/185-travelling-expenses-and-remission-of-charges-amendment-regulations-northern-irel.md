@@ -3,13 +3,13 @@ title: Travelling Expenses and Remission of Charges (Amendment) Regulations (Nor
 id: nisr/1997/185
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '1997-03-28'
-text_date: null
-extent: null
+text_date: '1997-04-01'
+extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1997/185
 pdf_urls:
-- http://www.legislation.gov.uk/nisr/1997/185/made/data.pdf
+- http://www.legislation.gov.uk/nisr/1997/185/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -18,7 +18,11 @@ summary: ''
 
 # Travelling Expenses and Remission of Charges (Amendment) Regulations (Northern Ireland) 1997
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 1997-04-01. See https://www.legislation.gov.uk/changes/affected/nisr/1997/185
+>
+> Extent: Northern Ireland.
+
+*Extent: N.I.*
 
 1997 No. 185
 
@@ -42,7 +46,7 @@ for the purposes of regulation 6(2)(a) . . .
 
 The Department of Health and Social Services, in exercise of the powers conferred on it by Articles 45, 98, 106 and 107(6) of, and paragraphs 1(*b*) and 1B of Schedule 15 to, the Health and Personal Social Services (Northern Ireland) Order 1972[^f00001] and with the approval of the Department of Finance and Personnel insofar as they relate to the remission of charges, and in conjunction with the Department of Finance and Personnel insofar as they relate to travelling expenses, and of all other powers enabling it in that behalf, hereby makes the following Regulations:
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-38a588f5545d1134525916466a033300]
 
 (1) These Regulations may be cited as the Travelling Expenses and Remission of Charges (Amendment) Regulations (Northern Ireland) 1997 and shall come into operation—
 
@@ -51,7 +55,7 @@ The Department of Health and Social Services, in exercise of the powers conferre
 
 (2) In these Regulations “the principal Regulations” means the Travelling Expenses and Remission of Charges Regulations (Northern Ireland) 1989[^f00003].
 
-## 2. Amendment of regulation 2 of the principal Regulations
+## 2. Amendment of regulation 2 of the principal Regulations[^c-1c6efad090456bfb7b750cbf16006174]
 
 In regulation 2(1) of the principal Regulations (interpretation)—
 
@@ -73,7 +77,7 @@ In regulation 2(1) of the principal Regulations (interpretation)—
 
   .
 
-## 3. Amendment of regulation 4 of the principal Regulations
+## 3. Amendment of regulation 4 of the principal Regulations[^c-d88afd7f101fba64308fe825655f37cd]
 
 In regulation 4 of the principal Regulations (description of persons entitled to full remission and payment) in paragraph (1) there shall be added at the end of head (*l*)[^f00008] the word “or” and the following sub-paragraph—
 
@@ -81,7 +85,7 @@ In regulation 4 of the principal Regulations (description of persons entitled to
 
 .
 
-## 4. Amendment of regulation 7 of the principal Regulations
+## 4. Amendment of regulation 7 of the principal Regulations[^c-71f5a4766a74d706f81968ce80bb58fb]
 
 For paragraph (1) of regulation 7 of the principal Regulations (claims for remission or payment) there shall be substituted—
 
@@ -94,7 +98,7 @@ For paragraph (1) of regulation 7 of the principal Regulations (claims for remis
 
 .
 
-## 5. Amendment of Schedule 1 to the principal Regulations
+## 5. Amendment of Schedule 1 to the principal Regulations[^c-d2f9ac1a1a7ca522dfb10f827afc6eda]
 
 (1) Table A of Part I of Schedule 1 to the principal Regulations (modification of provisions of the Income Support (General) Regulations (Northern Ireland) 1987[^f00010]) shall be amended in accordance with the following provisions of this regulation.
 
@@ -111,7 +115,7 @@ For paragraph (1) of regulation 7 of the principal Regulations (claims for remis
 - (d) “As if in paragraph 8 the words “part time” were omitted.”; and
 - (e) “As if paragraph 16 were omitted.”.
 
-## 6. Further amendments of Schedule 1 to the principal Regulations
+## 6. Further amendments of Schedule 1 to the principal Regulations[^c-833dbe46001e7fe1e3935ff8ac14f5de][^c-8c6a1f8519ce50f0cbd8b2c78d97d4f1]
 
 (1) Table B of Part II of Schedule 1 to the principal Regulations (further modification of provisions in the Income Support (General) Regulations (Northern Ireland) 1987) shall be amended in accordance with the following provisions of this regulation.
 
@@ -171,7 +175,7 @@ For paragraph (1) of regulation 7 of the principal Regulations (claims for remis
 >
 >   .
 
-## 7. Amendment of Schedule 1A to the principal Regulations
+## 7. Amendment of Schedule 1A to the principal Regulations[^c-540964d09ede621e349d17b533ac0371]
 
 After paragraph 8 of Schedule 1A to the principal Regulations (periods of validity of notices of entitlement)[^f00013] there shall be added the following paragraph—
 
@@ -226,9 +230,13 @@ They also amend Schedule 1 to make further modifications to those provisions of 
 
 [^f00001]: Footnote: S.I. [1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265); relevant amending Instruments are S.I. [1988/594 (N.I. 2)](https://www.legislation.gov.uk/nisi/1988/594) Article 14 and S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194) Article 34 and Part II of Schedule 5
 
+[^c-38a588f5545d1134525916466a033300]: Commencement: Reg. 1 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
+
 [^f00002]: Footnote: [S.R. 1996 No. 476](https://www.legislation.gov.uk/nisr/1996/476)
 
 [^f00003]: Footnote: [S.R. 1989 No. 348](https://www.legislation.gov.uk/nisr/1989/348); relevant amending Regulations are [S.R. 1991 No. 224](https://www.legislation.gov.uk/nisr/1991/224), [S.R. 1993 No. 161](https://www.legislation.gov.uk/nisr/1993/161), [S.R. 1995 No. 138](https://www.legislation.gov.uk/nisr/1995/138) and [S.R. 1996 Nos. 107](https://www.legislation.gov.uk/nisr/1996/107) and [425](https://www.legislation.gov.uk/nisr/1996/425)
+
+[^c-1c6efad090456bfb7b750cbf16006174]: Commencement: Reg. 2 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
 
 [^f00004]: Footnote: S.I. [1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265); Article 36(3) was substituted by Article 25 of S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194)
 
@@ -238,14 +246,26 @@ They also amend Schedule 1 to make further modifications to those provisions of 
 
 [^f00007]: Footnote: S.I. [1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265); Article 99(2) was substituted by Article 27 of S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194)
 
+[^c-d88afd7f101fba64308fe825655f37cd]: Commencement: Reg. 3 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
+
 [^f00008]: Footnote: Sub-paragraphs (*g*) to (*j*) were added by [S.R. 1995 No. 138](https://www.legislation.gov.uk/nisr/1995/138) and sub-paragraphs (*g*), (*i*) and (*j*) were substituted and (*k*) and (*l*) were added by [S.R. 1996 No. 425](https://www.legislation.gov.uk/nisr/1996/425)
 
 [^f00009]: Footnote: S.I. [1972/1265 (N.I. 14)](https://www.legislation.gov.uk/nisi/1972/1265); Article 15 was amended by Part II of Schedule 5 to S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194) and paragraph 2(2) of Schedule 1 to S.I. [1992/3204 (N.I. 20)](https://www.legislation.gov.uk/nisi/1992/3204); Article 36 was substituted by Article 25 of S.I. [1991/194 (N.I. 1)](https://www.legislation.gov.uk/nisi/1991/194) and amended by paragraph 2(4) and (5) of Schedule 1 to S.I. [1992/3204 (N.I. 20)](https://www.legislation.gov.uk/nisi/1992/3204)
 
+[^c-71f5a4766a74d706f81968ce80bb58fb]: Commencement: Reg. 4 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
+
+[^c-d2f9ac1a1a7ca522dfb10f827afc6eda]: Commencement: Reg. 5 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
+
 [^f00010]: Footnote: [S.R. 1987 No. 459](https://www.legislation.gov.uk/nisr/1987/459)
+
+[^c-833dbe46001e7fe1e3935ff8ac14f5de]: Commencement: Reg. 6(1)(2)(b)-(g)(3) in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
+
+[^c-8c6a1f8519ce50f0cbd8b2c78d97d4f1]: Commencement: Reg. 6(2)(a) in operation at 7.4.1997 for specified purposes, see [reg. 1(1)(b)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/b)
 
 [^f00011]: Footnote: Paragraph 9A was substituted by regulation 5(*a*) of [S.R. 1989 No. 139](https://www.legislation.gov.uk/nisr/1989/139)
 
 [^f00012]: Footnote: Paragraph 15(2A) was substituted by regulation 5(*c*) of [S.R. 1989 No. 139](https://www.legislation.gov.uk/nisr/1989/139)
+
+[^c-540964d09ede621e349d17b533ac0371]: Commencement: Reg. 7 in operation at 1.4.1997, see [reg. 1(1)(a)](https://www.legislation.gov.uk/nisr/1997/185/regulation/1/1/a)
 
 [^f00013]: Footnote: Schedule 1A was added by [S.R. 1996 No. 107](https://www.legislation.gov.uk/nisr/1996/107) and was amended by [S.R. 1996 No. 425](https://www.legislation.gov.uk/nisr/1996/425)
