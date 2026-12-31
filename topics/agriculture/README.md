@@ -34,7 +34,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-1569 in force, by year:
+1568 in force, by year:
 
 | year | in force |
 |---|---|
@@ -67,7 +67,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2000](2000.md) | 27 |
 | [1999](1999.md) | 49 |
 | [1998](1998.md) | 51 |
-| [1997](1997.md) | 61 |
+| [1997](1997.md) | 60 |
 | [1996](1996.md) | 94 |
 | [1995](1995.md) | 48 |
 | [1994](1994.md) | 77 |

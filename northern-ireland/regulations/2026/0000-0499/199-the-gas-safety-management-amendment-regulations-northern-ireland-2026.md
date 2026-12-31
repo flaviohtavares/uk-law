@@ -5,14 +5,14 @@ type: NorthernIrelandStatutoryRule
 category: secondary
 status: revised-with-pending-changes
 made_date: '2026-11-18'
-text_date: '2026-11-18'
+text_date: '2026-12-21'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2026/199
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2026/199/pdfs/nisrem_20260199_en_001.pdf
 - http://www.legislation.gov.uk/nisr/2026/199/pdfs/nisr_20260199_en.pdf
 - http://www.legislation.gov.uk/nisr/2026/199/data.pdf
-pending_changes: 17
+pending_changes: 10
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Gas Safety (Management) (Amendment) Regulations (Northern Ireland) 2026
 
-> **Warning: changes not yet applied to this text (17).** Text as at 2026-11-18. See https://www.legislation.gov.uk/changes/affected/nisr/2026/199
+> **Warning: changes not yet applied to this text (10).** Text as at 2026-12-21. See https://www.legislation.gov.uk/changes/affected/nisr/2026/199
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2026 No. 199
 
@@ -62,19 +60,19 @@ The Gas Safety (Management) Regulations (Northern Ireland) 1997[^f00006] are ame
 
 ## 3. Amendment of regulation 2[^c-83c221971327989c587ae11b6f82267c][^c-7e2318d7dd95b1cfe6286bd3c98950d0][^c-c52110ed262650b9bd5aa6535d9ca325]
 
-(1) Regulation 2 (interpretation) is amended in accordance with paragraphs (2) to (5).
+(1)[^c-83c221971327989c587ae11b6f82267c] Regulation 2 (interpretation) is amended in accordance with paragraphs (2) to (5).
 
 (2) In paragraph (1)[^f00007]—
 
-- (a) omit the definition of “the 1997 Regulations”;
-- (b) after that definition insert—
+- (a)[^c-83c221971327989c587ae11b6f82267c] omit the definition of “the 1997 Regulations”;
+- (b)[^c-83c221971327989c587ae11b6f82267c] after that definition insert—
 
   > - “**the 2004 Regulations**” means the Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004[^f00008];
   > - “biogas” and “biomethane” have the meanings given in section 113(3) of the Energy Act 2011;
   > - “**biomethane production facility**” means a facility for the production of biomethane from biogas;
 
   ;
-- (c) in the following definitions for “the 1997 Regulations” substitute “the 2004 Regulations”—
+- (c)[^c-83c221971327989c587ae11b6f82267c] in the following definitions for “the 1997 Regulations” substitute “the 2004 Regulations”—
   - (i) “distribution main”,
   - (ii) “emergency control”,
   - (iii) “gas fittings”,
@@ -85,15 +83,15 @@ The Gas Safety (Management) Regulations (Northern Ireland) 1997[^f00006] are ame
   > - “**emergency reporting service provider**” is to be construed in accordance with paragraphs (3A) and (3B) of regulation 3;
 
   ;
-- (e) after the definition of “interconnector” insert—
+- (e)[^c-83c221971327989c587ae11b6f82267c] after the definition of “interconnector” insert—
 
   > - “**LNG facility**” means a facility for the reception and regasification of liquid natural gas and any activity, including temporary storage of gas or liquid gas, which is necessary for that reception or regasification.
 
   .
 
-(3) In paragraph (2) after “a gas processing facility” insert “, a biomethane production facility, an LNG facility”.
+(3)[^c-83c221971327989c587ae11b6f82267c] In paragraph (2) after “a gas processing facility” insert “, a biomethane production facility, an LNG facility”.
 
-(4) In paragraph (4)—
+(4)[^c-83c221971327989c587ae11b6f82267c] In paragraph (4)—
 
 - (a) after “gas”, in the first place it occurs insert “(other than biogas or any gas produced from biogas)”;
 - (b) after “a gas processing facility” insert “, or an LNG facility,”;
@@ -113,6 +111,8 @@ The Gas Safety (Management) Regulations (Northern Ireland) 1997[^f00006] are ame
 .
 
 ## 4. Amendment of regulation 3[^c-043fd13f1623cabf0ca48d8d574bcaf0]
+
+**Not yet in force.**
 
 (1) Regulation 3[^f00009] (duties on persons conveying gas) is amended in accordance with paragraphs (2) to (4).
 
@@ -142,11 +142,13 @@ The Gas Safety (Management) Regulations (Northern Ireland) 1997[^f00006] are ame
 
 ## 5. Amendment of regulation 5[^c-1a7f52bbc17d74c53e31e1df8e194585]
 
+**Not yet in force.**
+
 In regulation 5(1) (duty to conform with safety case) after “co-ordinator” insert “or an emergency reporting service provider”.
 
 ## 6. Amendment of regulation 6[^c-94c1b5ca86b07369ec3a1165b100004b][^c-5013daa24bcc51569362219efb50770f]
 
-(1) Regulation 6 (co-operation) is amended in accordance with paragraphs (2) and (3).
+(1)[^c-94c1b5ca86b07369ec3a1165b100004b] Regulation 6 (co-operation) is amended in accordance with paragraphs (2) and (3).
 
 (2) In paragraph (1) for “and with a network emergency co-ordinator” substitute “, with a network emergency co-ordinator and with any emergency reporting service provider”.
 
@@ -169,6 +171,8 @@ In regulation 5(1) (duty to conform with safety case) after “co-ordinator” i
   - (iv) after head (iv) insert (v) “an LNG facility.”.
 
 ## 7. Amendment of regulation 7[^c-af24158490e09402278f6f4e41a40bbc]
+
+**Not yet in force.**
 
 (1) Regulation 7 (gas escapes and investigations) is amended in accordance with paragraphs (2) to (10).
 
@@ -268,9 +272,13 @@ Omit regulations 10 (transitional provisions) and 12 (repeal).
 
 ## 10. Amendment of Schedule 1[^c-45b171c9a561de364879d3c95c5e4704]
 
+**Not yet in force.**
+
 In paragraph 12 of Schedule 1 (particulars to be included in safety case of a person conveying gas – co-operation) after “network emergency co-ordinator” in both places it occurs insert “or the emergency reporting service provider for the network”.
 
 ## 11. New Schedule 2A[^c-42f67eebb304a5e6f475ef91fce6bd61]
+
+**Not yet in force.**
 
 The Schedule inserts a new Schedule 2A into the Gas Safety (Management) Regulations (Northern Ireland) 1997.
 
@@ -349,6 +357,8 @@ The Schedule inserts a new Schedule 2A into the Gas Safety (Management) Regulati
 
 ## 13. Amendment of the Health and Safety (Fees) Regulations (Northern Ireland) 2012[^c-17460d934d5db0ab1c9e8199de0533a7]
 
+**Not yet in force.**
+
 (1) The Health and Safety (Fees) Regulations (Northern Ireland) 2012[^f00010] are amended in accordance with paragraphs (2) and (3).
 
 (2) In regulation 10 (fees payable in respect of gas safety functions)—
@@ -367,6 +377,8 @@ Sealed with the Official Seal of the Department of the Economy on 18th November 
 Dr Caoimhe Archibald
 
 Minister of the Department for the Economy
+
+**Not yet in force.**
 
 ## SCHEDULE — Emergency Reporting Service Provider: Safety Case[^c-97da28c5aa41f917a90b2d534559b61a]
 
@@ -445,13 +457,13 @@ In Great Britain the corresponding Regulations are the Gas Safety (Management) (
 
 [^f00005]: Footnote: Article 46(3) was amended by [S.I. 1998/2795](https://www.legislation.gov.uk/uksi/1998/2795), Article 6(1) and Schedule 1, paragraphs 8 and 18
 
-[^c-9955d256be065f325dd353927ffaa369]: Commencement: Reg. 1 in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-9955d256be065f325dd353927ffaa369]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2026/199/regulation/1) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
-[^c-b716be89e2c6164166fe2eea19c049e9]: Commencement: Reg. 2 in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-b716be89e2c6164166fe2eea19c049e9]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/2026/199/regulation/2) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
 [^f00006]: Footnote: [S.R. 1997 No. 195](https://www.legislation.gov.uk/nisr/1997/195); relevant amending regulation is [S.R.1999 No. 150](https://www.legislation.gov.uk/nisr/1999/150)
 
-[^c-83c221971327989c587ae11b6f82267c]: Commencement: Reg. 3(1)(2)(a)-(c)(e)(3)(4) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-83c221971327989c587ae11b6f82267c]: Commencement: [Reg. 3(1)](https://www.legislation.gov.uk/nisr/2026/199/regulation/3/1), [(2)(a)-(c)](https://www.legislation.gov.uk/nisr/2026/199/regulation/3/2/a), [(e)](https://www.legislation.gov.uk/nisr/2026/199/regulation/3/2/e)[(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/3/3)[(4)](https://www.legislation.gov.uk/nisr/2026/199/regulation/3/4) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
 [^c-7e2318d7dd95b1cfe6286bd3c98950d0]: Commencement: Reg. 3(2)(d) in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
@@ -467,21 +479,21 @@ In Great Britain the corresponding Regulations are the Gas Safety (Management) (
 
 [^c-1a7f52bbc17d74c53e31e1df8e194585]: Commencement: Reg. 5 in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
-[^c-94c1b5ca86b07369ec3a1165b100004b]: Commencement: Reg. 6(1) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-94c1b5ca86b07369ec3a1165b100004b]: Commencement: [Reg. 6(1)](https://www.legislation.gov.uk/nisr/2026/199/regulation/6/1) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
 [^c-5013daa24bcc51569362219efb50770f]: Commencement: Reg. 6(2)(3) in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
 [^c-af24158490e09402278f6f4e41a40bbc]: Commencement: Reg. 7 in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
-[^c-197d21bb7d7f817c118feffcf6f8621c]: Commencement: Reg. 8 in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-197d21bb7d7f817c118feffcf6f8621c]: Commencement: [Reg. 8](https://www.legislation.gov.uk/nisr/2026/199/regulation/8) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
-[^c-5940976efade28f6f4f3e165bfea8a51]: Commencement: Reg. 9 in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-5940976efade28f6f4f3e165bfea8a51]: Commencement: [Reg. 9](https://www.legislation.gov.uk/nisr/2026/199/regulation/9) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
 [^c-45b171c9a561de364879d3c95c5e4704]: Commencement: Reg. 10 in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
 [^c-42f67eebb304a5e6f475ef91fce6bd61]: Commencement: Reg. 11 in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 
-[^c-de03d2a459481db5feff8c24ef7607f3]: Commencement: Reg. 12 in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
+[^c-de03d2a459481db5feff8c24ef7607f3]: Commencement: [Reg. 12](https://www.legislation.gov.uk/nisr/2026/199/regulation/12) in operation at 21.12.2026, see [reg. 1(3)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/3)
 
 [^c-17460d934d5db0ab1c9e8199de0533a7]: Commencement: Reg. 13 in operation at 21.12.2027, see [reg. 1(2)](https://www.legislation.gov.uk/nisr/2026/199/regulation/1/2)
 

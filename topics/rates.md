@@ -201,7 +201,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Rates (Maximum Capital Value) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/184-the-rates-maximum-capital-value-regulations-northern-ireland-2007.md)
 - [The Rates (Payment by Owners by Agreement) (Amendment) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/2-the-rates-payment-by-owners-by-agreement-amendment-order-northern-ireland-2007.md) *(as originally made)*
 - [The Rates (Payment of Interest) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/149-the-rates-payment-of-interest-regulations-northern-ireland-2007.md)
-- [The Rates (Recreational Hereditaments) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/72-the-rates-recreational-hereditaments-order-northern-ireland-2007.md) *(changes pending)*
+- [The Rates (Recreational Hereditaments) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/72-the-rates-recreational-hereditaments-order-northern-ireland-2007.md)
 - [The Rates (Regional Rates) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/52-the-rates-regional-rates-order-northern-ireland-2007.md) *(as originally made)*
 - [The Rates (Social Sector Value) Regulations (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/86-the-rates-social-sector-value-regulations-northern-ireland-2007.md)
 - [The Rates (Transitional Provisions) Order (Northern Ireland) 2007](../northern-ireland/regulations/2007/0000-0499/191-the-rates-transitional-provisions-order-northern-ireland-2007.md)

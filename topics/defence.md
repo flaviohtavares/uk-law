@@ -40,7 +40,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [The Armed Forces Commissioner Act 2025 (Commencement No. 1 and Transitional and Saving Provisions) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/14-the-armed-forces-commissioner-act-2025-commencement-no-1-and-transitional-and-sa.md) *(as originally made)*
 - [The Armed Forces Commissioner Act 2025 (Commencement No. 2) Regulations 2026](../uk-parliament/regulations/2026/1000-1499/1067-the-armed-forces-commissioner-act-2025-commencement-no-2-regulations-2026.md) *(as originally made)*
 - [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026](../uk-parliament/regulations/2026/1000-1499/1366-the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlle.md) *(as originally made)*
-- [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026](../uk-parliament/regulations/2026/0000-0499/286-the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlle.md) *(as originally made)*
+- [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026](../uk-parliament/regulations/2026/0000-0499/286-the-protection-of-military-remains-act-1986-designation-of-vessels-and-controlle.md)
 - [The Royal Air Force Terms of Service (Amendment) Regulations 2026](../uk-parliament/regulations/2026/0000-0499/166-the-royal-air-force-terms-of-service-amendment-regulations-2026.md) *(as originally made)*
 
 **2025**

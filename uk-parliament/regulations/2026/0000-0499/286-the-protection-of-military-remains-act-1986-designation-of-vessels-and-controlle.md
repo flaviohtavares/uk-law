@@ -3,14 +3,14 @@ title: The Protection of Military Remains Act 1986 (Designation of Vessels and C
 id: uksi/2026/286
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised
 made_date: '2026-03-09'
-text_date: null
-extent: null
+text_date: '2026-12-30'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2026/286
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2026/286/pdfs/uksi_20260286_en.pdf
-- http://www.legislation.gov.uk/uksi/2026/286/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2026/286/data.pdf
 pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -19,7 +19,11 @@ summary: ''
 
 # The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> Text as at 2026-12-30.
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2026 No. 286
 
@@ -41,21 +45,21 @@ The vessels specified in Schedule 1 appear to the Secretary of State to fall wit
 
 The areas specified in Schedule 2 appear to the Secretary of State to fall within section 1(2)(b) and (4) of the Act.
 
-## 1. Citation, commencement and interpretation
+## 1. Citation, commencement and interpretation[^c-c1d95bd8b932feafc4e7ba0a9dd9cdf4]
 
 (1) This Order may be cited as the Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026 and comes into force on 30th March 2026.
 
 (2) In this Order any reference to a point is a reference to a point given by co-ordinates based on the World Geodetic System 1984.
 
-## 2. Designated vessels
+## 2. Designated vessels[^c-0ba793413b489415124e1abb65fe18a3]
 
 Each of the vessels specified in Schedule 1 to this Order is designated as a vessel to which the Protection of Military Remains Act 1986 applies.
 
-## 3. Designated controlled sites
+## 3. Designated controlled sites[^c-38b53f43dad7cf5ba2ca084b1e9ed585]
 
 Each of the areas specified in Schedule 2 to this Order is designated as a controlled site.
 
-## 4. Revocation
+## 4. Revocation[^c-8dc55554da72add82e4bd0e63519c77a]
 
 The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2019 (“previous designation Order”)[^f00002] is revoked.
 
@@ -69,7 +73,7 @@ Ministry of Defence
 
 SCHEDULES
 
-## Schedule 1 — Designated vessels
+## Schedule 1 — Designated vessels[^c-11ed24c0360b3b514f8b78117bdf1bff]
 
 Article 2
 
@@ -121,6 +125,7 @@ Article 2
 | (ar) | HMS Hawke | 15th October 1914 |
 | (as) | HMS Hogue | 22nd September 1914 |
 | (at) | HMS Hood | 24th May 1941 |
+| (aat)[^c-070c1702697be137c23eba50f1f7fc4b] | HMS Hoste | 21st December 1916 |
 | (au) | RFA Hungerford | 16th April 1918 |
 | (av) | HMS Indefatigable | 31st May 1916 |
 | (aw) | RFA Industry | 18th October 1918 |
@@ -144,6 +149,7 @@ Article 2
 | (bo) | HMS Moldavia | 23rd May 1918 |
 | (bp) | RFA Montenol | 1st May 1942 |
 | (bq) | HMS Mourne | 15th June 1944 |
+| (bbq)[^c-b7d85745c715fddb61464814ad326b9f] | HMS Negro | 21st December 1916 |
 | (br) | HMS Nestor | 31st May 1916 |
 | (bs) | HMS Nomad | 31st May 1916 |
 | (bt) | HMS Nottingham | 19th August 1916 |
@@ -189,7 +195,7 @@ Article 2
 | (dh) | the UB-107 | 28th July 1918 |
 | (di) | the UB-109 | 29th August 1918 |
 
-## Schedule 2 — Designated controlled sites
+## Schedule 2 — Designated controlled sites[^c-4131971ba0040ed96472b2c68046cc93]
 
 Article 3
 
@@ -230,4 +236,20 @@ A full impact assessment has not been produced for this instrument as no, or no 
 
 [^f00001]: Footnote: [1986 c. 35](https://www.legislation.gov.uk/ukpga/1986/35).
 
+[^c-c1d95bd8b932feafc4e7ba0a9dd9cdf4]: Commencement: Art. 1 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)
+
+[^c-0ba793413b489415124e1abb65fe18a3]: Commencement: Art. 2 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)
+
+[^c-38b53f43dad7cf5ba2ca084b1e9ed585]: Commencement: Art. 3 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)
+
+[^c-8dc55554da72add82e4bd0e63519c77a]: Commencement: Art. 4 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)
+
 [^f00002]: Footnote: [S.I. 2019/1191](https://www.legislation.gov.uk/uksi/2019/1191).
+
+[^c-11ed24c0360b3b514f8b78117bdf1bff]: Commencement: Sch. 1 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)
+
+[^c-070c1702697be137c23eba50f1f7fc4b]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2026/286/schedule/1) inserted (30.12.2026) by [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026 (S.I. 2026/1366)](https://www.legislation.gov.uk/uksi/2026/1366), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1366/article/1), [2(a)](https://www.legislation.gov.uk/uksi/2026/1366/article/2/a)
+
+[^c-b7d85745c715fddb61464814ad326b9f]: Textual amendment: Words in [Sch. 1](https://www.legislation.gov.uk/uksi/2026/286/schedule/1) inserted (30.12.2026) by [The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026 (S.I. 2026/1366)](https://www.legislation.gov.uk/uksi/2026/1366), [arts. 1](https://www.legislation.gov.uk/uksi/2026/1366/article/1), [2(b)](https://www.legislation.gov.uk/uksi/2026/1366/article/2/b)
+
+[^c-4131971ba0040ed96472b2c68046cc93]: Commencement: Sch. 2 in force at 30.3.2026, see [art. 1(1)](https://www.legislation.gov.uk/uksi/2026/286/article/1/1)

@@ -3,16 +3,16 @@ title: The Rates (Recreational Hereditaments) Order (Northern Ireland) 2007
 id: nisr/2007/72
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2007-02-12'
-text_date: '2007-02-12'
+text_date: '2016-10-01'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2007/72
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2007/72/pdfs/nisrem_20070072_en.pdf
 - http://www.legislation.gov.uk/nisr/2007/72/pdfs/nisr_20070072_en.pdf
 - http://www.legislation.gov.uk/nisr/2007/72/data.pdf
-pending_changes: 6
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,13 +20,11 @@ summary: ''
 
 # The Rates (Recreational Hereditaments) Order (Northern Ireland) 2007
 
-> **Warning: changes not yet applied to this text (6).** Text as at 2007-02-12. See https://www.legislation.gov.uk/changes/affected/nisr/2007/72
+> Text as at 2016-10-01.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2007 No. 72
 
@@ -112,6 +110,7 @@ Article 2
 | Fives | Parachuting | Weightlifting |
 | Flying, Recreational | Parascending | Wild Fowling |
 | Football, American | Petanque (Boule) | Wrestling |
+|  | Pigeon Racing[^c-12fabc38e387aa908b90bc2723942007] |  |
 | Football, Association | Polo | Wrestling, Arm |
 | Football, Australian Rules | Polo, Bicycle | Wrestling, Sombo |
 | Football, Gaelic | Polo, Water | Yachting, Sand/Land |
@@ -133,14 +132,16 @@ It revokes the Rates (Recreational Hereditaments) Order (Northern Ireland) 1976 
 
 [^f00002]: Footnote: [S.I. 1977/2157 (N.I. 28)](https://www.legislation.gov.uk/nisi/1977/2157) as amended by the Rates (Amendment) (Northern Ireland) Order 2006 ([S.I. 2006/2954 (N.I. 18)](https://www.legislation.gov.uk/nisi/2006/2954))
 
-[^c-16393b54d3a0c48b10db9a658761f3b6]: Commencement: Art. 1 in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
+[^c-16393b54d3a0c48b10db9a658761f3b6]: Commencement: [Art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1) in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
 
-[^c-114a928f1538026a56b0a2565c00f286]: Commencement: Art. 2 in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
+[^c-114a928f1538026a56b0a2565c00f286]: Commencement: [Art. 2](https://www.legislation.gov.uk/nisr/2007/72/article/2) in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
 
-[^c-f1eef70b4eeb56e60ea9f6d93f40f164]: Commencement: Art. 3 in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
+[^c-f1eef70b4eeb56e60ea9f6d93f40f164]: Commencement: [Art. 3](https://www.legislation.gov.uk/nisr/2007/72/article/3) in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
 
 [^f00003]: Footnote: [S.R. 1976 No. 55](https://www.legislation.gov.uk/nisr/1976/55)
 
 [^f00004]: Footnote: [S.R. 1979 No. 428](https://www.legislation.gov.uk/nisr/1979/428)
 
-[^c-c23989e952cb010d6d120f62e16f271a]: Commencement: Sch. in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
+[^c-c23989e952cb010d6d120f62e16f271a]: Commencement: [Sch.](https://www.legislation.gov.uk/nisr/2007/72/schedule) in operation at 1.4.2007, see [art. 1](https://www.legislation.gov.uk/nisr/2007/72/article/1)
+
+[^c-12fabc38e387aa908b90bc2723942007]: Textual amendment: Words in [Sch.](https://www.legislation.gov.uk/nisr/2007/72/schedule) inserted (1.10.2016) by [Rates (Amendment) Act (Northern Ireland) 2016 (c. 6)](https://www.legislation.gov.uk/nia/2016/6), [ss. 2](https://www.legislation.gov.uk/nia/2016/6/section/2), [6(1)](https://www.legislation.gov.uk/nia/2016/6/section/6); [S.R. 2016/331](https://www.legislation.gov.uk/nisr/2016/331), [art. 4](https://www.legislation.gov.uk/nisr/2016/331/article/4)

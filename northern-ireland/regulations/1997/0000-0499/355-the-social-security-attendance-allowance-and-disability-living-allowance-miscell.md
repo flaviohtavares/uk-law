@@ -3,14 +3,14 @@ title: The Social Security (Attendance Allowance and Disability Living Allowance
 id: nisr/1997/355
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1997-07-31'
-text_date: '1997-08-25'
+text_date: '1999-11-29'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1997/355
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1997/355/data.pdf
-pending_changes: 1
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,7 +18,7 @@ summary: ''
 
 # The Social Security (Attendance Allowance and Disability Living Allowance) (Miscellaneous Amendments) Regulations (Northern Ireland) 1997
 
-> **Warning: changes not yet applied to this text (1).** Text as at 1997-08-25. See https://www.legislation.gov.uk/changes/affected/nisr/1997/355
+> Text as at 1999-11-29.
 >
 > Extent: Northern Ireland.
 
@@ -56,109 +56,15 @@ The Department of Health and Social Services for Northern Ireland, in exercise o
 
 .
 
-(3) After regulation 8B (exemption from regulation 8A)[^f00005] there shall be inserted the following regulations—
+(3)[^M_F_55472d7b-47f0-4a97-ea3f-f6ae278eb473] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-> **8C. Medical examination in prescribed circumstances**
->
-> (1) The prescribed circumstances in which a person who is awarded attendance allowance shall be required to attend for, or submit to, a medical examination, are where the Department is undertaking an investigation under section 28(7A) of the Administration Act (reviews of decisions of adjudication officers)[^f00006].
->
-> (2) An examination under paragraph (1) shall be conducted by a medical practitioner who is—
->
-> - (a) approved by the Department; or
-> - (b) engaged by an organisation approved by the Department.
->
-> **8D. Withholding of benefit in prescribed circumstances**
->
-> (1) Subject to paragraph (2), where a person who is receiving attendance allowance is required by the Department to attend for, or submit to, a medical examination under regulation 8C and fails to comply with that requirement on more than one occasion, that allowance may be withheld, in whole or in part, from a date, not earlier than the second such occasion, as the Department shall determine.
->
-> (2) Paragraph (1) shall not apply where—
->
-> - (a) a person who is required to attend for, or submit to, a medical examination proves to the satisfaction of the Department that he has good cause for failing to comply with that requirement;
-> - (b) a person who is required to attend for, or submit to, a medical examination produces such evidence as is acceptable to the Department in place of a medical examination; or
-> - (c) the Department otherwise has available to it such evidence as is acceptable to it.
->
-> (3) For the purposes of paragraph (2)(*a*), the matters which are to be taken into account in determining whether a person has good cause shall include—
->
-> - (a) whether he was outside Northern Ireland at the relevant time;
-> - (b) his state of health at the relevant time; and
-> - (c) the nature of any disability from which he suffers.
->
-> **8E. Payment of withheld benefit**
->
-> (1) Where the Department is satisfied that no question arises in connection with its investigation referred to in regulation 8C(1), payment of the amount withheld and the attendance allowance shall be made forthwith.
->
-> (2) Where a question arose in connection with an investigation referred to in regulation 8C(1) in respect of which—
->
-> - (a) the Department made an application for the review of a person’s entitlement to attendance allowance under section 28 of the Administration Act; and
-> - (b) an adjudication officer has made a determination,
->
-> payment of the attendance allowance shall be made in accordance with the adjudication officer’s determination, on review, of the person’s entitlement.
->
-> (3) Where paragraph (1) or (2) does not apply and attendance allowance is withheld under regulation 8D for a period of more than 3 months, the Department shall—
->
-> - (a) make, with a view to review, an application to the adjudication officer on the ground that the person failed to attend for, or submit to, medical examination; and
-> - (b) make such payments as are determined, on review, by the adjudication officer.
+## 3. Amendment of the Social Security (Disability Living Allowance) Regulations[^M_F_9c621f67-ca43-4c2c-b12f-1a06c8a0e21a]
 
-.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-## 3. Amendment of the Social Security (Disability Living Allowance) Regulations[^c-0c5ee7bbc89f01a8b4c8f34e18ecf22b]
+## 4. Amendment of the Social Security (Adjudication) Regulations[^c-3a18d1f74cccbf621bffc2b0ca2b07bc]
 
-After regulation 5 of the Social Security (Disability Living Allowance) Regulations (Northern Ireland) 1992 (late claim by a person previously entitled to benefit)[^f00007] there shall be inserted the following regulations—
-
-> **5A. Medical examination in prescribed circumstances**
->
-> (1) The prescribed circumstances in which a person who is awarded disability living allowance shall be required to attend for, or submit to, a medical examination, are where the Department is undertaking an investigation under section 28(7A) of the Administration Act (reviews of decisions of adjudication officers).
->
-> (2) An examination under paragraph (1) shall be conducted by a medical practitioner who is—
->
-> - (a) approved by the Department; or
-> - (b) engaged by an organisation approved by the Department.
->
-> **5B. Withholding of benefit in prescribed circumstances**
->
-> (1) Subject to paragraph (2), where a person who is receiving disability living allowance is required by the Department to attend for, or submit to, a medical examination under regulation 5A and fails to comply with that requirement on more than one occasion, that allowance may be withheld, in whole or in part, from a date, not earlier than the second such occasion, as the Department shall determine.
->
-> (2) Paragraph (1) shall not apply where—
->
-> - (a) a person who is required to attend for, or submit to, a medical examination proves to the satisfaction of the Department that he has good cause for failing to comply with that requirement;
-> - (b) a person who is required to attend for, or submit to, a medical examination produces such evidence as is acceptable to the Department in place of a medical examination; or
-> - (c) the Department otherwise has available to it such evidence as is acceptable to it.
->
-> (3) For the purposes of paragraph (2)(*a*), the matters which are to be taken into account in determining whether a person has good cause shall include—
->
-> - (a) whether he was outside Northern Ireland at the relevant time;
-> - (b) his state of health at the relevant time; and
-> - (c) the nature of any disability from which he suffers.
->
-> **5C. Payment of withheld benefit**
->
-> (1) Where the Department is satisfied that no question arises in connection with its investigation referred to in regulation 5A(1), payment of the amount withheld and the disability living allowance shall be made forthwith.
->
-> (2) Where a question arose in connection with an investigation referred to in regulation 5A(1) in respect of which—
->
-> - (a) the Department made an application for the review of a person’s entitlement to disability living allowance under section 28 of the Administration Act; and
-> - (b) an adjudication officer has made a determination,
->
-> payment of the disability living allowance shall be made in accordance with the adjudication officer’s determination, on review, of the person’s entitlement.
->
-> (3) Where paragraph (1) or (2) does not apply and disability living allowance is withheld under regulation 5B for a period of more than 3 months, the Department shall—
->
-> - (a) make, with a view to review, an application to the adjudication officer on the ground that the person failed to attend for, or submit to, medical examination; and
-> - (b) make such payments as are determined, on review, by the adjudication officer.
-
-.
-
-## 4. Amendment of the Social Security (Adjudication) Regulations[^c-7cd7ea899eddadfef81abd6b1929745d]
-
-After regulation 67 of the Social Security (Adjudication) Regulations (Northern Ireland) 1995 (review in social fund maternity or funeral expenses cases)[^f00008] there shall be inserted the following regulation—
-
-> **67A. Review in attendance allowance and disability living allowance cases**
->
-> (1) Failure by a person to attend for, or submit to, a medical examination under the provisions made under section 55A of the Administration Act[^f00009] is prescribed as a relevant change of circumstances for the purposes of section 28(2)(b) or 33(1)(b) of that Act.
->
-> (2) In the case where an award of attendance allowance or disability living allowance falls to be reviewed under section 28(2)(b) or 33(1)(b) of the Administration Act in the circumstances prescribed under paragraph (1), the decision given on review shall have effect from the date determined by the Department under regulation 8D(1) of the Social Security (Attendance Allowance) Regulations (Northern Ireland) 1992 or regulation 5B(1) of the Social Security (Disability Living Allowance) Regulations (Northern Ireland) 1992 (withholding of benefit in prescribed circumstances), as the case may be.
-
-.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Sealed with the Official Seal of the Department of Health and Social Services for Northern Ireland on
 
@@ -192,16 +98,8 @@ Section 55A of the Social Security Administration (Northern Ireland) Act [1992 (
 
 [^f00004]: Footnote: [S.R. 1992 No. 20](https://www.legislation.gov.uk/nisr/1992/20); relevant amending regulations are [S.R. 1994 No. 263](https://www.legislation.gov.uk/nisr/1994/263)
 
-[^f00005]: Footnote: Regulations 8A and 8B were inserted by regulation 2(4) of [S.R. 1994 No. 263](https://www.legislation.gov.uk/nisr/1994/263)
+[^M_F_55472d7b-47f0-4a97-ea3f-f6ae278eb473]: Textual amendment: Reg. 2(3) revoked (18.10.1999) by [The Social Security (1998 Order) (Commencement No. 10 and Savings, Consequential and Transitional Provisions) Order (Northern Ireland) 1999 (S.R. 1999/428)](https://www.legislation.gov.uk/nisr/1999/428), [art. 3](https://www.legislation.gov.uk/nisr/1999/428/article/3), [Sch. 2](https://www.legislation.gov.uk/nisr/1999/428/schedule/2)
 
-[^f00006]: Footnote: Subsection (7A) was inserted by Article 16(1) of the Social Security Administration (Fraud) (Northern Ireland) Order 1997
+[^M_F_9c621f67-ca43-4c2c-b12f-1a06c8a0e21a]: Textual amendment: Reg. 3 revoked (18.10.1999) by [The Social Security (1998 Order) (Commencement No. 10 and Savings, Consequential and Transitional Provisions) Order (Northern Ireland) 1999 (S.R. 1999/428)](https://www.legislation.gov.uk/nisr/1999/428), [art. 3](https://www.legislation.gov.uk/nisr/1999/428/article/3), [Sch. 2](https://www.legislation.gov.uk/nisr/1999/428/schedule/2)
 
-[^c-0c5ee7bbc89f01a8b4c8f34e18ecf22b]: Commencement: Reg. 3 in operation at 25.8.1997, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1997/355/regulation/1/1)
-
-[^f00007]: Footnote: [S.R. 1992 No. 32](https://www.legislation.gov.uk/nisr/1992/32), to which there are amendments not relevant to these regulations
-
-[^c-7cd7ea899eddadfef81abd6b1929745d]: Commencement: Reg. 4 in operation at 25.8.1997, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/1997/355/regulation/1/1)
-
-[^f00008]: Footnote: [S.R. 1995 No. 293](https://www.legislation.gov.uk/nisr/1995/293); regulation 67 was substituted by regulation 4(11) of [S.R. 1997 No. 156](https://www.legislation.gov.uk/nisr/1997/156)
-
-[^f00009]: Footnote: Section 55A was inserted by Article 17 of the Social Security Administration (Fraud) (Northern Ireland) Order 1997
+[^c-3a18d1f74cccbf621bffc2b0ca2b07bc]: Textual amendment: [Reg. 4](https://www.legislation.gov.uk/nisr/1997/355/regulation/4) revoked (1.6.1999 for specified purposes, 5.7.1999 for specified purposes, 6.9.1999 for specified purposes, 5.10.1999 for specified purposes, 18.10.1999 for specified purposes, 29.11.1999 in so far as not already in operation) by [The Social Security and Child Support (Decisions and Appeals) Regulations (Northern Ireland) 1999 (S.R. 1999/162)](https://www.legislation.gov.uk/nisr/1999/162), [regs. 1(1)](https://www.legislation.gov.uk/nisr/1999/162/regulation/1/1), [59(1)](https://www.legislation.gov.uk/nisr/1999/162/regulation/59/1), [Sch. 3](https://www.legislation.gov.uk/nisr/1999/162/schedule/3) (with [reg. 59(2)](https://www.legislation.gov.uk/nisr/1999/162/regulation/59/2)[(3)](https://www.legislation.gov.uk/nisr/1999/162/regulation/59/3))

@@ -26,7 +26,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [Higher Education Act 2004](../../uk-parliament/acts/public/2004/8-higher-education-act-2004/README.md) *(changes pending)* — 44 regulations on this topic made under it
 - [Education Act 1997](../../uk-parliament/acts/public/1997/44-education-act-1997/README.md) *(changes pending)* — 39 regulations on this topic made under it
 - [Learning and Skills Act 2000](../../uk-parliament/acts/public/2000/21-learning-and-skills-act-2000/README.md) *(changes pending)* — 37 regulations on this topic made under it
-- [The Education Reform (Northern Ireland) Order 1989](../../northern-ireland/orders-in-council/1989/2406-the-education-reform-northern-ireland-order-1989/README.md) *(changes pending)* — 36 regulations on this topic made under it
+- [The Education Reform (Northern Ireland) Order 1989](../../northern-ireland/orders-in-council/1989/2406-the-education-reform-northern-ireland-order-1989/README.md) *(changes pending)* — 35 regulations on this topic made under it
 - [Education (Additional Support for Learning) (Scotland) Act 2004](../../scotland/acts/2004/4-education-additional-support-for-learning-scotland-act-2004.md) — 33 regulations on this topic made under it
 - [Education Act 1994](../../uk-parliament/acts/public/1994/30-education-act-1994.md) *(changes pending)* — 32 regulations on this topic made under it
 - [Higher Education (Wales) Act 2015](../../wales/acts/2015/1-higher-education-wales-act-2015.md) — 32 regulations on this topic made under it
@@ -85,7 +85,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-4608 in force, by year:
+4607 in force, by year:
 
 | year | in force |
 |---|---|
@@ -118,7 +118,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 | [2000](2000.md) | 183 |
 | [1999](1999.md) | 250 |
 | [1998](1998.md) | 193 |
-| [1997](1997.md) | 104 |
+| [1997](1997.md) | 103 |
 | [1996](1996.md) | 129 |
 | [1995](1995.md) | 95 |
 | [1994](1994.md) | 138 |

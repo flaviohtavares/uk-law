@@ -11,7 +11,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-31 in force.
+29 in force.
 
 **2018**
 
@@ -78,11 +78,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 **1998**
 
 - [Surface Waters (Dangerous Substances) (Classification) Regulations (Northern Ireland) 1998](../northern-ireland/regulations/1998/0000-0499/397-surface-waters-dangerous-substances-classification-regulations-northern-ireland.md) *(as originally made)*
-
-**1997**
-
-- [The Surface Waters (Fishlife) (Classification) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/488-the-surface-waters-fishlife-classification-regulations-northern-ireland-1997.md) *(changes pending)*
-- [The Surface Waters (Shellfish) (Classification) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/489-the-surface-waters-shellfish-classification-regulations-northern-ireland-1997.md) *(changes pending)*
 
 **1996**
 

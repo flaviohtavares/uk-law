@@ -3,15 +3,15 @@ title: The Social Security (Bereavement Benefits Amendment) Regulations (Norther
 id: nisr/2000/260
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '2000-08-18'
-text_date: '2000-08-18'
+text_date: '2009-01-05'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/2000/260
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/2000/260/pdfs/nisr_20000260_en.pdf
 - http://www.legislation.gov.uk/nisr/2000/260/data.pdf
-pending_changes: 14
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -19,13 +19,11 @@ summary: ''
 
 # The Social Security (Bereavement Benefits Amendment) Regulations (Northern Ireland) 2000
 
-> **Warning: changes not yet applied to this text (14).** Text as at 2000-08-18. See https://www.legislation.gov.uk/changes/affected/nisr/2000/260
+> Text as at 2009-01-05.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 2000 No. 260
 
@@ -53,7 +51,7 @@ The Department for Social Development, in exercise of the powers conferred on it
 
 (4) In these Regulations—
 
-- “the Housing Benefit Regulations” means the Housing Benefit (General) Regulations (Northern Ireland) 1987[^f00008];
+- [^c-bfaf236e0e3b75f52e6a3139a891d823]...
 - “the Income Support Regulations” means the Income Support (General) Regulations (Northern Ireland) 1987[^f00009];
 - “the Jobseeker’s Allowance Regulations” means the Jobseeker’s Allowance Regulations (Northern Ireland) 1996[^f00010].
 
@@ -61,9 +59,9 @@ The Department for Social Development, in exercise of the powers conferred on it
 
 ## 2. Amendment of the Income Support Regulations[^c-9b84d0b3fbc51e8f13f7db71d1b0710e][^c-ee8eead0d32fa3a4639d38a8ede56286]
 
-(1) The Income Support Regulations shall be amended in accordance with paragraphs (2) to (4).
+(1)[^c-9b84d0b3fbc51e8f13f7db71d1b0710e] The Income Support Regulations shall be amended in accordance with paragraphs (2) to (4).
 
-(2) In Schedule 1B[^f00012] (prescribed categories of person) after paragraph 16 there shall be inserted the following paragraph—
+(2)[^c-9b84d0b3fbc51e8f13f7db71d1b0710e] In Schedule 1B[^f00012] (prescribed categories of person) after paragraph 16 there shall be inserted the following paragraph—
 
 > **16A. Certain persons aged between 55 and 60 whose spouse has died**
 >
@@ -75,31 +73,7 @@ The Department for Social Development, in exercise of the powers conferred on it
 
 .
 
-(3) In Schedule 2 (applicable amounts)—
-
-- (a) in paragraph 4[^f00013] (premiums) for “paragraphs 9 to 14ZA” there shall be substituted “paragraphs 8A to 14ZA”;
-- (b) immediately before paragraph 9 there shall be inserted the following paragraph—
-
-  > **8A. Bereavement Premium**
-  >
-  > (1) Subject to sub-paragraphs (2) and (3), the condition is that the claimant—
-  >
-  > - (a) had, as at 9th April 2001, attained the age of 55 but not the age of 60;
-  > - (b) was in receipt of, but is no longer entitled to, a bereavement allowance under section 39B of the Contributions and Benefits Act[^f00014] in respect of the death of a spouse who died on or after 9th April 2001, and
-  > - (c) is claiming income support as a single claimant.
-  >
-  > (2) A premium under sub-paragraph (1) shall not be applicable in respect of a claimant who claims income support more than 8 weeks after the last day on which he was entitled to a bereavement allowance.
-  >
-  > (3) Where a claimant to whom a premium under sub-paragraph (1) is applicable, ceases to be entitled to income support or to be a single claimant, a premium under sub-paragraph (1) shall only again be applicable to that claimant where he claims income support as a single claimant no more than 8 weeks after the date on which he ceased to be entitled to income support or to an income-based jobseeker’s allowance or, as the case may be, to be a single claimant.
-
-  ;
-- (c) immediately before sub-paragraph (2) in the table in paragraph 15 (weekly amounts of premiums specified in Part III) there shall be inserted the following sub-paragraph respectively in each column—
-
-  > |  |  |
-  > | --- | --- |
-  > | (1A) Bereavement Premium. | (1A) £15·30. |
-
-  .
+(3)[^c-258f856039d08593e473c7e64915146c] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 (4) In Schedule 9 (sums to be disregarded in the calculation of income other than earnings) after paragraph 16(*f*)[^f00015] there shall be added the following sub-paragraphs—
 
@@ -108,90 +82,21 @@ The Department for Social Development, in exercise of the powers conferred on it
 
 .
 
-## 3. Amendment of the Jobseeker’s Allowance Regulations[^c-7a4b62851dea1c4b1908aea6f9c73bb0][^c-9d1ee68b2e6b6f44086559f8c82b2401]
+## 3. Amendment of the Jobseeker’s Allowance Regulations[^c-7a4b62851dea1c4b1908aea6f9c73bb0]
 
-(1) The Jobseeker’s Allowance Regulations shall be amended in accordance with paragraphs (2) and (3).
+(1)[^c-7a4b62851dea1c4b1908aea6f9c73bb0] The Jobseeker’s Allowance Regulations shall be amended in accordance with paragraphs (2) and (3).
 
-(2) In Schedule 1 (applicable amounts)—
+(2)[^c-5db0ab610364aec800c0d2e5b9478b0e] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) in paragraph 5[^f00017] (premiums) for “paragraphs 10 to 17” there shall be substituted “paragraphs 9A to 17”;
-- (b) immediately before paragraph 10 there shall be inserted the following paragraph—
+(3)[^c-d4489ef2be0597fe03568c05c5ca0dc5] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > **9A. Bereavement Premium**
-  >
-  > (1) Subject to sub-paragraphs (2) and (3), the condition is that the claimant—
-  >
-  > - (a) had, as at 9th April 2001, attained the age of 55 but not the age of 60;
-  > - (b) was in receipt of, but is no longer entitled to, a bereavement allowance under section 39B of the Benefits Act in respect of the death of a spouse who died on or after 9th April 2001, and
-  > - (c) is claiming a jobseeker’s allowance as a single claimant.
-  >
-  > (2) A premium under sub-paragraph (1) shall not be applicable in respect of a claimant who claims a jobseeker’s allowance more than 8 weeks after the last day on which he was entitled to a bereavement allowance.
-  >
-  > (3) Where a claimant to whom a premium under sub-paragraph (1) is applicable, ceases to be entitled to an income-based jobseeker’s allowance or to be a single claimant, a premium under sub-paragraph (1) shall only again be applicable to that claimant where he claims a jobseeker’s allowance as a single claimant no more than 8 weeks after the date on which he ceased to be entitled to an income-based jobseeker’s allowance or to income support or, as the case may be, to be a single claimant.
+## 4. Amendment of the Housing Benefit Regulations[^c-9fb412353dc8ba703ddb578ef5f13838]
 
-  ;
-- (c) immediately before sub-paragraph (2) in the table in paragraph 20 (weekly amounts of premiums specified in Part III) there shall be inserted the following sub-paragraph respectively in each column—
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > |  |  |
-  > | --- | --- |
-  > | (1A) Bereavement Premium. | (1A) £15·30. |
+## 5. Cessation in operation of certain provisions of these Regulations[^c-76a266b692fa16454e3d1b5672fa4ca9]
 
-  .
-
-(3) In Schedule 6 (sums to be disregarded in the calculation of income other than earnings) after paragraph 17(*f*) there shall be added the following sub-paragraphs—
-
-> - (g) any widowed mother’s allowance paid pursuant to section 37 of the Benefits Act;
-> - (h) any widowed parent’s allowance paid pursuant to section 39A of the Benefits Act.
-
-.
-
-## 4. Amendment of the Housing Benefit Regulations[^c-f6ba8088c42d67868353a0d9d989a429]
-
-(1) The Housing Benefit Regulations shall be amended in accordance with paragraphs (2) and (3).
-
-(2) In Schedule 2 (applicable amounts)—
-
-- (a) in paragraph 4[^f00018] (premiums) for “paragraphs 9 to 14ZA” there shall be substituted “paragraphs 8A to 14ZA”;
-- (b) immediately before paragraph 9 there shall be inserted the following paragraph—
-
-  > **8A. Bereavement Premium**
-  >
-  > (1) Subject to sub-paragraphs (2) and (3), the condition is that the claimant—
-  >
-  > - (a) had, as at 9th April 2001, attained the age of 55 but not the age of 60;
-  > - (b) was in receipt of, but is no longer entitled to, a bereavement allowance under section 39B of the Contributions and Benefits Act in respect of the death of a spouse who died on or after 9th April 2001, and
-  > - (c) is claiming housing benefit as a single claimant.
-  >
-  > (2) A premium under sub-paragraph (1) shall, except in a case to which sub-paragraph (4) applies, not be applicable in respect of a claimant who claims housing benefit more than 8 weeks after the last day on which he was entitled to a bereavement allowance.
-  >
-  > (3) Where a claimant to whom a premium under sub-paragraph (1) is applicable, ceases to be entitled to housing benefit or to be a single claimant, a premium under sub-paragraph (1) shall only again be applicable to that claimant where he claims housing benefit as a single claimant no more than 8 weeks after the date on which he ceased to be entitled to housing benefit or, as the case may be, to be a single claimant.
-  >
-  > (4) Where a premium under sub-paragraph (1) becomes applicable to a claimant, it shall again be applicable to that claimant where he claims housing benefit as a single claimant at the end of the benefit period in which it first became applicable and at the end of each subsequent benefit period provided, where he ceases to be a single claimant during the course of any benefit period, he does not cease to be a single claimant for more than 8 weeks.
-
-  ;
-- (c) immediately before sub-paragraph (2) in the table in paragraph 15 (amounts of premiums specified in Part III) there shall be inserted the following sub-paragraph respectively in each column—
-
-  > |  |  |
-  > | --- | --- |
-  > | (1A) Bereavement Premium. | (1A) £15·30. |
-
-  .
-
-(3) In Schedule 4 (sums to be disregarded in the calculation of income other than earnings)—
-
-- (a) after paragraph 14 there shall be inserted the following paragraph—
-
-  > **14A.** Subject to paragraph 35, £15 of any—
-  >
-  > - (a) widowed mother’s allowance paid pursuant to section 37 of the Contributions and Benefits Act;
-  > - (b) widowed parent’s allowance paid pursuant to section 39A of the Contributions and Benefits Act.
-
-  ;
-- (b) in paragraph 35[^f00019] for “paragraphs 15” there shall be substituted “paragraphs 14A, 15”.
-
-## 5. Cessation in operation of certain provisions of these Regulations[^c-02bf0c3da1a04f6f1f102e13cef3bc4c]
-
-Regulations 2(2) and (3), 3(2) and 4(2) shall cease to have effect on 10th April 2006 and the Income Support Regulations, the Jobseeker’s Allowance Regulations and the Housing Benefit Regulations shall apply thereafter as if the amendments made to them by those regulations had not been made.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Sealed with the Official Seal of the Department for Social Development on 18th August 2000.
 
@@ -241,13 +146,13 @@ These Regulations do not impose any charge on business.
 
 [^f00005]: Footnote: *See* section 150(1)(b) of the Social Security Administration (Northern Ireland) Act 1992
 
-[^c-c1c9eb0951d999f97cb944d08a81c141]: Commencement: Reg. 1 in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
+[^c-c1c9eb0951d999f97cb944d08a81c141]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/2000/260/regulation/1) in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
 
 [^f00006]: Footnote: The definition of “benefit week” was amended by regulation 2(*a*) of [S.R. 1988 No. 318](https://www.legislation.gov.uk/nisr/1988/318)
 
 [^f00007]: Footnote: The definition of “benefit week” was amended by regulation 2(2) of [S.R. 1996 No. 358](https://www.legislation.gov.uk/nisr/1996/358) and regulation 2(2)(*a*) of [S.R. 1996 No. 503](https://www.legislation.gov.uk/nisr/1996/503)
 
-[^f00008]: Footnote: [S.R. 1987 No. 461](https://www.legislation.gov.uk/nisr/1987/461); relevant amending Regulations are [S.R. 1990 Nos. 305](https://www.legislation.gov.uk/nisr/1990/305) and [345](https://www.legislation.gov.uk/nisr/1990/345), [S.R. 1996 No. 93](https://www.legislation.gov.uk/nisr/1996/93), [S.R. 1997 No. 4](https://www.legislation.gov.uk/nisr/1997/4) and [S.R. 1998 No. 81](https://www.legislation.gov.uk/nisr/1998/81)
+[^c-bfaf236e0e3b75f52e6a3139a891d823]: Textual amendment: Words in [reg. 1(4)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/4) revoked (20.11.2006) by [The Housing Benefit (Consequential Provisions) Regulations (Northern Ireland) 2006 (S.R. 2006/407)](https://www.legislation.gov.uk/nisr/2006/407), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2006/407/regulation/1/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2006/407/schedule/1) (with [regs. 2](https://www.legislation.gov.uk/nisr/2006/407/regulation/2), [6(2)](https://www.legislation.gov.uk/nisr/2006/407/regulation/6/2), [Sch. 3](https://www.legislation.gov.uk/nisr/2006/407/schedule/3), [Sch. 4](https://www.legislation.gov.uk/nisr/2006/407/schedule/4))
 
 [^f00009]: Footnote: [S.R. 1987 No. 459](https://www.legislation.gov.uk/nisr/1987/459); relevant amending Regulations are [S.R. 1988 No. 318](https://www.legislation.gov.uk/nisr/1988/318), [S.R. 1995 No. 410](https://www.legislation.gov.uk/nisr/1995/410) and [S.R. 1996 Nos. 199](https://www.legislation.gov.uk/nisr/1996/199) and [288](https://www.legislation.gov.uk/nisr/1996/288)
 
@@ -255,30 +160,24 @@ These Regulations do not impose any charge on business.
 
 [^f00011]: Footnote: [1954 c. 33 (N.I.)](https://www.legislation.gov.uk/apni/1954/33)
 
-[^c-9b84d0b3fbc51e8f13f7db71d1b0710e]: Commencement: Reg. 2(1)(2)(3) in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
+[^c-9b84d0b3fbc51e8f13f7db71d1b0710e]: Commencement: [Reg. 2(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/2/1)[(2)](https://www.legislation.gov.uk/nisr/2000/260/regulation/2/2)[(3)](https://www.legislation.gov.uk/nisr/2000/260/regulation/2/3) in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
 
 [^c-ee8eead0d32fa3a4639d38a8ede56286]: Commencement: Reg. 2(4) in operation at 9.4.2001 with effect in accordance with reg. 1(2)
 
 [^f00012]: Footnote: Schedule 1B was inserted by regulation 22 of, and Schedule 1 to, [S.R. 1996 No. 199](https://www.legislation.gov.uk/nisr/1996/199)
 
-[^f00013]: Footnote: Paragraph 4 was amended by regulation 18 of [S.R. 1988 No. 318](https://www.legislation.gov.uk/nisr/1988/318) and regulation 5(4)(*b*)(i) of [S.R. 1996 No. 288](https://www.legislation.gov.uk/nisr/1996/288)
-
-[^f00014]: Footnote: Section 39B is inserted by Article 52(2) of [S.I. 1999/3147 (N.I. 11)](https://www.legislation.gov.uk/nisi/1999/3147) which is commenced from 9th April 2001 by Article 2(3)(*a*) of the Welfare Reform and Pensions (1999 Order) (Commencement No. 3) Order (Northern Ireland) 2000 ([S.R. 2000 No. 133 (C. 5)](https://www.legislation.gov.uk/nisr/2000/133))
+[^c-258f856039d08593e473c7e64915146c]: Textual amendment: [Reg. 2(3)](https://www.legislation.gov.uk/nisr/2000/260/regulation/2/3) revoked (1.10.2007) by [The Social Security (Miscellaneous Amendments No. 5) Regulations (Northern Ireland) 2007 (S.R. 2007/396)](https://www.legislation.gov.uk/nisr/2007/396), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2007/396/regulation/1/1), [11](https://www.legislation.gov.uk/nisr/2007/396/regulation/11), [Sch.](https://www.legislation.gov.uk/nisr/2007/396/schedule)
 
 [^f00015]: Footnote: Paragraph 16 was substituted by regulation 5(3) of [S.R. 1995 No. 410](https://www.legislation.gov.uk/nisr/1995/410)
 
 [^f00016]: Footnote: Section 39A is inserted by Article 52(2) of [S.I. 1999/3147 (N.I. 11)](https://www.legislation.gov.uk/nisi/1999/3147)
 
-[^c-7a4b62851dea1c4b1908aea6f9c73bb0]: Commencement: Reg. 3(1)(2) in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
+[^c-7a4b62851dea1c4b1908aea6f9c73bb0]: Commencement: [Reg. 3(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/3/1)[(2)](https://www.legislation.gov.uk/nisr/2000/260/regulation/3/2) in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
 
-[^c-9d1ee68b2e6b6f44086559f8c82b2401]: Commencement: Reg. 3(3) in operation at 9.4.2001 with effect in accordance with reg. 1(3)
+[^c-5db0ab610364aec800c0d2e5b9478b0e]: Textual amendment: [Reg. 3(2)](https://www.legislation.gov.uk/nisr/2000/260/regulation/3/2) revoked (1.10.2007) by [The Social Security (Miscellaneous Amendments No. 5) Regulations (Northern Ireland) 2007 (S.R. 2007/396)](https://www.legislation.gov.uk/nisr/2007/396), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2007/396/regulation/1/1), [11](https://www.legislation.gov.uk/nisr/2007/396/regulation/11), [Sch.](https://www.legislation.gov.uk/nisr/2007/396/schedule)
 
-[^f00017]: Footnote: Paragraph 5 was amended by regulation 9(4)(*b*)(i) of [S.R. 1996 No. 288](https://www.legislation.gov.uk/nisr/1996/288)
+[^c-d4489ef2be0597fe03568c05c5ca0dc5]: Textual amendment: [Reg. 3(3)](https://www.legislation.gov.uk/nisr/2000/260/regulation/3/3) revoked (5.1.2009) by [The Social Security (Miscellaneous Amendments No. 7) Regulations (Northern Ireland) 2008 (S.R. 2008/498)](https://www.legislation.gov.uk/nisr/2008/498), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2008/498/regulation/1/1), [Sch.](https://www.legislation.gov.uk/nisr/2008/498/schedule)
 
-[^c-f6ba8088c42d67868353a0d9d989a429]: Commencement: Reg. 4 in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
+[^c-9fb412353dc8ba703ddb578ef5f13838]: Textual amendment: [Reg. 4](https://www.legislation.gov.uk/nisr/2000/260/regulation/4) revoked (20.11.2006) by [The Housing Benefit (Consequential Provisions) Regulations (Northern Ireland) 2006 (S.R. 2006/407)](https://www.legislation.gov.uk/nisr/2006/407), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2006/407/regulation/1/1), [Sch. 1](https://www.legislation.gov.uk/nisr/2006/407/schedule/1) (with [regs. 2](https://www.legislation.gov.uk/nisr/2006/407/regulation/2), [6(2)](https://www.legislation.gov.uk/nisr/2006/407/regulation/6/2), [Sch. 3](https://www.legislation.gov.uk/nisr/2006/407/schedule/3), [Sch. 4](https://www.legislation.gov.uk/nisr/2006/407/schedule/4))
 
-[^f00018]: Footnote: Paragraph 4 was amended by regulation 9(*a*) of [S.R. 1990 No. 345](https://www.legislation.gov.uk/nisr/1990/345) and regulation 6(*b*)(i) of [S.R. 1997 No. 4](https://www.legislation.gov.uk/nisr/1997/4)
-
-[^f00019]: Footnote: Paragraph 35 was amended by regulation 3(3) of [S.R. 1990 No. 305](https://www.legislation.gov.uk/nisr/1990/305), regulation 7(*b*) of [S.R. 1996 No. 93](https://www.legislation.gov.uk/nisr/1996/93) and regulation 4(3) of [S.R. 1998 No. 81](https://www.legislation.gov.uk/nisr/1998/81)
-
-[^c-02bf0c3da1a04f6f1f102e13cef3bc4c]: Commencement: Reg. 5 in operation at 9.4.2001, see [reg. 1(1)](https://www.legislation.gov.uk/nisr/2000/260/regulation/1/1)
+[^c-76a266b692fa16454e3d1b5672fa4ca9]: Textual amendment: [Reg. 5](https://www.legislation.gov.uk/nisr/2000/260/regulation/5) revoked (1.10.2007) by [The Social Security (Miscellaneous Amendments No. 5) Regulations (Northern Ireland) 2007 (S.R. 2007/396)](https://www.legislation.gov.uk/nisr/2007/396), [regs. 1(1)](https://www.legislation.gov.uk/nisr/2007/396/regulation/1/1), [11](https://www.legislation.gov.uk/nisr/2007/396/regulation/11), [Sch.](https://www.legislation.gov.uk/nisr/2007/396/schedule)

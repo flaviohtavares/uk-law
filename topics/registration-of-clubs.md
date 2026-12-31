@@ -6,11 +6,11 @@ Laws in force under the legislation.gov.uk subject heading **REGISTRATION OF CLU
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [The Registration of Clubs (Northern Ireland) Order 1996](../northern-ireland/orders-in-council/1996/3159-the-registration-of-clubs-northern-ireland-order-1996/README.md) *(changes pending)* — 10 regulations on this topic made under it
+- [The Registration of Clubs (Northern Ireland) Order 1996](../northern-ireland/orders-in-council/1996/3159-the-registration-of-clubs-northern-ireland-order-1996/README.md) *(changes pending)* — 9 regulations on this topic made under it
 
 ## Regulations
 
-10 in force.
+9 in force.
 
 **2022**
 
@@ -28,7 +28,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 **1997**
 
-- [Registration of Clubs (Accounts) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/333-registration-of-clubs-accounts-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Registration of Clubs (Certificate of Registration) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/78-registration-of-clubs-certificate-of-registration-regulations-northern-ireland-1.md) *(changes pending)*
 - [Registration of Clubs (Display of Notice) Regulation (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/77-registration-of-clubs-display-of-notice-regulation-northern-ireland-1997.md) *(as originally made)*
 - [Registration of Clubs (Form of Children's Certificate) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/18-registration-of-clubs-form-of-childrens-certificate-regulations-northern-ireland.md) *(changes pending)*

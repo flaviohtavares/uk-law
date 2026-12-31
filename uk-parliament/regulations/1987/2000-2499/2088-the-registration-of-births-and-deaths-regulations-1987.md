@@ -1405,7 +1405,11 @@ FORM 11[^M_F_18788841-757f-4036-84d8-db2e0470d413]
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_038.gif)
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_044.png)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_018.gif)
+FORM 12
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_044.png)
+
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_018.gif)
 
 FORM 13[^M_F_12982a5d-4089-45eb-c6fa-b954ca4acba6]
 
@@ -1429,7 +1433,7 @@ FORM 22[^M_F_450d4eb8-3db9-4aaf-c754-a562d95c2edf]
 
 [image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_042.gif)
 
-[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_024.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_025.gif)
+[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_024.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_025.gif)[image: see source](https://www.legislation.gov.uk/uksi/1987/2088/images/uksi_19872088_en_epp_044.png)
 
 ## SCHEDULE 3 — REVOCATIONS[^c-acf13cb2040c5defcf5bb11c262a9a78]
 

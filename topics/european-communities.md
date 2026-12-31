@@ -4,7 +4,7 @@ Laws in force under the legislation.gov.uk subject heading **EUROPEAN COMMUNITIE
 
 ## Regulations
 
-146 in force.
+144 in force.
 
 **2019**
 
@@ -185,8 +185,6 @@ Laws in force under the legislation.gov.uk subject heading **EUROPEAN COMMUNITIE
 - [The Driving Licences (Community Driving Licence) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/241-the-driving-licences-community-driving-licence-regulations-northern-ireland-1997.md) *(as originally made)*
 - [The Genetically Modified Organisms (Deliberate Release and Risk Assessment) (Amendment) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0500-0999/534-the-genetically-modified-organisms-deliberate-release-and-risk-assessment-amendm.md)
 - [The Rural Diversification Programme (Scotland) Amendment Regulations 1997](../uk-parliament/regulations/1997/0500-0999/722-the-rural-diversification-programme-scotland-amendment-regulations-1997.md) *(as originally made)*
-- [The Surface Waters (Fishlife) (Classification) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/488-the-surface-waters-fishlife-classification-regulations-northern-ireland-1997.md) *(changes pending)*
-- [The Surface Waters (Shellfish) (Classification) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/489-the-surface-waters-shellfish-classification-regulations-northern-ireland-1997.md) *(changes pending)*
 - [Welfare of Animals (Transport) (Remedial Action and Cost Recovery) Regulations (Northern Ireland) 1997](../northern-ireland/regulations/1997/0000-0499/345-welfare-of-animals-transport-remedial-action-and-cost-recovery-regulations-north.md) *(as originally made)*
 
 **1996**

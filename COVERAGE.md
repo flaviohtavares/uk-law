@@ -1,6 +1,6 @@
 # Coverage
 
-What this repository holds, built on 2026-12-29 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
+What this repository holds, built on 2026-12-30 from the legislation.gov.uk bulk data (Best Collection XML, Legislative Amendments, "Legislation on Website" list) plus the site itself for the few laws the bulk data lacks.
 
 ## Laws with text
 
@@ -24,7 +24,7 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `ukppa` | uk-parliament/acts/private | 0 | 0 | 0 | 0 | 869 |
 | `ukcm` | uk-parliament/church-measures | 101 | 28 | 0 | 28 | 87 |
 | `ukci` | uk-parliament/church-instruments | 0 | 0 | 60 | 0 | 0 |
-| `uksi` | uk-parliament/regulations | 5405 | 911 | 50165 | 4342 | 48826 |
+| `uksi` | uk-parliament/regulations | 5406 | 913 | 50162 | 4342 | 48826 |
 | `uksro` | uk-parliament/regulations | 0 | 0 | 0 | 0 | 307 |
 | `ukmo` | uk-parliament/regulations | 0 | 0 | 1 | 0 | 124 |
 | `asp` | scotland/acts | 275 | 109 | 0 | 18 | 0 |
@@ -34,7 +34,7 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `mwa` | wales/measures | 13 | 6 | 0 | 3 | 0 |
 | `wsi` | wales/regulations | 726 | 98 | 3025 | 842 | 2106 |
 | `nia` | northern-ireland/acts | 166 | 38 | 10 | 26 | 0 |
-| `nisr` | northern-ireland/regulations | 1943 | 359 | 4970 | 2137 | 9184 |
+| `nisr` | northern-ireland/regulations | 1947 | 345 | 4970 | 2147 | 9184 |
 | `nisro` | northern-ireland/regulations | 0 | 0 | 1 | 0 | 8791 |
 | `nisi` | northern-ireland/orders-in-council | 297 | 159 | 61 | 41 | 133 |
 | `aep` | historic/england | 66 | 0 | 586 | 13 | 28 |
@@ -49,7 +49,7 @@ Documents that legislation.gov.uk lists but holds only as a scanned PDF or as a 
 | `eudr` | eu-origin/directives | 1185 | 137 | 0 | 713 | 2133 |
 | `eut` | eu-origin/treaties | 5 | 0 | 0 | 0 | 0 |
 | `ukmd` | (catalogue only) | 0 | 0 | 0 | 0 | 1 |
-| **total** |  | **42073** | **5084** | **65579** | **17915** | **228893** |
+| **total** |  | **42078** | **5072** | **65576** | **17925** | **228893** |
 
 ## Known conversion gaps
 

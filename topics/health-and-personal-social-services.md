@@ -6,7 +6,7 @@ Laws in force under the legislation.gov.uk subject heading **HEALTH AND PERSONAL
 
 Acts and Orders in Council with this heading, or under which most of the regulations made carry it.
 
-- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 178 regulations on this topic made under it
+- [Health and Personal Social Services (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1265-health-and-personal-social-services-northern-ireland-order-1972/README.md) *(changes pending)* — 177 regulations on this topic made under it
 - [Superannuation (Northern Ireland) Order 1972](../northern-ireland/orders-in-council/1972/1073-superannuation-northern-ireland-order-1972.md) *(changes pending)* — 51 regulations on this topic made under it
 - [The Health and Personal Social Services (Quality, Improvement and Regulation) (Northern Ireland) Order 2003](../northern-ireland/orders-in-council/2003/431-the-health-and-personal-social-services-quality-improvement-and-regulation-north.md) *(changes pending)* — 37 regulations on this topic made under it
 - [The Health and Personal Social Services (Northern Ireland) Order 1991](../northern-ireland/orders-in-council/1991/194-the-health-and-personal-social-services-northern-ireland-order-1991.md) *(changes pending)* — 32 regulations on this topic made under it
@@ -19,7 +19,7 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 
 ## Regulations
 
-397 in force.
+396 in force.
 
 **2026**
 
@@ -493,7 +493,6 @@ Acts and Orders in Council with this heading, or under which most of the regulat
 - [General Dental Services (Amendment No. 2) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/382-general-dental-services-amendment-no-2-regulations-northern-ireland-1996.md) *(as originally made)*
 - [General Dental Services (Amendment) Regulation z (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/114-general-dental-services-amendment-regulation-z-northern-ireland-1996.md) *(as originally made)*
 - [General Medical and Pharmaceutical Services (Amendment) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/136-general-medical-and-pharmaceutical-services-amendment-regulations-northern-irela.md) *(as originally made)*
-- [General Ophthalmic Services (Amendment No. 2) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/416-general-ophthalmic-services-amendment-no-2-regulations-northern-ireland-1996.md) *(changes pending)*
 - [Health and Personal Social Services (Amendment) (1995 Order) (Commencement No. 2) Order (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/123-health-and-personal-social-services-amendment-1995-order-commencement-no-2-order.md) *(as originally made)*
 - [Optical Charges and Payments (Amendment No. 2) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/424-optical-charges-and-payments-amendment-no-2-regulations-northern-ireland-1996.md) *(as originally made)*
 - [Optical Charges and Payments (Amendment No. 3) Regulations (Northern Ireland) 1996](../northern-ireland/regulations/1996/0000-0499/484-optical-charges-and-payments-amendment-no-3-regulations-northern-ireland-1996.md) *(as originally made)*

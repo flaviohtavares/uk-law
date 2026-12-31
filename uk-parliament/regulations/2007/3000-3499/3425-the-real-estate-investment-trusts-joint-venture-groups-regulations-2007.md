@@ -3,15 +3,15 @@ title: The Real Estate Investment Trusts (Joint Venture Groups) Regulations 2007
 id: uksi/2007/3425
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-12-04'
-text_date: null
-extent: null
+text_date: '2007-12-31'
+extent: E+W+S+N.I.
 source_url: https://www.legislation.gov.uk/uksi/2007/3425
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3425/pdfs/uksiem_20073425_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3425/pdfs/uksi_20073425_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3425/made/data.pdf
+- http://www.legislation.gov.uk/uksi/2007/3425/data.pdf
 pending_changes: 1
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
@@ -20,7 +20,11 @@ summary: ''
 
 # The Real Estate Investment Trusts (Joint Venture Groups) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (1).** Text as at 2007-12-31. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3425
+>
+> Extent: England, Wales, Scotland, Northern Ireland.
+
+*Extent: E+W+S+N.I.*
 
 2007 No. 3425
 
@@ -44,13 +48,13 @@ The Treasury make the following Regulations in exercise of the powers conferred 
 
 ## PART 1 — Preliminary provisions and interpretation
 
-### 1. Citation, commencement and effect
+### 1. Citation, commencement and effect[^c-c8be1169e63b751708343946c1691c82]
 
 (1) These Regulations may be cited as the Real Estate Investment Trusts (Joint Venture Groups) Regulations 2007 and shall come into force on 31st December 2007.
 
 (2) These Regulations shall have effect in relation to accounting periods that begin on or after 1st January 2007.
 
-### 2. Structure of these Regulations
+### 2. Structure of these Regulations[^c-10e9256bb556a3ce4e7a95624906f054]
 
 The structure of these Regulations is as follows—
 
@@ -58,7 +62,7 @@ The structure of these Regulations is as follows—
 - Part 2 contains provisions which apply in the case of a single company to which Part 4 applies where the company carries on a joint venture with another person and the joint venture is conducted through a group of companies; and
 - Part 3 contains provisions which apply in the case of a company which is a member of a group to which Part 4 applies where the company has an interest in a joint venture carried on by another group of companies.
 
-### 3. Interpretation: general
+### 3. Interpretation: general[^c-c095c15404dc24f028dacb2688a2896a]
 
 (1) In these Regulations—
 
@@ -83,7 +87,7 @@ The structure of these Regulations is as follows—
 - “venturing company” means the company referred to in regulation 5(1); and
 - “venturing group” means the group referred to in regulation 17(1).
 
-### 4. Interpretation: specific terms
+### 4. Interpretation: specific terms[^c-11df592a25583fe1eff0033efe5fc9b2]
 
 (1) “equity holder” in relation to a member of a joint venture group means a person who—
 
@@ -114,7 +118,7 @@ The structure of these Regulations is as follows—
 
 ## PART 2 — Joint Venture Groups: Single Company Real Estate Investment Trusts
 
-### 5. Notice
+### 5. Notice[^c-a993c0340c56a7f793117120b8a14dde]
 
 (1) If the Conditions in regulation 6 are satisfied, a company to which Part 4 applies (“venturing company”) may give notice for these Regulations to apply.
 
@@ -141,7 +145,7 @@ This paragraph is subject to paragraphs (7) to (9).
 
 (7) A venturing company may give, within a period of 60 days beginning with the day on which these Regulations come into force, a joint venture group look through notice in respect of an accounting period that began on or after 1st January 2007 but before the date on which these Regulations come into force.
 
-### 6. Conditions for giving notice
+### 6. Conditions for giving notice[^c-dcd85fb88e110473f6395af447a00394]
 
 The Conditions referred to in regulation 5(1) are as follows.
 
@@ -161,7 +165,7 @@ The Conditions referred to in regulation 5(1) are as follows.
 
   The venturing company is beneficially entitled to 40% or more of the assets of the principal company of the joint venture group available to equity holders in the event of a winding up.
 
-### 7. Duration and effect of notice
+### 7. Duration and effect of notice[^c-4d43310ed0297207c83b5fcaa1fa60cb]
 
 (1) On giving notice in accordance with regulation 5 these Regulations shall apply to the venturing company and shall continue to apply unless and until—
 
@@ -183,7 +187,7 @@ The Conditions referred to in regulation 5(1) are as follows.
 
 only if the Conditions referred to in regulation 8 are satisfied by the joint venture group in relation to that accounting period.
 
-### 8. Joint venture group: conditions for balance of business
+### 8. Joint venture group: conditions for balance of business[^c-1cd1e433d7a36b4382b88755be549dab]
 
 (1) This regulation applies where a joint venture group look through notice has been given under regulation 5 in respect of a joint venture group.
 
@@ -204,7 +208,7 @@ only if the Conditions referred to in regulation 8 are satisfied by the joint ve
 - (c) references in paragraph 7 of Schedule 17 to G (property rental business) shall be treated as references to JVG (property rental business), and
 - (d) references in paragraph 7 of Schedule 17 to G (residual) shall be treated as references to JVG (residual).
 
-### 9. Joint venture group: financial statements
+### 9. Joint venture group: financial statements[^c-eab1992cd1f4a43f382ebe26fb452236]
 
 (1) If a joint venture group look through notice has been given under regulation 5 in respect of a joint venture group, the principal company of that group shall prepare financial statements for each of its accounting periods in respect of the joint venture group.
 
@@ -226,7 +230,7 @@ only if the Conditions referred to in regulation 8 are satisfied by the joint ve
 
 .
 
-### 10. Venturing company: conditions for tax-exempt business and balance of business
+### 10. Venturing company: conditions for tax-exempt business and balance of business[^c-646d510b486a5a214060f0c7f471f42d]
 
 (1) For the purposes of determining whether Condition 3 in section 107(8)[^f00006] is satisfied, a venturing company must include the profits of the UK business of the joint venture group to which it is beneficially entitled within the amount of the profits of its property rental business.
 
@@ -246,7 +250,7 @@ only if the Conditions referred to in regulation 8 are satisfied by the joint ve
 
 In this paragraph the references to financial statements means the financial statements prepared by the principal company of the joint venture group in accordance with paragraph 31(2) of Schedule 17 as applied by regulation 9.
 
-### 11. Venturing company: financial statements
+### 11. Venturing company: financial statements[^c-20d6d0651623feccd1020cf0c89cc39c]
 
 (1) Where a joint venture group look through notice has been given under regulation 5, a venturing company shall prepare financial statements, in accordance with the Real Estate Investment Trusts (Financial Statements of Group Real Estate Investment Trusts) Regulations 2006[^f00007], for each of its accounting periods in respect of the joint venture group in respect of which it has given a notice.
 
@@ -266,7 +270,7 @@ In this paragraph the references to financial statements means the financial sta
 
   .
 
-### 12. Venturing company: profit:financing-cost ratio
+### 12. Venturing company: profit:financing-cost ratio[^c-a99409cbb85d5166319848eb62f2072f]
 
 Section 115[^f00008] and the regulations made under it shall apply to a venturing company to which these Regulations apply as if for subsection (2) there were substituted—
 
@@ -286,7 +290,7 @@ Section 115[^f00008] and the regulations made under it shall apply to a venturin
 
 .
 
-### 13. Tax charges and exemptions: single company real estate investment trusts
+### 13. Tax charges and exemptions: single company real estate investment trusts[^c-c1235ea821cb8fdb89449457946a1793]
 
 (1) This regulation specifies charges to, and exemptions from, tax which apply in the case of a venturing company and the members of a joint venture group to which these Regulations apply.
 
@@ -335,7 +339,7 @@ Section 115[^f00008] and the regulations made under it shall apply to a venturin
 
 (10) For the purposes of this regulation the percentage of the beneficial interest which a venturing company has in the principal company of the joint venture group is the percentage of the profits of the principal company available for distribution to equity holders to which the venturing company is beneficially entitled.
 
-### 14. Changes in company shareholdings: entry charges
+### 14. Changes in company shareholdings: entry charges[^c-d486a7239397949372480c0f16eb3792]
 
 (1) Paragraph (2) applies if a venturing company to which these Regulations apply—
 
@@ -376,7 +380,7 @@ This is subject to paragraph (8).
 
 (8) If the member joined the joint venture group after the end of the accounting period specified in the notice under regulation 5 applying these regulations to the joint venture group, paragraph (7) shall apply with references to the accounting period specified in the joint venture group look through notice treated as references to the date the member joined the joint venture group.
 
-### 15. Non-resident members of joint venture group: single company real estate investment trusts
+### 15. Non-resident members of joint venture group: single company real estate investment trusts[^c-6557326a7fa29bfe62c11992bbac4e5e]
 
 (1) This regulation applies if a notice under regulation 5 has been given applying these Regulations to a joint venture group which includes a non-UK resident member.
 
@@ -390,7 +394,7 @@ This is subject to paragraph (8).
 
 (3) Section 112, as modified by paragraph 11 of Schedule 17, shall apply to the non-UK resident member of the joint venture group as if the reference in sub-paragraph (1)(d) of that paragraph to “non-UK resident members” were a reference to non-UK resident members of a joint venture group to which these Regulations apply.
 
-### 16. Early exit
+### 16. Early exit[^c-1bbbff8bb20e2054050f26d992bae19b]
 
 (1) Paragraph (2) applies if a joint venture group look through notice has been given in accordance with regulation 5 applying these Regulations to a member of a joint venture group and—
 
@@ -418,7 +422,7 @@ This is subject to paragraph (8).
 
 ## PART 3 — Joint Venture Groups: Group Real Estate Investment Trusts
 
-### 17. Notice
+### 17. Notice[^c-e25d56c78fe3b2ac71333558c7ef4e35]
 
 (1) If the Conditions in regulation 18 are satisfied, a group of companies to which Part 4 applies (“venturing group”) may give notice for these Regulations to apply.
 
@@ -445,7 +449,7 @@ This paragraph is subject to paragraphs (7) to (9).
 
 (7) The principal company of a venturing group may give, within a period of 60 days beginning with the day on which these Regulations come into force, a joint venture group look through notice in respect of an accounting period that began on or after 1st January 2007 but before the date on which these Regulations come into force.
 
-### 18. Conditions for giving notice
+### 18. Conditions for giving notice[^c-2f7fc34b9625b79be2cc27495ce28813]
 
 The Conditions referred to in regulation 17 are as follows.
 
@@ -465,7 +469,7 @@ The Conditions referred to in regulation 17 are as follows.
 
   The members of the venturing group are, in aggregate, beneficially entitled to 40% or more of the assets of the principal company of the joint venture group available to equity holders in the event of a winding up.
 
-### 19. Duration and effect of notice
+### 19. Duration and effect of notice[^c-5a19a840d9da5d3d583cdf807c263ced]
 
 (1) On giving notice in accordance with regulation 17 these Regulations shall apply to the venturing group and shall continue to apply unless and until—
 
@@ -487,7 +491,7 @@ The Conditions referred to in regulation 17 are as follows.
 
 only if the Conditions referred to in regulation 20 are satisfied by the joint venture group in relation to that accounting period.
 
-### 20. Joint venture group: conditions for balance of business
+### 20. Joint venture group: conditions for balance of business[^c-7ddfe49bae0e56b72c38f1f17fcad020]
 
 (1) This regulation applies if a joint venture group look through notice under regulation 17 has been given in respect of a joint venture group.
 
@@ -508,7 +512,7 @@ only if the Conditions referred to in regulation 20 are satisfied by the joint v
 - (c) references in paragraph 7 of Schedule 17 to G (property rental business) shall be treated as references to JVG (property rental business), and
 - (d) references in paragraph 7 of Schedule 17 to G (residual) shall be treated as references to JVG (residual).
 
-### 21. Joint venture group: financial statements
+### 21. Joint venture group: financial statements[^c-e1e7f96214a78cd3551f9c68de1f727c]
 
 (1) If a joint venture group look through notice has been given under regulation 17 in respect of a joint venture group, the principal company of that group shall prepare financial statements for each of its accounting periods in respect of the joint venture group.
 
@@ -530,7 +534,7 @@ only if the Conditions referred to in regulation 20 are satisfied by the joint v
 
 .
 
-### 22. Venturing group: financial statements
+### 22. Venturing group: financial statements[^c-95b33e771edcb232e628ce64a6d05f42]
 
 (1) If a joint venture group look through notice has been given under regulation 17 in respect of a joint venture group, the principal company of the venturing group shall include the information specified in paragraph (2) in the financial statements submitted in accordance with the provisions of paragraphs 5(2) and 31 of Schedule 17.
 
@@ -543,7 +547,7 @@ only if the Conditions referred to in regulation 20 are satisfied by the joint v
 - (a) references to each member are to be treated as references to each member of the joint venture group, and
 - (b) references to a non-member are references to a person or body which is neither a member of the venturing group nor a member of the joint venture group.
 
-### 23. Tax charges and exemptions: group real estate investment trusts
+### 23. Tax charges and exemptions: group real estate investment trusts[^c-2b2e14ada9224fdf26494595e8bb9b58]
 
 (1) This regulation specifies charges to, and exemptions from, tax which apply in the case of a venturing group and the members of a joint venture group to which these Regulations apply.
 
@@ -592,7 +596,7 @@ only if the Conditions referred to in regulation 20 are satisfied by the joint v
 
 (10) For the purposes of this regulation the percentage of the beneficial interest which the members of the venturing group in aggregate have in the principal company of a joint venture group is the percentage of the profits of the principal company available for distribution to equity holders to which the members of the venturing group are in aggregate beneficially entitled.
 
-### 24. Changes in company shareholdings: entry charges
+### 24. Changes in company shareholdings: entry charges[^c-41de33f35da0713ff52c39ff9519cecc]
 
 (1) Paragraphs (2) and (3) apply if a member of a venturing group to which these Regulations apply—
 
@@ -610,7 +614,7 @@ This is subject to paragraph (4).
 
 (4) If the member joined the joint venture group after the end of the accounting period specified in the notice under regulation 17 applying these regulations to the joint venture group, paragraph (3) shall apply with references to the accounting period specified in the joint venture group look through notice treated as references to the date the member joined the joint venture group.
 
-### 25. Non-resident members of joint venture group: group real estate investment trusts
+### 25. Non-resident members of joint venture group: group real estate investment trusts[^c-9d25583e0a46510e37e9c561a56f6ab6]
 
 (1) This regulation applies if a notice under regulation 17 has been given applying these Regulations to a joint venture group which includes a non-UK resident member.
 
@@ -624,7 +628,7 @@ This is subject to paragraph (4).
 
 (3) Section 112, as modified by paragraph 11 of Schedule 17, shall apply to the non-UK resident member of the joint venture group as if the reference in sub-paragraph (1)(d) of that paragraph to “non-UK resident members” were a reference to non-UK resident members of a joint venture group to which these Regulations apply.
 
-### 26. Early exit
+### 26. Early exit[^c-337a649741652e7abf9e8ed45a0bcc73]
 
 (1) Paragraph (2) applies if a joint venture group look through notice has been given in accordance with regulation 17 applying these Regulations to a member of a joint venture group and—
 
@@ -724,28 +728,80 @@ A regulatory impact assessment for the introduction of the UK-REIT regime was pu
 
 [^f00001]: Footnote: [2006 c. 25](https://www.legislation.gov.uk/ukpga/2006/25); section 138 was amended by section 52 of, and paragraphs 1 and 14 of Schedule 17 to, the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11). Paragraph 4 of Schedule 17 to the Finance Act 2006 provides that a reference in Part 4 of that Act to a company shall be treated as reference to a group of companies subject to the provisions of Schedule 17.
 
+[^c-c8be1169e63b751708343946c1691c82]: Commencement: Reg. 1 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-10e9256bb556a3ce4e7a95624906f054]: Commencement: Reg. 2 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-c095c15404dc24f028dacb2688a2896a]: Commencement: Reg. 3 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-11df592a25583fe1eff0033efe5fc9b2]: Commencement: Reg. 4 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00002]: Footnote: [1988 c. 1](https://www.legislation.gov.uk/ukpga/1988/1); paragraph 1(5) of Schedule 18 was amended by section 101(3) of the Finance Act [1989 (c. 26)](https://www.legislation.gov.uk/ukpga/1989/26).
 
 [^f00003]: Footnote: Section 107 of, and paragraph 6 of Schedule 17 to, the Finance Act 2006 were amended by paragraphs 3 and 16(3) of Schedule 17 to the Finance Act 2007.
 
+[^c-a993c0340c56a7f793117120b8a14dde]: Commencement: Reg. 5 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00004]: Footnote: Section 109 was amended by paragraph 5 of Schedule 17 to the Finance Act 2007.
+
+[^c-dcd85fb88e110473f6395af447a00394]: Commencement: Reg. 6 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-4d43310ed0297207c83b5fcaa1fa60cb]: Commencement: Reg. 7 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-1cd1e433d7a36b4382b88755be549dab]: Commencement: Reg. 8 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
 
 [^f00005]: Footnote: Section 108 was amended by paragraph 4 of Schedule 17 to the Finance Act 2007.
 
+[^c-eab1992cd1f4a43f382ebe26fb452236]: Commencement: Reg. 9 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-646d510b486a5a214060f0c7f471f42d]: Commencement: Reg. 10 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00006]: Footnote: Section 107(8) was amended by paragraph 3(f) of Schedule 17 to the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11).
+
+[^c-20d6d0651623feccd1020cf0c89cc39c]: Commencement: Reg. 11 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
 
 [^f00007]: Footnote: [S.I. 2006/2865](https://www.legislation.gov.uk/uksi/2006/2865)
 
+[^c-a99409cbb85d5166319848eb62f2072f]: Commencement: Reg. 12 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00008]: Footnote: Section 115 was amended by paragraph 6 of Schedule 17 to the Finance Act 2007.
+
+[^c-c1235ea821cb8fdb89449457946a1793]: Commencement: Reg. 13 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
 
 [^f00009]: Footnote: Section 117 of the Finance Act 2006 was amended by paragraph 8 of Schedule 17 to the Finance Act 2007.
 
 [^f00010]: Footnote: Section 120 of the Finance Act 2006 was amended by paragraph 9 of Schedule 17 to the Finance Act 2007.
 
+[^c-d486a7239397949372480c0f16eb3792]: Commencement: Reg. 14 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-6557326a7fa29bfe62c11992bbac4e5e]: Commencement: Reg. 15 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-1bbbff8bb20e2054050f26d992bae19b]: Commencement: Reg. 16 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-e25d56c78fe3b2ac71333558c7ef4e35]: Commencement: Reg. 17 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00011]: Footnote: Section 109 was amended by paragraph 5 of Schedule 17 to the Finance Act [2007 (c. 11)](https://www.legislation.gov.uk/ukpga/2007/11).
 
+[^c-2f7fc34b9625b79be2cc27495ce28813]: Commencement: Reg. 18 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-5a19a840d9da5d3d583cdf807c263ced]: Commencement: Reg. 19 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-7ddfe49bae0e56b72c38f1f17fcad020]: Commencement: Reg. 20 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
 [^f00012]: Footnote: Section 108 was amended by paragraph 4 of Schedule 17 to the Finance Act 2007.
+
+[^c-e1e7f96214a78cd3551f9c68de1f727c]: Commencement: Reg. 21 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-95b33e771edcb232e628ce64a6d05f42]: Commencement: Reg. 22 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-2b2e14ada9224fdf26494595e8bb9b58]: Commencement: Reg. 23 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
 
 [^f00013]: Footnote: Section 117 of the Finance Act 2006 was amended by paragraph 8 of Schedule 17 to the Finance Act 2007.
 
 [^f00014]: Footnote: Section 120 of the Finance Act 2006 was amended by paragraph 9 of Schedule 17 to the Finance Act 2007.
+
+[^c-41de33f35da0713ff52c39ff9519cecc]: Commencement: Reg. 24 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-9d25583e0a46510e37e9c561a56f6ab6]: Commencement: Reg. 25 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)
+
+[^c-337a649741652e7abf9e8ed45a0bcc73]: Commencement: Reg. 26 in force at 31.12.2007, see [reg. 1(1)](https://www.legislation.gov.uk/uksi/2007/3425/regulation/1/1)

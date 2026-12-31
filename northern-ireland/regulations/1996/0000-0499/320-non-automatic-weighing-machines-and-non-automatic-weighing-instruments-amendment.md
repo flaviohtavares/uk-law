@@ -3,14 +3,14 @@ title: Non-automatic Weighing Machines and Non-automatic Weighing Instruments (A
 id: nisr/1996/320
 type: NorthernIrelandStatutoryRule
 category: secondary
-status: revised-with-pending-changes
+status: revised
 made_date: '1996-07-24'
-text_date: '1996-07-24'
+text_date: '2001-06-15'
 extent: N.I.
 source_url: https://www.legislation.gov.uk/nisr/1996/320
 pdf_urls:
 - http://www.legislation.gov.uk/nisr/1996/320/data.pdf
-pending_changes: 11
+pending_changes: 0
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -18,13 +18,11 @@ summary: ''
 
 # Non-automatic Weighing Machines and Non-automatic Weighing Instruments (Amendment) Regulations (Northern Ireland) 1996
 
-> **Warning: changes not yet applied to this text (11).** Text as at 1996-07-24. See https://www.legislation.gov.uk/changes/affected/nisr/1996/320
+> Text as at 2001-06-15.
 >
 > Extent: Northern Ireland.
 
 *Extent: N.I.*
-
-**Not yet in force.**
 
 1996 No. 320
 
@@ -110,58 +108,15 @@ The Weighing Equipment (Non-automatic Weighing Machines) Regulations (Northern I
 
   .
 
-## 7. Amendment of the Non-automatic Weighing Instruments (EEC Requirements) (Use for Trade) Regulations (Northern Ireland) 1992[^c-d4702d6caef0d051f47f5c944f22e2cf]
+## ...[^c-8c28841d9f796bad623a659a7418910f][^c-d4702d6caef0d051f47f5c944f22e2cf][^c-8c28841d9f796bad623a659a7418910f]
 
-The Non-automatic Weighing Instruments (EEC Requirements) (Use for Trade) Regulations (Northern Ireland) 1992[^f00005] shall be amended as provided in regulations 8 to 10.
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-**8.**[^c-263372a2cc5ef357305967a2b4216e84] (1) Regulation 2 shall be renumbered as paragraph (1) of that regulation and in that paragraph—
+[^c-8c28841d9f796bad623a659a7418910f][^c-263372a2cc5ef357305967a2b4216e84] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-- (a) after the definition of “the 1981 Order” there shall be inserted the following definitions—
+[^c-8c28841d9f796bad623a659a7418910f][^c-35067aca5ef40338c1fee2efcbbd3358] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-  > - “the 1995 Regulations” means the Non-automatic Weighing Instruments (EEC Requirements) Regulations 1995;
-  > - “the Directive” means Council Directive [90/384/EEC](https://www.legislation.gov.uk/european/directive/1990/0384) of 20th June 1990 on the harmonisation of the laws of the member States relating to non-automatic weighing instruments as amended by Council Directive [93/68/EEC](https://www.legislation.gov.uk/european/directive/1993/0068);
-
-  ;
-- (b) the definition of “the 1992 Regulations” shall be omitted;
-- (c) in the definition of “EC type-approval certificate” for the words “the 1992 Regulations” there shall be substituted the words “the 1995 Regulations”; and
-- (d) after the definition of “load receptor” the words from “and other expressions” to the end shall be omitted.
-
-(2) After paragraph (1) of regulation 2 there shall be added the following paragraph—
-
-> (2) In these Regulations, references to instruments of a numbered class shall be construed in accordance with Schedule 2 to the 1995 Regulations.
-
-.
-
-(3) In regulation 3, for the words “the 1992 Regulations” there shall be substituted the words “the 1995 Regulations”.
-
-**9.**[^c-35067aca5ef40338c1fee2efcbbd3358] In regulation 4 for paragraphs (1) to (4) there shall be substituted the following paragraphs—
-
-> (1) Save in accordance with paragraph (2), a person shall not use for trade an instrument marked with a weighing range for determining a weight outside that range in relation—
->
-> - (a) to, or to articles made from, gold, silver or other precious metals, including gold or silver thread or fringe;
-> - (b) to precious stones or pearls; or
-> - (c) to drugs or other pharmaceutical products.
->
-> (2) An instrument marked with a weighing range may be used for trade for determining the weight of any item by ascertaining the difference between two weights (both of which fall within the weighing range), that is to say, the weight of that item and another item or items and the weight of that other or those other items only.
->
-> (3) A person shall not use for trade any instrument other than an instrument of accuracy classification as Class I or Class II in any transaction—
->
-> - (a) in, or in articles made from, gold, silver or other precious metals, including gold or silver thread or fringe;
-> - (b) in precious stones or pearls.
->
-> (4) A person shall not use for trade an instrument carrying a marking in accordance with the EC type-approval certificate, or to which the restrictive use symbol referred to in paragraph 3 of Annex IV of the Directive applies, for a purpose which does not accord with the marking or the symbol.
-
-.
-
-**10.**[^c-5b75f7078c463ef68d719ed01d6e7c61] For regulation 12 there shall be substituted the following regulation—
-
-> **12. Instruments using decimal parts of a pound**
->
-> (1) Before 1st January 2000 a person shall not use an instrument having weight scale intervals expressed solely in decimal parts of a pound for the purposes of a sale by retail unless the buyer is presented with a statement in writing of the weight of the goods.
->
-> (2) On and after 1st January 2000 a person shall not use for trade an instrument having weight scale intervals expressed in decimal parts of a pound save by way only of a supplementary indication of the weight of the goods.
-
-.
+[^c-8c28841d9f796bad623a659a7418910f][^c-5b75f7078c463ef68d719ed01d6e7c61] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Sealed with the Official Seal of the Department of Economic Development on 24th July 1996.
 
@@ -185,28 +140,28 @@ They amend the 1992 Regulations to forbid the use for trade of instruments outsi
 
 [^f00002]: Footnote: By [S.I. 1982/846 (N.I. 11)](https://www.legislation.gov.uk/nisi/1982/846) Art. 4
 
-[^c-0d0a1c59067acc9d667fe6e3a24cd116]: Commencement: Reg. 1 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-0d0a1c59067acc9d667fe6e3a24cd116]: Commencement: [Reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
-[^c-2236848d061cd3566b328f00834330d4]: Commencement: Reg. 2 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-2236848d061cd3566b328f00834330d4]: Commencement: [Reg. 2](https://www.legislation.gov.uk/nisr/1996/320/regulation/2) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
 [^f00003]: Footnote: [S.R. 1991 No. 266](https://www.legislation.gov.uk/nisr/1991/266) as amended by [S.R. 1992 No. 537](https://www.legislation.gov.uk/nisr/1992/537) and [S.R. 1995 No. 228](https://www.legislation.gov.uk/nisr/1995/228)
 
-[^c-1d91bd1b8cc1c66e5fc8525a771c822a]: Commencement: Reg. 3 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-1d91bd1b8cc1c66e5fc8525a771c822a]: Commencement: [Reg. 3](https://www.legislation.gov.uk/nisr/1996/320/regulation/3) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
-[^c-7d387b037405a945fc2a478eeece473d]: Commencement: Reg. 4 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-7d387b037405a945fc2a478eeece473d]: Commencement: [Reg. 4](https://www.legislation.gov.uk/nisr/1996/320/regulation/4) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
 [^f00004]: Footnote: EN 45001 is a European Standard which has the status of a British Standard; it is identical with BS 7501 (ISBN 0 580 17939 7), “General criteria for the operation of testing laboratories”.
 
-[^c-1f052f7007799400d4ef9c6a7e2cf0bb]: Commencement: Reg. 5 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-1f052f7007799400d4ef9c6a7e2cf0bb]: Commencement: [Reg. 5](https://www.legislation.gov.uk/nisr/1996/320/regulation/5) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
-[^c-e81834a23c75a9bc72bf4dcc85531a0e]: Commencement: Reg. 6 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-e81834a23c75a9bc72bf4dcc85531a0e]: Commencement: [Reg. 6](https://www.legislation.gov.uk/nisr/1996/320/regulation/6) in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
 
-[^c-d4702d6caef0d051f47f5c944f22e2cf]: Commencement: Reg. 7 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-8c28841d9f796bad623a659a7418910f]: Textual amendment: [Regs. 7-10](https://www.legislation.gov.uk/nisr/1996/320/regulation/7) revoked (15.6.2001) by [Non-automatic Weighing Instruments (Use for Trade) Regulations (Northern Ireland) 2001 (S.R. 2001/202)](https://www.legislation.gov.uk/nisr/2001/202), [reg. 1(1)](https://www.legislation.gov.uk/nisr/2001/202/regulation/1/1), [Sch.](https://www.legislation.gov.uk/nisr/2001/202/schedule) (with [reg. 3](https://www.legislation.gov.uk/nisr/2001/202/regulation/3))
 
-[^f00005]: Footnote: [S.R. 1992 No. 484](https://www.legislation.gov.uk/nisr/1992/484)
+[^c-d4702d6caef0d051f47f5c944f22e2cf]: Commencement.
 
-[^c-263372a2cc5ef357305967a2b4216e84]: Commencement: Reg. 8 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-263372a2cc5ef357305967a2b4216e84]: Commencement.
 
-[^c-35067aca5ef40338c1fee2efcbbd3358]: Commencement: Reg. 9 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-35067aca5ef40338c1fee2efcbbd3358]: Commencement.
 
-[^c-5b75f7078c463ef68d719ed01d6e7c61]: Commencement: Reg. 10 in operation at 2.9.1996, see [reg. 1](https://www.legislation.gov.uk/nisr/1996/320/regulation/1)
+[^c-5b75f7078c463ef68d719ed01d6e7c61]: Commencement.

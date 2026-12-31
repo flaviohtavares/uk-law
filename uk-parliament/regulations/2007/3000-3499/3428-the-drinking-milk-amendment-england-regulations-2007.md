@@ -3,16 +3,16 @@ title: The Drinking Milk (Amendment) (England) Regulations 2007
 id: uksi/2007/3428
 type: UnitedKingdomStatutoryInstrument
 category: secondary
-status: as-enacted
+status: revised-with-pending-changes
 made_date: '2007-12-01'
-text_date: null
-extent: null
+text_date: '2007-12-01'
+extent: E+W+S
 source_url: https://www.legislation.gov.uk/uksi/2007/3428
 pdf_urls:
 - http://www.legislation.gov.uk/uksi/2007/3428/pdfs/uksiem_20073428_en.pdf
 - http://www.legislation.gov.uk/uksi/2007/3428/pdfs/uksi_20073428_en.pdf
-- http://www.legislation.gov.uk/uksi/2007/3428/made/data.pdf
-pending_changes: 1
+- http://www.legislation.gov.uk/uksi/2007/3428/data.pdf
+pending_changes: 3
 repealed_on: null
 attribution: © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk.
 summary: ''
@@ -20,7 +20,13 @@ summary: ''
 
 # The Drinking Milk (Amendment) (England) Regulations 2007
 
-> This is the text as originally enacted or made. It may have been changed since; check legislation.gov.uk for the current version.
+> **Warning: changes not yet applied to this text (3).** Text as at 2007-12-01. See https://www.legislation.gov.uk/changes/affected/uksi/2007/3428
+>
+> Extent: England, Wales, Scotland.
+
+*Extent: E+W+S*
+
+**Not yet in force.**
 
 2007 No. 3428
 
@@ -42,7 +48,7 @@ Coming into force
 
 The Secretary of State makes these Regulations in exercise of the powers conferred by section 17(2) of the Food Safety Act 1990[^f00001].
 
-## 1. Title, commencement and application
+## 1. Title, commencement and application[^c-b483cae25ed3ee16ed46de5691efc0d0]
 
 These Regulations—
 
@@ -50,7 +56,7 @@ These Regulations—
 - (b) come into force on 1st January 2008; and
 - (c) apply only in England.
 
-## 2. Amendment
+## 2. Amendment[^c-fce95f3bf939866ce441244d84b6785b]
 
 In regulation 2 of the Drinking Milk Regulations 1998[^f00002], for the definition of “the Council Regulation” substitute—
 
@@ -77,6 +83,10 @@ An impact assessment has not been produced for this instrument as no impact on t
 ## Annotations
 
 [^f00001]: Footnote: [1990 c. 16](https://www.legislation.gov.uk/ukpga/1990/16). Functions formerly exercisable by “**the Ministers**” (being, in relation to England and Wales and acting jointly, the Minister of Agriculture, Fisheries and Food and the Secretaries of State respectively concerned with health in England and food and health in Wales and, in relation to Scotland, the Secretary of State) are now exercisable in relation to England by the Secretary of State pursuant to paragraph 8 of Schedule 5 to the Food Standards Act 1999 ([1999 c.28](https://www.legislation.gov.uk/ukpga/1999/28)). Paragraph 12 of that Schedule amends section 17(2) of the Food Safety Act 1990. Functions of “the Ministers” so far as exercisable in relation to Wales were transferred to the National Assembly for Wales by the National Assembly for Wales (Transfer of Functions) Order 1999 ([S.I. 1999/672](https://www.legislation.gov.uk/uksi/1999/672)) as read with section 40(3) of the Food Standards Act 1999. Those functions were further transferred from the National Assembly for Wales to the Welsh Ministers by virtue of section 162 of, and paragraph 30 of Schedule 11 to, the Government of Wales Act [2006 (c. 32)](https://www.legislation.gov.uk/ukpga/2006/32). Functions of “the Ministers” so far as exercisable in relation to Scotland were transferred to the Scottish Ministers by section 53 of the Scotland Act 1998 ([1998 c.46](https://www.legislation.gov.uk/ukpga/1998/46)) as read with section 40(2) of the Food Standards Act 1999.
+
+[^c-b483cae25ed3ee16ed46de5691efc0d0]: Commencement: Reg. 1 in force at 1.1.2008, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/2007/3428/regulation/1/b)
+
+[^c-fce95f3bf939866ce441244d84b6785b]: Commencement: Reg. 2 in force at 1.1.2008, see [reg. 1(b)](https://www.legislation.gov.uk/uksi/2007/3428/regulation/1/b)
 
 [^f00002]: Footnote: [S.I. 1998/2424](https://www.legislation.gov.uk/uksi/1998/2424), amended by [S.I. 2005/2626](https://www.legislation.gov.uk/uksi/2005/2626); there are other amending instruments but none is relevant.
 

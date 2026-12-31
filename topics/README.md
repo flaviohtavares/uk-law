@@ -31,7 +31,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Aggregates Levy](aggregates-levy.md) | 1 | 25 |
 | [Aggregates Tax](aggregates-tax.md) | 1 | 7 |
 | [Agricultural Employment](agricultural-employment.md) | 1 | 18 |
-| [Agriculture](agriculture/README.md) | 25 | 1569 |
+| [Agriculture](agriculture/README.md) | 25 | 1568 |
 | [Air Departure Tax](air-departure-tax.md) | 1 | 4 |
 | [Aircraft and Shipbuilding Industries](aircraft-and-shipbuilding-industries.md) | 0 | 7 |
 | [Airports](airports.md) | 1 | 6 |
@@ -191,7 +191,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Drainage](drainage.md) | 0 | 4 |
 | [Ecclesiastical Law](ecclesiastical-law.md) | 19 | 220 |
 | [Economic Development](economic-development.md) | 0 | 5 |
-| [Education](education/README.md) | 76 | 4608 |
+| [Education](education/README.md) | 76 | 4607 |
 | [Electoral Commission](electoral-commission.md) | 0 | 16 |
 | [Electricity](electricity.md) | 12 | 559 |
 | [Electromagnetic Compatibility](electromagnetic-compatibility.md) | 0 | 22 |
@@ -216,7 +216,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Equality](equality.md) | 3 | 82 |
 | [Estate Agents](estate-agents.md) | 1 | 14 |
 | [Ethical Standards](ethical-standards.md) | 1 | 13 |
-| [European Communities](european-communities.md) | 0 | 146 |
+| [European Communities](european-communities.md) | 0 | 144 |
 | [European Parliament](european-parliament.md) | 1 | 9 |
 | [European Union](european-union.md) | 0 | 25 |
 | [Evidence](evidence.md) | 7 | 91 |
@@ -248,7 +248,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Fish Farming](fish-farming.md) | 1 | 23 |
 | [Fisheries](fisheries.md) | 1 | 127 |
 | [Flood Risk Management](flood-risk-management.md) | 3 | 45 |
-| [Food](food/README.md) | 13 | 1247 |
+| [Food](food/README.md) | 13 | 1245 |
 | [Food Safety](food-safety.md) | 0 | 11 |
 | [Foreign Compensation](foreign-compensation.md) | 1 | 35 |
 | [Forensic Medical Services](forensic-medical-services.md) | 1 | 4 |
@@ -268,8 +268,8 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Harbours](harbours.md) | 0 | 17 |
 | [Harbours, Docks, etc](harbours-docks-etc.md) | 0 | 2 |
 | [Harbours, Docks, Piers and Ferries](harbours-docks-piers-and-ferries.md) | 6 | 421 |
-| [Health and Personal Social Services](health-and-personal-social-services.md) | 10 | 397 |
-| [Health and Safety](health-and-safety.md) | 7 | 611 |
+| [Health and Personal Social Services](health-and-personal-social-services.md) | 10 | 396 |
+| [Health and Safety](health-and-safety.md) | 7 | 610 |
 | [Health and Social Care](health-and-social-care.md) | 0 | 33 |
 | [Health Care and Associated Professions](health-care-and-associated-professions.md) | 7 | 314 |
 | [Health Professions](health-professions.md) | 0 | 11 |
@@ -435,7 +435,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Payment Scheme](payment-scheme.md) | 2 | 37 |
 | [Peace Treaties](peace-treaties.md) | 0 | 5 |
 | [Pension](pension.md) | 0 | 11 |
-| [Pensions](pensions/README.md) | 47 | 2045 |
+| [Pensions](pensions/README.md) | 47 | 2044 |
 | [Pensions (Northern Ireland)](pensions-northern-ireland.md) | 0 | 6 |
 | [Period Products (Free Provision)](period-products-free-provision.md) | 0 | 10 |
 | [Pesticides](pesticides.md) | 0 | 76 |
@@ -504,7 +504,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Registration of Births, Deaths and Marriages, etc](registration-of-births-deaths-and-marriages-etc.md) | 4 | 42 |
 | [Registration of Births, Deaths, Marriages etc](registration-of-births-deaths-marriages-etc.md) | 0 | 18 |
 | [Registration of Births, Deaths, Marriages, etc](registration-of-births-deaths-marriages-etc.md) | 8 | 128 |
-| [Registration of Clubs](registration-of-clubs.md) | 1 | 10 |
+| [Registration of Clubs](registration-of-clubs.md) | 1 | 9 |
 | [Registration of Deeds](registration-of-deeds.md) | 0 | 6 |
 | [Registration of Political Parties](registration-of-political-parties.md) | 1 | 15 |
 | [Registration of Vital Events](registration-of-vital-events.md) | 0 | 3 |
@@ -623,7 +623,7 @@ Laws in force grouped by the subject headings that legislation.gov.uk gives to s
 | [Wages Councils](wages-councils.md) | 1 | 4 |
 | [Waste](waste.md) | 0 | 20 |
 | [Water](water.md) | 10 | 306 |
-| [Water and Sewerage](water-and-sewerage.md) | 2 | 31 |
+| [Water and Sewerage](water-and-sewerage.md) | 2 | 29 |
 | [Water and Sewerage Services](water-and-sewerage-services.md) | 1 | 6 |
 | [Water Industry](water-industry.md) | 4 | 145 |
 | [Water Resources](water-resources.md) | 3 | 89 |
